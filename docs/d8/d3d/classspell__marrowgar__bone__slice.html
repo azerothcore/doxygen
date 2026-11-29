@@ -130,6 +130,8 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:acfd2927786a5bcefa0889d7e8aa40f72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a80a5d0f997f5d68a4fb438a81295fa52" id="r_a80a5d0f997f5d68a4fb438a81295fa52"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a80a5d0f997f5d68a4fb438a81295fa52">Load</a> () override</td></tr>
 <tr class="separator:a80a5d0f997f5d68a4fb438a81295fa52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0fce8bb30725c97df5f9eb2a747ea20" id="r_ae0fce8bb30725c97df5f9eb2a747ea20"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#ae0fce8bb30725c97df5f9eb2a747ea20">ClearSpikeImmunities</a> ()</td></tr>
+<tr class="separator:ae0fce8bb30725c97df5f9eb2a747ea20"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa72b762d802c27047d485a8a314c6c6d" id="r_aa72b762d802c27047d485a8a314c6c6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d">CountTargets</a> (std::list&lt; <a class="el" href="../../d4/dd0/classWorldObject.html">WorldObject</a> * &gt; &amp;targets)</td></tr>
 <tr class="separator:aa72b762d802c27047d485a8a314c6c6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a501a46b3e3988ae8cb8af1ff87eeac65" id="r_a501a46b3e3988ae8cb8af1ff87eeac65"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a501a46b3e3988ae8cb8af1ff87eeac65">SplitDamage</a> ()</td></tr>
@@ -307,6 +309,42 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae0fce8bb30725c97df5f9eb2a747ea20" name="ae0fce8bb30725c97df5f9eb2a747ea20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0fce8bb30725c97df5f9eb2a747ea20">&#9670;&#160;</a></span>ClearSpikeImmunities()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void spell_marrowgar_bone_slice::ClearSpikeImmunities </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  652</span>    {</div>
+<div class="line"><span class="lineno">  653</span>        <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac53944779fa1544c06a3fc3dc74f5294">GetAI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a165d336cb3423f9665ed612d2dec76ed">DoAction</a>(<a class="code hl_enumvalue" href="../../d4/dac/boss__lord__marrowgar_8cpp.html#a250372292659bed7ae290d8621f88ccfa0910cf81003e8d776e6fb8135cc7d872">ACTION_CLEAR_SPIKE_IMMUNITIES</a>);</div>
+<div class="line"><span class="lineno">  654</span>    }</div>
+<div class="ttc" id="aboss__lord__marrowgar_8cpp_html_a250372292659bed7ae290d8621f88ccfa0910cf81003e8d776e6fb8135cc7d872"><div class="ttname"><a href="../../d4/dac/boss__lord__marrowgar_8cpp.html#a250372292659bed7ae290d8621f88ccfa0910cf81003e8d776e6fb8135cc7d872">ACTION_CLEAR_SPIKE_IMMUNITIES</a></div><div class="ttdeci">@ ACTION_CLEAR_SPIKE_IMMUNITIES</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:75</div></div>
+<div class="ttc" id="aclassSpellScript_html_ae630e2d388177707e28cecd5fa5a2b48"><div class="ttname"><a href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">SpellScript::GetCaster</a></div><div class="ttdeci">Unit * GetCaster()</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:408</div></div>
+<div class="ttc" id="aclassUnitAI_html_a165d336cb3423f9665ed612d2dec76ed"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a165d336cb3423f9665ed612d2dec76ed">UnitAI::DoAction</a></div><div class="ttdeci">virtual void DoAction(int32)</div><div class="ttdef"><b>Definition</b> UnitAI.h:217</div></div>
+<div class="ttc" id="aclassUnit_html_ac53944779fa1544c06a3fc3dc74f5294"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac53944779fa1544c06a3fc3dc74f5294">Unit::GetAI</a></div><div class="ttdeci">UnitAI * GetAI()</div><div class="ttdef"><b>Definition</b> Unit.h:698</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00075">ACTION_CLEAR_SPIKE_IMMUNITIES</a>, <a class="el" href="../../#l00217">UnitAI::DoAction()</a>, <a class="el" href="../../#l00698">Unit::GetAI()</a>, and <a class="el" href="../../#l00408">SpellScript::GetCaster()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00671">Register()</a>.</p>
+
+</div>
+</div>
 <a id="aa72b762d802c27047d485a8a314c6c6d" name="aa72b762d802c27047d485a8a314c6c6d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa72b762d802c27047d485a8a314c6c6d">&#9670;&#160;</a></span>CountTargets()</h2>
 
@@ -330,15 +368,15 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  637</span>    {</div>
-<div class="line"><span class="lineno">  638</span>        <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a> = std::min&lt;uint32&gt;(targets.size(), <a class="code hl_function" href="../../df/d92/classSpellScript.html#a3fa31d3b29c52993d3561fad3cd12af3">GetSpellInfo</a>()-&gt;MaxAffectedTargets);</div>
-<div class="line"><span class="lineno">  639</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  657</span>    {</div>
+<div class="line"><span class="lineno">  658</span>        <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a> = std::min&lt;uint32&gt;(targets.size(), <a class="code hl_function" href="../../df/d92/classSpellScript.html#a3fa31d3b29c52993d3561fad3cd12af3">GetSpellInfo</a>()-&gt;MaxAffectedTargets);</div>
+<div class="line"><span class="lineno">  659</span>    }</div>
 <div class="ttc" id="aclassSpellScript_html_a3fa31d3b29c52993d3561fad3cd12af3"><div class="ttname"><a href="../../df/d92/classSpellScript.html#a3fa31d3b29c52993d3561fad3cd12af3">SpellScript::GetSpellInfo</a></div><div class="ttdeci">SpellInfo const * GetSpellInfo()</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:423</div></div>
-<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_a39b8e5443250777594e3b4417d5ea1ec"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">spell_marrowgar_bone_slice::_targetCount</a></div><div class="ttdeci">uint32 _targetCount</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:656</div></div>
+<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_a39b8e5443250777594e3b4417d5ea1ec"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">spell_marrowgar_bone_slice::_targetCount</a></div><div class="ttdeci">uint32 _targetCount</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:679</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00656">_targetCount</a>, and <a class="el" href="../../#l00423">SpellScript::GetSpellInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00679">_targetCount</a>, and <a class="el" href="../../#l00423">SpellScript::GetSpellInfo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00649">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00671">Register()</a>.</p>
 
 </div>
 </div>
@@ -366,12 +404,15 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../dd/ddb/class__SpellScript.html#ad3b8fb5dd2bc5ca4dd34da5a98a76443">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  631</span>    {</div>
-<div class="line"><span class="lineno">  632</span>        <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a> = 0;</div>
-<div class="line"><span class="lineno">  633</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  634</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  646</span>    {</div>
+<div class="line"><span class="lineno">  647</span>        <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a> = 0;</div>
+<div class="line"><span class="lineno">  648</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aacc8ee332f66effdc0d77c126dae1961">IsCreature</a>() &amp;&amp; <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">ToCreature</a>()-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#ab395fef0b407c0af40ba6274c32730a6">IsAIEnabled</a>;</div>
+<div class="line"><span class="lineno">  649</span>    }</div>
+<div class="ttc" id="aclassObject_html_aacc8ee332f66effdc0d77c126dae1961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aacc8ee332f66effdc0d77c126dae1961">Object::IsCreature</a></div><div class="ttdeci">bool IsCreature() const</div><div class="ttdef"><b>Definition</b> Object.h:211</div></div>
+<div class="ttc" id="aclassObject_html_ab0e2ef1ac1daa91476f749e0ec6ad3c6"><div class="ttname"><a href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">Object::ToCreature</a></div><div class="ttdeci">Creature * ToCreature()</div><div class="ttdef"><b>Definition</b> Object.h:212</div></div>
+<div class="ttc" id="aclassUnit_html_ab395fef0b407c0af40ba6274c32730a6"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab395fef0b407c0af40ba6274c32730a6">Unit::IsAIEnabled</a></div><div class="ttdeci">bool IsAIEnabled</div><div class="ttdef"><b>Definition</b> Unit.h:2112</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00656">_targetCount</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00679">_targetCount</a>, <a class="el" href="../../#l00408">SpellScript::GetCaster()</a>, <a class="el" href="../../#l02112">Unit::IsAIEnabled</a>, <a class="el" href="../../#l00211">Object::IsCreature()</a>, and <a class="el" href="../../#l00212">Object::ToCreature()</a>.</p>
 
 </div>
 </div>
@@ -425,20 +466,24 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../dd/ddb/class__SpellScript.html#ab6fed9e44aa0c11342abffd74ee5bfe1">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  650</span>    {</div>
-<div class="line"><span class="lineno">  651</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#af74f730c6dacd310a78036be6b7cc6b7">OnObjectAreaTargetSelect</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a623f49512c3d12eceb55ca05cd53c4f2">SpellObjectAreaTargetSelectFn</a>(<a class="code hl_function" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d">spell_marrowgar_bone_slice::CountTargets</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a423eed54c405c7e51816127214e8ea82">TARGET_UNIT_DEST_AREA_ENEMY</a>);</div>
-<div class="line"><span class="lineno">  652</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#a4ad6c271f820ea8f949e286512912d52">OnHit</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad33ae6ff74ef32eb5ec79707ff0ab5b1">SpellHitFn</a>(<a class="code hl_function" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a501a46b3e3988ae8cb8af1ff87eeac65">spell_marrowgar_bone_slice::SplitDamage</a>);</div>
-<div class="line"><span class="lineno">  653</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  672</span>    {</div>
+<div class="line"><span class="lineno">  673</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#a890d87273b164ec530e40a94a4e39741">BeforeCast</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#aa0eb707cdfb0f2fafeafd6ab32274654">SpellCastFn</a>(<a class="code hl_function" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#ae0fce8bb30725c97df5f9eb2a747ea20">spell_marrowgar_bone_slice::ClearSpikeImmunities</a>);</div>
+<div class="line"><span class="lineno">  674</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#af74f730c6dacd310a78036be6b7cc6b7">OnObjectAreaTargetSelect</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a623f49512c3d12eceb55ca05cd53c4f2">SpellObjectAreaTargetSelectFn</a>(<a class="code hl_function" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d">spell_marrowgar_bone_slice::CountTargets</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a423eed54c405c7e51816127214e8ea82">TARGET_UNIT_DEST_AREA_ENEMY</a>);</div>
+<div class="line"><span class="lineno">  675</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#a4ad6c271f820ea8f949e286512912d52">OnHit</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad33ae6ff74ef32eb5ec79707ff0ab5b1">SpellHitFn</a>(<a class="code hl_function" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a501a46b3e3988ae8cb8af1ff87eeac65">spell_marrowgar_bone_slice::SplitDamage</a>);</div>
+<div class="line"><span class="lineno">  676</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a></div><div class="ttdeci">@ EFFECT_0</div><div class="ttdef"><b>Definition</b> SharedDefines.h:31</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a418aed4e4066eb09ab979b5d78dc9152a423eed54c405c7e51816127214e8ea82"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a423eed54c405c7e51816127214e8ea82">TARGET_UNIT_DEST_AREA_ENEMY</a></div><div class="ttdeci">@ TARGET_UNIT_DEST_AREA_ENEMY</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1425</div></div>
 <div class="ttc" id="aSpellScript_8h_html_a623f49512c3d12eceb55ca05cd53c4f2"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a623f49512c3d12eceb55ca05cd53c4f2">SpellObjectAreaTargetSelectFn</a></div><div class="ttdeci">#define SpellObjectAreaTargetSelectFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:355</div></div>
+<div class="ttc" id="aSpellScript_8h_html_aa0eb707cdfb0f2fafeafd6ab32274654"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#aa0eb707cdfb0f2fafeafd6ab32274654">SpellCastFn</a></div><div class="ttdeci">#define SpellCastFn(F)</div><div class="ttdef"><b>Definition</b> SpellScript.h:325</div></div>
 <div class="ttc" id="aSpellScript_8h_html_ad33ae6ff74ef32eb5ec79707ff0ab5b1"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#ad33ae6ff74ef32eb5ec79707ff0ab5b1">SpellHitFn</a></div><div class="ttdeci">#define SpellHitFn(F)</div><div class="ttdef"><b>Definition</b> SpellScript.h:350</div></div>
 <div class="ttc" id="aclassSpellScript_html_a4ad6c271f820ea8f949e286512912d52"><div class="ttname"><a href="../../df/d92/classSpellScript.html#a4ad6c271f820ea8f949e286512912d52">SpellScript::OnHit</a></div><div class="ttdeci">HookList&lt; HitHandler &gt; OnHit</div><div class="ttdef"><b>Definition</b> SpellScript.h:346</div></div>
+<div class="ttc" id="aclassSpellScript_html_a890d87273b164ec530e40a94a4e39741"><div class="ttname"><a href="../../df/d92/classSpellScript.html#a890d87273b164ec530e40a94a4e39741">SpellScript::BeforeCast</a></div><div class="ttdeci">HookList&lt; CastHandler &gt; BeforeCast</div><div class="ttdef"><b>Definition</b> SpellScript.h:320</div></div>
 <div class="ttc" id="aclassSpellScript_html_af74f730c6dacd310a78036be6b7cc6b7"><div class="ttname"><a href="../../df/d92/classSpellScript.html#af74f730c6dacd310a78036be6b7cc6b7">SpellScript::OnObjectAreaTargetSelect</a></div><div class="ttdeci">HookList&lt; ObjectAreaTargetSelectHandler &gt; OnObjectAreaTargetSelect</div><div class="ttdef"><b>Definition</b> SpellScript.h:354</div></div>
-<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_a501a46b3e3988ae8cb8af1ff87eeac65"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a501a46b3e3988ae8cb8af1ff87eeac65">spell_marrowgar_bone_slice::SplitDamage</a></div><div class="ttdeci">void SplitDamage()</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:641</div></div>
-<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_aa72b762d802c27047d485a8a314c6c6d"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d">spell_marrowgar_bone_slice::CountTargets</a></div><div class="ttdeci">void CountTargets(std::list&lt; WorldObject * &gt; &amp;targets)</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:636</div></div>
+<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_a501a46b3e3988ae8cb8af1ff87eeac65"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a501a46b3e3988ae8cb8af1ff87eeac65">spell_marrowgar_bone_slice::SplitDamage</a></div><div class="ttdeci">void SplitDamage()</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:661</div></div>
+<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_aa72b762d802c27047d485a8a314c6c6d"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d">spell_marrowgar_bone_slice::CountTargets</a></div><div class="ttdeci">void CountTargets(std::list&lt; WorldObject * &gt; &amp;targets)</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:656</div></div>
+<div class="ttc" id="aclassspell__marrowgar__bone__slice_html_ae0fce8bb30725c97df5f9eb2a747ea20"><div class="ttname"><a href="../../d8/d3d/classspell__marrowgar__bone__slice.html#ae0fce8bb30725c97df5f9eb2a747ea20">spell_marrowgar_bone_slice::ClearSpikeImmunities</a></div><div class="ttdeci">void ClearSpikeImmunities()</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:651</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00636">CountTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00346">SpellScript::OnHit</a>, <a class="el" href="../../#l00354">SpellScript::OnObjectAreaTargetSelect</a>, <a class="el" href="../../#l00350">SpellHitFn</a>, <a class="el" href="../../#l00355">SpellObjectAreaTargetSelectFn</a>, <a class="el" href="../../#l00641">SplitDamage()</a>, and <a class="el" href="../../#l01425">TARGET_UNIT_DEST_AREA_ENEMY</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00320">SpellScript::BeforeCast</a>, <a class="el" href="../../#l00651">ClearSpikeImmunities()</a>, <a class="el" href="../../#l00656">CountTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00346">SpellScript::OnHit</a>, <a class="el" href="../../#l00354">SpellScript::OnObjectAreaTargetSelect</a>, <a class="el" href="../../#l00325">SpellCastFn</a>, <a class="el" href="../../#l00350">SpellHitFn</a>, <a class="el" href="../../#l00355">SpellObjectAreaTargetSelectFn</a>, <a class="el" href="../../#l00661">SplitDamage()</a>, and <a class="el" href="../../#l01425">TARGET_UNIT_DEST_AREA_ENEMY</a>.</p>
 
 </div>
 </div>
@@ -464,18 +509,23 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  642</span>    {</div>
-<div class="line"><span class="lineno">  643</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a>)</div>
-<div class="line"><span class="lineno">  644</span>            <span class="keywordflow">return</span>; <span class="comment">// This spell can miss all targets</span></div>
-<div class="line"><span class="lineno">  645</span> </div>
-<div class="line"><span class="lineno">  646</span>        <a class="code hl_function" href="../../df/d92/classSpellScript.html#ac1cfda0b3181c0da3422765acf78922e">SetHitDamage</a>(<a class="code hl_function" href="../../df/d92/classSpellScript.html#aff69d3a9a6f02ae0afa8f8bbaa543493">GetHitDamage</a>() / <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a>);</div>
-<div class="line"><span class="lineno">  647</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  662</span>    {</div>
+<div class="line"><span class="lineno">  663</span>        <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac53944779fa1544c06a3fc3dc74f5294">GetAI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#adc7dfa9aae02724d3a46efa8cd1c57ec">SetGUID</a>(<a class="code hl_function" href="../../df/d92/classSpellScript.html#a8435df1d0677fa5124515002da8e0860">GetHitUnit</a>()-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d4/dac/boss__lord__marrowgar_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8bad9f39d32e01e4b2dffa531d93b1be75b">DATA_SPIKE_IMMUNE</a>);</div>
+<div class="line"><span class="lineno">  664</span> </div>
+<div class="line"><span class="lineno">  665</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a>)</div>
+<div class="line"><span class="lineno">  666</span>            <span class="keywordflow">return</span>; <span class="comment">// This spell can miss all targets</span></div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>        <a class="code hl_function" href="../../df/d92/classSpellScript.html#ac1cfda0b3181c0da3422765acf78922e">SetHitDamage</a>(<a class="code hl_function" href="../../df/d92/classSpellScript.html#aff69d3a9a6f02ae0afa8f8bbaa543493">GetHitDamage</a>() / <a class="code hl_variable" href="../../d8/d3d/classspell__marrowgar__bone__slice.html#a39b8e5443250777594e3b4417d5ea1ec">_targetCount</a>);</div>
+<div class="line"><span class="lineno">  669</span>    }</div>
+<div class="ttc" id="aboss__lord__marrowgar_8cpp_html_a1df2a0c7338a4dff24c5b303ccaf2e8bad9f39d32e01e4b2dffa531d93b1be75b"><div class="ttname"><a href="../../d4/dac/boss__lord__marrowgar_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8bad9f39d32e01e4b2dffa531d93b1be75b">DATA_SPIKE_IMMUNE</a></div><div class="ttdeci">@ DATA_SPIKE_IMMUNE</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:80</div></div>
+<div class="ttc" id="aclassSpellScript_html_a8435df1d0677fa5124515002da8e0860"><div class="ttname"><a href="../../df/d92/classSpellScript.html#a8435df1d0677fa5124515002da8e0860">SpellScript::GetHitUnit</a></div><div class="ttdeci">Unit * GetHitUnit()</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:482</div></div>
 <div class="ttc" id="aclassSpellScript_html_ac1cfda0b3181c0da3422765acf78922e"><div class="ttname"><a href="../../df/d92/classSpellScript.html#ac1cfda0b3181c0da3422765acf78922e">SpellScript::SetHitDamage</a></div><div class="ttdeci">void SetHitDamage(int32 damage)</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:558</div></div>
 <div class="ttc" id="aclassSpellScript_html_aff69d3a9a6f02ae0afa8f8bbaa543493"><div class="ttname"><a href="../../df/d92/classSpellScript.html#aff69d3a9a6f02ae0afa8f8bbaa543493">SpellScript::GetHitDamage</a></div><div class="ttdeci">int32 GetHitDamage()</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:548</div></div>
+<div class="ttc" id="aclassUnitAI_html_adc7dfa9aae02724d3a46efa8cd1c57ec"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#adc7dfa9aae02724d3a46efa8cd1c57ec">UnitAI::SetGUID</a></div><div class="ttdeci">virtual void SetGUID(ObjectGuid const &amp;, int32=0)</div><div class="ttdef"><b>Definition</b> UnitAI.h:220</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00656">_targetCount</a>, <a class="el" href="../../#l00548">SpellScript::GetHitDamage()</a>, and <a class="el" href="../../#l00558">SpellScript::SetHitDamage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00679">_targetCount</a>, <a class="el" href="../../#l00080">DATA_SPIKE_IMMUNE</a>, <a class="el" href="../../#l00698">Unit::GetAI()</a>, <a class="el" href="../../#l00408">SpellScript::GetCaster()</a>, <a class="el" href="../../#l00548">SpellScript::GetHitDamage()</a>, <a class="el" href="../../#l00482">SpellScript::GetHitUnit()</a>, <a class="el" href="../../#l00220">UnitAI::SetGUID()</a>, and <a class="el" href="../../#l00558">SpellScript::SetHitDamage()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00649">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00671">Register()</a>.</p>
 
 </div>
 </div>
@@ -500,7 +550,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00636">CountTargets()</a>, <a class="el" href="../../#l00630">Load()</a>, and <a class="el" href="../../#l00641">SplitDamage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00656">CountTargets()</a>, <a class="el" href="../../#l00645">Load()</a>, and <a class="el" href="../../#l00661">SplitDamage()</a>.</p>
 
 </div>
 </div>
@@ -513,7 +563,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d3d/classspell__marrowgar__bone__slice.html">spell_marrowgar_bone_slice</a></li>
-    <li class="footer">Generated on Sat Nov 28 2026 14:59:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Nov 29 2026 14:57:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

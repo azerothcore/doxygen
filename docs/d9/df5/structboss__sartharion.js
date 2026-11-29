@@ -6,7 +6,7 @@ var structboss__sartharion =
     [ "EnterEvadeMode", "d9/df5/structboss__sartharion.html#a329135f26387b0292934111922bc33d1", null ],
     [ "GetData", "d9/df5/structboss__sartharion.html#a0e38be21344f596147f20a8ed46673ec", null ],
     [ "JustDied", "d9/df5/structboss__sartharion.html#a38742a243890907b2cb6e39c0624abd0", null ],
-    [ "JustEngagedWith", "d9/df5/structboss__sartharion.html#a5e942b6892cdec46c7113d1b75f6d0ae", null ],
+    [ "JustEngagedWith", "d9/df5/structboss__sartharion.html#aed5ae5dca759a91a946828f9d9189c26", null ],
     [ "JustSummoned", "d9/df5/structboss__sartharion.html#aedd7e43d6d0a0a51f19cb57d8d47a3c5", null ],
     [ "KilledUnit", "d9/df5/structboss__sartharion.html#a68b87b8d9147307231e16d0634d3f8c6", null ],
     [ "Reset", "d9/df5/structboss__sartharion.html#ae6f2feeb68baaf265882bc46c9d388f2", null ],

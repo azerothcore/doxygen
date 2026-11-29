@@ -2,7 +2,7 @@ var structboss__mal__ganis_1_1boss__mal__ganisAI =
 [
     [ "boss_mal_ganisAI", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#a0cb406f289f2e35638a38ced72023666", null ],
     [ "DamageTaken", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#a4873386266ce3b4b849377028ff746a5", null ],
-    [ "JustEngagedWith", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#ad04c571e9e485a95d194946c1b3b7ffa", null ],
+    [ "JustEngagedWith", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#aa31a5b7c7e25c38dd41118e0a067ea5a", null ],
     [ "KilledUnit", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#a0ec8c95f3e6ea8c243cc28d0c893c7eb", null ],
     [ "Reset", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#abb9d38b3c26af6245bb98e131be07d4d", null ],
     [ "UpdateAI", "d7/dde/structboss__mal__ganis_1_1boss__mal__ganisAI.html#a9466254da12c3aa3c1a69e812ff1a068", null ],

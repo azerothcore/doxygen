@@ -4,7 +4,7 @@ var structboss__vezax =
     [ "DoAction", "db/d5c/structboss__vezax.html#ac7c14cfbae5d031615e7f62ded2045c1", null ],
     [ "GetData", "db/d5c/structboss__vezax.html#addfa8398f2a1c21b7ed44547fa6e2899", null ],
     [ "JustDied", "db/d5c/structboss__vezax.html#a1ce855485a7edaace620956cb620ed39", null ],
-    [ "JustEngagedWith", "db/d5c/structboss__vezax.html#ac22557ea0f60a04d51f016cc09d99417", null ],
+    [ "JustEngagedWith", "db/d5c/structboss__vezax.html#a986497493762f5af1bcfb76a5897b4f4", null ],
     [ "JustReachedHome", "db/d5c/structboss__vezax.html#ad57dabcfafbd2a10b1dbb39751600bb9", null ],
     [ "KilledUnit", "db/d5c/structboss__vezax.html#ab339f12be1e9da262f6243cfe22908c2", null ],
     [ "MoveInLineOfSight", "db/d5c/structboss__vezax.html#a79c3312d27ef44cf3aa2fb4b94e0ee0a", null ],

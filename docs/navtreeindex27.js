@@ -1,5 +1,8 @@
 var NAVTREEINDEX27 =
 {
+"d1/d16/classSpell.html#a97b5b2cf4526b875426d30f1a3be0d4f":[7,0,2651,206],
+"d1/d16/classSpell.html#a987ed6b9754005e13e2321b26708cc29":[7,0,2651,42],
+"d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2":[7,0,2651,220],
 "d1/d16/classSpell.html#a9b60a7a9298c8d008ba2092c87a36e98":[7,0,2651,327],
 "d1/d16/classSpell.html#a9c7afa4ff7513fda076a81298f2bc7e6":[7,0,2651,377],
 "d1/d16/classSpell.html#a9cc24c48226f54e27826e3ad1acc7ca4":[7,0,2651,261],
@@ -191,10 +194,10 @@ var NAVTREEINDEX27 =
 "d1/d17/classAcore_1_1UnitAuraCheck.html":[7,0,0,112],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#a0dd71c851f803fb70a4543c77b672889":[5,0,0,124,5],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#a0dd71c851f803fb70a4543c77b672889":[7,0,0,112,5],
-"d1/d17/classAcore_1_1UnitAuraCheck.html#a1c85e9d5d517a852cf4c92063e6f3ed1":[5,0,0,124,2],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#a1c85e9d5d517a852cf4c92063e6f3ed1":[7,0,0,112,2],
-"d1/d17/classAcore_1_1UnitAuraCheck.html#ab2bdf4c05792dd83e4e9542fc3083cc3":[7,0,0,112,3],
+"d1/d17/classAcore_1_1UnitAuraCheck.html#a1c85e9d5d517a852cf4c92063e6f3ed1":[5,0,0,124,2],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#ab2bdf4c05792dd83e4e9542fc3083cc3":[5,0,0,124,3],
+"d1/d17/classAcore_1_1UnitAuraCheck.html#ab2bdf4c05792dd83e4e9542fc3083cc3":[7,0,0,112,3],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#abc385cad226ac51c09a908864d360fd3":[7,0,0,112,1],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#abc385cad226ac51c09a908864d360fd3":[5,0,0,124,1],
 "d1/d17/classAcore_1_1UnitAuraCheck.html#acbc0c969db8b768720ab3b8235c28352":[7,0,0,112,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX27 =
 "d1/d1a/classBattlegroundMgr.html#a01cd8f44b9da446083cd89146f8fcaea":[7,0,347,28],
 "d1/d1a/classBattlegroundMgr.html#a06f124a648200d4db7728681b93a8b3d":[7,0,347,53],
 "d1/d1a/classBattlegroundMgr.html#a071ac9a8dfd76b8dd4197077044c233e":[7,0,347,12],
-"d1/d1a/classBattlegroundMgr.html#a0c9164c4b90a29a90a927780e2aa3f37":[7,0,347,42],
-"d1/d1a/classBattlegroundMgr.html#a1c375ca906f75816229b9853c502cae5":[7,0,347,62],
-"d1/d1a/classBattlegroundMgr.html#a1cd9bb098f76621559f2dcc77c5ab1f7":[7,0,347,2],
-"d1/d1a/classBattlegroundMgr.html#a1e058907bf40ba00ae13f434d7347ec1":[7,0,347,26]
+"d1/d1a/classBattlegroundMgr.html#a0c9164c4b90a29a90a927780e2aa3f37":[7,0,347,42]
 };

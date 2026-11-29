@@ -6,7 +6,7 @@ var structboss__jedoga__shadowseeker =
     [ "DoAction", "d4/dae/structboss__jedoga__shadowseeker.html#aa1c42164d1eb87240443c21c96805bfa", null ],
     [ "GetData", "d4/dae/structboss__jedoga__shadowseeker.html#a7829368c62ef80d41480e0f8fdfacd06", null ],
     [ "JustDied", "d4/dae/structboss__jedoga__shadowseeker.html#af2ea97b4d6b74b81b5abc0520e832dbc", null ],
-    [ "JustEngagedWith", "d4/dae/structboss__jedoga__shadowseeker.html#acbd8518cd3d32ddb98d79659a2aa4313", null ],
+    [ "JustEngagedWith", "d4/dae/structboss__jedoga__shadowseeker.html#afdd36052eb40b3a555ecf5fba8bddc71", null ],
     [ "JustSummoned", "d4/dae/structboss__jedoga__shadowseeker.html#a69cef8ffc1b62eab23538cb3d7f342d7", null ],
     [ "KilledUnit", "d4/dae/structboss__jedoga__shadowseeker.html#a1d6db2fdd85d4df233a65f8963dcd2ad", null ],
     [ "MoveInLineOfSight", "d4/dae/structboss__jedoga__shadowseeker.html#a3d70de2d7a6d2c50083a684b9d969550", null ],

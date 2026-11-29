@@ -2,7 +2,7 @@ var structboss__nexusprince__shaffar =
 [
     [ "boss_nexusprince_shaffar", "d7/d83/structboss__nexusprince__shaffar.html#a2e861fb53bca7a40e967971b5e7be533", null ],
     [ "JustDied", "d7/d83/structboss__nexusprince__shaffar.html#abf2fef0888bced83511883027bf4d500", null ],
-    [ "JustEngagedWith", "d7/d83/structboss__nexusprince__shaffar.html#af28242e0c0f2dcbfb2fb16514d912200", null ],
+    [ "JustEngagedWith", "d7/d83/structboss__nexusprince__shaffar.html#ab3dd452221c644757499129b1f2a0b7b", null ],
     [ "JustSummoned", "d7/d83/structboss__nexusprince__shaffar.html#a576240b46ce0988f0ef86e1460c831ef", null ],
     [ "KilledUnit", "d7/d83/structboss__nexusprince__shaffar.html#ad5dd5ab4178d968146e2205e60c49d07", null ],
     [ "MoveInLineOfSight", "d7/d83/structboss__nexusprince__shaffar.html#a71e501225d88851210d2e0e58de27f99", null ],

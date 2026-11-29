@@ -1,5 +1,8 @@
 var NAVTREEINDEX26 =
 {
+"d1/d13/structboss__high__astromancer__solarian.html#a86cd2162187f1a81932000ca1cfb7f85":[7,0,546,3],
+"d1/d13/structboss__high__astromancer__solarian.html#ac5b209a45a5a3ea2a8421706d181a827":[7,0,546,4],
+"d1/d13/structboss__high__astromancer__solarian.html#acaf94134aef553447e766a5e431c8b83":[7,0,546,1],
 "d1/d14/authserver_2resource_8h.html":[8,0,0,0,1,0,0,4],
 "d1/d14/classTypeContainerVisitor.html":[7,0,4652],
 "d1/d14/classTypeContainerVisitor.html#a1dd5b1ac8e4703358a32431efed8faa2":[7,0,4652,0],
@@ -21,7 +24,7 @@ var NAVTREEINDEX26 =
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a62d97adb310b55a2235737b854dc4aca":[7,0,689,0,5],
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a6e4a1e9bec67a1bdac4c9cef3da4b17d":[7,0,689,0,4],
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a71e717a2ea732729762aff7970439f74":[7,0,689,0,10],
-"d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a72e9a85d2215d3da197d50b6aa0b769e":[7,0,689,0,6],
+"d1/d15/structboss__renataki_1_1boss__renatakiAI.html#aa427978ebe42ed3c9f0254bca274da62":[7,0,689,0,6],
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#ab8b2b52a2ef8ea6586381234c9a3e3fc":[7,0,689,0,12],
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#ac154bfadeb99d67f59e1682de257e8bf":[7,0,689,0,0],
 "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#ac79db0d4488702be0cd12b5e03a9bcb9":[7,0,689,0,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX26 =
 "d1/d16/classSpell.html#a9572cd3b12252c7c177b0f6151a1c57b":[7,0,2651,284],
 "d1/d16/classSpell.html#a975c65a13af0a9d2aed6e798bfb109d6":[7,0,2651,62],
 "d1/d16/classSpell.html#a97631df87d99fcf61c1eba094122ff76":[7,0,2651,343],
-"d1/d16/classSpell.html#a97990e101e35e9198c9540ee969996cc":[7,0,2651,217],
-"d1/d16/classSpell.html#a97b5b2cf4526b875426d30f1a3be0d4f":[7,0,2651,206],
-"d1/d16/classSpell.html#a987ed6b9754005e13e2321b26708cc29":[7,0,2651,42],
-"d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2":[7,0,2651,220]
+"d1/d16/classSpell.html#a97990e101e35e9198c9540ee969996cc":[7,0,2651,217]
 };

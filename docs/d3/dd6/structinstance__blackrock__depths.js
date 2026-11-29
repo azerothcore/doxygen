@@ -24,7 +24,6 @@ var structinstance__blackrock__depths =
     [ "ArgelmachGUID", "d3/dd6/structinstance__blackrock__depths.html#a81744fe5af9980a05eecf8dca3c744ff", null ],
     [ "BarAleCount", "d3/dd6/structinstance__blackrock__depths.html#a4e927a25871c83c3d5232fea65101aec", null ],
     [ "CenterOfRingOfLaw", "d3/dd6/structinstance__blackrock__depths.html#a4d1280002d0ebde09c2c14930a838ff4", null ],
-    [ "CorenGUID", "d3/dd6/structinstance__blackrock__depths.html#abf04a0b9fc252ea4a4789d0b52d5f742", null ],
     [ "EmperorGUID", "d3/dd6/structinstance__blackrock__depths.html#a3842cefb610812a6676acc3503d0a4bd", null ],
     [ "EmperorSenators", "d3/dd6/structinstance__blackrock__depths.html#a462e21611621bb77cff1c251a8eecc18", null ],
     [ "EmperorSenatorsVector", "d3/dd6/structinstance__blackrock__depths.html#a6abfe06d7047c1bd4be8d52320f8c601", null ],

@@ -6,7 +6,7 @@ var structboss__razorgore =
     [ "DoAction", "de/d4f/structboss__razorgore.html#aae5c7ab0f9577a3827eb444fc78dd5da", null ],
     [ "DoChangePhase", "de/d4f/structboss__razorgore.html#a12d65de9cb7d7a1832fbfc97a282a3ef", null ],
     [ "JustDied", "de/d4f/structboss__razorgore.html#a9bc297ea52c1d7265f21c4ddc7aceafb", null ],
-    [ "JustEngagedWith", "de/d4f/structboss__razorgore.html#a394cab33de1aa498e9e36c58a9ce8bbf", null ],
+    [ "JustEngagedWith", "de/d4f/structboss__razorgore.html#a9d1ec07fba0cf8353faa0111b4f1923a", null ],
     [ "JustSummoned", "de/d4f/structboss__razorgore.html#adafe9dd1781bb85e697ed193b61da9b1", null ],
     [ "OnCharmed", "de/d4f/structboss__razorgore.html#aedb56ab80ad9608cc8221c618059ed8f", null ],
     [ "Reset", "de/d4f/structboss__razorgore.html#a9f68a4e84b1bd9af42af2b94565c4bda", null ],

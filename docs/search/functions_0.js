@@ -111,7 +111,7 @@ var searchData=
   ['_5fisvisible_108',['_isVisible',['../db/da4/classPetAI.html#aa297cbcee57b47ade3bec433f8ca0cd3',1,'PetAI']]],
   ['_5fiswithindist_109',['_iswithindist',['../de/d1c/classGameObject.html#a0f827ffb0ffb87f22531cedb8170cf2a',1,'GameObject::_IsWithinDist()'],['../d4/dd0/classWorldObject.html#ab9ac3ba3d456d5a641a8b8bc039ad7bd',1,'WorldObject::_IsWithinDist()']]],
   ['_5fjustdied_110',['_justdied',['../d3/d24/classBossAI.html#acb0ee118bdfc7f7aef660e44b5fb18ae',1,'BossAI::_JustDied()'],['../dc/d76/classWorldBossAI.html#a72e92da9585e41f742ee0ff964340230',1,'WorldBossAI::_JustDied()']]],
-  ['_5fjustengagedwith_111',['_justengagedwith',['../d3/d24/classBossAI.html#a9619670887e8e94096e50f784b083150',1,'BossAI::_JustEngagedWith()'],['../dc/d76/classWorldBossAI.html#a451c933079bd3b887079b15b74c22b5e',1,'WorldBossAI::_JustEngagedWith()']]],
+  ['_5fjustengagedwith_111',['_justengagedwith',['../d3/d24/classBossAI.html#a2acbabcf391fab5a44600106464b1a46',1,'BossAI::_JustEngagedWith()'],['../dc/d76/classWorldBossAI.html#a451c933079bd3b887079b15b74c22b5e',1,'WorldBossAI::_JustEngagedWith()']]],
   ['_5fjustreachedhome_112',['_JustReachedHome',['../d3/d24/classBossAI.html#a06738517205eb4c3c8c091d7e3117156',1,'BossAI']]],
   ['_5fload_113',['_load',['../d5/d0f/classAuraScript.html#ab8d29f3b759d2a05f502518feaed6398',1,'AuraScript::_Load()'],['../df/d92/classSpellScript.html#a3bb425c3716feeaf21e50102d5ff7202',1,'SpellScript::_Load()']]],
   ['_5floadactions_114',['_LoadActions',['../d2/d4b/classPlayer.html#abd1d56e725b04f938c743cf476a8c2f7',1,'Player']]],

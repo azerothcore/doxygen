@@ -19,7 +19,6 @@ var brewfest_8cpp =
     [ "spell_brewfest_relay_race_force_cast", "dc/dbf/classspell__brewfest__relay__race__force__cast.html", "dc/dbf/classspell__brewfest__relay__race__force__cast" ],
     [ "npc_coren_direbrew", "d1/dc7/structnpc__coren__direbrew.html", "d1/dc7/structnpc__coren__direbrew" ],
     [ "npc_coren_direbrew_sisters", "d4/d66/structnpc__coren__direbrew__sisters.html", "d4/d66/structnpc__coren__direbrew__sisters" ],
-    [ "npc_direbrew_minion", "d8/d06/structnpc__direbrew__minion.html", "d8/d06/structnpc__direbrew__minion" ],
     [ "npc_direbrew_antagonist", "dd/d48/structnpc__direbrew__antagonist.html", "dd/d48/structnpc__direbrew__antagonist" ],
     [ "go_direbrew_mole_machine", "da/df1/classgo__direbrew__mole__machine.html", "da/df1/classgo__direbrew__mole__machine" ],
     [ "go_direbrew_mole_machine::go_direbrew_mole_machineAI", "d1/d4a/structgo__direbrew__mole__machine_1_1go__direbrew__mole__machineAI.html", "d1/d4a/structgo__direbrew__mole__machine_1_1go__direbrew__mole__machineAI" ],
@@ -118,7 +117,6 @@ var brewfest_8cpp =
       [ "GOSSIP_OPTION_APOLOGIZE", "dc/ddf/brewfest_8cpp.html#ad0fcc3268b0d04cfc8231f0143d898c4a42290007a38ddc31942a6705a3ff79bf", null ],
       [ "DATA_TARGET_GUID", "dc/ddf/brewfest_8cpp.html#ad0fcc3268b0d04cfc8231f0143d898c4a2f0d7897edbeeb73848984e8f03fae75", null ],
       [ "MAX_ANTAGONISTS", "dc/ddf/brewfest_8cpp.html#ad0fcc3268b0d04cfc8231f0143d898c4a708862ad6ea39c18e76cfd2767e0d3f6", null ],
-      [ "DATA_COREN", "dc/ddf/brewfest_8cpp.html#ad0fcc3268b0d04cfc8231f0143d898c4a38ce179d25dc3db7fd1b2e6ccb0f148d", null ],
       [ "GO_MACHINE_SUMMONER", "dc/ddf/brewfest_8cpp.html#ad0fcc3268b0d04cfc8231f0143d898c4a86c92dd979c36cd76fd7a16b6776866c", null ]
     ] ],
     [ "DirebrewNpcs", "dc/ddf/brewfest_8cpp.html#ac0f691e5e38d07f709b42c1f70418f00", [

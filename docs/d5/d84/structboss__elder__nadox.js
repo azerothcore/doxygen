@@ -4,7 +4,7 @@ var structboss__elder__nadox =
     [ "DamageTaken", "d5/d84/structboss__elder__nadox.html#a34dd3a07faeee096b1c8574f63353893", null ],
     [ "GetData", "d5/d84/structboss__elder__nadox.html#ad2f80bcefb6c43370546d867fd4fc951", null ],
     [ "JustDied", "d5/d84/structboss__elder__nadox.html#a1342dbd6de10197c6ba4bc8e43cceace", null ],
-    [ "JustEngagedWith", "d5/d84/structboss__elder__nadox.html#a659f83714070b7358b43d1c7eb46ac1c", null ],
+    [ "JustEngagedWith", "d5/d84/structboss__elder__nadox.html#ad94e12fd6bce52d51fb635c2c6760c0d", null ],
     [ "KilledUnit", "d5/d84/structboss__elder__nadox.html#a78310e83e518b64c1373b60a946f9748", null ],
     [ "Reset", "d5/d84/structboss__elder__nadox.html#ab5e492f39552b64c0333b6fbce89c1ae", null ],
     [ "SummonedCreatureDies", "d5/d84/structboss__elder__nadox.html#a77d9861b2e2de593d0b44c2fd9449f17", null ],

@@ -6,7 +6,7 @@ var structboss__renataki_1_1boss__renatakiAI =
     [ "CanBeSeen", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#ac79db0d4488702be0cd12b5e03a9bcb9", null ],
     [ "CanSeeAlways", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a6e4a1e9bec67a1bdac4c9cef3da4b17d", null ],
     [ "DamageTaken", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a62d97adb310b55a2235737b854dc4aca", null ],
-    [ "JustEngagedWith", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a72e9a85d2215d3da197d50b6aa0b769e", null ],
+    [ "JustEngagedWith", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#aa427978ebe42ed3c9f0254bca274da62", null ],
     [ "Reset", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#ad50d8e24fb4168186497c5cdb5b39a68", null ],
     [ "UpdateAI", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a3a1abaef460d9abe1298080080d74c9d", null ],
     [ "_dynamicFlags", "d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a502bfa737cf97ae909144278a3e39bd0", null ],

@@ -5,7 +5,7 @@ var structboss__shade__of__aran =
     [ "CheckAranInRoom", "d7/d66/structboss__shade__of__aran.html#a64779949875ab0d812746adb78123f7a", null ],
     [ "DamageTaken", "d7/d66/structboss__shade__of__aran.html#a837e9284a2e2b3fe5467cca4fd09c60f", null ],
     [ "JustDied", "d7/d66/structboss__shade__of__aran.html#ac79c249652f1de37b0c7d31a86dd0e51", null ],
-    [ "JustEngagedWith", "d7/d66/structboss__shade__of__aran.html#a11a9b1a8a24b9bc9965d655a6f856ef0", null ],
+    [ "JustEngagedWith", "d7/d66/structboss__shade__of__aran.html#a59eb107c23ec768bb8a69d7af1d3432d", null ],
     [ "KilledUnit", "d7/d66/structboss__shade__of__aran.html#ad7470576e9dd08d5fc47259d8de943b2", null ],
     [ "OnPowerUpdate", "d7/d66/structboss__shade__of__aran.html#a3ac487d431bc444cd8c39bb813260737", null ],
     [ "Reset", "d7/d66/structboss__shade__of__aran.html#a03def93f3e3f33d4f760e9f7c7c85d86", null ],

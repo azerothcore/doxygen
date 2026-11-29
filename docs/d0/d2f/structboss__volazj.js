@@ -4,7 +4,7 @@ var structboss__volazj =
     [ "CheckPhaseMinions", "d0/d2f/structboss__volazj.html#aa79bf97b6772956795bd2f16b85e061f", null ],
     [ "GetPlrInsanityAuraId", "d0/d2f/structboss__volazj.html#a5b6936cedb3fc411ae58f3dc3f6b689a", null ],
     [ "JustDied", "d0/d2f/structboss__volazj.html#a6c85c56c2483c3e8b4de67b94a45e0a6", null ],
-    [ "JustEngagedWith", "d0/d2f/structboss__volazj.html#a135c5606742474e77ffd0ee0a3c3ee69", null ],
+    [ "JustEngagedWith", "d0/d2f/structboss__volazj.html#a870dcf224bf9f252083ddf7f2b7af8ac", null ],
     [ "KilledUnit", "d0/d2f/structboss__volazj.html#abdf2cb95f0d3d7756584c338f2e2db25", null ],
     [ "Reset", "d0/d2f/structboss__volazj.html#a0377375b89b02db3cae01390fdd13ee2", null ],
     [ "ResetPlayersPhaseMask", "d0/d2f/structboss__volazj.html#afbfa62f2b72a95434348f74fdda46da6", null ],

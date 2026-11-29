@@ -2,7 +2,7 @@ var structboss__epoch_1_1boss__epochAI =
 [
     [ "boss_epochAI", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#a35d80bf8032fba5908132ad29f372293", null ],
     [ "JustDied", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#a780aa5bc86c80aaeeffad441b2873121", null ],
-    [ "JustEngagedWith", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#ae742dceac5979faebb58a133e9bd91f0", null ],
+    [ "JustEngagedWith", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#a5d97d281e4f709022e4ff658e55f2f4f", null ],
     [ "KilledUnit", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#af41946feab7b86d812f706bd7abbf1bd", null ],
     [ "Reset", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#a98cf5d8aded78694117af64ccdb6cd83", null ],
     [ "SpellHitTarget", "dd/dc4/structboss__epoch_1_1boss__epochAI.html#ab87dfcf635a65b02be29186d2990fef3", null ],

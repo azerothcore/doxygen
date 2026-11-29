@@ -7,6 +7,6 @@ var structboss__vazruden__the__herald =
     [ "Reset", "dc/df8/structboss__vazruden__the__herald.html#a18076b0fd12bc9a002394d5fe3aa5f81", null ],
     [ "SetData", "dc/df8/structboss__vazruden__the__herald.html#a7dcbec1c99fdf4f740656a8379a99080", null ],
     [ "SummonedCreatureDespawn", "dc/df8/structboss__vazruden__the__herald.html#a7621077082a3b53d1d21265e6dd00dce", null ],
-    [ "SummonedCreatureDies", "dc/df8/structboss__vazruden__the__herald.html#a336feba0d88e4fccce28b2730a9aea9e", null ],
+    [ "SummonedCreatureDies", "dc/df8/structboss__vazruden__the__herald.html#a5f6ece354334b345e332440db7692445", null ],
     [ "UpdateAI", "dc/df8/structboss__vazruden__the__herald.html#adc98e358a751fd9881589aada4baf320", null ]
 ];

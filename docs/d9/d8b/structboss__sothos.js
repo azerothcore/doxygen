@@ -4,7 +4,7 @@ var structboss__sothos =
     [ "DoAction", "d9/d8b/structboss__sothos.html#a1433dddccb71896016bc014bdf92b453", null ],
     [ "IsSummonedBy", "d9/d8b/structboss__sothos.html#aaaf7e317f146bb296c4ba6f57c5f72d4", null ],
     [ "JustDied", "d9/d8b/structboss__sothos.html#a2d634aade37ea887f6bbf4b43baf061d", null ],
-    [ "JustEngagedWith", "d9/d8b/structboss__sothos.html#ace8a0c92ec3ab3e76cceb63c5b4a277b", null ],
+    [ "JustEngagedWith", "d9/d8b/structboss__sothos.html#ae79f2f3f32e6197c6e8bc09922a6d467", null ],
     [ "Reset", "d9/d8b/structboss__sothos.html#a042578148cae9a0b9befb7c5747a8e99", null ],
     [ "UpdateAI", "d9/d8b/structboss__sothos.html#a35e247fa9bfe00927b844af8d0ef916f", null ],
     [ "_jarienDied", "d9/d8b/structboss__sothos.html#a74725d8a4b3ce9fbfb9f06868fa02055", null ],

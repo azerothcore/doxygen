@@ -1,7 +1,7 @@
 var structboss__anzu =
 [
     [ "boss_anzu", "d5/d73/structboss__anzu.html#aef8c5c57afa95936d8c2809fa1257799", null ],
-    [ "JustEngagedWith", "d5/d73/structboss__anzu.html#a2384a1ea128ad5a43d3b8fb36fe39aba", null ],
+    [ "JustEngagedWith", "d5/d73/structboss__anzu.html#a14fe04bfa7243906dd4fe5a07a521b61", null ],
     [ "Reset", "d5/d73/structboss__anzu.html#a61c75d6d96aa5cfb41e87faa74ec2fa5", null ],
     [ "SummonBroods", "d5/d73/structboss__anzu.html#a7f3f8868a5648bdeccd03d08203e4cf1", null ],
     [ "SummonedCreatureDies", "d5/d73/structboss__anzu.html#a2e35df609db069c8d31afffabcfead34", null ],

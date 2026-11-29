@@ -58,5 +58,7 @@ var instance__blackrock__depths_8cpp =
       [ "TIMER_TOMB_RESET", "d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0", null ]
     ] ],
     [ "AddSC_instance_blackrock_depths", "d6/d61/instance__blackrock__depths_8cpp.html#a0ced6984013403c91ff37a974bbadd08", null ],
-    [ "MAX_ENCOUNTER", "d6/d61/instance__blackrock__depths_8cpp.html#abc40b58c1d6068b25a1fe4fc855d423c", null ]
+    [ "creatureData", "d6/d61/instance__blackrock__depths_8cpp.html#a412286b689bd324fedd65ddd8dde8afb", null ],
+    [ "MAX_ENCOUNTER", "d6/d61/instance__blackrock__depths_8cpp.html#abc40b58c1d6068b25a1fe4fc855d423c", null ],
+    [ "summonData", "d6/d61/instance__blackrock__depths_8cpp.html#af7ba92b4a76e9cb7835c84a49f9c2052", null ]
 ];

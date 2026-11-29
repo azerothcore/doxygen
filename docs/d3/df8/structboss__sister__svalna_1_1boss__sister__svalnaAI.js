@@ -4,7 +4,7 @@ var structboss__sister__svalna_1_1boss__sister__svalnaAI =
     [ "DoAction", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#a43c5be9641399b1fec35ef9b34d4fa7b", null ],
     [ "InitializeAI", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#a6b709adc055b4be2824319d9ee881993", null ],
     [ "JustDied", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#ab397adda97c8b21e9a53edccdadb8760", null ],
-    [ "JustEngagedWith", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#af930733e0f143c7fd0f214043b7fa9ef", null ],
+    [ "JustEngagedWith", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#ac8e00059d19f36698fcb8d519ddc201c", null ],
     [ "JustExitedCombat", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#a0555e77ec8a37965ff32d5b4e58ab12b", null ],
     [ "JustReachedHome", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#a48aa3470b84686a6277616ed1b2d8364", null ],
     [ "KilledUnit", "d3/df8/structboss__sister__svalna_1_1boss__sister__svalnaAI.html#a95c259d62cd4aab4a0b8a38ba98feb7a", null ],

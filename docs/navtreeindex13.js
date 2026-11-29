@@ -1,5 +1,8 @@
 var NAVTREEINDEX13 =
 {
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31abce4910707b6e50ff576c652de4cdb58":[8,0,0,0,1,3,5,9,2,11,18,13],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac03ff75df70f9cb2ece80a49f827370c":[8,0,0,0,1,3,5,9,2,11,18,0],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac95d43c53734d27c9e5931020e2808b2":[8,0,0,0,1,3,5,9,2,11,18,17],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ada55f761193c5ce51964480004c8462b":[8,0,0,0,1,3,5,9,2,11,18,7],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31aeb984cf5dd6ba5b298ddce2bef8a5006":[8,0,0,0,1,3,5,9,2,11,18,5],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31af6781738d9e067e1246004503e1fd5e9":[8,0,0,0,1,3,5,9,2,11,18,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX13 =
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a0732307643a442bc3f070b9cc91d78c9":[7,0,1738,0,4],
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a2ed09d31771e9c225d8d8b40ba8f0f82":[7,0,1738,0,2],
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a454984668ca58c8a6fdd9ad4f630dece":[7,0,1738,0,6],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a5bdb09658bd93e46387df8eeb8cf0221":[7,0,1738,0,8],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a71410a3e3e5134311bf7bc2ef3051eb3":[7,0,1738,0,3],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a815e5c67b282e2840676b5453d94d5dc":[7,0,1738,0,1],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a8177ed5bc5fd54b98f2f36c9389b8099":[7,0,1738,0,9]
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a5bdb09658bd93e46387df8eeb8cf0221":[7,0,1738,0,8]
 };

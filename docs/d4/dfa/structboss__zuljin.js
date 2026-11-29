@@ -5,7 +5,7 @@ var structboss__zuljin =
     [ "EnterPhase", "d4/dfa/structboss__zuljin.html#ae9970dba905b947a22c4ddf36bdcb656", null ],
     [ "GetGUID", "d4/dfa/structboss__zuljin.html#a29548891ef8efaa5d6baa384e7b9000a", null ],
     [ "JustDied", "d4/dfa/structboss__zuljin.html#a2e00e8311c0463a37de87668882ffeec", null ],
-    [ "JustEngagedWith", "d4/dfa/structboss__zuljin.html#ab6854461a5116e94c9f0ca971a3f89ef", null ],
+    [ "JustEngagedWith", "d4/dfa/structboss__zuljin.html#a0a6a8fa08d8320886f64a3c43d867627", null ],
     [ "KilledUnit", "d4/dfa/structboss__zuljin.html#adf220cb760b77cfd09ed746705529064", null ],
     [ "MovementInform", "d4/dfa/structboss__zuljin.html#a61501941861f8838392fc8cdbe59feff", null ],
     [ "Reset", "d4/dfa/structboss__zuljin.html#a2fe7c0338eb4698cc0aae252f4b14f02", null ],

@@ -151,8 +151,8 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   78</span>: <a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>(source) { }</div>
-<div class="ttc" id="astructBoneStormMoveTargetSelector_html_a03d8b1ec5f18398fe2963418bb319973"><div class="ttname"><a href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">BoneStormMoveTargetSelector::_source</a></div><div class="ttdeci">Creature const  * _source</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:97</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   88</span>: <a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>(source) { }</div>
+<div class="ttc" id="astructBoneStormMoveTargetSelector_html_a03d8b1ec5f18398fe2963418bb319973"><div class="ttname"><a href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">BoneStormMoveTargetSelector::_source</a></div><div class="ttdeci">Creature const  * _source</div><div class="ttdef"><b>Definition</b> boss_lord_marrowgar.cpp:107</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -180,24 +180,24 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">   82</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   83</span> </div>
-<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">if</span> (target-&gt;GetExactDist(<a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>) &gt; 175.0f)</div>
-<div class="line"><span class="lineno">   85</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   86</span> </div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">if</span> (!target-&gt;IsPlayer())</div>
-<div class="line"><span class="lineno">   88</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">if</span> (target-&gt;GetPositionX() &gt; -337.0f)</div>
-<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">return</span> target != <a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>();</div>
-<div class="line"><span class="lineno">   94</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>    {</div>
+<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">   92</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   93</span> </div>
+<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">if</span> (target-&gt;GetExactDist(<a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>) &gt; 175.0f)</div>
+<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">if</span> (!target-&gt;IsPlayer())</div>
+<div class="line"><span class="lineno">   98</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   99</span> </div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">if</span> (target-&gt;GetPositionX() &gt; -337.0f)</div>
+<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">return</span> target != <a class="code hl_variable" href="../../d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973">_source</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>();</div>
+<div class="line"><span class="lineno">  104</span>    }</div>
 <div class="ttc" id="aclassUnit_html_aae09d03a474ea5517d671e64dc393739"><div class="ttname"><a href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">Unit::GetVictim</a></div><div class="ttdeci">Unit * GetVictim() const</div><div class="ttdef"><b>Definition</b> Unit.h:909</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00097">_source</a>, <a class="el" href="../../#l00182">Position::GetExactDist()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00909">Unit::GetVictim()</a>, and <a class="el" href="../../#l00207">Object::IsPlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00107">_source</a>, <a class="el" href="../../#l00182">Position::GetExactDist()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00909">Unit::GetVictim()</a>, and <a class="el" href="../../#l00207">Object::IsPlayer()</a>.</p>
 
 </div>
 </div>
@@ -222,7 +222,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00079">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00089">operator()()</a>.</p>
 
 </div>
 </div>
@@ -235,7 +235,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d44/structBoneStormMoveTargetSelector.html">BoneStormMoveTargetSelector</a></li>
-    <li class="footer">Generated on Sat Nov 28 2026 14:59:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Nov 29 2026 14:56:34 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

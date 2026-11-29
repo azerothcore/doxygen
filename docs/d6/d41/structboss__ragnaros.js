@@ -7,7 +7,7 @@ var structboss__ragnaros =
     [ "HandleEmerge", "d6/d41/structboss__ragnaros.html#a2d2733ff728c4e8a0855596cb4534906", null ],
     [ "IsVictimWithinMeleeRange", "d6/d41/structboss__ragnaros.html#a9fcad2eeaa0229ca36d685832bad2748", null ],
     [ "JustDied", "d6/d41/structboss__ragnaros.html#a9e159bff9d94150ad6818b1a7ca00c1b", null ],
-    [ "JustEngagedWith", "d6/d41/structboss__ragnaros.html#af849c33822235c680660bc54385a4912", null ],
+    [ "JustEngagedWith", "d6/d41/structboss__ragnaros.html#af4256f4969f46860a2ad5ab2e97e6a9b", null ],
     [ "JustSummoned", "d6/d41/structboss__ragnaros.html#acb284dada1043f61e24fa86b9a15a728", null ],
     [ "KilledUnit", "d6/d41/structboss__ragnaros.html#a59a4cde9c85b2482d412c0b6b38a9b46", null ],
     [ "Reset", "d6/d41/structboss__ragnaros.html#ad490312c1a9db13e3220b030ca62633c", null ],

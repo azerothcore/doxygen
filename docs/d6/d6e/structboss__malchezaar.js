@@ -5,7 +5,7 @@ var structboss__malchezaar =
     [ "EnfeebleResetHealth", "d6/d6e/structboss__malchezaar.html#a7fcaec7c991f9d6df816aef650e53855", null ],
     [ "Initialize", "d6/d6e/structboss__malchezaar.html#a1b48e2c117ac4c60f11310e43d34264b", null ],
     [ "JustDied", "d6/d6e/structboss__malchezaar.html#aee066b4a67c61ae70fc487adf0be00e0", null ],
-    [ "JustEngagedWith", "d6/d6e/structboss__malchezaar.html#a5cfd1284c572f72ecde9d9ad94922d2b", null ],
+    [ "JustEngagedWith", "d6/d6e/structboss__malchezaar.html#a2fa53e68354dfade7038dbb5f39c67eb", null ],
     [ "KilledUnit", "d6/d6e/structboss__malchezaar.html#a0d91be1d9ad3a0876bec8b694edd44be", null ],
     [ "MaxSpawns", "d6/d6e/structboss__malchezaar.html#a25ef9558fcccee430ef92703af903d91", null ],
     [ "PickTarget", "d6/d6e/structboss__malchezaar.html#a2c825f7f116891601ef2c3809c7db15c", null ],

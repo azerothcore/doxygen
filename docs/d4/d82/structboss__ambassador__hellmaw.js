@@ -7,7 +7,7 @@ var structboss__ambassador__hellmaw =
     [ "DoMeleeAttackIfReady", "d4/d82/structboss__ambassador__hellmaw.html#a8dd75d368f0f567561db45e1c53ad785", null ],
     [ "InitializeAI", "d4/d82/structboss__ambassador__hellmaw.html#a9b0170a49751def614126265240bb87c", null ],
     [ "JustDied", "d4/d82/structboss__ambassador__hellmaw.html#ae0e04500073a4c02c9656b4bcd63be9c", null ],
-    [ "JustEngagedWith", "d4/d82/structboss__ambassador__hellmaw.html#a9ea9d60b8fa90a228951a38fc2f59325", null ],
+    [ "JustEngagedWith", "d4/d82/structboss__ambassador__hellmaw.html#a1991c0933af99ee383ce459d6964c303", null ],
     [ "KilledUnit", "d4/d82/structboss__ambassador__hellmaw.html#a5f7564ef25a36395cddf4e2c2dbc2dfc", null ],
     [ "MoveInLineOfSight", "d4/d82/structboss__ambassador__hellmaw.html#af3949b46f82863af699396729e88928b", null ],
     [ "PathEndReached", "d4/d82/structboss__ambassador__hellmaw.html#a46b9b96ec5e4c121d994560e85266dfe", null ],

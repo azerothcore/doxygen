@@ -6,7 +6,7 @@ var structboss__anubarak__trial =
     [ "DoResetCleanup", "dd/db8/structboss__anubarak__trial.html#a9248fe65ca618cc1063a274682b5c069", null ],
     [ "EnterEvadeMode", "dd/db8/structboss__anubarak__trial.html#aca7ed488eb794fe2d98148931a5d055a", null ],
     [ "JustDied", "dd/db8/structboss__anubarak__trial.html#abe7a5b932bc9f28dd52da86a3a4956b9", null ],
-    [ "JustEngagedWith", "dd/db8/structboss__anubarak__trial.html#ab60b2001ec573cd99b1f7a90d0320a9d", null ],
+    [ "JustEngagedWith", "dd/db8/structboss__anubarak__trial.html#ae35ec95c3f52704ff9840f22562eff83", null ],
     [ "JustSummoned", "dd/db8/structboss__anubarak__trial.html#a690b3cf24001b4ed53d9dc145cc93bde", null ],
     [ "KilledUnit", "dd/db8/structboss__anubarak__trial.html#a34b5d2a8461c54ef604aeecf1efbf965", null ],
     [ "Reset", "dd/db8/structboss__anubarak__trial.html#ab40eab8c8e41901a5490cb7ea08ae63a", null ],

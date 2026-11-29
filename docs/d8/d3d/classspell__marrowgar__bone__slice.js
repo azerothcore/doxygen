@@ -1,5 +1,6 @@
 var classspell__marrowgar__bone__slice =
 [
+    [ "ClearSpikeImmunities", "d8/d3d/classspell__marrowgar__bone__slice.html#ae0fce8bb30725c97df5f9eb2a747ea20", null ],
     [ "CountTargets", "d8/d3d/classspell__marrowgar__bone__slice.html#aa72b762d802c27047d485a8a314c6c6d", null ],
     [ "Load", "d8/d3d/classspell__marrowgar__bone__slice.html#a80a5d0f997f5d68a4fb438a81295fa52", null ],
     [ "PrepareSpellScript", "d8/d3d/classspell__marrowgar__bone__slice.html#acfd2927786a5bcefa0889d7e8aa40f72", null ],

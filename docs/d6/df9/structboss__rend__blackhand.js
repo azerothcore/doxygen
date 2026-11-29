@@ -4,7 +4,7 @@ var structboss__rend__blackhand =
     [ "EnterEvadeMode", "d6/df9/structboss__rend__blackhand.html#a21ca0c54590356cc58675e71add93c3a", null ],
     [ "IsSummonedBy", "d6/df9/structboss__rend__blackhand.html#aa9d1bfa716b0427d7f23578b8ca954e1", null ],
     [ "JustDied", "d6/df9/structboss__rend__blackhand.html#a498218ab4298cdab728b8a5403d98de1", null ],
-    [ "JustEngagedWith", "d6/df9/structboss__rend__blackhand.html#a494550b92a25c99470c72697e87eff87", null ],
+    [ "JustEngagedWith", "d6/df9/structboss__rend__blackhand.html#abbb7664b6df0bd853727b825fc05b40e", null ],
     [ "JustSummoned", "d6/df9/structboss__rend__blackhand.html#aeebd94ed5b08587dfab88b8826f64173", null ],
     [ "MovementInform", "d6/df9/structboss__rend__blackhand.html#ae8869425b1f03f6f430585d563de0b27", null ],
     [ "Reset", "d6/df9/structboss__rend__blackhand.html#afcea6a09eabe661051fc58d5de9a3802", null ],

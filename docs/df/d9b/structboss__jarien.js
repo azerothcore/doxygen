@@ -4,7 +4,7 @@ var structboss__jarien =
     [ "DoAction", "df/d9b/structboss__jarien.html#a8b9f1f2e7e45adf8df436b5c71555272", null ],
     [ "IsSummonedBy", "df/d9b/structboss__jarien.html#a2e54c5ae404be944eeff3a57c96aa8ca", null ],
     [ "JustDied", "df/d9b/structboss__jarien.html#a418380b56f3432b5aec84737012f4693", null ],
-    [ "JustEngagedWith", "df/d9b/structboss__jarien.html#ab6590cf6626a12e804520b2cde84a93e", null ],
+    [ "JustEngagedWith", "df/d9b/structboss__jarien.html#afac9580c14dcc057aecfcaa50d52c1aa", null ],
     [ "Reset", "df/d9b/structboss__jarien.html#ac85ca96b42aa5115500bd24454f84209", null ],
     [ "UpdateAI", "df/d9b/structboss__jarien.html#acf7157ec7af7356beddc8a2429177b95", null ],
     [ "_phase", "df/d9b/structboss__jarien.html#aa88435f313dc2b7880bca8f4cdb7a537", null ],

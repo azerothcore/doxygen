@@ -7,7 +7,7 @@ var structboss__malygos =
     [ "GetGUID", "de/d52/structboss__malygos.html#afb552c6ee40f0415c5d8b96d140c55e6", null ],
     [ "HandleIntroSpeech", "de/d52/structboss__malygos.html#a648e2f73ffead8912659bc342ec70774", null ],
     [ "JustDied", "de/d52/structboss__malygos.html#a597f5291a656746becdb058c538cff89", null ],
-    [ "JustEngagedWith", "de/d52/structboss__malygos.html#a110748ba104014f161c8bb51bb6ba566", null ],
+    [ "JustEngagedWith", "de/d52/structboss__malygos.html#a8461211c6567d26be1d8edb45163251d", null ],
     [ "JustSummoned", "de/d52/structboss__malygos.html#a743aba102bcad0f032113a32c34a131e", null ],
     [ "KilledUnit", "de/d52/structboss__malygos.html#ad471155b4ff59d163218653cc3dfc104", null ],
     [ "MoveInLineOfSight", "de/d52/structboss__malygos.html#a92ba2c3af50769e45327f4081b753d1d", null ],

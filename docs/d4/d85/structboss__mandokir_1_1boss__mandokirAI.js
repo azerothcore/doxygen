@@ -6,7 +6,7 @@ var structboss__mandokir_1_1boss__mandokirAI =
     [ "DoAction", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#a7358c7abb58a6c9ec200d06246d00d41", null ],
     [ "DoMeleeAttackIfReady", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#acf13e5898f110ad98a1aa745d3b998d7", null ],
     [ "JustDied", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#a6bbc3ae1131f9becba0a35ea2e3a57dd", null ],
-    [ "JustEngagedWith", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#aa7ea6260e403a92ba415b82b4dd71026", null ],
+    [ "JustEngagedWith", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#ae6facee2f65889a069649f42b354f8cf", null ],
     [ "KilledUnit", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#a6230dc14db38d43fb060f028cfde9d32", null ],
     [ "MovementInform", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#a909f7fffc7e38cc6b0bba4edd45cb348", null ],
     [ "OnTeleportUnreacheablePlayer", "d4/d85/structboss__mandokir_1_1boss__mandokirAI.html#a875c046b8a2f4a01bded282143c6d1d0", null ],

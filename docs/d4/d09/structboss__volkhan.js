@@ -6,7 +6,7 @@ var structboss__volkhan =
     [ "GoToAnvil", "d4/d09/structboss__volkhan.html#a7c4550a151110cd0a1224629726f846e", null ],
     [ "HasActiveGolem", "d4/d09/structboss__volkhan.html#a31f94b488a7c659af73fd68f58d0a8ed", null ],
     [ "JustDied", "d4/d09/structboss__volkhan.html#acc8230a2351ae0fb2309071a03a32ded", null ],
-    [ "JustEngagedWith", "d4/d09/structboss__volkhan.html#a455d3fa27b8923dc74a676e10ff3ec46", null ],
+    [ "JustEngagedWith", "d4/d09/structboss__volkhan.html#a8566e8cbbf48d3b4dbd3baef133b8014", null ],
     [ "JustSummoned", "d4/d09/structboss__volkhan.html#a4028f7914da8580382348e444c0107c0", null ],
     [ "KilledUnit", "d4/d09/structboss__volkhan.html#aac8893e2caa527ad4949a88121d38075", null ],
     [ "MovementInform", "d4/d09/structboss__volkhan.html#ab17e425121949c9229b689676bd106c2", null ],

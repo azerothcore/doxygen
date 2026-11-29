@@ -1,5 +1,8 @@
 var NAVTREEINDEX12 =
 {
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa91b34c36f08284840331055d7aa214cb":[8,0,0,0,1,3,5,6,2,24,8],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa9367a6c52c849e7692cca247e0eba9a1":[8,0,0,0,1,3,5,6,2,24,44],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa938a9dc99324c3051b96d1aaf52ebbd5":[8,0,0,0,1,3,5,6,2,24,19],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaaa37e9cd641d8d96057e531d8b37a7c48":[8,0,0,0,1,3,5,6,2,24,21],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaaa9ab7d6f4a473e2838949979b515098e":[8,0,0,0,1,3,5,6,2,24,28],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaab0d6924bfa5ac20d413c693b991baac3":[8,0,0,0,1,3,5,6,2,24,40],
@@ -84,13 +87,13 @@ var NAVTREEINDEX12 =
 "d0/d84/classspell__novos__despawn__crystal__handler.html#a51064b3a11f453724ae0879c80eaf8df":[7,0,3753,0],
 "d0/d84/classspell__novos__despawn__crystal__handler.html#a7110d4136337d44aa0300ec82e5a6511":[7,0,3753,3],
 "d0/d84/classspell__novos__despawn__crystal__handler.html#aac26002ff107e609fb7258306b430f1b":[7,0,3753,1],
-"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html":[7,0,2189,0],
-"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ab173cd8b623fcf8c36406155c91bc4db":[7,0,2189,0,0],
-"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ab6b39190d1195915ea0b4b191d864da6":[7,0,2189,0,2],
-"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9":[7,0,2189,0,1],
-"d0/d85/structnpc__garr__firesworn.html":[7,0,1854],
-"d0/d85/structnpc__garr__firesworn.html#a172435821316d28c5b0043015c68595e":[7,0,1854,1],
-"d0/d85/structnpc__garr__firesworn.html#a5efff706f522accd5f8be0d29080dea4":[7,0,1854,0],
+"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html":[7,0,2188,0],
+"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ab173cd8b623fcf8c36406155c91bc4db":[7,0,2188,0,0],
+"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ab6b39190d1195915ea0b4b191d864da6":[7,0,2188,0,2],
+"d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9":[7,0,2188,0,1],
+"d0/d85/structnpc__garr__firesworn.html":[7,0,1853],
+"d0/d85/structnpc__garr__firesworn.html#a172435821316d28c5b0043015c68595e":[7,0,1853,1],
+"d0/d85/structnpc__garr__firesworn.html#a5efff706f522accd5f8be0d29080dea4":[7,0,1853,0],
 "d0/d86/classAddonChannelCommandHandler.html":[7,0,133],
 "d0/d86/classAddonChannelCommandHandler.html#a0e886c68796eb6a2a529186279dd778d":[7,0,133,5],
 "d0/d86/classAddonChannelCommandHandler.html#a1f915beeda589704808dc727c3edcb63":[7,0,133,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX12 =
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a77b0b9b381f88b5a5612381d94d6f9de":[8,0,0,0,1,3,5,9,2,11,18,10],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8dbce3e7f6632a6f6b0403fe09121683":[8,0,0,0,1,3,5,9,2,11,18,16],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a9e64f6e600dd42567d18006912811f75":[8,0,0,0,1,3,5,9,2,11,18,6],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31aa97274254bb513f956ad95b92e4559bd":[8,0,0,0,1,3,5,9,2,11,18,19],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31abce4910707b6e50ff576c652de4cdb58":[8,0,0,0,1,3,5,9,2,11,18,13],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac03ff75df70f9cb2ece80a49f827370c":[8,0,0,0,1,3,5,9,2,11,18,0],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac95d43c53734d27c9e5931020e2808b2":[8,0,0,0,1,3,5,9,2,11,18,17]
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31aa97274254bb513f956ad95b92e4559bd":[8,0,0,0,1,3,5,9,2,11,18,19]
 };

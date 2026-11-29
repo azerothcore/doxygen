@@ -4,7 +4,7 @@ var structboss__archimonde =
     [ "DoAction", "d3/d4b/structboss__archimonde.html#aba420f926ccdfc6feeb16a0e6d67267f", null ],
     [ "DoCastDoomFire", "d3/d4b/structboss__archimonde.html#a409cad381c6562f44fcf8f66a5965ec4", null ],
     [ "EnterEvadeMode", "d3/d4b/structboss__archimonde.html#aac09090d17c336e9935cfce7ff1c8d60", null ],
-    [ "JustEngagedWith", "d3/d4b/structboss__archimonde.html#a31c526a5e72c4244df101918388c777c", null ],
+    [ "JustEngagedWith", "d3/d4b/structboss__archimonde.html#a243553def35793a048bcf63d41cc665f", null ],
     [ "JustSummoned", "d3/d4b/structboss__archimonde.html#a6db990f64d884f1290c77b8ec73b8fb0", null ],
     [ "KilledUnit", "d3/d4b/structboss__archimonde.html#a341ab97e59cfe989572fdcceff434e4e", null ],
     [ "Reset", "d3/d4b/structboss__archimonde.html#a905918f9fc654c4c1fa1aa99980d39e6", null ],

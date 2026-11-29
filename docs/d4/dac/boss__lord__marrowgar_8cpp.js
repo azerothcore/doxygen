@@ -11,6 +11,9 @@ var boss__lord__marrowgar_8cpp =
     [ "spell_marrowgar_coldflame_bonestorm", "d8/ddd/classspell__marrowgar__coldflame__bonestorm.html", "d8/ddd/classspell__marrowgar__coldflame__bonestorm" ],
     [ "spell_marrowgar_bone_storm", "d8/dd0/classspell__marrowgar__bone__storm.html", "d8/dd0/classspell__marrowgar__bone__storm" ],
     [ "spell_marrowgar_bone_slice", "d8/d3d/classspell__marrowgar__bone__slice.html", "d8/d3d/classspell__marrowgar__bone__slice" ],
+    [ "Actions", "d4/dac/boss__lord__marrowgar_8cpp.html#a250372292659bed7ae290d8621f88ccf", [
+      [ "ACTION_CLEAR_SPIKE_IMMUNITIES", "d4/dac/boss__lord__marrowgar_8cpp.html#a250372292659bed7ae290d8621f88ccfa0910cf81003e8d776e6fb8135cc7d872", null ]
+    ] ],
     [ "Events", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1", [
       [ "EVENT_ENABLE_BONE_SLICE", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af732352d601d7af891c7015b068d37c1", null ],
       [ "EVENT_SPELL_BONE_SPIKE_GRAVEYARD", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a0925ca915addd162d81e2e358c3f9a1e", null ],
@@ -21,6 +24,9 @@ var boss__lord__marrowgar_8cpp =
       [ "EVENT_BONE_STORM_MOVE", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a8ac7a3ee93c0f56c4d719be6bde5ef3f", null ],
       [ "EVENT_END_BONE_STORM", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aff26415039e4eb755b303695ee5e1d70", null ],
       [ "EVENT_ENRAGE", "d4/dac/boss__lord__marrowgar_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a470d03afa22c989a62d65ba1ce60863b", null ]
+    ] ],
+    [ "MiscData", "d4/dac/boss__lord__marrowgar_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8b", [
+      [ "DATA_SPIKE_IMMUNE", "d4/dac/boss__lord__marrowgar_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8bad9f39d32e01e4b2dffa531d93b1be75b", null ]
     ] ],
     [ "ScriptTexts", "d4/dac/boss__lord__marrowgar_8cpp.html#ac1bcc1bab902038a2a8b365328833cba", [
       [ "SAY_ENTER_ZONE", "d4/dac/boss__lord__marrowgar_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa0e601fd9a8543d226bd043131147467b", null ],

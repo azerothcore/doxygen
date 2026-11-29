@@ -6,7 +6,7 @@ var structboss__majordomo =
     [ "DoAction", "db/d55/structboss__majordomo.html#a7813d29acb394127003c657a78ba49a3", null ],
     [ "InitializeAI", "db/d55/structboss__majordomo.html#affefdf791e18427db9e51c4cc5ca32f6", null ],
     [ "JustDied", "db/d55/structboss__majordomo.html#afbfabce9d4c1adccc3c1e3623109f06c", null ],
-    [ "JustEngagedWith", "db/d55/structboss__majordomo.html#a0994b92fd764dabfd46a041f40f91430", null ],
+    [ "JustEngagedWith", "db/d55/structboss__majordomo.html#a7fbba1e101cb263ccf97538132e0e470", null ],
     [ "JustReachedHome", "db/d55/structboss__majordomo.html#a1cc0689c21ddbf6eff6bd77d67f375fa", null ],
     [ "JustSummoned", "db/d55/structboss__majordomo.html#a72ebc3e2bbdf01d5951453479a09ed86", null ],
     [ "KilledUnit", "db/d55/structboss__majordomo.html#a67725d12e1e21d3a17ecdb3b4255112e", null ],

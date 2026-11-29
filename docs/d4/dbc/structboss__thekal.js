@@ -6,7 +6,7 @@ var structboss__thekal =
     [ "DoAction", "d4/dbc/structboss__thekal.html#aa3d81738fbb42d5575dd8e5b30d84563", null ],
     [ "Initialize", "d4/dbc/structboss__thekal.html#aec365f330eed69513e988f895ec780e7", null ],
     [ "JustDied", "d4/dbc/structboss__thekal.html#a79bc19df134cbeb17f0941865461bd0d", null ],
-    [ "JustEngagedWith", "d4/dbc/structboss__thekal.html#af5e2b2b5665270f29243921e51280190", null ],
+    [ "JustEngagedWith", "d4/dbc/structboss__thekal.html#a41f62cb8f99c0f21e900655f01dc0ac2", null ],
     [ "Reset", "d4/dbc/structboss__thekal.html#a684bf1fc087970a41cf79959ba57b31b", null ],
     [ "ReviveZealot", "d4/dbc/structboss__thekal.html#aab84b3390cf8cc95dc8a2067ed38b4ab", null ],
     [ "SetData", "d4/dbc/structboss__thekal.html#a586805c5f8d20a35055cf12a3c9f673f", null ],

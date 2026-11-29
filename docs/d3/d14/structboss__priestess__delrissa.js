@@ -4,7 +4,7 @@ var structboss__priestess__delrissa =
     [ "CheckInRoom", "d3/d14/structboss__priestess__delrissa.html#afa963761e44412915a6d89f097f33b5d", null ],
     [ "InitializeAI", "d3/d14/structboss__priestess__delrissa.html#ae5105868d704b6ca91b27dcfbeaef3a9", null ],
     [ "JustDied", "d3/d14/structboss__priestess__delrissa.html#a82d8c198f38c2aa881386e739dea6a08", null ],
-    [ "JustEngagedWith", "d3/d14/structboss__priestess__delrissa.html#a40c9852f9a1ea24b61edf0f7c00193a6", null ],
+    [ "JustEngagedWith", "d3/d14/structboss__priestess__delrissa.html#ab77b08110b958f849a484bfc28bb5882", null ],
     [ "JustSummoned", "d3/d14/structboss__priestess__delrissa.html#ac0a2c4346c6222380d7bda9a274f78e0", null ],
     [ "KilledUnit", "d3/d14/structboss__priestess__delrissa.html#af0b41306f53c42745cce39069f446704", null ],
     [ "Reset", "d3/d14/structboss__priestess__delrissa.html#a60e39157aa3043284b2e1e032c0d9241", null ],

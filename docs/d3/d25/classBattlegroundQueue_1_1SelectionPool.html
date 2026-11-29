@@ -195,23 +195,23 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  118</span>{</div>
-<div class="line"><span class="lineno">  119</span>    <span class="comment">// add if we don&#39;t exceed desiredCount</span></div>
-<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">if</span> (!ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#a0261df1066e01602f475e9a08e142883">IsInvitedToBGInstanceGUID</a> &amp;&amp; desiredCount &gt;= <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> + ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size())</div>
-<div class="line"><span class="lineno">  121</span>    {</div>
-<div class="line"><span class="lineno">  122</span>        <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.push_back(ginfo);</div>
-<div class="line"><span class="lineno">  123</span>        <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> += ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size();</div>
-<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  125</span>    }</div>
-<div class="line"><span class="lineno">  126</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> &lt; desiredCount;</div>
-<div class="line"><span class="lineno">  127</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  117</span>{</div>
+<div class="line"><span class="lineno">  118</span>    <span class="comment">// add if we don&#39;t exceed desiredCount</span></div>
+<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (!ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#a0261df1066e01602f475e9a08e142883">IsInvitedToBGInstanceGUID</a> &amp;&amp; desiredCount &gt;= <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> + ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size())</div>
+<div class="line"><span class="lineno">  120</span>    {</div>
+<div class="line"><span class="lineno">  121</span>        <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.push_back(ginfo);</div>
+<div class="line"><span class="lineno">  122</span>        <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> += ginfo-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size();</div>
+<div class="line"><span class="lineno">  123</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  124</span>    }</div>
+<div class="line"><span class="lineno">  125</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> &lt; desiredCount;</div>
+<div class="line"><span class="lineno">  126</span>}</div>
 <div class="ttc" id="aclassBattlegroundQueue_1_1SelectionPool_html_a4387ef77c341f90758d6c64c4ef2c475"><div class="ttname"><a href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">BattlegroundQueue::SelectionPool::SelectedGroups</a></div><div class="ttdeci">GroupsQueueType SelectedGroups</div><div class="ttdef"><b>Definition</b> BattlegroundQueue.h:124</div></div>
 <div class="ttc" id="astructGroupQueueInfo_html_a0261df1066e01602f475e9a08e142883"><div class="ttname"><a href="../../dd/d51/structGroupQueueInfo.html#a0261df1066e01602f475e9a08e142883">GroupQueueInfo::IsInvitedToBGInstanceGUID</a></div><div class="ttdeci">uint32 IsInvitedToBGInstanceGUID</div><div class="ttdef"><b>Definition</b> BattlegroundQueue.h:45</div></div>
 <div class="ttc" id="astructGroupQueueInfo_html_ae5912a881a5ecaa761ea28c87e6c45ad"><div class="ttname"><a href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">GroupQueueInfo::Players</a></div><div class="ttdeci">GuidSet Players</div><div class="ttdef"><b>Definition</b> BattlegroundQueue.h:36</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00045">GroupQueueInfo::IsInvitedToBGInstanceGUID</a>, and <a class="el" href="../../#l00036">GroupQueueInfo::Players</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00646">BattlegroundQueue::CheckNormalMatch()</a>, and <a class="el" href="../../#l00569">BattlegroundQueue::CheckPremadeMatch()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00645">BattlegroundQueue::CheckNormalMatch()</a>, and <a class="el" href="../../#l00568">BattlegroundQueue::CheckPremadeMatch()</a>.</p>
 
 </div>
 </div>
@@ -241,7 +241,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00126">PlayerCount</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00646">BattlegroundQueue::CheckNormalMatch()</a>, <a class="el" href="../../#l00569">BattlegroundQueue::CheckPremadeMatch()</a>, <a class="el" href="../../#l00710">BattlegroundQueue::CheckSkirmishForSameFaction()</a>, and <a class="el" href="../../#l00410">BattlegroundQueue::FillPlayersToBG()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00645">BattlegroundQueue::CheckNormalMatch()</a>, <a class="el" href="../../#l00568">BattlegroundQueue::CheckPremadeMatch()</a>, <a class="el" href="../../#l00709">BattlegroundQueue::CheckSkirmishForSameFaction()</a>, and <a class="el" href="../../#l00409">BattlegroundQueue::FillPlayersToBG()</a>.</p>
 
 </div>
 </div>
@@ -259,14 +259,14 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   78</span>{</div>
-<div class="line"><span class="lineno">   79</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.clear();</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> = 0;</div>
-<div class="line"><span class="lineno">   81</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
+<div class="line"><span class="lineno">   78</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.clear();</div>
+<div class="line"><span class="lineno">   79</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> = 0;</div>
+<div class="line"><span class="lineno">   80</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00126">PlayerCount</a>, and <a class="el" href="../../#l00124">SelectedGroups</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00790">BattlegroundQueue::BattlegroundQueueUpdate()</a>, and <a class="el" href="../../#l00710">BattlegroundQueue::CheckSkirmishForSameFaction()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00789">BattlegroundQueue::BattlegroundQueueUpdate()</a>, and <a class="el" href="../../#l00709">BattlegroundQueue::CheckSkirmishForSameFaction()</a>.</p>
 
 </div>
 </div>
@@ -285,42 +285,42 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   85</span>{</div>
-<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.empty())</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>    <span class="comment">// find last group with proper size or largest</span></div>
-<div class="line"><span class="lineno">   90</span>    <span class="keywordtype">bool</span> foundProper = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_struct" href="../../dd/d51/structGroupQueueInfo.html">GroupQueueInfo</a>* groupToKick{ <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.front() };</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; gInfo : <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>)</div>
-<div class="line"><span class="lineno">   94</span>    {</div>
-<div class="line"><span class="lineno">   95</span>        <span class="comment">// if proper size - overwrite to kick last one</span></div>
-<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">if</span> (std::abs(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(gInfo-&gt;Players.size()) - (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>)size) &lt;= 1)</div>
-<div class="line"><span class="lineno">   97</span>        {</div>
-<div class="line"><span class="lineno">   98</span>            groupToKick = gInfo;</div>
-<div class="line"><span class="lineno">   99</span>            foundProper = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  100</span>        }</div>
-<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!foundProper &amp;&amp; gInfo-&gt;Players.size() &gt;= groupToKick-&gt;Players.size())</div>
-<div class="line"><span class="lineno">  102</span>            groupToKick = gInfo;</div>
-<div class="line"><span class="lineno">  103</span>    }</div>
-<div class="line"><span class="lineno">  104</span> </div>
-<div class="line"><span class="lineno">  105</span>    <span class="comment">// remove selected from pool</span></div>
-<div class="line"><span class="lineno">  106</span>    <span class="keyword">auto</span> playersCountInGroup{ groupToKick-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size() };</div>
-<div class="line"><span class="lineno">  107</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> -= playersCountInGroup;</div>
-<div class="line"><span class="lineno">  108</span>    std::erase(<a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>, groupToKick);</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (foundProper)</div>
-<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  112</span> </div>
-<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">return</span> playersCountInGroup &gt; size;</div>
-<div class="line"><span class="lineno">  114</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   84</span>{</div>
+<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.empty())</div>
+<div class="line"><span class="lineno">   86</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>    <span class="comment">// find last group with proper size or largest</span></div>
+<div class="line"><span class="lineno">   89</span>    <span class="keywordtype">bool</span> foundProper = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_struct" href="../../dd/d51/structGroupQueueInfo.html">GroupQueueInfo</a>* groupToKick{ <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>.front() };</div>
+<div class="line"><span class="lineno">   91</span> </div>
+<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; gInfo : <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>)</div>
+<div class="line"><span class="lineno">   93</span>    {</div>
+<div class="line"><span class="lineno">   94</span>        <span class="comment">// if proper size - overwrite to kick last one</span></div>
+<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">if</span> (std::abs(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(gInfo-&gt;Players.size()) - (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>)size) &lt;= 1)</div>
+<div class="line"><span class="lineno">   96</span>        {</div>
+<div class="line"><span class="lineno">   97</span>            groupToKick = gInfo;</div>
+<div class="line"><span class="lineno">   98</span>            foundProper = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   99</span>        }</div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!foundProper &amp;&amp; gInfo-&gt;Players.size() &gt;= groupToKick-&gt;Players.size())</div>
+<div class="line"><span class="lineno">  101</span>            groupToKick = gInfo;</div>
+<div class="line"><span class="lineno">  102</span>    }</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>    <span class="comment">// remove selected from pool</span></div>
+<div class="line"><span class="lineno">  105</span>    <span class="keyword">auto</span> playersCountInGroup{ groupToKick-&gt;<a class="code hl_variable" href="../../dd/d51/structGroupQueueInfo.html#ae5912a881a5ecaa761ea28c87e6c45ad">Players</a>.size() };</div>
+<div class="line"><span class="lineno">  106</span>    <a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a0c08c47f68dbb45175efc524f4553e16">PlayerCount</a> -= playersCountInGroup;</div>
+<div class="line"><span class="lineno">  107</span>    std::erase(<a class="code hl_variable" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html#a4387ef77c341f90758d6c64c4ef2c475">SelectedGroups</a>, groupToKick);</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">if</span> (foundProper)</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>    <span class="keywordflow">return</span> playersCountInGroup &gt; size;</div>
+<div class="line"><span class="lineno">  113</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
 <div class="ttc" id="astructGroupQueueInfo_html"><div class="ttname"><a href="../../dd/d51/structGroupQueueInfo.html">GroupQueueInfo</a></div><div class="ttdef"><b>Definition</b> BattlegroundQueue.h:35</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00036">GroupQueueInfo::Players</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00410">BattlegroundQueue::FillPlayersToBG()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00409">BattlegroundQueue::FillPlayersToBG()</a>.</p>
 
 </div>
 </div>
@@ -345,7 +345,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00122">GetPlayerCount()</a>, and <a class="el" href="../../#l00077">Init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00122">GetPlayerCount()</a>, and <a class="el" href="../../#l00076">Init()</a>.</p>
 
 </div>
 </div>
@@ -361,7 +361,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00790">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l00710">BattlegroundQueue::CheckSkirmishForSameFaction()</a>, and <a class="el" href="../../#l00077">Init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00789">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l00709">BattlegroundQueue::CheckSkirmishForSameFaction()</a>, and <a class="el" href="../../#l00076">Init()</a>.</p>
 
 </div>
 </div>
@@ -375,7 +375,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d72/classBattlegroundQueue.html">BattlegroundQueue</a></li><li class="navelem"><a class="el" href="../../d3/d25/classBattlegroundQueue_1_1SelectionPool.html">SelectionPool</a></li>
-    <li class="footer">Generated on Sat Nov 28 2026 14:59:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Nov 29 2026 14:56:34 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
