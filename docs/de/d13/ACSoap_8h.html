@@ -113,6 +113,7 @@ $(document).ready(function(){initNavTree('de/d13/ACSoap_8h.html','../../'); init
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IpAllowList.h</a>&quot;</code><br />
 <code>#include &lt;future&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 </div>
@@ -127,12 +128,12 @@ Classes</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:abf914e30c869f88f2fafb9f656320c6a" id="r_abf914e30c869f88f2fafb9f656320c6a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d13/ACSoap_8h.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a> (struct soap *soap_message)</td></tr>
 <tr class="separator:abf914e30c869f88f2fafb9f656320c6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6c4b2ef1ce6f27015352f0c8b7a3bf11" id="r_a6c4b2ef1ce6f27015352f0c8b7a3bf11"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d13/ACSoap_8h.html#a6c4b2ef1ce6f27015352f0c8b7a3bf11">ACSoapThread</a> (std::string const &amp;host, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> port)</td></tr>
-<tr class="separator:a6c4b2ef1ce6f27015352f0c8b7a3bf11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a741dfe0b828ef6195c2941950ea8b15f" id="r_a741dfe0b828ef6195c2941950ea8b15f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d13/ACSoap_8h.html#a741dfe0b828ef6195c2941950ea8b15f">ACSoapThread</a> (std::string const &amp;host, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> port, <a class="el" href="../../d0/d96/classAcore_1_1Net_1_1IpAllowList.html">Acore::Net::IpAllowList</a> const &amp;allowList)</td></tr>
+<tr class="separator:a741dfe0b828ef6195c2941950ea8b15f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="a6c4b2ef1ce6f27015352f0c8b7a3bf11" name="a6c4b2ef1ce6f27015352f0c8b7a3bf11"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6c4b2ef1ce6f27015352f0c8b7a3bf11">&#9670;&#160;</a></span>ACSoapThread()</h2>
+<a id="a741dfe0b828ef6195c2941950ea8b15f" name="a741dfe0b828ef6195c2941950ea8b15f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a741dfe0b828ef6195c2941950ea8b15f">&#9670;&#160;</a></span>ACSoapThread()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -147,7 +148,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
-          <td class="paramname"><em>port</em>&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d96/classAcore_1_1Net_1_1IpAllowList.html">Acore::Net::IpAllowList</a> const &amp;&#160;</td>
+          <td class="paramname"><em>allowList</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -185,17 +192,25 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (!soap_valid_socket(soap_accept(&amp;soap)))</div>
 <div class="line"><span class="lineno">   54</span>            <span class="keywordflow">continue</span>;   <span class="comment">// ran into an accept timeout</span></div>
 <div class="line"><span class="lineno">   55</span> </div>
-<div class="line"><span class="lineno">   56</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: accepted connection from IP={}.{}.{}.{}&quot;</span>, (<span class="keywordtype">int</span>)(soap.ip &gt;&gt; 24) &amp; 0xFF, (<span class="keywordtype">int</span>)(soap.ip &gt;&gt; 16) &amp; 0xFF, (<span class="keywordtype">int</span>)(soap.ip &gt;&gt; 8) &amp; 0xFF, (<span class="keywordtype">int</span>)soap.ip &amp; 0xFF);</div>
-<div class="line"><span class="lineno">   57</span>        <span class="keyword">struct </span>soap* thread_soap = soap_copy(&amp;soap);<span class="comment">// make a safe copy</span></div>
-<div class="line"><span class="lineno">   58</span> </div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_function" href="../../d2/da4/ACSoap_8cpp.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a>(thread_soap);</div>
-<div class="line"><span class="lineno">   60</span>    }</div>
-<div class="line"><span class="lineno">   61</span> </div>
-<div class="line"><span class="lineno">   62</span>    soap_destroy(&amp;soap);</div>
-<div class="line"><span class="lineno">   63</span>    soap_end(&amp;soap);</div>
-<div class="line"><span class="lineno">   64</span>    soap_done(&amp;soap);</div>
-<div class="line"><span class="lineno">   65</span>}</div>
-<div class="ttc" id="aACSoap_8cpp_html_abf914e30c869f88f2fafb9f656320c6a"><div class="ttname"><a href="../../d2/da4/ACSoap_8cpp.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a></div><div class="ttdeci">void process_message(struct soap *soap_message)</div><div class="ttdef"><b>Definition</b> ACSoap.cpp:67</div></div>
+<div class="line"><span class="lineno">   56</span>        boost::asio::ip::address_v4 <span class="keyword">const</span> remoteAddress(soap.ip);</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">if</span> (!allowList.IsAllowed(remoteAddress))</div>
+<div class="line"><span class="lineno">   58</span>        {</div>
+<div class="line"><span class="lineno">   59</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: refused connection from IP={}: not in SOAP.AllowedIPs&quot;</span>, remoteAddress.to_string());</div>
+<div class="line"><span class="lineno">   60</span>            soap_closesock(&amp;soap);</div>
+<div class="line"><span class="lineno">   61</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: accepted connection from IP={}&quot;</span>, remoteAddress.to_string());</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keyword">struct </span>soap* thread_soap = soap_copy(&amp;soap);<span class="comment">// make a safe copy</span></div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>        <a class="code hl_function" href="../../d2/da4/ACSoap_8cpp.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a>(thread_soap);</div>
+<div class="line"><span class="lineno">   68</span>    }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>    soap_destroy(&amp;soap);</div>
+<div class="line"><span class="lineno">   71</span>    soap_end(&amp;soap);</div>
+<div class="line"><span class="lineno">   72</span>    soap_done(&amp;soap);</div>
+<div class="line"><span class="lineno">   73</span>}</div>
+<div class="ttc" id="aACSoap_8cpp_html_abf914e30c869f88f2fafb9f656320c6a"><div class="ttname"><a href="../../d2/da4/ACSoap_8cpp.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a></div><div class="ttdeci">void process_message(struct soap *soap_message)</div><div class="ttdef"><b>Definition</b> ACSoap.cpp:75</div></div>
 <div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:153</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:145</div></div>
 <div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:157</div></div>
@@ -203,9 +218,9 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassWorld_html_ae1716f62b00fe8ba87a92850bf4d054c"><div class="ttname"><a href="../../d6/d39/classWorld.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a></div><div class="ttdeci">static bool IsStopped()</div><div class="ttdef"><b>Definition</b> World.h:196</div></div>
 <div class="ttc" id="agroup__world_html_gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08"><div class="ttname"><a href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08">ERROR_EXIT_CODE</a></div><div class="ttdeci">@ ERROR_EXIT_CODE</div><div class="ttdef"><b>Definition</b> World.h:54</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00067">process_message()</a>, and <a class="el" href="../../#l00195">World::StopNow()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00107">Acore::Net::IpAllowList::IsAllowed()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00075">process_message()</a>, and <a class="el" href="../../#l00195">World::StopNow()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00122">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
 </div>
 </div>
@@ -224,14 +239,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
-<div class="line"><span class="lineno">   69</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5">LOG_TRACE</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;SOAPWorkingThread::process_message&quot;</span>);</div>
-<div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>    soap_serve(soap_message);</div>
-<div class="line"><span class="lineno">   72</span>    soap_destroy(soap_message); <span class="comment">// dealloc C++ data</span></div>
-<div class="line"><span class="lineno">   73</span>    soap_end(soap_message); <span class="comment">// dealloc data and clean up</span></div>
-<div class="line"><span class="lineno">   74</span>    soap_free(soap_message); <span class="comment">// detach soap struct and fre up the memory</span></div>
-<div class="line"><span class="lineno">   75</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   76</span>{</div>
+<div class="line"><span class="lineno">   77</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5">LOG_TRACE</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;SOAPWorkingThread::process_message&quot;</span>);</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>    soap_serve(soap_message);</div>
+<div class="line"><span class="lineno">   80</span>    soap_destroy(soap_message); <span class="comment">// dealloc C++ data</span></div>
+<div class="line"><span class="lineno">   81</span>    soap_end(soap_message); <span class="comment">// dealloc data and clean up</span></div>
+<div class="line"><span class="lineno">   82</span>    soap_free(soap_message); <span class="comment">// detach soap struct and fre up the memory</span></div>
+<div class="line"><span class="lineno">   83</span>}</div>
 <div class="ttc" id="aLog_8h_html_ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5"><div class="ttname"><a href="../../d1/d45/Log_8h.html#ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5">LOG_TRACE</a></div><div class="ttdeci">#define LOG_TRACE(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:161</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00161">LOG_TRACE</a>.</p>
@@ -246,7 +261,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c8498b4bff487486cc5ffdac4c412cf7.html">apps</a></li><li class="navelem"><a class="el" href="../../dir_4a0dc471e712914507a0672b672729a4.html">worldserver</a></li><li class="navelem"><a class="el" href="../../dir_d5546cd048ce0388ac9df91d37210e56.html">ACSoap</a></li><li class="navelem"><a class="el" href="../../de/d13/ACSoap_8h.html">ACSoap.h</a></li>
-    <li class="footer">Generated on Sun Nov 29 2026 14:56:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:07:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

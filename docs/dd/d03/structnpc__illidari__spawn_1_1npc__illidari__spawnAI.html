@@ -718,12 +718,12 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno"> 1102</span>        {</div>
 <div class="line"><span class="lineno"> 1103</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">LordIllidanGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
-<div class="line"><span class="lineno"> 1104</span>            <a class="code hl_enumeration" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1104</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno"> 1105</span>        }</div>
 <div class="ttc" id="aclassObjectGuid_html_af6aafb4610723c7f14523fef243b1b65"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">ObjectGuid::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ab4d1592137d12427d186be538badd18b"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a></div><div class="ttdeci">Timers</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:29</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a1e48e4dea7bc1ba0f3d6be2f03b6813e"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">npc_illidari_spawn::npc_illidari_spawnAI::Timers</a></div><div class="ttdeci">bool Timers</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1099</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, and <a class="el" href="../../#l01097">LordIllidanGUID</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l01097">LordIllidanGUID</a>, and <a class="el" href="../../#l01099">Timers</a>.</p>
 
 </div>
 </div>
@@ -758,7 +758,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno"> 1119</span>            <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
 <div class="line"><span class="lineno"> 1120</span>                <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno"> 1121</span> </div>
-<div class="line"><span class="lineno"> 1122</span>            <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a>)</div>
+<div class="line"><span class="lineno"> 1122</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a>)</div>
 <div class="line"><span class="lineno"> 1123</span>            {</div>
 <div class="line"><span class="lineno"> 1124</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)<span class="comment">//Illidari Soldier</span></div>
 <div class="line"><span class="lineno"> 1125</span>                {</div>
@@ -775,7 +775,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno"> 1136</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
 <div class="line"><span class="lineno"> 1137</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
 <div class="line"><span class="lineno"> 1138</span>                }</div>
-<div class="line"><span class="lineno"> 1139</span>                <a class="code hl_enumeration" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1139</span>                <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 1140</span>            }</div>
 <div class="line"><span class="lineno"> 1141</span>            <span class="comment">//Illidari Soldier</span></div>
 <div class="line"><span class="lineno"> 1142</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)</div>
@@ -853,7 +853,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_afbf1b352275c0fd16fdf252eac9e0c4a"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer1</a></div><div class="ttdeci">uint32 SpellTimer1</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1098</div></div>
 <div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a1d25fd6452855fb4166558c34940caff"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a></div><div class="ttdeci">static SpawnSpells SpawnCast[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:761</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00761">SpawnCast</a>, <a class="el" href="../../#l01098">SpellTimer1</a>, <a class="el" href="../../#l01098">SpellTimer2</a>, <a class="el" href="../../#l01098">SpellTimer3</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer1</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer2</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00761">SpawnCast</a>, <a class="el" href="../../#l01098">SpellTimer1</a>, <a class="el" href="../../#l01098">SpellTimer2</a>, <a class="el" href="../../#l01098">SpellTimer3</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer1</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer2</a>, <a class="el" href="../../#l01099">Timers</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
 
 </div>
 </div>
@@ -934,6 +934,8 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="../../#l01101">Reset()</a>, and <a class="el" href="../../#l01117">UpdateAI()</a>.</p>
+
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
@@ -945,7 +947,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/d18/classnpc__illidari__spawn.html">npc_illidari_spawn</a></li><li class="navelem"><a class="el" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawnAI</a></li>
-    <li class="footer">Generated on Sun Nov 29 2026 14:57:00 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:07:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

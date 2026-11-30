@@ -8,7 +8,7 @@ var classWorldObject =
     [ "AddObjectToRemoveList", "d4/dd0/classWorldObject.html#a8b5bf67b1f64fee748e20a147455c141", null ],
     [ "AddToMapVisibilityOverrideContainers", "d4/dd0/classWorldObject.html#a7d79537763c0863956b2e9503fe3cb16", null ],
     [ "AddToNotify", "d4/dd0/classWorldObject.html#ab19ac961533308a76e98609f6b0a49c2", null ],
-    [ "AddToObjectUpdate", "d4/dd0/classWorldObject.html#afcae34940d170de7583765d9531b0f77", null ],
+    [ "AddToObjectUpdate", "d4/dd0/classWorldObject.html#af2cf554ca7b015b374ade237f230e698", null ],
     [ "AddToWorld", "d4/dd0/classWorldObject.html#a195655713fd15d78b6769ecf57357abf", null ],
     [ "BuildUpdate", "d4/dd0/classWorldObject.html#a34cef8bcc6078f22e0482ac481fa2da8", null ],
     [ "CalcSpellDuration", "d4/dd0/classWorldObject.html#a8408677f238843d8cdaeaa65d4344f3e", null ],

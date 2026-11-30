@@ -8,6 +8,7 @@ var classspell__dk__raise__dead =
     [ "GetGhoulSpellId", "d4/dc4/classspell__dk__raise__dead.html#a9f94b3d279c036fb4b1c5b69934e63f2", null ],
     [ "HandleRaiseDead", "d4/dc4/classspell__dk__raise__dead.html#a3d1e0191d99e970f42d825632fe0f7e2", null ],
     [ "Load", "d4/dc4/classspell__dk__raise__dead.html#a05ea44a20f08f9010faca13a0f4d0f39", null ],
+    [ "OverrideCooldown", "d4/dc4/classspell__dk__raise__dead.html#a1731fb2d0df8c81aa44691325a73503c", null ],
     [ "PrepareSpellScript", "d4/dc4/classspell__dk__raise__dead.html#a9565c8459a6d8cfed85c9120aca9715f", null ],
     [ "Register", "d4/dc4/classspell__dk__raise__dead.html#a0ebef363de4a802b242c806517ad0fb5", null ],
     [ "Validate", "d4/dc4/classspell__dk__raise__dead.html#a0ab8ee639fa83e954e964994c75451c8", null ],

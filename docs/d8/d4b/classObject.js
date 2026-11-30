@@ -9,7 +9,7 @@ var classObject =
     [ "_InitValues", "d8/d4b/classObject.html#a746093971e9e14c965e504f5db7d4541", null ],
     [ "_LoadIntoDataField", "d8/d4b/classObject.html#a9dcdacb81a1313edafed19a06c34ca81", null ],
     [ "AddGuidValue", "d8/d4b/classObject.html#a50e6aedf84118fa745478ead97c0f0bc", null ],
-    [ "AddToObjectUpdate", "d8/d4b/classObject.html#a807457ca1b0f17a89a690394e202d84d", null ],
+    [ "AddToObjectUpdate", "d8/d4b/classObject.html#a6a9e358f263d27c3c81af06e20a579b6", null ],
     [ "AddToObjectUpdateIfNeeded", "d8/d4b/classObject.html#a4c613745685559316e2eb38a3c84391a", null ],
     [ "AddToWorld", "d8/d4b/classObject.html#acd880d19bc0c5c1ee3e6139bdb0cb07a", null ],
     [ "ApplyModFlag", "d8/d4b/classObject.html#a882b48728ca660c0f6251bb595e8c67e", null ],

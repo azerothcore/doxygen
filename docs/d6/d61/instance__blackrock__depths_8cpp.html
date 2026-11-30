@@ -120,7 +120,14 @@ $(document).ready(function(){initNavTree('d6/d61/instance__blackrock__depths_8cp
 <code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SmartAI.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TemporarySummon.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">blackrock_depths.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;cctype&gt;</code><br />
+<code>#include &lt;list&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -133,56 +140,74 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:ab4d1592137d12427d186be538badd18b" id="r_ab4d1592137d12427d186be538badd18b"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a> { <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878">TIMER_TOMBOFTHESEVEN</a> = 30000
+<tr class="memitem:ad47b79d71ae7bc0d3c6d11e343859f17" id="r_ad47b79d71ae7bc0d3c6d11e343859f17"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17">PersistentDataSlots</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4">PERSISTENT_RING_OF_LAW</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8">TIMER_TOMB_START</a> = 1000
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf">PERSISTENT_VAULT</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0">TIMER_TOMB_RESET</a> = 15000
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d">PERSISTENT_BAR</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df">PERSISTENT_TOMB_OF_SEVEN</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e">PERSISTENT_LYCEUM</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5">PERSISTENT_IRON_HALL</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701">PERSISTENT_PHALANX_ACTIVATED</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803">PERSISTENT_LOVE_POTION_EVENT</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449">MAX_PERSISTENT_DATA</a>
 <br />
  }</td></tr>
-<tr class="separator:ab4d1592137d12427d186be538badd18b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47a83b3a7eee5cb11315a17f5dbed3dc" id="r_a47a83b3a7eee5cb11315a17f5dbed3dc"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dc">Distances</a> { <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62">RADIUS_RING_OF_LAW</a> = 80
+<tr class="separator:ad47b79d71ae7bc0d3c6d11e343859f17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3705170b407247b451db528be151186d" id="r_a3705170b407247b451db528be151186d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186d">EventCounts</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f">TOMB_BOSS_COUNT</a> = 7
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71">DISTANCE_EMPEROR_ROOM</a> = 125
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969">RELIC_COFFER_COUNT</a> = 12
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df">DISTANCE_DARK_IRON_ALE</a> = 20
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8">DISTANCE_VAULT_WARDER</a> = 15
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc">BAR_ALE_COUNT</a> = 3
 <br />
  }</td></tr>
-<tr class="separator:a47a83b3a7eee5cb11315a17f5dbed3dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a36a96c1a3d77e47e3e4332fd34256e3a" id="r_a36a96c1a3d77e47e3e4332fd34256e3a"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3a">DarkIronAle</a> { <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a> = 165578
+<tr class="separator:a3705170b407247b451db528be151186d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a261d077c430ccd1da070bf1a52807061" id="r_a261d077c430ccd1da070bf1a52807061"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061">SchedulerGroups</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8">GROUP_TOMB_OF_SEVEN</a> = 1
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a> = 9545
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a> = 9547
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a> = 9554
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a> = 4
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a> = 100
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a> = 101
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a> = 102
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a> = 103
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6">GROUP_TOMB_RESET</a>
 <br />
  }</td></tr>
-<tr class="separator:a36a96c1a3d77e47e3e4332fd34256e3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adf36a227ab379f05f5a368bc03d562e4" id="r_adf36a227ab379f05f5a368bc03d562e4"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4">PrincessQuests</a> { <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c">PRINCESS_QUEST_HORDE</a> = 4004
+<tr class="separator:a261d077c430ccd1da070bf1a52807061"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae72d854154e8b5ee6163ac74e11e53a0" id="r_ae72d854154e8b5ee6163ac74e11e53a0"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0">DarkIronAlePatrons</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a> = 9545
 , <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58">PRINCESS_QUEST_ALLIANCE</a> = 4363
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a> = 9547
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a> = 9554
 <br />
  }</td></tr>
-<tr class="separator:adf36a227ab379f05f5a368bc03d562e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:ae72d854154e8b5ee6163ac74e11e53a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55b9a0b508364d598839b807610ff064" id="r_a55b9a0b508364d598839b807610ff064"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064">DarkIronAleData</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a> = 1
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a> = 4
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a> = 100
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a> = 101
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a> = 102
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a> = 103
+<br />
+ }</td></tr>
+<tr class="separator:a55b9a0b508364d598839b807610ff064"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f2591166460d6d958c50f3317939e22" id="r_a2f2591166460d6d958c50f3317939e22"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22">Quests</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f">QUEST_THE_PRINCESS_SAVED</a> = 4004
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9">QUEST_THE_PRINCESS_SURPRISE</a> = 4363
+<br />
+ }</td></tr>
+<tr class="separator:a2f2591166460d6d958c50f3317939e22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a11b4fe9f4efc221e06a058a1b6650e3d" id="r_a11b4fe9f4efc221e06a058a1b6650e3d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3d">GameObjects</a> { <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a> = 161525
 , <br />
@@ -191,14 +216,6 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a> = 161524
 , <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a> = 161523
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0">GO_SHADOW_LOCK</a> = 161460
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d">GO_SHADOW_MECHANISM</a> = 161461
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb">GO_SHADOW_GIANT_DOOR</a> = 157923
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9">GO_SHADOW_DUMMY</a> = 161516
 , <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a> = 170607
 , <br />
@@ -209,8 +226,6 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a> = 170576
 , <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a> = 170577
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a">GO_LYCEUM</a> = 170558
 , <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a> = 174745
 , <br />
@@ -229,103 +244,146 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a> = 174553
 , <br />
 &#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a> = 161495
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a> = 165578
 <br />
  }</td></tr>
 <tr class="separator:a11b4fe9f4efc221e06a058a1b6650e3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1df2a0c7338a4dff24c5b303ccaf2e8b" id="r_a1df2a0c7338a4dff24c5b303ccaf2e8b"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8b">MiscData</a> { <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a> = 10255
+<tr class="memitem:a5bd342133be8c2137b831460acc9298c" id="r_a5bd342133be8c2137b831460acc9298c"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a5bd342133be8c2137b831460acc9298c">Spells</a> { <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a> = 10255
  }</td></tr>
-<tr class="separator:a1df2a0c7338a4dff24c5b303ccaf2e8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a5bd342133be8c2137b831460acc9298c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa80bce1d0ea05213c0d6c327126caf31" id="r_aa80bce1d0ea05213c0d6c327126caf31"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31">Texts</a> { <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5">SAY_MAGMUS_WARNING</a> = 0
+ }</td></tr>
+<tr class="separator:aa80bce1d0ea05213c0d6c327126caf31"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:acfd140067b7f0fa3a4040aa3656025a7" id="r_acfd140067b7f0fa3a4040aa3656025a7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#acfd140067b7f0fa3a4040aa3656025a7">PacifySpectator</a> (<a class="el" href="../../db/dd5/classCreature.html">Creature</a> *spectator)</td></tr>
+<tr class="separator:acfd140067b7f0fa3a4040aa3656025a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0ced6984013403c91ff37a974bbadd08" id="r_a0ced6984013403c91ff37a974bbadd08"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a0ced6984013403c91ff37a974bbadd08">AddSC_instance_blackrock_depths</a> ()</td></tr>
 <tr class="separator:a0ced6984013403c91ff37a974bbadd08"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:abc40b58c1d6068b25a1fe4fc855d423c" id="r_abc40b58c1d6068b25a1fe4fc855d423c"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#abc40b58c1d6068b25a1fe4fc855d423c">MAX_ENCOUNTER</a> = 6</td></tr>
-<tr class="separator:abc40b58c1d6068b25a1fe4fc855d423c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ec1afb4af60908c08408d9dda03ca47" id="r_a1ec1afb4af60908c08408d9dda03ca47"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1ec1afb4af60908c08408d9dda03ca47">RADIUS_RING_OF_LAW</a> = 80.0f</td></tr>
+<tr class="separator:a1ec1afb4af60908c08408d9dda03ca47"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70d30dc34562cf6c0cdc107d97d7803a" id="r_a70d30dc34562cf6c0cdc107d97d7803a"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a70d30dc34562cf6c0cdc107d97d7803a">DISTANCE_EMPEROR_ROOM</a> = 125.0f</td></tr>
+<tr class="separator:a70d30dc34562cf6c0cdc107d97d7803a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb535ba202284fb3b85fd987fae87485" id="r_abb535ba202284fb3b85fd987fae87485"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#abb535ba202284fb3b85fd987fae87485">DISTANCE_DARK_IRON_ALE</a> = 20.0f</td></tr>
+<tr class="separator:abb535ba202284fb3b85fd987fae87485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a913d602d9018fef19159907e82af28e8" id="r_a913d602d9018fef19159907e82af28e8"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a913d602d9018fef19159907e82af28e8">DISTANCE_VAULT_WARDER</a> = 15.0f</td></tr>
+<tr class="separator:a913d602d9018fef19159907e82af28e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96b2ceb854a5118c71f03fb2b324d08c" id="r_a96b2ceb854a5118c71f03fb2b324d08c"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a96b2ceb854a5118c71f03fb2b324d08c">DISTANCE_TOMB_AGGRO</a> = 130.0f</td></tr>
+<tr class="separator:a96b2ceb854a5118c71f03fb2b324d08c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9434c453c2ee6af0eef449509aa33b9a" id="r_a9434c453c2ee6af0eef449509aa33b9a"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a9434c453c2ee6af0eef449509aa33b9a">DISTANCE_ARGELMACH_ADDS</a> = 10.0f</td></tr>
+<tr class="separator:a9434c453c2ee6af0eef449509aa33b9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5ee9d8b7d1a733ed9ab5d0018a97adb" id="r_ab5ee9d8b7d1a733ed9ab5d0018a97adb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab5ee9d8b7d1a733ed9ab5d0018a97adb">VaultWarderCenter</a> = { 813.5f, -348.0f }</td></tr>
+<tr class="separator:ab5ee9d8b7d1a733ed9ab5d0018a97adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42efdc4a4ec44c262525c156ecd84e52" id="r_a42efdc4a4ec44c262525c156ecd84e52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a42efdc4a4ec44c262525c156ecd84e52">DoomgripSpawnPosition</a> = { 821.905f, -338.382f, -50.134f, 3.78736f }</td></tr>
+<tr class="separator:a42efdc4a4ec44c262525c156ecd84e52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d590d3864567c57ef46b054323ed90f" id="r_a6d590d3864567c57ef46b054323ed90f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a6d590d3864567c57ef46b054323ed90f">GrimstonePosition</a> = { 625.559f, -205.618f, -52.735f, 2.609f }</td></tr>
+<tr class="separator:a6d590d3864567c57ef46b054323ed90f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abee6dca52033a25918c505558124c8ec" id="r_abee6dca52033a25918c505558124c8ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#abee6dca52033a25918c505558124c8ec">CenterOfRingOfLaw</a> = { 595.289f, -186.56f }</td></tr>
+<tr class="separator:abee6dca52033a25918c505558124c8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0495993c7fb6a46dd207320d7179afba" id="r_a0495993c7fb6a46dd207320d7179afba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a0495993c7fb6a46dd207320d7179afba">EmperorSpawnPosition</a> = { 1380.52f, -831.0f, 115.0f }</td></tr>
+<tr class="separator:a0495993c7fb6a46dd207320d7179afba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a412286b689bd324fedd65ddd8dde8afb" id="r_a412286b689bd324fedd65ddd8dde8afb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/dfb/structObjectData.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a412286b689bd324fedd65ddd8dde8afb">creatureData</a> []</td></tr>
 <tr class="separator:a412286b689bd324fedd65ddd8dde8afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1461582839e3b7fdbb7397e5d2086e31" id="r_a1461582839e3b7fdbb7397e5d2086e31"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/dfb/structObjectData.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1461582839e3b7fdbb7397e5d2086e31">gameObjectData</a> []</td></tr>
+<tr class="separator:a1461582839e3b7fdbb7397e5d2086e31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a772d0d52d4859ad995e845ee2f9f95f4" id="r_a772d0d52d4859ad995e845ee2f9f95f4"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f">TOMB_BOSS_COUNT</a> &gt; const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a772d0d52d4859ad995e845ee2f9f95f4">TombBossData</a></td></tr>
+<tr class="separator:a772d0d52d4859ad995e845ee2f9f95f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af7ba92b4a76e9cb7835c84a49f9c2052" id="r_af7ba92b4a76e9cb7835c84a49f9c2052"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/dfb/structObjectData.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#af7ba92b4a76e9cb7835c84a49f9c2052">summonData</a> []</td></tr>
 <tr class="separator:af7ba92b4a76e9cb7835c84a49f9c2052"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="a36a96c1a3d77e47e3e4332fd34256e3a" name="a36a96c1a3d77e47e3e4332fd34256e3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a36a96c1a3d77e47e3e4332fd34256e3a">&#9670;&#160;</a></span>DarkIronAle</h2>
+<a id="a55b9a0b508364d598839b807610ff064" name="a55b9a0b508364d598839b807610ff064"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55b9a0b508364d598839b807610ff064">&#9670;&#160;</a></span>DarkIronAleData</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3a">DarkIronAle</a></td>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064">DarkIronAleData</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56" name="a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56"></a>GO_DARK_IRON_ALE_MUG&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05" name="a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05"></a>NPC_GRIM_PATRON&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217" name="a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217"></a>NPC_GUZZLING_PATRON&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d" name="a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d"></a>NPC_HAMMERED_PATRON&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79" name="a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79"></a>DATA_DARK_IRON_ALE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f" name="a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f"></a>DATA_DARK_IRON_ALE_DRINK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a" name="a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a"></a>DATA_DARK_IRON_ALE_HOME&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d" name="a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d"></a>DATA_DARK_IRON_ALE_REFORM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167" name="a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167"></a>DATA_DARK_IRON_ALE_DISBAND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26" name="a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26"></a>DATA_DARK_IRON_ALE_EMOTE&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79" name="a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79"></a>DATA_DARK_IRON_ALE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f" name="a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f"></a>DATA_DARK_IRON_ALE_DRINK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a" name="a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a"></a>DATA_DARK_IRON_ALE_HOME&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d" name="a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d"></a>DATA_DARK_IRON_ALE_REFORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167" name="a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167"></a>DATA_DARK_IRON_ALE_DISBAND&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26" name="a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26"></a>DATA_DARK_IRON_ALE_EMOTE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   44</span>{</div>
-<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a>       = 165578,</div>
-<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a>            = 9545,</div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a>        = 9547,</div>
-<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a>        = 9554,</div>
-<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a>         = 1,</div>
-<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a>   = 4,</div>
-<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a>    = 100,</div>
-<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a>  = 101,</div>
-<div class="line"><span class="lineno">   53</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a> = 102,</div>
-<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a>   = 103</div>
-<div class="line"><span class="lineno">   55</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_EMOTE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:54</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_REFORM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:52</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_DRINK</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:50</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a></div><div class="ttdeci">@ NPC_GRIM_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:46</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_DISBAND</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:53</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a></div><div class="ttdeci">@ GO_DARK_IRON_ALE_MUG</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:45</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aa9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:49</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_HOME</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:51</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a></div><div class="ttdeci">@ NPC_GUZZLING_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:47</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a36a96c1a3d77e47e3e4332fd34256e3aaef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a></div><div class="ttdeci">@ NPC_HAMMERED_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:48</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   67</span>{</div>
+<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a>         = 1,</div>
+<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a>   = 4,</div>
+<div class="line"><span class="lineno">   70</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a>    = 100,</div>
+<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a>  = 101,</div>
+<div class="line"><span class="lineno">   72</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a> = 102,</div>
+<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a>   = 103</div>
+<div class="line"><span class="lineno">   74</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0c8e360b423292ad77e031725c4afb26">DATA_DARK_IRON_ALE_EMOTE</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_EMOTE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:73</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a0f1523b656f48c960e69557d4299715d">DATA_DARK_IRON_ALE_REFORM</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_REFORM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:71</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a118fc8448595171cc4d636b82c057e3f">DATA_DARK_IRON_ALE_DRINK</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_DRINK</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:69</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a4fe2e46ea29fab13119f4ac60d21b167">DATA_DARK_IRON_ALE_DISBAND</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_DISBAND</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:72</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064a9883e65273fee0ac10957c432b731c79">DATA_DARK_IRON_ALE</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:68</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a55b9a0b508364d598839b807610ff064ae03f048a6a183a589228cbff35150b8a">DATA_DARK_IRON_ALE_HOME</a></div><div class="ttdeci">@ DATA_DARK_IRON_ALE_HOME</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:70</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a47a83b3a7eee5cb11315a17f5dbed3dc" name="a47a83b3a7eee5cb11315a17f5dbed3dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a47a83b3a7eee5cb11315a17f5dbed3dc">&#9670;&#160;</a></span>Distances</h2>
+<a id="ae72d854154e8b5ee6163ac74e11e53a0" name="ae72d854154e8b5ee6163ac74e11e53a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae72d854154e8b5ee6163ac74e11e53a0">&#9670;&#160;</a></span>DarkIronAlePatrons</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dc">Distances</a></td>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0">DarkIronAlePatrons</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62" name="a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62"></a>RADIUS_RING_OF_LAW&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71" name="a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71"></a>DISTANCE_EMPEROR_ROOM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df" name="a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df"></a>DISTANCE_DARK_IRON_ALE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8" name="a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8"></a>DISTANCE_VAULT_WARDER&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05" name="ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05"></a>NPC_GRIM_PATRON&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217" name="ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217"></a>NPC_GUZZLING_PATRON&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d" name="ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d"></a>NPC_HAMMERED_PATRON&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   36</span>{</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62">RADIUS_RING_OF_LAW</a>      = 80,</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71">DISTANCE_EMPEROR_ROOM</a>   = 125,</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df">DISTANCE_DARK_IRON_ALE</a>  = 20,</div>
-<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8">DISTANCE_VAULT_WARDER</a>   = 15</div>
-<div class="line"><span class="lineno">   41</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca45c8cb2cfc126efde444fcec67c4cb71">DISTANCE_EMPEROR_ROOM</a></div><div class="ttdeci">@ DISTANCE_EMPEROR_ROOM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:38</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dca85cf012f4d8537981c5bdfcea50ad5f8">DISTANCE_VAULT_WARDER</a></div><div class="ttdeci">@ DISTANCE_VAULT_WARDER</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:40</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcade7cc40d61a38a77844fadc76a813d62">RADIUS_RING_OF_LAW</a></div><div class="ttdeci">@ RADIUS_RING_OF_LAW</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:37</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a47a83b3a7eee5cb11315a17f5dbed3dcafd98c0bfeaf0f6f0f02f1c9233db40df">DISTANCE_DARK_IRON_ALE</a></div><div class="ttdeci">@ DISTANCE_DARK_IRON_ALE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:39</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>{</div>
+<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a>     = 9545,</div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a> = 9547,</div>
+<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a> = 9554</div>
+<div class="line"><span class="lineno">   64</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0a2970c9c616a2ae5e83b719614d898b05">NPC_GRIM_PATRON</a></div><div class="ttdeci">@ NPC_GRIM_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:61</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aee0404e3462d0a1aeb291d4e8ded3217">NPC_GUZZLING_PATRON</a></div><div class="ttdeci">@ NPC_GUZZLING_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:62</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ae72d854154e8b5ee6163ac74e11e53a0aef2e380da29ed2f1d6813b4ef5162f4d">NPC_HAMMERED_PATRON</a></div><div class="ttdeci">@ NPC_HAMMERED_PATRON</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:63</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a3705170b407247b451db528be151186d" name="a3705170b407247b451db528be151186d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3705170b407247b451db528be151186d">&#9670;&#160;</a></span>EventCounts</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186d">EventCounts</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f" name="a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f"></a>TOMB_BOSS_COUNT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969" name="a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969"></a>RELIC_COFFER_COUNT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc" name="a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc"></a>BAR_ALE_COUNT&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f">TOMB_BOSS_COUNT</a>    = 7,</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969">RELIC_COFFER_COUNT</a> = 12,</div>
+<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc">BAR_ALE_COUNT</a>      = 3</div>
+<div class="line"><span class="lineno">   51</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186da682236146cd7dcac4d6e54c8ac167ccc">BAR_ALE_COUNT</a></div><div class="ttdeci">@ BAR_ALE_COUNT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:50</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f">TOMB_BOSS_COUNT</a></div><div class="ttdeci">@ TOMB_BOSS_COUNT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:48</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dadf7d23a119d2aac3a6fd57e3b5f7c969">RELIC_COFFER_COUNT</a></div><div class="ttdeci">@ RELIC_COFFER_COUNT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:49</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -345,16 +403,11 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5" name="a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5"></a>GO_ARENA2&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777" name="a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777"></a>GO_ARENA3&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173" name="a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173"></a>GO_ARENA4&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0" name="a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0"></a>GO_SHADOW_LOCK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d" name="a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d"></a>GO_SHADOW_MECHANISM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb" name="a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb"></a>GO_SHADOW_GIANT_DOOR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9" name="a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9"></a>GO_SHADOW_DUMMY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60" name="a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60"></a>GO_BAR_KEG_SHOT&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7" name="a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7"></a>GO_BAR_KEG_TRAP&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f" name="a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f"></a>GO_BAR_DOOR&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74" name="a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74"></a>GO_TOMB_ENTER&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b" name="a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b"></a>GO_TOMB_EXIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a" name="a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a"></a>GO_LYCEUM&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7" name="a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7"></a>GO_SF_N&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693" name="a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693"></a>GO_SF_S&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245" name="a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245"></a>GO_GOLEM_ROOM_N&#160;</td><td class="fielddoc"></td></tr>
@@ -364,127 +417,183 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1" name="a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1"></a>GO_CHEST_SEVEN&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228" name="a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228"></a>GO_SECRET_DOOR&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500" name="a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500"></a>GO_SECRET_SAFE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56" name="a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56"></a>GO_DARK_IRON_ALE_MUG&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>{</div>
-<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a>               = 161525,</div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a>               = 161522,</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a>               = 161524,</div>
-<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a>               = 161523,</div>
-<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0">GO_SHADOW_LOCK</a>          = 161460,</div>
-<div class="line"><span class="lineno">   70</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d">GO_SHADOW_MECHANISM</a>     = 161461,</div>
-<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb">GO_SHADOW_GIANT_DOOR</a>    = 157923,</div>
-<div class="line"><span class="lineno">   72</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9">GO_SHADOW_DUMMY</a>         = 161516,</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a>         = 170607,</div>
-<div class="line"><span class="lineno">   74</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a>         = 171941,</div>
-<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a>             = 170571,</div>
-<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a>           = 170576,</div>
-<div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a>            = 170577,</div>
-<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a">GO_LYCEUM</a>               = 170558,</div>
-<div class="line"><span class="lineno">   79</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a>                 = 174745, <span class="comment">// Shadowforge Brazier North</span></div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a>                 = 174744, <span class="comment">// Shadowforge Brazier South</span></div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a>         = 170573, <span class="comment">// Magmus door North</span></div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a>         = 170574, <span class="comment">// Magmus door Soutsh</span></div>
-<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a>          = 170575, <span class="comment">// Throne door</span></div>
-<div class="line"><span class="lineno">   84</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a>     = 164869,</div>
-<div class="line"><span class="lineno">   85</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a>          = 169243,</div>
-<div class="line"><span class="lineno">   86</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a>          = 174553,</div>
-<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a>          = 161495,</div>
-<div class="line"><span class="lineno">   88</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0beb64733220e9e1424af57304589d0d">GO_SHADOW_MECHANISM</a></div><div class="ttdeci">@ GO_SHADOW_MECHANISM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:70</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a></div><div class="ttdeci">@ GO_ARENA3</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:67</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a></div><div class="ttdeci">@ GO_GOLEM_ROOM_N</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:81</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a></div><div class="ttdeci">@ GO_SECRET_DOOR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:86</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da28c03fee802e44ef180049280f6fdea0">GO_SHADOW_LOCK</a></div><div class="ttdeci">@ GO_SHADOW_LOCK</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:69</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da316617aceb3d492f16c01f94247809fb">GO_SHADOW_GIANT_DOOR</a></div><div class="ttdeci">@ GO_SHADOW_GIANT_DOOR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:71</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a></div><div class="ttdeci">@ GO_TOMB_EXIT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:77</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da566354caef84c7294e1bc6c2cd68c98a">GO_LYCEUM</a></div><div class="ttdeci">@ GO_LYCEUM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:78</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da57a064024f4034c9d4d3d690ba75f5b9">GO_SHADOW_DUMMY</a></div><div class="ttdeci">@ GO_SHADOW_DUMMY</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:72</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a></div><div class="ttdeci">@ GO_SF_S</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:80</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a></div><div class="ttdeci">@ GO_TOMB_ENTER</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:76</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a></div><div class="ttdeci">@ GO_ARENA2</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:66</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a></div><div class="ttdeci">@ GO_GOLEM_ROOM_S</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:82</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a></div><div class="ttdeci">@ GO_BAR_DOOR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:75</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a></div><div class="ttdeci">@ GO_SF_N</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:79</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a></div><div class="ttdeci">@ GO_BAR_KEG_SHOT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:73</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a></div><div class="ttdeci">@ GO_SECRET_SAFE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:87</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a></div><div class="ttdeci">@ GO_ARENA4</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:68</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a></div><div class="ttdeci">@ GO_ARENA1</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:65</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a></div><div class="ttdeci">@ GO_SPECTRAL_CHALICE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:84</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a></div><div class="ttdeci">@ GO_BAR_KEG_TRAP</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:74</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a></div><div class="ttdeci">@ GO_THRONE_ROOM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:83</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a></div><div class="ttdeci">@ GO_CHEST_SEVEN</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:85</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>{</div>
+<div class="line"><span class="lineno">   84</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a>               = 161525,</div>
+<div class="line"><span class="lineno">   85</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a>               = 161522,</div>
+<div class="line"><span class="lineno">   86</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a>               = 161524,</div>
+<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a>               = 161523,</div>
+<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a>         = 170607,</div>
+<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a>         = 171941,</div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a>             = 170571,</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a>           = 170576,</div>
+<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a>            = 170577,</div>
+<div class="line"><span class="lineno">   93</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a>                 = 174745, <span class="comment">// Shadowforge Brazier North</span></div>
+<div class="line"><span class="lineno">   94</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a>                 = 174744, <span class="comment">// Shadowforge Brazier South</span></div>
+<div class="line"><span class="lineno">   95</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a>         = 170573, <span class="comment">// Magmus door North</span></div>
+<div class="line"><span class="lineno">   96</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a>         = 170574, <span class="comment">// Magmus door South</span></div>
+<div class="line"><span class="lineno">   97</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a>          = 170575, <span class="comment">// Throne door</span></div>
+<div class="line"><span class="lineno">   98</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a>     = 164869,</div>
+<div class="line"><span class="lineno">   99</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a>          = 169243,</div>
+<div class="line"><span class="lineno">  100</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a>          = 174553,</div>
+<div class="line"><span class="lineno">  101</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a>          = 161495,</div>
+<div class="line"><span class="lineno">  102</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a>    = 165578</div>
+<div class="line"><span class="lineno">  103</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a></div><div class="ttdeci">@ GO_ARENA3</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:86</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a></div><div class="ttdeci">@ GO_GOLEM_ROOM_N</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:95</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a></div><div class="ttdeci">@ GO_SECRET_DOOR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:100</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a></div><div class="ttdeci">@ GO_TOMB_EXIT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:92</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a></div><div class="ttdeci">@ GO_SF_S</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:94</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a></div><div class="ttdeci">@ GO_TOMB_ENTER</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:91</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a></div><div class="ttdeci">@ GO_ARENA2</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:85</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da77f50a40445c6d6ae16dc1567f5c6e56">GO_DARK_IRON_ALE_MUG</a></div><div class="ttdeci">@ GO_DARK_IRON_ALE_MUG</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:102</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a></div><div class="ttdeci">@ GO_GOLEM_ROOM_S</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:96</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a></div><div class="ttdeci">@ GO_BAR_DOOR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:90</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a></div><div class="ttdeci">@ GO_SF_N</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:93</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a></div><div class="ttdeci">@ GO_BAR_KEG_SHOT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:88</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a></div><div class="ttdeci">@ GO_SECRET_SAFE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:101</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a></div><div class="ttdeci">@ GO_ARENA4</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:87</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a></div><div class="ttdeci">@ GO_ARENA1</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:84</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a></div><div class="ttdeci">@ GO_SPECTRAL_CHALICE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:98</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a></div><div class="ttdeci">@ GO_BAR_KEG_TRAP</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:89</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a></div><div class="ttdeci">@ GO_THRONE_ROOM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:97</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a></div><div class="ttdeci">@ GO_CHEST_SEVEN</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:99</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a1df2a0c7338a4dff24c5b303ccaf2e8b" name="a1df2a0c7338a4dff24c5b303ccaf2e8b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1df2a0c7338a4dff24c5b303ccaf2e8b">&#9670;&#160;</a></span>MiscData</h2>
+<a id="ad47b79d71ae7bc0d3c6d11e343859f17" name="ad47b79d71ae7bc0d3c6d11e343859f17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad47b79d71ae7bc0d3c6d11e343859f17">&#9670;&#160;</a></span>PersistentDataSlots</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8b">MiscData</a></td>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17">PersistentDataSlots</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12" name="a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12"></a>SPELL_STONED&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4" name="ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4"></a>PERSISTENT_RING_OF_LAW&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf" name="ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf"></a>PERSISTENT_VAULT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d" name="ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d"></a>PERSISTENT_BAR&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df" name="ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df"></a>PERSISTENT_TOMB_OF_SEVEN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e" name="ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e"></a>PERSISTENT_LYCEUM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5" name="ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5"></a>PERSISTENT_IRON_HALL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701" name="ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701"></a>PERSISTENT_PHALANX_ACTIVATED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803" name="ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803"></a>PERSISTENT_LOVE_POTION_EVENT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449" name="ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449"></a>MAX_PERSISTENT_DATA&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   91</span>{</div>
-<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a>    = 10255</div>
-<div class="line"><span class="lineno">   93</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8baf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a></div><div class="ttdeci">@ SPELL_STONED</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:92</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4">PERSISTENT_RING_OF_LAW</a>,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf">PERSISTENT_VAULT</a>,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d">PERSISTENT_BAR</a>,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df">PERSISTENT_TOMB_OF_SEVEN</a>,</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e">PERSISTENT_LYCEUM</a>,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5">PERSISTENT_IRON_HALL</a>,</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701">PERSISTENT_PHALANX_ACTIVATED</a>,</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803">PERSISTENT_LOVE_POTION_EVENT</a>,</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449">MAX_PERSISTENT_DATA</a></div>
+<div class="line"><span class="lineno">   44</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a26d0bf3d1dce388502921b491177bc4e">PERSISTENT_LYCEUM</a></div><div class="ttdeci">@ PERSISTENT_LYCEUM</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:39</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a46c6612b00bd80f9e622aef103d00701">PERSISTENT_PHALANX_ACTIVATED</a></div><div class="ttdeci">@ PERSISTENT_PHALANX_ACTIVATED</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:41</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6a0ff2ee2f63025970367c4dfd2364e4">PERSISTENT_RING_OF_LAW</a></div><div class="ttdeci">@ PERSISTENT_RING_OF_LAW</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:35</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a6f0cb928c00b40df4241701bcfdc72cf">PERSISTENT_VAULT</a></div><div class="ttdeci">@ PERSISTENT_VAULT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:36</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17a797a5f704b9de6f0f9fd9d82ac63b7a5">PERSISTENT_IRON_HALL</a></div><div class="ttdeci">@ PERSISTENT_IRON_HALL</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:40</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aa1d634ac23a5cf17f297abe945ac542d">PERSISTENT_BAR</a></div><div class="ttdeci">@ PERSISTENT_BAR</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:37</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17aaffe2f12fee3180b32c59d27e21d38df">PERSISTENT_TOMB_OF_SEVEN</a></div><div class="ttdeci">@ PERSISTENT_TOMB_OF_SEVEN</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:38</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ab2f30ea72e6d4af49cbcff9c35938803">PERSISTENT_LOVE_POTION_EVENT</a></div><div class="ttdeci">@ PERSISTENT_LOVE_POTION_EVENT</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:42</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ad47b79d71ae7bc0d3c6d11e343859f17ade8daf2d97d89b7bc637c9b5550e0449">MAX_PERSISTENT_DATA</a></div><div class="ttdeci">@ MAX_PERSISTENT_DATA</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:43</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="adf36a227ab379f05f5a368bc03d562e4" name="adf36a227ab379f05f5a368bc03d562e4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adf36a227ab379f05f5a368bc03d562e4">&#9670;&#160;</a></span>PrincessQuests</h2>
+<a id="a2f2591166460d6d958c50f3317939e22" name="a2f2591166460d6d958c50f3317939e22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f2591166460d6d958c50f3317939e22">&#9670;&#160;</a></span>Quests</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4">PrincessQuests</a></td>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22">Quests</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c" name="adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c"></a>PRINCESS_QUEST_HORDE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58" name="adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58"></a>PRINCESS_QUEST_ALLIANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f" name="a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f"></a>QUEST_THE_PRINCESS_SAVED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9" name="a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9"></a>QUEST_THE_PRINCESS_SURPRISE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   58</span>{</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c">PRINCESS_QUEST_HORDE</a>        = 4004,</div>
-<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58">PRINCESS_QUEST_ALLIANCE</a>     = 4363</div>
-<div class="line"><span class="lineno">   61</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4a371703e4398fd26a71f16370dd34598c">PRINCESS_QUEST_HORDE</a></div><div class="ttdeci">@ PRINCESS_QUEST_HORDE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:59</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#adf36a227ab379f05f5a368bc03d562e4ac5aed59a60c9958e1b40531628507e58">PRINCESS_QUEST_ALLIANCE</a></div><div class="ttdeci">@ PRINCESS_QUEST_ALLIANCE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:60</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
+<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f">QUEST_THE_PRINCESS_SAVED</a>    = 4004,</div>
+<div class="line"><span class="lineno">   79</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9">QUEST_THE_PRINCESS_SURPRISE</a> = 4363</div>
+<div class="line"><span class="lineno">   80</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a187dfc79c4098b879f30fc6c194e4cb9">QUEST_THE_PRINCESS_SURPRISE</a></div><div class="ttdeci">@ QUEST_THE_PRINCESS_SURPRISE</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:79</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a2f2591166460d6d958c50f3317939e22a6ef48c2d50047163a39f951201a2158f">QUEST_THE_PRINCESS_SAVED</a></div><div class="ttdeci">@ QUEST_THE_PRINCESS_SAVED</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:78</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="ab4d1592137d12427d186be538badd18b" name="ab4d1592137d12427d186be538badd18b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4d1592137d12427d186be538badd18b">&#9670;&#160;</a></span>Timers</h2>
+<a id="a261d077c430ccd1da070bf1a52807061" name="a261d077c430ccd1da070bf1a52807061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a261d077c430ccd1da070bf1a52807061">&#9670;&#160;</a></span>SchedulerGroups</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18b">Timers</a></td>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061">SchedulerGroups</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878" name="ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878"></a>TIMER_TOMBOFTHESEVEN&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8" name="ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8"></a>TIMER_TOMB_START&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0" name="ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0"></a>TIMER_TOMB_RESET&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8" name="a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8"></a>GROUP_TOMB_OF_SEVEN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6" name="a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6"></a>GROUP_TOMB_RESET&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878">TIMER_TOMBOFTHESEVEN</a> = 30000,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8">TIMER_TOMB_START</a>     = 1000,</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0">TIMER_TOMB_RESET</a>     = 15000</div>
-<div class="line"><span class="lineno">   33</span>};</div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba4cb0b071d1ddffe27c7ab479980858c8">TIMER_TOMB_START</a></div><div class="ttdeci">@ TIMER_TOMB_START</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:31</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba6b3ec32e239fee91d24a7eb20bb836a0">TIMER_TOMB_RESET</a></div><div class="ttdeci">@ TIMER_TOMB_RESET</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:32</div></div>
-<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#ab4d1592137d12427d186be538badd18ba7ec2c27b6e086d2819ca22cced393878">TIMER_TOMBOFTHESEVEN</a></div><div class="ttdeci">@ TIMER_TOMBOFTHESEVEN</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:30</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>{</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8">GROUP_TOMB_OF_SEVEN</a> = 1,</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6">GROUP_TOMB_RESET</a></div>
+<div class="line"><span class="lineno">   57</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061a8ecf8aa4effdb67ad939e77a0558d3c6">GROUP_TOMB_RESET</a></div><div class="ttdeci">@ GROUP_TOMB_RESET</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:56</div></div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a261d077c430ccd1da070bf1a52807061ab47007be15ee7b99cf4725d575462da8">GROUP_TOMB_OF_SEVEN</a></div><div class="ttdeci">@ GROUP_TOMB_OF_SEVEN</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:55</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a5bd342133be8c2137b831460acc9298c" name="a5bd342133be8c2137b831460acc9298c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bd342133be8c2137b831460acc9298c">&#9670;&#160;</a></span>Spells</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d0/d91/BattlegroundIC_8h.html#a5bd342133be8c2137b831460acc9298c">Spells</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12" name="a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12"></a>SPELL_STONED&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>{</div>
+<div class="line"><span class="lineno">  107</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a> = 10255</div>
+<div class="line"><span class="lineno">  108</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#a5bd342133be8c2137b831460acc9298caf94f02d8e9b9db817d1d6af1f8f31a12">SPELL_STONED</a></div><div class="ttdeci">@ SPELL_STONED</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:107</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aa80bce1d0ea05213c0d6c327126caf31" name="aa80bce1d0ea05213c0d6c327126caf31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa80bce1d0ea05213c0d6c327126caf31">&#9670;&#160;</a></span>Texts</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31">Texts</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5" name="aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5"></a>SAY_MAGMUS_WARNING&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  111</span>{</div>
+<div class="line"><span class="lineno">  112</span>    <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5">SAY_MAGMUS_WARNING</a> = 0</div>
+<div class="line"><span class="lineno">  113</span>};</div>
+<div class="ttc" id="ainstance__blackrock__depths_8cpp_html_aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5"><div class="ttname"><a href="../../d6/d61/instance__blackrock__depths_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ababfbfc690093e9b24ca53d9ada623d5">SAY_MAGMUS_WARNING</a></div><div class="ttdeci">@ SAY_MAGMUS_WARNING</div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:112</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -503,12 +612,12 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1015</span>{</div>
-<div class="line"><span class="lineno"> 1016</span>    <a class="code hl_define" href="../../dc/d03/InstanceMapScript_8h.html#a78044a95772db069981b463451a60613">RegisterInstanceScript</a>(<a class="code hl_struct" href="../../d3/dd6/structinstance__blackrock__depths.html">instance_blackrock_depths</a>, <a class="code hl_enumvalue" href="../../dc/d4b/AreaDefines_8h.html#a6d57376a08b6ff3944dd9a5930a492cba3481fdb4c8e70467ae48ab8985694192">MAP_BLACKROCK_DEPTHS</a>);</div>
-<div class="line"><span class="lineno"> 1017</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  904</span>{</div>
+<div class="line"><span class="lineno">  905</span>    <a class="code hl_define" href="../../dc/d03/InstanceMapScript_8h.html#a78044a95772db069981b463451a60613">RegisterInstanceScript</a>(<a class="code hl_struct" href="../../d3/dd6/structinstance__blackrock__depths.html">instance_blackrock_depths</a>, <a class="code hl_enumvalue" href="../../dc/d4b/AreaDefines_8h.html#a6d57376a08b6ff3944dd9a5930a492cba3481fdb4c8e70467ae48ab8985694192">MAP_BLACKROCK_DEPTHS</a>);</div>
+<div class="line"><span class="lineno">  906</span>}</div>
 <div class="ttc" id="aAreaDefines_8h_html_a6d57376a08b6ff3944dd9a5930a492cba3481fdb4c8e70467ae48ab8985694192"><div class="ttname"><a href="../../dc/d4b/AreaDefines_8h.html#a6d57376a08b6ff3944dd9a5930a492cba3481fdb4c8e70467ae48ab8985694192">MAP_BLACKROCK_DEPTHS</a></div><div class="ttdeci">@ MAP_BLACKROCK_DEPTHS</div><div class="ttdef"><b>Definition</b> AreaDefines.h:205</div></div>
 <div class="ttc" id="aInstanceMapScript_8h_html_a78044a95772db069981b463451a60613"><div class="ttname"><a href="../../dc/d03/InstanceMapScript_8h.html#a78044a95772db069981b463451a60613">RegisterInstanceScript</a></div><div class="ttdeci">#define RegisterInstanceScript(script_name, mapId)</div><div class="ttdef"><b>Definition</b> InstanceMapScript.h:45</div></div>
-<div class="ttc" id="astructinstance__blackrock__depths_html"><div class="ttname"><a href="../../d3/dd6/structinstance__blackrock__depths.html">instance_blackrock_depths</a></div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:131</div></div>
+<div class="ttc" id="astructinstance__blackrock__depths_html"><div class="ttname"><a href="../../d3/dd6/structinstance__blackrock__depths.html">instance_blackrock_depths</a></div><div class="ttdef"><b>Definition</b> instance_blackrock_depths.cpp:210</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00205">MAP_BLACKROCK_DEPTHS</a>, and <a class="el" href="../../#l00045">RegisterInstanceScript</a>.</p>
 
@@ -516,7 +625,62 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="acfd140067b7f0fa3a4040aa3656025a7" name="acfd140067b7f0fa3a4040aa3656025a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfd140067b7f0fa3a4040aa3656025a7">&#9670;&#160;</a></span>PacifySpectator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void PacifySpectator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/dd5/classCreature.html">Creature</a> *&#160;</td>
+          <td class="paramname"><em>spectator</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{</div>
+<div class="line"><span class="lineno">  182</span>    spectator-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">SetFaction</a>(<a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a6eb1dd10c71bf7c8b404bdd499a5b34dad3a82608e2e8110f920b4caabf717f98">FACTION_NEUTRAL</a>);</div>
+<div class="line"><span class="lineno">  183</span>    spectator-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">SetReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  184</span>}</div>
+<div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a></div><div class="ttdeci">@ REACT_DEFENSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:574</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a6eb1dd10c71bf7c8b404bdd499a5b34dad3a82608e2e8110f920b4caabf717f98"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a6eb1dd10c71bf7c8b404bdd499a5b34dad3a82608e2e8110f920b4caabf717f98">FACTION_NEUTRAL</a></div><div class="ttdeci">@ FACTION_NEUTRAL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:28</div></div>
+<div class="ttc" id="aclassCreature_html_acb27b2a3a09a2a9c520fba6ba2c69c4e"><div class="ttname"><a href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">Creature::SetReactState</a></div><div class="ttdeci">void SetReactState(ReactStates state)</div><div class="ttdoc">A creature can have 3 ReactStates : Agressive, Passive, Neutral.</div><div class="ttdef"><b>Definition</b> Creature.h:99</div></div>
+<div class="ttc" id="aclassUnit_html_a2579e2b71959daec99048b4bcf7f6bf3"><div class="ttname"><a href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">Unit::SetFaction</a></div><div class="ttdeci">void SetFaction(uint32 faction)</div><div class="ttdef"><b>Definition</b> Unit.cpp:6933</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00028">FACTION_NEUTRAL</a>, <a class="el" href="../../#l00574">REACT_DEFENSIVE</a>, <a class="el" href="../../#l06933">Unit::SetFaction()</a>, and <a class="el" href="../../#l00099">Creature::SetReactState()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>, and <a class="el" href="../../#l00466">instance_blackrock_depths::SetData()</a>.</p>
+
+</div>
+</div>
 <h2 class="groupheader">Variable Documentation</h2>
+<a id="abee6dca52033a25918c505558124c8ec" name="abee6dca52033a25918c505558124c8ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abee6dca52033a25918c505558124c8ec">&#9670;&#160;</a></span>CenterOfRingOfLaw</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const CenterOfRingOfLaw = { 595.289f, -186.56f }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  125</span>{ 595.289f, -186.56f };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
+
+</div>
+</div>
 <a id="a412286b689bd324fedd65ddd8dde8afb" name="a412286b689bd324fedd65ddd8dde8afb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a412286b689bd324fedd65ddd8dde8afb">&#9670;&#160;</a></span>creatureData</h2>
 
@@ -530,22 +694,66 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">=</div>
 <div class="line">{</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a> },</div>
-<div class="line">    { 0,                  0          }</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a>,       <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a>     },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a0457636e3c241d693230c910cbcf59a2">NPC_EMPEROR</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a731ec3330374d9b5e05f24997a1f0843">DATA_EMPEROR</a>   },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ab1495713a6e4ec455d6f1ce236e5f345">NPC_PHALANX</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a0dc5ebdada9aea4b10a9898cc7b8dd1b">DATA_PHALANX</a>   },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7d39badd86318209108b1e92e0ee5c6a">NPC_MAGMUS</a>,               <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9fb326c720c1561a09349777f0aeb6b0">DATA_MAGMUS</a>    },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a826a36794e050b5e28524bd893f19265">NPC_GOLEM_LORD_ARGELMACH</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa84c03c5750e8a27ba381a557782ee9b">DATA_ARGELMACH</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a4f91d0e6048cc929f518f54464a0c735">NPC_ANGERREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a">DATA_ANGERREL</a>  },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aef90501940b6f6dd507f0efb636ea89d">NPC_SEETHREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c">DATA_SEETHREL</a>  },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aab03fceddc14d7a2e01e7d39dc0c34e1">NPC_DOPEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa">DATA_DOPEREL</a>   },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ac6425b5169a576b9d0d0434838762839">NPC_GLOOMREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153">DATA_GLOOMREL</a>  },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3e21968d52df0e895e9ec41fe757e868">NPC_VILEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8">DATA_VILEREL</a>   },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7a1f6ea2e74eb57eb0f0cd16fab2adae">NPC_HATEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be">DATA_HATEREL</a>   },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3d8e0e38aa4a063429df3da1ce62f6fe">NPC_DOOMREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec">DATA_DOOMREL</a>   },</div>
+<div class="line">    { 0,                        0              }</div>
 <div class="line">}</div>
-<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a></div><div class="ttdeci">@ NPC_COREN_DIREBREW</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:113</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a0457636e3c241d693230c910cbcf59a2"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a0457636e3c241d693230c910cbcf59a2">NPC_EMPEROR</a></div><div class="ttdeci">@ NPC_EMPEROR</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:112</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a></div><div class="ttdeci">@ NPC_COREN_DIREBREW</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:133</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a3d8e0e38aa4a063429df3da1ce62f6fe"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3d8e0e38aa4a063429df3da1ce62f6fe">NPC_DOOMREL</a></div><div class="ttdeci">@ NPC_DOOMREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:120</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a3e21968d52df0e895e9ec41fe757e868"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3e21968d52df0e895e9ec41fe757e868">NPC_VILEREL</a></div><div class="ttdeci">@ NPC_VILEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:117</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a4f91d0e6048cc929f518f54464a0c735"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a4f91d0e6048cc929f518f54464a0c735">NPC_ANGERREL</a></div><div class="ttdeci">@ NPC_ANGERREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:114</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a7a1f6ea2e74eb57eb0f0cd16fab2adae"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7a1f6ea2e74eb57eb0f0cd16fab2adae">NPC_HATEREL</a></div><div class="ttdeci">@ NPC_HATEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:116</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a7d39badd86318209108b1e92e0ee5c6a"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7d39badd86318209108b1e92e0ee5c6a">NPC_MAGMUS</a></div><div class="ttdeci">@ NPC_MAGMUS</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:144</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08a826a36794e050b5e28524bd893f19265"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a826a36794e050b5e28524bd893f19265">NPC_GOLEM_LORD_ARGELMACH</a></div><div class="ttdeci">@ NPC_GOLEM_LORD_ARGELMACH</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:130</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08aab03fceddc14d7a2e01e7d39dc0c34e1"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aab03fceddc14d7a2e01e7d39dc0c34e1">NPC_DOPEREL</a></div><div class="ttdeci">@ NPC_DOPEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:115</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08ab1495713a6e4ec455d6f1ce236e5f345"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ab1495713a6e4ec455d6f1ce236e5f345">NPC_PHALANX</a></div><div class="ttdeci">@ NPC_PHALANX</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:113</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08ac6425b5169a576b9d0d0434838762839"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ac6425b5169a576b9d0d0434838762839">NPC_GLOOMREL</a></div><div class="ttdeci">@ NPC_GLOOMREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:119</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08aef90501940b6f6dd507f0efb636ea89d"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aef90501940b6f6dd507f0efb636ea89d">NPC_SEETHREL</a></div><div class="ttdeci">@ NPC_SEETHREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:118</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a0dc5ebdada9aea4b10a9898cc7b8dd1b"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a0dc5ebdada9aea4b10a9898cc7b8dd1b">DATA_PHALANX</a></div><div class="ttdeci">@ DATA_PHALANX</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:48</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153">DATA_GLOOMREL</a></div><div class="ttdeci">@ DATA_GLOOMREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:92</div></div>
 <div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a></div><div class="ttdeci">@ DATA_COREN</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:75</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   96</span>{</div>
-<div class="line"><span class="lineno">   97</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a> },</div>
-<div class="line"><span class="lineno">   98</span>    { 0,                  0          }</div>
-<div class="line"><span class="lineno">   99</span>};</div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a731ec3330374d9b5e05f24997a1f0843"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a731ec3330374d9b5e05f24997a1f0843">DATA_EMPEROR</a></div><div class="ttdeci">@ DATA_EMPEROR</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:47</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a">DATA_ANGERREL</a></div><div class="ttdeci">@ DATA_ANGERREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:89</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be">DATA_HATEREL</a></div><div class="ttdeci">@ DATA_HATEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:94</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa">DATA_DOPEREL</a></div><div class="ttdeci">@ DATA_DOPEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:91</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a9fb326c720c1561a09349777f0aeb6b0"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9fb326c720c1561a09349777f0aeb6b0">DATA_MAGMUS</a></div><div class="ttdeci">@ DATA_MAGMUS</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:73</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec">DATA_DOOMREL</a></div><div class="ttdeci">@ DATA_DOOMREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:95</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22aa84c03c5750e8a27ba381a557782ee9b"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa84c03c5750e8a27ba381a557782ee9b">DATA_ARGELMACH</a></div><div class="ttdeci">@ DATA_ARGELMACH</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:88</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c">DATA_SEETHREL</a></div><div class="ttdeci">@ DATA_SEETHREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:90</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8">DATA_VILEREL</a></div><div class="ttdeci">@ DATA_VILEREL</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:93</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  129</span>{</div>
+<div class="line"><span class="lineno">  130</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a283bc2fe696da85674ec2e76057dd1e7">NPC_COREN_DIREBREW</a>,       <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a>     },</div>
+<div class="line"><span class="lineno">  131</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a0457636e3c241d693230c910cbcf59a2">NPC_EMPEROR</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a731ec3330374d9b5e05f24997a1f0843">DATA_EMPEROR</a>   },</div>
+<div class="line"><span class="lineno">  132</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ab1495713a6e4ec455d6f1ce236e5f345">NPC_PHALANX</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a0dc5ebdada9aea4b10a9898cc7b8dd1b">DATA_PHALANX</a>   },</div>
+<div class="line"><span class="lineno">  133</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7d39badd86318209108b1e92e0ee5c6a">NPC_MAGMUS</a>,               <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9fb326c720c1561a09349777f0aeb6b0">DATA_MAGMUS</a>    },</div>
+<div class="line"><span class="lineno">  134</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a826a36794e050b5e28524bd893f19265">NPC_GOLEM_LORD_ARGELMACH</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa84c03c5750e8a27ba381a557782ee9b">DATA_ARGELMACH</a> },</div>
+<div class="line"><span class="lineno">  135</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a4f91d0e6048cc929f518f54464a0c735">NPC_ANGERREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a">DATA_ANGERREL</a>  },</div>
+<div class="line"><span class="lineno">  136</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aef90501940b6f6dd507f0efb636ea89d">NPC_SEETHREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c">DATA_SEETHREL</a>  },</div>
+<div class="line"><span class="lineno">  137</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aab03fceddc14d7a2e01e7d39dc0c34e1">NPC_DOPEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa">DATA_DOPEREL</a>   },</div>
+<div class="line"><span class="lineno">  138</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ac6425b5169a576b9d0d0434838762839">NPC_GLOOMREL</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153">DATA_GLOOMREL</a>  },</div>
+<div class="line"><span class="lineno">  139</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3e21968d52df0e895e9ec41fe757e868">NPC_VILEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8">DATA_VILEREL</a>   },</div>
+<div class="line"><span class="lineno">  140</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a7a1f6ea2e74eb57eb0f0cd16fab2adae">NPC_HATEREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be">DATA_HATEREL</a>   },</div>
+<div class="line"><span class="lineno">  141</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a3d8e0e38aa4a063429df3da1ce62f6fe">NPC_DOOMREL</a>,              <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec">DATA_DOOMREL</a>   },</div>
+<div class="line"><span class="lineno">  142</span>    { 0,                        0              }</div>
+<div class="line"><span class="lineno">  143</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00050">WaypointMovementGenerator&lt; Creature &gt;::DoInitialize()</a>, <a class="el" href="../../#l03118">Creature::GetScriptId()</a>, <a class="el" href="../../#l01189">BfWGGameObjectBuilding::Init()</a>, <a class="el" href="../../#l00132">instance_blackrock_depths::instance_blackrock_depths()</a>, <a class="el" href="../../#l01996">ConditionMgr::isConditionTypeValid()</a>, <a class="el" href="../../#l02574">ObjectMgr::LoadCreatureDataFromDB()</a>, and <a class="el" href="../../#l00204">InstanceScript::LoadObjectData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00050">WaypointMovementGenerator&lt; Creature &gt;::DoInitialize()</a>, <a class="el" href="../../#l03118">Creature::GetScriptId()</a>, <a class="el" href="../../#l01189">BfWGGameObjectBuilding::Init()</a>, <a class="el" href="../../#l00211">instance_blackrock_depths::instance_blackrock_depths()</a>, <a class="el" href="../../#l01996">ConditionMgr::isConditionTypeValid()</a>, <a class="el" href="../../#l02574">ObjectMgr::LoadCreatureDataFromDB()</a>, and <a class="el" href="../../#l00204">InstanceScript::LoadObjectData()</a>.</p>
 
 </div>
 </div>
-<a id="abc40b58c1d6068b25a1fe4fc855d423c" name="abc40b58c1d6068b25a1fe4fc855d423c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc40b58c1d6068b25a1fe4fc855d423c">&#9670;&#160;</a></span>MAX_ENCOUNTER</h2>
+<a id="a9434c453c2ee6af0eef449509aa33b9a" name="a9434c453c2ee6af0eef449509aa33b9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9434c453c2ee6af0eef449509aa33b9a">&#9670;&#160;</a></span>DISTANCE_ARGELMACH_ADDS</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -554,7 +762,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr auto MAX_ENCOUNTER = 6</td>
+          <td class="memname">constexpr float DISTANCE_ARGELMACH_ADDS = 10.0f</td>
         </tr>
       </table>
   </td>
@@ -564,7 +772,255 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00170">instance_vault_of_archavon::instance_vault_of_archavon_InstanceMapScript::GetGuidData()</a>, <a class="el" href="../../#l00105">instance_zulaman::instance_zulaman_InstanceMapScript::Initialize()</a>, <a class="el" href="../../#l00048">instance_onyxias_lair::instance_onyxias_lair_InstanceMapScript::Initialize()</a>, <a class="el" href="../../#l00040">instance_pit_of_saron::instance_pit_of_saron_InstanceScript::Initialize()</a>, <a class="el" href="../../#l00074">instance_halls_of_stone::instance_halls_of_stone_InstanceMapScript::Initialize()</a>, <a class="el" href="../../#l00054">instance_ahnkahet::instance_ahnkahet_InstanceScript::instance_ahnkahet_InstanceScript()</a>, <a class="el" href="../../#l00066">instance_forge_of_souls::instance_forge_of_souls_InstanceScript::instance_forge_of_souls_InstanceScript()</a>, <a class="el" href="../../#l00052">instance_gruuls_lair::instance_gruuls_lair_InstanceMapScript::instance_gruuls_lair_InstanceMapScript()</a>, <a class="el" href="../../#l00203">instance_halls_of_reflection::instance_halls_of_reflection()</a>, <a class="el" href="../../#l00069">instance_magisters_terrace::instance_magisters_terrace_InstanceMapScript::instance_magisters_terrace_InstanceMapScript()</a>, <a class="el" href="../../#l00041">instance_magtheridons_lair::instance_magtheridons_lair_InstanceMapScript::instance_magtheridons_lair_InstanceMapScript()</a>, <a class="el" href="../../#l00037">instance_mechanar::instance_mechanar_InstanceMapScript::instance_mechanar_InstanceMapScript()</a>, <a class="el" href="../../#l00058">instance_molten_core::instance_molten_core()</a>, <a class="el" href="../../#l00033">instance_the_botanica::instance_the_botanica_InstanceMapScript::instance_the_botanica_InstanceMapScript()</a>, <a class="el" href="../../#l00061">instance_the_eye::instance_the_eye_InstanceMapScript::instance_the_eye_InstanceMapScript()</a>, <a class="el" href="../../#l00134">instance_trial_of_the_champion::instance_trial_of_the_champion_InstanceMapScript::instance_trial_of_the_champion_InstanceMapScript()</a>, <a class="el" href="../../#l00227">instance_ulduar::instance_ulduar_InstanceMapScript::instance_ulduar_InstanceMapScript()</a>, <a class="el" href="../../#l00049">instance_pit_of_saron::instance_pit_of_saron_InstanceScript::IsEncounterInProgress()</a>, <a class="el" href="../../#l00089">instance_halls_of_stone::instance_halls_of_stone_InstanceMapScript::IsEncounterInProgress()</a>, <a class="el" href="../../#l00554">instance_ulduar::instance_ulduar_InstanceMapScript::IsEncounterInProgress()</a>, <a class="el" href="../../#l00072">instance_utgarde_keep::instance_utgarde_keep_InstanceMapScript::IsEncounterInProgress()</a>, <a class="el" href="../../#l00135">instance_vault_of_archavon::instance_vault_of_archavon_InstanceMapScript::IsEncounterInProgress()</a>, <a class="el" href="../../#l00891">instance_blackrock_depths::Load()</a>, <a class="el" href="../../#l00058">instance_vault_of_archavon::instance_vault_of_archavon_InstanceMapScript::OnPlayerEnter()</a>, <a class="el" href="../../#l00590">instance_ulduar::instance_ulduar_InstanceMapScript::SetBossState()</a>, <a class="el" href="../../#l00230">instance_halls_of_stone::instance_halls_of_stone_InstanceMapScript::SetData()</a>, and <a class="el" href="../../#l00071">instance_vault_of_archavon::instance_vault_of_archavon_InstanceMapScript::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00466">instance_blackrock_depths::SetData()</a>.</p>
+
+</div>
+</div>
+<a id="abb535ba202284fb3b85fd987fae87485" name="abb535ba202284fb3b85fd987fae87485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb535ba202284fb3b85fd987fae87485">&#9670;&#160;</a></span>DISTANCE_DARK_IRON_ALE</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float DISTANCE_DARK_IRON_ALE = 20.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00354">instance_blackrock_depths::OnGameObjectCreate()</a>.</p>
+
+</div>
+</div>
+<a id="a70d30dc34562cf6c0cdc107d97d7803a" name="a70d30dc34562cf6c0cdc107d97d7803a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70d30dc34562cf6c0cdc107d97d7803a">&#9670;&#160;</a></span>DISTANCE_EMPEROR_ROOM</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float DISTANCE_EMPEROR_ROOM = 125.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
+
+</div>
+</div>
+<a id="a96b2ceb854a5118c71f03fb2b324d08c" name="a96b2ceb854a5118c71f03fb2b324d08c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96b2ceb854a5118c71f03fb2b324d08c">&#9670;&#160;</a></span>DISTANCE_TOMB_AGGRO</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float DISTANCE_TOMB_AGGRO = 130.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00828">instance_blackrock_depths::ReleaseNextTombBoss()</a>.</p>
+
+</div>
+</div>
+<a id="a913d602d9018fef19159907e82af28e8" name="a913d602d9018fef19159907e82af28e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a913d602d9018fef19159907e82af28e8">&#9670;&#160;</a></span>DISTANCE_VAULT_WARDER</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float DISTANCE_VAULT_WARDER = 15.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
+
+</div>
+</div>
+<a id="a42efdc4a4ec44c262525c156ecd84e52" name="a42efdc4a4ec44c262525c156ecd84e52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42efdc4a4ec44c262525c156ecd84e52">&#9670;&#160;</a></span>DoomgripSpawnPosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const DoomgripSpawnPosition = { 821.905f, -338.382f, -50.134f, 3.78736f }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  123</span>{ 821.905f, -338.382f, -50.134f, 3.78736f };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00466">instance_blackrock_depths::SetData()</a>.</p>
+
+</div>
+</div>
+<a id="a0495993c7fb6a46dd207320d7179afba" name="a0495993c7fb6a46dd207320d7179afba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0495993c7fb6a46dd207320d7179afba">&#9670;&#160;</a></span>EmperorSpawnPosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const EmperorSpawnPosition = { 1380.52f, -831.0f, 115.0f }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  126</span>{ 1380.52f, -831.0f, 115.0f };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
+
+</div>
+</div>
+<a id="a1461582839e3b7fdbb7397e5d2086e31" name="a1461582839e3b7fdbb7397e5d2086e31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1461582839e3b7fdbb7397e5d2086e31">&#9670;&#160;</a></span>gameObjectData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/dfb/structObjectData.html">ObjectData</a> const gameObjectData[]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adb192726b0c70f2b1a8e9c8a849f7b14">DATA_ARENA1</a>          },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab549265e9a148c5f7a9c03c6f07115d1">DATA_ARENA2</a>          },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa64b5ba2ccf7b78093412a8051a4cae8">DATA_ARENA3</a>          },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad52ecae8e6baa0483641ffd628de6b39">DATA_ARENA4</a>          },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90af78ef23785cabaecdb5eb97cec220">DATA_GO_BAR_KEG</a>      },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad8d51c3a06c2c1a588c392f6edf238ba">DATA_GO_BAR_KEG_TRAP</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a>,         <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22afbd01ac29718f113ae811e86d78ceb70">DATA_GO_BAR_DOOR</a>     },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a>,       <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a70c8da1cd9b57403f342381ee09838aa">DATA_TOMB_ENTER</a>      },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a>,        <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab41a07d6937b14c58145e3a05462d6a1">DATA_TOMB_EXIT</a>       },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adfb826ef2f0cd733615ba1974417bcdd">DATA_TOMB_CHEST</a>      },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ace3beec4204e7970ce4f0d60c7f88eae">DATA_SF_BRAZIER_N</a>    },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adc7caf597f1cc358437f568f979073f3">DATA_SF_BRAZIER_S</a>    },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac56e520c600555a3556d141c310a957d">DATA_GOLEM_DOOR_N</a>    },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac4b24491dd9bf6de185bcac2a288ede4">DATA_GOLEM_DOOR_S</a>    },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22acc35e4f1fce7a20dd5f125c2a9af5fc1">DATA_THRONE_DOOR</a>     },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab9b7798b3c47976f0a6c456c5f7a42bf">DATA_GO_CHALICE</a>      },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a37a4f687d27baa3fdfe4276435ed3536">DATA_SECRET_DOOR</a>     },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9c469c8e7de82de5844ae66f172b0e4a">DATA_SECRET_SAFE</a>     },</div>
+<div class="line">    { 0,                   0                    }</div>
+<div class="line">}</div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a37a4f687d27baa3fdfe4276435ed3536"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a37a4f687d27baa3fdfe4276435ed3536">DATA_SECRET_DOOR</a></div><div class="ttdeci">@ DATA_SECRET_DOOR</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:99</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a70c8da1cd9b57403f342381ee09838aa"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a70c8da1cd9b57403f342381ee09838aa">DATA_TOMB_ENTER</a></div><div class="ttdeci">@ DATA_TOMB_ENTER</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:96</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a90af78ef23785cabaecdb5eb97cec220"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90af78ef23785cabaecdb5eb97cec220">DATA_GO_BAR_KEG</a></div><div class="ttdeci">@ DATA_GO_BAR_KEG</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:55</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22a9c469c8e7de82de5844ae66f172b0e4a"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9c469c8e7de82de5844ae66f172b0e4a">DATA_SECRET_SAFE</a></div><div class="ttdeci">@ DATA_SECRET_SAFE</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:100</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22aa64b5ba2ccf7b78093412a8051a4cae8"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa64b5ba2ccf7b78093412a8051a4cae8">DATA_ARENA3</a></div><div class="ttdeci">@ DATA_ARENA3</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:52</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ab41a07d6937b14c58145e3a05462d6a1"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab41a07d6937b14c58145e3a05462d6a1">DATA_TOMB_EXIT</a></div><div class="ttdeci">@ DATA_TOMB_EXIT</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:97</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ab549265e9a148c5f7a9c03c6f07115d1"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab549265e9a148c5f7a9c03c6f07115d1">DATA_ARENA2</a></div><div class="ttdeci">@ DATA_ARENA2</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:51</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ab9b7798b3c47976f0a6c456c5f7a42bf"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab9b7798b3c47976f0a6c456c5f7a42bf">DATA_GO_CHALICE</a></div><div class="ttdeci">@ DATA_GO_CHALICE</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:58</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ac4b24491dd9bf6de185bcac2a288ede4"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac4b24491dd9bf6de185bcac2a288ede4">DATA_GOLEM_DOOR_S</a></div><div class="ttdeci">@ DATA_GOLEM_DOOR_S</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:61</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ac56e520c600555a3556d141c310a957d"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac56e520c600555a3556d141c310a957d">DATA_GOLEM_DOOR_N</a></div><div class="ttdeci">@ DATA_GOLEM_DOOR_N</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:60</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22acc35e4f1fce7a20dd5f125c2a9af5fc1"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22acc35e4f1fce7a20dd5f125c2a9af5fc1">DATA_THRONE_DOOR</a></div><div class="ttdeci">@ DATA_THRONE_DOOR</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:63</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ace3beec4204e7970ce4f0d60c7f88eae"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ace3beec4204e7970ce4f0d60c7f88eae">DATA_SF_BRAZIER_N</a></div><div class="ttdeci">@ DATA_SF_BRAZIER_N</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:65</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ad52ecae8e6baa0483641ffd628de6b39"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad52ecae8e6baa0483641ffd628de6b39">DATA_ARENA4</a></div><div class="ttdeci">@ DATA_ARENA4</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:53</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22ad8d51c3a06c2c1a588c392f6edf238ba"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad8d51c3a06c2c1a588c392f6edf238ba">DATA_GO_BAR_KEG_TRAP</a></div><div class="ttdeci">@ DATA_GO_BAR_KEG_TRAP</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:56</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22adb192726b0c70f2b1a8e9c8a849f7b14"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adb192726b0c70f2b1a8e9c8a849f7b14">DATA_ARENA1</a></div><div class="ttdeci">@ DATA_ARENA1</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:50</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22adc7caf597f1cc358437f568f979073f3"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adc7caf597f1cc358437f568f979073f3">DATA_SF_BRAZIER_S</a></div><div class="ttdeci">@ DATA_SF_BRAZIER_S</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:66</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22adfb826ef2f0cd733615ba1974417bcdd"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adfb826ef2f0cd733615ba1974417bcdd">DATA_TOMB_CHEST</a></div><div class="ttdeci">@ DATA_TOMB_CHEST</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:98</div></div>
+<div class="ttc" id="ablackrock__depths_8h_html_afb6eb4f28419b652027fad41104a6d22afbd01ac29718f113ae811e86d78ceb70"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22afbd01ac29718f113ae811e86d78ceb70">DATA_GO_BAR_DOOR</a></div><div class="ttdeci">@ DATA_GO_BAR_DOOR</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:57</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  146</span>{</div>
+<div class="line"><span class="lineno">  147</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9fad4d2f68fdc1d04d865354612bea88">GO_ARENA1</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adb192726b0c70f2b1a8e9c8a849f7b14">DATA_ARENA1</a>          },</div>
+<div class="line"><span class="lineno">  148</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da75dd726037c229b408d0046eae174ad5">GO_ARENA2</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab549265e9a148c5f7a9c03c6f07115d1">DATA_ARENA2</a>          },</div>
+<div class="line"><span class="lineno">  149</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0cfd4f0672b5c1752d2ca45cb72f0777">GO_ARENA3</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa64b5ba2ccf7b78093412a8051a4cae8">DATA_ARENA3</a>          },</div>
+<div class="line"><span class="lineno">  150</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9c8d9260941b3d5afd00d20f77424173">GO_ARENA4</a>,           <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad52ecae8e6baa0483641ffd628de6b39">DATA_ARENA4</a>          },</div>
+<div class="line"><span class="lineno">  151</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da91d3c74f14a8b1c561b784a5b5fe1d60">GO_BAR_KEG_SHOT</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90af78ef23785cabaecdb5eb97cec220">DATA_GO_BAR_KEG</a>      },</div>
+<div class="line"><span class="lineno">  152</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad2df80e2061b2c748ec12a30383df1c7">GO_BAR_KEG_TRAP</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad8d51c3a06c2c1a588c392f6edf238ba">DATA_GO_BAR_KEG_TRAP</a> },</div>
+<div class="line"><span class="lineno">  153</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8410a3425b6bb7f2c09d5abfd401857f">GO_BAR_DOOR</a>,         <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22afbd01ac29718f113ae811e86d78ceb70">DATA_GO_BAR_DOOR</a>     },</div>
+<div class="line"><span class="lineno">  154</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da5fae4c2826067b7bd60c13ab69521b74">GO_TOMB_ENTER</a>,       <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a70c8da1cd9b57403f342381ee09838aa">DATA_TOMB_ENTER</a>      },</div>
+<div class="line"><span class="lineno">  155</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da37bc99dd7faef5845e24826a9941d74b">GO_TOMB_EXIT</a>,        <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab41a07d6937b14c58145e3a05462d6a1">DATA_TOMB_EXIT</a>       },</div>
+<div class="line"><span class="lineno">  156</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad7eeda94a7e9bbc50d9bd4f704fc2af1">GO_CHEST_SEVEN</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adfb826ef2f0cd733615ba1974417bcdd">DATA_TOMB_CHEST</a>      },</div>
+<div class="line"><span class="lineno">  157</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da8830dd443251198606307ce6fac9c1b7">GO_SF_N</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ace3beec4204e7970ce4f0d60c7f88eae">DATA_SF_BRAZIER_N</a>    },</div>
+<div class="line"><span class="lineno">  158</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da581ccca3d2d71e0ac9a2e91ae56bc693">GO_SF_S</a>,             <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adc7caf597f1cc358437f568f979073f3">DATA_SF_BRAZIER_S</a>    },</div>
+<div class="line"><span class="lineno">  159</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da0d7eb7d39a40882570104963c64eb245">GO_GOLEM_ROOM_N</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac56e520c600555a3556d141c310a957d">DATA_GOLEM_DOOR_N</a>    },</div>
+<div class="line"><span class="lineno">  160</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da7ca7a5ce0c9e36f907816fce694bfa83">GO_GOLEM_ROOM_S</a>,     <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac4b24491dd9bf6de185bcac2a288ede4">DATA_GOLEM_DOOR_S</a>    },</div>
+<div class="line"><span class="lineno">  161</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3dad40807a367a7f24dc81cebe86c29173f">GO_THRONE_ROOM</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22acc35e4f1fce7a20dd5f125c2a9af5fc1">DATA_THRONE_DOOR</a>     },</div>
+<div class="line"><span class="lineno">  162</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3daae0f4e6408e4f32858c3301fd48aea0a">GO_SPECTRAL_CHALICE</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab9b7798b3c47976f0a6c456c5f7a42bf">DATA_GO_CHALICE</a>      },</div>
+<div class="line"><span class="lineno">  163</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da1d4cdb028fd5eb1ecea20bef8512f228">GO_SECRET_DOOR</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a37a4f687d27baa3fdfe4276435ed3536">DATA_SECRET_DOOR</a>     },</div>
+<div class="line"><span class="lineno">  164</span>    { <a class="code hl_enumvalue" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da9b8228d10e6c6ceedb8584b443aad500">GO_SECRET_SAFE</a>,      <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9c469c8e7de82de5844ae66f172b0e4a">DATA_SECRET_SAFE</a>     },</div>
+<div class="line"><span class="lineno">  165</span>    { 0,                   0                    }</div>
+<div class="line"><span class="lineno">  166</span>};</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l02300">GameObject::GetScriptId()</a>, <a class="el" href="../../#l00211">instance_blackrock_depths::instance_blackrock_depths()</a>, and <a class="el" href="../../#l00204">InstanceScript::LoadObjectData()</a>.</p>
+
+</div>
+</div>
+<a id="a6d590d3864567c57ef46b054323ed90f" name="a6d590d3864567c57ef46b054323ed90f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d590d3864567c57ef46b054323ed90f">&#9670;&#160;</a></span>GrimstonePosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const GrimstonePosition = { 625.559f, -205.618f, -52.735f, 2.609f }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  124</span>{ 625.559f, -205.618f, -52.735f, 2.609f };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00466">instance_blackrock_depths::SetData()</a>.</p>
+
+</div>
+</div>
+<a id="a1ec1afb4af60908c08408d9dda03ca47" name="a1ec1afb4af60908c08408d9dda03ca47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ec1afb4af60908c08408d9dda03ca47">&#9670;&#160;</a></span>RADIUS_RING_OF_LAW</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float RADIUS_RING_OF_LAW = 80.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
 
 </div>
 </div>
@@ -584,13 +1040,53 @@ Variables</h2></td></tr>
 <div class="line">    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e">NPC_DIREBREW_MINION</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a> },</div>
 <div class="line">    { 0,                   0          }</div>
 <div class="line">}</div>
-<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e">NPC_DIREBREW_MINION</a></div><div class="ttdeci">@ NPC_DIREBREW_MINION</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:114</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  102</span>{</div>
-<div class="line"><span class="lineno">  103</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e">NPC_DIREBREW_MINION</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a> },</div>
-<div class="line"><span class="lineno">  104</span>    { 0,                   0          }</div>
-<div class="line"><span class="lineno">  105</span>};</div>
+<div class="ttc" id="ablackrock__depths_8h_html_a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e">NPC_DIREBREW_MINION</a></div><div class="ttdeci">@ NPC_DIREBREW_MINION</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:134</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  175</span>{</div>
+<div class="line"><span class="lineno">  176</span>    { <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08aa81b5937e4fec033246e4f4f2cad391e">NPC_DIREBREW_MINION</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a38ce179d25dc3db7fd1b2e6ccb0f148d">DATA_COREN</a> },</div>
+<div class="line"><span class="lineno">  177</span>    { 0,                   0          }</div>
+<div class="line"><span class="lineno">  178</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00132">instance_blackrock_depths::instance_blackrock_depths()</a>, and <a class="el" href="../../#l00391">InstanceScript::SetSummoner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00211">instance_blackrock_depths::instance_blackrock_depths()</a>, and <a class="el" href="../../#l00391">InstanceScript::SetSummoner()</a>.</p>
+
+</div>
+</div>
+<a id="a772d0d52d4859ad995e845ee2f9f95f4" name="a772d0d52d4859ad995e845ee2f9f95f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a772d0d52d4859ad995e845ee2f9f95f4">&#9670;&#160;</a></span>TombBossData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html#a3705170b407247b451db528be151186dac1471cd7630cf198e32bbea8550e7a4f">TOMB_BOSS_COUNT</a>&gt; const TombBossData</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a">DATA_ANGERREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c">DATA_SEETHREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa">DATA_DOPEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153">DATA_GLOOMREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8">DATA_VILEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be">DATA_HATEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec">DATA_DOOMREL</a></div>
+<div class="line">}</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  170</span>{</div>
+<div class="line"><span class="lineno">  171</span>    <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a">DATA_ANGERREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c">DATA_SEETHREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa">DATA_DOPEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153">DATA_GLOOMREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8">DATA_VILEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be">DATA_HATEREL</a>, <a class="code hl_enumvalue" href="../../d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec">DATA_DOOMREL</a></div>
+<div class="line"><span class="lineno">  172</span>};</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00850">instance_blackrock_depths::IsTombOfSevenIdle()</a>, <a class="el" href="../../#l00828">instance_blackrock_depths::ReleaseNextTombBoss()</a>, and <a class="el" href="../../#l00868">instance_blackrock_depths::TombOfSevenReset()</a>.</p>
+
+</div>
+</div>
+<a id="ab5ee9d8b7d1a733ed9ab5d0018a97adb" name="ab5ee9d8b7d1a733ed9ab5d0018a97adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5ee9d8b7d1a733ed9ab5d0018a97adb">&#9670;&#160;</a></span>VaultWarderCenter</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df4/structPosition.html">Position</a> const VaultWarderCenter = { 813.5f, -348.0f }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  122</span>{ 813.5f, -348.0f };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00278">instance_blackrock_depths::OnCreatureCreate()</a>.</p>
 
 </div>
 </div>
@@ -600,7 +1096,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_ddeb450e5fe586f747c0635391d1d1d6.html">EasternKingdoms</a></li><li class="navelem"><a class="el" href="../../dir_ee257430e29f6025af1a91f2d4e4e3f4.html">BlackrockMountain</a></li><li class="navelem"><a class="el" href="../../dir_27480f4b138219461115b0c89185026b.html">BlackrockDepths</a></li><li class="navelem"><a class="el" href="../../d6/d61/instance__blackrock__depths_8cpp.html">instance_blackrock_depths.cpp</a></li>
-    <li class="footer">Generated on Sun Nov 29 2026 14:56:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:07:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

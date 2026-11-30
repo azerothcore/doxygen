@@ -93,6 +93,11 @@ var WorldDatabase_8h =
       [ "WORLD_INS_GAMEOBJECT_ADDON", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ae4477972ea439fcf4d07ca5e2edee113", null ],
       [ "WORLD_UPD_VERSION", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a403c809e928615ea146d13f34139ba5b", null ],
       [ "WORLD_DEL_SPAWNGROUP_MEMBER", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a10e78db672cf81d7d31eeb493b63eb56", null ],
+      [ "WORLD_UPD_BATTLEGROUND_TEMPLATE_MIN_PLAYERS", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ab467682dfd0fea3d9d762f9a2183dd31", null ],
+      [ "WORLD_UPD_BATTLEGROUND_TEMPLATE_MAX_PLAYERS", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a003768126349df5ca02c8967f9bb301a", null ],
+      [ "WORLD_UPD_BATTLEGROUND_TEMPLATE_MIN_LEVEL", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a197b326d9a755008675b3e35c4f0d73f", null ],
+      [ "WORLD_UPD_BATTLEGROUND_TEMPLATE_MAX_LEVEL", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a0669d805da4a7cf7cc74d93e3f9421b7", null ],
+      [ "WORLD_UPD_BATTLEGROUND_TEMPLATE_WEIGHT", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ab79724a13408512816b9737d1e4a6220", null ],
       [ "MAX_WORLDDATABASE_STATEMENTS", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a25d26e54be2da5b12f47064961479460", null ]
     ] ]
 ];

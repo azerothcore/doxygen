@@ -7,6 +7,7 @@ var cs__script__loader_8cpp =
     [ "AddSC_autobroadcast_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a1d398e7e3a10b992b1d0a10671683d46", null ],
     [ "AddSC_bag_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a8fa1e803122341d611168b2b62fde4e5", null ],
     [ "AddSC_ban_commandscript", "d5/d1c/cs__script__loader_8cpp.html#aac8ae57b7b7f9ef5cb5aa2975ef444ff", null ],
+    [ "AddSC_battleground_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a0ed79dc5d2c7a9dfb1ee86635a6d4175", null ],
     [ "AddSC_bf_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a55cfeb06fb5af5d31e3c2627d0db8da8", null ],
     [ "AddSC_cache_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a293f65606c1750692d4046d4fe4c4adc", null ],
     [ "AddSC_cast_commandscript", "d5/d1c/cs__script__loader_8cpp.html#a7b374923a29bdbff68b6e78d2ef4a3e0", null ],

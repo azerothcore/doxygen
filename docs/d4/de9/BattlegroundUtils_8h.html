@@ -107,15 +107,35 @@ $(document).ready(function(){initNavTree('d4/de9/BattlegroundUtils_8h.html','../
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">BattlegroundUtils.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Battleground.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Duration.h</a>&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:aff5315088bb8721d54e15c9bec7ceaea" id="r_aff5315088bb8721d54e15c9bec7ceaea"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaea">RandomBGCheckMapMinPlayersMode</a> : uint32 { <br />
+&#160;&#160;<a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_OFF</a> = 0
+, <br />
+&#160;&#160;<a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_MATCH_SIZE</a> = 1
+, <br />
+&#160;&#160;<a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_DEMAND</a> = 2
+<br />
+ }</td></tr>
+<tr class="separator:aff5315088bb8721d54e15c9bec7ceaea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ab22bdb52b0357434faced9df19db9d81" id="r_ab22bdb52b0357434faced9df19db9d81"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#ab22bdb52b0357434faced9df19db9d81">GetMinPlayersPerTeam</a> (<a class="el" href="../../df/da7/classBattleground.html">Battleground</a> *bg, <a class="el" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> const *bracketEntry)</td></tr>
@@ -126,7 +146,37 @@ Functions</h2></td></tr>
 <tr class="separator:af53c21824efaa861a3f953af0546b971"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4f1f14bf9f8aa1f20c72525eeaf88798" id="r_a4f1f14bf9f8aa1f20c72525eeaf88798"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a> const * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a> (std::vector&lt; <a class="el" href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a> const * &gt; const &amp;candidates, <a class="el" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> const *bracketEntry, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxPlayersPerTeam)</td></tr>
 <tr class="separator:a4f1f14bf9f8aa1f20c72525eeaf88798"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab18bdcf84b1d7f1439eca702892b76a4" id="r_ab18bdcf84b1d7f1439eca702892b76a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> matchedPlayersPerTeam, <a class="el" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> const &amp;demand, <a class="el" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a> now, <a class="el" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a> demandWindow)</td></tr>
+<tr class="separator:ab18bdcf84b1d7f1439eca702892b76a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="aff5315088bb8721d54e15c9bec7ceaea" name="aff5315088bb8721d54e15c9bec7ceaea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff5315088bb8721d54e15c9bec7ceaea">&#9670;&#160;</a></span>RandomBGCheckMapMinPlayersMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaea">RandomBGCheckMapMinPlayersMode</a> : <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79" name="aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79"></a>RANDOM_BG_CHECK_MAP_MIN_PLAYERS_OFF&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda" name="aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda"></a>RANDOM_BG_CHECK_MAP_MIN_PLAYERS_MATCH_SIZE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84" name="aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84"></a>RANDOM_BG_CHECK_MAP_MIN_PLAYERS_DEMAND&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
+<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_OFF</a>         = 0,</div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_MATCH_SIZE</a>  = 1,</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_DEMAND</a>      = 2</div>
+<div class="line"><span class="lineno">   32</span>};</div>
+<div class="ttc" id="aBattlegroundUtils_8h_html_aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84"><div class="ttname"><a href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa247e73bc85277c2d802ea1721d70bf84">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_DEMAND</a></div><div class="ttdeci">@ RANDOM_BG_CHECK_MAP_MIN_PLAYERS_DEMAND</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.h:31</div></div>
+<div class="ttc" id="aBattlegroundUtils_8h_html_aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79"><div class="ttname"><a href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaa30568af288e0f4210c1960c8e8317c79">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_OFF</a></div><div class="ttdeci">@ RANDOM_BG_CHECK_MAP_MIN_PLAYERS_OFF</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.h:29</div></div>
+<div class="ttc" id="aBattlegroundUtils_8h_html_aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda"><div class="ttname"><a href="../../d4/de9/BattlegroundUtils_8h.html#aff5315088bb8721d54e15c9bec7ceaeaadcccb4543c4797f9e1c2c1fac240dcda">RANDOM_BG_CHECK_MAP_MIN_PLAYERS_MATCH_SIZE</a></div><div class="ttdeci">@ RANDOM_BG_CHECK_MAP_MIN_PLAYERS_MATCH_SIZE</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.h:30</div></div>
+</div><!-- fragment -->
+</div>
+</div>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a4f1f14bf9f8aa1f20c72525eeaf88798" name="a4f1f14bf9f8aa1f20c72525eeaf88798"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4f1f14bf9f8aa1f20c72525eeaf88798">&#9670;&#160;</a></span>FilterRandomBGCandidates()</h2>
@@ -165,32 +215,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   52</span>{</div>
-<div class="line"><span class="lineno">   53</span>    <span class="comment">// A match can&#39;t grow past the queue&#39;s cap, and maps needing more fill up from the queue once started.</span></div>
-<div class="line"><span class="lineno">   54</span>    <span class="keywordflow">if</span> (playersPerTeam &gt;= maxPlayersPerTeam)</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">return</span> candidates;</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    std::vector&lt;BattlegroundTemplate const*&gt; fitting;</div>
-<div class="line"><span class="lineno">   58</span>    <span class="keywordtype">bool</span> hasWeight = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a> <span class="keyword">const</span>* bgTemplate : candidates)</div>
-<div class="line"><span class="lineno">   61</span>    {</div>
-<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(bgTemplate, bracketEntry) &gt; playersPerTeam)</div>
-<div class="line"><span class="lineno">   63</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   64</span> </div>
-<div class="line"><span class="lineno">   65</span>        fitting.push_back(bgTemplate);</div>
-<div class="line"><span class="lineno">   66</span>        hasWeight |= bgTemplate-&gt;Weight &gt; 0;</div>
-<div class="line"><span class="lineno">   67</span>    }</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>    <span class="comment">// A zero-weight map is never picked next to weighted ones, so it must not become the only choice either.</span></div>
-<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">return</span> hasWeight ? fitting : candidates;</div>
-<div class="line"><span class="lineno">   71</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:43</div></div>
-<div class="ttc" id="astructBattlegroundTemplate_html"><div class="ttname"><a href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a></div><div class="ttdef"><b>Definition</b> BattlegroundMgr.h:46</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
+<div class="line"><span class="lineno">   54</span>    <span class="comment">// A match can&#39;t grow past the queue&#39;s cap, and maps needing more fill up from the queue once started.</span></div>
+<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">if</span> (playersPerTeam &gt;= maxPlayersPerTeam)</div>
+<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">return</span> candidates;</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>    std::vector&lt;BattlegroundTemplate const*&gt; fitting;</div>
+<div class="line"><span class="lineno">   59</span>    <span class="keywordtype">bool</span> hasWeight = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a> <span class="keyword">const</span>* bgTemplate : candidates)</div>
+<div class="line"><span class="lineno">   62</span>    {</div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(bgTemplate, bracketEntry) &gt; playersPerTeam)</div>
+<div class="line"><span class="lineno">   64</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>        fitting.push_back(bgTemplate);</div>
+<div class="line"><span class="lineno">   67</span>        hasWeight |= bgTemplate-&gt;Weight &gt; 0;</div>
+<div class="line"><span class="lineno">   68</span>    }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>    <span class="comment">// A zero-weight map is never picked next to weighted ones, so it must not become the only choice either.</span></div>
+<div class="line"><span class="lineno">   71</span>    <span class="keywordflow">return</span> hasWeight ? fitting : candidates;</div>
+<div class="line"><span class="lineno">   72</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:44</div></div>
+<div class="ttc" id="astructBattlegroundTemplate_html"><div class="ttname"><a href="../../de/dc0/structBattlegroundTemplate.html">BattlegroundTemplate</a></div><div class="ttdef"><b>Definition</b> BattlegroundMgr.h:47</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00043">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00915">BattlegroundMgr::GetRandomBG()</a>, <a class="el" href="../../#l00113">TEST_F()</a>, <a class="el" href="../../#l00120">TEST_F()</a>, <a class="el" href="../../#l00106">TEST_F()</a>, <a class="el" href="../../#l00096">TEST_F()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00129">TEST_F()</a>, <a class="el" href="../../#l00152">TEST_F()</a>, and <a class="el" href="../../#l00088">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00933">BattlegroundMgr::GetRandomBG()</a>, <a class="el" href="../../#l00113">TEST_F()</a>, <a class="el" href="../../#l00120">TEST_F()</a>, <a class="el" href="../../#l00106">TEST_F()</a>, <a class="el" href="../../#l00192">TEST_F()</a>, <a class="el" href="../../#l00096">TEST_F()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00129">TEST_F()</a>, <a class="el" href="../../#l00152">TEST_F()</a>, <a class="el" href="../../#l00163">TEST_F()</a>, and <a class="el" href="../../#l00088">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -209,20 +259,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> perBg = 0;</div>
-<div class="line"><span class="lineno">   30</span>    <span class="keywordflow">switch</span> (bgTypeId)</div>
-<div class="line"><span class="lineno">   31</span>    {</div>
-<div class="line"><span class="lineno">   32</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a31595c32354087d7dff5c08e291c2a9c">BATTLEGROUND_AV</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   33</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a117184e14f6dd8735bfb869a017801ac">BATTLEGROUND_WS</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   34</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2acfb3cfbf4efce33f7dfe06964c79188d">BATTLEGROUND_AB</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a2a39aa0c545f62059a6d02bed55cd185">BATTLEGROUND_EY</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ac86b2f76ec73f994a93e5b74eabb75ab">BATTLEGROUND_SA</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   37</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a0bbe26d588c3dbd56c898f29589caabf">BATTLEGROUND_IC</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a>); <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   38</span>        <span class="keywordflow">default</span>: <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   39</span>    }</div>
-<div class="line"><span class="lineno">   40</span>    <span class="keywordflow">return</span> perBg ? perBg : <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>);</div>
-<div class="line"><span class="lineno">   41</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> perBg = 0;</div>
+<div class="line"><span class="lineno">   31</span>    <span class="keywordflow">switch</span> (bgTypeId)</div>
+<div class="line"><span class="lineno">   32</span>    {</div>
+<div class="line"><span class="lineno">   33</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a31595c32354087d7dff5c08e291c2a9c">BATTLEGROUND_AV</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   34</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a117184e14f6dd8735bfb869a017801ac">BATTLEGROUND_WS</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2acfb3cfbf4efce33f7dfe06964c79188d">BATTLEGROUND_AB</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a2a39aa0c545f62059a6d02bed55cd185">BATTLEGROUND_EY</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   37</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ac86b2f76ec73f994a93e5b74eabb75ab">BATTLEGROUND_SA</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   38</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a0bbe26d588c3dbd56c898f29589caabf">BATTLEGROUND_IC</a>: perBg = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a>); <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   39</span>        <span class="keywordflow">default</span>: <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   40</span>    }</div>
+<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">return</span> perBg ? perBg : <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>);</div>
+<div class="line"><span class="lineno">   42</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2a0bbe26d588c3dbd56c898f29589caabf"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a0bbe26d588c3dbd56c898f29589caabf">BATTLEGROUND_IC</a></div><div class="ttdeci">@ BATTLEGROUND_IC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3748</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2a117184e14f6dd8735bfb869a017801ac"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a117184e14f6dd8735bfb869a017801ac">BATTLEGROUND_WS</a></div><div class="ttdeci">@ BATTLEGROUND_WS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3738</div></div>
@@ -230,18 +280,18 @@ Functions</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2a31595c32354087d7dff5c08e291c2a9c"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a31595c32354087d7dff5c08e291c2a9c">BATTLEGROUND_AV</a></div><div class="ttdeci">@ BATTLEGROUND_AV</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3737</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2ac86b2f76ec73f994a93e5b74eabb75ab"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ac86b2f76ec73f994a93e5b74eabb75ab">BATTLEGROUND_SA</a></div><div class="ttdeci">@ BATTLEGROUND_SA</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3745</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2acfb3cfbf4efce33f7dfe06964c79188d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2acfb3cfbf4efce33f7dfe06964c79188d">BATTLEGROUND_AB</a></div><div class="ttdeci">@ BATTLEGROUND_AB</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3739</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:273</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:272</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:269</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:267</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</div><div class="ttdef"><b>Definition</b> WorldConfig.h:270</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</div><div class="ttdef"><b>Definition</b> WorldConfig.h:268</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:271</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a07f6ca2d05afb9f6f8709e7c044cc52c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:272</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:271</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac0dea0338b7e10d4b9366f37b50dc443">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:268</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:266</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae489f1f62e0bfc31743bfaefa9ecaf1c">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</div><div class="ttdef"><b>Definition</b> WorldConfig.h:269</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af28feef00fad755ecb3a6a2a2f5d4158">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</div><div class="ttdef"><b>Definition</b> WorldConfig.h:267</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0af292dee34ff6eef46d24191b356e43a4">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:270</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03739">BATTLEGROUND_AB</a>, <a class="el" href="../../#l03737">BATTLEGROUND_AV</a>, <a class="el" href="../../#l03743">BATTLEGROUND_EY</a>, <a class="el" href="../../#l03748">BATTLEGROUND_IC</a>, <a class="el" href="../../#l03745">BATTLEGROUND_SA</a>, <a class="el" href="../../#l03738">BATTLEGROUND_WS</a>, <a class="el" href="../../#l00267">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00270">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a>, <a class="el" href="../../#l00268">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a>, <a class="el" href="../../#l00271">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a>, <a class="el" href="../../#l00273">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a>, <a class="el" href="../../#l00272">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00269">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03739">BATTLEGROUND_AB</a>, <a class="el" href="../../#l03737">BATTLEGROUND_AV</a>, <a class="el" href="../../#l03743">BATTLEGROUND_EY</a>, <a class="el" href="../../#l03748">BATTLEGROUND_IC</a>, <a class="el" href="../../#l03745">BATTLEGROUND_SA</a>, <a class="el" href="../../#l03738">BATTLEGROUND_WS</a>, <a class="el" href="../../#l00266">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00269">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AB</a>, <a class="el" href="../../#l00267">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_AV</a>, <a class="el" href="../../#l00270">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_EY</a>, <a class="el" href="../../#l00272">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_IC</a>, <a class="el" href="../../#l00271">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00268">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_WS</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00248">Battleground::GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00011">GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00043">GetRandomBGMinPlayersPerTeam()</a>, <a class="el" href="../../#l00166">TEST_F()</a>, <a class="el" href="../../#l00152">TEST_F()</a>, and <a class="el" href="../../#l00183">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00248">Battleground::GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00012">GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>, <a class="el" href="../../#l00166">TEST_F()</a>, <a class="el" href="../../#l00152">TEST_F()</a>, and <a class="el" href="../../#l00183">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -270,30 +320,80 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   12</span>{</div>
-<div class="line"><span class="lineno">   13</span>    <span class="comment">// The problem addressed here is that methods such as bg-&gt;GetMinLevel() and bg-&gt;GetMaxLevel() have a different meaning</span></div>
-<div class="line"><span class="lineno">   14</span>    <span class="comment">// according to whether the BG is a template (then it&#39;s the value from the `battleground_template` table)</span></div>
-<div class="line"><span class="lineno">   15</span>    <span class="comment">// or if it&#39;s the real BG (then it&#39;s the specific bracket minimum level, e.g. &quot;60&quot; for &quot;60-69&quot;).</span></div>
-<div class="line"><span class="lineno">   16</span> </div>
-<div class="line"><span class="lineno">   17</span>    <span class="keywordflow">if</span> (!bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#acf16b3c5055b8a424e5f67cf471c5764">isTemplate</a>() || bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a8ca3356d984db0c5b6e09d61cf7a406c">isArena</a>())</div>
-<div class="line"><span class="lineno">   18</span>    {</div>
-<div class="line"><span class="lineno">   19</span>        <span class="keywordflow">return</span> bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a2def9e5daf5fcb029686b8000111ba5f">GetMinPlayersPerTeam</a>();</div>
-<div class="line"><span class="lineno">   20</span>    }</div>
-<div class="line"><span class="lineno">   21</span> </div>
-<div class="line"><span class="lineno">   22</span>    <span class="keyword">auto</span> lowLevelsOverride = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a>(bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#adfd6af85ad435ecdab7129e810ba2319">GetBgTypeID</a>());</div>
-<div class="line"><span class="lineno">   23</span> </div>
-<div class="line"><span class="lineno">   24</span>    <span class="keywordflow">return</span> (lowLevelsOverride &amp;&amp; !<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a>(bracketEntry)) ? lowLevelsOverride : bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a2def9e5daf5fcb029686b8000111ba5f">GetMinPlayersPerTeam</a>();</div>
-<div class="line"><span class="lineno">   25</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_a37cb97319fde2ce5eaaef583591063a9"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a></div><div class="ttdeci">uint32 GetLowLevelsMinPlayersOverride(BattlegroundTypeId bgTypeId)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:27</div></div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_a69774be2ec2b2e6e5600dc598b68425a"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a></div><div class="ttdeci">static bool IsMaxLevelBracket(PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:5</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   13</span>{</div>
+<div class="line"><span class="lineno">   14</span>    <span class="comment">// The problem addressed here is that methods such as bg-&gt;GetMinLevel() and bg-&gt;GetMaxLevel() have a different meaning</span></div>
+<div class="line"><span class="lineno">   15</span>    <span class="comment">// according to whether the BG is a template (then it&#39;s the value from the `battleground_template` table)</span></div>
+<div class="line"><span class="lineno">   16</span>    <span class="comment">// or if it&#39;s the real BG (then it&#39;s the specific bracket minimum level, e.g. &quot;60&quot; for &quot;60-69&quot;).</span></div>
+<div class="line"><span class="lineno">   17</span> </div>
+<div class="line"><span class="lineno">   18</span>    <span class="keywordflow">if</span> (!bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#acf16b3c5055b8a424e5f67cf471c5764">isTemplate</a>() || bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a8ca3356d984db0c5b6e09d61cf7a406c">isArena</a>())</div>
+<div class="line"><span class="lineno">   19</span>    {</div>
+<div class="line"><span class="lineno">   20</span>        <span class="keywordflow">return</span> bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a2def9e5daf5fcb029686b8000111ba5f">GetMinPlayersPerTeam</a>();</div>
+<div class="line"><span class="lineno">   21</span>    }</div>
+<div class="line"><span class="lineno">   22</span> </div>
+<div class="line"><span class="lineno">   23</span>    <span class="keyword">auto</span> lowLevelsOverride = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a>(bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#adfd6af85ad435ecdab7129e810ba2319">GetBgTypeID</a>());</div>
+<div class="line"><span class="lineno">   24</span> </div>
+<div class="line"><span class="lineno">   25</span>    <span class="keywordflow">return</span> (lowLevelsOverride &amp;&amp; !<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a>(bracketEntry)) ? lowLevelsOverride : bg-&gt;<a class="code hl_function" href="../../df/da7/classBattleground.html#a2def9e5daf5fcb029686b8000111ba5f">GetMinPlayersPerTeam</a>();</div>
+<div class="line"><span class="lineno">   26</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_a37cb97319fde2ce5eaaef583591063a9"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a></div><div class="ttdeci">uint32 GetLowLevelsMinPlayersOverride(BattlegroundTypeId bgTypeId)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:28</div></div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_a69774be2ec2b2e6e5600dc598b68425a"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a></div><div class="ttdeci">static bool IsMaxLevelBracket(PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:6</div></div>
 <div class="ttc" id="aclassBattleground_html_a2def9e5daf5fcb029686b8000111ba5f"><div class="ttname"><a href="../../df/da7/classBattleground.html#a2def9e5daf5fcb029686b8000111ba5f">Battleground::GetMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetMinPlayersPerTeam() const</div><div class="ttdef"><b>Definition</b> Battleground.cpp:248</div></div>
 <div class="ttc" id="aclassBattleground_html_a8ca3356d984db0c5b6e09d61cf7a406c"><div class="ttname"><a href="../../df/da7/classBattleground.html#a8ca3356d984db0c5b6e09d61cf7a406c">Battleground::isArena</a></div><div class="ttdeci">bool isArena() const</div><div class="ttdef"><b>Definition</b> Battleground.h:413</div></div>
 <div class="ttc" id="aclassBattleground_html_acf16b3c5055b8a424e5f67cf471c5764"><div class="ttname"><a href="../../df/da7/classBattleground.html#acf16b3c5055b8a424e5f67cf471c5764">Battleground::isTemplate</a></div><div class="ttdeci">bool isTemplate() const</div><div class="ttdef"><b>Definition</b> Battleground.h:342</div></div>
 <div class="ttc" id="aclassBattleground_html_adfd6af85ad435ecdab7129e810ba2319"><div class="ttname"><a href="../../df/da7/classBattleground.html#adfd6af85ad435ecdab7129e810ba2319">Battleground::GetBgTypeID</a></div><div class="ttdeci">BattlegroundTypeId GetBgTypeID(bool GetRandom=false) const</div><div class="ttdef"><b>Definition</b> Battleground.h:330</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00330">Battleground::GetBgTypeID()</a>, <a class="el" href="../../#l00027">GetLowLevelsMinPlayersOverride()</a>, <a class="el" href="../../#l00248">Battleground::GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00413">Battleground::isArena()</a>, <a class="el" href="../../#l00005">IsMaxLevelBracket()</a>, and <a class="el" href="../../#l00342">Battleground::isTemplate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00330">Battleground::GetBgTypeID()</a>, <a class="el" href="../../#l00028">GetLowLevelsMinPlayersOverride()</a>, <a class="el" href="../../#l00248">Battleground::GetMinPlayersPerTeam()</a>, <a class="el" href="../../#l00413">Battleground::isArena()</a>, <a class="el" href="../../#l00006">IsMaxLevelBracket()</a>, and <a class="el" href="../../#l00342">Battleground::isTemplate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01044">BattlegroundQueue::BattlegroundQueueAnnouncerUpdate()</a>, <a class="el" href="../../#l00789">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l01122">BattlegroundQueue::SendMessageBGQueue()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00191">TEST_F()</a>, <a class="el" href="../../#l00099">TEST_F()</a>, <a class="el" href="../../#l00121">TEST_F()</a>, <a class="el" href="../../#l00086">TEST_F()</a>, and <a class="el" href="../../#l00111">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01054">BattlegroundQueue::BattlegroundQueueAnnouncerUpdate()</a>, <a class="el" href="../../#l00793">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l01132">BattlegroundQueue::SendMessageBGQueue()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00191">TEST_F()</a>, <a class="el" href="../../#l00099">TEST_F()</a>, <a class="el" href="../../#l00121">TEST_F()</a>, <a class="el" href="../../#l00086">TEST_F()</a>, and <a class="el" href="../../#l00111">TEST_F()</a>.</p>
+
+</div>
+</div>
+<a id="ab18bdcf84b1d7f1439eca702892b76a4" name="ab18bdcf84b1d7f1439eca702892b76a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab18bdcf84b1d7f1439eca702892b76a4">&#9670;&#160;</a></span>GetRandomBGDemandPlayersPerTeam()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> GetRandomBGDemandPlayersPerTeam </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>matchedPlayersPerTeam</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> const &amp;&#160;</td>
+          <td class="paramname"><em>demand</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>&#160;</td>
+          <td class="paramname"><em>now</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>&#160;</td>
+          <td class="paramname"><em>demandWindow</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   75</span>{</div>
+<div class="line"><span class="lineno">   76</span>    <span class="keywordflow">if</span> (now - demand.RecordedAt &gt; demandWindow)</div>
+<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">return</span> matchedPlayersPerTeam;</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">return</span> std::max(matchedPlayersPerTeam, demand.PeakPlayersPerTeam);</div>
+<div class="line"><span class="lineno">   80</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00037">RandomBGDemand::PeakPlayersPerTeam</a>, and <a class="el" href="../../#l00038">RandomBGDemand::RecordedAt</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00793">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l00183">TEST_F()</a>, <a class="el" href="../../#l00192">TEST_F()</a>, <a class="el" href="../../#l00175">TEST_F()</a>, and <a class="el" href="../../#l00163">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -322,16 +422,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   44</span>{</div>
-<div class="line"><span class="lineno">   45</span>    <span class="comment">// Mirrors Battleground::GetMinPlayersPerTeam on the created BG, whose type stays BATTLEGROUND_RB.</span></div>
-<div class="line"><span class="lineno">   46</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lowLevelsOverride = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ade253b1a8546a255cdccefa700b60300">BATTLEGROUND_RB</a>);</div>
-<div class="line"><span class="lineno">   47</span>    <span class="keywordflow">return</span> (lowLevelsOverride &amp;&amp; !<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a>(bracketEntry)) ? lowLevelsOverride : bgTemplate-&gt;MinPlayersPerTeam;</div>
-<div class="line"><span class="lineno">   48</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
+<div class="line"><span class="lineno">   46</span>    <span class="comment">// Mirrors Battleground::GetMinPlayersPerTeam on the created BG, whose type stays BATTLEGROUND_RB.</span></div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lowLevelsOverride = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a37cb97319fde2ce5eaaef583591063a9">GetLowLevelsMinPlayersOverride</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ade253b1a8546a255cdccefa700b60300">BATTLEGROUND_RB</a>);</div>
+<div class="line"><span class="lineno">   48</span>    <span class="keywordflow">return</span> (lowLevelsOverride &amp;&amp; !<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a69774be2ec2b2e6e5600dc598b68425a">IsMaxLevelBracket</a>(bracketEntry)) ? lowLevelsOverride : bgTemplate-&gt;MinPlayersPerTeam;</div>
+<div class="line"><span class="lineno">   49</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2ade253b1a8546a255cdccefa700b60300"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2ade253b1a8546a255cdccefa700b60300">BATTLEGROUND_RB</a></div><div class="ttdeci">@ BATTLEGROUND_RB</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3749</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03749">BATTLEGROUND_RB</a>, <a class="el" href="../../#l00027">GetLowLevelsMinPlayersOverride()</a>, <a class="el" href="../../#l00005">IsMaxLevelBracket()</a>, and <a class="el" href="../../#l00048">BattlegroundTemplate::MinPlayersPerTeam</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03749">BATTLEGROUND_RB</a>, <a class="el" href="../../#l00028">GetLowLevelsMinPlayersOverride()</a>, <a class="el" href="../../#l00006">IsMaxLevelBracket()</a>, and <a class="el" href="../../#l00049">BattlegroundTemplate::MinPlayersPerTeam</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00129">TEST_F()</a>, and <a class="el" href="../../#l00152">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, <a class="el" href="../../#l00139">TEST_F()</a>, <a class="el" href="../../#l00129">TEST_F()</a>, and <a class="el" href="../../#l00152">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +441,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_fc52f0b797d74b4b54bfd04593b84648.html">Battlegrounds</a></li><li class="navelem"><a class="el" href="../../d4/de9/BattlegroundUtils_8h.html">BattlegroundUtils.h</a></li>
-    <li class="footer">Generated on Sun Nov 29 2026 14:56:25 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:07:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -7,6 +7,10 @@ var blackrock__depths_8h =
     [ "BRDBosses", "d7/d26/blackrock__depths_8h.html#a12f080ffb40a9cfa70f01269458f77b6", [
       [ "BOSS_AMBASSADOR_FLAMELASH", "d7/d26/blackrock__depths_8h.html#a12f080ffb40a9cfa70f01269458f77b6a75348ec9edcca36d4dbdaecbe689e087", null ]
     ] ],
+    [ "CreatureAIData", "d7/d26/blackrock__depths_8h.html#a2f0d5a54e67f3a0207008f653b5fa92a", [
+      [ "DATA_PERCENT_DEAD_SENATORS", "d7/d26/blackrock__depths_8h.html#a2f0d5a54e67f3a0207008f653b5fa92aa460ba3bc016a6d2e65c215cb63e1ec75", null ],
+      [ "DATA_IRONHAND_FLAMES", "d7/d26/blackrock__depths_8h.html#a2f0d5a54e67f3a0207008f653b5fa92aa6636770484ae590d96ec5081d542f9f3", null ]
+    ] ],
     [ "Creatures", "d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08", [
       [ "NPC_EMPEROR", "d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08a0457636e3c241d693230c910cbcf59a2", null ],
       [ "NPC_PHALANX", "d7/d26/blackrock__depths_8h.html#a25a619e6b66096a4f05d048e4a96df08ab1495713a6e4ec455d6f1ce236e5f345", null ],
@@ -86,7 +90,20 @@ var blackrock__depths_8h =
       [ "DATA_ARENA_MOBS", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ae405a4644ad229ef399425964bcbee9a", null ],
       [ "DATA_ARENA_BOSS", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a6b452f1118390453a0a198a0e77b222b", null ],
       [ "DATA_PHALANX_ACTIVATED", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9aed024b657527edf9f6006b8f06992f", null ],
-      [ "DATA_LOVE_POTION_EVENT", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab2766ab3187804941cf5df770d8dfd90", null ]
+      [ "DATA_LOVE_POTION_EVENT", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab2766ab3187804941cf5df770d8dfd90", null ],
+      [ "DATA_ARGELMACH", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa84c03c5750e8a27ba381a557782ee9b", null ],
+      [ "DATA_ANGERREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a84369b3f152e8ccd61b63f4cab093b8a", null ],
+      [ "DATA_SEETHREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ac2ad8832496cb022e8796630fd4c036c", null ],
+      [ "DATA_DOPEREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a90847cb94c967286d03ca9068e65d5aa", null ],
+      [ "DATA_GLOOMREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a15d53b4c461ce3cb98817f2eba3a0153", null ],
+      [ "DATA_VILEREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ad744374c72b190df217303ef72128ba8", null ],
+      [ "DATA_HATEREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a8b4a5d59f4d773bd9cd4b2d6e06dc9be", null ],
+      [ "DATA_DOOMREL", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22aa5d598e94c4414fb1225045a7e24f1ec", null ],
+      [ "DATA_TOMB_ENTER", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a70c8da1cd9b57403f342381ee09838aa", null ],
+      [ "DATA_TOMB_EXIT", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22ab41a07d6937b14c58145e3a05462d6a1", null ],
+      [ "DATA_TOMB_CHEST", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22adfb826ef2f0cd733615ba1974417bcdd", null ],
+      [ "DATA_SECRET_DOOR", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a37a4f687d27baa3fdfe4276435ed3536", null ],
+      [ "DATA_SECRET_SAFE", "d7/d26/blackrock__depths_8h.html#afb6eb4f28419b652027fad41104a6d22a9c469c8e7de82de5844ae66f172b0e4a", null ]
     ] ],
     [ "eChallenge", "d7/d26/blackrock__depths_8h.html#a2f2e8b4a6f1b51adcbf0e07e2cc282dd", [
       [ "QUEST_THE_CHALLENGE", "d7/d26/blackrock__depths_8h.html#a2f2e8b4a6f1b51adcbf0e07e2cc282dda11cf3e7ffffe2a762179fe32e3f03766", null ],

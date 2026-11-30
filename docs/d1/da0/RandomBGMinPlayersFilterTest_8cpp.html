@@ -143,10 +143,56 @@ Functions</h2></td></tr>
 <tr class="separator:a04ad1c0cb28761bda1848974006dc83f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a978e46d721f804288989a43714fcc184" id="r_a978e46d721f804288989a43714fcc184"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html#a978e46d721f804288989a43714fcc184">TEST_F</a> (<a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>, PerMapLowLevelsOverrideIgnored)</td></tr>
 <tr class="separator:a978e46d721f804288989a43714fcc184"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a807cb70db86ffa82ff2d3942992042b1" id="r_a807cb70db86ffa82ff2d3942992042b1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html#a807cb70db86ffa82ff2d3942992042b1">TEST_F</a> (<a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>, RecentDemandRaisesMatchedTeamSize)</td></tr>
+<tr class="separator:a807cb70db86ffa82ff2d3942992042b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72ebd72cf18523e79b7fa06a205c207a" id="r_a72ebd72cf18523e79b7fa06a205c207a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html#a72ebd72cf18523e79b7fa06a205c207a">TEST_F</a> (<a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>, RecentDemandNeverLowersMatchedTeamSize)</td></tr>
+<tr class="separator:a72ebd72cf18523e79b7fa06a205c207a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae276e8a36677adda82e5ed69bc19be61" id="r_ae276e8a36677adda82e5ed69bc19be61"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html#ae276e8a36677adda82e5ed69bc19be61">TEST_F</a> (<a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>, ExpiredDemandIsIgnored)</td></tr>
+<tr class="separator:ae276e8a36677adda82e5ed69bc19be61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88d55f3942eb6be8eb67576b9e4d9f46" id="r_a88d55f3942eb6be8eb67576b9e4d9f46"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html#a88d55f3942eb6be8eb67576b9e4d9f46">TEST_F</a> (<a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>, FullRecentDemandKeepsEveryMap)</td></tr>
+<tr class="separator:a88d55f3942eb6be8eb67576b9e4d9f46"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="ae276e8a36677adda82e5ed69bc19be61" name="ae276e8a36677adda82e5ed69bc19be61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae276e8a36677adda82e5ed69bc19be61">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ExpiredDemandIsIgnored&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  184</span>{</div>
+<div class="line"><span class="lineno">  185</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2800s, 1800s), 9u);</div>
+<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2801s, 1800s), 4u);</div>
+<div class="line"><span class="lineno">  189</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_ab18bdcf84b1d7f1439eca702892b76a4"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGDemandPlayersPerTeam(uint32 matchedPlayersPerTeam, RandomBGDemand const &amp;demand, Seconds now, Seconds demandWindow)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:74</div></div>
+<div class="ttc" id="astructRandomBGDemand_html"><div class="ttname"><a href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a></div><div class="ttdef"><b>Definition</b> BattlegroundUtils.h:36</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+
+</div>
+</div>
 <a id="ae996fdeec5734a2ac3c43e47322fb5a6" name="ae996fdeec5734a2ac3c43e47322fb5a6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae996fdeec5734a2ac3c43e47322fb5a6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae996fdeec5734a2ac3c43e47322fb5a6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -175,15 +221,15 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  116</span> </div>
 <div class="line"><span class="lineno">  117</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
 <div class="line"><span class="lineno">  118</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_a4f1f14bf9f8aa1f20c72525eeaf88798"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a></div><div class="ttdeci">std::vector&lt; BattlegroundTemplate const * &gt; FilterRandomBGCandidates(std::vector&lt; BattlegroundTemplate const * &gt; const &amp;candidates, PvPDifficultyEntry const *bracketEntry, uint32 playersPerTeam, uint32 maxPlayersPerTeam)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:50</div></div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_a4f1f14bf9f8aa1f20c72525eeaf88798"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a></div><div class="ttdeci">std::vector&lt; BattlegroundTemplate const * &gt; FilterRandomBGCandidates(std::vector&lt; BattlegroundTemplate const * &gt; const &amp;candidates, PvPDifficultyEntry const *bracketEntry, uint32 playersPerTeam, uint32 maxPlayersPerTeam)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:51</div></div>
 <div class="ttc" id="astructPvPDifficultyEntry_html"><div class="ttname"><a href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1467</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
 <a id="abeaad05ad65acee4f5defc0e0c86abcd" name="abeaad05ad65acee4f5defc0e0c86abcd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abeaad05ad65acee4f5defc0e0c86abcd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abeaad05ad65acee4f5defc0e0c86abcd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215,12 +261,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  126</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
 <div class="line"><span class="lineno">  127</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
 <a id="ae5ff879a96269afc245ad13823ef5510" name="ae5ff879a96269afc245ad13823ef5510"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae5ff879a96269afc245ad13823ef5510">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5ff879a96269afc245ad13823ef5510">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -250,12 +296,50 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  110</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 10, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
 <div class="line"><span class="lineno">  111</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+
+</div>
+</div>
+<a id="a88d55f3942eb6be8eb67576b9e4d9f46" name="a88d55f3942eb6be8eb67576b9e4d9f46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88d55f3942eb6be8eb67576b9e4d9f46">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FullRecentDemandKeepsEveryMap&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  193</span>{</div>
+<div class="line"><span class="lineno">  194</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  195</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 10, 1000s };</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  199</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
 <a id="a7adc7ebfccdb21da24fa8e80a7a922de" name="a7adc7ebfccdb21da24fa8e80a7a922de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7adc7ebfccdb21da24fa8e80a7a922de">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7adc7ebfccdb21da24fa8e80a7a922de">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -287,12 +371,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  102</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 9, RandomBGMaxPlayersPerTeam), expected);</div>
 <div class="line"><span class="lineno">  103</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
 <a id="a04ad1c0cb28761bda1848974006dc83f" name="a04ad1c0cb28761bda1848974006dc83f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a04ad1c0cb28761bda1848974006dc83f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a04ad1c0cb28761bda1848974006dc83f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,15 +409,15 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  146</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
 <div class="line"><span class="lineno">  147</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
 <div class="line"><span class="lineno">  148</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:43</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:267</div></div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:44</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:266</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00267">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00043">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00266">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
 <a id="aff8fb83b10c5324a9b8dd65007d8037b" name="aff8fb83b10c5324a9b8dd65007d8037b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff8fb83b10c5324a9b8dd65007d8037b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aff8fb83b10c5324a9b8dd65007d8037b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -366,12 +450,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  136</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
 <div class="line"><span class="lineno">  137</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00267">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00043">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00266">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
 <a id="a978e46d721f804288989a43714fcc184" name="a978e46d721f804288989a43714fcc184"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a978e46d721f804288989a43714fcc184">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a978e46d721f804288989a43714fcc184">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -404,14 +488,90 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  159</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
 <div class="line"><span class="lineno">  160</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
 <div class="line"><span class="lineno">  161</span>}</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:272</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:271</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00272">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00043">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00271">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
+
+</div>
+</div>
+<a id="a72ebd72cf18523e79b7fa06a205c207a" name="a72ebd72cf18523e79b7fa06a205c207a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72ebd72cf18523e79b7fa06a205c207a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RecentDemandNeverLowersMatchedTeamSize&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  176</span>{</div>
+<div class="line"><span class="lineno">  177</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 4, 1000s };</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, demand, 1500s, 1800s), 6u);</div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a>{}, 1500s, 1800s), 6u);</div>
+<div class="line"><span class="lineno">  181</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+
+</div>
+</div>
+<a id="a807cb70db86ffa82ff2d3942992042b1" name="a807cb70db86ffa82ff2d3942992042b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a807cb70db86ffa82ff2d3942992042b1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d35/classRandomBGMinPlayersFilterTest.html">RandomBGMinPlayersFilterTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RecentDemandRaisesMatchedTeamSize&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
+<div class="line"><span class="lineno">  165</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  166</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(playersPerTeam, 9u);</div>
+<div class="line"><span class="lineno">  170</span> </div>
+<div class="line"><span class="lineno">  171</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin, &amp;StrandOfTheAncients };</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  173</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
 <a id="ad06ce824aec53b6d1b85564eabf63178" name="ad06ce824aec53b6d1b85564eabf63178"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad06ce824aec53b6d1b85564eabf63178">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad06ce824aec53b6d1b85564eabf63178">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -442,7 +602,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">   93</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
 <div class="line"><span class="lineno">   94</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -452,7 +612,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_d68c8764f6b69d1180b66c35742ddf05.html">Battlegrounds</a></li><li class="navelem"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html">RandomBGMinPlayersFilterTest.cpp</a></li>
-    <li class="footer">Generated on Sun Nov 29 2026 14:56:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:07:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

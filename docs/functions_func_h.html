@@ -339,6 +339,13 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HandleBfEntryInviteResponse()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a71ca7c767c08ce6ea39516b975079399">WorldSession</a></li>
 <li>HandleBfExitRequest()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a0fb624285b8586c08119413dba3c5178">WorldSession</a></li>
 <li>HandleBfQueueInviteResponse()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a3acb3ab456b0c6ce1f15c3acd229dc6d">WorldSession</a></li>
+<li>HandleBgTemplateListCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#adcee05090a20cfa3774fe61351a4ecec">battleground_commandscript</a></li>
+<li>HandleBgTemplateSetMaxLevelCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#a5d4ed4b51458fa5dcb2f9d9536e547d8">battleground_commandscript</a></li>
+<li>HandleBgTemplateSetMaxPlayersCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#a31f80b344f01daaf9fbf76cd38dd251f">battleground_commandscript</a></li>
+<li>HandleBgTemplateSetMinLevelCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#a018fc148aad2c2268fb7ec9ab5bc7383">battleground_commandscript</a></li>
+<li>HandleBgTemplateSetMinPlayersCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#a02a63aefc64d00094329699a14d29328">battleground_commandscript</a></li>
+<li>HandleBgTemplateSetWeightCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#adfb2f683d6c5f5c2d78e6d16dcfe7eb7">battleground_commandscript</a></li>
+<li>HandleBgTemplateShowCommand()&#160;:&#160;<a class="el" href="d7/d69/classbattleground__commandscript.html#a75aa053c6020899475c700f8ce2c968b">battleground_commandscript</a></li>
 <li>HandleBinderActivateOpcode()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a46d2c5eafeb7750f0d082489da756511">WorldSession</a></li>
 <li>HandleBindSight()&#160;:&#160;<a class="el" href="d7/d46/classAuraEffect.html#aeeed00e5103faf76fec0eb8f88b8d071">AuraEffect</a></li>
 <li>HandleBindSightCommand()&#160;:&#160;<a class="el" href="d9/d4d/classmisc__commandscript.html#aa6453e7996667ccec1595c16eec9760c">misc_commandscript</a></li>
@@ -753,7 +760,6 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HandleGuildSetPublicNoteOpcode()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a9d1e893be19cb76f68e6b999dd7c611e">WorldSession</a></li>
 <li>HandleGuildUninviteCommand()&#160;:&#160;<a class="el" href="d7/d28/classguild__commandscript.html#aa7b134de9c3632cc1e147064c9ffcb5f">guild_commandscript</a></li>
 <li>HandleHashResult()&#160;:&#160;<a class="el" href="db/d5c/classWarden.html#afac740e6d1e2b7c9df4a282b43fa24b5">Warden</a>, <a class="el" href="db/d32/classWardenMac.html#a7feb3f82b2e0efd8427d6d8bcabaf17c">WardenMac</a>, <a class="el" href="dd/d0d/classWardenWin.html#a05ab06f2a7928affab20fd1b795a2d3f">WardenWin</a></li>
-<li>HandleHeadTalk()&#160;:&#160;<a class="el" href="da/ddf/structboss__warbringer__omrogg.html#aaa324c065f6c2bbf75688f5910be09d1">boss_warbringer_omrogg</a></li>
 <li>HandleHeal()&#160;:&#160;<a class="el" href="d9/de2/classspell__cannibalize__heal.html#a953536a9a393af9472bdd89018449df0">spell_cannibalize_heal</a>, <a class="el" href="d4/d23/classspell__dru__nourish.html#a682a496d59201774de50951ffd2c7c0d">spell_dru_nourish</a>, <a class="el" href="d6/dea/classspell__item__healing__injector.html#ae24fd6305b5d17c2fbb6f03238b385c6">spell_item_healing_injector</a>, <a class="el" href="da/d6e/classspell__pri__prayer__of__mending__heal.html#a22e3dd3ac57c7cb95162ee56ab43bc93">spell_pri_prayer_of_mending_heal</a>, <a class="el" href="d8/d5e/classspell__sha__chain__heal.html#ad2d854d275dc6f8b67b866d864b6febe">spell_sha_chain_heal</a>, <a class="el" href="d5/d79/classspell__warr__bloodthirst__heal.html#a03afbdbdc8555fc2d558a5e48f7340a0">spell_warr_bloodthirst_heal</a></li>
 <li>HandleHealPct()&#160;:&#160;<a class="el" href="de/d48/classspell__halion__twilight__mending.html#ad13b3924815ac3da7902c8292a760943">spell_halion_twilight_mending</a>, <a class="el" href="df/dd4/classspell__q12726__song__of__wind__and__water.html#aa297ef88b58849610b1b3bfdb0142eab">spell_q12726_song_of_wind_and_water</a></li>
 <li>HandleHearthAndResurrect()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#acf3e1aef200477cf89c07f4597933efe">WorldSession</a></li>
@@ -1606,7 +1612,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HasArrived()&#160;:&#160;<a class="el" href="db/d82/classFlightPathMovementGenerator.html#ad4a14cf3b7497cf30e6305d52d94ecdb">FlightPathMovementGenerator</a></li>
 <li>HasAtLoginFlag()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#acab761654ec528fb7c3bc77fc28a25bd">Player</a></li>
 <li>HasAttackerSpellCritChanceAura()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a7dc74f07ff52aa4f563ea3c5e798bb2e">Unit</a></li>
-<li>HasAttribute()&#160;:&#160;<a class="el" href="d2/de9/classSpellInfo.html#a94eda8ee2088025443e0724f159f17f6">SpellInfo</a></li>
+<li>HasAttribute()&#160;:&#160;<a class="el" href="d2/de9/classSpellInfo.html#a5410be2b801d2f8ae0173cdc06a21835">SpellInfo</a></li>
 <li>HasAura()&#160;:&#160;<a class="el" href="d2/de9/classSpellInfo.html#aefe1e81c5922419ada55844bdb30e269">SpellInfo</a>, <a class="el" href="df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">Unit</a>, <a class="el" href="dc/d3b/classUnitStub.html#a0096bd8b110bb563ccb435a25f9cfbb7">UnitStub</a></li>
 <li>HasAuraEffect()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a8fd18d697ea7e2c7fbbf4a2d1a93bfef">Unit</a></li>
 <li>HasAuras()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#aedcd0cc38b6647bd96ce5730dee2cc2e">Unit</a></li>
@@ -1653,7 +1659,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HasEffectType()&#160;:&#160;<a class="el" href="db/dce/classAura.html#a6890e111fba863b7163fa5eb0b0870f5">Aura</a>, <a class="el" href="d5/d0f/classAuraScript.html#a80da96635d7bab5bebd929ce9a82628d">AuraScript</a></li>
 <li>HasEmptySeat()&#160;:&#160;<a class="el" href="dc/d23/classVehicle.html#a8a9a154b924fdf1f59ccede811dd644f">Vehicle</a></li>
 <li>HasEnchantRequiredSkill()&#160;:&#160;<a class="el" href="d0/dae/classItem.html#a8f2b36b50a6a8c249373b46d9615e024">Item</a></li>
-<li>HasEnoughMoney()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a77b52bf6fc7a0ac6ad37bf836aaf5c7b">Player</a></li>
+<li>HasEnoughMoney()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a8fa5951f43c70307efa20fa42a9e4371">Player</a></li>
 <li>HasEnoughWater()&#160;:&#160;<a class="el" href="d7/db0/classMap.html#a6ab58ada562dad3844ad7728765d7447">Map</a></li>
 <li>HasEntry()&#160;:&#160;<a class="el" href="d0/d0a/classObjectGuid.html#ac33a7138c8b1631484e324671da06f28">ObjectGuid</a>, <a class="el" href="d6/df5/classSummonList.html#a1d3372abcb785493a5f363893c038b31">SummonList</a></li>
 <li>HasErrorMessage()&#160;:&#160;<a class="el" href="db/d8c/structAcore_1_1Impl_1_1ChatCommands_1_1ChatCommandResult.html#a74f331d2e68ddf7cefc14b4c47369311">Acore::Impl::ChatCommands::ChatCommandResult</a></li>
@@ -1722,8 +1728,8 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HasLowerSecurity()&#160;:&#160;<a class="el" href="d6/d38/classChatHandler.html#afacb4b59756372ec32810be0d46da49c">ChatHandler</a></li>
 <li>HasLowerSecurityAccount()&#160;:&#160;<a class="el" href="d6/d38/classChatHandler.html#aedf236510ed1d2b75305b49243af84c4">ChatHandler</a></li>
 <li>HasMainhandWeapon()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#af8454dc2cdff77f66954f13f0e4c6c6c">Unit</a></li>
-<li>HasMainhandWeaponForAttack()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#abfa289b04f9cd62d0ef5457b078fdd83">Unit</a></li>
 <li>hasMainhandWeaponForAttack()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#aab7fe92591712206a22aea2b7eb8dc13">Unit</a></li>
+<li>HasMainhandWeaponForAttack()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#abfa289b04f9cd62d0ef5457b078fdd83">Unit</a></li>
 <li>HasManaCost()&#160;:&#160;<a class="el" href="dc/da9/classspell__item__meteoric__inspiration.html#a951452680451b435b622b9ccb0de535c">spell_item_meteoric_inspiration</a></li>
 <li>HasMechanicTemplateImmunity()&#160;:&#160;<a class="el" href="db/dd5/classCreature.html#a8e7b54fd59b12f4f10c19b24627a5dd3">Creature</a></li>
 <li>HasMeleeSpec()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a336633d1a73d1ccb1a546e5b0c38ae79">Player</a></li>
@@ -1815,7 +1821,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HasTaxiPath()&#160;:&#160;<a class="el" href="d2/dc2/structEntryPointData.html#afd310b2f367ec7df76f01689ea120e6e">EntryPointData</a></li>
 <li>HasTempSpell()&#160;:&#160;<a class="el" href="df/d14/classPet.html#a029e483c79cb68affc04d04ca0c81d0e">Pet</a></li>
 <li>HasTimeUntilEvent()&#160;:&#160;<a class="el" href="d1/d2e/classEventMap.html#a40b956090fb03afea7bda154e82904d3">EventMap</a></li>
-<li>HasTitle()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a628f13470513a252159124d61e87ca3e">Player</a></li>
+<li>HasTitle()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a753f2c352e6055cd8d30e46f379f74e9">Player</a></li>
 <li>HasTraj()&#160;:&#160;<a class="el" href="d4/d3a/classSpellCastTargets.html#a45632eab24f67bdbfdbf3ea72751f53e">SpellCastTargets</a></li>
 <li>HasTransformAura()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a43284005898d74aee02034f1d1749028">Unit</a></li>
 <li>HasTriggeredCastFlag()&#160;:&#160;<a class="el" href="d1/d16/classSpell.html#a22889145d022cd2beda196bfa80c5ed1">Spell</a></li>
@@ -1836,7 +1842,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HasWithdrawRights()&#160;:&#160;<a class="el" href="d6/d86/classGuild_1_1BankMoveItemData.html#ae9d8f497b4459c982ac73ee8b5742aad">Guild::BankMoveItemData</a>, <a class="el" href="db/de2/classGuild_1_1MoveItemData.html#a9a3a415b8449669b8b738bed068997a2">Guild::MoveItemData</a></li>
 <li>HatchAllEggs()&#160;:&#160;<a class="el" href="dc/dda/structboss__janalai.html#a7caee2554fe4f6211589e3346d1865fd">boss_janalai</a></li>
 <li>HatchNearestEgg()&#160;:&#160;<a class="el" href="d1/d88/structboss__onyxia.html#a4c5436268c8fa41ded9f2577475c0662">boss_onyxia</a></li>
-<li>HaveAtClient()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a20ce8867ad56a1a0c096b9aa6e786f33">Player</a></li>
+<li>HaveAtClient()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a3f14db9604cd251d30cbab5afa1877af">Player</a></li>
 <li>HaveInDiet()&#160;:&#160;<a class="el" href="df/d14/classPet.html#a69eeefed774785abea1b9d36b2cd30a6">Pet</a></li>
 <li>HaveLootFor()&#160;:&#160;<a class="el" href="d1/de0/classLootStore.html#abd45358d22bbb44f54743792a7fd0039">LootStore</a></li>
 <li>haveOffhandWeapon()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a49f1cea0b739be746cdb0ab0986f4a88">Unit</a></li>
@@ -1849,7 +1855,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <li>HealBySpell()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a62382ca15ef5f687651acd024efa1714">Unit</a></li>
 <li>HealDone()&#160;:&#160;<a class="el" href="d0/ddd/classUnitAI.html#acd135c95a0d2a1a8c58073edbaa5a5bd">UnitAI</a></li>
 <li>HealInfo()&#160;:&#160;<a class="el" href="db/df2/classHealInfo.html#a25fe1984f6c3ef5eeb90049ef4749437">HealInfo</a></li>
-<li>HealInfoStub()&#160;:&#160;<a class="el" href="de/d07/classHealInfoStub.html#ae011c5a0f72cd5581e661793c3ac2fdc">HealInfoStub</a></li>
+<li>HealInfoStub()&#160;:&#160;<a class="el" href="de/d07/classHealInfoStub.html#afa2b7c6e93b387f16e2b545adc4fa05c">HealInfoStub</a></li>
 <li>HealInfoStubBuilder()&#160;:&#160;<a class="el" href="d9/dfc/classHealInfoStubBuilder.html#a57945de96ad065451cadb47edba287c8">HealInfoStubBuilder</a></li>
 <li>HealReceived()&#160;:&#160;<a class="el" href="d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#a348be00901f9e6daea7868e4f9a97fda">boss_valithria_dreamwalker::boss_valithria_dreamwalkerAI</a>, <a class="el" href="da/ddc/classSmartAI.html#ab787e7902668b6f68932cf3fa9df73a8">SmartAI</a>, <a class="el" href="d0/ddd/classUnitAI.html#a042779745a27ea5099ac60fd79a9dc6a">UnitAI</a></li>
 <li>HealthAbovePct()&#160;:&#160;<a class="el" href="db/dc8/structScriptedAI.html#a63cc63198b59f5cd7c5301ad02eabed0">ScriptedAI</a>, <a class="el" href="df/dd9/classUnit.html#a0a250126bc1ae99a1b9e2a4310a124b5">Unit</a></li>
@@ -1889,7 +1895,7 @@ $(document).ready(function(){initNavTree('functions_func_h.html',''); initResiza
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sun Nov 29 2026 14:57:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 18:08:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -1,7 +1,7 @@
 var classItem =
 [
     [ "Item", "d0/dae/classItem.html#a297720c02984eab37332ae795d22189d", null ],
-    [ "AddToObjectUpdate", "d0/dae/classItem.html#a018d8a31e396b72d1c89f82a105b82c4", null ],
+    [ "AddToObjectUpdate", "d0/dae/classItem.html#a19d20d79f8a0f63d5c4c96b1de810452", null ],
     [ "AddToUpdateQueueOf", "d0/dae/classItem.html#a2ed8c205c8eaad39cd76b5e306626c5d", null ],
     [ "BuildUpdate", "d0/dae/classItem.html#ac2d91300d3c3debda7ba06285333fb6b", null ],
     [ "CanBeMergedPartlyWith", "d0/dae/classItem.html#ac17f50a1f832e912fcab28ce6ae417f0", null ],

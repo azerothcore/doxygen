@@ -50,5 +50,6 @@ var Player_8cpp =
     [ "MIN_FALL_DMG_DIST", "d5/d11/Player_8cpp.html#ac6348ab1205dfbd9510236ae4f14d02e", null ],
     [ "runeSlotTypes", "d5/d11/Player_8cpp.html#a3c9e0541a7758d9d6e543e883b89d62f", null ],
     [ "SPELL_DIVINE_PROTECTION", "d5/d11/Player_8cpp.html#a1d068feb6f7e09d87a98c1eba867596e", null ],
+    [ "SPELL_DK_RAISE_ALLY", "d5/d11/Player_8cpp.html#a7c0e36197952a3c588e3e87a476a0ef9", null ],
     [ "SPELL_GUST_OF_WIND", "d5/d11/Player_8cpp.html#a8f0bd87c555c2d2be08ec5d8d14bdfbd", null ]
 ];

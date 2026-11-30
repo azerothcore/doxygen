@@ -666,6 +666,9 @@ var namespacerbac =
       [ "RBAC_PERM_COMMAND_ACCOUNT_FLAG_REMOVE", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad32c47667da35f0f85dcbe6919fb5b58", null ],
       [ "RBAC_PERM_COMMAND_ACCOUNT_INFO", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a42ec12fa712bf10573102e94f725d5b9", null ],
       [ "RBAC_PERM_COMMAND_INSTANCE_BIND", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad8a3fccee4e7a6273a8f9a20a3b83e7f", null ],
+      [ "RBAC_PERM_COMMAND_BG_TEMPLATE_LIST", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ae6305f4a6ca70be7490553a57f930784", null ],
+      [ "RBAC_PERM_COMMAND_BG_TEMPLATE_SHOW", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a22f505f3c2cf8461ae6c66422c07f835", null ],
+      [ "RBAC_PERM_COMMAND_BG_TEMPLATE_SET", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab4e9c30f17faab7500bb903948166524", null ],
       [ "RBAC_PERM_MAX", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a3008e1acaafec3f062b9e4303e84cead", null ]
     ] ],
     [ "GetDebugPermissionString", "dc/d36/namespacerbac.html#ad45fe4229235a57fc4952a69ede78410", null ]

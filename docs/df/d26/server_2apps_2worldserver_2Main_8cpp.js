@@ -3,6 +3,7 @@ var server_2apps_2worldserver_2Main_8cpp =
     [ "_ACORE_CORE_CONFIG", "d7/d48/group__Acored.html#ga1d466b8deaea4c5b80b4abcdc38991fd", null ],
     [ "ClearOnlineAccounts", "d7/d48/group__Acored.html#ga285010ee0ae83f9198f08fa3145877d7", null ],
     [ "GetConsoleArguments", "d7/d48/group__Acored.html#gab889056920cce8fbe96e920cea5fd9e6", null ],
+    [ "LoadIpAllowList", "d7/d48/group__Acored.html#ga65cf11a2ff87304ebfee0a1098907a4f", null ],
     [ "LoadRealmInfo", "d7/d48/group__Acored.html#ga74b21e249952fe0d6d779ee217c76dc5", null ],
     [ "main", "d7/d48/group__Acored.html#ga3c04138a5bfe5d72780bb7e82a18e627", null ],
     [ "ShutdownCLIThread", "d7/d48/group__Acored.html#gaafe46b3c9a56a31faa60963b6a1f202a", null ],

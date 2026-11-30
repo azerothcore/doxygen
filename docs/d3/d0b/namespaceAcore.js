@@ -30,12 +30,7 @@ var namespaceAcore =
       [ "GetEnableModulesList", "df/d6f/namespaceAcore_1_1Module.html#a2a2aa3aabfbef586b9a1e63fbae0e0f7", null ],
       [ "SetEnableModulesList", "df/d6f/namespaceAcore_1_1Module.html#ac16569c9333f642e54fa7a4ec6a948e3", null ]
     ] ],
-    [ "Net", "dd/df1/namespaceAcore_1_1Net.html", [
-      [ "address_to_uint", "dd/df1/namespaceAcore_1_1Net.html#abb8b9761e1df323f5c258c0a12da7bd4", null ],
-      [ "GetDefaultNetmaskV4", "dd/df1/namespaceAcore_1_1Net.html#af75b2c10ca445dc89c53b7ed8d17eae0", null ],
-      [ "IsInNetwork", "dd/df1/namespaceAcore_1_1Net.html#af108d05a57113d16ab9c8f3b26870be2", null ],
-      [ "IsInNetwork", "dd/df1/namespaceAcore_1_1Net.html#a2617cb1c747a45e5af4e2c32cc29d5de", null ]
-    ] ],
+    [ "Net", "dd/df1/namespaceAcore_1_1Net.html", "dd/df1/namespaceAcore_1_1Net" ],
     [ "PlayerCommand", "db/d99/namespaceAcore_1_1PlayerCommand.html", [
       [ "HandleLearnSpellCommand", "db/d99/namespaceAcore_1_1PlayerCommand.html#acbe37f872cbc981a27671ebdf10904de", null ],
       [ "HandleUnlearnSpellCommand", "db/d99/namespaceAcore_1_1PlayerCommand.html#ad36f90f90b3d9aaf782f7efc859f7e7a", null ],

@@ -19,6 +19,7 @@ var group__Acored =
     [ "FreezeDetector::FreezeDetector", "d7/d48/group__Acored.html#gae4bea4699ff716ee22295d12bc9f1b9b", null ],
     [ "GetConsoleArguments", "d7/d48/group__Acored.html#gab889056920cce8fbe96e920cea5fd9e6", null ],
     [ "FreezeDetector::Handler", "d7/d48/group__Acored.html#gad4c4e5b291e0c6c2dc169a7dbffdfabb", null ],
+    [ "LoadIpAllowList", "d7/d48/group__Acored.html#ga65cf11a2ff87304ebfee0a1098907a4f", null ],
     [ "LoadRealmInfo", "d7/d48/group__Acored.html#ga74b21e249952fe0d6d779ee217c76dc5", null ],
     [ "main", "d7/d48/group__Acored.html#ga3c04138a5bfe5d72780bb7e82a18e627", null ],
     [ "PrintCliPrefix", "d7/d48/group__Acored.html#ga6553c1ff0337c88fb9f9d94a97f49b9a", null ],

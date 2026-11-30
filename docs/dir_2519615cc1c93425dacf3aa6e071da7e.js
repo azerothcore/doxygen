@@ -6,6 +6,7 @@ var dir_2519615cc1c93425dacf3aa6e071da7e =
     [ "cs_autobroadcast.cpp", "d9/d1b/cs__autobroadcast_8cpp.html", "d9/d1b/cs__autobroadcast_8cpp" ],
     [ "cs_bag.cpp", "d6/d3a/cs__bag_8cpp.html", "d6/d3a/cs__bag_8cpp" ],
     [ "cs_ban.cpp", "d7/dc1/cs__ban_8cpp.html", "d7/dc1/cs__ban_8cpp" ],
+    [ "cs_battleground.cpp", "d3/d4b/cs__battleground_8cpp.html", "d3/d4b/cs__battleground_8cpp" ],
     [ "cs_bf.cpp", "d4/d49/cs__bf_8cpp.html", "d4/d49/cs__bf_8cpp" ],
     [ "cs_cache.cpp", "de/df4/cs__cache_8cpp.html", "de/df4/cs__cache_8cpp" ],
     [ "cs_cast.cpp", "df/de7/cs__cast_8cpp.html", "df/de7/cs__cast_8cpp" ],

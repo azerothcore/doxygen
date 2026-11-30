@@ -108,6 +108,9 @@ var annotated_dup =
         [ "MPSCQueueIntrusive", "d7/d69/classAcore_1_1Impl_1_1MPSCQueueIntrusive.html", "d7/d69/classAcore_1_1Impl_1_1MPSCQueueIntrusive" ],
         [ "MPSCQueueNonIntrusive", "db/de8/classAcore_1_1Impl_1_1MPSCQueueNonIntrusive.html", "db/de8/classAcore_1_1Impl_1_1MPSCQueueNonIntrusive" ]
       ] ],
+      [ "Net", "dd/df1/namespaceAcore_1_1Net.html", [
+        [ "IpAllowList", "d0/d96/classAcore_1_1Net_1_1IpAllowList.html", "d0/d96/classAcore_1_1Net_1_1IpAllowList" ]
+      ] ],
       [ "AbsorbAuraOrderPred", "dd/df7/classAcore_1_1AbsorbAuraOrderPred.html", "dd/df7/classAcore_1_1AbsorbAuraOrderPred" ],
       [ "ACLogSink", "d6/d5c/classAcore_1_1ACLogSink.html", "d6/d5c/classAcore_1_1ACLogSink" ],
       [ "AcoreStringChatBuilder", "d1/d2d/classAcore_1_1AcoreStringChatBuilder.html", "d1/d2d/classAcore_1_1AcoreStringChatBuilder" ],
@@ -890,6 +893,7 @@ var annotated_dup =
     [ "BattlefieldScript", "d4/d61/classBattlefieldScript.html", "d4/d61/classBattlefieldScript" ],
     [ "BattlefieldWG", "d0/d76/classBattlefieldWG.html", "d0/d76/classBattlefieldWG" ],
     [ "Battleground", "df/da7/classBattleground.html", "df/da7/classBattleground" ],
+    [ "battleground_commandscript", "d7/d69/classbattleground__commandscript.html", "d7/d69/classbattleground__commandscript" ],
     [ "BattlegroundAB", "dc/d78/classBattlegroundAB.html", "dc/d78/classBattlegroundAB" ],
     [ "BattlegroundABScore", "d3/d24/structBattlegroundABScore.html", "d3/d24/structBattlegroundABScore" ],
     [ "BattlegroundAV", "d2/d04/classBattlegroundAV.html", "d2/d04/classBattlegroundAV" ],
@@ -1852,6 +1856,7 @@ var annotated_dup =
     [ "HalaaIds", "d6/d15/structHalaaIds.html", "d6/d15/structHalaaIds" ],
     [ "HashMapHolder", "da/dd8/classHashMapHolder.html", "da/dd8/classHashMapHolder" ],
     [ "HashTrait< GameObjectModel >", "d4/ddb/structHashTrait_3_01GameObjectModel_01_4.html", "d4/ddb/structHashTrait_3_01GameObjectModel_01_4" ],
+    [ "HeadLine", "da/d4e/structHeadLine.html", "da/d4e/structHeadLine" ],
     [ "HealInfo", "db/df2/classHealInfo.html", "db/df2/classHealInfo" ],
     [ "HealInfoStub", "de/d07/classHealInfoStub.html", "de/d07/classHealInfoStub" ],
     [ "HealInfoStubBuilder", "d9/dfc/classHealInfoStubBuilder.html", "d9/dfc/classHealInfoStubBuilder" ],
@@ -2609,6 +2614,7 @@ var annotated_dup =
     [ "npc_oculus_unstable_sphere", "d4/ddc/classnpc__oculus__unstable__sphere.html", "d4/ddc/classnpc__oculus__unstable__sphere" ],
     [ "npc_ohgan", "d1/d3d/classnpc__ohgan.html", "d1/d3d/classnpc__ohgan" ],
     [ "npc_omen", "d4/d34/classnpc__omen.html", "d4/d34/classnpc__omen" ],
+    [ "npc_omrogg_heads", "de/dab/structnpc__omrogg__heads.html", "de/dab/structnpc__omrogg__heads" ],
     [ "npc_onyx_flamecaller", "dd/d16/classnpc__onyx__flamecaller.html", "dd/d16/classnpc__onyx__flamecaller" ],
     [ "npc_onyxian_lair_guard", "df/dc8/structnpc__onyxian__lair__guard.html", "df/dc8/structnpc__onyxian__lair__guard" ],
     [ "npc_onyxian_whelp", "d3/df7/structnpc__onyxian__whelp.html", "d3/df7/structnpc__onyxian__whelp" ],
@@ -3095,6 +3101,7 @@ var annotated_dup =
     [ "QuestXPEntry", "d4/d74/structQuestXPEntry.html", "d4/d74/structQuestXPEntry" ],
     [ "RaceMgr", "de/db1/classRaceMgr.html", "de/db1/classRaceMgr" ],
     [ "RaiseDeadCheck", "db/df1/classRaiseDeadCheck.html", "db/df1/classRaiseDeadCheck" ],
+    [ "RandomBGDemand", "d2/df9/structRandomBGDemand.html", "d2/df9/structRandomBGDemand" ],
     [ "RandomBGMinPlayersFilterTest", "df/d35/classRandomBGMinPlayersFilterTest.html", "df/d35/classRandomBGMinPlayersFilterTest" ],
     [ "RandomEngine", "d1/d01/classRandomEngine.html", "d1/d01/classRandomEngine" ],
     [ "RandomMovementGenerator", "d1/dd5/classRandomMovementGenerator.html", "d1/dd5/classRandomMovementGenerator" ],
