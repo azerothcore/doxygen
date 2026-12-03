@@ -1,10 +1,15 @@
 var NAVTREEINDEX38 =
 {
+"d1/d7d/classspell__igb__explosion__main__aura.html#a418212d2daa873d69a83b4c1341a8903":[7,0,3344,4],
+"d1/d7d/classspell__igb__explosion__main__aura.html#a88f4baca7ceac44e5d148b73386a10a7":[7,0,3344,2],
+"d1/d7d/classspell__igb__explosion__main__aura.html#a8e675178256746d08af50a6b75ec582e":[7,0,3344,1],
+"d1/d7d/classspell__igb__explosion__main__aura.html#ad1105149d5e42318382af6c07149d522":[7,0,3344,0],
+"d1/d7e/structInstanceTemplate.html":[7,0,1407],
 "d1/d7e/structInstanceTemplate.html#a611108f0c1f623bb0761a174e477df22":[7,0,1407,0],
 "d1/d7e/structInstanceTemplate.html#a6298c3dd0c8939b1cf228727c363918e":[7,0,1407,1],
 "d1/d7e/structInstanceTemplate.html#ac9cdaf7fc486bc89b5c5d95ac13146da":[7,0,1407,2],
-"d1/d7f/classVMAP_1_1MyCollisionDetection.html":[7,0,11,16],
 "d1/d7f/classVMAP_1_1MyCollisionDetection.html":[5,0,32,16],
+"d1/d7f/classVMAP_1_1MyCollisionDetection.html":[7,0,11,16],
 "d1/d7f/classVMAP_1_1MyCollisionDetection.html#afe9c2f0e845059e5bee04823e28934df":[5,0,32,16,0],
 "d1/d7f/classVMAP_1_1MyCollisionDetection.html#afe9c2f0e845059e5bee04823e28934df":[7,0,11,16,0],
 "d1/d80/classachievement__better__off__dred.html":[7,0,41],
@@ -22,8 +27,8 @@ var NAVTREEINDEX38 =
 "d1/d81/ScriptObject_8cpp.html#aad36f2a434a53db1767a65fa0a1dffdc":[8,0,0,0,1,2,38,5,1],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html":[5,0,0,24],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html":[7,0,0,13],
-"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a02aca6b65bd5ea49d510bb8d901e1322":[5,0,0,24,0],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a02aca6b65bd5ea49d510bb8d901e1322":[7,0,0,13,0],
+"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a02aca6b65bd5ea49d510bb8d901e1322":[5,0,0,24,0],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a0cb7d140b51d52e0db5b8d9f70250ced":[5,0,0,24,2],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a0cb7d140b51d52e0db5b8d9f70250ced":[7,0,0,13,2],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a99f472f33c0e5a6a76d6ffc08af2783b":[5,0,0,24,1],
@@ -206,8 +211,8 @@ var NAVTREEINDEX38 =
 "d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#abfc5522a0f94086474493db85ed1ef73":[7,0,13,6,18,2],
 "d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#acb6b28dcf56b821e3c0d5b58f6baa2dd":[7,0,13,6,18,1],
 "d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#acb6b28dcf56b821e3c0d5b58f6baa2dd":[5,0,35,6,18,1],
-"d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#ae78c1d1b802e12efd058987117158ec3":[7,0,13,6,18,3],
 "d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#ae78c1d1b802e12efd058987117158ec3":[5,0,35,6,18,3],
+"d1/d88/classWorldPackets_1_1Guild_1_1GuildBankTextQueryResult.html#ae78c1d1b802e12efd058987117158ec3":[7,0,13,6,18,3],
 "d1/d88/structTurretAI.html":[7,0,4655],
 "d1/d88/structTurretAI.html#a0aaa1ee5eb1b2e83657ef24479d9a91e":[7,0,4655,0],
 "d1/d88/structTurretAI.html#a47c1c38ddcc1f473104fb698fe338684":[7,0,4655,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX38 =
 "d1/d88/structboss__onyxia.html#af940fda277e3ec00c963e5eb3090822d":[7,0,662,19],
 "d1/d89/GameGraveyard_8h.html":[8,0,0,0,1,2,27,5],
 "d1/d89/GameGraveyard_8h.html#a484cb47c00fe9b952853e3b04212437c":[8,0,0,0,1,2,27,5,6],
-"d1/d89/GameGraveyard_8h.html#a6a551a1219fa9a26b5ed21656c2f9dd1":[8,0,0,0,1,2,27,5,5],
-"d1/d89/GameGraveyard_8h.html#aa5ea0c376a2e44483f8c5cb084b3b186":[8,0,0,0,1,2,27,5,4],
-"d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c":[8,0,0,0,1,2,27,5,3],
-"d1/d89/classspell__rog__honor__among__thieves__proc__aura.html":[7,0,4075],
-"d1/d89/classspell__rog__honor__among__thieves__proc__aura.html#ab77ea5638ea12f2e305487b1080d0b0b":[7,0,4075,0],
-"d1/d89/classspell__rog__honor__among__thieves__proc__aura.html#ab9c68d7368ed71d2c5585df31b09cdd7":[7,0,4075,2]
+"d1/d89/GameGraveyard_8h.html#a6a551a1219fa9a26b5ed21656c2f9dd1":[8,0,0,0,1,2,27,5,5]
 };

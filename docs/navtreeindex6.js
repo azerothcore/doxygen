@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"d0/d52/classspell__item__summon__or__dismiss.html":[7,0,3533],
+"d0/d52/classspell__item__summon__or__dismiss.html#a4974a3687df394d51db322210ebb5ddb":[7,0,3533,1],
 "d0/d52/classspell__item__summon__or__dismiss.html#a89146ab41d1408c18ce2bff403ae8e4e":[7,0,3533,2],
 "d0/d52/classspell__item__summon__or__dismiss.html#aadfea4a2238754473a8abbc487fd7f7b":[7,0,3533,0],
 "d0/d54/classCaptainSurviveTalk.html":[7,0,855],
@@ -15,6 +17,9 @@ var NAVTREEINDEX6 =
 "d0/d55/AllCommandScript_8h.html#a57c7df35e0370887ade698d62704997bac267dc607dca6da8a2195d77a9def327":[8,0,0,0,1,2,38,0,11,2,1],
 "d0/d55/IdleMovementGenerator_8cpp.html":[8,0,0,0,1,2,31,0,10],
 "d0/d55/MiscPackets_8h.html":[8,0,0,0,1,2,39,0,22],
+"d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447a":[8,0,0,0,1,2,39,0,22,18],
+"d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aa46f820ccdd4a8bbacd64e781a0b52c24":[8,0,0,0,1,2,39,0,22,18,0],
+"d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aac79fe33b41e911b7575b95ba955c9dc6":[8,0,0,0,1,2,39,0,22,18,1],
 "d0/d55/TaxiHandler_8cpp.html":[8,0,0,0,1,2,22,31],
 "d0/d56/structnpc__hyjal__gargoyle.html":[7,0,1910],
 "d0/d56/structnpc__hyjal__gargoyle.html#a0301be4d3e34f1248708fdcd3f0d5ea8":[7,0,1910,1],
@@ -90,14 +95,14 @@ var NAVTREEINDEX6 =
 "d0/d58/structSpellEnchantProcEntry.html#adb76c11f0073a2738374c98c01fda009":[7,0,4513,2],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html":[7,0,13,10,6],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html":[5,0,35,10,6],
-"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a23500c61c0653f39c8c8a96ab34d0bf0":[5,0,35,10,6,0],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a23500c61c0653f39c8c8a96ab34d0bf0":[7,0,13,10,6,0],
+"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a23500c61c0653f39c8c8a96ab34d0bf0":[5,0,35,10,6,0],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a7ee57120fc5221ccf1e18d877d5bccff":[7,0,13,10,6,1],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a7ee57120fc5221ccf1e18d877d5bccff":[5,0,35,10,6,1],
-"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[5,0,35,10,6,3],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[7,0,13,10,6,3],
-"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#ad4ff3977c260035145d6acd00429d81e":[5,0,35,10,6,2],
+"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[5,0,35,10,6,3],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#ad4ff3977c260035145d6acd00429d81e":[7,0,13,10,6,2],
+"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#ad4ff3977c260035145d6acd00429d81e":[5,0,35,10,6,2],
 "d0/d59/classspell__item__dementia.html":[7,0,3420],
 "d0/d59/classspell__item__dementia.html#a0c43d96bf2e59fd67790f327cf14d71e":[7,0,3420,2],
 "d0/d59/classspell__item__dementia.html#a1c85329bcafd6c327d1862feabc1eed0":[7,0,3420,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX6 =
 "d0/d5b/classPlayerScript.html#a9b9596adaf58dc5e2384cfdb3216a801":[7,0,2465,172],
 "d0/d5b/classPlayerScript.html#a9c16c9dc1b84759abb159913e3657509":[7,0,2465,131],
 "d0/d5b/classPlayerScript.html#a9f48c69c4175cce68f2510c7905f6076":[7,0,2465,42],
-"d0/d5b/classPlayerScript.html#a9f7f3350bbc08d2f348df1ab2bbe0886":[7,0,2465,70],
-"d0/d5b/classPlayerScript.html#aa141c00b213322487df457193d52c18e":[7,0,2465,11],
-"d0/d5b/classPlayerScript.html#aa1c6852b8cb25354af24a0ca2e90a8c3":[7,0,2465,58],
-"d0/d5b/classPlayerScript.html#aa4b329a65a4c815f9138f563dc759ce3":[7,0,2465,138],
-"d0/d5b/classPlayerScript.html#aa59a7c07db907eff3549779f5f5fc2cc":[7,0,2465,7],
-"d0/d5b/classPlayerScript.html#aa78bd0f92ec5282196d3723fe0488d64":[7,0,2465,81]
+"d0/d5b/classPlayerScript.html#a9f7f3350bbc08d2f348df1ab2bbe0886":[7,0,2465,70]
 };

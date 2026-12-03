@@ -1,6 +1,5 @@
 var NAVTREEINDEX51 =
 {
-"d1/dea/classspell__mimiron__summon__rocket__strike.html#a4d49ebdf1dab3b4952e4f4c7c50ca16b":[7,0,3725,3],
 "d1/dea/classspell__mimiron__summon__rocket__strike.html#a57fcc7a0e078c344e50863ba1951f244":[7,0,3725,1],
 "d1/dea/classspell__mimiron__summon__rocket__strike.html#afae92a0d4e41fc2fd00b1fd0b6b11a22":[7,0,3725,0],
 "d1/dea/structScalingStatDistributionEntry.html":[7,0,2584],
@@ -137,16 +136,16 @@ var NAVTREEINDEX51 =
 "d1/df9/classspell__kelthuzad__void__blast.html#a4f9ee2b8830fc812a78154f8b54a0a47":[7,0,3590,0],
 "d1/df9/classspell__kelthuzad__void__blast.html#a5e33a371d519c2fdc8561f2ac8d9dd82":[7,0,3590,2],
 "d1/df9/classspell__kelthuzad__void__blast.html#a75d2e4bc16170348893654d53c1bb6d7":[7,0,3590,1],
-"d1/df9/structAcore_1_1GameObjectWorker.html":[5,0,0,73],
 "d1/df9/structAcore_1_1GameObjectWorker.html":[7,0,0,62],
-"d1/df9/structAcore_1_1GameObjectWorker.html#a47a10a6790179eb5b78cbb66dd9d7b54":[5,0,0,73,2],
+"d1/df9/structAcore_1_1GameObjectWorker.html":[5,0,0,73],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a47a10a6790179eb5b78cbb66dd9d7b54":[7,0,0,62,2],
+"d1/df9/structAcore_1_1GameObjectWorker.html#a47a10a6790179eb5b78cbb66dd9d7b54":[5,0,0,73,2],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a754197d7a9aa3203cda964cbee81ae9a":[7,0,0,62,1],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a754197d7a9aa3203cda964cbee81ae9a":[5,0,0,73,1],
-"d1/df9/structAcore_1_1GameObjectWorker.html#a79dd3983b007d982bbb1f0b33c5c7a54":[7,0,0,62,0],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a79dd3983b007d982bbb1f0b33c5c7a54":[5,0,0,73,0],
-"d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[5,0,0,73,3],
+"d1/df9/structAcore_1_1GameObjectWorker.html#a79dd3983b007d982bbb1f0b33c5c7a54":[7,0,0,62,0],
 "d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[7,0,0,62,3],
+"d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[5,0,0,73,3],
 "d1/df9/structAcore_1_1GameObjectWorker.html#accfe66385f5bbfb461d0493c22fde20e":[5,0,0,73,4],
 "d1/df9/structAcore_1_1GameObjectWorker.html#accfe66385f5bbfb461d0493c22fde20e":[7,0,0,62,4],
 "d1/df9/structnpc__azure__raider.html":[7,0,1679],
@@ -249,5 +248,6 @@ var NAVTREEINDEX51 =
 "d2/d04/classBattlegroundAV.html#a7d773ee7736fc656d7df73be5bb57051":[7,0,334,34],
 "d2/d04/classBattlegroundAV.html#a801815fed5adbeb2806b07235bd3ac2d":[7,0,334,33],
 "d2/d04/classBattlegroundAV.html#a8463be82a090a96403e01a75ae2f4a6a":[7,0,334,47],
-"d2/d04/classBattlegroundAV.html#a8f53dfc4b8b429c8b755309747989a88":[7,0,334,13]
+"d2/d04/classBattlegroundAV.html#a8f53dfc4b8b429c8b755309747989a88":[7,0,334,13],
+"d2/d04/classBattlegroundAV.html#a9864c3f62b5eb005142642c51abdd46b":[7,0,334,41]
 };

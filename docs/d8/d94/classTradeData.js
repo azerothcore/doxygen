@@ -1,6 +1,7 @@
 var classTradeData =
 [
     [ "TradeData", "d8/d94/classTradeData.html#ac2bfab37acbdb9fd955d8f2ee8876b79", null ],
+    [ "GetClientStateIndex", "d8/d94/classTradeData.html#a468812c0f23fe30e4c33748808b2cd81", null ],
     [ "GetItem", "d8/d94/classTradeData.html#a6c769042535c69e89bdc19234dd680e4", null ],
     [ "GetMoney", "d8/d94/classTradeData.html#a54d3de8cb15ccc761d272295b19b7575", null ],
     [ "GetSpell", "d8/d94/classTradeData.html#a99272f794179b17c50c722ae90ea78bf", null ],
@@ -18,7 +19,9 @@ var classTradeData =
     [ "SetMoney", "d8/d94/classTradeData.html#a0dc996fdc9acab409833caff4e6b489b", null ],
     [ "SetSpell", "d8/d94/classTradeData.html#a2afa4c75d1fe0b8a712f270166f838ef", null ],
     [ "Update", "d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055", null ],
+    [ "UpdateClientStateIndex", "d8/d94/classTradeData.html#a5b9d98bec1dd6e13deb165798f4a11c3", null ],
     [ "_accepted", "d8/d94/classTradeData.html#a83714687d004cf506b8478ab9fef03ec", null ],
+    [ "_clientStateIndex", "d8/d94/classTradeData.html#a5ea487e41d6f679f8e8abf6e73cae505", null ],
     [ "_money", "d8/d94/classTradeData.html#aade15c8c3f6b2a72349026a9acc85168", null ],
     [ "_player", "d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5", null ],
     [ "_trader", "d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c", null ],

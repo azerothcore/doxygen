@@ -1,6 +1,5 @@
 var NAVTREEINDEX54 =
 {
-"d2/d1d/structMapEntry.html#ac2363d1d0f4e6647bcd1e8b8eea5b409":[7,0,1531,13],
 "d2/d1d/structMapEntry.html#ac2769d42a8963e075b7637a2ab520237":[7,0,1531,20],
 "d2/d1d/structMapEntry.html#ad9902fc9b28ba9b555b45c0662aa0397":[7,0,1531,7],
 "d2/d1d/structMapEntry.html#adc49d2974929327b06a442012b0a07d1":[7,0,1531,10],
@@ -165,20 +164,20 @@ var NAVTREEINDEX54 =
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html":[7,0,13,6,5],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a249a204f5d72d42f562c989b1cb92fc9":[5,0,35,6,5,2],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a249a204f5d72d42f562c989b1cb92fc9":[7,0,13,6,5,2],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a3ca816132a756d3dc939877c57f6045d":[5,0,35,6,5,3],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a3ca816132a756d3dc939877c57f6045d":[7,0,13,6,5,3],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a55545d4d1b752e4f08bd05350b22892c":[7,0,13,6,5,8],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a3ca816132a756d3dc939877c57f6045d":[5,0,35,6,5,3],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a55545d4d1b752e4f08bd05350b22892c":[5,0,35,6,5,8],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a5dc7e8b40834dba07c63322d80ed73ae":[5,0,35,6,5,4],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a55545d4d1b752e4f08bd05350b22892c":[7,0,13,6,5,8],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a5dc7e8b40834dba07c63322d80ed73ae":[7,0,13,6,5,4],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a6f31a3d750d5c5f1b316f05e7ad9dbe9":[7,0,13,6,5,1],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a5dc7e8b40834dba07c63322d80ed73ae":[5,0,35,6,5,4],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a6f31a3d750d5c5f1b316f05e7ad9dbe9":[5,0,35,6,5,1],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a6f31a3d750d5c5f1b316f05e7ad9dbe9":[7,0,13,6,5,1],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ad98a20548478fe99f9d6d345c5a3b732":[7,0,13,6,5,5],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ad98a20548478fe99f9d6d345c5a3b732":[5,0,35,6,5,5],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[5,0,35,6,5,0],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[7,0,13,6,5,0],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ae5d493dd4798e11f02d8f02a57ba4274":[7,0,13,6,5,6],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[5,0,35,6,5,0],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ae5d493dd4798e11f02d8f02a57ba4274":[5,0,35,6,5,6],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ae5d493dd4798e11f02d8f02a57ba4274":[7,0,13,6,5,6],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#afcc0a78c2f9a3061830679fece476a64":[5,0,35,6,5,7],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#afcc0a78c2f9a3061830679fece476a64":[7,0,13,6,5,7],
 "d2/d20/structnpc__icc__ice__sphere_1_1npc__icc__ice__sphereAI.html":[7,0,1919,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX54 =
 "d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca219975e90d2895651c2efa01e8927bc0":[8,0,0,0,1,3,2,4,0,11,5],
 "d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca225e78ab4733a039dab2296fa40dad5d":[8,0,0,0,1,3,2,4,0,11,1],
 "d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca25eafc4f154a34317fe4d77d28883c80":[8,0,0,0,1,3,2,4,0,11,13],
-"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca29d77be6ebfbe1c9287c7ce65ef918be":[8,0,0,0,1,3,2,4,0,11,14]
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca29d77be6ebfbe1c9287c7ce65ef918be":[8,0,0,0,1,3,2,4,0,11,14],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca3a9bfced1cc145c51dd4c58b68e68129":[8,0,0,0,1,3,2,4,0,11,4]
 };

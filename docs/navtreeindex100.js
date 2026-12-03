@@ -1,5 +1,16 @@
 var NAVTREEINDEX100 =
 {
+"d3/d43/classspell__pos__blight__aura.html#ac239d0f42eea59b63c3d31ed275846ea":[7,0,3854,2],
+"d3/d44/classinstance__vault__of__archavon.html":[7,0,1394],
+"d3/d44/classinstance__vault__of__archavon.html#a0be8d95ff0f3b751e6f833689e436310":[7,0,1394,1],
+"d3/d44/classinstance__vault__of__archavon.html#abb955a8873a3a3021e164225dd1f857a":[7,0,1394,2],
+"d3/d44/structBoneStormMoveTargetSelector.html":[7,0,381],
+"d3/d44/structBoneStormMoveTargetSelector.html#a03d8b1ec5f18398fe2963418bb319973":[7,0,381,2],
+"d3/d44/structBoneStormMoveTargetSelector.html#a5b53c140d38db0df8faef3dfaf5c458d":[7,0,381,1],
+"d3/d44/structBoneStormMoveTargetSelector.html#acd13e67fbbc29137ca2b77aaf9dc0e77":[7,0,381,0],
+"d3/d45/classgo__beacon.html":[7,0,1156],
+"d3/d45/classgo__beacon.html#abd168f0c1ac9a64cece280758f3120d4":[7,0,1156,2],
+"d3/d45/classgo__beacon.html#ad4224cabdc7210d9a0a46fb1eed1a23b":[7,0,1156,1],
 "d3/d45/classspell__the__cleansing__mirror__image__script__effect.html":[7,0,4266],
 "d3/d45/classspell__the__cleansing__mirror__image__script__effect.html#a26e704fd016cdf9b1d47fb9edcff7a72":[7,0,4266,1],
 "d3/d45/classspell__the__cleansing__mirror__image__script__effect.html#a9b8efef83b515f2250bda500ff741aa3":[7,0,4266,2],
@@ -238,16 +249,5 @@ var NAVTREEINDEX100 =
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba775442cf2313be1046869472d623f0df":[8,0,0,0,1,2,49,7,0,334],
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba77694348452ff486b025c7e1542fa930":[8,0,0,0,1,2,49,7,0,193],
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba793c5562df6c37a88194a58995e39b5b":[8,0,0,0,1,2,49,7,0,50],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7944f24debea6b4b2564826caabc3ce6":[8,0,0,0,1,2,49,7,0,357],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba795f3a57d4d0cae691242f4c33106fa4":[8,0,0,0,1,2,49,7,0,186],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7a7715c6e82a323411c7bdc78e634705":[8,0,0,0,1,2,49,7,0,299],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7ad19115ecbb5af191ad37859d1fb718":[8,0,0,0,1,2,49,7,0,189],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7b1d5d9a8a39d77a707ef6fbc47caa99":[8,0,0,0,1,2,49,7,0,437],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7b96a8a4abe746bd8d972297c9a7d704":[8,0,0,0,1,2,49,7,0,199],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7bbfd8e3797750b291e4cc19e74212be":[8,0,0,0,1,2,49,7,0,42],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7be94932057ab2df7771080225a222ef":[8,0,0,0,1,2,49,7,0,328],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7c19b5becca5bb0c0f7e3563ad4f3d92":[8,0,0,0,1,2,49,7,0,306],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7c1a3c04508f299e35b593399ca14a43":[8,0,0,0,1,2,49,7,0,31],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7d29c26a9964267675e2974a69547ac1":[8,0,0,0,1,2,49,7,0,424],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7d31c748d549d27ddb8fe6763b458a9d":[8,0,0,0,1,2,49,7,0,205]
+"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7944f24debea6b4b2564826caabc3ce6":[8,0,0,0,1,2,49,7,0,357]
 };

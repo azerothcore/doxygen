@@ -1,21 +1,23 @@
 var NAVTREEINDEX1 =
 {
+"d0/d0a/classspell__hodir__flash__freeze__aura.html#a0098e4949fc75b1a2464128f4df869aa":[7,0,3259,3],
+"d0/d0a/classspell__hodir__flash__freeze__aura.html#aaa44ceb54aa928c4436120f435bcdc4b":[7,0,3259,2],
 "d0/d0a/classspell__hodir__flash__freeze__aura.html#aeb41825334049c8e3a39b48cbf271477":[7,0,3259,1],
 "d0/d0a/classspell__hodir__flash__freeze__aura.html#af6c50396e9b47cd909184aea80244728":[7,0,3259,0],
 "d0/d0a/classspell__shango__tracks.html":[7,0,4187],
 "d0/d0a/classspell__shango__tracks.html#a5a4ce9453638d61fe52514240f0a9384":[7,0,4187,1],
 "d0/d0a/classspell__shango__tracks.html#a889f931aaa37d3a283f4d585b384a68e":[7,0,4187,2],
 "d0/d0a/classspell__shango__tracks.html#acb343eafcfddf6fedcdef26c9b86e0ec":[7,0,4187,0],
-"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html":[5,0,0,23],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html":[7,0,0,12],
+"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html":[5,0,0,23],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a1a7b27a1b2f0d623829605e42bf98900":[7,0,0,12,3],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a1a7b27a1b2f0d623829605e42bf98900":[5,0,0,23,3],
-"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a440899ae5e52fedea316b7caa550455e":[5,0,0,23,0],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a440899ae5e52fedea316b7caa550455e":[7,0,0,12,0],
+"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a440899ae5e52fedea316b7caa550455e":[5,0,0,23,0],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a8411b275c6aad74eac83147a6d06fb0b":[5,0,0,23,4],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a8411b275c6aad74eac83147a6d06fb0b":[7,0,0,12,4],
-"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[5,0,0,23,1],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[7,0,0,12,1],
+"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[5,0,0,23,1],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#ac3ca671167fe5dbc8f9798327a8a3fcf":[7,0,0,12,2],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#ac3ca671167fe5dbc8f9798327a8a3fcf":[5,0,0,23,2],
 "d0/d0b/classboss__acidmaw.html":[7,0,382],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "d0/d15/classspell__dk__improved__frost__presence.html#ae2847d4059ad2822be5703c4d0c79bdb":[7,0,2867,3],
 "d0/d15/structAchievementRewardLocale.html":[7,0,126],
 "d0/d15/structAchievementRewardLocale.html#a95f203f9e53a61988a4d2af6ac6820a2":[7,0,126,1],
-"d0/d15/structAchievementRewardLocale.html#ad9bd686973c6e59518889bd5d9b6a11f":[7,0,126,0],
-"d0/d15/structAcore_1_1PlayerWorker.html":[5,0,0,112],
-"d0/d15/structAcore_1_1PlayerWorker.html":[7,0,0,101]
+"d0/d15/structAchievementRewardLocale.html#ad9bd686973c6e59518889bd5d9b6a11f":[7,0,126,0]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX12 =
 {
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa734376b0120073215f62d6d5969a7182":[8,0,0,0,1,3,5,6,2,24,29],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa743ab832d4d7774ccd02ce290c1bd76c":[8,0,0,0,1,3,5,6,2,24,33],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa755d08528757c8a31ca31c4a506ff5e4":[8,0,0,0,1,3,5,6,2,24,32],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa7f4f26c3b97b953fd229ac5d308024d5":[8,0,0,0,1,3,5,6,2,24,9],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa8857305e293b0216148cb3ef8bbeca74":[8,0,0,0,1,3,5,6,2,24,36],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa91b34c36f08284840331055d7aa214cb":[8,0,0,0,1,3,5,6,2,24,8],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa9367a6c52c849e7692cca247e0eba9a1":[8,0,0,0,1,3,5,6,2,24,44],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa938a9dc99324c3051b96d1aaf52ebbd5":[8,0,0,0,1,3,5,6,2,24,19],
@@ -244,10 +249,5 @@ var NAVTREEINDEX12 =
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a4d681dd29713fde7eaa5ed2d98999a0f":[8,0,0,0,1,3,5,9,2,11,18,15],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a61ada44883b1860510fb35ccba4f39a3":[8,0,0,0,1,3,5,9,2,11,18,12],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a6ec42fcc925001a2ebe3afeb5b5a4c76":[8,0,0,0,1,3,5,9,2,11,18,3],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a752252c73b1517712d8414d19cdaa014":[8,0,0,0,1,3,5,9,2,11,18,18],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a7689ab396774dec900e4e413461ad1b1":[8,0,0,0,1,3,5,9,2,11,18,11],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a77b0b9b381f88b5a5612381d94d6f9de":[8,0,0,0,1,3,5,9,2,11,18,10],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8dbce3e7f6632a6f6b0403fe09121683":[8,0,0,0,1,3,5,9,2,11,18,16],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a9e64f6e600dd42567d18006912811f75":[8,0,0,0,1,3,5,9,2,11,18,6],
-"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31aa97274254bb513f956ad95b92e4559bd":[8,0,0,0,1,3,5,9,2,11,18,19]
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a752252c73b1517712d8414d19cdaa014":[8,0,0,0,1,3,5,9,2,11,18,18]
 };

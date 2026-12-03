@@ -1,5 +1,10 @@
 var NAVTREEINDEX18 =
 {
+"d0/db1/classspell__item__toxic__wasteling.html#a0cbd40958551e0f38850a9fdcd6f0048":[7,0,3546,3],
+"d0/db1/classspell__item__toxic__wasteling.html#a7daa7cef660e9f08b8e60c7788783c99":[7,0,3546,2],
+"d0/db1/classspell__item__toxic__wasteling.html#abdaa3c5356f84429cf6d2e053a3238ff":[7,0,3546,1],
+"d0/db1/classspell__item__toxic__wasteling.html#ac70f6d53e85af1ee2591e761e21872db":[7,0,3546,0],
+"d0/db2/structServerMailItems.html":[7,0,2605],
 "d0/db2/structServerMailItems.html#a4475d65dd5721d4af323ae93d15f4170":[7,0,2605,2],
 "d0/db2/structServerMailItems.html#a95cb2278da300c6b0385241f5a3950c1":[7,0,2605,0],
 "d0/db2/structServerMailItems.html#ae03738595a87a47e831bcbeea6f97d34":[7,0,2605,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX18 =
 "d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da11b7dbe061ababdefebb53f55838b161":[8,0,0,0,1,2,41,8,8,9],
 "d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da12a1efffeb512cda3bb8ee5077dcf724":[8,0,0,0,1,2,41,8,8,27],
 "d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da16fc9692b3d1955cb6f36ae606901202":[8,0,0,0,1,2,41,8,8,16],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da21bee0dd8a24adc23431292c32c02ba2":[8,0,0,0,1,2,41,8,8,18],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da23162f829e73ed8653b153a3e5212a39":[8,0,0,0,1,2,41,8,8,0],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da28eaf0758dda324281f34617eb9cf3be":[8,0,0,0,1,2,41,8,8,21],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da383488d2939eaa62f5661efac8e01d0e":[8,0,0,0,1,2,41,8,8,28],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da3c6711e8c874226f4c63f477d27e2e35":[8,0,0,0,1,2,41,8,8,8],
-"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da4b290bdc05e30600b17324adfa185e39":[8,0,0,0,1,2,41,8,8,34]
+"d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da21bee0dd8a24adc23431292c32c02ba2":[8,0,0,0,1,2,41,8,8,18]
 };

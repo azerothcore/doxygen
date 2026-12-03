@@ -1,6 +1,5 @@
 var NAVTREEINDEX42 =
 {
-"d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afaceeac8cf6eea8f096ed51160b484d97c5bbd":[8,0,0,0,1,2,16,10,5,41,2],
 "d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afaceeae1f2d5134ed2543d38a0de9751cf75d9":[8,0,0,0,1,2,16,10,5,41,0],
 "d1/daf/Unit_8h.html#a1b237c948e52a86fe31e61cc089a2200":[8,0,0,0,1,2,16,10,5,24],
 "d1/daf/Unit_8h.html#a1dc9cc1719eb57a6058fc9bc2d7b4024":[8,0,0,0,1,2,16,10,5,25],
@@ -249,5 +248,6 @@ var NAVTREEINDEX42 =
 "d1/db2/classspell__item__mirrens__drinking__hat.html#a1b20ba3fe209ebf0100f32d4013f2d08":[7,0,3485,1],
 "d1/db2/classspell__item__mirrens__drinking__hat.html#ac70a96209898dc6f2c7b2532dc9f5e6c":[7,0,3485,2],
 "d1/db2/structnpc__amanishi__lookout.html":[7,0,1637],
-"d1/db2/structnpc__amanishi__lookout.html#a42f8e96876f07e37fc4533b7eb732db3":[7,0,1637,4]
+"d1/db2/structnpc__amanishi__lookout.html#a42f8e96876f07e37fc4533b7eb732db3":[7,0,1637,4],
+"d1/db2/structnpc__amanishi__lookout.html#ab1557ad1a2cc6574c200ef691596b0c6":[7,0,1637,5]
 };

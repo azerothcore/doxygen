@@ -1,6 +1,5 @@
 var NAVTREEINDEX41 =
 {
-"d1/da7/boss__lord__jaraxxus_8cpp.html#a0bdea2820b7a1fb8a7c14d71a00e6469a2bf5df8f821e395efab80a05b2ad583b":[8,0,0,0,1,3,5,2,1,2,7,10],
 "d1/da7/boss__lord__jaraxxus_8cpp.html#a0bdea2820b7a1fb8a7c14d71a00e6469a359e195bd5251e1a7b1766ded79ee096":[8,0,0,0,1,3,5,2,1,2,7,9],
 "d1/da7/boss__lord__jaraxxus_8cpp.html#a0bdea2820b7a1fb8a7c14d71a00e6469a3befa83e54a8c2e9856f8d918e233b00":[8,0,0,0,1,3,5,2,1,2,7,1],
 "d1/da7/boss__lord__jaraxxus_8cpp.html#a0bdea2820b7a1fb8a7c14d71a00e6469a48db06fc7e7ea62bc6f77d3dd91747ec":[8,0,0,0,1,3,5,2,1,2,7,13],
@@ -249,5 +248,6 @@ var NAVTREEINDEX41 =
 "d1/daf/Unit_8h.html#a114d5261840f2cea1ebee7abcad43e10ad445af08f58d13cde94091cab97f7deb":[8,0,0,0,1,2,16,10,5,34,1],
 "d1/daf/Unit_8h.html#a14e3dcee1542d1f8fe5bdcbb2a66142e":[8,0,0,0,1,2,16,10,5,27],
 "d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afacee":[8,0,0,0,1,2,16,10,5,41],
-"d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afaceea055c1a591abb0e8cd86dc969727bcc0b":[8,0,0,0,1,2,16,10,5,41,1]
+"d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afaceea055c1a591abb0e8cd86dc969727bcc0b":[8,0,0,0,1,2,16,10,5,41,1],
+"d1/daf/Unit_8h.html#a1769e25b63c7fa4ad80ea05008afaceeac8cf6eea8f096ed51160b484d97c5bbd":[8,0,0,0,1,2,16,10,5,41,2]
 };

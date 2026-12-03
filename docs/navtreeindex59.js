@@ -1,6 +1,5 @@
 var NAVTREEINDEX59 =
 {
-"d2/d45/structnpc__deathstalker__fearleia.html#a7135b977e1d7ef47c62f4dace25908fd":[7,0,1790,9],
 "d2/d45/structnpc__deathstalker__fearleia.html#a79dc171af9ef5057039f9a6b87c49bd1":[7,0,1790,11],
 "d2/d45/structnpc__deathstalker__fearleia.html#a884be2e1aa730c310de24cb865fc7aa5":[7,0,1790,6],
 "d2/d45/structnpc__deathstalker__fearleia.html#a899a4a0c3c70236be66ee2028f3423c7":[7,0,1790,10],
@@ -157,8 +156,8 @@ var NAVTREEINDEX59 =
 "d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f":[7,0,1068,3],
 "d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175":[7,0,1068,0],
 "d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671":[7,0,1068,6],
-"d2/d49/structAcore_1_1find__type__if.html":[5,0,0,63],
 "d2/d49/structAcore_1_1find__type__if.html":[7,0,0,52],
+"d2/d49/structAcore_1_1find__type__if.html":[5,0,0,63],
 "d2/d4a/classinstance__zulaman.html":[7,0,1397],
 "d2/d4a/classinstance__zulaman.html#a2144a517b22c5d6e7f6cc31d344669fc":[7,0,1397,2],
 "d2/d4a/classinstance__zulaman.html#a5a81dddc07dea599e2a197737206427b":[7,0,1397,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX59 =
 "d2/d4b/classPlayer.html#a11c9617cade96f1670645e87384fff07":[7,0,2447,440],
 "d2/d4b/classPlayer.html#a11d98cd0d4a31cd4deef4b121e16abe4":[7,0,2447,1005],
 "d2/d4b/classPlayer.html#a120253ab0993d06bd3e8dcfb78f3a3de":[7,0,2447,1062],
-"d2/d4b/classPlayer.html#a12357c9603663e8e610ffc95fdb5a76a":[7,0,2447,1210]
+"d2/d4b/classPlayer.html#a12357c9603663e8e610ffc95fdb5a76a":[7,0,2447,1210],
+"d2/d4b/classPlayer.html#a1278d16f21f8a4dfa03bd04a7e4cbd2f":[7,0,2447,964]
 };

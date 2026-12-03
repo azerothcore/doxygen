@@ -1,6 +1,5 @@
 var NAVTREEINDEX43 =
 {
-"d1/db2/structnpc__amanishi__lookout.html#ab1557ad1a2cc6574c200ef691596b0c6":[7,0,1637,5],
 "d1/db2/structnpc__amanishi__lookout.html#ab43e3372000af268c81e2701070e1b03":[7,0,1637,1],
 "d1/db2/structnpc__amanishi__lookout.html#ab94c8563d7c79279ed4922f1d0411ec9":[7,0,1637,2],
 "d1/db2/structnpc__amanishi__lookout.html#adf34c160c531164a459092f45588a7be":[7,0,1637,0],
@@ -202,16 +201,16 @@ var NAVTREEINDEX43 =
 "d1/dba/classspell__rog__nerves__of__steel.html#a9aa29ca1e77a2ef060d94d4d07a7c0e6":[7,0,4079,1],
 "d1/dba/classspell__rog__nerves__of__steel.html#ac273b669dc396561d9ec8b523659363f":[7,0,4079,3],
 "d1/dba/classspell__rog__nerves__of__steel.html#acf7851d34fa2368c9e711e8b3943c09b":[7,0,4079,2],
-"d1/dba/structAcore_1_1CreatureRelocationNotifier.html":[7,0,0,46],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html":[5,0,0,57],
+"d1/dba/structAcore_1_1CreatureRelocationNotifier.html":[7,0,0,46],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a3116f6245816ba8fb9edb5995faa9927":[7,0,0,46,3],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a3116f6245816ba8fb9edb5995faa9927":[5,0,0,57,3],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a8b346c55d80a8ed92afa2e1f591f5807":[7,0,0,46,2],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a8b346c55d80a8ed92afa2e1f591f5807":[5,0,0,57,2],
-"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[5,0,0,57,0],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[7,0,0,46,0],
-"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa69e9bd551895ca3497d1bfbe5fa79ba":[7,0,0,46,1],
+"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[5,0,0,57,0],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa69e9bd551895ca3497d1bfbe5fa79ba":[5,0,0,57,1],
+"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa69e9bd551895ca3497d1bfbe5fa79ba":[7,0,0,46,1],
 "d1/dbb/instance__utgarde__keep_8cpp.html":[8,0,0,0,1,3,5,10,0,3],
 "d1/dbb/instance__utgarde__keep_8cpp.html#a1691f35071d744591cc1be4a314edbec":[8,0,0,0,1,3,5,10,0,3,2],
 "d1/dbb/instance__utgarde__keep_8cpp.html#a412286b689bd324fedd65ddd8dde8afb":[8,0,0,0,1,3,5,10,0,3,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX43 =
 "d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56ba4ba40f08e9c7709237cfd27da18cc825":[8,0,0,0,1,3,5,10,0,5,5,7],
 "d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56ba56b578c66924fce09a5479fa8a6e2135":[8,0,0,0,1,3,5,10,0,5,5,0],
 "d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56ba8677ebe93c3f10b258510218c4ae0b31":[8,0,0,0,1,3,5,10,0,5,5,10],
-"d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56ba8ea298e6e56ff15cb48889cb8ddd9755":[8,0,0,0,1,3,5,10,0,5,5,1]
+"d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56ba8ea298e6e56ff15cb48889cb8ddd9755":[8,0,0,0,1,3,5,10,0,5,5,1],
+"d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56baba66705f45393cd20d34e9b05f4b53d3":[8,0,0,0,1,3,5,10,0,5,5,4]
 };

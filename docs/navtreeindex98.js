@@ -1,5 +1,8 @@
 var NAVTREEINDEX98 =
 {
+"d3/d2c/classspell__gen__tournament__duel.html#ab9360c3a883dd5a7df9836306d9762ec":[7,0,3184,2],
+"d3/d2c/classspell__gen__tournament__duel.html#af4320dd6567d8c9cb2a1492095a98459":[7,0,3184,1],
+"d3/d2c/namespaceGitRevision.html":[5,0,16],
 "d3/d2c/namespaceGitRevision.html#a0353e7a37f6f7102283a92975eb1f56f":[5,0,16,0],
 "d3/d2c/namespaceGitRevision.html#a1062fcec3676f562803f4775d95a9594":[5,0,16,13],
 "d3/d2c/namespaceGitRevision.html#a10817e6a26ea352c0f79233d2ef552a8":[5,0,16,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX98 =
 "d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a562dc5f4f5bed3720140bec3f290a2bf":[8,0,0,0,1,3,5,9,2,13,50,11],
 "d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a632adb02d53ada38e69151da2aea85ba":[8,0,0,0,1,3,5,9,2,13,50,15],
 "d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a65e820e794a06194d34792c1bb9c5087":[8,0,0,0,1,3,5,9,2,13,50,41],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a6875f9709daeb77a7205d7afe00b60d3":[8,0,0,0,1,3,5,9,2,13,50,7],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a78bb6daf0fdbcebedfbd65ab82298aa0":[8,0,0,0,1,3,5,9,2,13,50,27],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a79bddaae8c5aa57b21f0b6e1b1324569":[8,0,0,0,1,3,5,9,2,13,50,34],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a86624bbee6684ca954dc3e426295e701":[8,0,0,0,1,3,5,9,2,13,50,17]
+"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a6875f9709daeb77a7205d7afe00b60d3":[8,0,0,0,1,3,5,9,2,13,50,7]
 };

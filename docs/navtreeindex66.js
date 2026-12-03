@@ -1,9 +1,8 @@
 var NAVTREEINDEX66 =
 {
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a55a6609863b0d3ef966f222526268acb":[5,0,35,0,3,1],
-"d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a55a6609863b0d3ef966f222526268acb":[7,0,13,0,3,1],
-"d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a93b60814becc451c38f06f9702a9e027":[5,0,35,0,3,0],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a93b60814becc451c38f06f9702a9e027":[7,0,13,0,3,0],
+"d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a93b60814becc451c38f06f9702a9e027":[5,0,35,0,3,0],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#ad7bf499ad8d5f0a7e1a580dd02b84c68":[7,0,13,0,3,2],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#ad7bf499ad8d5f0a7e1a580dd02b84c68":[5,0,35,0,3,2],
 "d2/d5a/classnpc__bloodmage__laurith.html":[7,0,1704],
@@ -249,5 +248,6 @@ var NAVTREEINDEX66 =
 "d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026":[8,0,0,0,1,3,2,28,8],
 "d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026a4cdea1fd3d42985ec1def690f032a68c":[8,0,0,0,1,3,2,28,8,2],
 "d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026a92b54f289feb991fd918a0e654bd6c77":[8,0,0,0,1,3,2,28,8,0],
-"d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026aaa92536cc818f1566c861be10809e186":[8,0,0,0,1,3,2,28,8,1]
+"d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026aaa92536cc818f1566c861be10809e186":[8,0,0,0,1,3,2,28,8,1],
+"d2/d5b/zone__silverpine__forest_8cpp.html#aa6dde45459ce647040655253e287cd41":[8,0,0,0,1,3,2,28,10]
 };

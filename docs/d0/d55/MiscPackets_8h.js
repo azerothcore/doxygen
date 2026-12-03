@@ -17,5 +17,9 @@ var MiscPackets_8h =
     [ "WorldPackets::Misc::UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime" ],
     [ "WorldPackets::Misc::Complain", "d0/d6b/classWorldPackets_1_1Misc_1_1Complain.html", "d0/d6b/classWorldPackets_1_1Misc_1_1Complain" ],
     [ "WorldPackets::Misc::ComplainResult", "d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html", "d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult" ],
-    [ "WorldPackets::Misc::PlayTimeWarning", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning" ]
+    [ "WorldPackets::Misc::PlayTimeWarning", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning" ],
+    [ "ComplainResultType", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447a", [
+      [ "COMPLAIN_RESULT_CHAT", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aa46f820ccdd4a8bbacd64e781a0b52c24", null ],
+      [ "COMPLAIN_RESULT_CALENDAR", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aac79fe33b41e911b7575b95ba955c9dc6", null ]
+    ] ]
 ];

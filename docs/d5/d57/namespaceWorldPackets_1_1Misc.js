@@ -17,5 +17,9 @@ var namespaceWorldPackets_1_1Misc =
     [ "StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer" ],
     [ "StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer" ],
     [ "UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime" ],
-    [ "Weather", "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html", "d3/daf/classWorldPackets_1_1Misc_1_1Weather" ]
+    [ "Weather", "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html", "d3/daf/classWorldPackets_1_1Misc_1_1Weather" ],
+    [ "ComplainResultType", "d5/d57/namespaceWorldPackets_1_1Misc.html#a97604b02780c4b33d01e51139394447a", [
+      [ "COMPLAIN_RESULT_CHAT", "d5/d57/namespaceWorldPackets_1_1Misc.html#a97604b02780c4b33d01e51139394447aa46f820ccdd4a8bbacd64e781a0b52c24", null ],
+      [ "COMPLAIN_RESULT_CALENDAR", "d5/d57/namespaceWorldPackets_1_1Misc.html#a97604b02780c4b33d01e51139394447aac79fe33b41e911b7575b95ba955c9dc6", null ]
+    ] ]
 ];

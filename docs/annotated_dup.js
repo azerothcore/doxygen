@@ -473,6 +473,8 @@ var annotated_dup =
         [ "ItemRefundInfo", "d5/d92/classWorldPackets_1_1Item_1_1ItemRefundInfo.html", "d5/d92/classWorldPackets_1_1Item_1_1ItemRefundInfo" ],
         [ "ListInventory", "d3/dba/classWorldPackets_1_1Item_1_1ListInventory.html", "d3/dba/classWorldPackets_1_1Item_1_1ListInventory" ],
         [ "ReadItem", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem.html", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem" ],
+        [ "ReadItemResultFailed", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed" ],
+        [ "ReadItemResultOK", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK" ],
         [ "SellItem", "d9/d66/classWorldPackets_1_1Item_1_1SellItem.html", "d9/d66/classWorldPackets_1_1Item_1_1SellItem" ],
         [ "SocketGems", "da/d83/classWorldPackets_1_1Item_1_1SocketGems.html", "da/d83/classWorldPackets_1_1Item_1_1SocketGems" ],
         [ "SplitItem", "d9/d76/classWorldPackets_1_1Item_1_1SplitItem.html", "d9/d76/classWorldPackets_1_1Item_1_1SplitItem" ],
@@ -482,6 +484,7 @@ var annotated_dup =
       ] ],
       [ "LFG", "da/d9d/namespaceWorldPackets_1_1LFG.html", [
         [ "LFGJoin", "dc/daa/classWorldPackets_1_1LFG_1_1LFGJoin.html", "dc/daa/classWorldPackets_1_1LFG_1_1LFGJoin" ],
+        [ "LFGJoinResult", "dc/d39/classWorldPackets_1_1LFG_1_1LFGJoinResult.html", "dc/d39/classWorldPackets_1_1LFG_1_1LFGJoinResult" ],
         [ "LFGLeave", "d3/d54/classWorldPackets_1_1LFG_1_1LFGLeave.html", "d3/d54/classWorldPackets_1_1LFG_1_1LFGLeave" ]
       ] ],
       [ "Misc", "d5/d57/namespaceWorldPackets_1_1Misc.html", [

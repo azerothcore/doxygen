@@ -1,6 +1,5 @@
 var NAVTREEINDEX44 =
 {
-"d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56baba66705f45393cd20d34e9b05f4b53d3":[8,0,0,0,1,3,5,10,0,5,5,4],
 "d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56babb6bd3527c8918c5ed89820a75822c46":[8,0,0,0,1,3,5,10,0,5,5,8],
 "d1/dbc/utgarde__keep_8h.html#a6294cd8aa684acc2365fde03bde4f56baca07587b3cd9005dcd44315277364e6e":[8,0,0,0,1,3,5,10,0,5,5,3],
 "d1/dbc/utgarde__keep_8h.html#a8d0deb2f48ff4560c08e13e9a1f92c19":[8,0,0,0,1,3,5,10,0,5,4],
@@ -157,12 +156,12 @@ var NAVTREEINDEX44 =
 "d1/dc0/classspell__q12620__the__lifewarden__wrath.html#af698a946e07235c18c8b785a1f775ec9":[7,0,3987,1],
 "d1/dc0/classspell__q12620__the__lifewarden__wrath.html#afd34935d8ab7d66589ca3c99ba0bfe48":[7,0,3987,0],
 "d1/dc1/DatabaseLoader_8cpp.html":[8,0,0,0,1,1,0,6],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[7,0,0,84],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[5,0,0,95],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[7,0,0,84,3],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[7,0,0,84],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[5,0,0,95,3],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[7,0,0,84,1],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[7,0,0,84,3],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[5,0,0,95,1],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[7,0,0,84,1],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[7,0,0,84,2],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[5,0,0,95,2],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[7,0,0,84,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX44 =
 "d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea352418fbf53580bdb05e9617d2db6386":[8,0,0,0,1,2,3,2,5,22,13],
 "d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea37bd486355cd71fb51b72a4aa73c1ebd":[8,0,0,0,1,2,3,2,5,22,10],
 "d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea3b8029f67d5aa7ee4f784b04168b55b7":[8,0,0,0,1,2,3,2,5,22,17],
-"d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea3c84bd8919f1955840a5ed45183026f8":[8,0,0,0,1,2,3,2,5,22,35]
+"d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea3c84bd8919f1955840a5ed45183026f8":[8,0,0,0,1,2,3,2,5,22,35],
+"d1/dc3/SmartScriptMgr_8h.html#a20fbd4053053320ca4f2a803a09eb92ea4e2269b3d310ad6be8052ee62efbede2":[8,0,0,0,1,2,3,2,5,22,2]
 };

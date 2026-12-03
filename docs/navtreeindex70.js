@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"d2/d73/classScriptMgr.html#ab74185d41cb0b5bb9b71d01ef6ef643b":[7,0,2590,266],
+"d2/d73/classScriptMgr.html#ab7d35327cd2f18ce928228441e63f939":[7,0,2590,404],
+"d2/d73/classScriptMgr.html#ab7ea4ce8ddae877564c11fdc7bab21e4":[7,0,2590,442],
 "d2/d73/classScriptMgr.html#ab868ea8370f42f1e302d8abe8778ac01":[7,0,2590,473],
 "d2/d73/classScriptMgr.html#ab8f7582e0875c4576e019962add12c20":[7,0,2590,240],
 "d2/d73/classScriptMgr.html#aba1d7edd14e0e8f22a526f443ccd136f":[7,0,2590,480],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22a068adf13cfcfeba778d684b1c1d657c9":[8,0,0,0,1,3,4,10,1,1,2],
 "d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22a29835d7f866029a1dacaabf56402971e":[8,0,0,0,1,3,4,10,1,1,3],
 "d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22a7ebec96c9df65f983e061125cf05b233":[8,0,0,0,1,3,4,10,1,1,0],
-"d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22a9cfa5bdc17e1d5a590d300b530b36a25":[8,0,0,0,1,3,4,10,1,1,5],
-"d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22aa445c99c57fb39a2b21b185a4e4ad552":[8,0,0,0,1,3,4,10,1,1,6],
-"d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22aa54d88737333ea9a7d205dbcb5b4911f":[8,0,0,0,1,3,4,10,1,1,7],
-"d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22abeb79b00f5fc2e9f9092248b97b40830":[8,0,0,0,1,3,4,10,1,1,1]
+"d2/d7a/wailing__caverns_8h.html#afb6eb4f28419b652027fad41104a6d22a9cfa5bdc17e1d5a590d300b530b36a25":[8,0,0,0,1,3,4,10,1,1,5]
 };

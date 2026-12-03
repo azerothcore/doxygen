@@ -1,6 +1,5 @@
 var NAVTREEINDEX58 =
 {
-"d2/d38/northrend__script__loader_8cpp.html#a870aa227d58b1011e55005faae584065":[8,0,0,0,1,3,5,14,86],
 "d2/d38/northrend__script__loader_8cpp.html#a87e445f60f4b39a5f42df070e70f150d":[8,0,0,0,1,3,5,14,119],
 "d2/d38/northrend__script__loader_8cpp.html#a88dfb5e1f3bdbc3644a90d55d5aa6fb1":[8,0,0,0,1,3,5,14,104],
 "d2/d38/northrend__script__loader_8cpp.html#a8a8dca95effdef5c526abbf25caebaa3":[8,0,0,0,1,3,5,14,99],
@@ -249,5 +248,6 @@ var NAVTREEINDEX58 =
 "d2/d45/structnpc__deathstalker__fearleia.html#a378f59a926e1be299b6e5ddf0cc83d30":[7,0,1790,1],
 "d2/d45/structnpc__deathstalker__fearleia.html#a45f4823e2a131fda3c4e03de13ec0c5e":[7,0,1790,8],
 "d2/d45/structnpc__deathstalker__fearleia.html#a5da116182685dfac72139b40266f2884":[7,0,1790,5],
-"d2/d45/structnpc__deathstalker__fearleia.html#a5f7f40e2d702fae5242cfc347d44a1fe":[7,0,1790,4]
+"d2/d45/structnpc__deathstalker__fearleia.html#a5f7f40e2d702fae5242cfc347d44a1fe":[7,0,1790,4],
+"d2/d45/structnpc__deathstalker__fearleia.html#a7135b977e1d7ef47c62f4dace25908fd":[7,0,1790,9]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX48 =
 {
-"d1/dd4/Item_8h.html#a49f24aab76debb803797ffeeaec168e6":[8,0,0,0,1,2,16,4,3,4],
 "d1/dd4/Item_8h.html#a733cdbba8ff15fedfe83704f3cc04838":[8,0,0,0,1,2,16,4,3,9],
 "d1/dd4/Item_8h.html#a733cdbba8ff15fedfe83704f3cc04838a1c344f43be15174138ca4549a7beca5c":[8,0,0,0,1,2,16,4,3,9,1],
 "d1/dd4/Item_8h.html#a733cdbba8ff15fedfe83704f3cc04838a26000c5a3a9eb084c9e3c6fc1b129b6c":[8,0,0,0,1,2,16,4,3,9,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX48 =
 "d1/ddd/classspell__teron__gorefiend__shadow__of__death.html":[7,0,4251],
 "d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#a227cf7329d7dee564c3f8f9f67378ffe":[7,0,4251,0],
 "d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#a3d4026e5208acb948c089a4bedba0de8":[7,0,4251,1],
-"d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#a983cf678001efcbccc4b34a9ad919881":[7,0,4251,3]
+"d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#a983cf678001efcbccc4b34a9ad919881":[7,0,4251,3],
+"d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#af66dc1cba6aa7511c11a071ea9a381bb":[7,0,4251,2]
 };

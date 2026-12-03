@@ -1,5 +1,10 @@
 var NAVTREEINDEX23 =
 {
+"d0/df3/BattlegroundEY_8h.html#a09633b22b97f27f34696331011814b62a6e0e5aa7f55873e2d08078afb80bcf4b":[8,0,0,0,1,2,8,1,9,14,4],
+"d0/df3/BattlegroundEY_8h.html#a09633b22b97f27f34696331011814b62aa8a2abee4344adf658faa3b00a7e2f38":[8,0,0,0,1,2,8,1,9,14,0],
+"d0/df3/BattlegroundEY_8h.html#a09633b22b97f27f34696331011814b62abf623f56159724f6c336add509b3fb7e":[8,0,0,0,1,2,8,1,9,14,3],
+"d0/df3/BattlegroundEY_8h.html#a0ad00beff668acf9ce01743739858d41":[8,0,0,0,1,2,8,1,9,13],
+"d0/df3/BattlegroundEY_8h.html#a0ad00beff668acf9ce01743739858d41a04ea48695e2381e2f2f058f75596cf73":[8,0,0,0,1,2,8,1,9,13,1],
 "d0/df3/BattlegroundEY_8h.html#a0ad00beff668acf9ce01743739858d41a075b2a2ce5d6c72ca9390a9128a724c2":[8,0,0,0,1,2,8,1,9,13,44],
 "d0/df3/BattlegroundEY_8h.html#a0ad00beff668acf9ce01743739858d41a0814d91d9d8485a8f8b7834c09c9b225":[8,0,0,0,1,2,8,1,9,13,33],
 "d0/df3/BattlegroundEY_8h.html#a0ad00beff668acf9ce01743739858d41a0d09d06ae758424031fd0424791a8868":[8,0,0,0,1,2,8,1,9,13,37],
@@ -231,12 +236,12 @@ var NAVTREEINDEX23 =
 "d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b":[7,0,2485,54],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html":[5,0,35,2,6],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html":[7,0,13,2,6],
-"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a092b32f76df529a4f1284d7231b8fc6b":[5,0,35,2,6,2],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a092b32f76df529a4f1284d7231b8fc6b":[7,0,13,2,6,2],
-"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a0d25fccc9fb4fdaa5ba3bb11851a14f3":[5,0,35,2,6,1],
+"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a092b32f76df529a4f1284d7231b8fc6b":[5,0,35,2,6,2],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a0d25fccc9fb4fdaa5ba3bb11851a14f3":[7,0,13,2,6,1],
-"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a1c82d4d153606da9887d64599f319883":[5,0,35,2,6,0],
+"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a0d25fccc9fb4fdaa5ba3bb11851a14f3":[5,0,35,2,6,1],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a1c82d4d153606da9887d64599f319883":[7,0,13,2,6,0],
+"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a1c82d4d153606da9887d64599f319883":[5,0,35,2,6,0],
 "d0/df6/classspell__allergies.html":[7,0,2672],
 "d0/df6/classspell__allergies.html#a290913502dfe3dfb42b44a964468b97c":[7,0,2672,1],
 "d0/df6/classspell__allergies.html#ab3bdb3a14c6d130d295553e635acb47c":[7,0,2672,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX23 =
 "d0/df6/classspell__allergies.html#aeae100fb3ab86b9064c3923472fbd45d":[7,0,2672,0],
 "d0/df7/classWeatherScript.html":[7,0,4730],
 "d0/df7/classWeatherScript.html#a10c105f1e1bff1e9fe484e98b00cf76c":[7,0,4730,2],
-"d0/df7/classWeatherScript.html#a2547902149ce080711ccacb709b10e8a":[7,0,4730,1],
-"d0/df7/classWeatherScript.html#af0b38389d1e149a332186e10358ba74e":[7,0,4730,0],
-"d0/df7/classspell__q12641__death__comes__from__on__high__recall__eye.html":[7,0,3990],
-"d0/df7/classspell__q12641__death__comes__from__on__high__recall__eye.html#a1cdba27f7311021407307bcd35235fed":[7,0,3990,0],
-"d0/df7/classspell__q12641__death__comes__from__on__high__recall__eye.html#a1e7c77b45c1abf4aee5491f02d75b6d1":[7,0,3990,3],
-"d0/df7/classspell__q12641__death__comes__from__on__high__recall__eye.html#a9794991aa1710ce37112888eeb572796":[7,0,3990,2]
+"d0/df7/classWeatherScript.html#a2547902149ce080711ccacb709b10e8a":[7,0,4730,1]
 };

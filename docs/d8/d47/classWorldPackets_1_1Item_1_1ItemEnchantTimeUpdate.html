@@ -200,7 +200,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  205</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecd549d4d07b37cdeea94d9d3fed665c">SMSG_ITEM_ENCHANT_TIME_UPDATE</a>, 8 + 4 + 4 + 8) {}</div>
+<div class="fragment"><div class="line"><span class="lineno">  225</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecd549d4d07b37cdeea94d9d3fed665c">SMSG_ITEM_ENCHANT_TIME_UPDATE</a>, 8 + 4 + 4 + 8) {}</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baecd549d4d07b37cdeea94d9d3fed665c"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecd549d4d07b37cdeea94d9d3fed665c">SMSG_ITEM_ENCHANT_TIME_UPDATE</a></div><div class="ttdeci">@ SMSG_ITEM_ENCHANT_TIME_UPDATE</div><div class="ttdef"><b>Definition</b> Opcodes.h:521</div></div>
 </div><!-- fragment -->
@@ -231,21 +231,21 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  126</span>{</div>
-<div class="line"><span class="lineno">  127</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#aeff05f6bb1235655b81d21a2f7aecdc8">ItemGuid</a>;</div>
-<div class="line"><span class="lineno">  128</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5">Slot</a>;</div>
-<div class="line"><span class="lineno">  129</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49">Duration</a>;</div>
-<div class="line"><span class="lineno">  130</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#a4623875e38909d8b7300e7d9c703b216">PlayerGuid</a>;</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">  133</span>}</div>
-<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_a4623875e38909d8b7300e7d9c703b216"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#a4623875e38909d8b7300e7d9c703b216">WorldPackets::Item::ItemEnchantTimeUpdate::PlayerGuid</a></div><div class="ttdeci">ObjectGuid PlayerGuid</div><div class="ttdef"><b>Definition</b> ItemPackets.h:213</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_ad576ce6011716519a70c6e00e0753a49"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49">WorldPackets::Item::ItemEnchantTimeUpdate::Duration</a></div><div class="ttdeci">uint32 Duration</div><div class="ttdef"><b>Definition</b> ItemPackets.h:212</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_ad8ddb0dfbe2c07385cc2c95a456086b5"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5">WorldPackets::Item::ItemEnchantTimeUpdate::Slot</a></div><div class="ttdeci">uint32 Slot</div><div class="ttdef"><b>Definition</b> ItemPackets.h:211</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_aeff05f6bb1235655b81d21a2f7aecdc8"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#aeff05f6bb1235655b81d21a2f7aecdc8">WorldPackets::Item::ItemEnchantTimeUpdate::ItemGuid</a></div><div class="ttdeci">ObjectGuid ItemGuid</div><div class="ttdef"><b>Definition</b> ItemPackets.h:210</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
+<div class="line"><span class="lineno">  141</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#aeff05f6bb1235655b81d21a2f7aecdc8">ItemGuid</a>;</div>
+<div class="line"><span class="lineno">  142</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5">Slot</a>;</div>
+<div class="line"><span class="lineno">  143</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49">Duration</a>;</div>
+<div class="line"><span class="lineno">  144</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#a4623875e38909d8b7300e7d9c703b216">PlayerGuid</a>;</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">  147</span>}</div>
+<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_a4623875e38909d8b7300e7d9c703b216"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#a4623875e38909d8b7300e7d9c703b216">WorldPackets::Item::ItemEnchantTimeUpdate::PlayerGuid</a></div><div class="ttdeci">ObjectGuid PlayerGuid</div><div class="ttdef"><b>Definition</b> ItemPackets.h:233</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_ad576ce6011716519a70c6e00e0753a49"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49">WorldPackets::Item::ItemEnchantTimeUpdate::Duration</a></div><div class="ttdeci">uint32 Duration</div><div class="ttdef"><b>Definition</b> ItemPackets.h:232</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_ad8ddb0dfbe2c07385cc2c95a456086b5"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5">WorldPackets::Item::ItemEnchantTimeUpdate::Slot</a></div><div class="ttdeci">uint32 Slot</div><div class="ttdef"><b>Definition</b> ItemPackets.h:231</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate_html_aeff05f6bb1235655b81d21a2f7aecdc8"><div class="ttname"><a href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#aeff05f6bb1235655b81d21a2f7aecdc8">WorldPackets::Item::ItemEnchantTimeUpdate::ItemGuid</a></div><div class="ttdeci">ObjectGuid ItemGuid</div><div class="ttdef"><b>Definition</b> ItemPackets.h:230</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01058">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01057">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
 
 </div>
 </div>
@@ -262,7 +262,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01058">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01057">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
 
 </div>
 </div>
@@ -278,7 +278,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01058">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01057">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
 
 </div>
 </div>
@@ -294,7 +294,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01058">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01057">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
 
 </div>
 </div>
@@ -310,7 +310,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01058">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01057">WorldSession::SendItemEnchantTimeUpdate()</a>.</p>
 
 </div>
 </div>
@@ -324,7 +324,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../d5/de6/namespaceWorldPackets_1_1Item.html">Item</a></li><li class="navelem"><a class="el" href="../../d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html">ItemEnchantTimeUpdate</a></li>
-    <li class="footer">Generated on Wed Dec 2 2026 00:59:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 3 2026 06:04:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

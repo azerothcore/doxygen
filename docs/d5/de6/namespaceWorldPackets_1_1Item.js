@@ -14,6 +14,8 @@ var namespaceWorldPackets_1_1Item =
     [ "ItemRefundInfo", "d5/d92/classWorldPackets_1_1Item_1_1ItemRefundInfo.html", "d5/d92/classWorldPackets_1_1Item_1_1ItemRefundInfo" ],
     [ "ListInventory", "d3/dba/classWorldPackets_1_1Item_1_1ListInventory.html", "d3/dba/classWorldPackets_1_1Item_1_1ListInventory" ],
     [ "ReadItem", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem.html", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem" ],
+    [ "ReadItemResultFailed", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed" ],
+    [ "ReadItemResultOK", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK" ],
     [ "SellItem", "d9/d66/classWorldPackets_1_1Item_1_1SellItem.html", "d9/d66/classWorldPackets_1_1Item_1_1SellItem" ],
     [ "SocketGems", "da/d83/classWorldPackets_1_1Item_1_1SocketGems.html", "da/d83/classWorldPackets_1_1Item_1_1SocketGems" ],
     [ "SplitItem", "d9/d76/classWorldPackets_1_1Item_1_1SplitItem.html", "d9/d76/classWorldPackets_1_1Item_1_1SplitItem" ],

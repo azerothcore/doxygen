@@ -1,5 +1,10 @@
 var NAVTREEINDEX35 =
 {
+"d1/d55/GuildScript_8h.html#a5cb9f5f21f7f7d0e793d70058163507eac79cc93d3ab4677a9801e213686e2b51":[8,0,0,0,1,2,38,0,58,1,1],
+"d1/d55/GuildScript_8h.html#a5cb9f5f21f7f7d0e793d70058163507eae55dad40010dcbf6c50672cae2f0106d":[8,0,0,0,1,2,38,0,58,1,0],
+"d1/d55/GuildScript_8h.html#a5cb9f5f21f7f7d0e793d70058163507eaec99ae82238d8260ba512b23abc70b5b":[8,0,0,0,1,2,38,0,58,1,11],
+"d1/d55/GuildScript_8h.html#a5cb9f5f21f7f7d0e793d70058163507eaf9949399a22fa1e1ed088bfa6952d23f":[8,0,0,0,1,2,38,0,58,1,3],
+"d1/d55/QueryCallback_8h.html":[8,0,0,0,1,1,0,29],
 "d1/d55/classachievement__chaos__theory.html":[7,0,49],
 "d1/d55/classachievement__chaos__theory.html#a3068009fa1fb400439a2c72f00296484":[7,0,49,0],
 "d1/d55/classachievement__chaos__theory.html#a68d9a577cb7e005d81f52077707e3555":[7,0,49,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX35 =
 "d1/d61/structCreatureTemplate.html#af88626941d13903be805def34aa8e3ed":[7,0,965,44],
 "d1/d61/structCreatureTemplate.html#af91153c0555b1947b0bf5f4d2574439a":[7,0,965,26],
 "d1/d61/structCreatureTemplate.html#afcb636bae580e98ef260933a91e189f5":[7,0,965,27],
-"d1/d61/structCreatureTemplate.html#aff9648360326d0c586950f8c2c85f602":[7,0,965,55],
-"d1/d61/structnpc__pos__freed__slave_1_1npc__pos__freed__slaveAI.html":[7,0,2102,0],
-"d1/d61/structnpc__pos__freed__slave_1_1npc__pos__freed__slaveAI.html#a234135e6bea0d91611fbdbae4dec2ea1":[7,0,2102,0,2],
-"d1/d61/structnpc__pos__freed__slave_1_1npc__pos__freed__slaveAI.html#a76818ee5fcfcc5678fa9d0957a424d9b":[7,0,2102,0,1],
-"d1/d61/structnpc__pos__freed__slave_1_1npc__pos__freed__slaveAI.html#ad5728e427f9f4a65cea13ec2c5a01453":[7,0,2102,0,0],
-"d1/d62/classWorldPackets_1_1Totem_1_1TotemDestroyed.html":[5,0,35,16,1]
+"d1/d61/structCreatureTemplate.html#aff9648360326d0c586950f8c2c85f602":[7,0,965,55]
 };

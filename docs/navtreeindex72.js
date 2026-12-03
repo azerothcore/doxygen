@@ -1,5 +1,8 @@
 var NAVTREEINDEX72 =
 {
+"d2/d8e/boss__emerald__dragons_8cpp.html#aabef9c5c7a434027ce4d3af6e2b77430":[8,0,0,0,1,3,10,3,30],
+"d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518":[8,0,0,0,1,3,10,3,23],
+"d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a002f53d27bb88083b7bdbc777d7d88a7":[8,0,0,0,1,3,10,3,23,8],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a3f8fb469a3be128378c09e18b28e6578":[8,0,0,0,1,3,10,3,23,2],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a50bb440da18a3a4a311c749772835619":[8,0,0,0,1,3,10,3,23,7],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a69346afef71513a66747fa33609d66fd":[8,0,0,0,1,3,10,3,23,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX72 =
 "d2/d98/structboss__kiljaeden.html#aedcd604a535ce354881d7e59a05a79b9":[7,0,590,13],
 "d2/d98/structboss__kiljaeden.html#afd668a9d98182d7e05ca38040e55e908":[7,0,590,2],
 "d2/d99/structboss__jormungarAI.html":[7,0,577],
-"d2/d99/structboss__jormungarAI.html#a08cfa4cc7bf270926bf1d3fc8089318f":[7,0,577,20],
-"d2/d99/structboss__jormungarAI.html#a16e42748b51576e6acb7cb30794b47bf":[7,0,577,18],
-"d2/d99/structboss__jormungarAI.html#a2a9278b547776c84b756b6fb2fc89e67":[7,0,577,5],
-"d2/d99/structboss__jormungarAI.html#a4bdfcadfd0ebcc98b0a2c221b3a387b2":[7,0,577,15]
+"d2/d99/structboss__jormungarAI.html#a08cfa4cc7bf270926bf1d3fc8089318f":[7,0,577,20]
 };

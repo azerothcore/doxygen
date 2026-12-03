@@ -1,6 +1,5 @@
 var NAVTREEINDEX49 =
 {
-"d1/ddd/classspell__teron__gorefiend__shadow__of__death.html#af66dc1cba6aa7511c11a071ea9a381bb":[7,0,4251,2],
 "d1/dde/pets__script__loader_8cpp.html":[8,0,0,0,1,3,8,6],
 "d1/dde/pets__script__loader_8cpp.html#a689a4efb7777f4164aee994745a0e2d2":[8,0,0,0,1,3,8,6,4],
 "d1/dde/pets__script__loader_8cpp.html#a9852812a043673e45884dca938eff157":[8,0,0,0,1,3,8,6,2],
@@ -67,10 +66,10 @@ var NAVTREEINDEX49 =
 "d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html":[7,0,13,6,26],
 "d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#a60c7e56c201d794fb473a62fccc160bb":[5,0,35,6,26,2],
 "d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#a60c7e56c201d794fb473a62fccc160bb":[7,0,13,6,26,2],
-"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aa3d68021828c516d7b1995811e8df7d7":[7,0,13,6,26,0],
 "d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aa3d68021828c516d7b1995811e8df7d7":[5,0,35,6,26,0],
-"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aca46670c89e3d15df6a3f6694ab3dcb6":[7,0,13,6,26,1],
+"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aa3d68021828c516d7b1995811e8df7d7":[7,0,13,6,26,0],
 "d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aca46670c89e3d15df6a3f6694ab3dcb6":[5,0,35,6,26,1],
+"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aca46670c89e3d15df6a3f6694ab3dcb6":[7,0,13,6,26,1],
 "d1/de0/classnpc__stable__master.html":[7,0,2193],
 "d1/de0/classnpc__stable__master.html#a7e34e18d2dad465eb88b0388fa830490":[7,0,2193,2],
 "d1/de0/classnpc__stable__master.html#ad327340f47e10bec7f077192227b0899":[7,0,2193,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX49 =
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa1bd5887729091e38a32ba156bce58ce9":[8,0,0,0,1,3,9,2,171,5],
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa31e2678991cd9cd181253d54dd085710":[8,0,0,0,1,3,9,2,171,8],
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa4604b873be2e190457ebd14e13aeffea":[8,0,0,0,1,3,9,2,171,9],
-"d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa46133907c70ce289d47fff4c74141659":[8,0,0,0,1,3,9,2,171,2]
+"d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa46133907c70ce289d47fff4c74141659":[8,0,0,0,1,3,9,2,171,2],
+"d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa6c157a4ad062d63f0aa5697681f2b375":[8,0,0,0,1,3,9,2,171,10]
 };

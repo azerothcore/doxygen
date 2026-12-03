@@ -16,7 +16,7 @@ var dir_c6aa1690377d4e56e32ba0c89772ac1d =
     [ "GroupHandler.cpp", "d6/d49/GroupHandler_8cpp.html", null ],
     [ "GuildHandler.cpp", "d2/de0/GuildHandler_8cpp.html", null ],
     [ "ItemHandler.cpp", "d1/d0d/ItemHandler_8cpp.html", null ],
-    [ "LFGHandler.cpp", "d7/ddd/LFGHandler_8cpp.html", "d7/ddd/LFGHandler_8cpp" ],
+    [ "LFGHandler.cpp", "d7/ddd/LFGHandler_8cpp.html", null ],
     [ "LootHandler.cpp", "d8/dd5/LootHandler_8cpp.html", null ],
     [ "MailHandler.cpp", "d6/da9/MailHandler_8cpp.html", "d6/da9/MailHandler_8cpp" ],
     [ "MiscHandler.cpp", "d9/d34/MiscHandler_8cpp.html", null ],

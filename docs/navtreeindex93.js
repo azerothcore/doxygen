@@ -1,5 +1,8 @@
 var NAVTREEINDEX93 =
 {
+"d2/dfd/structnpc__overlord__drakuru__betrayal.html#a95f42c51b10eeeb8f238572f4190b777":[7,0,2059,4],
+"d2/dfd/structnpc__overlord__drakuru__betrayal.html#aafcf7f832f3c5412bc1c71fc59dec003":[7,0,2059,8],
+"d2/dfd/structnpc__overlord__drakuru__betrayal.html#ab15331d6fd3a2783a4c95d49e4dbe7b2":[7,0,2059,0],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#abd7728d7ac2a59b436385069ffc62c9d":[7,0,2059,10],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#ac99fa024d5c71c37e94d0ff17808e2d4":[7,0,2059,14],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#ae7927006050c6eab309671b2d39ac74e":[7,0,2059,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX93 =
 "d3/d09/zone__borean__tundra_8cpp.html#a037d10edadc628a819668d1423dce3d3":[8,0,0,0,1,3,5,15,44],
 "d3/d09/zone__borean__tundra_8cpp.html#a037d10edadc628a819668d1423dce3d3a0d90e09d08c336fc0b8ae5d148d2688d":[8,0,0,0,1,3,5,15,44,0],
 "d3/d09/zone__borean__tundra_8cpp.html#a037d10edadc628a819668d1423dce3d3a7270608394b563fe8e6e948994a96b91":[8,0,0,0,1,3,5,15,44,1],
-"d3/d09/zone__borean__tundra_8cpp.html#a1114a9936ddd85eff9c63846bf82e00d":[8,0,0,0,1,3,5,15,49],
-"d3/d09/zone__borean__tundra_8cpp.html#a1114a9936ddd85eff9c63846bf82e00da1c990405d3a98b7a3c95ee7d2c67b9c0":[8,0,0,0,1,3,5,15,49,1],
-"d3/d09/zone__borean__tundra_8cpp.html#a1114a9936ddd85eff9c63846bf82e00dac8a2c336b9eed7a90513476a0d95a8be":[8,0,0,0,1,3,5,15,49,0],
-"d3/d09/zone__borean__tundra_8cpp.html#a24840ea4f38b25e4319b540f94a753ea":[8,0,0,0,1,3,5,15,37]
+"d3/d09/zone__borean__tundra_8cpp.html#a1114a9936ddd85eff9c63846bf82e00d":[8,0,0,0,1,3,5,15,49]
 };

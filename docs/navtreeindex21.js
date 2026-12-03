@@ -1,5 +1,10 @@
 var NAVTREEINDEX21 =
 {
+"d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298ca96fe1aa439480411f4c1e1607e727737":[8,0,0,0,1,3,7,2,0,2,10,15],
+"d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298caa05b6cda54be9fe42dfd5cd6a0a8c42d":[8,0,0,0,1,3,7,2,0,2,10,4],
+"d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298caa6589607a92ac1c973bd5a57684d9a89":[8,0,0,0,1,3,7,2,0,2,10,9],
+"d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298cac7138c3b5a7250d35e73359c3d5e2987":[8,0,0,0,1,3,7,2,0,2,10,1],
+"d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298cad174c0c15c17e6a55eec42eab77d89e0":[8,0,0,0,1,3,7,2,0,2,10,3],
 "d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298cad32fd1e483cacbd735500300b77a14d9":[8,0,0,0,1,3,7,2,0,2,10,16],
 "d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298cae0cd4165e49bbeed5608cbbba9938f16":[8,0,0,0,1,3,7,2,0,2,10,10],
 "d0/dd5/boss__lady__vashj_8cpp.html#a5bd342133be8c2137b831460acc9298cae241a6c1a3e011d0f66cedcc8d321074":[8,0,0,0,1,3,7,2,0,2,10,11],
@@ -244,10 +249,5 @@ var NAVTREEINDEX21 =
 "d0/de4/boss__general__zarithrian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ad4266671217cc53e473a6844d92ef36a":[8,0,0,0,1,3,5,1,1,1,4,0],
 "d0/de4/boss__general__zarithrian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ae2a074344f62cd405347312727078904":[8,0,0,0,1,3,5,1,1,1,4,5],
 "d0/de4/boss__general__zarithrian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af7f0d0250077d4c51579d81e3b0db7b5":[8,0,0,0,1,3,5,1,1,1,4,2],
-"d0/de4/classspell__warl__fel__synergy.html":[7,0,4379],
-"d0/de4/classspell__warl__fel__synergy.html#a00ef3cd4b2ee5739f5f7288ccbd6a1c6":[7,0,4379,4],
-"d0/de4/classspell__warl__fel__synergy.html#a610313f5085c7c0109b5936e94de00fe":[7,0,4379,0],
-"d0/de4/classspell__warl__fel__synergy.html#a8fdcd2b4489011294d9f58d5ff0beb3f":[7,0,4379,3],
-"d0/de4/classspell__warl__fel__synergy.html#aae4d26e262f80681811c9b50c2a63642":[7,0,4379,2],
-"d0/de4/classspell__warl__fel__synergy.html#ad87c4cbd332dc19be3bc8ec9982a385b":[7,0,4379,1]
+"d0/de4/classspell__warl__fel__synergy.html":[7,0,4379]
 };

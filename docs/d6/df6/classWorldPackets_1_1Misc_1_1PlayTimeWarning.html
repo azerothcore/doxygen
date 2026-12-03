@@ -196,7 +196,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  243</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4804904ede4a078491a28c309850352">SMSG_PLAY_TIME_WARNING</a>, 4 + 4) {}</div>
+<div class="fragment"><div class="line"><span class="lineno">  251</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4804904ede4a078491a28c309850352">SMSG_PLAY_TIME_WARNING</a>, 4 + 4) {}</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bad4804904ede4a078491a28c309850352"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4804904ede4a078491a28c309850352">SMSG_PLAY_TIME_WARNING</a></div><div class="ttdeci">@ SMSG_PLAY_TIME_WARNING</div><div class="ttdef"><b>Definition</b> Opcodes.h:787</div></div>
 </div><!-- fragment -->
@@ -227,14 +227,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  173</span>{</div>
-<div class="line"><span class="lineno">  174</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#aa6cfe76266f1ee83e72661ccd29223b7">Flag</a>;</div>
-<div class="line"><span class="lineno">  175</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#a8b540e6721fa017284783e0d510aac2f">PlayTimeRemaining</a>;</div>
-<div class="line"><span class="lineno">  176</span> </div>
-<div class="line"><span class="lineno">  177</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">  178</span>}</div>
-<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1PlayTimeWarning_html_a8b540e6721fa017284783e0d510aac2f"><div class="ttname"><a href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#a8b540e6721fa017284783e0d510aac2f">WorldPackets::Misc::PlayTimeWarning::PlayTimeRemaining</a></div><div class="ttdeci">int32 PlayTimeRemaining</div><div class="ttdef"><b>Definition</b> MiscPackets.h:248</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1PlayTimeWarning_html_aa6cfe76266f1ee83e72661ccd29223b7"><div class="ttname"><a href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#aa6cfe76266f1ee83e72661ccd29223b7">WorldPackets::Misc::PlayTimeWarning::Flag</a></div><div class="ttdeci">uint32 Flag</div><div class="ttdef"><b>Definition</b> MiscPackets.h:247</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  174</span>{</div>
+<div class="line"><span class="lineno">  175</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#aa6cfe76266f1ee83e72661ccd29223b7">Flag</a>;</div>
+<div class="line"><span class="lineno">  176</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#a8b540e6721fa017284783e0d510aac2f">PlayTimeRemaining</a>;</div>
+<div class="line"><span class="lineno">  177</span> </div>
+<div class="line"><span class="lineno">  178</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">  179</span>}</div>
+<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1PlayTimeWarning_html_a8b540e6721fa017284783e0d510aac2f"><div class="ttname"><a href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#a8b540e6721fa017284783e0d510aac2f">WorldPackets::Misc::PlayTimeWarning::PlayTimeRemaining</a></div><div class="ttdeci">int32 PlayTimeRemaining</div><div class="ttdef"><b>Definition</b> MiscPackets.h:256</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1PlayTimeWarning_html_aa6cfe76266f1ee83e72661ccd29223b7"><div class="ttname"><a href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html#aa6cfe76266f1ee83e72661ccd29223b7">WorldPackets::Misc::PlayTimeWarning::Flag</a></div><div class="ttdeci">uint32 Flag</div><div class="ttdef"><b>Definition</b> MiscPackets.h:255</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00678">WorldSession::SendPlayTimeWarning()</a>.</p>
@@ -284,7 +284,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../d5/d57/namespaceWorldPackets_1_1Misc.html">Misc</a></li><li class="navelem"><a class="el" href="../../d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html">PlayTimeWarning</a></li>
-    <li class="footer">Generated on Wed Dec 2 2026 00:59:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 3 2026 06:04:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

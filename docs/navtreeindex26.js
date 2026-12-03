@@ -1,5 +1,10 @@
 var NAVTREEINDEX26 =
 {
+"d1/d11/structnpc__plucky_1_1npc__pluckyAI.html":[7,0,2097,0],
+"d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#a1a6c4a479bbbfced1ad17f2604bdba32":[7,0,2097,0,2],
+"d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#a4775a736e3568940c1b92e0cdae4de4b":[7,0,2097,0,3],
+"d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#a490198dfcf06b04f7ee9a6a5354dec7e":[7,0,2097,0,0],
+"d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#a4a4a09d6a462011154a8d871562dcaf5":[7,0,2097,0,1],
 "d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#ac9808c21666cd17b0603e7e67a61d015":[7,0,2097,0,5],
 "d1/d11/structnpc__plucky_1_1npc__pluckyAI.html#afd9c6fccf4c30b4fbc62bfa951665949":[7,0,2097,0,4],
 "d1/d12/Opcodes_8h.html":[4,1,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX26 =
 "d1/d16/classSpell.html#a84b38b511217dee3a4979f71ecdb4a52":[7,0,2655,332],
 "d1/d16/classSpell.html#a87568eeebb0ee0a50ec059d1c03bee35":[7,0,2655,160],
 "d1/d16/classSpell.html#a8792fd4ad9f55241077ae852195d95d3":[7,0,2655,330],
-"d1/d16/classSpell.html#a8918036ad6686896c54829a22426adf7":[7,0,2655,24],
-"d1/d16/classSpell.html#a8970fd8d97fea3dc122dbfb22c6b527e":[7,0,2655,263],
-"d1/d16/classSpell.html#a89b2a1e4253df3d6008f18b3b5ca1b42":[7,0,2655,268],
-"d1/d16/classSpell.html#a8b137685e2428bf2726d60ae3d445141":[7,0,2655,156],
-"d1/d16/classSpell.html#a8d1c57de0ce408a77b79e6347d47160b":[7,0,2655,115],
-"d1/d16/classSpell.html#a8d1d80e2f68f6eb6ba7000be220bdc81":[7,0,2655,171]
+"d1/d16/classSpell.html#a8918036ad6686896c54829a22426adf7":[7,0,2655,24]
 };

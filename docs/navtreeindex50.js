@@ -1,6 +1,5 @@
 var NAVTREEINDEX50 =
 {
-"d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa6c157a4ad062d63f0aa5697681f2b375":[8,0,0,0,1,3,9,2,171,10],
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaa7f7aed668c8a93ca3aa2f089b67c0d55":[8,0,0,0,1,3,9,2,171,4],
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaaa5b1ab8ab0559fce7887027728040df5":[8,0,0,0,1,3,9,2,171,0],
 "d1/de4/spell__generic_8cpp.html#a671e54351958d094b795a33d36bc9ecaac5001b74e223bfc619b3e80d00a8adcc":[8,0,0,0,1,3,9,2,171,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX50 =
 "d1/de9/structnpc__pos__tyrannus__events_1_1npc__pos__tyrannus__eventsAI.html#ac0d1550855988fe6f562e8a0a6ada80f":[7,0,2107,0,1],
 "d1/de9/structnpc__pos__tyrannus__events_1_1npc__pos__tyrannus__eventsAI.html#aeb3cd220ad4501a77da9502dd81974f4":[7,0,2107,0,6],
 "d1/dea/classspell__mimiron__summon__rocket__strike.html":[7,0,3725],
-"d1/dea/classspell__mimiron__summon__rocket__strike.html#a3813bf7e198f5f3c146b4639fa83a067":[7,0,3725,2]
+"d1/dea/classspell__mimiron__summon__rocket__strike.html#a3813bf7e198f5f3c146b4639fa83a067":[7,0,3725,2],
+"d1/dea/classspell__mimiron__summon__rocket__strike.html#a4d49ebdf1dab3b4952e4f4c7c50ca16b":[7,0,3725,3]
 };

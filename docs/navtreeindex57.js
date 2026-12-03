@@ -1,6 +1,5 @@
 var NAVTREEINDEX57 =
 {
-"d2/d31/structboss__servant__quarters.html#afe4a4a78824851f63ce560a60d55cee3":[7,0,709,1],
 "d2/d31/structnpc__phantom__mage.html":[7,0,2090],
 "d2/d31/structnpc__phantom__mage.html#a270f664ad9545f672405d051d1a8932a":[7,0,2090,3],
 "d2/d31/structnpc__phantom__mage.html#a3900181fe1328a3450e2e71bf30abbd7":[7,0,2090,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX57 =
 "d2/d38/northrend__script__loader_8cpp.html#a7f5b85629316855f1d0b3e872e130015":[8,0,0,0,1,3,5,14,124],
 "d2/d38/northrend__script__loader_8cpp.html#a81d8c56de5920b1e73d7955e1c7399ed":[8,0,0,0,1,3,5,14,134],
 "d2/d38/northrend__script__loader_8cpp.html#a83f325e1cff4b4e92f8f131d86dc14a3":[8,0,0,0,1,3,5,14,76],
-"d2/d38/northrend__script__loader_8cpp.html#a845dd351180fbb326bb015c6e0270840":[8,0,0,0,1,3,5,14,16]
+"d2/d38/northrend__script__loader_8cpp.html#a845dd351180fbb326bb015c6e0270840":[8,0,0,0,1,3,5,14,16],
+"d2/d38/northrend__script__loader_8cpp.html#a870aa227d58b1011e55005faae584065":[8,0,0,0,1,3,5,14,86]
 };

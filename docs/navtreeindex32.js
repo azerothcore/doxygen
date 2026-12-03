@@ -1,5 +1,10 @@
 var NAVTREEINDEX32 =
 {
+"d1/d3f/classDynObjAura.html#aef75bb5d60c10ac63821b0e9baf6eb7a":[7,0,1040,0],
+"d1/d3f/classDynObjAura.html#af8e36643ed675ff5652e4665bee9b0c3":[7,0,1040,1],
+"d1/d3f/mob__anubisath__sentinel_8cpp.html":[8,0,0,0,1,3,4,9,10],
+"d1/d3f/mob__anubisath__sentinel_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,4,9,10,4],
+"d1/d3f/mob__anubisath__sentinel_8cpp.html#a5bd342133be8c2137b831460acc9298ca05685f95f16888ad33d0bbe5a049562c":[8,0,0,0,1,3,4,9,10,4,12],
 "d1/d3f/mob__anubisath__sentinel_8cpp.html#a5bd342133be8c2137b831460acc9298ca0dea60e2d9634d01073dc365e41cd24e":[8,0,0,0,1,3,4,9,10,4,0],
 "d1/d3f/mob__anubisath__sentinel_8cpp.html#a5bd342133be8c2137b831460acc9298ca2a20f56307679be4d4f01a0d3d93cc7e":[8,0,0,0,1,3,4,9,10,4,17],
 "d1/d3f/mob__anubisath__sentinel_8cpp.html#a5bd342133be8c2137b831460acc9298ca2ef158f9c53e7922afea8127e9e1538d":[8,0,0,0,1,3,4,9,10,4,1],
@@ -71,8 +76,8 @@ var NAVTREEINDEX32 =
 "d1/d40/classPlayerAI.html#a70a995521c55fb3d73d14e6be883eccc":[7,0,2451,2],
 "d1/d40/classPlayerAI.html#a880c670caddc1f24e42f229457039c67":[7,0,2451,0],
 "d1/d40/classPlayerAI.html#adf7ab64ed2a81c932730e39d885e4c67":[7,0,2451,1],
-"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html":[7,0,0,1,1],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html":[5,0,0,2,1],
+"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html":[7,0,0,1,1],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a3b9ea3963b82697cbe5d6ca86ff29847":[5,0,0,2,1,7],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a3b9ea3963b82697cbe5d6ca86ff29847":[7,0,0,1,1,7],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a4315363c5d25bb157481cbbd3fa0286f":[7,0,0,1,1,9],
@@ -83,10 +88,10 @@ var NAVTREEINDEX32 =
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a894f6ae19d715d9d3f395736bf7cdb41":[7,0,0,1,1,2],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a9a01b487be01e84573f7ebe99620541b":[5,0,0,2,1,1],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a9a01b487be01e84573f7ebe99620541b":[7,0,0,1,1,1],
-"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a9ecbebaa3c839f57a90dcccca1473913":[7,0,0,1,1,6],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a9ecbebaa3c839f57a90dcccca1473913":[5,0,0,2,1,6],
-"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#ac2c8cc88865de637f322b54bf6a47e13":[7,0,0,1,1,5],
+"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a9ecbebaa3c839f57a90dcccca1473913":[7,0,0,1,1,6],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#ac2c8cc88865de637f322b54bf6a47e13":[5,0,0,2,1,5],
+"d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#ac2c8cc88865de637f322b54bf6a47e13":[7,0,0,1,1,5],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#ad9b8a40b28eb5944512b6f3033b3a933":[5,0,0,2,1,3],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#ad9b8a40b28eb5944512b6f3033b3a933":[7,0,0,1,1,3],
 "d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#aff0a8c833c04f98abf46aaba4fbf9374":[7,0,0,1,1,8],
@@ -244,10 +249,5 @@ var NAVTREEINDEX32 =
 "d1/d43/boss__algalon__the__observer_8cpp.html#af60e00b78607064c5be6aa9397ea49c1afec14a3998093baa0d6dad159b1dd4df":[8,0,0,0,1,3,5,9,2,0,23,14],
 "d1/d43/boss__algalon__the__observer_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aff95fdcc26253e1f7e50e35d1d62fb4f":[8,0,0,0,1,3,5,9,2,0,23,0],
 "d1/d43/boss__forgemaster__garfrost_8cpp.html":[8,0,0,0,1,3,5,4,2,0],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3d":[8,0,0,0,1,3,5,4,2,0,5],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1":[8,0,0,0,1,3,5,4,2,0,5,0],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3":[8,0,0,0,1,3,5,4,2,0,9],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,5,4,2,0,9,3],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe":[8,0,0,0,1,3,5,4,2,0,9,0],
-"d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a":[8,0,0,0,1,3,5,4,2,0,9,7]
+"d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3d":[8,0,0,0,1,3,5,4,2,0,5]
 };

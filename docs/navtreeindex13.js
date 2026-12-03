@@ -1,5 +1,10 @@
 var NAVTREEINDEX13 =
 {
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a7689ab396774dec900e4e413461ad1b1":[8,0,0,0,1,3,5,9,2,11,18,11],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a77b0b9b381f88b5a5612381d94d6f9de":[8,0,0,0,1,3,5,9,2,11,18,10],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8dbce3e7f6632a6f6b0403fe09121683":[8,0,0,0,1,3,5,9,2,11,18,16],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a9e64f6e600dd42567d18006912811f75":[8,0,0,0,1,3,5,9,2,11,18,6],
+"d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31aa97274254bb513f956ad95b92e4559bd":[8,0,0,0,1,3,5,9,2,11,18,19],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31abce4910707b6e50ff576c652de4cdb58":[8,0,0,0,1,3,5,9,2,11,18,13],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac03ff75df70f9cb2ece80a49f827370c":[8,0,0,0,1,3,5,9,2,11,18,0],
 "d0/d89/boss__thorim_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac95d43c53734d27c9e5931020e2808b2":[8,0,0,0,1,3,5,9,2,11,18,17],
@@ -244,10 +249,5 @@ var NAVTREEINDEX13 =
 "d0/d8c/classspell__mage__ice__barrier__aura.html#a0934aa8eaf442314aa6050d85304c15b":[7,0,3662,0],
 "d0/d8c/classspell__mage__ice__barrier__aura.html#a4ec8eb1000a32fe3909e0ce32f5a83cd":[7,0,3662,1],
 "d0/d8c/classspell__mage__ice__barrier__aura.html#a627c6a88ed6ce051b0d6a06d94288498":[7,0,3662,2],
-"d0/d8c/classspell__mage__ice__barrier__aura.html#ae1b5265f817f1f4ec011d4e2607686eb":[7,0,3662,3],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html":[7,0,1740,0],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a0732307643a442bc3f070b9cc91d78c9":[7,0,1740,0,4],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a2ed09d31771e9c225d8d8b40ba8f0f82":[7,0,1740,0,2],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a454984668ca58c8a6fdd9ad4f630dece":[7,0,1740,0,6],
-"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a5bdb09658bd93e46387df8eeb8cf0221":[7,0,1740,0,8]
+"d0/d8c/classspell__mage__ice__barrier__aura.html#ae1b5265f817f1f4ec011d4e2607686eb":[7,0,3662,3]
 };

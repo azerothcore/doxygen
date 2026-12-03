@@ -1,5 +1,10 @@
 var NAVTREEINDEX15 =
 {
+"d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfead465b0115af4a59bf95c7b9a12fbfefa":[8,0,0,0,1,2,8,1,11,20,1],
+"d0/d91/BattlegroundIC_8h.html#ac53bf92ee3b922c8b0844c2d8ad0cd0e":[8,0,0,0,1,2,8,1,11,24],
+"d0/d91/BattlegroundIC_8h.html#acb8d5bb63252b2fec3aa418f3a1c8165":[8,0,0,0,1,2,8,1,11,23],
+"d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417":[8,0,0,0,1,2,8,1,11,15],
+"d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417a085f7e4529241da8c792eeba297bad7c":[8,0,0,0,1,2,8,1,11,15,87],
 "d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417a0b977e67e2136741605bcc6625af6e20":[8,0,0,0,1,2,8,1,11,15,51],
 "d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417a1854a7588b6eda9675335de813ee1fff":[8,0,0,0,1,2,8,1,11,15,47],
 "d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417a1bc5005a81b63f4e82a93bfc74e32f8c":[8,0,0,0,1,2,8,1,11,15,57],
@@ -215,14 +220,14 @@ var NAVTREEINDEX15 =
 "d0/d95/structnpc__ahune__ice__spear__bunny.html#aecc30efddcf4ae9bd93504e1d727ee87":[7,0,1628,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html":[5,0,0,10,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html":[7,0,0,6,0],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[7,0,0,6,0,3],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[5,0,0,10,0,3],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[5,0,0,10,0,5],
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[7,0,0,6,0,3],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[7,0,0,6,0,5],
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[5,0,0,10,0,5],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a35ea3d6f9c06bbc7530ea83eae5a3b91":[5,0,0,10,0,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a35ea3d6f9c06bbc7530ea83eae5a3b91":[7,0,0,6,0,0],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a5d746da7f52c1e6c94d6b84988fa128e":[5,0,0,10,0,1],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a5d746da7f52c1e6c94d6b84988fa128e":[7,0,0,6,0,1],
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a5d746da7f52c1e6c94d6b84988fa128e":[5,0,0,10,0,1],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c":[5,0,0,10,0,2],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c":[7,0,0,6,0,2],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#ad72bf2995558e7fde0a6ebb7cede9dbd":[5,0,0,10,0,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX15 =
 "d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#a8a25d56cb38b755fec6f18a9616632e2":[7,0,742,0,0],
 "d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#a94f7852267620b0a77c2e1003f080589":[7,0,742,0,6],
 "d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#aa5175bb29e16c1c421cf16207e890d57":[7,0,742,0,2],
-"d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#aa9697fa990b9d84f3cc9496df1cb4234":[7,0,742,0,1],
-"d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#aba9f23389d5f6724883dc9f7e607a351":[7,0,742,0,10],
-"d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#ae7b69b5e83fdbaa3df25dda989eeaf07":[7,0,742,0,7],
-"d0/d97/structboss__thorim__ancient__rune__giant.html":[7,0,752],
-"d0/d97/structboss__thorim__ancient__rune__giant.html#a0af1f7772d93899651d93fdc4a690b7d":[7,0,752,0],
-"d0/d97/structboss__thorim__ancient__rune__giant.html#a148ff1fa8010466de069032f660cd08e":[7,0,752,6]
+"d0/d96/structboss__thaddius_1_1boss__thaddiusAI.html#aa9697fa990b9d84f3cc9496df1cb4234":[7,0,742,0,1]
 };

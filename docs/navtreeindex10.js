@@ -1,5 +1,10 @@
 var NAVTREEINDEX10 =
 {
+"d0/d76/classBattlefieldWG.html#abce527cffec2d5c76bb83c5def483e39":[7,0,329,51],
+"d0/d76/classBattlefieldWG.html#abf8fb9c7f05c4b98af09cd3c92c33e77":[7,0,329,11],
+"d0/d76/classBattlefieldWG.html#ac20e46bc897efd3cbc8992261edc91bc":[7,0,329,12],
+"d0/d76/classBattlefieldWG.html#ac6fada3b37a87349f854a4b76464022d":[7,0,329,19],
+"d0/d76/classBattlefieldWG.html#ac710f6d4bdc337ccbf4170a254a2e9c4":[7,0,329,50],
 "d0/d76/classBattlefieldWG.html#aca0fcf8b29b4b7f8bd7cb595c7f751cc":[7,0,329,8],
 "d0/d76/classBattlefieldWG.html#acaea5fa2f864531ccdf4d48c2cb502bf":[7,0,329,45],
 "d0/d76/classBattlefieldWG.html#acdce77bbb397ecab7f18cdbd661fdffb":[7,0,329,1],
@@ -237,17 +242,12 @@ var NAVTREEINDEX10 =
 "d0/d7e/ByteConverter_8h.html#aa8017307aa0aa935f062b4f701563d09":[8,0,0,0,0,15,3,2],
 "d0/d7e/ByteConverter_8h.html#acdb2b3cf0ea55e72e1d4047380cbd260":[8,0,0,0,0,15,3,10],
 "d0/d7e/ByteConverter_8h.html#af2e19073fdc053bb0299b663fa1ee757":[8,0,0,0,0,15,3,6],
-"d0/d7e/SpellProcConditionsTest_8cpp.html":[8,0,0,0,2,2,0,11,15],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a1e5091598b3666a77b4cf4f3472a59a3":[8,0,0,0,2,2,0,11,15,8],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a237c0348fe16f5bd3c5490d4180f2aea":[8,0,0,0,2,2,0,11,15,1],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a2b3c8465508d7b491399a4e47f8794c9":[8,0,0,0,2,2,0,11,15,11],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a2f09bb746714d02f8f33ca07d57c4f79":[8,0,0,0,2,2,0,11,15,13],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a351064275145e6037437a6f80a447830":[8,0,0,0,2,2,0,11,15,7],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a461644b149a83e75ad8daba6d28a5370":[8,0,0,0,2,2,0,11,15,23],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a4baddd05d5707ebdefb9c6ae12b5b07b":[8,0,0,0,2,2,0,11,15,3],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a5fed087ba026c200cb12674b69d3e1cb":[8,0,0,0,2,2,0,11,15,6],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a6c06cd04dc4967a4f612c7eaa0ee1578":[8,0,0,0,2,2,0,11,15,2],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a7585a34545bccf4c8811fd477efa5b99":[8,0,0,0,2,2,0,11,15,22],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a780094fd223276bd86e70e158ab6ab07":[8,0,0,0,2,2,0,11,15,18],
-"d0/d7e/SpellProcConditionsTest_8cpp.html#a79d9aeeff5918b9e0a81fbd57f4e7ccb":[8,0,0,0,2,2,0,11,15,4]
+"d0/d7e/SpellProcConditionsTest_8cpp.html":[8,0,0,0,2,2,0,12,15],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a1e5091598b3666a77b4cf4f3472a59a3":[8,0,0,0,2,2,0,12,15,8],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a237c0348fe16f5bd3c5490d4180f2aea":[8,0,0,0,2,2,0,12,15,1],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a2b3c8465508d7b491399a4e47f8794c9":[8,0,0,0,2,2,0,12,15,11],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a2f09bb746714d02f8f33ca07d57c4f79":[8,0,0,0,2,2,0,12,15,13],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a351064275145e6037437a6f80a447830":[8,0,0,0,2,2,0,12,15,7],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a461644b149a83e75ad8daba6d28a5370":[8,0,0,0,2,2,0,12,15,23],
+"d0/d7e/SpellProcConditionsTest_8cpp.html#a4baddd05d5707ebdefb9c6ae12b5b07b":[8,0,0,0,2,2,0,12,15,3]
 };

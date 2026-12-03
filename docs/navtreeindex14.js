@@ -1,5 +1,10 @@
 var NAVTREEINDEX14 =
 {
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html":[7,0,1740,0],
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a0732307643a442bc3f070b9cc91d78c9":[7,0,1740,0,4],
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a2ed09d31771e9c225d8d8b40ba8f0f82":[7,0,1740,0,2],
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a454984668ca58c8a6fdd9ad4f630dece":[7,0,1740,0,6],
+"d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a5bdb09658bd93e46387df8eeb8cf0221":[7,0,1740,0,8],
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a71410a3e3e5134311bf7bc2ef3051eb3":[7,0,1740,0,3],
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a815e5c67b282e2840676b5453d94d5dc":[7,0,1740,0,1],
 "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html#a8177ed5bc5fd54b98f2f36c9389b8099":[7,0,1740,0,9],
@@ -244,10 +249,5 @@ var NAVTREEINDEX14 =
 "d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfea01d2d3de733a9d8fa616fe0e3c222030":[8,0,0,0,1,2,8,1,11,20,2],
 "d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfea7320ed68f6222cdd1b03d71e24eba3bc":[8,0,0,0,1,2,8,1,11,20,3],
 "d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfeaca966fa9f844bfee2b29fbe01d0cb6bb":[8,0,0,0,1,2,8,1,11,20,4],
-"d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfeacc0774e44523db5940d789ffc17c262b":[8,0,0,0,1,2,8,1,11,20,0],
-"d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfead465b0115af4a59bf95c7b9a12fbfefa":[8,0,0,0,1,2,8,1,11,20,1],
-"d0/d91/BattlegroundIC_8h.html#ac53bf92ee3b922c8b0844c2d8ad0cd0e":[8,0,0,0,1,2,8,1,11,24],
-"d0/d91/BattlegroundIC_8h.html#acb8d5bb63252b2fec3aa418f3a1c8165":[8,0,0,0,1,2,8,1,11,23],
-"d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417":[8,0,0,0,1,2,8,1,11,15],
-"d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417a085f7e4529241da8c792eeba297bad7c":[8,0,0,0,1,2,8,1,11,15,87]
+"d0/d91/BattlegroundIC_8h.html#aa3b18929571d0cc0cd2b821c243a1dfeacc0774e44523db5940d789ffc17c262b":[8,0,0,0,1,2,8,1,11,20,0]
 };

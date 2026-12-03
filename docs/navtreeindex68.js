@@ -1,5 +1,8 @@
 var NAVTREEINDEX68 =
 {
+"d2/d6d/structboss__halazzi.html#a1f76fd0c02eec20aa2c222b278420dd8":[7,0,536,11],
+"d2/d6d/structboss__halazzi.html#a36141673391a423174db874ca425ea07":[7,0,536,10],
+"d2/d6d/structboss__halazzi.html#a4d69fa8e754f823a599c52e227361600":[7,0,536,8],
 "d2/d6d/structboss__halazzi.html#a951a0c9fc4fc737abbaaae77dfd4e43b":[7,0,536,4],
 "d2/d6d/structboss__halazzi.html#a9a86487f20e48d6be123bd61aaf13f7f":[7,0,536,12],
 "d2/d6d/structboss__halazzi.html#a9d9a82e5ae8dadfefcf2c929325cb60e":[7,0,536,9],
@@ -34,16 +37,16 @@ var NAVTREEINDEX68 =
 "d2/d6e/TemporarySummon_8h.html#ac8a8d6d0515f6d559068f8aaae56e188aadd184039208a2f49a392958ca9a2347":[8,0,0,0,1,2,16,1,9,7,1],
 "d2/d6e/structVMAP_1_1AreaInfo.html":[7,0,11,1],
 "d2/d6e/structVMAP_1_1AreaInfo.html":[5,0,32,1],
-"d2/d6e/structVMAP_1_1AreaInfo.html#a1f45e5e030aaf5b16fb6c58097fa8b14":[7,0,11,1,0],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a1f45e5e030aaf5b16fb6c58097fa8b14":[5,0,32,1,0],
-"d2/d6e/structVMAP_1_1AreaInfo.html#a6f60501d22be8c1d374a46e598d0f2e3":[7,0,11,1,6],
+"d2/d6e/structVMAP_1_1AreaInfo.html#a1f45e5e030aaf5b16fb6c58097fa8b14":[7,0,11,1,0],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a6f60501d22be8c1d374a46e598d0f2e3":[5,0,32,1,6],
+"d2/d6e/structVMAP_1_1AreaInfo.html#a6f60501d22be8c1d374a46e598d0f2e3":[7,0,11,1,6],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a76ac6ccec6ff67f16689a6735e644e07":[5,0,32,1,4],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a76ac6ccec6ff67f16689a6735e644e07":[7,0,11,1,4],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a780bdbb606fe694941d2105e14a29d70":[7,0,11,1,2],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a780bdbb606fe694941d2105e14a29d70":[5,0,32,1,2],
-"d2/d6e/structVMAP_1_1AreaInfo.html#a95c1c986b14dfeba867fa55e77553499":[5,0,32,1,1],
 "d2/d6e/structVMAP_1_1AreaInfo.html#a95c1c986b14dfeba867fa55e77553499":[7,0,11,1,1],
+"d2/d6e/structVMAP_1_1AreaInfo.html#a95c1c986b14dfeba867fa55e77553499":[5,0,32,1,1],
 "d2/d6e/structVMAP_1_1AreaInfo.html#ab9e9a7658d5fb76be208835f786036b0":[5,0,32,1,5],
 "d2/d6e/structVMAP_1_1AreaInfo.html#ab9e9a7658d5fb76be208835f786036b0":[7,0,11,1,5],
 "d2/d6e/structVMAP_1_1AreaInfo.html#aca4fada3b2062f74cf66cd34a63c0c86":[5,0,32,1,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX68 =
 "d2/d73/classScriptMgr.html#a39693c611f04f640ed2688ac6afde3eb":[7,0,2590,426],
 "d2/d73/classScriptMgr.html#a3984f3c31eeded2f09214d6e9d732559":[7,0,2590,38],
 "d2/d73/classScriptMgr.html#a3a4b302abe2d06ca11d42968becf470b":[7,0,2590,65],
-"d2/d73/classScriptMgr.html#a3a89ebfa282be4359000f1128f9d7bf0":[7,0,2590,54],
-"d2/d73/classScriptMgr.html#a3aa90bc75027399e5b75beb28f07b9cc":[7,0,2590,92],
-"d2/d73/classScriptMgr.html#a3ab4417c6f2aa30328e2b977779008e3":[7,0,2590,440],
-"d2/d73/classScriptMgr.html#a3acaf7617029e02c2b528e8eb3c2e2d5":[7,0,2590,311]
+"d2/d73/classScriptMgr.html#a3a89ebfa282be4359000f1128f9d7bf0":[7,0,2590,54]
 };

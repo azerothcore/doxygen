@@ -7,6 +7,8 @@ var ItemPackets_8h =
     [ "WorldPackets::Item::AutoEquipItem", "d2/d4b/classWorldPackets_1_1Item_1_1AutoEquipItem.html", "d2/d4b/classWorldPackets_1_1Item_1_1AutoEquipItem" ],
     [ "WorldPackets::Item::DestroyItem", "d1/da3/classWorldPackets_1_1Item_1_1DestroyItem.html", "d1/da3/classWorldPackets_1_1Item_1_1DestroyItem" ],
     [ "WorldPackets::Item::ReadItem", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem.html", "d1/d37/classWorldPackets_1_1Item_1_1ReadItem" ],
+    [ "WorldPackets::Item::ReadItemResultOK", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html", "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK" ],
+    [ "WorldPackets::Item::ReadItemResultFailed", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html", "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed" ],
     [ "WorldPackets::Item::SellItem", "d9/d66/classWorldPackets_1_1Item_1_1SellItem.html", "d9/d66/classWorldPackets_1_1Item_1_1SellItem" ],
     [ "WorldPackets::Item::BuybackItem", "d1/dc8/classWorldPackets_1_1Item_1_1BuybackItem.html", "d1/dc8/classWorldPackets_1_1Item_1_1BuybackItem" ],
     [ "WorldPackets::Item::BuyItemInSlot", "d7/d50/classWorldPackets_1_1Item_1_1BuyItemInSlot.html", "d7/d50/classWorldPackets_1_1Item_1_1BuyItemInSlot" ],

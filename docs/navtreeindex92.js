@@ -1,5 +1,8 @@
 var NAVTREEINDEX92 =
 {
+"d2/df6/DBCStores_8h.html#a3a59b23af1e97432b35458aa8b1008ca":[8,0,0,0,1,2,14,1,45],
+"d2/df6/DBCStores_8h.html#a3afbdf3b131c765327f7a714f7e0bccf":[8,0,0,0,1,2,14,1,50],
+"d2/df6/DBCStores_8h.html#a3b47c1a5ef294fa3184d3aeb939c03b8":[8,0,0,0,1,2,14,1,74],
 "d2/df6/DBCStores_8h.html#a3c70417eed1de86979b17ca6e642a81b":[8,0,0,0,1,2,14,1,31],
 "d2/df6/DBCStores_8h.html#a3dbe2bfd70e5e4eb0a84c45fdefcc5e1":[8,0,0,0,1,2,14,1,67],
 "d2/df6/DBCStores_8h.html#a3ea8355843621a7e811a6ba700c1bb74":[8,0,0,0,1,2,14,1,81],
@@ -246,8 +249,5 @@ var NAVTREEINDEX92 =
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#a3f4a61d141c51a29eaefc8118b5311e0":[7,0,2059,13],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#a7425750b8bd904de4bdf90a70f17ba52":[7,0,2059,1],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html#a7a28c8050615a13148092b1d6f0f8bea":[7,0,2059,6],
-"d2/dfd/structnpc__overlord__drakuru__betrayal.html#a92cd659095e45c414a2c05672a70aaeb":[7,0,2059,9],
-"d2/dfd/structnpc__overlord__drakuru__betrayal.html#a95f42c51b10eeeb8f238572f4190b777":[7,0,2059,4],
-"d2/dfd/structnpc__overlord__drakuru__betrayal.html#aafcf7f832f3c5412bc1c71fc59dec003":[7,0,2059,8],
-"d2/dfd/structnpc__overlord__drakuru__betrayal.html#ab15331d6fd3a2783a4c95d49e4dbe7b2":[7,0,2059,0]
+"d2/dfd/structnpc__overlord__drakuru__betrayal.html#a92cd659095e45c414a2c05672a70aaeb":[7,0,2059,9]
 };
