@@ -114,14 +114,15 @@ $(document).ready(function(){initNavTree('d5/d05/zone__moonglade_8cpp.html','../
   <div class="headertitle"><div class="title">zone_moonglade.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">Cell.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">GridNotifiers.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedEscortAI.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedGossip.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellScriptLoader.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -134,6 +135,8 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dbe/classnpc__clintar__spirit.html">npc_clintar_spirit</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html">npc_clintar_spirit::npc_clintar_spiritAI</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d53/classspell__grasp__of__the__emerald__dream.html">spell_grasp_of_the_emerald_dream</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d34/classnpc__omen.html">npc_omen</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -158,9 +161,27 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="separator:adbbeebdb932cdc68f2ad2b58d4c922fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af06e96ced22feb1885564950e05417a2" id="r_af06e96ced22feb1885564950e05417a2"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2">ClintarSpirit</a> { <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb">QUEST_NO_MERE_DREAM</a> = 10965
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1">NPC_CLINTAR_SPIRIT</a> = 22901
+, <br />
 &#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f">ASPECT_RAVEN</a> = 22915
 , <br />
-&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a> = 0
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e">SPELL_GRASP_OF_THE_EMERALD_DREAM</a> = 39601
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583">CLINTAR_SPIRIT_SAY_END</a> = 0
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a> = 1
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f">CLINTAR_SPIRIT_SAY_AGGRO</a> = 2
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095">CLINTAR_SPIRIT_SAY_RELIC_1</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846">CLINTAR_SPIRIT_SAY_RELIC_2</a> = 4
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b">CLINTAR_SPIRIT_SAY_RELIC_3</a> = 5
+, <br />
+&#160;&#160;<a class="el" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca">DATA_ESCORT_PLAYER</a> = 1
 <br />
  }</td></tr>
 <tr class="separator:af06e96ced22feb1885564950e05417a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -218,16 +239,16 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08" name="adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08"></a>TAXI_PATH_ID_ALLY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b" name="adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b"></a>TAXI_PATH_ID_HORDE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f">QUEST_SEA_LION_HORDE</a>        = 30,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a">QUEST_SEA_LION_ALLY</a>         = 272,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08">TAXI_PATH_ID_ALLY</a>           = 315,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b">TAXI_PATH_ID_HORDE</a>          = 316</div>
-<div class="line"><span class="lineno">   37</span>};</div>
-<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f">QUEST_SEA_LION_HORDE</a></div><div class="ttdeci">@ QUEST_SEA_LION_HORDE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:33</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08">TAXI_PATH_ID_ALLY</a></div><div class="ttdeci">@ TAXI_PATH_ID_ALLY</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:35</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a">QUEST_SEA_LION_ALLY</a></div><div class="ttdeci">@ QUEST_SEA_LION_ALLY</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:34</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b">TAXI_PATH_ID_HORDE</a></div><div class="ttdeci">@ TAXI_PATH_ID_HORDE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:36</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>{</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f">QUEST_SEA_LION_HORDE</a>        = 30,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a">QUEST_SEA_LION_ALLY</a>         = 272,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08">TAXI_PATH_ID_ALLY</a>           = 315,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b">TAXI_PATH_ID_HORDE</a>          = 316</div>
+<div class="line"><span class="lineno">   38</span>};</div>
+<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba19a2ff94115fefe241626f3331ce747f">QUEST_SEA_LION_HORDE</a></div><div class="ttdeci">@ QUEST_SEA_LION_HORDE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:34</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba5f9b640f23c79dda3001d48c5d714b08">TAXI_PATH_ID_ALLY</a></div><div class="ttdeci">@ TAXI_PATH_ID_ALLY</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:36</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fba9333cbca83acf867219e50edeeb6ad5a">QUEST_SEA_LION_ALLY</a></div><div class="ttdeci">@ QUEST_SEA_LION_ALLY</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:35</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b">TAXI_PATH_ID_HORDE</a></div><div class="ttdeci">@ TAXI_PATH_ID_HORDE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:37</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -243,17 +264,44 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f" name="af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f"></a>ASPECT_RAVEN&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb" name="af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb"></a>QUEST_NO_MERE_DREAM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1" name="af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1"></a>NPC_CLINTAR_SPIRIT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f" name="af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f"></a>ASPECT_RAVEN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e" name="af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e"></a>SPELL_GRASP_OF_THE_EMERALD_DREAM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583" name="af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583"></a>CLINTAR_SPIRIT_SAY_END&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e" name="af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e"></a>CLINTAR_SPIRIT_SAY_START&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f" name="af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f"></a>CLINTAR_SPIRIT_SAY_AGGRO&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095" name="af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095"></a>CLINTAR_SPIRIT_SAY_RELIC_1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846" name="af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846"></a>CLINTAR_SPIRIT_SAY_RELIC_2&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b" name="af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b"></a>CLINTAR_SPIRIT_SAY_RELIC_3&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca" name="af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca"></a>DATA_ESCORT_PLAYER&#160;</td><td class="fielddoc"></td></tr>
 </table>
 <div class="fragment"><div class="line"><span class="lineno">  232</span>{</div>
-<div class="line"><span class="lineno">  233</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f">ASPECT_RAVEN</a>                        = 22915,</div>
-<div class="line"><span class="lineno">  234</span> </div>
-<div class="line"><span class="lineno">  235</span>    <span class="comment">// Texts for JustEngagedWith, the event and the end of the event are missing</span></div>
-<div class="line"><span class="lineno">  236</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a>            = 0,</div>
-<div class="line"><span class="lineno">  237</span>};</div>
-<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_START</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:236</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f">ASPECT_RAVEN</a></div><div class="ttdeci">@ ASPECT_RAVEN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:233</div></div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb">QUEST_NO_MERE_DREAM</a>                 = 10965,</div>
+<div class="line"><span class="lineno">  234</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1">NPC_CLINTAR_SPIRIT</a>                  = 22901,</div>
+<div class="line"><span class="lineno">  235</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f">ASPECT_RAVEN</a>                        = 22915,</div>
+<div class="line"><span class="lineno">  236</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e">SPELL_GRASP_OF_THE_EMERALD_DREAM</a>    = 39601,</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583">CLINTAR_SPIRIT_SAY_END</a>              = 0,</div>
+<div class="line"><span class="lineno">  239</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a>            = 1,</div>
+<div class="line"><span class="lineno">  240</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f">CLINTAR_SPIRIT_SAY_AGGRO</a>            = 2,</div>
+<div class="line"><span class="lineno">  241</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095">CLINTAR_SPIRIT_SAY_RELIC_1</a>          = 3,</div>
+<div class="line"><span class="lineno">  242</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846">CLINTAR_SPIRIT_SAY_RELIC_2</a>          = 4,</div>
+<div class="line"><span class="lineno">  243</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b">CLINTAR_SPIRIT_SAY_RELIC_3</a>          = 5,</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca">DATA_ESCORT_PLAYER</a>                  = 1</div>
+<div class="line"><span class="lineno">  246</span>};</div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846">CLINTAR_SPIRIT_SAY_RELIC_2</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_RELIC_2</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:242</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e">CLINTAR_SPIRIT_SAY_START</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_START</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:239</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f">CLINTAR_SPIRIT_SAY_AGGRO</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_AGGRO</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:240</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f">ASPECT_RAVEN</a></div><div class="ttdeci">@ ASPECT_RAVEN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:235</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b">CLINTAR_SPIRIT_SAY_RELIC_3</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_RELIC_3</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:243</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095">CLINTAR_SPIRIT_SAY_RELIC_1</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_RELIC_1</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:241</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca">DATA_ESCORT_PLAYER</a></div><div class="ttdeci">@ DATA_ESCORT_PLAYER</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:245</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb">QUEST_NO_MERE_DREAM</a></div><div class="ttdeci">@ QUEST_NO_MERE_DREAM</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:233</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583">CLINTAR_SPIRIT_SAY_END</a></div><div class="ttdeci">@ CLINTAR_SPIRIT_SAY_END</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:238</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1">NPC_CLINTAR_SPIRIT</a></div><div class="ttdeci">@ NPC_CLINTAR_SPIRIT</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:234</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e">SPELL_GRASP_OF_THE_EMERALD_DREAM</a></div><div class="ttdeci">@ SPELL_GRASP_OF_THE_EMERALD_DREAM</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:236</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -280,31 +328,31 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc" name="a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc"></a>EVENT_CAST_STARFALL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15" name="a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15"></a>EVENT_DESPAWN&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">  520</span>{</div>
-<div class="line"><span class="lineno">  521</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1">NPC_OMEN</a>                    = 15467,</div>
-<div class="line"><span class="lineno">  522</span> </div>
-<div class="line"><span class="lineno">  523</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb">SPELL_OMEN_CLEAVE</a>           = 15284,</div>
-<div class="line"><span class="lineno">  524</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac">SPELL_OMEN_STARFALL</a>         = 26540,</div>
-<div class="line"><span class="lineno">  525</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79">SPELL_OMEN_SUMMON_SPOTLIGHT</a> = 26392,</div>
-<div class="line"><span class="lineno">  526</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6">SPELL_ELUNE_CANDLE</a>          = 26374,</div>
-<div class="line"><span class="lineno">  527</span> </div>
-<div class="line"><span class="lineno">  528</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3">GO_ELUNE_TRAP_1</a>             = 180876,</div>
-<div class="line"><span class="lineno">  529</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51">GO_ELUNE_TRAP_2</a>             = 180877,</div>
-<div class="line"><span class="lineno">  530</span> </div>
-<div class="line"><span class="lineno">  531</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383">EVENT_CAST_CLEAVE</a>           = 1,</div>
-<div class="line"><span class="lineno">  532</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc">EVENT_CAST_STARFALL</a>         = 2,</div>
-<div class="line"><span class="lineno">  533</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15">EVENT_DESPAWN</a>               = 3,</div>
-<div class="line"><span class="lineno">  534</span>};</div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79">SPELL_OMEN_SUMMON_SPOTLIGHT</a></div><div class="ttdeci">@ SPELL_OMEN_SUMMON_SPOTLIGHT</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:525</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6">SPELL_ELUNE_CANDLE</a></div><div class="ttdeci">@ SPELL_ELUNE_CANDLE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:526</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15">EVENT_DESPAWN</a></div><div class="ttdeci">@ EVENT_DESPAWN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:533</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb">SPELL_OMEN_CLEAVE</a></div><div class="ttdeci">@ SPELL_OMEN_CLEAVE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:523</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3">GO_ELUNE_TRAP_1</a></div><div class="ttdeci">@ GO_ELUNE_TRAP_1</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:528</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc">EVENT_CAST_STARFALL</a></div><div class="ttdeci">@ EVENT_CAST_STARFALL</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:532</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1">NPC_OMEN</a></div><div class="ttdeci">@ NPC_OMEN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:521</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51">GO_ELUNE_TRAP_2</a></div><div class="ttdeci">@ GO_ELUNE_TRAP_2</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:529</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac">SPELL_OMEN_STARFALL</a></div><div class="ttdeci">@ SPELL_OMEN_STARFALL</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:524</div></div>
-<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383">EVENT_CAST_CLEAVE</a></div><div class="ttdeci">@ EVENT_CAST_CLEAVE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:531</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  561</span>{</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1">NPC_OMEN</a>                    = 15467,</div>
+<div class="line"><span class="lineno">  563</span> </div>
+<div class="line"><span class="lineno">  564</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb">SPELL_OMEN_CLEAVE</a>           = 15284,</div>
+<div class="line"><span class="lineno">  565</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac">SPELL_OMEN_STARFALL</a>         = 26540,</div>
+<div class="line"><span class="lineno">  566</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79">SPELL_OMEN_SUMMON_SPOTLIGHT</a> = 26392,</div>
+<div class="line"><span class="lineno">  567</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6">SPELL_ELUNE_CANDLE</a>          = 26374,</div>
+<div class="line"><span class="lineno">  568</span> </div>
+<div class="line"><span class="lineno">  569</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3">GO_ELUNE_TRAP_1</a>             = 180876,</div>
+<div class="line"><span class="lineno">  570</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51">GO_ELUNE_TRAP_2</a>             = 180877,</div>
+<div class="line"><span class="lineno">  571</span> </div>
+<div class="line"><span class="lineno">  572</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383">EVENT_CAST_CLEAVE</a>           = 1,</div>
+<div class="line"><span class="lineno">  573</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc">EVENT_CAST_STARFALL</a>         = 2,</div>
+<div class="line"><span class="lineno">  574</span>    <a class="code hl_enumvalue" href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15">EVENT_DESPAWN</a>               = 3,</div>
+<div class="line"><span class="lineno">  575</span>};</div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a09afe0a7256990b201fc144424201c79">SPELL_OMEN_SUMMON_SPOTLIGHT</a></div><div class="ttdeci">@ SPELL_OMEN_SUMMON_SPOTLIGHT</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:566</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a333999af862b8d1706a4b34ced3448e6">SPELL_ELUNE_CANDLE</a></div><div class="ttdeci">@ SPELL_ELUNE_CANDLE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:567</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a37c22b84c74c36e2af467a6bd1047f15">EVENT_DESPAWN</a></div><div class="ttdeci">@ EVENT_DESPAWN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:574</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a525d07772748bd50623894654941eebb">SPELL_OMEN_CLEAVE</a></div><div class="ttdeci">@ SPELL_OMEN_CLEAVE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:564</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3">GO_ELUNE_TRAP_1</a></div><div class="ttdeci">@ GO_ELUNE_TRAP_1</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:569</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc">EVENT_CAST_STARFALL</a></div><div class="ttdeci">@ EVENT_CAST_STARFALL</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:573</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1">NPC_OMEN</a></div><div class="ttdeci">@ NPC_OMEN</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:562</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51">GO_ELUNE_TRAP_2</a></div><div class="ttdeci">@ GO_ELUNE_TRAP_2</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:570</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac">SPELL_OMEN_STARFALL</a></div><div class="ttdeci">@ SPELL_OMEN_STARFALL</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:565</div></div>
+<div class="ttc" id="azone__moonglade_8cpp_html_a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383"><div class="ttname"><a href="../../d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383">EVENT_CAST_CLEAVE</a></div><div class="ttdeci">@ EVENT_CAST_CLEAVE</div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:572</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -323,19 +371,24 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  663</span>{</div>
-<div class="line"><span class="lineno">  664</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../df/d3b/classnpc__bunthen__plainswind.html">npc_bunthen_plainswind</a>();</div>
-<div class="line"><span class="lineno">  665</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d3b/classnpc__silva__filnaveth.html">npc_silva_filnaveth</a>();</div>
-<div class="line"><span class="lineno">  666</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d6/dbe/classnpc__clintar__spirit.html">npc_clintar_spirit</a>();</div>
-<div class="line"><span class="lineno">  667</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d4/d34/classnpc__omen.html">npc_omen</a>();</div>
-<div class="line"><span class="lineno">  668</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d9/db4/classnpc__giant__spotlight.html">npc_giant_spotlight</a>();</div>
-<div class="line"><span class="lineno">  669</span>}</div>
-<div class="ttc" id="aclassnpc__bunthen__plainswind_html"><div class="ttname"><a href="../../df/d3b/classnpc__bunthen__plainswind.html">npc_bunthen_plainswind</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:40</div></div>
-<div class="ttc" id="aclassnpc__clintar__spirit_html"><div class="ttname"><a href="../../d6/dbe/classnpc__clintar__spirit.html">npc_clintar_spirit</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:240</div></div>
-<div class="ttc" id="aclassnpc__giant__spotlight_html"><div class="ttname"><a href="../../d9/db4/classnpc__giant__spotlight.html">npc_giant_spotlight</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:619</div></div>
-<div class="ttc" id="aclassnpc__omen_html"><div class="ttname"><a href="../../d4/d34/classnpc__omen.html">npc_omen</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:537</div></div>
-<div class="ttc" id="aclassnpc__silva__filnaveth_html"><div class="ttname"><a href="../../d1/d3b/classnpc__silva__filnaveth.html">npc_silva_filnaveth</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:112</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  704</span>{</div>
+<div class="line"><span class="lineno">  705</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../df/d3b/classnpc__bunthen__plainswind.html">npc_bunthen_plainswind</a>();</div>
+<div class="line"><span class="lineno">  706</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d3b/classnpc__silva__filnaveth.html">npc_silva_filnaveth</a>();</div>
+<div class="line"><span class="lineno">  707</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d6/dbe/classnpc__clintar__spirit.html">npc_clintar_spirit</a>();</div>
+<div class="line"><span class="lineno">  708</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d5/d53/classspell__grasp__of__the__emerald__dream.html">spell_grasp_of_the_emerald_dream</a>);</div>
+<div class="line"><span class="lineno">  709</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d4/d34/classnpc__omen.html">npc_omen</a>();</div>
+<div class="line"><span class="lineno">  710</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d9/db4/classnpc__giant__spotlight.html">npc_giant_spotlight</a>();</div>
+<div class="line"><span class="lineno">  711</span>}</div>
+<div class="ttc" id="aSpellScriptLoader_8h_html_ae221e5976ab29ba14fec3b073a03670f"><div class="ttname"><a href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a></div><div class="ttdeci">#define RegisterSpellScript(spell_script)</div><div class="ttdef"><b>Definition</b> SpellScriptLoader.h:88</div></div>
+<div class="ttc" id="aclassnpc__bunthen__plainswind_html"><div class="ttname"><a href="../../df/d3b/classnpc__bunthen__plainswind.html">npc_bunthen_plainswind</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:41</div></div>
+<div class="ttc" id="aclassnpc__clintar__spirit_html"><div class="ttname"><a href="../../d6/dbe/classnpc__clintar__spirit.html">npc_clintar_spirit</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:249</div></div>
+<div class="ttc" id="aclassnpc__giant__spotlight_html"><div class="ttname"><a href="../../d9/db4/classnpc__giant__spotlight.html">npc_giant_spotlight</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:660</div></div>
+<div class="ttc" id="aclassnpc__omen_html"><div class="ttname"><a href="../../d4/d34/classnpc__omen.html">npc_omen</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:578</div></div>
+<div class="ttc" id="aclassnpc__silva__filnaveth_html"><div class="ttname"><a href="../../d1/d3b/classnpc__silva__filnaveth.html">npc_silva_filnaveth</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:113</div></div>
+<div class="ttc" id="aclassspell__grasp__of__the__emerald__dream_html"><div class="ttname"><a href="../../d5/d53/classspell__grasp__of__the__emerald__dream.html">spell_grasp_of_the_emerald_dream</a></div><div class="ttdef"><b>Definition</b> zone_moonglade.cpp:531</div></div>
 </div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00088">RegisterSpellScript</a>.</p>
+
 <p class="reference">Referenced by <a class="el" href="../../#l00100">AddKalimdorScripts()</a>.</p>
 
 </div>
@@ -352,9 +405,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  228</span>{7472.96f, -3074.18f, 427.566f, 0.0f};</div>
+<div class="fragment"><div class="line"><span class="lineno">  229</span>{7472.96f, -3074.18f, 427.566f, 0.0f};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00341">npc_clintar_spirit::npc_clintar_spiritAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00358">npc_clintar_spirit::npc_clintar_spiritAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -369,52 +422,52 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  183</span>{</div>
-<div class="line"><span class="lineno">  184</span>    <span class="comment">//pos_x   pos_y    pos_z    orien waitTime</span></div>
-<div class="line"><span class="lineno">  185</span>    {7465.28f, -3115.46f, 439.327f, 0.83f, 4000},</div>
-<div class="line"><span class="lineno">  186</span>    {7476.49f, -3101,    443.457f, 0.89f, 0},</div>
-<div class="line"><span class="lineno">  187</span>    {7486.57f, -3085.59f, 439.478f, 1.07f, 0},</div>
-<div class="line"><span class="lineno">  188</span>    {7472.19f, -3085.06f, 443.142f, 3.07f, 0},</div>
-<div class="line"><span class="lineno">  189</span>    {7456.92f, -3085.91f, 438.862f, 3.24f, 0},</div>
-<div class="line"><span class="lineno">  190</span>    {7446.68f, -3083.43f, 438.245f, 2.40f, 0},</div>
-<div class="line"><span class="lineno">  191</span>    {7446.17f, -3080.21f, 439.826f, 1.10f, 6000},</div>
-<div class="line"><span class="lineno">  192</span>    {7452.41f, -3085.8f,  438.984f, 5.78f, 0},</div>
-<div class="line"><span class="lineno">  193</span>    {7469.11f, -3084.94f, 443.048f, 6.25f, 0},</div>
-<div class="line"><span class="lineno">  194</span>    {7483.79f, -3085.44f, 439.607f, 6.25f, 0},</div>
-<div class="line"><span class="lineno">  195</span>    {7491.14f, -3090.96f, 439.983f, 5.44f, 0},</div>
-<div class="line"><span class="lineno">  196</span>    {7497.62f, -3098.22f, 436.854f, 5.44f, 0},</div>
-<div class="line"><span class="lineno">  197</span>    {7498.72f, -3113.41f, 434.596f, 4.84f, 0},</div>
-<div class="line"><span class="lineno">  198</span>    {7500.06f, -3122.51f, 434.749f, 5.17f, 0},</div>
-<div class="line"><span class="lineno">  199</span>    {7504.96f, -3131.53f, 434.475f, 4.74f, 0},</div>
-<div class="line"><span class="lineno">  200</span>    {7504.31f, -3133.53f, 435.693f, 3.84f, 6000},</div>
-<div class="line"><span class="lineno">  201</span>    {7504.55f, -3133.27f, 435.476f, 0.68f, 15000},</div>
-<div class="line"><span class="lineno">  202</span>    {7501.99f, -3126.01f, 434.93f,  1.83f, 0},</div>
-<div class="line"><span class="lineno">  203</span>    {7490.76f, -3114.97f, 434.431f, 2.51f, 0},</div>
-<div class="line"><span class="lineno">  204</span>    {7479.64f, -3105.51f, 431.123f, 1.83f, 0},</div>
-<div class="line"><span class="lineno">  205</span>    {7474.63f, -3086.59f, 428.994f, 1.83f, 2000},</div>
-<div class="line"><span class="lineno">  206</span>    {7472.96f, -3074.18f, 427.566f, 1.57f, 0},</div>
-<div class="line"><span class="lineno">  207</span>    {7472.25f, -3063,    428.268f, 1.55f, 0},</div>
-<div class="line"><span class="lineno">  208</span>    {7473.46f, -3054.22f, 427.588f, 0.36f, 0},</div>
-<div class="line"><span class="lineno">  209</span>    {7475.08f, -3053.6f,  428.653f, 0.36f, 6000},</div>
-<div class="line"><span class="lineno">  210</span>    {7474.66f, -3053.56f, 428.433f, 3.19f, 4000},</div>
-<div class="line"><span class="lineno">  211</span>    {7471.81f, -3058.84f, 427.073f, 4.29f, 0},</div>
-<div class="line"><span class="lineno">  212</span>    {7472.16f, -3064.91f, 427.772f, 4.95f, 0},</div>
-<div class="line"><span class="lineno">  213</span>    {7471.56f, -3085.36f, 428.924f, 4.72f, 0},</div>
-<div class="line"><span class="lineno">  214</span>    {7473.56f, -3093.48f, 429.294f, 5.04f, 0},</div>
-<div class="line"><span class="lineno">  215</span>    {7478.94f, -3104.29f, 430.638f, 5.23f, 0},</div>
-<div class="line"><span class="lineno">  216</span>    {7484.46f, -3109.61f, 432.769f, 5.79f, 0},</div>
-<div class="line"><span class="lineno">  217</span>    {7490.23f, -3111.08f, 434.431f, 0.02f, 0},</div>
-<div class="line"><span class="lineno">  218</span>    {7496.29f, -3108,    434.783f, 1.15f, 0},</div>
-<div class="line"><span class="lineno">  219</span>    {7497.46f, -3100.66f, 436.191f, 1.50f, 0},</div>
-<div class="line"><span class="lineno">  220</span>    {7495.64f, -3093.39f, 438.349f, 2.10f, 0},</div>
-<div class="line"><span class="lineno">  221</span>    {7492.44f, -3086.01f, 440.267f, 1.38f, 0},</div>
-<div class="line"><span class="lineno">  222</span>    {7498.26f, -3076.44f, 440.808f, 0.71f, 0},</div>
-<div class="line"><span class="lineno">  223</span>    {7506.4f,  -3067.35f, 443.64f,  0.77f, 0},</div>
-<div class="line"><span class="lineno">  224</span>    {7518.37f, -3057.42f, 445.584f, 0.74f, 0},</div>
-<div class="line"><span class="lineno">  225</span>    {7517.51f, -3056.3f,  444.568f, 2.49f, 4500}</div>
-<div class="line"><span class="lineno">  226</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>{</div>
+<div class="line"><span class="lineno">  185</span>    <span class="comment">//pos_x   pos_y    pos_z    orien waitTime</span></div>
+<div class="line"><span class="lineno">  186</span>    {7465.28f, -3115.46f, 439.327f, 0.83f, 4000},</div>
+<div class="line"><span class="lineno">  187</span>    {7476.49f, -3101,    443.457f, 0.89f, 0},</div>
+<div class="line"><span class="lineno">  188</span>    {7486.57f, -3085.59f, 439.478f, 1.07f, 0},</div>
+<div class="line"><span class="lineno">  189</span>    {7472.19f, -3085.06f, 443.142f, 3.07f, 0},</div>
+<div class="line"><span class="lineno">  190</span>    {7456.92f, -3085.91f, 438.862f, 3.24f, 0},</div>
+<div class="line"><span class="lineno">  191</span>    {7446.68f, -3083.43f, 438.245f, 2.40f, 0},</div>
+<div class="line"><span class="lineno">  192</span>    {7446.17f, -3080.21f, 439.826f, 1.10f, 6000},</div>
+<div class="line"><span class="lineno">  193</span>    {7452.41f, -3085.8f,  438.984f, 5.78f, 0},</div>
+<div class="line"><span class="lineno">  194</span>    {7469.11f, -3084.94f, 443.048f, 6.25f, 0},</div>
+<div class="line"><span class="lineno">  195</span>    {7483.79f, -3085.44f, 439.607f, 6.25f, 0},</div>
+<div class="line"><span class="lineno">  196</span>    {7491.14f, -3090.96f, 439.983f, 5.44f, 0},</div>
+<div class="line"><span class="lineno">  197</span>    {7497.62f, -3098.22f, 436.854f, 5.44f, 0},</div>
+<div class="line"><span class="lineno">  198</span>    {7498.72f, -3113.41f, 434.596f, 4.84f, 0},</div>
+<div class="line"><span class="lineno">  199</span>    {7500.06f, -3122.51f, 434.749f, 5.17f, 0},</div>
+<div class="line"><span class="lineno">  200</span>    {7504.96f, -3131.53f, 434.475f, 4.74f, 0},</div>
+<div class="line"><span class="lineno">  201</span>    {7504.31f, -3133.53f, 435.693f, 3.84f, 6000},</div>
+<div class="line"><span class="lineno">  202</span>    {7504.55f, -3133.27f, 435.476f, 0.68f, 15000},</div>
+<div class="line"><span class="lineno">  203</span>    {7501.99f, -3126.01f, 434.93f,  1.83f, 0},</div>
+<div class="line"><span class="lineno">  204</span>    {7490.76f, -3114.97f, 434.431f, 2.51f, 0},</div>
+<div class="line"><span class="lineno">  205</span>    {7479.64f, -3105.51f, 431.123f, 1.83f, 0},</div>
+<div class="line"><span class="lineno">  206</span>    {7474.63f, -3086.59f, 428.994f, 1.83f, 2000},</div>
+<div class="line"><span class="lineno">  207</span>    {7472.96f, -3074.18f, 427.566f, 1.57f, 0},</div>
+<div class="line"><span class="lineno">  208</span>    {7472.25f, -3063,    428.268f, 1.55f, 0},</div>
+<div class="line"><span class="lineno">  209</span>    {7473.46f, -3054.22f, 427.588f, 0.36f, 0},</div>
+<div class="line"><span class="lineno">  210</span>    {7475.08f, -3053.6f,  428.653f, 0.36f, 6000},</div>
+<div class="line"><span class="lineno">  211</span>    {7474.66f, -3053.56f, 428.433f, 3.19f, 4000},</div>
+<div class="line"><span class="lineno">  212</span>    {7471.81f, -3058.84f, 427.073f, 4.29f, 0},</div>
+<div class="line"><span class="lineno">  213</span>    {7472.16f, -3064.91f, 427.772f, 4.95f, 0},</div>
+<div class="line"><span class="lineno">  214</span>    {7471.56f, -3085.36f, 428.924f, 4.72f, 0},</div>
+<div class="line"><span class="lineno">  215</span>    {7473.56f, -3093.48f, 429.294f, 5.04f, 0},</div>
+<div class="line"><span class="lineno">  216</span>    {7478.94f, -3104.29f, 430.638f, 5.23f, 0},</div>
+<div class="line"><span class="lineno">  217</span>    {7484.46f, -3109.61f, 432.769f, 5.79f, 0},</div>
+<div class="line"><span class="lineno">  218</span>    {7490.23f, -3111.08f, 434.431f, 0.02f, 0},</div>
+<div class="line"><span class="lineno">  219</span>    {7496.29f, -3108,    434.783f, 1.15f, 0},</div>
+<div class="line"><span class="lineno">  220</span>    {7497.46f, -3100.66f, 436.191f, 1.50f, 0},</div>
+<div class="line"><span class="lineno">  221</span>    {7495.64f, -3093.39f, 438.349f, 2.10f, 0},</div>
+<div class="line"><span class="lineno">  222</span>    {7492.44f, -3086.01f, 440.267f, 1.38f, 0},</div>
+<div class="line"><span class="lineno">  223</span>    {7498.26f, -3076.44f, 440.808f, 0.71f, 0},</div>
+<div class="line"><span class="lineno">  224</span>    {7506.4f,  -3067.35f, 443.64f,  0.77f, 0},</div>
+<div class="line"><span class="lineno">  225</span>    {7518.37f, -3057.42f, 445.584f, 0.74f, 0},</div>
+<div class="line"><span class="lineno">  226</span>    {7517.51f, -3056.3f,  444.568f, 2.49f, 4500}</div>
+<div class="line"><span class="lineno">  227</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00326">npc_clintar_spirit::npc_clintar_spiritAI::StartEvent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00261">npc_clintar_spirit::npc_clintar_spiritAI::npc_clintar_spiritAI()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +477,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_5ee14a0f6ab8ad29bd27b6821baacc69.html">Kalimdor</a></li><li class="navelem"><a class="el" href="../../d5/d05/zone__moonglade_8cpp.html">zone_moonglade.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 3 2026 06:03:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 4 2026 14:13:58 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

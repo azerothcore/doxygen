@@ -505,7 +505,11 @@ var annotated_dup =
         [ "StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer" ],
         [ "StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer" ],
         [ "UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime" ],
-        [ "Weather", "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html", "d3/daf/classWorldPackets_1_1Misc_1_1Weather" ]
+        [ "Weather", "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html", "d3/daf/classWorldPackets_1_1Misc_1_1Weather" ],
+        [ "WorldTeleport", "d3/d5d/classWorldPackets_1_1Misc_1_1WorldTeleport.html", "d3/d5d/classWorldPackets_1_1Misc_1_1WorldTeleport" ]
+      ] ],
+      [ "Movement", "dc/d23/namespaceWorldPackets_1_1Movement.html", [
+        [ "FlightSplineSync", "d1/da4/classWorldPackets_1_1Movement_1_1FlightSplineSync.html", "d1/da4/classWorldPackets_1_1Movement_1_1FlightSplineSync" ]
       ] ],
       [ "NPC", "dd/d9e/namespaceWorldPackets_1_1NPC.html", [
         [ "Hello", "d6/dec/classWorldPackets_1_1NPC_1_1Hello.html", "d6/dec/classWorldPackets_1_1NPC_1_1Hello" ],
@@ -911,6 +915,7 @@ var annotated_dup =
     [ "BattlegroundEYScore", "dc/dc9/structBattlegroundEYScore.html", "dc/dc9/structBattlegroundEYScore" ],
     [ "BattlegroundIC", "dc/de8/classBattlegroundIC.html", "dc/de8/classBattlegroundIC" ],
     [ "BattlegroundICScore", "db/d55/structBattlegroundICScore.html", "db/d55/structBattlegroundICScore" ],
+    [ "BattlegroundICWorldStatesTest", "d7/dec/classBattlegroundICWorldStatesTest.html", "d7/dec/classBattlegroundICWorldStatesTest" ],
     [ "BattlegroundMap", "d4/d93/classBattlegroundMap.html", "d4/d93/classBattlegroundMap" ],
     [ "BattlegroundMapScript", "da/d99/classBattlegroundMapScript.html", "da/d99/classBattlegroundMapScript" ],
     [ "BattlegroundMgr", "d1/d1a/classBattlegroundMgr.html", "d1/d1a/classBattlegroundMgr" ],
@@ -2065,6 +2070,7 @@ var annotated_dup =
     [ "LootStore", "d1/de0/classLootStore.html", "d1/de0/classLootStore" ],
     [ "LootStoreItem", "d6/d79/structLootStoreItem.html", "d6/d79/structLootStoreItem" ],
     [ "LootTemplate", "db/d14/classLootTemplate.html", "db/d14/classLootTemplate" ],
+    [ "LootTemplateCollectItemIdsTest", "d6/d4f/classLootTemplateCollectItemIdsTest.html", "d6/d4f/classLootTemplateCollectItemIdsTest" ],
     [ "LootValidatorRef", "d7/dfe/classLootValidatorRef.html", "d7/dfe/classLootValidatorRef" ],
     [ "LootValidatorRefMgr", "dd/df6/classLootValidatorRefMgr.html", "dd/df6/classLootValidatorRefMgr" ],
     [ "LootView", "da/db3/structLootView.html", "da/db3/structLootView" ],
@@ -3775,6 +3781,7 @@ var annotated_dup =
     [ "spell_gormok_jump_to_hand", "d6/d8a/classspell__gormok__jump__to__hand.html", "d6/d8a/classspell__gormok__jump__to__hand" ],
     [ "spell_gothik_shadow_bolt_volley", "de/d1b/classspell__gothik__shadow__bolt__volley.html", "de/d1b/classspell__gothik__shadow__bolt__volley" ],
     [ "spell_grab_on", "d3/d7e/classspell__grab__on.html", "d3/d7e/classspell__grab__on" ],
+    [ "spell_grasp_of_the_emerald_dream", "d5/d53/classspell__grasp__of__the__emerald__dream.html", "d5/d53/classspell__grasp__of__the__emerald__dream" ],
     [ "spell_grip", "db/d8c/classspell__grip.html", "db/d8c/classspell__grip" ],
     [ "spell_grobbulus_mutating_injection_aura", "dd/deb/classspell__grobbulus__mutating__injection__aura.html", "dd/deb/classspell__grobbulus__mutating__injection__aura" ],
     [ "spell_grobbulus_poison", "d1/d91/classspell__grobbulus__poison.html", "d1/d91/classspell__grobbulus__poison" ],
@@ -5268,6 +5275,8 @@ var annotated_dup =
     [ "VileSpiritActivateEvent", "d9/db6/classVileSpiritActivateEvent.html", "d9/db6/classVileSpiritActivateEvent" ],
     [ "violet_hold_trashAI", "df/ddb/structviolet__hold__trashAI.html", "df/ddb/structviolet__hold__trashAI" ],
     [ "VisibilitySettingData", "db/d2c/structVisibilitySettingData.html", "db/d2c/structVisibilitySettingData" ],
+    [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", "d4/db4/classWandCombatTestFixture" ],
+    [ "WandTestSpell", "df/de0/classWandTestSpell.html", "df/de0/classWandTestSpell" ],
     [ "Warden", "db/d5c/classWarden.html", "db/d5c/classWarden" ],
     [ "WardenCheck", "db/d29/structWardenCheck.html", "db/d29/structWardenCheck" ],
     [ "WardenCheckMgr", "dc/d48/classWardenCheckMgr.html", "dc/d48/classWardenCheckMgr" ],

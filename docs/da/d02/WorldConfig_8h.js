@@ -77,6 +77,7 @@ var WorldConfig_8h =
       [ "CONFIG_LFG_ALLOW_COMPLETED", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a441ce2c4b2d7bfdc93fccac33993eaab", null ],
       [ "CONFIG_DBC_ENFORCE_ITEM_ATTRIBUTES", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae5aebddf7caa04433a5cd71610d9c89f", null ],
       [ "CONFIG_PRESERVE_CUSTOM_CHANNELS", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a891735a66c7974b793f3fcb28c8cd3e8", null ],
+      [ "CONFIG_PDUMP_DIR", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a41023addfd315b7003c5f040722439ca", null ],
       [ "CONFIG_PDUMP_NO_PATHS", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0abf8d68780f13c449a6fa7114d871a631", null ],
       [ "CONFIG_PDUMP_NO_OVERWRITE", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2270e96a0d3edc3ab4c540985a788d4e", null ],
       [ "CONFIG_ENABLE_MMAPS", "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8bbeaf14425c6ed6bbf70dd9a948d69f", null ],

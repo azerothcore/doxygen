@@ -222,224 +222,224 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  765</span>{</div>
-<div class="line"><span class="lineno">  766</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> charcount = <a class="code hl_function" href="../../df/d72/classAccountMgr.html#a4fb760897161c3d463f842b28bcf7c20">AccountMgr::GetCharactersCount</a>(account);</div>
-<div class="line"><span class="lineno">  767</span>    <span class="keywordflow">if</span> (charcount &gt;= 10)</div>
-<div class="line"><span class="lineno">  768</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a>;</div>
-<div class="line"><span class="lineno">  769</span> </div>
-<div class="line"><span class="lineno">  770</span>    std::string newguid, chraccount;</div>
-<div class="line"><span class="lineno">  771</span> </div>
-<div class="line"><span class="lineno">  772</span>    <span class="comment">// make sure the same guid doesn&#39;t already exist and is safe to use</span></div>
-<div class="line"><span class="lineno">  773</span>    <span class="keywordtype">bool</span> incHighest = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  774</span>    <span class="keywordflow">if</span> (guid &amp;&amp; guid &lt; sObjectMgr-&gt;GetGenerator&lt;HighGuid::Player&gt;().GetNextAfterMaxUsed())</div>
-<div class="line"><span class="lineno">  775</span>    {</div>
-<div class="line"><span class="lineno">  776</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4dcfa493a586b17a803ce013c1a278a5">CHAR_SEL_CHECK_GUID</a>);</div>
-<div class="line"><span class="lineno">  777</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, guid);</div>
-<div class="line"><span class="lineno">  778</span> </div>
-<div class="line"><span class="lineno">  779</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt))</div>
-<div class="line"><span class="lineno">  780</span>            guid = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().GetNextAfterMaxUsed();                     <span class="comment">// use first free if exists</span></div>
-<div class="line"><span class="lineno">  781</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  782</span>            incHighest = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  783</span>    }</div>
-<div class="line"><span class="lineno">  784</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  785</span>        guid = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().GetNextAfterMaxUsed();</div>
-<div class="line"><span class="lineno">  786</span> </div>
-<div class="line"><span class="lineno">  787</span>    <span class="comment">// normalize the name if specified and check if it exists</span></div>
-<div class="line"><span class="lineno">  788</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#af55111c173fd16ba2898f3046dfa3d9a">normalizePlayerName</a>(name))</div>
-<div class="line"><span class="lineno">  789</span>        name.clear();</div>
-<div class="line"><span class="lineno">  790</span> </div>
-<div class="line"><span class="lineno">  791</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d5/dfb/classObjectMgr.html#a52aadab7a4733f0de817cbdb5f593358">ObjectMgr::CheckPlayerName</a>(name, <span class="keyword">true</span>) == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aafca76ecee9b164b52012ea3427c9a118">CHAR_NAME_SUCCESS</a>)</div>
-<div class="line"><span class="lineno">  792</span>    {</div>
-<div class="line"><span class="lineno">  793</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0b33ccc39fca2e9b8b2bcdaa2577e755">CHAR_SEL_CHECK_NAME</a>);</div>
-<div class="line"><span class="lineno">  794</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, name);</div>
-<div class="line"><span class="lineno">  795</span> </div>
-<div class="line"><span class="lineno">  796</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt))</div>
-<div class="line"><span class="lineno">  797</span>            name.clear();                                       <span class="comment">// use the one from the dump</span></div>
-<div class="line"><span class="lineno">  798</span>    }</div>
-<div class="line"><span class="lineno">  799</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  800</span>        name.clear();</div>
-<div class="line"><span class="lineno">  801</span> </div>
-<div class="line"><span class="lineno">  802</span>    <span class="comment">// name encoded or empty</span></div>
-<div class="line"><span class="lineno">  803</span>    newguid = std::to_string(guid);</div>
-<div class="line"><span class="lineno">  804</span>    chraccount = std::to_string(account);</div>
-<div class="line"><span class="lineno">  805</span> </div>
-<div class="line"><span class="lineno">  806</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; items;</div>
-<div class="line"><span class="lineno">  807</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> itemLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().GetNextAfterMaxUsed();</div>
+<div class="fragment"><div class="line"><span class="lineno">  787</span>{</div>
+<div class="line"><span class="lineno">  788</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> charcount = <a class="code hl_function" href="../../df/d72/classAccountMgr.html#a4fb760897161c3d463f842b28bcf7c20">AccountMgr::GetCharactersCount</a>(account);</div>
+<div class="line"><span class="lineno">  789</span>    <span class="keywordflow">if</span> (charcount &gt;= 10)</div>
+<div class="line"><span class="lineno">  790</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a>;</div>
+<div class="line"><span class="lineno">  791</span> </div>
+<div class="line"><span class="lineno">  792</span>    std::string newguid, chraccount;</div>
+<div class="line"><span class="lineno">  793</span> </div>
+<div class="line"><span class="lineno">  794</span>    <span class="comment">// make sure the same guid doesn&#39;t already exist and is safe to use</span></div>
+<div class="line"><span class="lineno">  795</span>    <span class="keywordtype">bool</span> incHighest = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  796</span>    <span class="keywordflow">if</span> (guid &amp;&amp; guid &lt; sObjectMgr-&gt;GetGenerator&lt;HighGuid::Player&gt;().GetNextAfterMaxUsed())</div>
+<div class="line"><span class="lineno">  797</span>    {</div>
+<div class="line"><span class="lineno">  798</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4dcfa493a586b17a803ce013c1a278a5">CHAR_SEL_CHECK_GUID</a>);</div>
+<div class="line"><span class="lineno">  799</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, guid);</div>
+<div class="line"><span class="lineno">  800</span> </div>
+<div class="line"><span class="lineno">  801</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt))</div>
+<div class="line"><span class="lineno">  802</span>            guid = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().GetNextAfterMaxUsed();                     <span class="comment">// use first free if exists</span></div>
+<div class="line"><span class="lineno">  803</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  804</span>            incHighest = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  805</span>    }</div>
+<div class="line"><span class="lineno">  806</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  807</span>        guid = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().GetNextAfterMaxUsed();</div>
 <div class="line"><span class="lineno">  808</span> </div>
-<div class="line"><span class="lineno">  809</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; mails;</div>
-<div class="line"><span class="lineno">  810</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> mailLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_mailId;</div>
-<div class="line"><span class="lineno">  811</span> </div>
-<div class="line"><span class="lineno">  812</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; petIds;</div>
-<div class="line"><span class="lineno">  813</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> petLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_hiPetNumber;</div>
-<div class="line"><span class="lineno">  814</span> </div>
-<div class="line"><span class="lineno">  815</span>    std::map&lt;uint64, uint64&gt; equipmentSetIds;</div>
-<div class="line"><span class="lineno">  816</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> equipmentSetGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_equipmentSetGuid;</div>
+<div class="line"><span class="lineno">  809</span>    <span class="comment">// normalize the name if specified and check if it exists</span></div>
+<div class="line"><span class="lineno">  810</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#af55111c173fd16ba2898f3046dfa3d9a">normalizePlayerName</a>(name))</div>
+<div class="line"><span class="lineno">  811</span>        name.clear();</div>
+<div class="line"><span class="lineno">  812</span> </div>
+<div class="line"><span class="lineno">  813</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d5/dfb/classObjectMgr.html#a52aadab7a4733f0de817cbdb5f593358">ObjectMgr::CheckPlayerName</a>(name, <span class="keyword">true</span>) == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aafca76ecee9b164b52012ea3427c9a118">CHAR_NAME_SUCCESS</a>)</div>
+<div class="line"><span class="lineno">  814</span>    {</div>
+<div class="line"><span class="lineno">  815</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0b33ccc39fca2e9b8b2bcdaa2577e755">CHAR_SEL_CHECK_NAME</a>);</div>
+<div class="line"><span class="lineno">  816</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, name);</div>
 <div class="line"><span class="lineno">  817</span> </div>
-<div class="line"><span class="lineno">  818</span>    std::string line;</div>
-<div class="line"><span class="lineno">  819</span> </div>
-<div class="line"><span class="lineno">  820</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> gender = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a3667e3c5ec056737c8789615a989324fafe69f428f13193dcfd8ed8f30d6d2e07">GENDER_NONE</a>;</div>
-<div class="line"><span class="lineno">  821</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> race = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a47e71374d5c72954dfe58db277fb3bd4">RACE_NONE</a>;</div>
-<div class="line"><span class="lineno">  822</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> playerClass = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaba73da32828f4a4d1fce04f4e0ba5aa0">CLASS_NONE</a>;</div>
-<div class="line"><span class="lineno">  823</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> level = 1;</div>
-<div class="line"><span class="lineno">  824</span> </div>
-<div class="line"><span class="lineno">  825</span>    <span class="comment">// for logs</span></div>
-<div class="line"><span class="lineno">  826</span>    std::size_t lineNumber = 0;</div>
+<div class="line"><span class="lineno">  818</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt))</div>
+<div class="line"><span class="lineno">  819</span>            name.clear();                                       <span class="comment">// use the one from the dump</span></div>
+<div class="line"><span class="lineno">  820</span>    }</div>
+<div class="line"><span class="lineno">  821</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  822</span>        name.clear();</div>
+<div class="line"><span class="lineno">  823</span> </div>
+<div class="line"><span class="lineno">  824</span>    <span class="comment">// name encoded or empty</span></div>
+<div class="line"><span class="lineno">  825</span>    newguid = std::to_string(guid);</div>
+<div class="line"><span class="lineno">  826</span>    chraccount = std::to_string(account);</div>
 <div class="line"><span class="lineno">  827</span> </div>
-<div class="line"><span class="lineno">  828</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  829</span>    <span class="keywordflow">while</span> (std::getline(input, line))</div>
-<div class="line"><span class="lineno">  830</span>    {</div>
-<div class="line"><span class="lineno">  831</span>        ++lineNumber;</div>
-<div class="line"><span class="lineno">  832</span> </div>
-<div class="line"><span class="lineno">  833</span>        <span class="comment">// skip empty strings</span></div>
-<div class="line"><span class="lineno">  834</span>        std::size_t nw_pos = line.find_first_not_of(<span class="stringliteral">&quot; \t\n\r\7&quot;</span>);</div>
-<div class="line"><span class="lineno">  835</span>        <span class="keywordflow">if</span> (nw_pos == std::string::npos)</div>
-<div class="line"><span class="lineno">  836</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  837</span> </div>
-<div class="line"><span class="lineno">  838</span>        <span class="comment">// skip the important notes</span></div>
-<div class="line"><span class="lineno">  839</span>        <span class="keyword">static</span> std::string <span class="keyword">const</span> SkippedLine = <span class="stringliteral">&quot;IMPORTANT NOTE:&quot;</span>;</div>
-<div class="line"><span class="lineno">  840</span>        <span class="keywordflow">if</span> (line.substr(nw_pos, SkippedLine.size()) == SkippedLine)</div>
-<div class="line"><span class="lineno">  841</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  842</span> </div>
-<div class="line"><span class="lineno">  843</span>        <span class="comment">// determine table name and load type</span></div>
-<div class="line"><span class="lineno">  844</span>        std::string tn = <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#af32b9d84c5a117bcf96df822301d8350">GetTableName</a>(line);</div>
-<div class="line"><span class="lineno">  845</span>        <span class="keywordflow">if</span> (tn.empty())</div>
-<div class="line"><span class="lineno">  846</span>        {</div>
-<div class="line"><span class="lineno">  847</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;LoadPlayerDump: (line {}) Can&#39;t extract table name!&quot;</span>, lineNumber);</div>
-<div class="line"><span class="lineno">  848</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  849</span>        }</div>
-<div class="line"><span class="lineno">  850</span> </div>
-<div class="line"><span class="lineno">  851</span>        <a class="code hl_enumeration" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7ef">DumpTableType</a> type = <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>;</div>
-<div class="line"><span class="lineno">  852</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i;</div>
-<div class="line"><span class="lineno">  853</span>        <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a>; ++i)</div>
-<div class="line"><span class="lineno">  854</span>        {</div>
-<div class="line"><span class="lineno">  855</span>            <span class="keywordflow">if</span> (tn == <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a>[i].Name)</div>
-<div class="line"><span class="lineno">  856</span>            {</div>
-<div class="line"><span class="lineno">  857</span>                type = <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a>[i].<a class="code hl_variable" href="../../d9/d9f/structDumpTable.html#aeacac864bd23dcb7b24efc484810f592">Type</a>;</div>
-<div class="line"><span class="lineno">  858</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  859</span>            }</div>
-<div class="line"><span class="lineno">  860</span>        }</div>
-<div class="line"><span class="lineno">  861</span> </div>
-<div class="line"><span class="lineno">  862</span>        <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a>)</div>
-<div class="line"><span class="lineno">  863</span>        {</div>
-<div class="line"><span class="lineno">  864</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;LoadPlayerDump: (line {}) Unknown table: `{}`!&quot;</span>, lineNumber, tn);</div>
-<div class="line"><span class="lineno">  865</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  866</span>        }</div>
-<div class="line"><span class="lineno">  867</span> </div>
-<div class="line"><span class="lineno">  868</span>        <a class="code hl_struct" href="../../d9/da3/structTableStruct.html">TableStruct</a> <span class="keyword">const</span>&amp; ts = <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#ae8849d3a4dc3838acedf5f6f84242c08">CharacterTables</a>[i];</div>
-<div class="line"><span class="lineno">  869</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#ac091f551576a1206061821e3d95b9bc6">ValidateFields</a>(ts, line, lineNumber))</div>
+<div class="line"><span class="lineno">  828</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; items;</div>
+<div class="line"><span class="lineno">  829</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> itemLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().GetNextAfterMaxUsed();</div>
+<div class="line"><span class="lineno">  830</span> </div>
+<div class="line"><span class="lineno">  831</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; mails;</div>
+<div class="line"><span class="lineno">  832</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> mailLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_mailId;</div>
+<div class="line"><span class="lineno">  833</span> </div>
+<div class="line"><span class="lineno">  834</span>    std::map&lt;ObjectGuid::LowType, ObjectGuid::LowType&gt; petIds;</div>
+<div class="line"><span class="lineno">  835</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> petLowGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_hiPetNumber;</div>
+<div class="line"><span class="lineno">  836</span> </div>
+<div class="line"><span class="lineno">  837</span>    std::map&lt;uint64, uint64&gt; equipmentSetIds;</div>
+<div class="line"><span class="lineno">  838</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> equipmentSetGuidOffset = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_equipmentSetGuid;</div>
+<div class="line"><span class="lineno">  839</span> </div>
+<div class="line"><span class="lineno">  840</span>    std::string line;</div>
+<div class="line"><span class="lineno">  841</span> </div>
+<div class="line"><span class="lineno">  842</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> gender = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a3667e3c5ec056737c8789615a989324fafe69f428f13193dcfd8ed8f30d6d2e07">GENDER_NONE</a>;</div>
+<div class="line"><span class="lineno">  843</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> race = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a47e71374d5c72954dfe58db277fb3bd4">RACE_NONE</a>;</div>
+<div class="line"><span class="lineno">  844</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> playerClass = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaba73da32828f4a4d1fce04f4e0ba5aa0">CLASS_NONE</a>;</div>
+<div class="line"><span class="lineno">  845</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> level = 1;</div>
+<div class="line"><span class="lineno">  846</span> </div>
+<div class="line"><span class="lineno">  847</span>    <span class="comment">// for logs</span></div>
+<div class="line"><span class="lineno">  848</span>    std::size_t lineNumber = 0;</div>
+<div class="line"><span class="lineno">  849</span> </div>
+<div class="line"><span class="lineno">  850</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  851</span>    <span class="keywordflow">while</span> (std::getline(input, line))</div>
+<div class="line"><span class="lineno">  852</span>    {</div>
+<div class="line"><span class="lineno">  853</span>        ++lineNumber;</div>
+<div class="line"><span class="lineno">  854</span> </div>
+<div class="line"><span class="lineno">  855</span>        <span class="comment">// skip empty strings</span></div>
+<div class="line"><span class="lineno">  856</span>        std::size_t nw_pos = line.find_first_not_of(<span class="stringliteral">&quot; \t\n\r\7&quot;</span>);</div>
+<div class="line"><span class="lineno">  857</span>        <span class="keywordflow">if</span> (nw_pos == std::string::npos)</div>
+<div class="line"><span class="lineno">  858</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  859</span> </div>
+<div class="line"><span class="lineno">  860</span>        <span class="comment">// skip the important notes</span></div>
+<div class="line"><span class="lineno">  861</span>        <span class="keyword">static</span> std::string <span class="keyword">const</span> SkippedLine = <span class="stringliteral">&quot;IMPORTANT NOTE:&quot;</span>;</div>
+<div class="line"><span class="lineno">  862</span>        <span class="keywordflow">if</span> (line.substr(nw_pos, SkippedLine.size()) == SkippedLine)</div>
+<div class="line"><span class="lineno">  863</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  864</span> </div>
+<div class="line"><span class="lineno">  865</span>        <span class="comment">// determine table name and load type</span></div>
+<div class="line"><span class="lineno">  866</span>        std::string tn = <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#af32b9d84c5a117bcf96df822301d8350">GetTableName</a>(line);</div>
+<div class="line"><span class="lineno">  867</span>        <span class="keywordflow">if</span> (tn.empty())</div>
+<div class="line"><span class="lineno">  868</span>        {</div>
+<div class="line"><span class="lineno">  869</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;LoadPlayerDump: (line {}) Can&#39;t extract table name!&quot;</span>, lineNumber);</div>
 <div class="line"><span class="lineno">  870</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  871</span> </div>
-<div class="line"><span class="lineno">  872</span>        <span class="comment">// per field guid offsetting</span></div>
-<div class="line"><span class="lineno">  873</span>        <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d2/db0/structTableField.html">TableField</a> <span class="keyword">const</span>&amp; field : ts.TableFields)</div>
-<div class="line"><span class="lineno">  874</span>        {</div>
-<div class="line"><span class="lineno">  875</span>            <span class="keywordflow">if</span> (!field.IsDependentField)</div>
-<div class="line"><span class="lineno">  876</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  877</span> </div>
-<div class="line"><span class="lineno">  878</span>            <span class="keywordflow">switch</span> (field.FieldGuidType)</div>
-<div class="line"><span class="lineno">  879</span>            {</div>
-<div class="line"><span class="lineno">  880</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876">GUID_TYPE_ACCOUNT</a>:</div>
-<div class="line"><span class="lineno">  881</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, chraccount))</div>
-<div class="line"><span class="lineno">  882</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  883</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  884</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e">GUID_TYPE_CHAR</a>:</div>
-<div class="line"><span class="lineno">  885</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, newguid))</div>
-<div class="line"><span class="lineno">  886</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  887</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  888</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466">GUID_TYPE_PET</a>:</div>
-<div class="line"><span class="lineno">  889</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, petIds, petLowGuidOffset))</div>
-<div class="line"><span class="lineno">  890</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  891</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  892</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34">GUID_TYPE_MAIL</a>:</div>
-<div class="line"><span class="lineno">  893</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, mails, mailLowGuidOffset))</div>
-<div class="line"><span class="lineno">  894</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  895</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  896</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02">GUID_TYPE_ITEM</a>:</div>
-<div class="line"><span class="lineno">  897</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, items, itemLowGuidOffset, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  898</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  899</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  900</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157">GUID_TYPE_EQUIPMENT_SET</a>:</div>
-<div class="line"><span class="lineno">  901</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, equipmentSetIds, equipmentSetGuidOffset))</div>
-<div class="line"><span class="lineno">  902</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  903</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  904</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874">GUID_TYPE_NULL</a>:</div>
-<div class="line"><span class="lineno">  905</span>            {</div>
-<div class="line"><span class="lineno">  906</span>                <span class="keyword">static</span> std::string <span class="keyword">const</span> NullString(<span class="stringliteral">&quot;NULL&quot;</span>);</div>
-<div class="line"><span class="lineno">  907</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, NullString))</div>
+<div class="line"><span class="lineno">  871</span>        }</div>
+<div class="line"><span class="lineno">  872</span> </div>
+<div class="line"><span class="lineno">  873</span>        <a class="code hl_enumeration" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7ef">DumpTableType</a> type = <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>;</div>
+<div class="line"><span class="lineno">  874</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i;</div>
+<div class="line"><span class="lineno">  875</span>        <span class="keywordflow">for</span> (i = 0; i &lt; <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a>; ++i)</div>
+<div class="line"><span class="lineno">  876</span>        {</div>
+<div class="line"><span class="lineno">  877</span>            <span class="keywordflow">if</span> (tn == <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a>[i].Name)</div>
+<div class="line"><span class="lineno">  878</span>            {</div>
+<div class="line"><span class="lineno">  879</span>                type = <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a>[i].<a class="code hl_variable" href="../../d9/d9f/structDumpTable.html#aeacac864bd23dcb7b24efc484810f592">Type</a>;</div>
+<div class="line"><span class="lineno">  880</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  881</span>            }</div>
+<div class="line"><span class="lineno">  882</span>        }</div>
+<div class="line"><span class="lineno">  883</span> </div>
+<div class="line"><span class="lineno">  884</span>        <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a>)</div>
+<div class="line"><span class="lineno">  885</span>        {</div>
+<div class="line"><span class="lineno">  886</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;LoadPlayerDump: (line {}) Unknown table: `{}`!&quot;</span>, lineNumber, tn);</div>
+<div class="line"><span class="lineno">  887</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  888</span>        }</div>
+<div class="line"><span class="lineno">  889</span> </div>
+<div class="line"><span class="lineno">  890</span>        <a class="code hl_struct" href="../../d9/da3/structTableStruct.html">TableStruct</a> <span class="keyword">const</span>&amp; ts = <a class="code hl_variable" href="../../d1/d30/PlayerDump_8cpp.html#ae8849d3a4dc3838acedf5f6f84242c08">CharacterTables</a>[i];</div>
+<div class="line"><span class="lineno">  891</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#ac091f551576a1206061821e3d95b9bc6">ValidateFields</a>(ts, line, lineNumber))</div>
+<div class="line"><span class="lineno">  892</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  893</span> </div>
+<div class="line"><span class="lineno">  894</span>        <span class="comment">// per field guid offsetting</span></div>
+<div class="line"><span class="lineno">  895</span>        <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d2/db0/structTableField.html">TableField</a> <span class="keyword">const</span>&amp; field : ts.TableFields)</div>
+<div class="line"><span class="lineno">  896</span>        {</div>
+<div class="line"><span class="lineno">  897</span>            <span class="keywordflow">if</span> (!field.IsDependentField)</div>
+<div class="line"><span class="lineno">  898</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  899</span> </div>
+<div class="line"><span class="lineno">  900</span>            <span class="keywordflow">switch</span> (field.FieldGuidType)</div>
+<div class="line"><span class="lineno">  901</span>            {</div>
+<div class="line"><span class="lineno">  902</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876">GUID_TYPE_ACCOUNT</a>:</div>
+<div class="line"><span class="lineno">  903</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, chraccount))</div>
+<div class="line"><span class="lineno">  904</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  905</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  906</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e">GUID_TYPE_CHAR</a>:</div>
+<div class="line"><span class="lineno">  907</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, newguid))</div>
 <div class="line"><span class="lineno">  908</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
 <div class="line"><span class="lineno">  909</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  910</span>            }</div>
-<div class="line"><span class="lineno">  911</span>            }</div>
-<div class="line"><span class="lineno">  912</span>        }</div>
-<div class="line"><span class="lineno">  913</span> </div>
-<div class="line"><span class="lineno">  914</span>        <span class="comment">// extra modifications for other tables</span></div>
-<div class="line"><span class="lineno">  915</span>        <span class="keywordflow">switch</span> (type)</div>
-<div class="line"><span class="lineno">  916</span>        {</div>
-<div class="line"><span class="lineno">  917</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>:</div>
-<div class="line"><span class="lineno">  918</span>        {</div>
-<div class="line"><span class="lineno">  919</span>            race = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;race&quot;</span>));</div>
-<div class="line"><span class="lineno">  920</span>            playerClass = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;class&quot;</span>));</div>
-<div class="line"><span class="lineno">  921</span>            gender = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;gender&quot;</span>));</div>
-<div class="line"><span class="lineno">  922</span>            level = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;level&quot;</span>));</div>
-<div class="line"><span class="lineno">  923</span>            <span class="keywordflow">if</span> (name.empty())</div>
-<div class="line"><span class="lineno">  924</span>            {</div>
-<div class="line"><span class="lineno">  925</span>                <span class="comment">// generate a temporary name</span></div>
-<div class="line"><span class="lineno">  926</span>                std::string guidPart = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{:X}&quot;</span>, guid);</div>
-<div class="line"><span class="lineno">  927</span>                std::size_t maxCharsFromOriginalName = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a17e4584e6f22ba5f1b29f6c6db21fdfb">MAX_PLAYER_NAME</a> - guidPart.length();</div>
-<div class="line"><span class="lineno">  928</span> </div>
-<div class="line"><span class="lineno">  929</span>                name = <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>).substr(0, maxCharsFromOriginalName) + guidPart;</div>
-<div class="line"><span class="lineno">  930</span> </div>
-<div class="line"><span class="lineno">  931</span>                <span class="comment">// characters.at_login set to &quot;rename on login&quot;</span></div>
-<div class="line"><span class="lineno">  932</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>, name))</div>
-<div class="line"><span class="lineno">  933</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  934</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;at_login&quot;</span>, <span class="stringliteral">&quot;1&quot;</span>))</div>
-<div class="line"><span class="lineno">  935</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  936</span>            }</div>
-<div class="line"><span class="lineno">  937</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>, name)) <span class="comment">// characters.name</span></div>
-<div class="line"><span class="lineno">  938</span>                <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
-<div class="line"><span class="lineno">  939</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  940</span>        }</div>
-<div class="line"><span class="lineno">  941</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  942</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  943</span>        }</div>
-<div class="line"><span class="lineno">  944</span> </div>
-<div class="line"><span class="lineno">  945</span>        <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#ad06caa0201c6ed5de4537e124ac90086">FixNULLfields</a>(line);</div>
-<div class="line"><span class="lineno">  946</span> </div>
-<div class="line"><span class="lineno">  947</span>        trans-&gt;Append(line.c_str());</div>
-<div class="line"><span class="lineno">  948</span>    }</div>
-<div class="line"><span class="lineno">  949</span> </div>
-<div class="line"><span class="lineno">  950</span>    <span class="keywordflow">if</span> (input.fail() &amp;&amp; !input.eof())</div>
-<div class="line"><span class="lineno">  951</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  910</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466">GUID_TYPE_PET</a>:</div>
+<div class="line"><span class="lineno">  911</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, petIds, petLowGuidOffset))</div>
+<div class="line"><span class="lineno">  912</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  913</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  914</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34">GUID_TYPE_MAIL</a>:</div>
+<div class="line"><span class="lineno">  915</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, mails, mailLowGuidOffset))</div>
+<div class="line"><span class="lineno">  916</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  917</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  918</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02">GUID_TYPE_ITEM</a>:</div>
+<div class="line"><span class="lineno">  919</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, items, itemLowGuidOffset, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  920</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  921</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  922</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157">GUID_TYPE_EQUIPMENT_SET</a>:</div>
+<div class="line"><span class="lineno">  923</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a>(ts, line, field.FieldName, equipmentSetIds, equipmentSetGuidOffset))</div>
+<div class="line"><span class="lineno">  924</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  925</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  926</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874">GUID_TYPE_NULL</a>:</div>
+<div class="line"><span class="lineno">  927</span>            {</div>
+<div class="line"><span class="lineno">  928</span>                <span class="keyword">static</span> std::string <span class="keyword">const</span> NullString(<span class="stringliteral">&quot;NULL&quot;</span>);</div>
+<div class="line"><span class="lineno">  929</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, field.FieldName, NullString))</div>
+<div class="line"><span class="lineno">  930</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  931</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  932</span>            }</div>
+<div class="line"><span class="lineno">  933</span>            }</div>
+<div class="line"><span class="lineno">  934</span>        }</div>
+<div class="line"><span class="lineno">  935</span> </div>
+<div class="line"><span class="lineno">  936</span>        <span class="comment">// extra modifications for other tables</span></div>
+<div class="line"><span class="lineno">  937</span>        <span class="keywordflow">switch</span> (type)</div>
+<div class="line"><span class="lineno">  938</span>        {</div>
+<div class="line"><span class="lineno">  939</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>:</div>
+<div class="line"><span class="lineno">  940</span>        {</div>
+<div class="line"><span class="lineno">  941</span>            race = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;race&quot;</span>));</div>
+<div class="line"><span class="lineno">  942</span>            playerClass = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;class&quot;</span>));</div>
+<div class="line"><span class="lineno">  943</span>            gender = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;gender&quot;</span>));</div>
+<div class="line"><span class="lineno">  944</span>            level = *Acore::StringTo&lt;uint32&gt;(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;level&quot;</span>));</div>
+<div class="line"><span class="lineno">  945</span>            <span class="keywordflow">if</span> (name.empty())</div>
+<div class="line"><span class="lineno">  946</span>            {</div>
+<div class="line"><span class="lineno">  947</span>                <span class="comment">// generate a temporary name</span></div>
+<div class="line"><span class="lineno">  948</span>                std::string guidPart = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{:X}&quot;</span>, guid);</div>
+<div class="line"><span class="lineno">  949</span>                std::size_t maxCharsFromOriginalName = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a17e4584e6f22ba5f1b29f6c6db21fdfb">MAX_PLAYER_NAME</a> - guidPart.length();</div>
+<div class="line"><span class="lineno">  950</span> </div>
+<div class="line"><span class="lineno">  951</span>                name = <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>).substr(0, maxCharsFromOriginalName) + guidPart;</div>
 <div class="line"><span class="lineno">  952</span> </div>
-<div class="line"><span class="lineno">  953</span>    <span class="comment">// Imported items and the character take guids from the generators&#39; next values without going through their overflow check</span></div>
-<div class="line"><span class="lineno">  954</span>    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(itemLowGuidOffset) + items.size() &gt;= <a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#ac69dc2d5462b778d2149c0df5ee7ea19">ObjectGuid::GetMaxCounter</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>) - 1)</div>
-<div class="line"><span class="lineno">  955</span>    {</div>
-<div class="line"><span class="lineno">  956</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;PlayerDump: importing {} items from next guid {} would overflow the item guid space&quot;</span>, items.size(), itemLowGuidOffset);</div>
-<div class="line"><span class="lineno">  957</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a>;</div>
-<div class="line"><span class="lineno">  958</span>    }</div>
-<div class="line"><span class="lineno">  959</span> </div>
-<div class="line"><span class="lineno">  960</span>    <span class="keywordflow">if</span> (incHighest &amp;&amp; guid &gt;= <a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#ac69dc2d5462b778d2149c0df5ee7ea19">ObjectGuid::GetMaxCounter</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>) - 1)</div>
-<div class="line"><span class="lineno">  961</span>    {</div>
-<div class="line"><span class="lineno">  962</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;PlayerDump: importing a character with next guid {} would overflow the player guid space&quot;</span>, guid);</div>
-<div class="line"><span class="lineno">  963</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a>;</div>
-<div class="line"><span class="lineno">  964</span>    }</div>
-<div class="line"><span class="lineno">  965</span> </div>
-<div class="line"><span class="lineno">  966</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.CommitTransaction(trans);</div>
-<div class="line"><span class="lineno">  967</span> </div>
-<div class="line"><span class="lineno">  968</span>    <span class="comment">// in case of name conflict player has to rename at login anyway</span></div>
-<div class="line"><span class="lineno">  969</span>    <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;AddCharacterCacheEntry(<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>, guid), account, name, gender, race, playerClass, level);</div>
-<div class="line"><span class="lineno">  970</span> </div>
-<div class="line"><span class="lineno">  971</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().Set(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().GetNextAfterMaxUsed() + items.size());</div>
-<div class="line"><span class="lineno">  972</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_mailId += mails.size();</div>
-<div class="line"><span class="lineno">  973</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_hiPetNumber += petIds.size();</div>
-<div class="line"><span class="lineno">  974</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_equipmentSetGuid += equipmentSetIds.size();</div>
-<div class="line"><span class="lineno">  975</span> </div>
-<div class="line"><span class="lineno">  976</span>    <span class="keywordflow">if</span> (incHighest)</div>
-<div class="line"><span class="lineno">  977</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().Generate();</div>
-<div class="line"><span class="lineno">  978</span> </div>
-<div class="line"><span class="lineno">  979</span>    <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;UpdateRealmCharCount(account);</div>
-<div class="line"><span class="lineno">  980</span> </div>
-<div class="line"><span class="lineno">  981</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a>;</div>
-<div class="line"><span class="lineno">  982</span>}</div>
+<div class="line"><span class="lineno">  953</span>                <span class="comment">// characters.at_login set to &quot;rename on login&quot;</span></div>
+<div class="line"><span class="lineno">  954</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>, name))</div>
+<div class="line"><span class="lineno">  955</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  956</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;at_login&quot;</span>, <span class="stringliteral">&quot;1&quot;</span>))</div>
+<div class="line"><span class="lineno">  957</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  958</span>            }</div>
+<div class="line"><span class="lineno">  959</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a>(ts, line, <span class="stringliteral">&quot;name&quot;</span>, name)) <span class="comment">// characters.name</span></div>
+<div class="line"><span class="lineno">  960</span>                <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  961</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  962</span>        }</div>
+<div class="line"><span class="lineno">  963</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  964</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  965</span>        }</div>
+<div class="line"><span class="lineno">  966</span> </div>
+<div class="line"><span class="lineno">  967</span>        <a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#ad06caa0201c6ed5de4537e124ac90086">FixNULLfields</a>(line);</div>
+<div class="line"><span class="lineno">  968</span> </div>
+<div class="line"><span class="lineno">  969</span>        trans-&gt;Append(line.c_str());</div>
+<div class="line"><span class="lineno">  970</span>    }</div>
+<div class="line"><span class="lineno">  971</span> </div>
+<div class="line"><span class="lineno">  972</span>    <span class="keywordflow">if</span> (input.fail() &amp;&amp; !input.eof())</div>
+<div class="line"><span class="lineno">  973</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>;</div>
+<div class="line"><span class="lineno">  974</span> </div>
+<div class="line"><span class="lineno">  975</span>    <span class="comment">// Imported items and the character take guids from the generators&#39; next values without going through their overflow check</span></div>
+<div class="line"><span class="lineno">  976</span>    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(itemLowGuidOffset) + items.size() &gt;= <a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#ac69dc2d5462b778d2149c0df5ee7ea19">ObjectGuid::GetMaxCounter</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>) - 1)</div>
+<div class="line"><span class="lineno">  977</span>    {</div>
+<div class="line"><span class="lineno">  978</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;PlayerDump: importing {} items from next guid {} would overflow the item guid space&quot;</span>, items.size(), itemLowGuidOffset);</div>
+<div class="line"><span class="lineno">  979</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a>;</div>
+<div class="line"><span class="lineno">  980</span>    }</div>
+<div class="line"><span class="lineno">  981</span> </div>
+<div class="line"><span class="lineno">  982</span>    <span class="keywordflow">if</span> (incHighest &amp;&amp; guid &gt;= <a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#ac69dc2d5462b778d2149c0df5ee7ea19">ObjectGuid::GetMaxCounter</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>) - 1)</div>
+<div class="line"><span class="lineno">  983</span>    {</div>
+<div class="line"><span class="lineno">  984</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;misc&quot;</span>, <span class="stringliteral">&quot;PlayerDump: importing a character with next guid {} would overflow the player guid space&quot;</span>, guid);</div>
+<div class="line"><span class="lineno">  985</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a>;</div>
+<div class="line"><span class="lineno">  986</span>    }</div>
+<div class="line"><span class="lineno">  987</span> </div>
+<div class="line"><span class="lineno">  988</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.CommitTransaction(trans);</div>
+<div class="line"><span class="lineno">  989</span> </div>
+<div class="line"><span class="lineno">  990</span>    <span class="comment">// in case of name conflict player has to rename at login anyway</span></div>
+<div class="line"><span class="lineno">  991</span>    <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;AddCharacterCacheEntry(<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>(<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>, guid), account, name, gender, race, playerClass, level);</div>
+<div class="line"><span class="lineno">  992</span> </div>
+<div class="line"><span class="lineno">  993</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().Set(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">HighGuid::Item</a>&gt;().GetNextAfterMaxUsed() + items.size());</div>
+<div class="line"><span class="lineno">  994</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_mailId += mails.size();</div>
+<div class="line"><span class="lineno">  995</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_hiPetNumber += petIds.size();</div>
+<div class="line"><span class="lineno">  996</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;_equipmentSetGuid += equipmentSetIds.size();</div>
+<div class="line"><span class="lineno">  997</span> </div>
+<div class="line"><span class="lineno">  998</span>    <span class="keywordflow">if</span> (incHighest)</div>
+<div class="line"><span class="lineno">  999</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGenerator&lt;<a class="code hl_enumvalue" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">HighGuid::Player</a>&gt;().Generate();</div>
+<div class="line"><span class="lineno"> 1000</span> </div>
+<div class="line"><span class="lineno"> 1001</span>    <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;UpdateRealmCharCount(account);</div>
+<div class="line"><span class="lineno"> 1002</span> </div>
+<div class="line"><span class="lineno"> 1003</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a>;</div>
+<div class="line"><span class="lineno"> 1004</span>}</div>
 <div class="ttc" id="aCharacterCache_8h_html_a7a32c898b33d6163d83a32f46d58517c"><div class="ttname"><a href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a></div><div class="ttdeci">#define sCharacterCache</div><div class="ttdef"><b>Definition</b> CharacterCache.h:88</div></div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a0b33ccc39fca2e9b8b2bcdaa2577e755"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0b33ccc39fca2e9b8b2bcdaa2577e755">CHAR_SEL_CHECK_NAME</a></div><div class="ttdeci">@ CHAR_SEL_CHECK_NAME</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:37</div></div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a4dcfa493a586b17a803ce013c1a278a5"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4dcfa493a586b17a803ce013c1a278a5">CHAR_SEL_CHECK_GUID</a></div><div class="ttdeci">@ CHAR_SEL_CHECK_GUID</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:38</div></div>
@@ -455,22 +455,22 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aObjectMgr_8cpp_html_af55111c173fd16ba2898f3046dfa3d9a"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#af55111c173fd16ba2898f3046dfa3d9a">normalizePlayerName</a></div><div class="ttdeci">bool normalizePlayerName(std::string &amp;name)</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:209</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_a17e4584e6f22ba5f1b29f6c6db21fdfb"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a17e4584e6f22ba5f1b29f6c6db21fdfb">MAX_PLAYER_NAME</a></div><div class="ttdeci">#define MAX_PLAYER_NAME</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:688</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1734</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a21507cf8ad94e164df4f1bfe273d32da"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a></div><div class="ttdeci">std::string GetColumn(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:483</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a43971347cb9fd242d082d962c1b8184e"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a></div><div class="ttdeci">bool ChangeGuid(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column, MapType&lt; T, T, Rest... &gt; &amp;guidMap, T guidOffset, bool allowZero=false)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:505</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a472b6d51c18d3fc72f924f199508ea12"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a></div><div class="ttdeci">bool ChangeColumn(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column, std::string const &amp;with, bool allowZero=false)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:470</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a4d61020c5d40e9d3093656551dcc00f0"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a></div><div class="ttdeci">uint32 const DUMP_TABLE_COUNT</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:123</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874">GUID_TYPE_NULL</a></div><div class="ttdeci">@ GUID_TYPE_NULL</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:45</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34">GUID_TYPE_MAIL</a></div><div class="ttdeci">@ GUID_TYPE_MAIL</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:38</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466">GUID_TYPE_PET</a></div><div class="ttdeci">@ GUID_TYPE_PET</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:37</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157">GUID_TYPE_EQUIPMENT_SET</a></div><div class="ttdeci">@ GUID_TYPE_EQUIPMENT_SET</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:42</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e">GUID_TYPE_CHAR</a></div><div class="ttdeci">@ GUID_TYPE_CHAR</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:36</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02">GUID_TYPE_ITEM</a></div><div class="ttdeci">@ GUID_TYPE_ITEM</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:39</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876">GUID_TYPE_ACCOUNT</a></div><div class="ttdeci">@ GUID_TYPE_ACCOUNT</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:35</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_a846234dc3d2969c8ef6f67687a3a4049"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a></div><div class="ttdeci">DumpTable const DumpTables[]</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:88</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_ac091f551576a1206061821e3d95b9bc6"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ac091f551576a1206061821e3d95b9bc6">ValidateFields</a></div><div class="ttdeci">bool ValidateFields(TableStruct const &amp;ts, std::string const &amp;str, std::size_t lineNumber)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:429</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_ad06caa0201c6ed5de4537e124ac90086"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ad06caa0201c6ed5de4537e124ac90086">FixNULLfields</a></div><div class="ttdeci">void FixNULLfields(std::string &amp;line)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:753</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_ae8849d3a4dc3838acedf5f6f84242c08"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ae8849d3a4dc3838acedf5f6f84242c08">CharacterTables</a></div><div class="ttdeci">std::vector&lt; TableStruct &gt; CharacterTables</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:166</div></div>
-<div class="ttc" id="aPlayerDump_8cpp_html_af32b9d84c5a117bcf96df822301d8350"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#af32b9d84c5a117bcf96df822301d8350">GetTableName</a></div><div class="ttdeci">std::string GetTableName(std::string const &amp;str)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:418</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a21507cf8ad94e164df4f1bfe273d32da"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da">GetColumn</a></div><div class="ttdeci">std::string GetColumn(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:490</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a43971347cb9fd242d082d962c1b8184e"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a43971347cb9fd242d082d962c1b8184e">ChangeGuid</a></div><div class="ttdeci">bool ChangeGuid(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column, MapType&lt; T, T, Rest... &gt; &amp;guidMap, T guidOffset, bool allowZero=false)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:512</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a472b6d51c18d3fc72f924f199508ea12"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a472b6d51c18d3fc72f924f199508ea12">ChangeColumn</a></div><div class="ttdeci">bool ChangeColumn(TableStruct const &amp;ts, std::string &amp;str, std::string const &amp;column, std::string const &amp;with, bool allowZero=false)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:477</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a4d61020c5d40e9d3093656551dcc00f0"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a4d61020c5d40e9d3093656551dcc00f0">DUMP_TABLE_COUNT</a></div><div class="ttdeci">uint32 const DUMP_TABLE_COUNT</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:130</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a4215597c66d8cb0ea684255c5b7a2874">GUID_TYPE_NULL</a></div><div class="ttdeci">@ GUID_TYPE_NULL</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:46</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a53f4408b25dfeb8012a6ff280c5abf34">GUID_TYPE_MAIL</a></div><div class="ttdeci">@ GUID_TYPE_MAIL</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:39</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a69c016bd84f08697ac13b16609866466">GUID_TYPE_PET</a></div><div class="ttdeci">@ GUID_TYPE_PET</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:38</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073a7e486a867408d382ecfe7bfe1a79a157">GUID_TYPE_EQUIPMENT_SET</a></div><div class="ttdeci">@ GUID_TYPE_EQUIPMENT_SET</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:43</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ac93e6c4d1a9efe0499f1c7a7b826821e">GUID_TYPE_CHAR</a></div><div class="ttdeci">@ GUID_TYPE_CHAR</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:37</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073ad1a7c19c45454ebb3d4fbaa8e7c23e02">GUID_TYPE_ITEM</a></div><div class="ttdeci">@ GUID_TYPE_ITEM</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:40</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a786729c2a29db8efe3400a170aeb9073add99b8eef962c1e9a87a68646b4bf876">GUID_TYPE_ACCOUNT</a></div><div class="ttdeci">@ GUID_TYPE_ACCOUNT</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:36</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a846234dc3d2969c8ef6f67687a3a4049"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a846234dc3d2969c8ef6f67687a3a4049">DumpTables</a></div><div class="ttdeci">DumpTable const DumpTables[]</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:95</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_ac091f551576a1206061821e3d95b9bc6"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ac091f551576a1206061821e3d95b9bc6">ValidateFields</a></div><div class="ttdeci">bool ValidateFields(TableStruct const &amp;ts, std::string const &amp;str, std::size_t lineNumber)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:436</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_ad06caa0201c6ed5de4537e124ac90086"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ad06caa0201c6ed5de4537e124ac90086">FixNULLfields</a></div><div class="ttdeci">void FixNULLfields(std::string &amp;line)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:775</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_ae8849d3a4dc3838acedf5f6f84242c08"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#ae8849d3a4dc3838acedf5f6f84242c08">CharacterTables</a></div><div class="ttdeci">std::vector&lt; TableStruct &gt; CharacterTables</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:173</div></div>
+<div class="ttc" id="aPlayerDump_8cpp_html_af32b9d84c5a117bcf96df822301d8350"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#af32b9d84c5a117bcf96df822301d8350">GetTableName</a></div><div class="ttdeci">std::string GetTableName(std::string const &amp;str)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:425</div></div>
 <div class="ttc" id="aPlayerDump_8h_html_a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e"><div class="ttname"><a href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a></div><div class="ttdeci">@ DUMP_SUCCESS</div><div class="ttdef"><b>Definition</b> PlayerDump.h:54</div></div>
 <div class="ttc" id="aPlayerDump_8h_html_a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d"><div class="ttname"><a href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a></div><div class="ttdeci">@ DUMP_TOO_MANY_CHARS</div><div class="ttdef"><b>Definition</b> PlayerDump.h:56</div></div>
 <div class="ttc" id="aPlayerDump_8h_html_a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6"><div class="ttname"><a href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a></div><div class="ttdeci">@ DUMP_FILE_BROKEN</div><div class="ttdef"><b>Definition</b> PlayerDump.h:57</div></div>
@@ -490,13 +490,13 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassPreparedStatement_html"><div class="ttname"><a href="../../d7/d0f/classPreparedStatement.html">PreparedStatement</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:157</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
-<div class="ttc" id="astructDumpTable_html_aeacac864bd23dcb7b24efc484810f592"><div class="ttname"><a href="../../d9/d9f/structDumpTable.html#aeacac864bd23dcb7b24efc484810f592">DumpTable::Type</a></div><div class="ttdeci">DumpTableType Type</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:85</div></div>
-<div class="ttc" id="astructTableField_html"><div class="ttname"><a href="../../d2/db0/structTableField.html">TableField</a></div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:149</div></div>
-<div class="ttc" id="astructTableStruct_html"><div class="ttname"><a href="../../d9/da3/structTableStruct.html">TableStruct</a></div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:157</div></div>
+<div class="ttc" id="astructDumpTable_html_aeacac864bd23dcb7b24efc484810f592"><div class="ttname"><a href="../../d9/d9f/structDumpTable.html#aeacac864bd23dcb7b24efc484810f592">DumpTable::Type</a></div><div class="ttdeci">DumpTableType Type</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:92</div></div>
+<div class="ttc" id="astructTableField_html"><div class="ttname"><a href="../../d2/db0/structTableField.html">TableField</a></div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:156</div></div>
+<div class="ttc" id="astructTableStruct_html"><div class="ttname"><a href="../../d9/da3/structTableStruct.html">TableStruct</a></div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:164</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00470">ChangeColumn()</a>, <a class="el" href="../../#l00505">ChangeGuid()</a>, <a class="el" href="../../#l03668">CHAR_NAME_SUCCESS</a>, <a class="el" href="../../#l00038">CHAR_SEL_CHECK_GUID</a>, <a class="el" href="../../#l00037">CHAR_SEL_CHECK_NAME</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00166">CharacterTables</a>, <a class="el" href="../../#l09313">ObjectMgr::CheckPlayerName()</a>, <a class="el" href="../../#l00125">CLASS_NONE</a>, <a class="el" href="../../#l00026">DTT_CHARACTER</a>, <a class="el" href="../../#l00057">DUMP_FILE_BROKEN</a>, <a class="el" href="../../#l00059">DUMP_GUID_OVERFLOW</a>, <a class="el" href="../../#l00054">DUMP_SUCCESS</a>, <a class="el" href="../../#l00123">DUMP_TABLE_COUNT</a>, <a class="el" href="../../#l00056">DUMP_TOO_MANY_CHARS</a>, <a class="el" href="../../#l00088">DumpTables</a>, <a class="el" href="../../#l00753">FixNULLfields()</a>, <a class="el" href="../../#l00063">GENDER_NONE</a>, <a class="el" href="../../#l00317">AccountMgr::GetCharactersCount()</a>, <a class="el" href="../../#l00483">GetColumn()</a>, <a class="el" href="../../#l00163">ObjectGuid::GetMaxCounter()</a>, <a class="el" href="../../#l00418">GetTableName()</a>, <a class="el" href="../../#l00035">GUID_TYPE_ACCOUNT</a>, <a class="el" href="../../#l00036">GUID_TYPE_CHAR</a>, <a class="el" href="../../#l00042">GUID_TYPE_EQUIPMENT_SET</a>, <a class="el" href="../../#l00039">GUID_TYPE_ITEM</a>, <a class="el" href="../../#l00038">GUID_TYPE_MAIL</a>, <a class="el" href="../../#l00045">GUID_TYPE_NULL</a>, <a class="el" href="../../#l00037">GUID_TYPE_PET</a>, <a class="el" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">Item</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00688">MAX_PLAYER_NAME</a>, <a class="el" href="../../#l00209">normalizePlayerName()</a>, <a class="el" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">Player</a>, <a class="el" href="../../#l00070">RACE_NONE</a>, <a class="el" href="../../#l00088">sCharacterCache</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l01734">sObjectMgr</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00160">TableStruct::TableFields</a>, <a class="el" href="../../#l00085">DumpTable::Type</a>, and <a class="el" href="../../#l00429">ValidateFields()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00477">ChangeColumn()</a>, <a class="el" href="../../#l00512">ChangeGuid()</a>, <a class="el" href="../../#l03668">CHAR_NAME_SUCCESS</a>, <a class="el" href="../../#l00038">CHAR_SEL_CHECK_GUID</a>, <a class="el" href="../../#l00037">CHAR_SEL_CHECK_NAME</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00173">CharacterTables</a>, <a class="el" href="../../#l09313">ObjectMgr::CheckPlayerName()</a>, <a class="el" href="../../#l00125">CLASS_NONE</a>, <a class="el" href="../../#l00026">DTT_CHARACTER</a>, <a class="el" href="../../#l00057">DUMP_FILE_BROKEN</a>, <a class="el" href="../../#l00059">DUMP_GUID_OVERFLOW</a>, <a class="el" href="../../#l00054">DUMP_SUCCESS</a>, <a class="el" href="../../#l00130">DUMP_TABLE_COUNT</a>, <a class="el" href="../../#l00056">DUMP_TOO_MANY_CHARS</a>, <a class="el" href="../../#l00095">DumpTables</a>, <a class="el" href="../../#l00775">FixNULLfields()</a>, <a class="el" href="../../#l00063">GENDER_NONE</a>, <a class="el" href="../../#l00317">AccountMgr::GetCharactersCount()</a>, <a class="el" href="../../#l00490">GetColumn()</a>, <a class="el" href="../../#l00163">ObjectGuid::GetMaxCounter()</a>, <a class="el" href="../../#l00425">GetTableName()</a>, <a class="el" href="../../#l00036">GUID_TYPE_ACCOUNT</a>, <a class="el" href="../../#l00037">GUID_TYPE_CHAR</a>, <a class="el" href="../../#l00043">GUID_TYPE_EQUIPMENT_SET</a>, <a class="el" href="../../#l00040">GUID_TYPE_ITEM</a>, <a class="el" href="../../#l00039">GUID_TYPE_MAIL</a>, <a class="el" href="../../#l00046">GUID_TYPE_NULL</a>, <a class="el" href="../../#l00038">GUID_TYPE_PET</a>, <a class="el" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679">Item</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00688">MAX_PLAYER_NAME</a>, <a class="el" href="../../#l00209">normalizePlayerName()</a>, <a class="el" href="../../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234">Player</a>, <a class="el" href="../../#l00070">RACE_NONE</a>, <a class="el" href="../../#l00088">sCharacterCache</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l01734">sObjectMgr</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00167">TableStruct::TableFields</a>, <a class="el" href="../../#l00092">DumpTable::Type</a>, and <a class="el" href="../../#l00436">ValidateFields()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00990">LoadDumpFromFile()</a>, and <a class="el" href="../../#l00984">LoadDumpFromString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01012">LoadDumpFromFile()</a>, and <a class="el" href="../../#l01006">LoadDumpFromString()</a>.</p>
 
 </div>
 </div>
@@ -537,16 +537,17 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  991</span>{</div>
-<div class="line"><span class="lineno">  992</span>    std::ifstream input(file);</div>
-<div class="line"><span class="lineno">  993</span>    <span class="keywordflow">if</span> (!input)</div>
-<div class="line"><span class="lineno">  994</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a>;</div>
-<div class="line"><span class="lineno">  995</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">LoadDump</a>(input, account, name, guid);</div>
-<div class="line"><span class="lineno">  996</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1013</span>{</div>
+<div class="line"><span class="lineno"> 1014</span>    std::ifstream input(<a class="code hl_function" href="../../d1/d30/PlayerDump_8cpp.html#a1540fb222c02d729890b22f62fd22277">GetDumpDir</a>() / file);</div>
+<div class="line"><span class="lineno"> 1015</span>    <span class="keywordflow">if</span> (!input)</div>
+<div class="line"><span class="lineno"> 1016</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a>;</div>
+<div class="line"><span class="lineno"> 1017</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">LoadDump</a>(input, account, name, guid);</div>
+<div class="line"><span class="lineno"> 1018</span>}</div>
+<div class="ttc" id="aPlayerDump_8cpp_html_a1540fb222c02d729890b22f62fd22277"><div class="ttname"><a href="../../d1/d30/PlayerDump_8cpp.html#a1540fb222c02d729890b22f62fd22277">GetDumpDir</a></div><div class="ttdeci">std::filesystem::path GetDumpDir()</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:66</div></div>
 <div class="ttc" id="aPlayerDump_8h_html_a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656"><div class="ttname"><a href="../../d9/d27/PlayerDump_8h.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a></div><div class="ttdeci">@ DUMP_FILE_OPEN_ERROR</div><div class="ttdef"><b>Definition</b> PlayerDump.h:55</div></div>
-<div class="ttc" id="aclassPlayerDumpReader_html_a62ca90cbcb0d03ec0da52651d8c5f783"><div class="ttname"><a href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">PlayerDumpReader::LoadDump</a></div><div class="ttdeci">DumpReturn LoadDump(std::istream &amp;input, uint32 account, std::string name, ObjectGuid::LowType guid)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:764</div></div>
+<div class="ttc" id="aclassPlayerDumpReader_html_a62ca90cbcb0d03ec0da52651d8c5f783"><div class="ttname"><a href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">PlayerDumpReader::LoadDump</a></div><div class="ttdeci">DumpReturn LoadDump(std::istream &amp;input, uint32 account, std::string name, ObjectGuid::LowType guid)</div><div class="ttdef"><b>Definition</b> PlayerDump.cpp:786</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">DUMP_FILE_OPEN_ERROR</a>, and <a class="el" href="../../#l00764">LoadDump()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00055">DUMP_FILE_OPEN_ERROR</a>, <a class="el" href="../../#l00066">GetDumpDir()</a>, and <a class="el" href="../../#l00786">LoadDump()</a>.</p>
 
 </div>
 </div>
@@ -587,12 +588,12 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  985</span>{</div>
-<div class="line"><span class="lineno">  986</span>    std::istringstream input(dump);</div>
-<div class="line"><span class="lineno">  987</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">LoadDump</a>(input, account, name, guid);</div>
-<div class="line"><span class="lineno">  988</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1007</span>{</div>
+<div class="line"><span class="lineno"> 1008</span>    std::istringstream input(dump);</div>
+<div class="line"><span class="lineno"> 1009</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d30/classPlayerDumpReader.html#a62ca90cbcb0d03ec0da52651d8c5f783">LoadDump</a>(input, account, name, guid);</div>
+<div class="line"><span class="lineno"> 1010</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00764">LoadDump()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00786">LoadDump()</a>.</p>
 
 </div>
 </div>
@@ -606,7 +607,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d30/classPlayerDumpReader.html">PlayerDumpReader</a></li>
-    <li class="footer">Generated on Thu Dec 3 2026 06:04:28 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 4 2026 14:14:42 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

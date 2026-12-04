@@ -9,6 +9,7 @@ var zone__desolace_8cpp =
       [ "EVENT_RESUME_PATH", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728a69f42ceba9244cdbe2e7dfc9e833acc9", null ],
       [ "EVENT_WAIT_FOR_ASSIST", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728ac88ffb83ceecf13ef48bd0988529cba7", null ],
       [ "EVENT_RESTART_ESCORT", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728a7410480ad3fe5ae4742c8d12f885e2d1", null ],
+      [ "EVENT_REGROUP", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728a1b69a8c3aebbc01b27d4df0a47342e64", null ],
       [ "NPC_CORK_GIZELTON", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728a3ac8ce9d7c78aa74818eb286eb1530ba", null ],
       [ "NPC_RIGGER_GIZELTON", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728a73d4fb993cb56f5e539c1255d432d1a5", null ],
       [ "NPC_CARAVAN_KODO", "d9/d2d/zone__desolace_8cpp.html#aec2c916c560ca6ceedd660d3b140e728ae4dd98db048a9b333326fb52a0a08858", null ],

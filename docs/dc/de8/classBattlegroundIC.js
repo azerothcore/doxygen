@@ -30,6 +30,7 @@ var classBattlegroundIC =
     [ "TurnBosses", "dc/de8/classBattlegroundIC.html#adfd90a35c05adc8e90d2b0436f20cf1e", null ],
     [ "UpdateNodeWorldState", "dc/de8/classBattlegroundIC.html#afb4961e6240b735b9c7b33ed3ba59e0c", null ],
     [ "UpdatePlayerScore", "dc/de8/classBattlegroundIC.html#a40e3f213ab179fed03eaf522671b8ed4", null ],
+    [ "BattlegroundICWorldStatesTest", "dc/de8/classBattlegroundIC.html#a8f8413f379497baa814206e70095066e", null ],
     [ "closeFortressDoorsTimer", "dc/de8/classBattlegroundIC.html#ab79c104bfaedffc7196a34cec6e28d7f", null ],
     [ "docksTimer", "dc/de8/classBattlegroundIC.html#a693a16afd724e8fc335770cf0cf1a614", null ],
     [ "doorsClosed", "dc/de8/classBattlegroundIC.html#ae204028276abbb1bb5078f8b6a7cd4c2", null ],

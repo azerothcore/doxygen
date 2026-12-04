@@ -111,6 +111,7 @@ var classSpellInfo =
     [ "IsSpellValid", "d2/de9/classSpellInfo.html#a889b32138b72e5e9fabfc03d9cd3b97a", null ],
     [ "IsStackableWithRanks", "d2/de9/classSpellInfo.html#a7d20c900cea6e14c29e20434282f0d6f", null ],
     [ "IsTargetingArea", "d2/de9/classSpellInfo.html#af03fc255803866edc9a7941ba8c6c84b", null ],
+    [ "IsWandAutoAttack", "d2/de9/classSpellInfo.html#a99ba85ce4fa269470d329f5e710c614d", null ],
     [ "LoadAuraState", "d2/de9/classSpellInfo.html#a483ee97240f74363e5e132a6a6c92af3", null ],
     [ "LoadSpellSpecific", "d2/de9/classSpellInfo.html#a20c43b3c24e4cfb1b41d00259f9343c4", null ],
     [ "NeedsComboPoints", "d2/de9/classSpellInfo.html#a922014dec721a3c3725d821080f959e0", null ],

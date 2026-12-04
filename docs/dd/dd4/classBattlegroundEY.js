@@ -6,6 +6,7 @@ var classBattlegroundEY =
     [ "AddPlayer", "dd/dd4/classBattlegroundEY.html#adb29266557aa6023f590573b8576572c", null ],
     [ "AddPoints", "dd/dd4/classBattlegroundEY.html#a78d122110a9ab5ec21e32d8108ce6ba6", null ],
     [ "AllNodesConrolledByTeam", "dd/dd4/classBattlegroundEY.html#ab50ecb946c87b2cf92b9111cbc69ac16", null ],
+    [ "CheckVictory", "dd/dd4/classBattlegroundEY.html#a593d96c7261bca99f11aca387c9ea515", null ],
     [ "EndBattleground", "dd/dd4/classBattlegroundEY.html#a5ebf4beb2d3209a1256cc422ee3a7bd9", null ],
     [ "EventPlayerCapturedFlag", "dd/dd4/classBattlegroundEY.html#af433aaf1b91cecd69b734dde6886190b", null ],
     [ "EventPlayerClickedOnFlag", "dd/dd4/classBattlegroundEY.html#a2874eadcf5031b6841f68c0e167cde0d", null ],

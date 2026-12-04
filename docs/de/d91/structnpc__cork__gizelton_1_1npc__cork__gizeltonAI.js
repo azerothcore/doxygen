@@ -15,6 +15,7 @@ var structnpc__cork__gizelton_1_1npc__cork__gizeltonAI =
     [ "SetGUID", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a280f23ef905d43679562fc24466582f3", null ],
     [ "SummonedCreatureDespawn", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a4dabd8ae79a6b956264dea7ba2359e7d", null ],
     [ "SummonedCreatureDies", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a85cd2486bad6cda8867eba29538842e9", null ],
+    [ "SummonedCreatureEvade", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#ac227ea0fc6779d1b545bd6ae2bbd2dfa", null ],
     [ "SummonHelpers", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a38986eddc806f76fdefa99de1cd46fb5", null ],
     [ "SummonsFollow", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a81a72db27d196b2fb6696b6466d26449", null ],
     [ "UpdateEscortAI", "de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#a2c3704eaa58cc11e86a9e1eb60e3e543", null ],

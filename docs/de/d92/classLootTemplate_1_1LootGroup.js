@@ -5,6 +5,7 @@ var classLootTemplate_1_1LootGroup =
     [ "LootGroup", "de/d92/classLootTemplate_1_1LootGroup.html#a0bf71d71cb78e1e8864feac535adf100", null ],
     [ "AddEntry", "de/d92/classLootTemplate_1_1LootGroup.html#a6724f160613257f2d48c0e675a372c48", null ],
     [ "CheckLootRefs", "de/d92/classLootTemplate_1_1LootGroup.html#ac7690d157243edebe340baf2e274546f", null ],
+    [ "CollectItemIds", "de/d92/classLootTemplate_1_1LootGroup.html#ae0bc164de6110a9b6464ec6fe22881fb", null ],
     [ "CollectLootIds", "de/d92/classLootTemplate_1_1LootGroup.html#a41a24435f67bcf4fa8bf8447b5d4d9ba", null ],
     [ "CopyConditions", "de/d92/classLootTemplate_1_1LootGroup.html#a55a98102081eca760af46fe2158ad6e4", null ],
     [ "GetEqualChancedItemList", "de/d92/classLootTemplate_1_1LootGroup.html#a273b39ba11c62186f6b49f9eadf512c6", null ],

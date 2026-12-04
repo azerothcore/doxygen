@@ -103,8 +103,9 @@ var searchData=
   ['lootstore_100',['LootStore',['../d1/de0/classLootStore.html',1,'']]],
   ['lootstoreitem_101',['LootStoreItem',['../d6/d79/structLootStoreItem.html',1,'']]],
   ['loottemplate_102',['LootTemplate',['../db/d14/classLootTemplate.html',1,'']]],
-  ['lootvalidatorref_103',['LootValidatorRef',['../d7/dfe/classLootValidatorRef.html',1,'']]],
-  ['lootvalidatorrefmgr_104',['LootValidatorRefMgr',['../dd/df6/classLootValidatorRefMgr.html',1,'']]],
-  ['lootview_105',['LootView',['../da/db3/structLootView.html',1,'']]],
-  ['lowlevelsminplayersoverridetest_106',['LowLevelsMinPlayersOverrideTest',['../dd/d7c/classLowLevelsMinPlayersOverrideTest.html',1,'']]]
+  ['loottemplatecollectitemidstest_103',['LootTemplateCollectItemIdsTest',['../d6/d4f/classLootTemplateCollectItemIdsTest.html',1,'']]],
+  ['lootvalidatorref_104',['LootValidatorRef',['../d7/dfe/classLootValidatorRef.html',1,'']]],
+  ['lootvalidatorrefmgr_105',['LootValidatorRefMgr',['../dd/df6/classLootValidatorRefMgr.html',1,'']]],
+  ['lootview_106',['LootView',['../da/db3/structLootView.html',1,'']]],
+  ['lowlevelsminplayersoverridetest_107',['LowLevelsMinPlayersOverrideTest',['../dd/d7c/classLowLevelsMinPlayersOverrideTest.html',1,'']]]
 ];

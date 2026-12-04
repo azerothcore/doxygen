@@ -131,6 +131,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a8c4ebf7ba2f991df7053d40108330609"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5622d14f84ad8e47da773852f1778d56" id="r_a5622d14f84ad8e47da773852f1778d56"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d5d/structnpc__dark__fiend.html#a5622d14f84ad8e47da773852f1778d56">Reset</a> () override</td></tr>
 <tr class="separator:a5622d14f84ad8e47da773852f1778d56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab07f0e027e84d8e5702342f754f46d91" id="r_ab07f0e027e84d8e5702342f754f46d91"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d5d/structnpc__dark__fiend.html#ab07f0e027e84d8e5702342f754f46d91">EnterEvadeMode</a> (<a class="el" href="../../d5/d79/classCreatureAI.html#a48b996440be01f98686cd088857a5dbb">EvadeReason</a>) override</td></tr>
+<tr class="separator:ab07f0e027e84d8e5702342f754f46d91"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39daa01688ec4ddadf9f1d185faa3f48" id="r_a39daa01688ec4ddadf9f1d185faa3f48"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d5d/structnpc__dark__fiend.html#a39daa01688ec4ddadf9f1d185faa3f48">DamageTaken</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &amp;damage, <a class="el" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1">DamageEffectType</a>, <a class="el" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8f">SpellSchoolMask</a>) override</td></tr>
 <tr class="memdesc:a39daa01688ec4ddadf9f1d185faa3f48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called at any Damage from any attacker (before damage apply)  <br /></td></tr>
 <tr class="separator:a39daa01688ec4ddadf9f1d185faa3f48"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -293,8 +295,6 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a18697bb982e25e72f50eac5aa56c7d33 inherit pub_methods_classCreatureAI"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5dc33b6a9106d1661b9d816558c48e62 inherit pub_methods_classCreatureAI" id="r_a5dc33b6a9106d1661b9d816558c48e62"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d79/classCreatureAI.html#a5dc33b6a9106d1661b9d816558c48e62">IsEscortNPC</a> (bool=true) const</td></tr>
 <tr class="separator:a5dc33b6a9106d1661b9d816558c48e62 inherit pub_methods_classCreatureAI"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe5dd68e11d20028510eca29d4184778 inherit pub_methods_classCreatureAI" id="r_afe5dd68e11d20028510eca29d4184778"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">EnterEvadeMode</a> (<a class="el" href="../../d5/d79/classCreatureAI.html#a48b996440be01f98686cd088857a5dbb">EvadeReason</a> why=<a class="el" href="../../d5/d79/classCreatureAI.html#a48b996440be01f98686cd088857a5dbba0a93738d4e35efeb13a3ce07963de027">EVADE_REASON_OTHER</a>)</td></tr>
-<tr class="separator:afe5dd68e11d20028510eca29d4184778 inherit pub_methods_classCreatureAI"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a671db1b39c12b3171b47bc01e958f3ad inherit pub_methods_classCreatureAI" id="r_a671db1b39c12b3171b47bc01e958f3ad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d79/classCreatureAI.html#a671db1b39c12b3171b47bc01e958f3ad">JustEnteredCombat</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *who) override</td></tr>
 <tr class="memdesc:a671db1b39c12b3171b47bc01e958f3ad inherit pub_methods_classCreatureAI"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the unit enters combat.  <br /></td></tr>
 <tr class="separator:a671db1b39c12b3171b47bc01e958f3ad inherit pub_methods_classCreatureAI"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -660,15 +660,49 @@ Additional Inherited Members</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>It use for recalculation damage or special reaction at damage for attack reaction use AttackedBy called for non DOT damage in <a class="el" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a> also </dd></dl>
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#aca924c2f1f249c2dcffaaea0fa35cd91">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  227</span>    {</div>
-<div class="line"><span class="lineno">  228</span>        <span class="keywordflow">if</span> (damage &gt;= <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>())</div>
-<div class="line"><span class="lineno">  229</span>            damage = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>() - <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">GetMaxHealth</a>() * 0.01f;</div>
-<div class="line"><span class="lineno">  230</span>    }</div>
-<div class="ttc" id="aclassUnit_html_a5173c1774b09b42c409bf31280c37d36"><div class="ttname"><a href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">Unit::GetMaxHealth</a></div><div class="ttdeci">uint32 GetMaxHealth() const</div><div class="ttdef"><b>Definition</b> Unit.h:1122</div></div>
-<div class="ttc" id="aclassUnit_html_a958172d6051b106e3b3c776e4f9f3952"><div class="ttname"><a href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">Unit::GetHealth</a></div><div class="ttdeci">uint32 GetHealth() const</div><div class="ttdef"><b>Definition</b> Unit.h:1121</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  235</span>    {</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">if</span> (damage &gt;= <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>())</div>
+<div class="line"><span class="lineno">  237</span>            damage = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>() - <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">GetMaxHealth</a>() * 0.01f;</div>
+<div class="line"><span class="lineno">  238</span>    }</div>
+<div class="ttc" id="aclassUnit_html_a5173c1774b09b42c409bf31280c37d36"><div class="ttname"><a href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">Unit::GetMaxHealth</a></div><div class="ttdeci">uint32 GetMaxHealth() const</div><div class="ttdef"><b>Definition</b> Unit.h:1123</div></div>
+<div class="ttc" id="aclassUnit_html_a958172d6051b106e3b3c776e4f9f3952"><div class="ttname"><a href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">Unit::GetHealth</a></div><div class="ttdeci">uint32 GetHealth() const</div><div class="ttdef"><b>Definition</b> Unit.h:1122</div></div>
 <div class="ttc" id="astructScriptedAI_html_a5da7193f0a8713b8fa5e7ff2f19ac3bb"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">ScriptedAI::me</a></div><div class="ttdeci">Creature * me</div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:292</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01121">Unit::GetHealth()</a>, <a class="el" href="../../#l01122">Unit::GetMaxHealth()</a>, and <a class="el" href="../../#l00292">ScriptedAI::me</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01122">Unit::GetHealth()</a>, <a class="el" href="../../#l01123">Unit::GetMaxHealth()</a>, and <a class="el" href="../../#l00292">ScriptedAI::me</a>.</p>
+
+</div>
+</div>
+<a id="ab07f0e027e84d8e5702342f754f46d91" name="ab07f0e027e84d8e5702342f754f46d91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab07f0e027e84d8e5702342f754f46d91">&#9670;&#160;</a></span>EnterEvadeMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void npc_dark_fiend::EnterEvadeMode </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d79/classCreatureAI.html#a48b996440be01f98686cd088857a5dbb">EvadeReason</a>&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">CreatureAI</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  230</span>    {</div>
+<div class="line"><span class="lineno">  231</span>        <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno">  232</span>    }</div>
+<div class="ttc" id="aclassCreature_html_ab5bbc9b5cedb702466f5d0c1fcddb8f9"><div class="ttname"><a href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">Creature::DespawnOrUnsummon</a></div><div class="ttdeci">void DespawnOrUnsummon(Milliseconds msTimeToDespawn=0ms, Seconds forcedRespawnTimer=0s)</div><div class="ttdef"><b>Definition</b> Creature.cpp:2254</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l02254">Creature::DespawnOrUnsummon()</a>, and <a class="el" href="../../#l00292">ScriptedAI::me</a>.</p>
 
 </div>
 </div>
@@ -714,11 +748,13 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  217</span> </div>
 <div class="line"><span class="lineno">  218</span>            <span class="keywordflow">if</span> (target)</div>
 <div class="line"><span class="lineno">  219</span>            {</div>
-<div class="line"><span class="lineno">  220</span>                <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">AttackStart</a>(target);</div>
-<div class="line"><span class="lineno">  221</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">AddThreat</a>(target, 100000.0f);</div>
-<div class="line"><span class="lineno">  222</span>            }</div>
-<div class="line"><span class="lineno">  223</span>        }, 1s, 2s);</div>
-<div class="line"><span class="lineno">  224</span>    }</div>
+<div class="line"><span class="lineno">  220</span>                <span class="comment">// Clear zone-in threat so the target is the victim now; ignore modifiers and redirects.</span></div>
+<div class="line"><span class="lineno">  221</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab31a3c24572b1ed4c7203b2b738899a8">GetThreatMgr</a>().ClearAllThreat();</div>
+<div class="line"><span class="lineno">  222</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab31a3c24572b1ed4c7203b2b738899a8">GetThreatMgr</a>().AddThreat(target, 100000.0f, <span class="keyword">nullptr</span>, <span class="keyword">true</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  223</span>                <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">AttackStart</a>(target);</div>
+<div class="line"><span class="lineno">  224</span>            }</div>
+<div class="line"><span class="lineno">  225</span>        }, 1s, 2s);</div>
+<div class="line"><span class="lineno">  226</span>    }</div>
 <div class="ttc" id="aUnitAI_8h_html_a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23"><div class="ttname"><a href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a></div><div class="ttdeci">@ Random</div></div>
 <div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a></div><div class="ttdeci">@ REACT_PASSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:573</div></div>
 <div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37ab0d46448581f9ac821fb076f185661fc"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37ab0d46448581f9ac821fb076f185661fc">REACT_AGGRESSIVE</a></div><div class="ttdeci">@ REACT_AGGRESSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:575</div></div>
@@ -732,17 +768,17 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUnitAI_html_ac5b181f1036962caaf140369b22e807b"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">UnitAI::SelectTarget</a></div><div class="ttdeci">Unit * SelectTarget(SelectTargetMethod targetType, uint32 position=0, float dist=0.0f, bool playerOnly=false, bool withTank=true, int32 aura=0)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:108</div></div>
 <div class="ttc" id="aclassUnitAI_html_aeebcad9b6effa45145c50f06af60b23d"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">UnitAI::DoCast</a></div><div class="ttdeci">SpellCastResult DoCast(uint32 spellId)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:175</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
-<div class="ttc" id="aclassUnit_html_a3b4dad985e3b5dde28d89afc956999e4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">Unit::AddThreat</a></div><div class="ttdeci">void AddThreat(Unit *victim, float fThreat, SpellSchoolMask schoolMask=SPELL_SCHOOL_MASK_NORMAL, SpellInfo const *threatSpell=nullptr)</div><div class="ttdef"><b>Definition</b> Unit.cpp:11295</div></div>
-<div class="ttc" id="aclassUnit_html_ac53944779fa1544c06a3fc3dc74f5294"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac53944779fa1544c06a3fc3dc74f5294">Unit::GetAI</a></div><div class="ttdeci">UnitAI * GetAI()</div><div class="ttdef"><b>Definition</b> Unit.h:698</div></div>
+<div class="ttc" id="aclassUnit_html_ab31a3c24572b1ed4c7203b2b738899a8"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab31a3c24572b1ed4c7203b2b738899a8">Unit::GetThreatMgr</a></div><div class="ttdeci">ThreatManager &amp; GetThreatMgr()</div><div class="ttdef"><b>Definition</b> Unit.h:965</div></div>
+<div class="ttc" id="aclassUnit_html_ac53944779fa1544c06a3fc3dc74f5294"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac53944779fa1544c06a3fc3dc74f5294">Unit::GetAI</a></div><div class="ttdeci">UnitAI * GetAI()</div><div class="ttdef"><b>Definition</b> Unit.h:699</div></div>
 <div class="ttc" id="aclassWorldObject_html_a29762f86d0726e4d229df51281b9d710"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a29762f86d0726e4d229df51281b9d710">WorldObject::GetInstanceScript</a></div><div class="ttdeci">InstanceScript * GetInstanceScript() const</div><div class="ttdef"><b>Definition</b> Object.cpp:1245</div></div>
 <div class="ttc" id="aclassWorldObject_html_ab963446488123d34f39a32587d9720a6"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">WorldObject::m_Events</a></div><div class="ttdeci">EventProcessor m_Events</div><div class="ttdef"><b>Definition</b> Object.h:749</div></div>
 <div class="ttc" id="astructRangeSelector_html"><div class="ttname"><a href="../../dc/d48/structRangeSelector.html">RangeSelector</a></div><div class="ttdef"><b>Definition</b> UnitAI.h:170</div></div>
 <div class="ttc" id="astructScriptedAI_html_a4c91d8d2c1a6e8b234c1c4f15936c7a4"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">ScriptedAI::AttackStart</a></div><div class="ttdeci">void AttackStart(Unit *) override</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:228</div></div>
-<div class="ttc" id="astructnpc__dark__fiend_html_a4cde5fbbeedfc7ed2907a2b797f6aafa"><div class="ttname"><a href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">npc_dark_fiend::_spellCast</a></div><div class="ttdeci">bool _spellCast</div><div class="ttdef"><b>Definition</b> boss_muru.cpp:268</div></div>
-<div class="ttc" id="astructnpc__dark__fiend_html_abcccb35701f21d417e3c13709cc24281"><div class="ttname"><a href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">npc_dark_fiend::_lastVictimGUID</a></div><div class="ttdeci">ObjectGuid _lastVictimGUID</div><div class="ttdef"><b>Definition</b> boss_muru.cpp:267</div></div>
+<div class="ttc" id="astructnpc__dark__fiend_html_a4cde5fbbeedfc7ed2907a2b797f6aafa"><div class="ttname"><a href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">npc_dark_fiend::_spellCast</a></div><div class="ttdeci">bool _spellCast</div><div class="ttdef"><b>Definition</b> boss_muru.cpp:276</div></div>
+<div class="ttc" id="astructnpc__dark__fiend_html_abcccb35701f21d417e3c13709cc24281"><div class="ttname"><a href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">npc_dark_fiend::_lastVictimGUID</a></div><div class="ttdeci">ObjectGuid _lastVictimGUID</div><div class="ttdef"><b>Definition</b> boss_muru.cpp:275</div></div>
 <div class="ttc" id="asunwell__plateau_8h_html_a6a8e02a45c1f96a77680add79636d4d8a4aea7c1f6a9d5ce2aac92bb3b81e0eff"><div class="ttname"><a href="../../dd/d2c/sunwell__plateau_8h.html#a6a8e02a45c1f96a77680add79636d4d8a4aea7c1f6a9d5ce2aac92bb3b81e0eff">DATA_MURU</a></div><div class="ttdeci">@ DATA_MURU</div><div class="ttdef"><b>Definition</b> sunwell_plateau.h:33</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00267">_lastVictimGUID</a>, <a class="el" href="../../#l00268">_spellCast</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l11295">Unit::AddThreat()</a>, <a class="el" href="../../#l00228">ScriptedAI::AttackStart()</a>, <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l00033">DATA_MURU</a>, <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00698">Unit::GetAI()</a>, <a class="el" href="../../#l01245">WorldObject::GetInstanceScript()</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00575">REACT_AGGRESSIVE</a>, <a class="el" href="../../#l00573">REACT_PASSIVE</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00099">Creature::SetReactState()</a>, <a class="el" href="../../#l00059">SPELL_DARK_FIEND_APPEARANCE</a>, and <a class="el" href="../../#l00060">SPELL_DARK_FIEND_SECONDARY</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00275">_lastVictimGUID</a>, <a class="el" href="../../#l00276">_spellCast</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l00228">ScriptedAI::AttackStart()</a>, <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l00033">DATA_MURU</a>, <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00699">Unit::GetAI()</a>, <a class="el" href="../../#l01245">WorldObject::GetInstanceScript()</a>, <a class="el" href="../../#l00965">Unit::GetThreatMgr()</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00575">REACT_AGGRESSIVE</a>, <a class="el" href="../../#l00573">REACT_PASSIVE</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00099">Creature::SetReactState()</a>, <a class="el" href="../../#l00059">SPELL_DARK_FIEND_APPEARANCE</a>, and <a class="el" href="../../#l00060">SPELL_DARK_FIEND_SECONDARY</a>.</p>
 
 </div>
 </div>
@@ -773,50 +809,49 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../db/dc8/structScriptedAI.html#ac2ce21ab709e349abb8206ce2368cd37" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  233</span>    {</div>
-<div class="line"><span class="lineno">  234</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">HasAura</a>(<a class="code hl_enumvalue" href="../../d9/d3f/boss__muru_8cpp.html#a5bd342133be8c2137b831460acc9298caa26b3bc8f89587e5402222bc702217b0">SPELL_DARK_FIEND_APPEARANCE</a>))</div>
-<div class="line"><span class="lineno">  235</span>        {</div>
-<div class="line"><span class="lineno">  236</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
-<div class="line"><span class="lineno">  237</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  238</span>        }</div>
-<div class="line"><span class="lineno">  239</span> </div>
-<div class="line"><span class="lineno">  240</span>        <span class="comment">// Check if victim has changed or disappeared</span></div>
-<div class="line"><span class="lineno">  241</span>        <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* currentVictim = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>();</div>
-<div class="line"><span class="lineno">  242</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> currentVictimGUID = currentVictim ? currentVictim-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() : <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a> != currentVictimGUID)</div>
-<div class="line"><span class="lineno">  245</span>        {</div>
-<div class="line"><span class="lineno">  246</span>            <span class="comment">// If had a victim before but now it&#39;s gone</span></div>
-<div class="line"><span class="lineno">  247</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>() &amp;&amp; currentVictimGUID.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>())</div>
-<div class="line"><span class="lineno">  248</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
-<div class="line"><span class="lineno">  249</span> </div>
-<div class="line"><span class="lineno">  250</span>            <a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a> = currentVictimGUID;</div>
-<div class="line"><span class="lineno">  251</span>        }</div>
-<div class="line"><span class="lineno">  252</span> </div>
-<div class="line"><span class="lineno">  253</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
-<div class="line"><span class="lineno">  254</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  255</span> </div>
-<div class="line"><span class="lineno">  256</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">_spellCast</a> &amp;&amp; currentVictim &amp;&amp; <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a748fa068a1b1b9850141f91ff17fc65d">IsWithinMeleeRange</a>(currentVictim, 2.0f))</div>
-<div class="line"><span class="lineno">  257</span>        {</div>
-<div class="line"><span class="lineno">  258</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_enumvalue" href="../../d9/d3f/boss__muru_8cpp.html#a5bd342133be8c2137b831460acc9298ca61f2d13d57b09aad7cd7437b32a1a1f8">SPELL_DARK_FIEND_TRIGGER</a>);</div>
-<div class="line"><span class="lineno">  259</span>            <a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">_spellCast</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  260</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#a1da0c3001bd6009d6bac25a969ed7196">AddEventAtOffset</a>([<span class="keyword">this</span>]() {</div>
-<div class="line"><span class="lineno">  261</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
-<div class="line"><span class="lineno">  262</span>            }, 1s);</div>
-<div class="line"><span class="lineno">  263</span>        }</div>
-<div class="line"><span class="lineno">  264</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  241</span>    {</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">HasAura</a>(<a class="code hl_enumvalue" href="../../d9/d3f/boss__muru_8cpp.html#a5bd342133be8c2137b831460acc9298caa26b3bc8f89587e5402222bc702217b0">SPELL_DARK_FIEND_APPEARANCE</a>))</div>
+<div class="line"><span class="lineno">  243</span>        {</div>
+<div class="line"><span class="lineno">  244</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno">  245</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  246</span>        }</div>
+<div class="line"><span class="lineno">  247</span> </div>
+<div class="line"><span class="lineno">  248</span>        <span class="comment">// Check if victim has changed or disappeared</span></div>
+<div class="line"><span class="lineno">  249</span>        <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* currentVictim = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>();</div>
+<div class="line"><span class="lineno">  250</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> currentVictimGUID = currentVictim ? currentVictim-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() : <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a> != currentVictimGUID)</div>
+<div class="line"><span class="lineno">  253</span>        {</div>
+<div class="line"><span class="lineno">  254</span>            <span class="comment">// If had a victim before but now it&#39;s gone</span></div>
+<div class="line"><span class="lineno">  255</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>() &amp;&amp; currentVictimGUID.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>())</div>
+<div class="line"><span class="lineno">  256</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>            <a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#abcccb35701f21d417e3c13709cc24281">_lastVictimGUID</a> = currentVictimGUID;</div>
+<div class="line"><span class="lineno">  259</span>        }</div>
+<div class="line"><span class="lineno">  260</span> </div>
+<div class="line"><span class="lineno">  261</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
+<div class="line"><span class="lineno">  262</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  263</span> </div>
+<div class="line"><span class="lineno">  264</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">_spellCast</a> &amp;&amp; currentVictim &amp;&amp; <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a748fa068a1b1b9850141f91ff17fc65d">IsWithinMeleeRange</a>(currentVictim, 2.0f))</div>
+<div class="line"><span class="lineno">  265</span>        {</div>
+<div class="line"><span class="lineno">  266</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_enumvalue" href="../../d9/d3f/boss__muru_8cpp.html#a5bd342133be8c2137b831460acc9298ca61f2d13d57b09aad7cd7437b32a1a1f8">SPELL_DARK_FIEND_TRIGGER</a>);</div>
+<div class="line"><span class="lineno">  267</span>            <a class="code hl_variable" href="../../d8/d5d/structnpc__dark__fiend.html#a4cde5fbbeedfc7ed2907a2b797f6aafa">_spellCast</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  268</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#a1da0c3001bd6009d6bac25a969ed7196">AddEventAtOffset</a>([<span class="keyword">this</span>]() {</div>
+<div class="line"><span class="lineno">  269</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno">  270</span>            }, 1s);</div>
+<div class="line"><span class="lineno">  271</span>        }</div>
+<div class="line"><span class="lineno">  272</span>    }</div>
 <div class="ttc" id="aboss__muru_8cpp_html_a5bd342133be8c2137b831460acc9298ca61f2d13d57b09aad7cd7437b32a1a1f8"><div class="ttname"><a href="../../d9/d3f/boss__muru_8cpp.html#a5bd342133be8c2137b831460acc9298ca61f2d13d57b09aad7cd7437b32a1a1f8">SPELL_DARK_FIEND_TRIGGER</a></div><div class="ttdeci">@ SPELL_DARK_FIEND_TRIGGER</div><div class="ttdef"><b>Definition</b> boss_muru.cpp:61</div></div>
 <div class="ttc" id="aclassCreatureAI_html_ae03ccfe1e27501ed9ccbfecdbd3c4e39"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">CreatureAI::UpdateVictim</a></div><div class="ttdeci">bool UpdateVictim()</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:350</div></div>
-<div class="ttc" id="aclassCreature_html_ab5bbc9b5cedb702466f5d0c1fcddb8f9"><div class="ttname"><a href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">Creature::DespawnOrUnsummon</a></div><div class="ttdeci">void DespawnOrUnsummon(Milliseconds msTimeToDespawn=0ms, Seconds forcedRespawnTimer=0s)</div><div class="ttdef"><b>Definition</b> Creature.cpp:2227</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:121</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:123</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a32695a11f47a244236e7bce277fcf3a8"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">ObjectGuid::IsEmpty</a></div><div class="ttdeci">bool IsEmpty() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:165</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassUnit_html_a69c5ac45b65cf0dede6e0ee837361f61"><div class="ttname"><a href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">Unit::HasAura</a></div><div class="ttdeci">bool HasAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:5845</div></div>
-<div class="ttc" id="aclassUnit_html_a748fa068a1b1b9850141f91ff17fc65d"><div class="ttname"><a href="../../df/dd9/classUnit.html#a748fa068a1b1b9850141f91ff17fc65d">Unit::IsWithinMeleeRange</a></div><div class="ttdeci">bool IsWithinMeleeRange(Unit const *obj, float dist=0.f) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:798</div></div>
-<div class="ttc" id="aclassUnit_html_aae09d03a474ea5517d671e64dc393739"><div class="ttname"><a href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">Unit::GetVictim</a></div><div class="ttdeci">Unit * GetVictim() const</div><div class="ttdef"><b>Definition</b> Unit.h:909</div></div>
+<div class="ttc" id="aclassUnit_html_a69c5ac45b65cf0dede6e0ee837361f61"><div class="ttname"><a href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">Unit::HasAura</a></div><div class="ttdeci">bool HasAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:5881</div></div>
+<div class="ttc" id="aclassUnit_html_a748fa068a1b1b9850141f91ff17fc65d"><div class="ttname"><a href="../../df/dd9/classUnit.html#a748fa068a1b1b9850141f91ff17fc65d">Unit::IsWithinMeleeRange</a></div><div class="ttdeci">bool IsWithinMeleeRange(Unit const *obj, float dist=0.f) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:834</div></div>
+<div class="ttc" id="aclassUnit_html_aae09d03a474ea5517d671e64dc393739"><div class="ttname"><a href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">Unit::GetVictim</a></div><div class="ttdeci">Unit * GetVictim() const</div><div class="ttdef"><b>Definition</b> Unit.h:910</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00267">_lastVictimGUID</a>, <a class="el" href="../../#l00268">_spellCast</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l02227">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00909">Unit::GetVictim()</a>, <a class="el" href="../../#l05845">Unit::HasAura()</a>, <a class="el" href="../../#l00165">ObjectGuid::IsEmpty()</a>, <a class="el" href="../../#l00798">Unit::IsWithinMeleeRange()</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00059">SPELL_DARK_FIEND_APPEARANCE</a>, <a class="el" href="../../#l00061">SPELL_DARK_FIEND_TRIGGER</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00275">_lastVictimGUID</a>, <a class="el" href="../../#l00276">_spellCast</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l02254">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00910">Unit::GetVictim()</a>, <a class="el" href="../../#l05881">Unit::HasAura()</a>, <a class="el" href="../../#l00165">ObjectGuid::IsEmpty()</a>, <a class="el" href="../../#l00834">Unit::IsWithinMeleeRange()</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00059">SPELL_DARK_FIEND_APPEARANCE</a>, <a class="el" href="../../#l00061">SPELL_DARK_FIEND_TRIGGER</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
 
 </div>
 </div>
@@ -841,7 +876,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00201">Reset()</a>, and <a class="el" href="../../#l00232">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00201">Reset()</a>, and <a class="el" href="../../#l00240">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -865,7 +900,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00201">Reset()</a>, and <a class="el" href="../../#l00232">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00201">Reset()</a>, and <a class="el" href="../../#l00240">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -878,7 +913,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d5d/structnpc__dark__fiend.html">npc_dark_fiend</a></li>
-    <li class="footer">Generated on Thu Dec 3 2026 06:04:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 4 2026 14:14:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

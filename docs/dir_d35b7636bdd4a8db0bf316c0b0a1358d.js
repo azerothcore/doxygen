@@ -13,5 +13,6 @@ var dir_d35b7636bdd4a8db0bf316c0b0a1358d =
     [ "TestMap.h", "d7/dc0/TestMap_8h.html", "d7/dc0/TestMap_8h" ],
     [ "TestPlayer.h", "d8/df8/TestPlayer_8h.html", "d8/df8/TestPlayer_8h" ],
     [ "UnitStub.h", "d9/d33/UnitStub_8h.html", "d9/d33/UnitStub_8h" ],
+    [ "WandCombatTestFixture.h", "d5/df4/WandCombatTestFixture_8h.html", "d5/df4/WandCombatTestFixture_8h" ],
     [ "WorldMock.h", "dc/d7e/WorldMock_8h.html", "dc/d7e/WorldMock_8h" ]
 ];

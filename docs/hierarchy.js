@@ -1169,6 +1169,7 @@ var hierarchy =
         [ "spell_gordunni_trap", "de/d34/classspell__gordunni__trap.html", null ],
         [ "spell_gothik_shadow_bolt_volley", "de/d1b/classspell__gothik__shadow__bolt__volley.html", null ],
         [ "spell_grab_on", "d3/d7e/classspell__grab__on.html", null ],
+        [ "spell_grasp_of_the_emerald_dream", "d5/d53/classspell__grasp__of__the__emerald__dream.html", null ],
         [ "spell_grobbulus_poison", "d1/d91/classspell__grobbulus__poison.html", null ],
         [ "spell_grobbulus_slime_spray", "d8/dd4/classspell__grobbulus__slime__spray.html", null ],
         [ "spell_gruul_ground_slam", "dc/dfb/classspell__gruul__ground__slam.html", null ],
@@ -3411,6 +3412,7 @@ var hierarchy =
         [ "WorldPackets::Misc::Complain", "d0/d6b/classWorldPackets_1_1Misc_1_1Complain.html", null ],
         [ "WorldPackets::Misc::MinimapPingClient", "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html", null ],
         [ "WorldPackets::Misc::RandomRollClient", "d3/d65/classWorldPackets_1_1Misc_1_1RandomRollClient.html", null ],
+        [ "WorldPackets::Misc::WorldTeleport", "d3/d5d/classWorldPackets_1_1Misc_1_1WorldTeleport.html", null ],
         [ "WorldPackets::NPC::Hello", "d6/dec/classWorldPackets_1_1NPC_1_1Hello.html", null ],
         [ "WorldPackets::NPC::TrainerBuySpell", "dc/d29/classWorldPackets_1_1NPC_1_1TrainerBuySpell.html", null ],
         [ "WorldPackets::Pet::DismissCritter", "d6/d2d/classWorldPackets_1_1Pet_1_1DismissCritter.html", null ],
@@ -3478,6 +3480,7 @@ var hierarchy =
         [ "WorldPackets::Misc::StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", null ],
         [ "WorldPackets::Misc::UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", null ],
         [ "WorldPackets::Misc::Weather", "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html", null ],
+        [ "WorldPackets::Movement::FlightSplineSync", "d1/da4/classWorldPackets_1_1Movement_1_1FlightSplineSync.html", null ],
         [ "WorldPackets::NPC::TrainerBuyFailed", "db/dc7/classWorldPackets_1_1NPC_1_1TrainerBuyFailed.html", null ],
         [ "WorldPackets::NPC::TrainerBuySucceeded", "d9/de4/classWorldPackets_1_1NPC_1_1TrainerBuySucceeded.html", null ],
         [ "WorldPackets::NPC::TrainerList", "d6/d9d/classWorldPackets_1_1NPC_1_1TrainerList.html", null ],
@@ -4667,7 +4670,9 @@ var hierarchy =
     [ "SpawnSpells", "da/d7e/structSpawnSpells.html", null ],
     [ "SpectralBlastCheck", "d7/d55/classSpectralBlastCheck.html", null ],
     [ "Acore::Hyperlinks::LinkTags::spell", "d4/d0f/structAcore_1_1Hyperlinks_1_1LinkTags_1_1spell.html", null ],
-    [ "Spell", "d1/d16/classSpell.html", null ],
+    [ "Spell", "d1/d16/classSpell.html", [
+      [ "WandTestSpell", "df/de0/classWandTestSpell.html", null ]
+    ] ],
     [ "Trainer::Spell", "d8/de1/structTrainer_1_1Spell.html", null ],
     [ "SpellArea", "d5/d27/structSpellArea.html", null ],
     [ "SpellBonusEntry", "db/d90/structSpellBonusEntry.html", null ],
@@ -4798,6 +4803,7 @@ var hierarchy =
         [ "SpellProcIntegrationTest", "d0/db0/classSpellProcIntegrationTest.html", null ],
         [ "SpellProcSpellTypeMaskTest", "d5/db6/classSpellProcSpellTypeMaskTest.html", null ]
       ] ],
+      [ "BattlegroundICWorldStatesTest", "d7/dec/classBattlegroundICWorldStatesTest.html", null ],
       [ "BinarySpellDetectionTest", "db/db0/classBinarySpellDetectionTest.html", null ],
       [ "BreakableCCProcTest", "d6/d11/classBreakableCCProcTest.html", null ],
       [ "CascadeProcSuppressionTest", "d4/d65/classCascadeProcSuppressionTest.html", null ],
@@ -4808,8 +4814,10 @@ var hierarchy =
       [ "GameObjectSummonGroupTest", "de/d0c/classGameObjectSummonGroupTest.html", null ],
       [ "HolidayDateCalculatorTest", "d5/d72/classHolidayDateCalculatorTest.html", null ],
       [ "IntegrationTestFixture", "d2/de4/classIntegrationTestFixture.html", [
-        [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ]
+        [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
+        [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ]
       ] ],
+      [ "LootTemplateCollectItemIdsTest", "d6/d4f/classLootTemplateCollectItemIdsTest.html", null ],
       [ "LowLevelsMinPlayersOverrideTest", "dd/d7c/classLowLevelsMinPlayersOverrideTest.html", null ],
       [ "MissileBarrageTest", "d9/d82/classMissileBarrageTest.html", null ],
       [ "ModuleLocaleTest", "db/dcb/classModuleLocaleTest.html", null ],

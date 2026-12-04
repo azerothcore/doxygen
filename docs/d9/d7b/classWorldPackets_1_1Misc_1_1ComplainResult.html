@@ -196,7 +196,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  239</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba436e9b3601dea7c688484f15d199a2e6">SMSG_COMPLAIN_RESULT</a>, 1 + 1) {}</div>
+<div class="fragment"><div class="line"><span class="lineno">  255</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba436e9b3601dea7c688484f15d199a2e6">SMSG_COMPLAIN_RESULT</a>, 1 + 1) {}</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba436e9b3601dea7c688484f15d199a2e6"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba436e9b3601dea7c688484f15d199a2e6">SMSG_COMPLAIN_RESULT</a></div><div class="ttdeci">@ SMSG_COMPLAIN_RESULT</div><div class="ttdef"><b>Definition</b> Opcodes.h:998</div></div>
 </div><!-- fragment -->
@@ -227,14 +227,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
-<div class="line"><span class="lineno">  167</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#a6efb83b06aacbc376a27eca87b3d6f76">Status</a>;</div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#aef5c5bdadb85f96667e48e5c04e5d7af">Result</a>;</div>
-<div class="line"><span class="lineno">  169</span> </div>
-<div class="line"><span class="lineno">  170</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">  171</span>}</div>
-<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1ComplainResult_html_a6efb83b06aacbc376a27eca87b3d6f76"><div class="ttname"><a href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#a6efb83b06aacbc376a27eca87b3d6f76">WorldPackets::Misc::ComplainResult::Status</a></div><div class="ttdeci">uint8 Status</div><div class="ttdef"><b>Definition</b> MiscPackets.h:243</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1ComplainResult_html_aef5c5bdadb85f96667e48e5c04e5d7af"><div class="ttname"><a href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#aef5c5bdadb85f96667e48e5c04e5d7af">WorldPackets::Misc::ComplainResult::Result</a></div><div class="ttdeci">uint8 Result</div><div class="ttdef"><b>Definition</b> MiscPackets.h:245</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>{</div>
+<div class="line"><span class="lineno">  178</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#a6efb83b06aacbc376a27eca87b3d6f76">Status</a>;</div>
+<div class="line"><span class="lineno">  179</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#aef5c5bdadb85f96667e48e5c04e5d7af">Result</a>;</div>
+<div class="line"><span class="lineno">  180</span> </div>
+<div class="line"><span class="lineno">  181</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">  182</span>}</div>
+<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1ComplainResult_html_a6efb83b06aacbc376a27eca87b3d6f76"><div class="ttname"><a href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#a6efb83b06aacbc376a27eca87b3d6f76">WorldPackets::Misc::ComplainResult::Status</a></div><div class="ttdeci">uint8 Status</div><div class="ttdef"><b>Definition</b> MiscPackets.h:259</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Misc_1_1ComplainResult_html_aef5c5bdadb85f96667e48e5c04e5d7af"><div class="ttname"><a href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html#aef5c5bdadb85f96667e48e5c04e5d7af">WorldPackets::Misc::ComplainResult::Result</a></div><div class="ttdeci">uint8 Result</div><div class="ttdef"><b>Definition</b> MiscPackets.h:261</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00763">WorldSession::HandleCalendarComplain()</a>, <a class="el" href="../../#l00061">TEST()</a>, and <a class="el" href="../../#l00049">TEST()</a>.</p>
@@ -282,7 +282,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../d5/d57/namespaceWorldPackets_1_1Misc.html">Misc</a></li><li class="navelem"><a class="el" href="../../d9/d7b/classWorldPackets_1_1Misc_1_1ComplainResult.html">ComplainResult</a></li>
-    <li class="footer">Generated on Thu Dec 3 2026 06:04:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 4 2026 14:15:12 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

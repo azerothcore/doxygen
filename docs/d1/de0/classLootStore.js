@@ -20,6 +20,7 @@ var classLootStore =
     [ "ReportUnusedIds", "d1/de0/classLootStore.html#af0fe6608310a123d70cc8221e65e4556", null ],
     [ "ResetConditions", "d1/de0/classLootStore.html#a4f258b3698a2a0a77a28b3b8a885e579", null ],
     [ "Verify", "d1/de0/classLootStore.html#afd0762a7391f530009b44bf6b4a3a3be", null ],
+    [ "LootTemplateCollectItemIdsTest", "d1/de0/classLootStore.html#aa4842b8d406d71295c5bff2aaf0ab6dd", null ],
     [ "m_entryName", "d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5", null ],
     [ "m_LootTemplates", "d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8", null ],
     [ "m_name", "d1/de0/classLootStore.html#aaae57f6cacb66f1024fa572cd6ba8003", null ],

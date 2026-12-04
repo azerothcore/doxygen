@@ -4,6 +4,7 @@ var zone__moonglade_8cpp =
     [ "npc_silva_filnaveth", "d1/d3b/classnpc__silva__filnaveth.html", "d1/d3b/classnpc__silva__filnaveth" ],
     [ "npc_clintar_spirit", "d6/dbe/classnpc__clintar__spirit.html", "d6/dbe/classnpc__clintar__spirit" ],
     [ "npc_clintar_spirit::npc_clintar_spiritAI", "d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html", "d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI" ],
+    [ "spell_grasp_of_the_emerald_dream", "d5/d53/classspell__grasp__of__the__emerald__dream.html", "d5/d53/classspell__grasp__of__the__emerald__dream" ],
     [ "npc_omen", "d4/d34/classnpc__omen.html", "d4/d34/classnpc__omen" ],
     [ "npc_omen::npc_omenAI", "d4/d98/structnpc__omen_1_1npc__omenAI.html", "d4/d98/structnpc__omen_1_1npc__omenAI" ],
     [ "npc_giant_spotlight", "d9/db4/classnpc__giant__spotlight.html", "d9/db4/classnpc__giant__spotlight" ],
@@ -15,8 +16,17 @@ var zone__moonglade_8cpp =
       [ "TAXI_PATH_ID_HORDE", "d5/d05/zone__moonglade_8cpp.html#adbbeebdb932cdc68f2ad2b58d4c922fbaa6f489a16374ddf85329d3ee985c460b", null ]
     ] ],
     [ "ClintarSpirit", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2", [
+      [ "QUEST_NO_MERE_DREAM", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2accf9102842aac0efad968bf5c47411bb", null ],
+      [ "NPC_CLINTAR_SPIRIT", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2adc4040c444b72d84999725b853857dc1", null ],
       [ "ASPECT_RAVEN", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a5aa355f8770a619dd97c43a1ed6c8e7f", null ],
-      [ "CLINTAR_SPIRIT_SAY_START", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e", null ]
+      [ "SPELL_GRASP_OF_THE_EMERALD_DREAM", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ae6a2b25612c9ac941665d08763fedc2e", null ],
+      [ "CLINTAR_SPIRIT_SAY_END", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ad0e31fc0563a1321be25d6a76a9a1583", null ],
+      [ "CLINTAR_SPIRIT_SAY_START", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4003cbd90da80c6fb02ae957c7e3e60e", null ],
+      [ "CLINTAR_SPIRIT_SAY_AGGRO", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a4ce19e667c159433b644ab6ad0ddd16f", null ],
+      [ "CLINTAR_SPIRIT_SAY_RELIC_1", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a7e2ae98e07b349de7a646fa184d39095", null ],
+      [ "CLINTAR_SPIRIT_SAY_RELIC_2", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a10ff53b6edb8174000a0846c6544d846", null ],
+      [ "CLINTAR_SPIRIT_SAY_RELIC_3", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2a722f4cb65728864f7b849efbe50e701b", null ],
+      [ "DATA_ESCORT_PLAYER", "d5/d05/zone__moonglade_8cpp.html#af06e96ced22feb1885564950e05417a2ab58bcc6fb027f42fa9dc8f0143c3dfca", null ]
     ] ],
     [ "Omen", "d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793", [
       [ "NPC_OMEN", "d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1", null ],

@@ -9,7 +9,7 @@ var MovementPacketBuilder_8cpp =
     ] ],
     [ "operator<<", "d2/de7/MovementPacketBuilder_8cpp.html#a36206fc0a1fcffec4fbb7696f2fba68a", null ],
     [ "operator>>", "d2/de7/MovementPacketBuilder_8cpp.html#ae394b26156a3fa0d1d828d30cee475b1", null ],
-    [ "WriteCatmullRomCyclicPath", "d2/de7/MovementPacketBuilder_8cpp.html#a512a47e7c442a3d5260ff7ec7b4d69bb", null ],
+    [ "WriteCatmullRomCyclicPath", "d2/de7/MovementPacketBuilder_8cpp.html#af4fddba6da96646f913bceff728541c0", null ],
     [ "WriteCatmullRomPath", "d2/de7/MovementPacketBuilder_8cpp.html#a04fba7015071fbd9335a9723c694e511", null ],
     [ "WriteLinearPath", "d2/de7/MovementPacketBuilder_8cpp.html#a55368980761369537a648ba735e1f71f", null ]
 ];

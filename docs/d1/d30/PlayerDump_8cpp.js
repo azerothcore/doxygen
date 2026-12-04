@@ -27,6 +27,7 @@ var PlayerDump_8cpp =
     [ "GenerateWhereStr", "d1/d30/PlayerDump_8cpp.html#a78a33c3255668abb77c4710ed82ab71d", null ],
     [ "GetColumn", "d1/d30/PlayerDump_8cpp.html#a21507cf8ad94e164df4f1bfe273d32da", null ],
     [ "GetColumnIndexByName", "d1/d30/PlayerDump_8cpp.html#a995022112291c980706933e2de6accf5", null ],
+    [ "GetDumpDir", "d1/d30/PlayerDump_8cpp.html#a1540fb222c02d729890b22f62fd22277", null ],
     [ "GetFileHandle", "d1/d30/PlayerDump_8cpp.html#a4b7f4eca1fd3d5d501b08819b8949edb", null ],
     [ "GetTableName", "d1/d30/PlayerDump_8cpp.html#af32b9d84c5a117bcf96df822301d8350", null ],
     [ "MarkDependentColumn", "d1/d30/PlayerDump_8cpp.html#a17802f71d1e9f88bd6ded0e79a8b4405", null ],

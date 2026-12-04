@@ -1,5 +1,6 @@
 var classTestPlayer =
 [
+    [ "_UpdateAutoRepeatSpell", "d6/d8b/classTestPlayer.html#a13f8850805b0fcdbd03162abe7888362", null ],
     [ "AddToWorld", "d6/d8b/classTestPlayer.html#a3b5a3472d4a5ca1cff7dc0dbed0b04c7", null ],
     [ "ForceInitValues", "d6/d8b/classTestPlayer.html#adb765e8464642610eeebf25c5fa17edd", null ],
     [ "Player", "d6/d8b/classTestPlayer.html#ad56f27531abb9267f144b2b22d61a5bf", null ],

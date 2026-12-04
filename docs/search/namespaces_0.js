@@ -23,11 +23,12 @@ var searchData=
   ['acore_3a_3atime_20',['Time',['../da/d02/namespaceAcore_1_1Time.html',1,'Acore']]],
   ['acore_3a_3atimediff_21',['TimeDiff',['../db/d79/namespaceAcore_1_1TimeDiff.html',1,'Acore']]],
   ['acore_3a_3atypes_22',['Types',['../d4/d8b/namespaceAcore_1_1Types.html',1,'Acore']]],
-  ['acore_3a_3axp_23',['XP',['../d8/d91/namespaceAcore_1_1XP.html',1,'Acore']]],
-  ['addonmgr_24',['AddonMgr',['../de/dfb/namespaceAddonMgr.html',1,'']]],
-  ['adt_25',['ADT',['../d0/dfa/namespaceADT.html',1,'']]],
-  ['advstd_26',['advstd',['../d3/d7f/namespaceadvstd.html',1,'']]],
-  ['airegistry_27',['AIRegistry',['../d4/d61/namespaceAIRegistry.html',1,'']]],
-  ['arenaspectator_28',['ArenaSpectator',['../d6/dee/namespaceArenaSpectator.html',1,'']]],
-  ['authhelper_29',['AuthHelper',['../d9/d86/namespaceAuthHelper.html',1,'']]]
+  ['acore_3a_3aunitreactionutils_23',['UnitReactionUtils',['../d0/dae/namespaceAcore_1_1UnitReactionUtils.html',1,'Acore']]],
+  ['acore_3a_3axp_24',['XP',['../d8/d91/namespaceAcore_1_1XP.html',1,'Acore']]],
+  ['addonmgr_25',['AddonMgr',['../de/dfb/namespaceAddonMgr.html',1,'']]],
+  ['adt_26',['ADT',['../d0/dfa/namespaceADT.html',1,'']]],
+  ['advstd_27',['advstd',['../d3/d7f/namespaceadvstd.html',1,'']]],
+  ['airegistry_28',['AIRegistry',['../d4/d61/namespaceAIRegistry.html',1,'']]],
+  ['arenaspectator_29',['ArenaSpectator',['../d6/dee/namespaceArenaSpectator.html',1,'']]],
+  ['authhelper_30',['AuthHelper',['../d9/d86/namespaceAuthHelper.html',1,'']]]
 ];

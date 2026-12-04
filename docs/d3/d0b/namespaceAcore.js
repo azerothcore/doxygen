@@ -79,6 +79,9 @@ var namespaceAcore =
       [ "is_enum_v", "d4/d8b/namespaceAcore_1_1Types.html#ae544e1b7f5a34959b1b48592f67dd4e7", null ],
       [ "is_non_string_view_v", "d4/d8b/namespaceAcore_1_1Types.html#a67eb68c20f5616b2ea2a16a87784360a", null ]
     ] ],
+    [ "UnitReactionUtils", "d0/dae/namespaceAcore_1_1UnitReactionUtils.html", [
+      [ "ShouldCheckOriginalVehicleFaction", "d0/dae/namespaceAcore_1_1UnitReactionUtils.html#a3f6dc3275c9c7507ecccf3d1a4ae8f16", null ]
+    ] ],
     [ "XP", "d8/d91/namespaceAcore_1_1XP.html", [
       [ "BaseGain", "d8/d91/namespaceAcore_1_1XP.html#ada8e56c81ab672d85f2ff274d109e477", null ],
       [ "Gain", "d8/d91/namespaceAcore_1_1XP.html#ab923dd9a0df7d75127965b40539d4a10", null ],

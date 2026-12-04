@@ -36,7 +36,7 @@ var namespaceMovement =
     [ "s_catmullRomCoeffs", "db/db7/namespaceMovement.html#aff10e913762216c0735a8a3530ee25d2", null ],
     [ "SecToMS", "db/db7/namespaceMovement.html#a418fff34f8aed72d6d80876be5a33c58", null ],
     [ "SelectSpeedType", "db/db7/namespaceMovement.html#a1f10281929f445f6d8150dc510bf1f2f", null ],
-    [ "WriteCatmullRomCyclicPath", "db/db7/namespaceMovement.html#a512a47e7c442a3d5260ff7ec7b4d69bb", null ],
+    [ "WriteCatmullRomCyclicPath", "db/db7/namespaceMovement.html#af4fddba6da96646f913bceff728541c0", null ],
     [ "WriteCatmullRomPath", "db/db7/namespaceMovement.html#a04fba7015071fbd9335a9723c694e511", null ],
     [ "WriteLinearPath", "db/db7/namespaceMovement.html#a55368980761369537a648ba735e1f71f", null ],
     [ "g_MovementFlag_names", "db/db7/namespaceMovement.html#a2982e1b6388bf8b29797b16969b64173", null ],

@@ -9,6 +9,7 @@ var MiscPackets_8h =
     [ "WorldPackets::Misc::MinimapPing", "d9/d3e/classWorldPackets_1_1Misc_1_1MinimapPing.html", "d9/d3e/classWorldPackets_1_1Misc_1_1MinimapPing" ],
     [ "WorldPackets::Misc::RandomRollClient", "d3/d65/classWorldPackets_1_1Misc_1_1RandomRollClient.html", "d3/d65/classWorldPackets_1_1Misc_1_1RandomRollClient" ],
     [ "WorldPackets::Misc::RandomRoll", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll.html", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll" ],
+    [ "WorldPackets::Misc::WorldTeleport", "d3/d5d/classWorldPackets_1_1Misc_1_1WorldTeleport.html", "d3/d5d/classWorldPackets_1_1Misc_1_1WorldTeleport" ],
     [ "WorldPackets::Misc::StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer" ],
     [ "WorldPackets::Misc::PauseMirrorTimer", "d3/d8b/classWorldPackets_1_1Misc_1_1PauseMirrorTimer.html", "d3/d8b/classWorldPackets_1_1Misc_1_1PauseMirrorTimer" ],
     [ "WorldPackets::Misc::StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer" ],
