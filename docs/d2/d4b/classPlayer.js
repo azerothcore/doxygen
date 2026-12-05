@@ -1163,6 +1163,7 @@ var classPlayer =
     [ "_restBonus", "d2/d4b/classPlayer.html#a5c49b3a38132f40a7ad771ab513a5783", null ],
     [ "_restFlagMask", "d2/d4b/classPlayer.html#a9faac3b247a5b6a6007ee6420ec66f39", null ],
     [ "_restTime", "d2/d4b/classPlayer.html#a32a028ddd819a298f8fbfe8ce4646e88", null ],
+    [ "_suppressZoneChannelChangesTimer", "d2/d4b/classPlayer.html#a4f7fb80443b3501ddd28d1185e58b68e", null ],
     [ "_wasOutdoor", "d2/d4b/classPlayer.html#a9f975d488c2a401eca58e2fe9e8269e7", null ],
     [ "autoReplyMsg", "d2/d4b/classPlayer.html#a27565aabe378c8c6ba6683a9bd81df65", null ],
     [ "bgZoneIdToFillWorldStates", "d2/d4b/classPlayer.html#abde07331980587025357d3ab37b2a3f5", null ],

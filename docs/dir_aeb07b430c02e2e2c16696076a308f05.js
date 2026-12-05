@@ -1,6 +1,8 @@
 var dir_aeb07b430c02e2e2c16696076a308f05 =
 [
     [ "FlatMultimapAuraPatternTest.cpp", "d8/d01/FlatMultimapAuraPatternTest_8cpp.html", "d8/d01/FlatMultimapAuraPatternTest_8cpp" ],
+    [ "GooberCustomAnimTest.cpp", "d0/d3f/GooberCustomAnimTest_8cpp.html", "d0/d3f/GooberCustomAnimTest_8cpp" ],
+    [ "ItemTemplateTest.cpp", "da/dfe/ItemTemplateTest_8cpp.html", "da/dfe/ItemTemplateTest_8cpp" ],
     [ "MoveSpeedRatesTest.cpp", "d4/d77/MoveSpeedRatesTest_8cpp.html", "d4/d77/MoveSpeedRatesTest_8cpp" ],
     [ "ObjectScaleTest.cpp", "dc/d8e/ObjectScaleTest_8cpp.html", null ],
     [ "PlayerCanFlyControlLossTest.cpp", "d2/daf/PlayerCanFlyControlLossTest_8cpp.html", "d2/daf/PlayerCanFlyControlLossTest_8cpp" ],

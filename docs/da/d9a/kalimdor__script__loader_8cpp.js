@@ -41,6 +41,7 @@ var kalimdor__script__loader_8cpp =
     [ "AddSC_culling_of_stratholme", "da/d9a/kalimdor__script__loader_8cpp.html#aede95fd2791156799c384e405533f8c8", null ],
     [ "AddSC_darkshore", "da/d9a/kalimdor__script__loader_8cpp.html#aea2746bdf2fc046053c962d9025651d1", null ],
     [ "AddSC_desolace", "da/d9a/kalimdor__script__loader_8cpp.html#a626ec1db47701aabca9f7bda1c8b7c7a", null ],
+    [ "AddSC_dire_maul", "da/d9a/kalimdor__script__loader_8cpp.html#a7bf836980fd31f01aafe272027fb763a", null ],
     [ "AddSC_durotar", "da/d9a/kalimdor__script__loader_8cpp.html#a3b9529b93ef0092fc4f1e4fc49153212", null ],
     [ "AddSC_dustwallow_marsh", "da/d9a/kalimdor__script__loader_8cpp.html#a90fa5d1f62873c538b717bfbfb93251b", null ],
     [ "AddSC_felwood", "da/d9a/kalimdor__script__loader_8cpp.html#a63ae28c9f250057b35a18fb585c6a2cf", null ],

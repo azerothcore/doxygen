@@ -235,7 +235,7 @@ var searchData=
   ['arenateamscript_232',['ArenaTeamScript',['../d0/d32/classArenaTeamScript.html',1,'']]],
   ['arenateamstats_233',['ArenaTeamStats',['../d2/d8b/structArenaTeamStats.html',1,'']]],
   ['arenateamtest_234',['ArenaTeamTest',['../d8/d12/classArenaTeamTest.html',1,'']]],
-  ['argentponybanner_235',['argentPonyBanner',['../d1/d63/structargentPonyBanner.html',1,'']]],
+  ['argentponypennant_235',['ArgentPonyPennant',['../d5/d70/structArgentPonyPennant.html',1,'']]],
   ['arginfo_236',['ArgInfo',['../d4/d26/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo.html',1,'Acore::Impl::ChatCommands']]],
   ['arginfo_3c_20achievemententry_20const_20_2a_20_3e_237',['ArgInfo&lt; AchievementEntry const * &gt;',['../d5/df6/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01AchievementEntry_01const_01_5_01_4.html',1,'Acore::Impl::ChatCommands']]],
   ['arginfo_3c_20acore_3a_3achatcommands_3a_3avariant_3c_20ts_2e_2e_2e_20_3e_20_3e_238',['ArgInfo&lt; Acore::ChatCommands::Variant&lt; Ts... &gt; &gt;',['../d6/d34/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01Acore_1_1ChatCommands_1_1Variant_3_01Ts_8_8_8_01_4_01_4.html',1,'Acore::Impl::ChatCommands']]],

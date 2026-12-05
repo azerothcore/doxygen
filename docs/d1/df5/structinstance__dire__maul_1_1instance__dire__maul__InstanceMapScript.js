@@ -8,6 +8,7 @@ var structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript =
     [ "ReadSaveDataMore", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#ae8c49e7531b89074cc07ac0555650f05", null ],
     [ "SetData", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#a93e7b63eae8d1e21b7e5c57fa370e801", null ],
     [ "WriteSaveDataMore", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#ad6f52ef932cc09e377325e83482a3b5c", null ],
+    [ "_dreadsteedState", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#ab2dda755070735550d943b147ee1f5e2", null ],
     [ "_eastWingProgress", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#a7f9d7f14c3223fa7bf7b7999d1f41105", null ],
     [ "_immoltharGUID", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#a4b63e6062765fc1df53c6a95b366e9f1", null ],
     [ "_northWingBosses", "d1/df5/structinstance__dire__maul_1_1instance__dire__maul__InstanceMapScript.html#ab7130c806073258f4efae9e9177587be", null ],
