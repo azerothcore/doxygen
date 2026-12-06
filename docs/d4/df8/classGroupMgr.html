@@ -107,6 +107,7 @@ $(document).ready(function(){initNavTree('d4/df8/classGroupMgr.html','../../'); 
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
@@ -120,6 +121,11 @@ $(document).ready(function(){initNavTree('d4/df8/classGroupMgr.html','../../'); 
 
 <p><code>#include &quot;<a class="el" href="../../">GroupMgr.h</a>&quot;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d28/structGroupMgr_1_1PendingEndRoll.html">PendingEndRoll</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a417c5798d50cac5c1bc5b0eae13945cc" id="r_a417c5798d50cac5c1bc5b0eae13945cc"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../d0/db7/classGroup.html">Group</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a417c5798d50cac5c1bc5b0eae13945cc">GroupContainer</a></td></tr>
@@ -141,6 +147,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:abb97c613417573dc4cafa117065e7cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a654b7c795c9c3d77a7a39bce58dec2c7" id="r_a654b7c795c9c3d77a7a39bce58dec2c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a654b7c795c9c3d77a7a39bce58dec2c7">RemoveGroup</a> (<a class="el" href="../../d0/db7/classGroup.html">Group</a> *group)</td></tr>
 <tr class="separator:a654b7c795c9c3d77a7a39bce58dec2c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6632f68068cfbef33ab636dd3f5988ae" id="r_a6632f68068cfbef33ab636dd3f5988ae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a6632f68068cfbef33ab636dd3f5988ae">QueueEndRoll</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> groupLowGuid, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> lootSourceGuid)</td></tr>
+<tr class="separator:a6632f68068cfbef33ab636dd3f5988ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3dbe4c835b2d673d97623d1a4ff6f10e" id="r_a3dbe4c835b2d673d97623d1a4ff6f10e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a3dbe4c835b2d673d97623d1a4ff6f10e">ProcessPendingEndRolls</a> ()</td></tr>
+<tr class="separator:a3dbe4c835b2d673d97623d1a4ff6f10e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -160,6 +170,10 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:a4e41d7444f8b7d3dbb54569be80b65f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae897c661dd4b185d205c3a12d17ccb2b" id="r_ae897c661dd4b185d205c3a12d17ccb2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/df8/classGroupMgr.html#a417c5798d50cac5c1bc5b0eae13945cc">GroupContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupStore</a></td></tr>
 <tr class="separator:ae897c661dd4b185d205c3a12d17ccb2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d6443b49b1c72bd4f65daf693e42a2b" id="r_a0d6443b49b1c72bd4f65daf693e42a2b"><td class="memItemLeft" align="right" valign="top">std::mutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a0d6443b49b1c72bd4f65daf693e42a2b">_pendingEndRollsLock</a></td></tr>
+<tr class="separator:a0d6443b49b1c72bd4f65daf693e42a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14f60b851347eedb2b9855856cde0c26" id="r_a14f60b851347eedb2b9855856cde0c26"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="../../de/d28/structGroupMgr_1_1PendingEndRoll.html">PendingEndRoll</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">_pendingEndRolls</a></td></tr>
+<tr class="separator:a14f60b851347eedb2b9855856cde0c26"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -232,9 +246,9 @@ Private Member Functions</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   26</span>{</div>
 <div class="line"><span class="lineno">   27</span>    <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9">_nextGroupId</a> = 0;</div>
 <div class="line"><span class="lineno">   28</span>}</div>
-<div class="ttc" id="aclassGroupMgr_html_a4e41d7444f8b7d3dbb54569be80b65f9"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9">GroupMgr::_nextGroupId</a></div><div class="ttdeci">ObjectGuid::LowType _nextGroupId</div><div class="ttdef"><b>Definition</b> GroupMgr.h:47</div></div>
+<div class="ttc" id="aclassGroupMgr_html_a4e41d7444f8b7d3dbb54569be80b65f9"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9">GroupMgr::_nextGroupId</a></div><div class="ttdeci">ObjectGuid::LowType _nextGroupId</div><div class="ttdef"><b>Definition</b> GroupMgr.h:58</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00047">_nextGroupId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00058">_nextGroupId</a>.</p>
 
 </div>
 </div>
@@ -264,9 +278,9 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   32</span>    <span class="keywordflow">for</span> (GroupContainer::iterator itr = <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupStore</a>.begin(); itr != <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupStore</a>.end(); ++itr)</div>
 <div class="line"><span class="lineno">   33</span>        <span class="keyword">delete</span> itr-&gt;second;</div>
 <div class="line"><span class="lineno">   34</span>}</div>
-<div class="ttc" id="aclassGroupMgr_html_ae897c661dd4b185d205c3a12d17ccb2b"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupMgr::GroupStore</a></div><div class="ttdeci">GroupContainer GroupStore</div><div class="ttdef"><b>Definition</b> GroupMgr.h:48</div></div>
+<div class="ttc" id="aclassGroupMgr_html_ae897c661dd4b185d205c3a12d17ccb2b"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupMgr::GroupStore</a></div><div class="ttdeci">GroupContainer GroupStore</div><div class="ttdef"><b>Definition</b> GroupMgr.h:59</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">GroupStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00059">GroupStore</a>.</p>
 
 </div>
 </div>
@@ -289,12 +303,12 @@ Private Member Functions</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   95</span>{</div>
 <div class="line"><span class="lineno">   96</span>    <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupStore</a>[group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>()] = group;</div>
 <div class="line"><span class="lineno">   97</span>}</div>
-<div class="ttc" id="aclassGroup_html_a68c38a89619391cc85eeac2bf2b96ac4"><div class="ttname"><a href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">Group::GetGUID</a></div><div class="ttdeci">ObjectGuid GetGUID() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2548</div></div>
+<div class="ttc" id="aclassGroup_html_a68c38a89619391cc85eeac2bf2b96ac4"><div class="ttname"><a href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">Group::GetGUID</a></div><div class="ttdeci">ObjectGuid GetGUID() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2577</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a0df27b85c91a2c619e8f1d9c2cb31677"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">ObjectGuid::GetCounter</a></div><div class="ttdeci">LowType GetCounter() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:149</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l02548">Group::GetGUID()</a>, and <a class="el" href="../../#l00048">GroupStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l02577">Group::GetGUID()</a>, and <a class="el" href="../../#l00059">GroupStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00104">LoadGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00129">LoadGroups()</a>.</p>
 
 </div>
 </div>
@@ -327,12 +341,12 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   82</span>    <span class="keywordflow">return</span> newGroupId;</div>
 <div class="line"><span class="lineno">   83</span>}</div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:145</div></div>
-<div class="ttc" id="aclassGroupMgr_html_af260c73ba61242f741103bdfe6d6fb9e"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#af260c73ba61242f741103bdfe6d6fb9e">GroupMgr::_groupIds</a></div><div class="ttdeci">GroupIds _groupIds</div><div class="ttdef"><b>Definition</b> GroupMgr.h:46</div></div>
+<div class="ttc" id="aclassGroupMgr_html_af260c73ba61242f741103bdfe6d6fb9e"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#af260c73ba61242f741103bdfe6d6fb9e">GroupMgr::_groupIds</a></div><div class="ttdeci">GroupIds _groupIds</div><div class="ttdef"><b>Definition</b> GroupMgr.h:57</div></div>
 <div class="ttc" id="aclassObjectGuid_html_aa278d50613c05dc1333df5185a6993eb"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a></div><div class="ttdeci">uint32 LowType</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:125</div></div>
 <div class="ttc" id="aclassWorld_html_ab0c53f76dd85fb0f2dcfc29b33291d9d"><div class="ttname"><a href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a></div><div class="ttdeci">static void StopNow(uint8 exitcode)</div><div class="ttdef"><b>Definition</b> World.h:195</div></div>
 <div class="ttc" id="agroup__world_html_gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08"><div class="ttname"><a href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08">ERROR_EXIT_CODE</a></div><div class="ttdeci">@ ERROR_EXIT_CODE</div><div class="ttdef"><b>Definition</b> World.h:54</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">_groupIds</a>, <a class="el" href="../../#l00047">_nextGroupId</a>, <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, and <a class="el" href="../../#l00195">World::StopNow()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00057">_groupIds</a>, <a class="el" href="../../#l00058">_nextGroupId</a>, <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, and <a class="el" href="../../#l00195">World::StopNow()</a>.</p>
 
 </div>
 </div>
@@ -359,9 +373,9 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   91</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
 <div class="line"><span class="lineno">   92</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">GroupStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00059">GroupStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00104">LoadGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00129">LoadGroups()</a>, and <a class="el" href="../../#l00113">ProcessPendingEndRolls()</a>.</p>
 
 </div>
 </div>
@@ -393,9 +407,9 @@ Private Member Functions</h2></td></tr>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">_groupIds</a>, <a class="el" href="../../#l00047">_nextGroupId</a>, and <a class="el" href="../../#l00021">CharacterDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00057">_groupIds</a>, <a class="el" href="../../#l00058">_nextGroupId</a>, and <a class="el" href="../../#l00021">CharacterDatabase</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00104">LoadGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00129">LoadGroups()</a>.</p>
 
 </div>
 </div>
@@ -425,7 +439,7 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   38</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../d4/df8/classGroupMgr.html">GroupMgr</a> <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a1b7275cfd70d46216df8c353e70d64c8">instance</a>;</div>
 <div class="line"><span class="lineno">   39</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a1b7275cfd70d46216df8c353e70d64c8">instance</a>;</div>
 <div class="line"><span class="lineno">   40</span>}</div>
-<div class="ttc" id="aclassGroupMgr_html"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html">GroupMgr</a></div><div class="ttdef"><b>Definition</b> GroupMgr.h:24</div></div>
+<div class="ttc" id="aclassGroupMgr_html"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html">GroupMgr</a></div><div class="ttdef"><b>Definition</b> GroupMgr.h:26</div></div>
 <div class="ttc" id="aclassGroupMgr_html_a1b7275cfd70d46216df8c353e70d64c8"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a1b7275cfd70d46216df8c353e70d64c8">GroupMgr::instance</a></div><div class="ttdeci">static GroupMgr * instance()</div><div class="ttdef"><b>Definition</b> GroupMgr.cpp:36</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00036">instance()</a>.</p>
@@ -448,94 +462,94 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  105</span>{</div>
-<div class="line"><span class="lineno">  106</span>    {</div>
-<div class="line"><span class="lineno">  107</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">  108</span> </div>
-<div class="line"><span class="lineno">  109</span>        <span class="comment">// Delete all groups whose leader does not exist</span></div>
-<div class="line"><span class="lineno">  110</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM `groups` WHERE leaderGuid NOT IN (SELECT guid FROM characters)&quot;</span>);</div>
-<div class="line"><span class="lineno">  111</span> </div>
-<div class="line"><span class="lineno">  112</span>        <span class="comment">// Delete all groups with less than 2 members</span></div>
-<div class="line"><span class="lineno">  113</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM `groups` WHERE guid NOT IN (SELECT guid FROM group_member GROUP BY guid HAVING COUNT(guid) &gt; 1)&quot;</span>);</div>
-<div class="line"><span class="lineno">  114</span> </div>
-<div class="line"><span class="lineno">  115</span>        <span class="comment">// Delete invalid lfg_data. GROUPTYPE_LFG (8) is a flag: premade Dungeon Finder groups are saved</span></div>
-<div class="line"><span class="lineno">  116</span>        <span class="comment">// without GROUPTYPE_LFG_RESTRICTED (4), so matching exactly 12 dropped their dungeon on restart.</span></div>
-<div class="line"><span class="lineno">  117</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE lfg_data FROM lfg_data &quot;</span></div>
-<div class="line"><span class="lineno">  118</span>                                        <span class="stringliteral">&quot;LEFT JOIN `groups` ON lfg_data.guid = groups.guid &quot;</span></div>
-<div class="line"><span class="lineno">  119</span>                                        <span class="stringliteral">&quot;WHERE groups.guid IS NULL OR (groups.groupType &amp; 8) = 0&quot;</span>);</div>
-<div class="line"><span class="lineno">  120</span>        <span class="comment">// CharacterDatabase.DirectExecute(&quot;DELETE `groups` FROM `groups` LEFT JOIN lfg_data ON groups.guid = lfg_data.guid WHERE groups.groupType=12 AND lfg_data.guid IS NULL&quot;); // group should be left so binds are cleared when disbanded</span></div>
-<div class="line"><span class="lineno">  121</span> </div>
-<div class="line"><span class="lineno">  122</span>        <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a6881453ec34dc2d9416069a87b1a3234">InitGroupIds</a>();</div>
-<div class="line"><span class="lineno">  123</span> </div>
-<div class="line"><span class="lineno">  124</span>        <span class="comment">//                                                        0              1           2             3                 4      5          6      7         8       9</span></div>
-<div class="line"><span class="lineno">  125</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT g.leaderGuid, g.lootMethod, g.looterGuid, g.lootThreshold, g.icon1, g.icon2, g.icon3, g.icon4, g.icon5, g.icon6&quot;</span></div>
-<div class="line"><span class="lineno">  126</span>                             <span class="comment">//  10         11          12         13              14                  15            16        17          18</span></div>
-<div class="line"><span class="lineno">  127</span>                             <span class="stringliteral">&quot;, g.icon7, g.icon8, g.groupType, g.difficulty, g.raidDifficulty, g.masterLooterGuid, g.guid, lfg.dungeon, lfg.state FROM `groups` g LEFT JOIN lfg_data lfg ON lfg.guid = g.guid ORDER BY g.guid ASC&quot;</span>);</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  130</span>        {</div>
-<div class="line"><span class="lineno">  131</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 group definitions. DB table `groups` is empty!&quot;</span>);</div>
-<div class="line"><span class="lineno">  132</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  133</span>        }</div>
-<div class="line"><span class="lineno">  134</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  135</span>        {</div>
-<div class="line"><span class="lineno">  136</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  138</span>            {</div>
-<div class="line"><span class="lineno">  139</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  140</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">new</span> <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>;</div>
-<div class="line"><span class="lineno">  141</span>                <span class="keywordflow">if</span> (!group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#af7d56d93449ead0315be8602c7112f96">LoadGroupFromDB</a>(fields))</div>
-<div class="line"><span class="lineno">  142</span>                {</div>
-<div class="line"><span class="lineno">  143</span>                    <span class="keyword">delete</span> group;</div>
-<div class="line"><span class="lineno">  144</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  145</span>                }</div>
-<div class="line"><span class="lineno">  146</span>                <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#abb97c613417573dc4cafa117065e7cf8">AddGroup</a>(group);</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>                <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a8bface2b6600801ebcd1cbb9070ec3ef">RegisterGroupId</a>(group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
-<div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>                ++count;</div>
-<div class="line"><span class="lineno">  151</span>            } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} group definitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  154</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  155</span>        }</div>
-<div class="line"><span class="lineno">  156</span>    }</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Loading Group Members...&quot;</span>);</div>
-<div class="line"><span class="lineno">  159</span>    {</div>
-<div class="line"><span class="lineno">  160</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>        <span class="comment">// Delete all rows from group_member with no group</span></div>
-<div class="line"><span class="lineno">  163</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM group_member WHERE guid NOT IN (SELECT guid FROM `groups`)&quot;</span>);</div>
-<div class="line"><span class="lineno">  164</span>        <span class="comment">// Delete all members that does not exist</span></div>
-<div class="line"><span class="lineno">  165</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM group_member WHERE memberGuid NOT IN (SELECT guid FROM characters)&quot;</span>);</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>        <span class="comment">//                                                    0        1           2            3       4</span></div>
-<div class="line"><span class="lineno">  168</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT guid, memberGuid, memberFlags, subgroup, roles FROM group_member ORDER BY guid&quot;</span>);</div>
-<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  170</span>        {</div>
-<div class="line"><span class="lineno">  171</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 group members. DB table `group_member` is empty!&quot;</span>);</div>
-<div class="line"><span class="lineno">  172</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  173</span>        }</div>
-<div class="line"><span class="lineno">  174</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  175</span>        {</div>
-<div class="line"><span class="lineno">  176</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">  177</span>            <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  178</span>            {</div>
-<div class="line"><span class="lineno">  179</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  180</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a2af93882e217f762df95ba21af191c89">GetGroupByGUID</a>(fields[0].Get&lt;uint32&gt;());</div>
-<div class="line"><span class="lineno">  181</span> </div>
-<div class="line"><span class="lineno">  182</span>                <span class="keywordflow">if</span> (group)</div>
-<div class="line"><span class="lineno">  183</span>                    group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab55738e3f596e337883fc86f590eb1ab">LoadMemberFromDB</a>(fields[1].Get&lt;uint32&gt;(), fields[2].Get&lt;uint8&gt;(), fields[3].Get&lt;uint8&gt;(), fields[4].Get&lt;uint8&gt;());</div>
-<div class="line"><span class="lineno">  184</span> </div>
-<div class="line"><span class="lineno">  185</span>                ++count;</div>
-<div class="line"><span class="lineno">  186</span>            } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  187</span> </div>
-<div class="line"><span class="lineno">  188</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} group members in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  189</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  190</span>        }</div>
-<div class="line"><span class="lineno">  191</span>    }</div>
-<div class="line"><span class="lineno">  192</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
+<div class="line"><span class="lineno">  131</span>    {</div>
+<div class="line"><span class="lineno">  132</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">  133</span> </div>
+<div class="line"><span class="lineno">  134</span>        <span class="comment">// Delete all groups whose leader does not exist</span></div>
+<div class="line"><span class="lineno">  135</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM `groups` WHERE leaderGuid NOT IN (SELECT guid FROM characters)&quot;</span>);</div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>        <span class="comment">// Delete all groups with less than 2 members</span></div>
+<div class="line"><span class="lineno">  138</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM `groups` WHERE guid NOT IN (SELECT guid FROM group_member GROUP BY guid HAVING COUNT(guid) &gt; 1)&quot;</span>);</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>        <span class="comment">// Delete invalid lfg_data. GROUPTYPE_LFG (8) is a flag: premade Dungeon Finder groups are saved</span></div>
+<div class="line"><span class="lineno">  141</span>        <span class="comment">// without GROUPTYPE_LFG_RESTRICTED (4), so matching exactly 12 dropped their dungeon on restart.</span></div>
+<div class="line"><span class="lineno">  142</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE lfg_data FROM lfg_data &quot;</span></div>
+<div class="line"><span class="lineno">  143</span>                                        <span class="stringliteral">&quot;LEFT JOIN `groups` ON lfg_data.guid = groups.guid &quot;</span></div>
+<div class="line"><span class="lineno">  144</span>                                        <span class="stringliteral">&quot;WHERE groups.guid IS NULL OR (groups.groupType &amp; 8) = 0&quot;</span>);</div>
+<div class="line"><span class="lineno">  145</span>        <span class="comment">// CharacterDatabase.DirectExecute(&quot;DELETE `groups` FROM `groups` LEFT JOIN lfg_data ON groups.guid = lfg_data.guid WHERE groups.groupType=12 AND lfg_data.guid IS NULL&quot;); // group should be left so binds are cleared when disbanded</span></div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>        <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a6881453ec34dc2d9416069a87b1a3234">InitGroupIds</a>();</div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>        <span class="comment">//                                                        0              1           2             3                 4      5          6      7         8       9</span></div>
+<div class="line"><span class="lineno">  150</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT g.leaderGuid, g.lootMethod, g.looterGuid, g.lootThreshold, g.icon1, g.icon2, g.icon3, g.icon4, g.icon5, g.icon6&quot;</span></div>
+<div class="line"><span class="lineno">  151</span>                             <span class="comment">//  10         11          12         13              14                  15            16        17          18</span></div>
+<div class="line"><span class="lineno">  152</span>                             <span class="stringliteral">&quot;, g.icon7, g.icon8, g.groupType, g.difficulty, g.raidDifficulty, g.masterLooterGuid, g.guid, lfg.dungeon, lfg.state FROM `groups` g LEFT JOIN lfg_data lfg ON lfg.guid = g.guid ORDER BY g.guid ASC&quot;</span>);</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  155</span>        {</div>
+<div class="line"><span class="lineno">  156</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 group definitions. DB table `groups` is empty!&quot;</span>);</div>
+<div class="line"><span class="lineno">  157</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  158</span>        }</div>
+<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  160</span>        {</div>
+<div class="line"><span class="lineno">  161</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  162</span>            <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  163</span>            {</div>
+<div class="line"><span class="lineno">  164</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  165</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">new</span> <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>;</div>
+<div class="line"><span class="lineno">  166</span>                <span class="keywordflow">if</span> (!group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#af7d56d93449ead0315be8602c7112f96">LoadGroupFromDB</a>(fields))</div>
+<div class="line"><span class="lineno">  167</span>                {</div>
+<div class="line"><span class="lineno">  168</span>                    <span class="keyword">delete</span> group;</div>
+<div class="line"><span class="lineno">  169</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  170</span>                }</div>
+<div class="line"><span class="lineno">  171</span>                <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#abb97c613417573dc4cafa117065e7cf8">AddGroup</a>(group);</div>
+<div class="line"><span class="lineno">  172</span> </div>
+<div class="line"><span class="lineno">  173</span>                <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a8bface2b6600801ebcd1cbb9070ec3ef">RegisterGroupId</a>(group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>                ++count;</div>
+<div class="line"><span class="lineno">  176</span>            } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  177</span> </div>
+<div class="line"><span class="lineno">  178</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} group definitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  179</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  180</span>        }</div>
+<div class="line"><span class="lineno">  181</span>    }</div>
+<div class="line"><span class="lineno">  182</span> </div>
+<div class="line"><span class="lineno">  183</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Loading Group Members...&quot;</span>);</div>
+<div class="line"><span class="lineno">  184</span>    {</div>
+<div class="line"><span class="lineno">  185</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>        <span class="comment">// Delete all rows from group_member with no group</span></div>
+<div class="line"><span class="lineno">  188</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM group_member WHERE guid NOT IN (SELECT guid FROM `groups`)&quot;</span>);</div>
+<div class="line"><span class="lineno">  189</span>        <span class="comment">// Delete all members that does not exist</span></div>
+<div class="line"><span class="lineno">  190</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.DirectExecute(<span class="stringliteral">&quot;DELETE FROM group_member WHERE memberGuid NOT IN (SELECT guid FROM characters)&quot;</span>);</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>        <span class="comment">//                                                    0        1           2            3       4</span></div>
+<div class="line"><span class="lineno">  193</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT guid, memberGuid, memberFlags, subgroup, roles FROM group_member ORDER BY guid&quot;</span>);</div>
+<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  195</span>        {</div>
+<div class="line"><span class="lineno">  196</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 group members. DB table `group_member` is empty!&quot;</span>);</div>
+<div class="line"><span class="lineno">  197</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  198</span>        }</div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  200</span>        {</div>
+<div class="line"><span class="lineno">  201</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  202</span>            <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  203</span>            {</div>
+<div class="line"><span class="lineno">  204</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  205</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a2af93882e217f762df95ba21af191c89">GetGroupByGUID</a>(fields[0].Get&lt;uint32&gt;());</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>                <span class="keywordflow">if</span> (group)</div>
+<div class="line"><span class="lineno">  208</span>                    group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab55738e3f596e337883fc86f590eb1ab">LoadMemberFromDB</a>(fields[1].Get&lt;uint32&gt;(), fields[2].Get&lt;uint8&gt;(), fields[3].Get&lt;uint8&gt;(), fields[4].Get&lt;uint8&gt;());</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>                ++count;</div>
+<div class="line"><span class="lineno">  211</span>            } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} group members in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  214</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  215</span>        }</div>
+<div class="line"><span class="lineno">  216</span>    }</div>
+<div class="line"><span class="lineno">  217</span>}</div>
 <div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:153</div></div>
 <div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:149</div></div>
 <div class="ttc" id="aTimer_8h_html_a23a2c8663a05f2b03a6f85501972e8c0"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a></div><div class="ttdeci">uint32 GetMSTimeDiffToNow(uint32 oldMSTime)</div><div class="ttdef"><b>Definition</b> Timer.h:131</div></div>
@@ -545,11 +559,84 @@ Private Member Functions</h2></td></tr>
 <div class="ttc" id="aclassGroupMgr_html_a6881453ec34dc2d9416069a87b1a3234"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a6881453ec34dc2d9416069a87b1a3234">GroupMgr::InitGroupIds</a></div><div class="ttdeci">void InitGroupIds()</div><div class="ttdef"><b>Definition</b> GroupMgr.cpp:42</div></div>
 <div class="ttc" id="aclassGroupMgr_html_a8bface2b6600801ebcd1cbb9070ec3ef"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a8bface2b6600801ebcd1cbb9070ec3ef">GroupMgr::RegisterGroupId</a></div><div class="ttdeci">void RegisterGroupId(ObjectGuid::LowType groupId)</div><div class="ttdef"><b>Definition</b> GroupMgr.cpp:54</div></div>
 <div class="ttc" id="aclassGroupMgr_html_abb97c613417573dc4cafa117065e7cf8"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#abb97c613417573dc4cafa117065e7cf8">GroupMgr::AddGroup</a></div><div class="ttdeci">void AddGroup(Group *group)</div><div class="ttdef"><b>Definition</b> GroupMgr.cpp:94</div></div>
-<div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:178</div></div>
-<div class="ttc" id="aclassGroup_html_ab55738e3f596e337883fc86f590eb1ab"><div class="ttname"><a href="../../d0/db7/classGroup.html#ab55738e3f596e337883fc86f590eb1ab">Group::LoadMemberFromDB</a></div><div class="ttdeci">void LoadMemberFromDB(ObjectGuid::LowType guidLow, uint8 memberFlags, uint8 subgroup, uint8 roles)</div><div class="ttdef"><b>Definition</b> Group.cpp:281</div></div>
-<div class="ttc" id="aclassGroup_html_af7d56d93449ead0315be8602c7112f96"><div class="ttname"><a href="../../d0/db7/classGroup.html#af7d56d93449ead0315be8602c7112f96">Group::LoadGroupFromDB</a></div><div class="ttdeci">bool LoadGroupFromDB(Field *field)</div><div class="ttdef"><b>Definition</b> Group.cpp:226</div></div>
+<div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:186</div></div>
+<div class="ttc" id="aclassGroup_html_ab55738e3f596e337883fc86f590eb1ab"><div class="ttname"><a href="../../d0/db7/classGroup.html#ab55738e3f596e337883fc86f590eb1ab">Group::LoadMemberFromDB</a></div><div class="ttdeci">void LoadMemberFromDB(ObjectGuid::LowType guidLow, uint8 memberFlags, uint8 subgroup, uint8 roles)</div><div class="ttdef"><b>Definition</b> Group.cpp:295</div></div>
+<div class="ttc" id="aclassGroup_html_af7d56d93449ead0315be8602c7112f96"><div class="ttname"><a href="../../d0/db7/classGroup.html#af7d56d93449ead0315be8602c7112f96">Group::LoadGroupFromDB</a></div><div class="ttdeci">bool LoadGroupFromDB(Field *field)</div><div class="ttdef"><b>Definition</b> Group.cpp:240</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">AddGroup()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l00085">GetGroupByGUID()</a>, <a class="el" href="../../#l02548">Group::GetGUID()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00042">InitGroupIds()</a>, <a class="el" href="../../#l00226">Group::LoadGroupFromDB()</a>, <a class="el" href="../../#l00281">Group::LoadMemberFromDB()</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00149">LOG_WARN</a>, and <a class="el" href="../../#l00054">RegisterGroupId()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00094">AddGroup()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l00085">GetGroupByGUID()</a>, <a class="el" href="../../#l02577">Group::GetGUID()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00042">InitGroupIds()</a>, <a class="el" href="../../#l00240">Group::LoadGroupFromDB()</a>, <a class="el" href="../../#l00295">Group::LoadMemberFromDB()</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00149">LOG_WARN</a>, and <a class="el" href="../../#l00054">RegisterGroupId()</a>.</p>
+
+</div>
+</div>
+<a id="a3dbe4c835b2d673d97623d1a4ff6f10e" name="a3dbe4c835b2d673d97623d1a4ff6f10e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3dbe4c835b2d673d97623d1a4ff6f10e">&#9670;&#160;</a></span>ProcessPendingEndRolls()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GroupMgr::ProcessPendingEndRolls </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  114</span>{</div>
+<div class="line"><span class="lineno">  115</span>    std::vector&lt;PendingEndRoll&gt; pending;</div>
+<div class="line"><span class="lineno">  116</span>    {</div>
+<div class="line"><span class="lineno">  117</span>        std::scoped_lock lock(<a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a0d6443b49b1c72bd4f65daf693e42a2b">_pendingEndRollsLock</a>);</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">_pendingEndRolls</a>.empty())</div>
+<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  120</span> </div>
+<div class="line"><span class="lineno">  121</span>        pending.swap(<a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">_pendingEndRolls</a>);</div>
+<div class="line"><span class="lineno">  122</span>    }</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">for</span> (PendingEndRoll <span class="keyword">const</span>&amp; entry : pending)</div>
+<div class="line"><span class="lineno">  125</span>        if (<a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <a class="code hl_function" href="../../d4/df8/classGroupMgr.html#a2af93882e217f762df95ba21af191c89">GetGroupByGUID</a>(entry.GroupLowGuid))</div>
+<div class="line"><span class="lineno">  126</span>            group-&gt;EndRoll(entry.LootSourceGuid);</div>
+<div class="line"><span class="lineno">  127</span>}</div>
+<div class="ttc" id="aclassGroupMgr_html_a0d6443b49b1c72bd4f65daf693e42a2b"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a0d6443b49b1c72bd4f65daf693e42a2b">GroupMgr::_pendingEndRollsLock</a></div><div class="ttdeci">std::mutex _pendingEndRollsLock</div><div class="ttdef"><b>Definition</b> GroupMgr.h:60</div></div>
+<div class="ttc" id="aclassGroupMgr_html_a14f60b851347eedb2b9855856cde0c26"><div class="ttname"><a href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">GroupMgr::_pendingEndRolls</a></div><div class="ttdeci">std::vector&lt; PendingEndRoll &gt; _pendingEndRolls</div><div class="ttdef"><b>Definition</b> GroupMgr.h:61</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00061">_pendingEndRolls</a>, <a class="el" href="../../#l00060">_pendingEndRollsLock</a>, and <a class="el" href="../../#l00085">GetGroupByGUID()</a>.</p>
+
+</div>
+</div>
+<a id="a6632f68068cfbef33ab636dd3f5988ae" name="a6632f68068cfbef33ab636dd3f5988ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6632f68068cfbef33ab636dd3f5988ae">&#9670;&#160;</a></span>QueueEndRoll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GroupMgr::QueueEndRoll </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a>&#160;</td>
+          <td class="paramname"><em>groupLowGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>lootSourceGuid</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  105</span>{</div>
+<div class="line"><span class="lineno">  106</span>    <span class="keywordflow">if</span> (!groupLowGuid || lootSourceGuid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>())</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>    std::scoped_lock lock(<a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a0d6443b49b1c72bd4f65daf693e42a2b">_pendingEndRollsLock</a>);</div>
+<div class="line"><span class="lineno">  110</span>    <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">_pendingEndRolls</a>.push_back({ groupLowGuid, lootSourceGuid });</div>
+<div class="line"><span class="lineno">  111</span>}</div>
+<div class="ttc" id="aclassObjectGuid_html_a32695a11f47a244236e7bce277fcf3a8"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">ObjectGuid::IsEmpty</a></div><div class="ttdeci">bool IsEmpty() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:165</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00061">_pendingEndRolls</a>, <a class="el" href="../../#l00060">_pendingEndRollsLock</a>, and <a class="el" href="../../#l00165">ObjectGuid::IsEmpty()</a>.</p>
 
 </div>
 </div>
@@ -582,9 +669,9 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   66</span>        ++<a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9">_nextGroupId</a>;</div>
 <div class="line"><span class="lineno">   67</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">_groupIds</a>, and <a class="el" href="../../#l00047">_nextGroupId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00057">_groupIds</a>, and <a class="el" href="../../#l00058">_nextGroupId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00104">LoadGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00129">LoadGroups()</a>.</p>
 
 </div>
 </div>
@@ -607,7 +694,7 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  101</span>    <a class="code hl_variable" href="../../d4/df8/classGroupMgr.html#ae897c661dd4b185d205c3a12d17ccb2b">GroupStore</a>.erase(group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a68c38a89619391cc85eeac2bf2b96ac4">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
 <div class="line"><span class="lineno">  102</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l02548">Group::GetGUID()</a>, and <a class="el" href="../../#l00048">GroupStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l02577">Group::GetGUID()</a>, and <a class="el" href="../../#l00059">GroupStore</a>.</p>
 
 </div>
 </div>
@@ -660,6 +747,54 @@ Private Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a14f60b851347eedb2b9855856cde0c26" name="a14f60b851347eedb2b9855856cde0c26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14f60b851347eedb2b9855856cde0c26">&#9670;&#160;</a></span>_pendingEndRolls</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="../../de/d28/structGroupMgr_1_1PendingEndRoll.html">PendingEndRoll</a>&gt; GroupMgr::_pendingEndRolls</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00113">ProcessPendingEndRolls()</a>, and <a class="el" href="../../#l00104">QueueEndRoll()</a>.</p>
+
+</div>
+</div>
+<a id="a0d6443b49b1c72bd4f65daf693e42a2b" name="a0d6443b49b1c72bd4f65daf693e42a2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d6443b49b1c72bd4f65daf693e42a2b">&#9670;&#160;</a></span>_pendingEndRollsLock</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mutex GroupMgr::_pendingEndRollsLock</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00113">ProcessPendingEndRolls()</a>, and <a class="el" href="../../#l00104">QueueEndRoll()</a>.</p>
+
+</div>
+</div>
 <a id="ae897c661dd4b185d205c3a12d17ccb2b" name="ae897c661dd4b185d205c3a12d17ccb2b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae897c661dd4b185d205c3a12d17ccb2b">&#9670;&#160;</a></span>GroupStore</h2>
 
@@ -694,7 +829,7 @@ Private Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></li>
-    <li class="footer">Generated on Sat Dec 5 2026 15:05:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:12:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

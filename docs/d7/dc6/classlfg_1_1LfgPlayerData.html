@@ -140,6 +140,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:add9dbb98d84003e8da0f748046fe3d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a508876889f3009c6fc5122d7f0e41337" id="r_a508876889f3009c6fc5122d7f0e41337"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a508876889f3009c6fc5122d7f0e41337">SetSelectedDungeons</a> (<a class="el" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">LfgDungeonSet</a> const &amp;dungeons)</td></tr>
 <tr class="separator:a508876889f3009c6fc5122d7f0e41337"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bd4e76ef5ceee7cca33cda4cc3ddbb5" id="r_a0bd4e76ef5ceee7cca33cda4cc3ddbb5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a0bd4e76ef5ceee7cca33cda4cc3ddbb5">SetDeclineCooldown</a> (time_t expiresAt)</td></tr>
+<tr class="separator:a0bd4e76ef5ceee7cca33cda4cc3ddbb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7dc57ba65b01f5252e232612fa79ce6" id="r_ae7dc57ba65b01f5252e232612fa79ce6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ae7dc57ba65b01f5252e232612fa79ce6">HasDeclineCooldown</a> (time_t now) const</td></tr>
+<tr class="separator:ae7dc57ba65b01f5252e232612fa79ce6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac9cce4ac56745354fd684e8c61a10caf" id="r_ac9cce4ac56745354fd684e8c61a10caf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bd">LfgState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ac9cce4ac56745354fd684e8c61a10caf">GetState</a> () const</td></tr>
 <tr class="separator:ac9cce4ac56745354fd684e8c61a10caf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3499b49fcb473dbeee324cbaf4bce7c4" id="r_a3499b49fcb473dbeee324cbaf4bce7c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bd">LfgState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a3499b49fcb473dbeee324cbaf4bce7c4">GetOldState</a> () const</td></tr>
@@ -195,6 +199,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a89acffbc489cf28b9949065e0f6c5c03" id="r_a89acffbc489cf28b9949065e0f6c5c03"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">LfgDungeonSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a89acffbc489cf28b9949065e0f6c5c03">m_SelectedDungeons</a></td></tr>
 <tr class="memdesc:a89acffbc489cf28b9949065e0f6c5c03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selected Dungeons when joined LFG.  <br /></td></tr>
 <tr class="separator:a89acffbc489cf28b9949065e0f6c5c03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0b66791fe197dda914b48a4dd754930" id="r_ac0b66791fe197dda914b48a4dd754930"><td class="memItemLeft" align="right" valign="top">time_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ac0b66791fe197dda914b48a4dd754930">m_DeclineCooldown</a> {0}</td></tr>
+<tr class="memdesc:ac0b66791fe197dda914b48a4dd754930"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kept across queue resets and logout, not server restarts.  <br /></td></tr>
+<tr class="separator:ac0b66791fe197dda914b48a4dd754930"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Stores all lfg data needed about the player. </p>
@@ -217,12 +224,12 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   24</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad23c0a5be55ea0b546994dcc670e3462">m_TeamId</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>), <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc">m_Roles</a>(0), <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#aa1fae4ea5d431ae44dd7b87f58018402">m_Comment</a>(<span class="stringliteral">&quot;&quot;</span>)</div>
 <div class="line"><span class="lineno">   25</span>    {}</div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a1bd7c3b7ca93815a019ae9281d375177"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177">lfg::LfgPlayerData::m_OldState</a></div><div class="ttdeci">LfgState m_OldState</div><div class="ttdoc">Old State - Used to restore state after failed Rolecheck/Proposal.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:68</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a44134cf95a6a3dd4e313c95eb327cdbc"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc">lfg::LfgPlayerData::m_Roles</a></div><div class="ttdeci">uint8 m_Roles</div><div class="ttdoc">Roles the player selected when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:77</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a69d6593c13826e56b79340966b4adebe"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a69d6593c13826e56b79340966b4adebe">lfg::LfgPlayerData::m_State</a></div><div class="ttdeci">LfgState m_State</div><div class="ttdoc">State if group in LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:67</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_aa1fae4ea5d431ae44dd7b87f58018402"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#aa1fae4ea5d431ae44dd7b87f58018402">lfg::LfgPlayerData::m_Comment</a></div><div class="ttdeci">std::string m_Comment</div><div class="ttdoc">Player comment used when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:78</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_ad23c0a5be55ea0b546994dcc670e3462"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad23c0a5be55ea0b546994dcc670e3462">lfg::LfgPlayerData::m_TeamId</a></div><div class="ttdeci">TeamId m_TeamId</div><div class="ttdoc">Player team - determines the queue to join.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:72</div></div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_ad36ea91d015c3eb647834e9f3a8a1c39"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">lfg::LfgPlayerData::m_canOverrideRBState</a></div><div class="ttdeci">bool m_canOverrideRBState</div><div class="ttdoc">pussywizard</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:69</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a1bd7c3b7ca93815a019ae9281d375177"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177">lfg::LfgPlayerData::m_OldState</a></div><div class="ttdeci">LfgState m_OldState</div><div class="ttdoc">Old State - Used to restore state after failed Rolecheck/Proposal.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:71</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a44134cf95a6a3dd4e313c95eb327cdbc"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc">lfg::LfgPlayerData::m_Roles</a></div><div class="ttdeci">uint8 m_Roles</div><div class="ttdoc">Roles the player selected when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:80</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a69d6593c13826e56b79340966b4adebe"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a69d6593c13826e56b79340966b4adebe">lfg::LfgPlayerData::m_State</a></div><div class="ttdeci">LfgState m_State</div><div class="ttdoc">State if group in LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:70</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_aa1fae4ea5d431ae44dd7b87f58018402"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#aa1fae4ea5d431ae44dd7b87f58018402">lfg::LfgPlayerData::m_Comment</a></div><div class="ttdeci">std::string m_Comment</div><div class="ttdoc">Player comment used when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:81</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_ad23c0a5be55ea0b546994dcc670e3462"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad23c0a5be55ea0b546994dcc670e3462">lfg::LfgPlayerData::m_TeamId</a></div><div class="ttdeci">TeamId m_TeamId</div><div class="ttdoc">Player team - determines the queue to join.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:75</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_ad36ea91d015c3eb647834e9f3a8a1c39"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">lfg::LfgPlayerData::m_canOverrideRBState</a></div><div class="ttdeci">bool m_canOverrideRBState</div><div class="ttdoc">pussywizard</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:72</div></div>
 <div class="ttc" id="anamespacelfg_html_a246dcd646c556ecaff639514ef9a80bdacfbad3fe693a63f528f32509a78c79f0"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bdacfbad3fe693a63f528f32509a78c79f0">lfg::LFG_STATE_NONE</a></div><div class="ttdeci">@ LFG_STATE_NONE</div><div class="ttdef"><b>Definition</b> LFG.h:68</div></div>
 </div><!-- fragment -->
 </div>
@@ -269,9 +276,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   58</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">m_canOverrideRBState</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   61</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">m_canOverrideRBState</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00069">m_canOverrideRBState</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00072">m_canOverrideRBState</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00052">RestoreState()</a>, and <a class="el" href="../../#l00031">SetState()</a>.</p>
 
@@ -295,7 +302,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  137</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#aa1fae4ea5d431ae44dd7b87f58018402">m_Comment</a>;</div>
 <div class="line"><span class="lineno">  138</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00078">m_Comment</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00081">m_Comment</a>.</p>
 
 </div>
 </div>
@@ -316,9 +323,9 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  126</span>    {</div>
 <div class="line"><span class="lineno">  127</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a625b6a6644dc56ae957656876130997a">m_Group</a>;</div>
 <div class="line"><span class="lineno">  128</span>    }</div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a625b6a6644dc56ae957656876130997a"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a625b6a6644dc56ae957656876130997a">lfg::LfgPlayerData::m_Group</a></div><div class="ttdeci">ObjectGuid m_Group</div><div class="ttdoc">Original group of player when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:73</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a625b6a6644dc56ae957656876130997a"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a625b6a6644dc56ae957656876130997a">lfg::LfgPlayerData::m_Group</a></div><div class="ttdeci">ObjectGuid m_Group</div><div class="ttdoc">Original group of player when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:76</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00073">m_Group</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00076">m_Group</a>.</p>
 
 </div>
 </div>
@@ -339,9 +346,9 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  116</span>    {</div>
 <div class="line"><span class="lineno">  117</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a85c836d9524e9c305c02e8cae56be4ad">m_LockedDungeons</a>;</div>
 <div class="line"><span class="lineno">  118</span>    }</div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a85c836d9524e9c305c02e8cae56be4ad"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a85c836d9524e9c305c02e8cae56be4ad">lfg::LfgPlayerData::m_LockedDungeons</a></div><div class="ttdeci">LfgLockMap m_LockedDungeons</div><div class="ttdoc">Dungeons player can't do and reason.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:71</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a85c836d9524e9c305c02e8cae56be4ad"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a85c836d9524e9c305c02e8cae56be4ad">lfg::LfgPlayerData::m_LockedDungeons</a></div><div class="ttdeci">LfgLockMap m_LockedDungeons</div><div class="ttdoc">Dungeons player can't do and reason.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:74</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00071">m_LockedDungeons</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00074">m_LockedDungeons</a>.</p>
 
 </div>
 </div>
@@ -363,9 +370,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  112</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177">m_OldState</a>;</div>
 <div class="line"><span class="lineno">  113</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">m_OldState</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00071">m_OldState</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02638">lfg::LFGMgr::SetState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02650">lfg::LFGMgr::SetState()</a>.</p>
 
 </div>
 </div>
@@ -386,9 +393,9 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  101</span>    {</div>
 <div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315">m_randomPlayers</a>;</div>
 <div class="line"><span class="lineno">  103</span>    }</div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a260d81d65194b4d9ff962e535f9c2315"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315">lfg::LfgPlayerData::m_randomPlayers</a></div><div class="ttdeci">uint8 m_randomPlayers</div><div class="ttdoc">Xinef: Amount of random players you raid with.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:74</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a260d81d65194b4d9ff962e535f9c2315"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315">lfg::LfgPlayerData::m_randomPlayers</a></div><div class="ttdeci">uint8 m_randomPlayers</div><div class="ttdoc">Xinef: Amount of random players you raid with.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:77</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00074">m_randomPlayers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00077">m_randomPlayers</a>.</p>
 
 </div>
 </div>
@@ -410,7 +417,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  132</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc">m_Roles</a>;</div>
 <div class="line"><span class="lineno">  133</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00077">m_Roles</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">m_Roles</a>.</p>
 
 </div>
 </div>
@@ -431,11 +438,11 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
 <div class="line"><span class="lineno">  142</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a89acffbc489cf28b9949065e0f6c5c03">m_SelectedDungeons</a>;</div>
 <div class="line"><span class="lineno">  143</span>    }</div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a89acffbc489cf28b9949065e0f6c5c03"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a89acffbc489cf28b9949065e0f6c5c03">lfg::LfgPlayerData::m_SelectedDungeons</a></div><div class="ttdeci">LfgDungeonSet m_SelectedDungeons</div><div class="ttdoc">Selected Dungeons when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:79</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a89acffbc489cf28b9949065e0f6c5c03"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a89acffbc489cf28b9949065e0f6c5c03">lfg::LfgPlayerData::m_SelectedDungeons</a></div><div class="ttdeci">LfgDungeonSet m_SelectedDungeons</div><div class="ttdoc">Selected Dungeons when joined LFG.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:82</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00079">m_SelectedDungeons</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">m_SelectedDungeons</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02931">lfg::LFGMgr::GetLfgStatus()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02943">lfg::LFGMgr::GetLfgStatus()</a>.</p>
 
 </div>
 </div>
@@ -457,9 +464,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  107</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a69d6593c13826e56b79340966b4adebe">m_State</a>;</div>
 <div class="line"><span class="lineno">  108</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00067">m_State</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00070">m_State</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02931">lfg::LFGMgr::GetLfgStatus()</a>, and <a class="el" href="../../#l02638">lfg::LFGMgr::SetState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02943">lfg::LFGMgr::GetLfgStatus()</a>, and <a class="el" href="../../#l02650">lfg::LFGMgr::SetState()</a>.</p>
 
 </div>
 </div>
@@ -481,7 +488,39 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  122</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad23c0a5be55ea0b546994dcc670e3462">m_TeamId</a>;</div>
 <div class="line"><span class="lineno">  123</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00072">m_TeamId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">m_TeamId</a>.</p>
+
+</div>
+</div>
+<a id="ae7dc57ba65b01f5252e232612fa79ce6" name="ae7dc57ba65b01f5252e232612fa79ce6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7dc57ba65b01f5252e232612fa79ce6">&#9670;&#160;</a></span>HasDeclineCooldown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool lfg::LfgPlayerData::HasDeclineCooldown </td>
+          <td>(</td>
+          <td class="paramtype">time_t&#160;</td>
+          <td class="paramname"><em>now</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   51</span>{ <span class="keywordflow">return</span> now &lt; <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ac0b66791fe197dda914b48a4dd754930">m_DeclineCooldown</a>; }</div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_ac0b66791fe197dda914b48a4dd754930"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ac0b66791fe197dda914b48a4dd754930">lfg::LfgPlayerData::m_DeclineCooldown</a></div><div class="ttdeci">time_t m_DeclineCooldown</div><div class="ttdoc">Kept across queue resets and logout, not server restarts.</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:83</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00083">m_DeclineCooldown</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00079">TEST()</a>.</p>
 
 </div>
 </div>
@@ -510,12 +549,12 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   61</span>        }</div>
 <div class="line"><span class="lineno">   62</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a69d6593c13826e56b79340966b4adebe">m_State</a> = <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177">m_OldState</a>;</div>
 <div class="line"><span class="lineno">   63</span>    }</div>
-<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a4570985d3990f9d85ecb030a1f2a4f82"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a4570985d3990f9d85ecb030a1f2a4f82">lfg::LfgPlayerData::CanOverrideRBState</a></div><div class="ttdeci">bool CanOverrideRBState() const</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:58</div></div>
+<div class="ttc" id="aclasslfg_1_1LfgPlayerData_html_a4570985d3990f9d85ecb030a1f2a4f82"><div class="ttname"><a href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a4570985d3990f9d85ecb030a1f2a4f82">lfg::LfgPlayerData::CanOverrideRBState</a></div><div class="ttdeci">bool CanOverrideRBState() const</div><div class="ttdef"><b>Definition</b> LFGPlayerData.h:61</div></div>
 <div class="ttc" id="anamespacelfg_html_a246dcd646c556ecaff639514ef9a80bda07544e99a884feb5e7d9bc8d9b336167"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda07544e99a884feb5e7d9bc8d9b336167">lfg::LFG_STATE_RAIDBROWSER</a></div><div class="ttdeci">@ LFG_STATE_RAIDBROWSER</div><div class="ttdef"><b>Definition</b> LFG.h:75</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00058">CanOverrideRBState()</a>, <a class="el" href="../../#l00068">lfg::LFG_STATE_NONE</a>, <a class="el" href="../../#l00075">lfg::LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00068">m_OldState</a>, <a class="el" href="../../#l00077">m_Roles</a>, <a class="el" href="../../#l00079">m_SelectedDungeons</a>, and <a class="el" href="../../#l00067">m_State</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">CanOverrideRBState()</a>, <a class="el" href="../../#l00068">lfg::LFG_STATE_NONE</a>, <a class="el" href="../../#l00075">lfg::LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00071">m_OldState</a>, <a class="el" href="../../#l00080">m_Roles</a>, <a class="el" href="../../#l00082">m_SelectedDungeons</a>, and <a class="el" href="../../#l00070">m_State</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02609">lfg::LFGMgr::RestoreState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02621">lfg::LFGMgr::RestoreState()</a>, and <a class="el" href="../../#l00079">TEST()</a>.</p>
 
 </div>
 </div>
@@ -542,9 +581,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   57</span>{ <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">m_canOverrideRBState</a> = val; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>{ <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad36ea91d015c3eb647834e9f3a8a1c39">m_canOverrideRBState</a> = val; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00069">m_canOverrideRBState</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00072">m_canOverrideRBState</a>.</p>
 
 </div>
 </div>
@@ -567,7 +606,38 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   87</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#aa1fae4ea5d431ae44dd7b87f58018402">m_Comment</a> = comment;</div>
 <div class="line"><span class="lineno">   88</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00078">m_Comment</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00081">m_Comment</a>.</p>
+
+</div>
+</div>
+<a id="a0bd4e76ef5ceee7cca33cda4cc3ddbb5" name="a0bd4e76ef5ceee7cca33cda4cc3ddbb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bd4e76ef5ceee7cca33cda4cc3ddbb5">&#9670;&#160;</a></span>SetDeclineCooldown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void lfg::LfgPlayerData::SetDeclineCooldown </td>
+          <td>(</td>
+          <td class="paramtype">time_t&#160;</td>
+          <td class="paramname"><em>expiresAt</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   50</span>{ <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ac0b66791fe197dda914b48a4dd754930">m_DeclineCooldown</a> = expiresAt; }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00083">m_DeclineCooldown</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00079">TEST()</a>.</p>
 
 </div>
 </div>
@@ -590,7 +660,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   77</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a625b6a6644dc56ae957656876130997a">m_Group</a> = group;</div>
 <div class="line"><span class="lineno">   78</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00073">m_Group</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00076">m_Group</a>.</p>
 
 </div>
 </div>
@@ -613,7 +683,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   67</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a85c836d9524e9c305c02e8cae56be4ad">m_LockedDungeons</a> = lockStatus;</div>
 <div class="line"><span class="lineno">   68</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00071">m_LockedDungeons</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00074">m_LockedDungeons</a>.</p>
 
 </div>
 </div>
@@ -636,7 +706,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   97</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315">m_randomPlayers</a> = count;</div>
 <div class="line"><span class="lineno">   98</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00074">m_randomPlayers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00077">m_randomPlayers</a>.</p>
 
 </div>
 </div>
@@ -659,7 +729,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   82</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc">m_Roles</a> = roles;</div>
 <div class="line"><span class="lineno">   83</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00077">m_Roles</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">m_Roles</a>.</p>
 
 </div>
 </div>
@@ -682,7 +752,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   92</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#a89acffbc489cf28b9949065e0f6c5c03">m_SelectedDungeons</a> = dungeons;</div>
 <div class="line"><span class="lineno">   93</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00079">m_SelectedDungeons</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">m_SelectedDungeons</a>.</p>
 
 </div>
 </div>
@@ -723,9 +793,9 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="anamespacelfg_html_a246dcd646c556ecaff639514ef9a80bda6a43b274b2bb76912ca0fff4b7fc024d"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda6a43b274b2bb76912ca0fff4b7fc024d">lfg::LFG_STATE_FINISHED_DUNGEON</a></div><div class="ttdeci">@ LFG_STATE_FINISHED_DUNGEON</div><div class="ttdef"><b>Definition</b> LFG.h:74</div></div>
 <div class="ttc" id="anamespacelfg_html_a246dcd646c556ecaff639514ef9a80bda6e3997033ed801ae9e367d9e213ca2fb"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda6e3997033ed801ae9e367d9e213ca2fb">lfg::LFG_STATE_DUNGEON</a></div><div class="ttdeci">@ LFG_STATE_DUNGEON</div><div class="ttdef"><b>Definition</b> LFG.h:73</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00058">CanOverrideRBState()</a>, <a class="el" href="../../#l00073">lfg::LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l00074">lfg::LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l00068">lfg::LFG_STATE_NONE</a>, <a class="el" href="../../#l00075">lfg::LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00078">m_Comment</a>, <a class="el" href="../../#l00068">m_OldState</a>, <a class="el" href="../../#l00077">m_Roles</a>, <a class="el" href="../../#l00079">m_SelectedDungeons</a>, and <a class="el" href="../../#l00067">m_State</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">CanOverrideRBState()</a>, <a class="el" href="../../#l00073">lfg::LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l00074">lfg::LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l00068">lfg::LFG_STATE_NONE</a>, <a class="el" href="../../#l00075">lfg::LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00081">m_Comment</a>, <a class="el" href="../../#l00071">m_OldState</a>, <a class="el" href="../../#l00080">m_Roles</a>, <a class="el" href="../../#l00082">m_SelectedDungeons</a>, and <a class="el" href="../../#l00070">m_State</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02638">lfg::LFGMgr::SetState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02650">lfg::LFGMgr::SetState()</a>, and <a class="el" href="../../#l00079">TEST()</a>.</p>
 
 </div>
 </div>
@@ -748,7 +818,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   72</span>        <a class="code hl_variable" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html#ad23c0a5be55ea0b546994dcc670e3462">m_TeamId</a> = teamId;</div>
 <div class="line"><span class="lineno">   73</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00072">m_TeamId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">m_TeamId</a>.</p>
 
 </div>
 </div>
@@ -775,7 +845,7 @@ Private Attributes</h2></td></tr>
 
 <p>pussywizard </p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00058">CanOverrideRBState()</a>, and <a class="el" href="../../#l00057">SetCanOverrideRBState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00061">CanOverrideRBState()</a>, and <a class="el" href="../../#l00060">SetCanOverrideRBState()</a>.</p>
 
 </div>
 </div>
@@ -802,6 +872,33 @@ Private Attributes</h2></td></tr>
 <p><a class="el" href="../../d2/d4b/classPlayer.html">Player</a> comment used when joined LFG. </p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00135">GetComment()</a>, <a class="el" href="../../#l00085">SetComment()</a>, and <a class="el" href="../../#l00031">SetState()</a>.</p>
+
+</div>
+</div>
+<a id="ac0b66791fe197dda914b48a4dd754930" name="ac0b66791fe197dda914b48a4dd754930"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0b66791fe197dda914b48a4dd754930">&#9670;&#160;</a></span>m_DeclineCooldown</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">time_t lfg::LfgPlayerData::m_DeclineCooldown {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Kept across queue resets and logout, not server restarts. </p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>{0};                       </div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00051">HasDeclineCooldown()</a>, and <a class="el" href="../../#l00050">SetDeclineCooldown()</a>.</p>
 
 </div>
 </div>
@@ -1023,7 +1120,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d72/namespacelfg.html">lfg</a></li><li class="navelem"><a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html">LfgPlayerData</a></li>
-    <li class="footer">Generated on Sat Dec 5 2026 15:05:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:13:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

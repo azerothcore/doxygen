@@ -114,6 +114,8 @@ $(document).ready(function(){initNavTree('d4/df8/classGroupMgr.html','../../'); 
 <table class="directory">
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#af260c73ba61242f741103bdfe6d6fb9e">_groupIds</a></td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9">_nextGroupId</a></td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26">_pendingEndRolls</a></td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a0d6443b49b1c72bd4f65daf693e42a2b">_pendingEndRollsLock</a></td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#abb97c613417573dc4cafa117065e7cf8">AddGroup</a>(Group *group)</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#ad881433a3836a70e44734bde5a1afc6f">GenerateGroupId</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a2af93882e217f762df95ba21af191c89">GetGroupByGUID</a>(ObjectGuid::LowType guid) const</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
@@ -124,6 +126,8 @@ $(document).ready(function(){initNavTree('d4/df8/classGroupMgr.html','../../'); 
   <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a6881453ec34dc2d9416069a87b1a3234">InitGroupIds</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a1b7275cfd70d46216df8c353e70d64c8">instance</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">static</span></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#ab8548ce88b015ae3040cd5f2cd7b1990">LoadGroups</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a3dbe4c835b2d673d97623d1a4ff6f10e">ProcessPendingEndRolls</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a6632f68068cfbef33ab636dd3f5988ae">QueueEndRoll</a>(ObjectGuid::LowType groupLowGuid, ObjectGuid lootSourceGuid)</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a8bface2b6600801ebcd1cbb9070ec3ef">RegisterGroupId</a>(ObjectGuid::LowType groupId)</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#a654b7c795c9c3d77a7a39bce58dec2c7">RemoveGroup</a>(Group *group)</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html#ad5a5efeed7f78146983611c2349c111f">~GroupMgr</a>()</td><td class="entry"><a class="el" href="../../d4/df8/classGroupMgr.html">GroupMgr</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
@@ -132,7 +136,7 @@ $(document).ready(function(){initNavTree('d4/df8/classGroupMgr.html','../../'); 
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sat Dec 5 2026 15:05:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:12:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -8,6 +8,7 @@ var hallows__end_8cpp =
     [ "spell_hallows_end_tricky_treat", "d9/d68/classspell__hallows__end__tricky__treat.html", "d9/d68/classspell__hallows__end__tricky__treat" ],
     [ "spell_hallows_end_bucket_lands", "d5/d46/classspell__hallows__end__bucket__lands.html", "d5/d46/classspell__hallows__end__bucket__lands" ],
     [ "spell_hallows_end_base_fire", "d8/dbf/classspell__hallows__end__base__fire.html", "d8/dbf/classspell__hallows__end__base__fire" ],
+    [ "spell_hallows_end_conflagration", "d1/d91/classspell__hallows__end__conflagration.html", "d1/d91/classspell__hallows__end__conflagration" ],
     [ "npc_costumed_orphan_matron", "db/d81/structnpc__costumed__orphan__matron.html", "db/d81/structnpc__costumed__orphan__matron" ],
     [ "npc_soh_fire_trigger", "d0/d6a/structnpc__soh__fire__trigger.html", "d0/d6a/structnpc__soh__fire__trigger" ],
     [ "npc_hallows_end_soh", "d2/d53/structnpc__hallows__end__soh.html", "d2/d53/structnpc__hallows__end__soh" ],

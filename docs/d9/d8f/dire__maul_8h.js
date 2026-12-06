@@ -9,8 +9,8 @@ var dire__maul_8h =
       [ "TYPE_NORTH_WING_PROGRESS", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22a3374a9e350aebcae3f5b6914e65a6e40", null ],
       [ "TYPE_NORTH_WING_BOSSES", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22a5115c4e844be212e156651941da60bfb", null ],
       [ "TYPE_DREADSTEED", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22a82db15b8be8c7678cdbc0cd2b5f8e005", null ],
-      [ "DATA_ISALIEN", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22af0f02956415b9090a710dd0ca88a19ca", null ],
-      [ "ALL_PYLONS_OFF", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22a269dd69844f7305f5f8dbb770730cefb", null ]
+      [ "DATA_IMMOLTHAR", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22ace681bd89994598a9f1109867316ab9e", null ],
+      [ "DATA_ISALIEN", "d9/d8f/dire__maul_8h.html#afb6eb4f28419b652027fad41104a6d22af0f02956415b9090a710dd0ca88a19ca", null ]
     ] ],
     [ "GoIds", "d9/d8f/dire__maul_8h.html#aff286ae066e6cc855674e730f4adba43", [
       [ "GO_DIRE_MAUL_FORCE_FIELD", "d9/d8f/dire__maul_8h.html#aff286ae066e6cc855674e730f4adba43a5fc822621871e564a2dd9df3568e42b4", null ],

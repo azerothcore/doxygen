@@ -4,5 +4,6 @@ var dir_d68c8764f6b69d1180b66c35742ddf05 =
     [ "ArenaHookDefaultsTest.cpp", "d1/d32/ArenaHookDefaultsTest_8cpp.html", "d1/d32/ArenaHookDefaultsTest_8cpp" ],
     [ "BattlegroundICWorldStatesTest.cpp", "d2/dd5/BattlegroundICWorldStatesTest_8cpp.html", "d2/dd5/BattlegroundICWorldStatesTest_8cpp" ],
     [ "LowLevelsMinPlayersOverrideTest.cpp", "db/d3a/LowLevelsMinPlayersOverrideTest_8cpp.html", "db/d3a/LowLevelsMinPlayersOverrideTest_8cpp" ],
+    [ "PendingInvitesCountTest.cpp", "d5/d16/PendingInvitesCountTest_8cpp.html", "d5/d16/PendingInvitesCountTest_8cpp" ],
     [ "RandomBGMinPlayersFilterTest.cpp", "d1/da0/RandomBGMinPlayersFilterTest_8cpp.html", "d1/da0/RandomBGMinPlayersFilterTest_8cpp" ]
 ];

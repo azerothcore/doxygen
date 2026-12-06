@@ -138,15 +138,17 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dd><a class="anchor" id="_todo000241"></a>: are those special criteria stored in the dbc or do we have to add another sql table?  </dd>
 <dt>Member <a class="el" href="../../d8/d77/classAchievementMgr.html#a1df3011c0874ab90f4a7766f49cd5527">AchievementMgr::BuildAllDataPacket</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> *data) const</dt>
 <dd><a class="anchor" id="_todo000007"></a>: This should be 1 if it is a failed timed criteria  </dd>
+<dt>Member <a class="el" href="../../de/dfb/namespaceAddonMgr.html#ae61b9ee61f8919835a3450152dd7734c">AddonMgr::WriteAddonsInfo</a>  (<a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> &amp;data, std::list&lt; AddonInfo &gt; const &amp;addons)</dt>
+<dd><a class="anchor" id="_todo000008"></a>: Find out the meaning of this.  </dd>
 <dt>Member <a class="el" href="../../d2/d5b/zone__silverpine__forest_8cpp.html#a5909181236bb4736208a6dab8aa72de3">ApparitionMisc</a>  </dt>
 <dd><a class="anchor" id="_todo000161"></a>: Actual emote and BroadcastTextId need to be sniffed. Probably the entire event to begin with.... There is a possibility that the unused texts are chosen by random for specific parts of the speech. (making it look like they are preset, when in fact, they are not) </dd>
 <dt>Member <a class="el" href="../../d4/dc6/classArenaTeam.html#a3c70c654d0d5a2f04c27c1e22d35e0bd">ArenaTeam::GetRatingMod</a>  (uint32 ownRating, uint32 opponentRating, bool won)</dt>
-<dd><a class="anchor" id="_todo000024"></a>: Replace this hack with using the confidence factor (limiting the factor to 2.0f)  </dd>
+<dd><a class="anchor" id="_todo000025"></a>: Replace this hack with using the confidence factor (limiting the factor to 2.0f)  </dd>
 <dt>Member <a class="el" href="../../db/dce/classAura.html#a068cc46b636b35d317aea47a2de6253e">Aura::_UnapplyForTarget</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *target, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *caster, <a class="el" href="../../d1/d61/classAuraApplication.html">AuraApplication</a> *auraApp)</dt>
 <dd><a class="anchor" id="_todo000110"></a>: Figure out why this happens  </dd>
 <dt>Member <a class="el" href="../../db/dce/classAura.html#ac6a690bd3e87d00af4c6a562b250f6f1">Aura::HandleAuraSpecificMods</a>  (<a class="el" href="../../d1/d61/classAuraApplication.html">AuraApplication</a> const *aurApp, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *caster, bool apply, bool onReapply)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000112"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked. </p>
-<p class="enddd"><a class="anchor" id="_todo000111"></a>: This should be moved to similar function in spell::hit  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000111"></a>: This should be moved to similar function in spell::hit </p>
+<p class="enddd"><a class="anchor" id="_todo000112"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </p>
 </dd>
 <dt>Member <a class="el" href="../../db/dce/classAura.html#a2f108f33766c253a827d41c2f3fdc45e">Aura::RefreshDuration</a>  (bool withMods=false)</dt>
 <dd><a class="anchor" id="_todo000114"></a>- Look to convert to std::chrono  </dd>
@@ -161,24 +163,24 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d7/d46/classAuraEffect.html#a03f0b850af3051c8815fba75d502c658">AuraEffect::HandlePreventFleeing</a>  (<a class="el" href="../../d1/d61/classAuraApplication.html">AuraApplication</a> const *aurApp, uint8 mode, bool apply) const</dt>
 <dd><a class="anchor" id="_todo000106"></a>: find a way to cancel fleeing for assistance. Currently this will only stop creatures fleeing due to low health that could not find nearby allies to flee towards.  </dd>
 <dt>Member <a class="el" href="../../d6/d26/classBattlefield.html#af5ee36760425c10d8b979c6caa45c78a">Battlefield::Battlefield</a>  ()</dt>
-<dd><a class="anchor" id="_todo000019"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000020"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d6/d26/classBattlefield.html#afbc41a4bc278ed1f252e8bd40e59a32c">Battlefield::HandlePlayerEnterZone</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player, uint32 zone)</dt>
-<dd><a class="anchor" id="_todo000020"></a>: Send a packet to announce it to player  </dd>
+<dd><a class="anchor" id="_todo000021"></a>: Send a packet to announce it to player  </dd>
 <dt>Member <a class="el" href="../../d6/d26/classBattlefield.html#a62640a78e1885a6f99e95155d5dc74e9">Battlefield::InvitePlayerToWar</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player)</dt>
-<dd><a class="anchor" id="_todo000021"></a>: needed ?  </dd>
+<dd><a class="anchor" id="_todo000022"></a>: needed ?  </dd>
 <dt>Member <a class="el" href="../../d0/d76/classBattlefieldWG.html#a468c1c4f6697439951001a0ef1c9934d">BattlefieldWG::~BattlefieldWG</a>  () override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000022"></a>: Implement proper support for vehicle+player teleportation </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000023"></a>: Implement proper support for vehicle+player teleportation </p>
 <p class="interdd"></p>
 <p class="interdd">: Use spell victory/defeat in wg instead of RewardMarkOfHonor() &amp;&amp; RewardHonor </p>
 <p class="interdd"></p>
 <p class="enddd">: Add proper implement of achievement  </p>
 </dd>
 <dt>Member <a class="el" href="../../df/da7/classBattleground.html#a0c51accd8da002ba439ef97a73f3c5e4">Battleground::AddSpiritGuide</a>  (uint32 type, float x, float y, float z, float o, TeamId teamId)</dt>
-<dd><a class="anchor" id="_todo000025"></a>: Fix display here  </dd>
+<dd><a class="anchor" id="_todo000026"></a>: Fix display here  </dd>
 <dt>Member <a class="el" href="../../df/da7/classBattleground.html#a476285ec168eec279bf3d1a4bb99603d">Battleground::BGObjects</a>  </dt>
-<dd><a class="anchor" id="_todo000026"></a>: make this protected:  </dd>
+<dd><a class="anchor" id="_todo000027"></a>: make this protected:  </dd>
 <dt>Member <a class="el" href="../../d2/d04/classBattlegroundAV.html#aa27f18f04d61004939c64e849edd8597">BattlegroundAV::AddAVCreature</a>  (uint16 cinfoid, uint16 type)</dt>
-<dd><a class="anchor" id="_todo000027"></a>: look if this can be done by database + also add this for the wingcommanders  </dd>
+<dd><a class="anchor" id="_todo000028"></a>: look if this can be done by database + also add this for the wingcommanders  </dd>
 <dt>Member <a class="el" href="../../d1/d38/zulfarrak_8cpp.html#a0170bb25aee4171b17fd972a5eb000a9">blySays</a>  </dt>
 <dd><a class="anchor" id="_todo000171"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../da/d96/structboss__black__knight.html#a90420a13e1a3702db8e84666aca76031">boss_black_knight::DoAction</a>  (int32 action) override</dt>
@@ -192,15 +194,15 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d1/d17/ByteBuffer_8h.html#a31d035bbbf2d8edc4942e9f676b32878">ByteBuffer::read&lt; std::string &gt;</a>  ()</dt>
 <dd><a class="anchor" id="_todo000244"></a>Make a <a class="el" href="../../d6/d60/ByteBuffer_8cpp.html">ByteBuffer.cpp</a> and move all this inlining to it.  </dd>
 <dt>Member <a class="el" href="../../d5/d11/Player_8cpp.html#aaba5b1cb73e3834489f98e5f6f0fc6de">CharacterFlags</a>  </dt>
-<dd><a class="anchor" id="_todo000046"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000047"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../db/dd5/classCreature.html#ab6b53aeb869c6542525bddfad563098a">Creature::CanAssistTo</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *u, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *enemy, bool checkfaction=true) const</dt>
-<dd><a class="anchor" id="_todo000031"></a>: Implement aggro range, detection range and assistance range templates  </dd>
+<dd><a class="anchor" id="_todo000032"></a>: Implement aggro range, detection range and assistance range templates  </dd>
 <dt>Member <a class="el" href="../../db/dd5/classCreature.html#a4900f245d9e3cdf9bae4c91e7d3acb9c">Creature::SelectLevel</a>  (bool changelevel=true)</dt>
-<dd><a class="anchor" id="_todo000030"></a>: set UNIT_FIELD_POWER*, for some creature class case (energy, etc)  </dd>
+<dd><a class="anchor" id="_todo000031"></a>: set UNIT_FIELD_POWER*, for some creature class case (energy, etc)  </dd>
 <dt>Member <a class="el" href="../../d9/da7/Creature_8cpp.html#adba829875dd489aa94fdbe9ebcfe7e84">CREATURE_MOVEMENT_FLAGS_REFRESH_DIST_SQ</a>  </dt>
-<dd><a class="anchor" id="_todo000029"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000030"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../de/d2f/CreatureData_8h.html#a0ce2c6787ec2444d3b23ca43b0c5a6ae">CreatureFlagsExtra</a>  </dt>
-<dd><a class="anchor" id="_todo000032"></a>: Implement missing flags from TC in places that custom flags from xinef&amp;pussywizzard use flag values.  </dd>
+<dd><a class="anchor" id="_todo000033"></a>: Implement missing flags from TC in places that custom flags from xinef&amp;pussywizzard use flag values.  </dd>
 <dt>Member <a class="el" href="../../d1/d49/classDatabaseWorkerPool.html#a8a5f26f02948171fb65212b852e0c790">DatabaseWorkerPool&lt; T &gt;::DirectCommitTransaction</a>  (SQLTransaction&lt; T &gt; &amp;transaction)</dt>
 <dd><a class="anchor" id="_todo000005"></a>More elegant way  </dd>
 <dt>Class <a class="el" href="../../dd/d96/classDBCFile_1_1Exception.html">DBCFile::Exception</a>  </dt>
@@ -214,7 +216,7 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d3/dec/hallows__end_8cpp.html#acc34e46dfed69cd31ed452468575c7b0">eTrickSpells</a>  </dt>
 <dd><a class="anchor" id="_todo000163"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d6/d4f/BattlefieldWG_8h.html#ab2f418e71fc5dc8a330e41e1dcc7826d">eWGText</a>  </dt>
-<dd><a class="anchor" id="_todo000023"></a>: Handle this with creature_text ?  </dd>
+<dd><a class="anchor" id="_todo000024"></a>: Handle this with creature_text ?  </dd>
 <dt>Member <a class="el" href="../../d3/d21/vmapexport_8h.html#a7b3d0cbf404ed32359e354ccf6e34392">ExtractGameobjectModels</a>  ()</dt>
 <dd><a class="anchor" id="_todo000250"></a>: extract .mdl files, if needed  </dd>
 <dt>Member <a class="el" href="../../d3/dd1/DBCEnums_8h.html#aea9f1d659ec336b7f3975ea1e135f0b0ac111080e4fd5bfd7bce161ae7a143e1a">FACTION_TEMPLATE_FLAG_ASSIST_PLAYERS</a>  </dt>
@@ -240,18 +242,18 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d3/dd1/DBCEnums_8h.html#aea9f1d659ec336b7f3975ea1e135f0b0ac36ed93859bb9e75edf635661cb5a937">FACTION_TEMPLATE_FLAG_SEARCH_FOR_FRIENDS_MED_PRIORITY</a>  </dt>
 <dd><a class="anchor" id="_todo000218"></a>: NYI  </dd>
 <dt>Member <a class="el" href="../../d3/d92/classGameEventMgr.html#a20af2f4af3d8b6e4310f04bc9ed86879">GameEventMgr::LoadEventSeasonalQuestRelations</a>  ()</dt>
-<dd><a class="anchor" id="_todo000077"></a>: Change to uint8  </dd>
+<dd><a class="anchor" id="_todo000078"></a>: Change to uint8  </dd>
 <dt>Member <a class="el" href="../../de/d1c/classGameObject.html#af7301d48623a8b169565a540ae42fdf5">GameObject::ModifyHealth</a>  (int32 change, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *attackerOrHealer=nullptr, uint32 spellId=0)</dt>
-<dd><a class="anchor" id="_todo000037"></a>: is there any packet for healing?  </dd>
+<dd><a class="anchor" id="_todo000038"></a>: is there any packet for healing?  </dd>
 <dt>Member <a class="el" href="../../de/d1c/classGameObject.html#ae38c7dd568ca56e2736bd0bb1c89ed8b">GameObject::Update</a>  (uint32 p_time) override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000034"></a>This is activation radius. Casting radius must be selected from spell data. </p>
-<p class="interdd"><a class="anchor" id="_todo000035"></a></p>
-<p class="enddd"><a class="anchor" id="_todo000036"></a>Move activated state code to GO_ACTIVATED, in this place just check for activation and set state.  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000035"></a>This is activation radius. Casting radius must be selected from spell data. </p>
+<p class="interdd"><a class="anchor" id="_todo000036"></a></p>
+<p class="enddd"><a class="anchor" id="_todo000037"></a>Move activated state code to GO_ACTIVATED, in this place just check for activation and set state.  </p>
 </dd>
 <dt>Member <a class="el" href="../../db/dae/npcs__special_8cpp.html#a3c4edfa73ac0c163e64077c6b1ce6038">Garments</a>  </dt>
 <dd><a class="anchor" id="_todo000203"></a>get text for each NPC  </dd>
 <dt>Member <a class="el" href="../../d2/dea/Guild_8h.html#a06a0aa0a30a110150b9f76a3be9ee59dac9ccde1e7afe63543cc6d9be6f14ddff">GE_BANK_TAB_PURCHASED</a>  </dt>
-<dd><a class="anchor" id="_todo000078"></a>: Sent when items are moved in gbank - all players with bank open will send tab query  </dd>
+<dd><a class="anchor" id="_todo000079"></a>: Sent when items are moved in gbank - all players with bank open will send tab query  </dd>
 <dt>Member <a class="el" href="../../d9/df5/classGmTicket.html#aa3bda4b80c802c9fd173005b2997edfb">GmTicket::_needMoreHelp</a>  </dt>
 <dd><a class="anchor" id="_todo000149"></a>: find out the use of this, and then store it in DB  </dd>
 <dt>Member <a class="el" href="../../d1/d1b/classgo__dragonflayer__cage.html#a542530a0b84879b21a4b9982cf4300d0">go_dragonflayer_cage::OnGossipHello</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player, <a class="el" href="../../de/d1c/classGameObject.html">GameObject</a> *go) override</dt>
@@ -259,7 +261,7 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d1/da2/classgobject__commandscript.html#a23717867956cc0da99e3640d2b790346">gobject_commandscript::HandleGameObjectAddCommand</a>  (<a class="el" href="../../d6/d38/classChatHandler.html">ChatHandler</a> *handler, GameObjectEntry objectId, Optional&lt; int32 &gt; spawnTimeSecs)</dt>
 <dd><a class="anchor" id="_todo000156"></a>is it really necessary to add both the real and DB table guid here ?  </dd>
 <dt>Member <a class="el" href="../../db/d90/classGuardian.html#a7d0ae55d55f4c3ea35de601c2c6c6e6b">Guardian::InitStatsForLevel</a>  (uint8 level)</dt>
-<dd><a class="anchor" id="_todo000045"></a>: Move stat mods code to pet passive auras  </dd>
+<dd><a class="anchor" id="_todo000046"></a>: Move stat mods code to pet passive auras  </dd>
 <dt>Member <a class="el" href="../../db/dee/spell__hunter_8cpp.html#a87efb4c7cf60464c813daf57f8006a7e">HunterSpells</a>  </dt>
 <dd><a class="anchor" id="_todo000195"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d0/d76/structinstance__blackwing__lair.html#a71e2889ad19c4d445b1a9e3e852f5408">instance_blackwing_lair::SetBossState</a>  (uint32 type, EncounterState state) override</dt>
@@ -273,21 +275,21 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d1/d88/boss__flame__leviathan_8cpp.html#a0b01dc061c57d5260b5013020f833e53">LeviathanSpells</a>  </dt>
 <dd><a class="anchor" id="_todo000182"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../df/d55/classlfg_1_1LFGPlayerScript.html#a3b4e8775787feb8266edc52fddc7ab3a">lfg::LFGPlayerScript::OnPlayerLogin</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player) override</dt>
-<dd><a class="anchor" id="_todo000028"></a>- Restore <a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html">LfgPlayerData</a> and send proper status to player if it was in a group  </dd>
+<dd><a class="anchor" id="_todo000029"></a>- Restore <a class="el" href="../../d7/dc6/classlfg_1_1LfgPlayerData.html">LfgPlayerData</a> and send proper status to player if it was in a group  </dd>
 <dt>Member <a class="el" href="../../db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2">LockSmith</a>  </dt>
 <dd><a class="anchor" id="_todo000204"></a>: Key to the Focusing Iris (And Heroic) Should be given by Alexstrasza, check broadcasttext ID 32832 &amp; 32836  </dd>
 <dt>Member <a class="el" href="../../d0/d77/classLog.html#a28f2b0881d40f20481dc38cda915f84b">Log::ShouldLog</a>  (std::string const &amp;type, LogLevel level) const</dt>
 <dd><a class="anchor" id="_todo000002"></a>: Use cache to store "Type.sub1.sub2": "Type" equivalence, should  </dd>
 <dt>Member <a class="el" href="../../de/d92/classLootTemplate_1_1LootGroup.html#a5486b1c43c6af31681d5c442957d5cf1">LootTemplate::LootGroup::Verify</a>  (<a class="el" href="../../d1/de0/classLootStore.html">LootStore</a> const &amp;lootstore, uint32 id, uint8 group_id) const</dt>
-<dd><a class="anchor" id="_todo000088"></a>: replace with 100% when DBs will be ready  </dd>
+<dd><a class="anchor" id="_todo000089"></a>: replace with 100% when DBs will be ready  </dd>
 <dt>Member <a class="el" href="../../db/d14/classLootTemplate.html#adedb1f03278aaeac63deb3dd32e07329">LootTemplate::Verify</a>  (<a class="el" href="../../d1/de0/classLootStore.html">LootStore</a> const &amp;store, uint32 Id) const</dt>
-<dd><a class="anchor" id="_todo000089"></a>: References validity checks  </dd>
+<dd><a class="anchor" id="_todo000090"></a>: References validity checks  </dd>
 <dt>Member <a class="el" href="../../d7/db0/classMap.html#a6fa4399d7c32cd8691c92e1a15ffb5b6">Map::ScriptsProcess</a>  ()</dt>
-<dd><a class="anchor" id="_todo000098"></a>: Allow gameobjects to be targets and casters  </dd>
+<dd><a class="anchor" id="_todo000099"></a>: Allow gameobjects to be targets and casters  </dd>
 <dt>Member <a class="el" href="../../d8/d58/classMapMgr.html#a6529ef62e98760d2fb32a8ddd7c33f3f">MapMgr::IsValidMAP</a>  (uint32 mapid, bool startUp)</dt>
-<dd><a class="anchor" id="_todo000091"></a>: add check for battleground template  </dd>
+<dd><a class="anchor" id="_todo000092"></a>: add check for battleground template  </dd>
 <dt>Member <a class="el" href="../../d8/d58/classMapMgr.html#aca0b1fab5723eeb079a018925c505e62">MapMgr::PlayerCannotEnter</a>  (uint32 mapid, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player, bool loginCheck=false)</dt>
-<dd><a class="anchor" id="_todo000090"></a>: this is not a good place to send the message  </dd>
+<dd><a class="anchor" id="_todo000091"></a>: this is not a good place to send the message  </dd>
 <dt>Member <a class="el" href="../../da/df1/classMetric.html#a22934a06eb31e77c7ae3e26265a12272">Metric::FormatInfluxDBTagValue</a>  (std::string const &amp;value)</dt>
 <dd><a class="anchor" id="_todo000003"></a>: should handle '=' and ',' characters too  </dd>
 <dt>Member <a class="el" href="../../da/df1/classMetric.html#a5a3d74daf5dcaf419ef9e58360d7bfe7">Metric::Metric</a>  ()</dt>
@@ -297,11 +299,11 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../dd/d2d/classMMAP_1_1TileBuilder.html#add45abc9c1f79f95dae9d7616b100dc0">MMAP::TileBuilder::buildMoveMapTile</a>  (uint32 mapID, uint32 tileX, uint32 tileY, <a class="el" href="../../df/d9e/structMMAP_1_1MeshData.html">MeshData</a> &amp;meshData, float bmin[3], float bmax[3], dtNavMesh *navMesh)</dt>
 <dd><a class="anchor" id="_todo000247"></a>: special flags for DYNAMIC polygons, ie surfaces that can be turned on and off  </dd>
 <dt>Member <a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html#aeb3c35be27ccfe81113d169c2ab83c38">Movement::MoveSpline::init_spline</a>  (<a class="el" href="../../dc/d2f/structMovement_1_1MoveSplineInitArgs.html">MoveSplineInitArgs</a> const &amp;args)</dt>
-<dd><a class="anchor" id="_todo000097"></a>: what to do in such cases? problem is in input data (all points are at same coords)  </dd>
+<dd><a class="anchor" id="_todo000098"></a>: what to do in such cases? problem is in input data (all points are at same coords)  </dd>
 <dt>Member <a class="el" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5f6f8bf1403590eeec62be5985a456c0">MOVEMENTFLAG_MASK_MOVING</a>  </dt>
-<dd><a class="anchor" id="_todo000075"></a>: Check if PITCH_UP and PITCH_DOWN really belong here..  </dd>
+<dd><a class="anchor" id="_todo000076"></a>: Check if PITCH_UP and PITCH_DOWN really belong here..  </dd>
 <dt>Member <a class="el" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da025fc8349887310b1f1e564e7be468c2">MOVEMENTFLAG_MASK_PLAYER_ONLY</a>  </dt>
-<dd><a class="anchor" id="_todo000076"></a>if needed: add more flags to this masks that are exclusive to players  </dd>
+<dd><a class="anchor" id="_todo000077"></a>if needed: add more flags to this masks that are exclusive to players  </dd>
 <dt>Class <a class="el" href="../../d5/dc7/classnpc__cairne__bloodhoof.html">npc_cairne_bloodhoof</a>  </dt>
 <dd><a class="anchor" id="_todo000170"></a>verify abilities/timers  </dd>
 <dt>Member <a class="el" href="../../d0/d35/structnpc__daranelle_1_1npc__daranelleAI.html#a353e27c1485b88f0751a64260898d35b">npc_daranelle::npc_daranelleAI::MoveInLineOfSight</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *who) override</dt>
@@ -325,54 +327,54 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Struct <a class="el" href="../../d7/daa/structnpc__tyrande__whisperwind.html">npc_tyrande_whisperwind</a>  </dt>
 <dd><a class="anchor" id="_todo000169"></a>add abilities/timers  </dd>
 <dt>Member <a class="el" href="../../d8/d4b/classObject.html#a746a9cdc3aac47c535b8e015fffab93a">Object::BuildMovementUpdate</a>  (<a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> *data, uint16 flags) const</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000039"></a>Research the proper formula </p>
-<p class="enddd"><a class="anchor" id="_todo000040"></a>Allow players to aquire this updateflag.  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000040"></a>Research the proper formula </p>
+<p class="enddd"><a class="anchor" id="_todo000041"></a>Allow players to aquire this updateflag.  </p>
 </dd>
 <dt>Member <a class="el" href="../../df/d9a/OutdoorPvPNA_8h.html#a933dca48e43f02c2e7846375e0e3a3e2">OutdoorPvPNASpells</a>  </dt>
 <dd><a class="anchor" id="_todo000185"></a>: "sometimes" set to neutral  </dd>
 <dt>Member <a class="el" href="../../d3/d93/classPathGenerator.html#acb82526eba306633683bcced07258c2a">PathGenerator::BuildPointPath</a>  (float const *startPoint, float const *endPoint)</dt>
-<dd><a class="anchor" id="_todo000095"></a>check the exact cases  </dd>
+<dd><a class="anchor" id="_todo000096"></a>check the exact cases  </dd>
 <dt>Member <a class="el" href="../../d3/d93/classPathGenerator.html#a9b2aabc098350fbaa706a9f665a90290">PathGenerator::BuildPolyPath</a>  (G3D::Vector3 const &amp;startPos, G3D::Vector3 const &amp;endPos)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000094"></a>play with the values here </p>
-<p class="enddd"><a class="anchor" id="_todo000093"></a>we can merge it with getPathPolyByPosition() loop  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000095"></a>play with the values here </p>
+<p class="enddd"><a class="anchor" id="_todo000094"></a>we can merge it with getPathPolyByPosition() loop  </p>
 </dd>
 <dt>Member <a class="el" href="../../df/d14/classPet.html#a6628391579f132dd36b5e8af5ea97f12">Pet::LoadPetFromDB</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *owner, uint32 petEntry, uint32 petnumber, bool current, uint32 healthPct=0, bool fullMana=false)</dt>
-<dd><a class="anchor" id="_todo000044"></a>pets should be summoned from real cast instead of just faking it?  </dd>
+<dd><a class="anchor" id="_todo000045"></a>pets should be summoned from real cast instead of just faking it?  </dd>
 <dt>Member <a class="el" href="../../db/da4/classPetAI.html#add179efcb9c2ed0dd01aa3b2ac74004b">PetAI::SelectNextTarget</a>  (bool allowAutoSelect) const</dt>
-<dd><a class="anchor" id="_todo000009"></a>: try for another target  </dd>
+<dd><a class="anchor" id="_todo000010"></a>: try for another target  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a4d6ac9ca233885391a0c725f35a5a4d0">Player::_addSpell</a>  (uint32 spellId, uint8 addSpecMask, bool temporary, bool learnFromSkill=false, bool sendPacket=true)</dt>
-<dd><a class="anchor" id="_todo000052"></a>confirm if rogues start wth lockpicking skill at level 1 but only recieve the spell to use it at level 16  </dd>
+<dd><a class="anchor" id="_todo000053"></a>confirm if rogues start wth lockpicking skill at level 1 but only recieve the spell to use it at level 16  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a880f923297cbcb633e779211cb0491d5">Player::CanUninviteFromGroup</a>  (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> targetPlayerGUID=<a class="el" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>) const</dt>
-<dd><a class="anchor" id="_todo000054"></a>: Should also be sent when anyone has recently left combat, with an aprox ~5 seconds timer.  </dd>
+<dd><a class="anchor" id="_todo000055"></a>: Should also be sent when anyone has recently left combat, with an aprox ~5 seconds timer.  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#afe61127b89674eafbd247abd747de7cb">Player::CanUseItem</a>  (<a class="el" href="../../d0/dae/classItem.html">Item</a> *pItem, bool not_loading=true) const</dt>
-<dd><a class="anchor" id="_todo000057"></a>: when you right-click already equipped item it throws EQUIP_ERR_NO_REQUIRED_PROFICIENCY.  </dd>
+<dd><a class="anchor" id="_todo000058"></a>: when you right-click already equipped item it throws EQUIP_ERR_NO_REQUIRED_PROFICIENCY.  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a65bb3db597d1270dc003940447d1c594">Player::Create</a>  (<a class="el" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> guidlow, <a class="el" href="../../db/d17/classCharacterCreateInfo.html">CharacterCreateInfo</a> *createInfo)</dt>
-<dd><a class="anchor" id="_todo000047"></a>: need more checks against packet modifications  </dd>
+<dd><a class="anchor" id="_todo000048"></a>: need more checks against packet modifications  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a3cfde27f7bf5836d52e9219c53035399">Player::GetDodgeFromAgility</a>  (float &amp;diminishing, float &amp;nondiminishing)</dt>
-<dd><a class="anchor" id="_todo000053"></a>: research if talents/effects that increase total agility by x% should increase non-diminishing part  </dd>
+<dd><a class="anchor" id="_todo000054"></a>: research if talents/effects that increase total agility by x% should increase non-diminishing part  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a21733ac1a37808b9c1b76b2167d17fb1">Player::GiveLevel</a>  (uint8 level)</dt>
-<dd><a class="anchor" id="_todo000051"></a>find some better solution  </dd>
+<dd><a class="anchor" id="_todo000052"></a>find some better solution  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#acd2de16de2e3ffc77b0440a4b4447136">Player::HandleDrowning</a>  (uint32 time_diff)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000049"></a>: Check this formula </p>
-<p class="enddd"><a class="anchor" id="_todo000048"></a>: Check this formula  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000050"></a>: Check this formula </p>
+<p class="enddd"><a class="anchor" id="_todo000049"></a>: Check this formula  </p>
 </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a236ffb188a4dc65c0493c6c0254add8e">Player::Regenerate</a>  (Powers power)</dt>
-<dd><a class="anchor" id="_todo000050"></a>: possible use of miscvalueb instead of amount  </dd>
+<dd><a class="anchor" id="_todo000051"></a>: possible use of miscvalueb instead of amount  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a558ae516e2abd8e8be169518d7209053">Player::SendPreparedQuest</a>  (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid)</dt>
-<dd><a class="anchor" id="_todo000055"></a>verify if check for !quest-&gt;IsDaily() is really correct (possibly not)  </dd>
+<dd><a class="anchor" id="_todo000056"></a>verify if check for !quest-&gt;IsDaily() is really correct (possibly not)  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#ae23f409c33c100b59edddc9986335bbb">Player::SetVirtualItemSlot</a>  (uint8 i, <a class="el" href="../../d0/dae/classItem.html">Item</a> *item)</dt>
-<dd><a class="anchor" id="_todo000056"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000057"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a3d1d239c7d4c925f73e036371f3679c2">Player::Update</a>  (uint32 time) override</dt>
-<dd><a class="anchor" id="_todo000059"></a>add weapon, skill check  </dd>
+<dd><a class="anchor" id="_todo000060"></a>add weapon, skill check  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#ab0a89fbfeb233f45420d3b7ff016ada6">Player::UpdateFFAPvPState</a>  (bool reset=true)</dt>
-<dd><a class="anchor" id="_todo000060"></a>: should we always synchronize UNIT_FIELD_BYTES_2, 1 of controller  </dd>
+<dd><a class="anchor" id="_todo000061"></a>: should we always synchronize UNIT_FIELD_BYTES_2, 1 of controller  </dd>
 <dt>Member <a class="el" href="../../d9/d98/classPlayerDumpWriter.html#a17457008e1262c0aed284469e55841c6">PlayerDumpWriter::GetDump</a>  (<a class="el" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> guid, std::string &amp;dump)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000152"></a>Add a dump level option to skip some non-important tables </p>
-<p class="interdd"><a class="anchor" id="_todo000150"></a>Add instance/group.. </p>
-<p class="enddd"><a class="anchor" id="_todo000151"></a> </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000150"></a>Add instance/group.. </p>
+<p class="interdd"><a class="anchor" id="_todo000151"></a></p>
+<p class="enddd"><a class="anchor" id="_todo000152"></a>Add a dump level option to skip some non-important tables  </p>
 </dd>
 <dt>Member <a class="el" href="../../da/dbe/classPointMovementGenerator.html#af9e5b0c6f330f1a8e6382556d4c719f0">PointMovementGenerator&lt; T &gt;::DoInitialize</a>  (T *)</dt>
-<dd><a class="anchor" id="_todo000096"></a>: rename this flag to something more appropriate since it is set to true even without speed change now.  </dd>
+<dd><a class="anchor" id="_todo000097"></a>: rename this flag to something more appropriate since it is set to true even without speed change now.  </dd>
 <dt>Member <a class="el" href="../../d5/d9c/violet__hold_8cpp.html#a19f2c5217c4e583e2a2e3d499977a177">PortalEvents</a>  </dt>
 <dd><a class="anchor" id="_todo000183"></a>: Missing Sinclari Trigger announcements (32204) Look at its creature_text for more info.  </dd>
 <dt>Member <a class="el" href="../../dd/dc7/razorfen__downs_8cpp.html#a72b7e5a7b680a19d8c3fe8378e61f1b9">PosSummonSpawner</a>  [3]</dt>
@@ -380,19 +382,19 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d0/dad/classPreparedResultSet.html#a37e10b7cfcd2a496c95a0bc49b912f62">PreparedResultSet::PreparedResultSet</a>  (<a class="el" href="../../d5/d63/structMySQLStmt.html">MySQLStmt</a> *stmt, <a class="el" href="../../dc/da1/structMySQLResult.html">MySQLResult</a> *result, uint64 rowCount, uint32 fieldCount)</dt>
 <dd><a class="anchor" id="_todo000006"></a>: remove Field::GetCString and use std::string_view in C++17  </dd>
 <dt>Member <a class="el" href="../../d3/d06/classPuppet.html#a5281497d7689e1dd10f89b5a9f83006f">Puppet::Update</a>  (uint32 time) override</dt>
-<dd><a class="anchor" id="_todo000033"></a>: why long distance .die does not remove it  </dd>
+<dd><a class="anchor" id="_todo000034"></a>: why long distance .die does not remove it  </dd>
 <dt>Member <a class="el" href="../../df/d20/areatrigger__scripts_8cpp.html#a24ef89c28423d02750eff95a35b3a275a378a874d36260f01327d51d537b33d94">QUEST_MISSING_DIPLO_PT14</a>  </dt>
 <dd><a class="anchor" id="_todo000200"></a>Find the correct spell  </dd>
 <dt>Member <a class="el" href="../../d2/d73/classScriptMgr.html#a3984f3c31eeded2f09214d6e9d732559">ScriptMgr::CreateBattleground</a>  (BattlegroundTypeId typeId)</dt>
-<dd><a class="anchor" id="_todo000099"></a>: Implement script-side battlegrounds.  </dd>
+<dd><a class="anchor" id="_todo000100"></a>: Implement script-side battlegrounds.  </dd>
 <dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca3856aa21add3ab5d8831e8421c861aae">SMART_ACTION_INVOKER_CAST</a>  </dt>
-<dd><a class="anchor" id="_todo000018"></a>: NOT SUPPORTED YET  </dd>
+<dd><a class="anchor" id="_todo000019"></a>: NOT SUPPORTED YET  </dd>
 <dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcab48d718e08d3da70ff6fb62421507ed0">SMART_ACTION_PLAY_ANIMKIT</a>  </dt>
-<dd><a class="anchor" id="_todo000017"></a>: NOT SUPPORTED YET  </dd>
+<dd><a class="anchor" id="_todo000018"></a>: NOT SUPPORTED YET  </dd>
 <dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca48d4f304e2667614d30dc608cd8dbd63">SMART_ACTION_REMOVE_AURAS_BY_TYPE</a>  </dt>
-<dd><a class="anchor" id="_todo000015"></a>: NOT SUPPORTED YET  </dd>
-<dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcab39ce9d146271601be9c2c1057d56f9e">SMART_ACTION_SET_SIGHT_DIST</a>  </dt>
 <dd><a class="anchor" id="_todo000016"></a>: NOT SUPPORTED YET  </dd>
+<dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcab39ce9d146271601be9c2c1057d56f9e">SMART_ACTION_SET_SIGHT_DIST</a>  </dt>
+<dd><a class="anchor" id="_todo000017"></a>: NOT SUPPORTED YET  </dd>
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#aa03328d3cd0d04d923500dd2d801be2d">Spell::AddUnitTarget</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *target, uint32 effectMask, bool checkIfValid=true, bool implicit=true)</dt>
 <dd><p class="startdd"><a class="anchor" id="_todo000120"></a>: seduction should be casted only on humanoids (not demons) </p>
 <p class="enddd"><a class="anchor" id="_todo000119"></a>: this is a hack  </p>
@@ -438,8 +440,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#ae725849679772b2ba09107720606bea4">Spell::IsAutoActionResetSpell</a>  () const</dt>
 <dd><a class="anchor" id="_todo000129"></a>changed SPELL_INTERRUPT_FLAG_AUTOATTACK -&gt; SPELL_INTERRUPT_FLAG_INTERRUPT to fix compile - is this check correct at all?  </dd>
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#a1072304b8d45c2a33fbb6802583cbef0">Spell::PrepareTriggersExecutedOnHit</a>  ()</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000131"></a>: move this to scripts </p>
-<p class="enddd"><a class="anchor" id="_todo000130"></a>: move this to scripts  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000130"></a>: move this to scripts </p>
+<p class="enddd"><a class="anchor" id="_todo000131"></a>: move this to scripts  </p>
 </dd>
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#abab498e09375d4d37fb48f8f5daeb30f">Spell::SelectEffectTypeImplicitTargets</a>  (uint8 effIndex)</dt>
 <dd><p class="startdd"><a class="anchor" id="_todo000118"></a>: this is a workaround - corpses should be added to spell target map too, but we can't do that so we add owner instead </p>
@@ -486,9 +488,9 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../da/d90/classSpellMgr.html#a57a52b9d7490bc3e73d5906c6c7780a0">SpellMgr::LoadSpellInfoCustomAttributes</a>  ()</dt>
 <dd><a class="anchor" id="_todo000147"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
 <dt>Member <a class="el" href="../../dc/dc9/ScriptedCreature_8cpp.html#ae56af266ccaa1794f1f014938b07e9cc">SpellSummary</a>  </dt>
-<dd><a class="anchor" id="_todo000013"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000014"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Struct <a class="el" href="../../d2/d5c/structSpellTargetSelector.html">SpellTargetSelector</a>  </dt>
-<dd><a class="anchor" id="_todo000011"></a>: Add more checks from <a class="el" href="../../d1/d16/classSpell.html#ad881b64f25523dcc660475e7c0180e5e">Spell::CheckCast</a>  </dd>
+<dd><a class="anchor" id="_todo000012"></a>: Add more checks from <a class="el" href="../../d1/d16/classSpell.html#ad881b64f25523dcc660475e7c0180e5e">Spell::CheckCast</a>  </dd>
 <dt>Member <a class="el" href="../../d3/dd1/DBCEnums_8h.html#a3cd8070d9b609b098c34c22d9120f2afa535c32e8cb7be506e0b0983519303312">SUMMON_PROP_FLAG_ASSIST_COMBAT_SUMMON</a>  </dt>
 <dd><a class="anchor" id="_todo000225"></a>: NYI 75 spells in 3.0.3, something unfriendly  </dd>
 <dt>Member <a class="el" href="../../d3/dd1/DBCEnums_8h.html#a3cd8070d9b609b098c34c22d9120f2afaadbabe3496ad48f5b5218e15ae23bebe">SUMMON_PROP_FLAG_DESPAWN_ON_SUMMONER_DEATH</a>  </dt>
@@ -522,47 +524,47 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d4/d2a/FormulasTest_8cpp.html#ac23831b7258f696b9e9a4972c42b5a4c">TEST</a>  (FormulasTest, Gain)</dt>
 <dd><a class="anchor" id="_todo000245"></a>: create mocks of <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> and <a class="el" href="../../db/dd5/classCreature.html">Creature</a>  </dd>
 <dt>Member <a class="el" href="../../d6/da9/classTotemAI.html#a75a0cdb27da98b47cf3ccbd2e594cd18">TotemAI::Permissible</a>  (<a class="el" href="../../db/dd5/classCreature.html">Creature</a> const *creature)</dt>
-<dd><a class="anchor" id="_todo000010"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000011"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d5/ddd/classTransportMgr.html#afff76c3893f5a76d83d48f0074e77349">TransportMgr::SpawnContinentTransports</a>  ()</dt>
-<dd><a class="anchor" id="_todo000092"></a>: This is a temporary workaround. Consider removing <a class="el" href="../../d5/ddd/classTransportMgr.html#abbb04cc2b20a061c8044735cd1db7446">TransportMgr::PreloadGridsFromQuery()</a> as part of fix.  </dd>
+<dd><a class="anchor" id="_todo000093"></a>: This is a temporary workaround. Consider removing <a class="el" href="../../d5/ddd/classTransportMgr.html#abbb04cc2b20a061c8044735cd1db7446">TransportMgr::PreloadGridsFromQuery()</a> as part of fix.  </dd>
 <dt>Member <a class="el" href="../../da/d1d/zone__durotar_8cpp.html#ad65e95bd98edfed3fed682911d8737a3">trollmodel</a>  []</dt>
 <dd><a class="anchor" id="_todo000167"></a>generalize these models with race from dbc  </dd>
 <dt>Member <a class="el" href="../../d1/d88/structTurretAI.html#a47c1c38ddcc1f473104fb698fe338684">TurretAI::CanAIAttack</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *who) const override</dt>
-<dd><a class="anchor" id="_todo000008"></a>: use one function to replace it  </dd>
+<dd><a class="anchor" id="_todo000009"></a>: use one function to replace it  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Unit::Attack</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, bool meleeAttack)</dt>
-<dd><a class="anchor" id="_todo000063"></a>: Implement aggro range, detection range and assistance range templates  </dd>
+<dd><a class="anchor" id="_todo000064"></a>: Implement aggro range, detection range and assistance range templates  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">Unit::CastSpell</a>  (<a class="el" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> const &amp;targets, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../d0/dae/classCustomSpellValues.html">CustomSpellValues</a> const *value, TriggerCastFlags triggerFlags=TRIGGERED_NONE, <a class="el" href="../../d0/dae/classItem.html">Item</a> *castItem=nullptr, <a class="el" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> const *triggeredByAura=nullptr, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> originalCaster=<a class="el" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>)</dt>
-<dd><a class="anchor" id="_todo000061"></a>: this is a workaround - not needed anymore, but required for some scripts :(  </dd>
+<dd><a class="anchor" id="_todo000062"></a>: this is a workaround - not needed anymore, but required for some scripts :(  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#ad330a634cb3f9e8f57f83381da974f5a">Unit::DealDamageShieldDamage</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim)</dt>
-<dd><a class="anchor" id="_todo000062"></a>: Move this to a packet handler  </dd>
+<dd><a class="anchor" id="_todo000063"></a>: Move this to a packet handler  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a16a73fea59a6ef3595093aa29225b37b">Unit::GetOwner</a>  () const</dt>
-<dd><a class="anchor" id="_todo000072"></a>: move this in <a class="el" href="../../d8/d4b/classObject.html">Object</a> class or move GetUInt32value here but keep consistency  </dd>
+<dd><a class="anchor" id="_todo000073"></a>: move this in <a class="el" href="../../d8/d4b/classObject.html">Object</a> class or move GetUInt32value here but keep consistency  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *killer, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, bool durabilityLoss=true, WeaponAttackType attackType=BASE_ATTACK, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellProto=nullptr, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> const *spell=nullptr)</dt>
-<dd><a class="anchor" id="_todo000069"></a>: do instance binding anyway if the charmer/owner is offline  </dd>
+<dd><a class="anchor" id="_todo000070"></a>: do instance binding anyway if the charmer/owner is offline  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#ab0e60001cb1e64b243e1874b82ce93ac">Unit::RemovePlayerFromVision</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *player)</dt>
-<dd><a class="anchor" id="_todo000065"></a>: This isn't right, if a previously active object was set to active with e.g. Mind Vision this will make them no longer active  </dd>
+<dd><a class="anchor" id="_todo000066"></a>: This isn't right, if a previously active object was set to active with e.g. Mind Vision this will make them no longer active  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#ae7f942c448b14628617639978bf6bd00">Unit::resetAttackTimer</a>  (WeaponAttackType type=BASE_ATTACK)</dt>
-<dd><a class="anchor" id="_todo000074"></a>- Look to convert to std::chrono  </dd>
+<dd><a class="anchor" id="_todo000075"></a>- Look to convert to std::chrono  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a4c962e74f029779c6250302636a5f8e6">Unit::SetCharm</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *target, bool apply)</dt>
-<dd><a class="anchor" id="_todo000064"></a>: maybe we can use this flag to check if controlled by player  </dd>
+<dd><a class="anchor" id="_todo000065"></a>: maybe we can use this flag to check if controlled by player  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a0e580411696501dcadadf1db0c34bd19">Unit::SetFacingToObject</a>  (<a class="el" href="../../d4/dd0/classWorldObject.html">WorldObject</a> *object, Milliseconds timed=0ms)</dt>
-<dd><a class="anchor" id="_todo000070"></a>figure out under what conditions creature will move towards object instead of facing it where it currently is.  </dd>
+<dd><a class="anchor" id="_todo000071"></a>figure out under what conditions creature will move towards object instead of facing it where it currently is.  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#aa6ce8b2e82075c03c6086fdb83b9ab35">Unit::SpellCriticalHealingBonus</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *caster, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellProto, uint32 damage, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *victim)</dt>
-<dd><a class="anchor" id="_todo000067"></a>: write here full calculation for melee/ranged spells  </dd>
+<dd><a class="anchor" id="_todo000068"></a>: write here full calculation for melee/ranged spells  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a19b843f2c35e489dbaf84213288e1bbe">Unit::SpellTakenCritChance</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *caster, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellProto, SpellSchoolMask schoolMask, float doneChance, WeaponAttackType attackType, bool skipEffectCheck) const</dt>
-<dd><a class="anchor" id="_todo000066"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
+<dd><a class="anchor" id="_todo000067"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#a16c186b19f846fbce1252427943caefc">Unit::ToPet</a>  ()</dt>
-<dd><a class="anchor" id="_todo000073"></a>: move this in <a class="el" href="../../d8/d4b/classObject.html">Object</a> ckass as others casting pointers  </dd>
+<dd><a class="anchor" id="_todo000074"></a>: move this in <a class="el" href="../../d8/d4b/classObject.html">Object</a> ckass as others casting pointers  </dd>
 <dt>Member <a class="el" href="../../df/dd9/classUnit.html#ac85eb152580735addb4e7022ae2b3d4c">Unit::UpdateSpeed</a>  (UnitMoveType mtype, bool forced)</dt>
-<dd><a class="anchor" id="_todo000068"></a>possible affect only on MOVE_RUN  </dd>
+<dd><a class="anchor" id="_todo000069"></a>possible affect only on MOVE_RUN  </dd>
 <dt>Member <a class="el" href="../../d0/ddd/classUnitAI.html#a201d5172cecf024e16cd3cad9ed99623">UnitAI::JustEnteredCombat</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *)</dt>
-<dd><a class="anchor" id="_todo000012"></a>Never invoked right now. Preparation for Combat Threat refactor  </dd>
+<dd><a class="anchor" id="_todo000013"></a>Never invoked right now. Preparation for Combat Threat refactor  </dd>
 <dt>Member <a class="el" href="../../d8/d9f/classUnitAura.html#add5ce04446338e078c5986420abfd16e">UnitAura::FillTargetMap</a>  (std::map&lt; Unit *, uint8 &gt; &amp;targets, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *caster) override</dt>
 <dd><a class="anchor" id="_todo000113"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
 <dt>Member <a class="el" href="../../d8/dab/SpellAuras_8cpp.html#a49c1eff45f8eb67e523f8593923a5df0">UPDATE_TARGET_MAP_INTERVAL</a>  </dt>
 <dd><a class="anchor" id="_todo000109"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../de/d4f/Object_8cpp.html#a6165c6736a6e152a38f7dea1aa2c956b">VisibilityDistances</a>  [AsUnderlyingType(VisibilityDistanceType::Max)]</dt>
-<dd><a class="anchor" id="_todo000038"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
+<dd><a class="anchor" id="_todo000039"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../dc/d8d/classVMAP_1_1TileAssembler.html#adabcb9cefdd3fcab94c5471948dbe0b0">VMAP::TileAssembler::convertWorld2</a>  ()</dt>
 <dd><a class="anchor" id="_todo000001"></a>remove extractor hack and uncomment below line:  </dd>
 <dt>Member <a class="el" href="../../dd/d0d/classWardenWin.html#a9860f6b2c0beb6d730b02c99e6172690">WardenWin::HandleData</a>  (<a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> &amp;buff) override</dt>
@@ -572,37 +574,35 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d6/d39/classWorld.html#a5844e926808161034ab8e94ddcd113ee">World::getAllowMovement</a>  () const override</dt>
 <dd><a class="anchor" id="_todo000154"></a>Actions on m_allowMovement still to be implemented Is movement allowed?  </dd>
 <dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#a9aa1834cd32eface5af820974547ac70">WorldObject::ModSpellCastTime</a>  (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellProto, int32 &amp;castTime, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> *spell=nullptr) const</dt>
-<dd><a class="anchor" id="_todo000041"></a>:(MadAgos) Eventually check and delete the bool argument  </dd>
+<dd><a class="anchor" id="_todo000042"></a>:(MadAgos) Eventually check and delete the bool argument  </dd>
 <dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#acd94bf13bfc0299ac273ad45fabe7f31">WorldObject::SpellHitResult</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> const *spell, bool canReflect=false)</dt>
-<dd><a class="anchor" id="_todo000043"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
+<dd><a class="anchor" id="_todo000044"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
 <dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#ac52ba551812443de3d254d98eae6e62a">WorldObject::SpellHitResult</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, bool canReflect=false)</dt>
-<dd><a class="anchor" id="_todo000042"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
+<dd><a class="anchor" id="_todo000043"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
+<dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#ab719dff22cc12b755e1748e1d64d797d">WorldSession::ApplyAddonsInfo</a>  (std::list&lt; AddonInfo &gt; &amp;&amp;addons)</dt>
+<dd><a class="anchor" id="_todo000101"></a>: Find out when to not use CRC/pubkey, and other possible states.  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a29a70a4e237e15a2a76ffc5a17d2831c">WorldSession::HandleCalendarGetCalendar</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000079"></a>: Fix this, how we do know how many and what holidays to send?  </dd>
+<dd><a class="anchor" id="_todo000080"></a>: Fix this, how we do know how many and what holidays to send?  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a71d05311517ad35d39072ea808aae6fd">WorldSession::HandleCastSpellOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><a class="anchor" id="_todo000086"></a>: Preparation for #23204  </dd>
+<dd><a class="anchor" id="_todo000087"></a>: Preparation for #23204  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">WorldSession::HandleCharCreateOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000081"></a>check if cinematic already shown? (already logged in?; cinematic field) </p>
-<p class="enddd"><a class="anchor" id="_todo000080"></a>what to if account already has characters of both races?  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000081"></a>what to if account already has characters of both races? </p>
+<p class="enddd"><a class="anchor" id="_todo000082"></a>check if cinematic already shown? (already logged in?; cinematic field)  </p>
 </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a8f639e76bbec1c643a5e2664056abe8e">WorldSession::HandleLogoutRequestOpcode</a>  (<a class="el" href="../../d7/d61/classWorldPackets_1_1Character_1_1LogoutRequest.html">WorldPackets::Character::LogoutRequest</a> &amp;logoutRequest)</dt>
-<dd><a class="anchor" id="_todo000082"></a>: Possibly add RBAC permission to log out in combat  </dd>
+<dd><a class="anchor" id="_todo000083"></a>: Possibly add RBAC permission to log out in combat  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#aed37ffeb8c5b74e5762ed7b0a688951e">WorldSession::HandlePetActionHelper</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *pet, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid1, uint32 spellid, uint16 flag, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid2)</dt>
-<dd><a class="anchor" id="_todo000083"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
+<dd><a class="anchor" id="_todo000084"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a9203fdb4736a14abc796fcd97d106176">WorldSession::HandlePetitionBuyOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000084"></a>: find correct opcode  </dd>
+<dd><a class="anchor" id="_todo000085"></a>: find correct opcode  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#ae89c152111180b1ce0ff736d54a022a8">WorldSession::HandleSpellClick</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000087"></a>: <a class="el" href="../../df/dd9/classUnit.html#ad02c1207bd4ccb5df03df1d4eec80293">Unit::SetCharmedBy</a>: 28782 is not in world but 0 is trying to charm it! -&gt; crash  </dd>
+<dd><a class="anchor" id="_todo000088"></a>: <a class="el" href="../../df/dd9/classUnit.html#ad02c1207bd4ccb5df03df1d4eec80293">Unit::SetCharmedBy</a>: 28782 is not in world but 0 is trying to charm it! -&gt; crash  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#ae378b63bf37b36301ca419a7de311369">WorldSession::HandleUseItemOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><a class="anchor" id="_todo000085"></a>: add targets.read() check  </dd>
-<dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a43567aa41487121120cb2e54e529e7c7">WorldSession::ReadAddonsInfo</a>  (<a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> &amp;data)</dt>
-<dd><a class="anchor" id="_todo000100"></a>: Find out when to not use CRC/pubkey, and other possible states.  </dd>
-<dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a84c0f0ec3e203124fa1c92f0c93999c0">WorldSession::SendAddonsInfo</a>  ()</dt>
-<dd><a class="anchor" id="_todo000101"></a>: Find out the meaning of this.  </dd>
+<dd><a class="anchor" id="_todo000086"></a>: add targets.read() check  </dd>
 <dt>Member <a class="el" href="../../d2/d1b/classWorldSocket.html#aedad34b701aa41ce57fd8b5a4a5cb0f7">WorldSocket::ReadDataHandler</a>  ()</dt>
 <dd><a class="anchor" id="_todo000102"></a>: handle this packet in the same way of CMSG_TIME_SYNC_RESP  </dd>
 <dt>Member <a class="el" href="../../da/d64/PlayerUpdates_8cpp.html#afabbcd46bf6f03c5dca10b117810b710">ZONE_UPDATE_INTERVAL</a>  </dt>
-<dd><a class="anchor" id="_todo000058"></a>: this import is not necessary for compilation and marked as unused by the IDE </dd>
+<dd><a class="anchor" id="_todo000059"></a>: this import is not necessary for compilation and marked as unused by the IDE </dd>
 </dl>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
@@ -610,7 +610,7 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sat Dec 5 2026 15:04:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:12:18 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

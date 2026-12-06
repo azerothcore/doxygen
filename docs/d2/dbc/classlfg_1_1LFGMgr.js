@@ -115,6 +115,7 @@ var classlfg_1_1LFGMgr =
     [ "UpdateProposal", "d2/dbc/classlfg_1_1LFGMgr.html#ab51cb96268fd7af3523b8566582cf84b", null ],
     [ "UpdateRaidBrowser", "d2/dbc/classlfg_1_1LFGMgr.html#aeffd4a5c32e116a9eb262cf6bfd9adda", null ],
     [ "UpdateRoleCheck", "d2/dbc/classlfg_1_1LFGMgr.html#a86cf02e4822d3c38fbf143846087e99f", null ],
+    [ "LFGQueueJoinTest", "d2/dbc/classlfg_1_1LFGMgr.html#a79d0862516db7fb55d2077940b588ffb", null ],
     [ "_rbBufferDeleted", "d2/dbc/classlfg_1_1LFGMgr.html#a49bb71f7f78a45906a1ba9cd64dda0f0", null ],
     [ "_rbBufferGroups", "d2/dbc/classlfg_1_1LFGMgr.html#a115e49dfa56667b0c5cfcc94101868bb", null ],
     [ "_rbBufferPlayers", "d2/dbc/classlfg_1_1LFGMgr.html#ac2342e2404a120e59436918795c7d63f", null ],

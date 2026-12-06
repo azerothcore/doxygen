@@ -528,7 +528,7 @@ var classUnit =
     [ "IsCreatedByPlayer", "df/dd9/classUnit.html#a19ef7c501d1344832b2f3f5d7e7df6d9", null ],
     [ "IsCritter", "df/dd9/classUnit.html#ab5ce6785e6d3f8ea3ca62a46d9d89ed1", null ],
     [ "IsCrowdControlled", "df/dd9/classUnit.html#aec7a5e4c0b6c77a57a2fb20b2c96ceb6", null ],
-    [ "IsDamageReducedByArmor", "df/dd9/classUnit.html#ad53cf516713368986bab84af35245b53", null ],
+    [ "IsDamageReducedByArmor", "df/dd9/classUnit.html#ad8bf1b227ca0ec3e0c913be6aaeefc58", null ],
     [ "isDead", "df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f", null ],
     [ "IsDuringRemoveFromWorld", "df/dd9/classUnit.html#a7b8654ccb16f3b1e7be4d93d74a304ba", null ],
     [ "isDying", "df/dd9/classUnit.html#ac7b22c6af6073e4664a7b5c597f22ae2", null ],

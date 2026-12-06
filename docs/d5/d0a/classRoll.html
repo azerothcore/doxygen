@@ -110,6 +110,7 @@ $(document).ready(function(){initNavTree('d5/d0a/classRoll.html','../../'); init
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="../../d4/d80/classRoll-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Roll Class Reference</div></div>
 </div><!--header-->
@@ -145,6 +146,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:af0c8c87b3fa9cd45cf51e774123d3b58"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2dc422a05158521f857caf7dce005f72" id="r_a2dc422a05158521f857caf7dce005f72"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#a2dc422a05158521f857caf7dce005f72">targetObjectBuildLink</a> ()</td></tr>
 <tr class="separator:a2dc422a05158521f857caf7dce005f72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2ca1e1703915a36db28f5a079a0ef30" id="r_ae2ca1e1703915a36db28f5a079a0ef30"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#ae2ca1e1703915a36db28f5a079a0ef30">DisallowNeed</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid)</td></tr>
+<tr class="separator:ae2ca1e1703915a36db28f5a079a0ef30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6ac5c655fce4a84b5e1ed2b9b459067" id="r_aa6ac5c655fce4a84b5e1ed2b9b459067"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#aa6ac5c655fce4a84b5e1ed2b9b459067">CanPlayerNeed</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid) const</td></tr>
+<tr class="separator:aa6ac5c655fce4a84b5e1ed2b9b459067"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10578971ca991da71765c73eaaa5430e" id="r_a10578971ca991da71765c73eaaa5430e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#a10578971ca991da71765c73eaaa5430e">IsVoteAllowed</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid, <a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> choice) const</td></tr>
+<tr class="separator:a10578971ca991da71765c73eaaa5430e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classLootValidatorRef"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classLootValidatorRef')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../d7/dfe/classLootValidatorRef.html">LootValidatorRef</a></td></tr>
 <tr class="memitem:acce3ced73583bf8dbf04232cddd6ebd8 inherit pub_methods_classLootValidatorRef" id="r_acce3ced73583bf8dbf04232cddd6ebd8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dfe/classLootValidatorRef.html#acce3ced73583bf8dbf04232cddd6ebd8">LootValidatorRef</a> ()=default</td></tr>
 <tr class="separator:acce3ced73583bf8dbf04232cddd6ebd8 inherit pub_methods_classLootValidatorRef"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -250,6 +257,11 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a9c86d54397c4ce46d691e77cc476ffe6" id="r_a9c86d54397c4ce46d691e77cc476ffe6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#a9c86d54397c4ce46d691e77cc476ffe6">rollVoteMask</a></td></tr>
 <tr class="separator:a9c86d54397c4ce46d691e77cc476ffe6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a027fcbf9d9ee78e39249b0f44e2a8f3d" id="r_a027fcbf9d9ee78e39249b0f44e2a8f3d"><td class="memItemLeft" align="right" valign="top">std::unordered_set&lt; <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d0a/classRoll.html#a027fcbf9d9ee78e39249b0f44e2a8f3d">_disallowedNeedPlayers</a></td></tr>
+<tr class="separator:a027fcbf9d9ee78e39249b0f44e2a8f3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 </table>
@@ -308,18 +320,18 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   50</span>{</div>
 <div class="line"><span class="lineno">   51</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_a2ad218cd5f5037aceafd8bf9d16e1b72a3101862a2a735a459ba0dcaac3ab61a3"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a2ad218cd5f5037aceafd8bf9d16e1b72a3101862a2a735a459ba0dcaac3ab61a3">ROLL_ALL_TYPE_NO_DISENCHANT</a></div><div class="ttdeci">@ ROLL_ALL_TYPE_NO_DISENCHANT</div><div class="ttdef"><b>Definition</b> LootMgr.h:47</div></div>
-<div class="ttc" id="aclassRoll_html_a5154a19624a6e0d9657a697f9b235491"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5154a19624a6e0d9657a697f9b235491">Roll::itemRandomPropId</a></div><div class="ttdeci">int32 itemRandomPropId</div><div class="ttdef"><b>Definition</b> Group.h:161</div></div>
-<div class="ttc" id="aclassRoll_html_a5403864d8517e8a4c276506ec52c2a5f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5403864d8517e8a4c276506ec52c2a5f">Roll::lootedInRaid</a></div><div class="ttdeci">bool lootedInRaid</div><div class="ttdef"><b>Definition</b> Group.h:164</div></div>
-<div class="ttc" id="aclassRoll_html_a5fd409d3f3748d38aefc9731544e7257"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5fd409d3f3748d38aefc9731544e7257">Roll::itemCount</a></div><div class="ttdeci">uint32 itemCount</div><div class="ttdef"><b>Definition</b> Group.h:163</div></div>
-<div class="ttc" id="aclassRoll_html_a6187dd03a275f9e51d489709c9cf6d13"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6187dd03a275f9e51d489709c9cf6d13">Roll::totalGreed</a></div><div class="ttdeci">uint8 totalGreed</div><div class="ttdef"><b>Definition</b> Group.h:169</div></div>
-<div class="ttc" id="aclassRoll_html_a6a6ea6885bc68272520c018a83b2106f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6a6ea6885bc68272520c018a83b2106f">Roll::totalPlayersRolling</a></div><div class="ttdeci">uint8 totalPlayersRolling</div><div class="ttdef"><b>Definition</b> Group.h:167</div></div>
-<div class="ttc" id="aclassRoll_html_a6e170a8296949cd76baa7992f30a61d6"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6e170a8296949cd76baa7992f30a61d6">Roll::itemSlot</a></div><div class="ttdeci">uint8 itemSlot</div><div class="ttdef"><b>Definition</b> Group.h:171</div></div>
-<div class="ttc" id="aclassRoll_html_a7b40118e2d489177a268301636b9994f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a7b40118e2d489177a268301636b9994f">Roll::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> Group.h:160</div></div>
-<div class="ttc" id="aclassRoll_html_a9c86d54397c4ce46d691e77cc476ffe6"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a9c86d54397c4ce46d691e77cc476ffe6">Roll::rollVoteMask</a></div><div class="ttdeci">uint8 rollVoteMask</div><div class="ttdef"><b>Definition</b> Group.h:172</div></div>
-<div class="ttc" id="aclassRoll_html_acfd3e2d5fb152a9848e6e4fe47111bad"><div class="ttname"><a href="../../d5/d0a/classRoll.html#acfd3e2d5fb152a9848e6e4fe47111bad">Roll::itemRandomSuffix</a></div><div class="ttdeci">uint32 itemRandomSuffix</div><div class="ttdef"><b>Definition</b> Group.h:162</div></div>
-<div class="ttc" id="aclassRoll_html_ae02ba19cfd317143e839cd4a3751a3eb"><div class="ttname"><a href="../../d5/d0a/classRoll.html#ae02ba19cfd317143e839cd4a3751a3eb">Roll::totalNeed</a></div><div class="ttdeci">uint8 totalNeed</div><div class="ttdef"><b>Definition</b> Group.h:168</div></div>
-<div class="ttc" id="aclassRoll_html_aeeac3fb83c410a3d256c0cbf45f48e95"><div class="ttname"><a href="../../d5/d0a/classRoll.html#aeeac3fb83c410a3d256c0cbf45f48e95">Roll::totalPass</a></div><div class="ttdeci">uint8 totalPass</div><div class="ttdef"><b>Definition</b> Group.h:170</div></div>
-<div class="ttc" id="aclassRoll_html_af4877388e7efe95452541a3d2788fa7f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#af4877388e7efe95452541a3d2788fa7f">Roll::itemGUID</a></div><div class="ttdeci">ObjectGuid itemGUID</div><div class="ttdef"><b>Definition</b> Group.h:159</div></div>
+<div class="ttc" id="aclassRoll_html_a5154a19624a6e0d9657a697f9b235491"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5154a19624a6e0d9657a697f9b235491">Roll::itemRandomPropId</a></div><div class="ttdeci">int32 itemRandomPropId</div><div class="ttdef"><b>Definition</b> Group.h:166</div></div>
+<div class="ttc" id="aclassRoll_html_a5403864d8517e8a4c276506ec52c2a5f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5403864d8517e8a4c276506ec52c2a5f">Roll::lootedInRaid</a></div><div class="ttdeci">bool lootedInRaid</div><div class="ttdef"><b>Definition</b> Group.h:169</div></div>
+<div class="ttc" id="aclassRoll_html_a5fd409d3f3748d38aefc9731544e7257"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a5fd409d3f3748d38aefc9731544e7257">Roll::itemCount</a></div><div class="ttdeci">uint32 itemCount</div><div class="ttdef"><b>Definition</b> Group.h:168</div></div>
+<div class="ttc" id="aclassRoll_html_a6187dd03a275f9e51d489709c9cf6d13"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6187dd03a275f9e51d489709c9cf6d13">Roll::totalGreed</a></div><div class="ttdeci">uint8 totalGreed</div><div class="ttdef"><b>Definition</b> Group.h:174</div></div>
+<div class="ttc" id="aclassRoll_html_a6a6ea6885bc68272520c018a83b2106f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6a6ea6885bc68272520c018a83b2106f">Roll::totalPlayersRolling</a></div><div class="ttdeci">uint8 totalPlayersRolling</div><div class="ttdef"><b>Definition</b> Group.h:172</div></div>
+<div class="ttc" id="aclassRoll_html_a6e170a8296949cd76baa7992f30a61d6"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a6e170a8296949cd76baa7992f30a61d6">Roll::itemSlot</a></div><div class="ttdeci">uint8 itemSlot</div><div class="ttdef"><b>Definition</b> Group.h:176</div></div>
+<div class="ttc" id="aclassRoll_html_a7b40118e2d489177a268301636b9994f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a7b40118e2d489177a268301636b9994f">Roll::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> Group.h:165</div></div>
+<div class="ttc" id="aclassRoll_html_a9c86d54397c4ce46d691e77cc476ffe6"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a9c86d54397c4ce46d691e77cc476ffe6">Roll::rollVoteMask</a></div><div class="ttdeci">uint8 rollVoteMask</div><div class="ttdef"><b>Definition</b> Group.h:177</div></div>
+<div class="ttc" id="aclassRoll_html_acfd3e2d5fb152a9848e6e4fe47111bad"><div class="ttname"><a href="../../d5/d0a/classRoll.html#acfd3e2d5fb152a9848e6e4fe47111bad">Roll::itemRandomSuffix</a></div><div class="ttdeci">uint32 itemRandomSuffix</div><div class="ttdef"><b>Definition</b> Group.h:167</div></div>
+<div class="ttc" id="aclassRoll_html_ae02ba19cfd317143e839cd4a3751a3eb"><div class="ttname"><a href="../../d5/d0a/classRoll.html#ae02ba19cfd317143e839cd4a3751a3eb">Roll::totalNeed</a></div><div class="ttdeci">uint8 totalNeed</div><div class="ttdef"><b>Definition</b> Group.h:173</div></div>
+<div class="ttc" id="aclassRoll_html_aeeac3fb83c410a3d256c0cbf45f48e95"><div class="ttname"><a href="../../d5/d0a/classRoll.html#aeeac3fb83c410a3d256c0cbf45f48e95">Roll::totalPass</a></div><div class="ttdeci">uint8 totalPass</div><div class="ttdef"><b>Definition</b> Group.h:175</div></div>
+<div class="ttc" id="aclassRoll_html_af4877388e7efe95452541a3d2788fa7f"><div class="ttname"><a href="../../d5/d0a/classRoll.html#af4877388e7efe95452541a3d2788fa7f">Roll::itemGUID</a></div><div class="ttdeci">ObjectGuid itemGUID</div><div class="ttdef"><b>Definition</b> Group.h:164</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -343,6 +355,69 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aa6ac5c655fce4a84b5e1ed2b9b459067" name="aa6ac5c655fce4a84b5e1ed2b9b459067"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6ac5c655fce4a84b5e1ed2b9b459067">&#9670;&#160;</a></span>CanPlayerNeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Roll::CanPlayerNeed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  161</span>{ <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../d5/d0a/classRoll.html#a027fcbf9d9ee78e39249b0f44e2a8f3d">_disallowedNeedPlayers</a>.contains(playerGuid); }</div>
+<div class="ttc" id="aclassRoll_html_a027fcbf9d9ee78e39249b0f44e2a8f3d"><div class="ttname"><a href="../../d5/d0a/classRoll.html#a027fcbf9d9ee78e39249b0f44e2a8f3d">Roll::_disallowedNeedPlayers</a></div><div class="ttdeci">std::unordered_set&lt; ObjectGuid &gt; _disallowedNeedPlayers</div><div class="ttdef"><b>Definition</b> Group.h:180</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00180">_disallowedNeedPlayers</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00067">IsVoteAllowed()</a>, and <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>.</p>
+
+</div>
+</div>
+<a id="ae2ca1e1703915a36db28f5a079a0ef30" name="ae2ca1e1703915a36db28f5a079a0ef30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2ca1e1703915a36db28f5a079a0ef30">&#9670;&#160;</a></span>DisallowNeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Roll::DisallowNeed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  160</span>{ <a class="code hl_variable" href="../../d5/d0a/classRoll.html#a027fcbf9d9ee78e39249b0f44e2a8f3d">_disallowedNeedPlayers</a>.insert(playerGuid); }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00180">_disallowedNeedPlayers</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, and <a class="el" href="../../#l00407">TEST_F()</a>.</p>
+
+</div>
+</div>
 <a id="af0c8c87b3fa9cd45cf51e774123d3b58" name="af0c8c87b3fa9cd45cf51e774123d3b58"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af0c8c87b3fa9cd45cf51e774123d3b58">&#9670;&#160;</a></span>getLoot()</h2>
 
@@ -364,7 +439,54 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00095">Reference&lt; Loot, LootValidatorRef &gt;::getTarget()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, and <a class="el" href="../../#l01632">Group::CountTheRoll()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, and <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>.</p>
+
+</div>
+</div>
+<a id="a10578971ca991da71765c73eaaa5430e" name="a10578971ca991da71765c73eaaa5430e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10578971ca991da71765c73eaaa5430e">&#9670;&#160;</a></span>IsVoteAllowed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Roll::IsVoteAllowed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td>
+          <td class="paramname"><em>choice</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
+<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">if</span> (choice &gt;= <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa24bcdb3d971392027fe44810f01679b0">MAX_ROLL_TYPE</a>)</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>    <span class="keywordflow">if</span> (!(<a class="code hl_variable" href="../../d5/d0a/classRoll.html#a9c86d54397c4ce46d691e77cc476ffe6">rollVoteMask</a> &amp; (1 &lt;&lt; choice)))</div>
+<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   74</span> </div>
+<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (choice == <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa5ccd70d5799413c4175e4278fa6f8995">ROLL_NEED</a> &amp;&amp; !<a class="code hl_function" href="../../d5/d0a/classRoll.html#aa6ac5c655fce4a84b5e1ed2b9b459067">CanPlayerNeed</a>(playerGuid))</div>
+<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   77</span> </div>
+<div class="line"><span class="lineno">   78</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   79</span>}</div>
+<div class="ttc" id="aLootMgr_8h_html_a5d76fe3c2e47015dbdeb747f3c4dfb5aa24bcdb3d971392027fe44810f01679b0"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa24bcdb3d971392027fe44810f01679b0">MAX_ROLL_TYPE</a></div><div class="ttdeci">@ MAX_ROLL_TYPE</div><div class="ttdef"><b>Definition</b> LootMgr.h:37</div></div>
+<div class="ttc" id="aLootMgr_8h_html_a5d76fe3c2e47015dbdeb747f3c4dfb5aa5ccd70d5799413c4175e4278fa6f8995"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa5ccd70d5799413c4175e4278fa6f8995">ROLL_NEED</a></div><div class="ttdeci">@ ROLL_NEED</div><div class="ttdef"><b>Definition</b> LootMgr.h:34</div></div>
+<div class="ttc" id="aclassRoll_html_aa6ac5c655fce4a84b5e1ed2b9b459067"><div class="ttname"><a href="../../d5/d0a/classRoll.html#aa6ac5c655fce4a84b5e1ed2b9b459067">Roll::CanPlayerNeed</a></div><div class="ttdeci">bool CanPlayerNeed(ObjectGuid playerGuid) const</div><div class="ttdef"><b>Definition</b> Group.h:161</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00161">CanPlayerNeed()</a>, <a class="el" href="../../#l00037">MAX_ROLL_TYPE</a>, <a class="el" href="../../#l00034">ROLL_NEED</a>, and <a class="el" href="../../#l00177">rollVoteMask</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>.</p>
 
 </div>
 </div>
@@ -390,7 +512,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00045">Reference&lt; Loot, LootValidatorRef &gt;::link()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01151">Group::GroupLoot()</a>, and <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01148">Group::GroupLoot()</a>, and <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>.</p>
 
 </div>
 </div>
@@ -418,10 +540,10 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../d4/d52/classReference.html#ab736ba370b22c03d17452681dd29c272">Reference&lt; Loot, LootValidatorRef &gt;</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2310</span>{</div>
-<div class="line"><span class="lineno"> 2311</span>    <span class="comment">// called from link()</span></div>
-<div class="line"><span class="lineno"> 2312</span>    <a class="code hl_function" href="../../d4/d52/classReference.html#a0c80169399d27b402ff3ad97305cd337">getTarget</a>()-&gt;<a class="code hl_function" href="../../d8/d62/structLoot.html#adbad90a0f99352a0e7bbade60ffe8f57">addLootValidatorRef</a>(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno"> 2313</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2339</span>{</div>
+<div class="line"><span class="lineno"> 2340</span>    <span class="comment">// called from link()</span></div>
+<div class="line"><span class="lineno"> 2341</span>    <a class="code hl_function" href="../../d4/d52/classReference.html#a0c80169399d27b402ff3ad97305cd337">getTarget</a>()-&gt;<a class="code hl_function" href="../../d8/d62/structLoot.html#adbad90a0f99352a0e7bbade60ffe8f57">addLootValidatorRef</a>(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno"> 2342</span>}</div>
 <div class="ttc" id="astructLoot_html_adbad90a0f99352a0e7bbade60ffe8f57"><div class="ttname"><a href="../../d8/d62/structLoot.html#adbad90a0f99352a0e7bbade60ffe8f57">Loot::addLootValidatorRef</a></div><div class="ttdeci">void addLootValidatorRef(LootValidatorRef *pLootValidatorRef)</div><div class="ttdef"><b>Definition</b> LootMgr.h:349</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00349">Loot::addLootValidatorRef()</a>, and <a class="el" href="../../#l00095">Reference&lt; Loot, LootValidatorRef &gt;::getTarget()</a>.</p>
@@ -429,6 +551,30 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a027fcbf9d9ee78e39249b0f44e2a8f3d" name="a027fcbf9d9ee78e39249b0f44e2a8f3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a027fcbf9d9ee78e39249b0f44e2a8f3d">&#9670;&#160;</a></span>_disallowedNeedPlayers</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_set&lt;<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt; Roll::_disallowedNeedPlayers</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00161">CanPlayerNeed()</a>, and <a class="el" href="../../#l00160">DisallowNeed()</a>.</p>
+
+</div>
+</div>
 <a id="a5fd409d3f3748d38aefc9731544e7257" name="a5fd409d3f3748d38aefc9731544e7257"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5fd409d3f3748d38aefc9731544e7257">&#9670;&#160;</a></span>itemCount</h2>
 
@@ -441,7 +587,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -457,7 +603,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, <a class="el" href="../../#l01576">Group::EndRoll()</a>, <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>, <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01576">Group::FinishRollOnTimeout()</a>, <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -473,7 +619,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01046">Group::SendLootRoll()</a>, <a class="el" href="../../#l01070">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01043">Group::SendLootRoll()</a>, <a class="el" href="../../#l01067">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -489,7 +635,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01046">Group::SendLootRoll()</a>, <a class="el" href="../../#l01070">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01043">Group::SendLootRoll()</a>, <a class="el" href="../../#l01067">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -505,7 +651,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01046">Group::SendLootRoll()</a>, <a class="el" href="../../#l01070">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01043">Group::SendLootRoll()</a>, <a class="el" href="../../#l01067">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -521,7 +667,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, <a class="el" href="../../#l01151">Group::GroupLoot()</a>, <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01046">Group::SendLootRoll()</a>, <a class="el" href="../../#l01070">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01148">Group::GroupLoot()</a>, <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01043">Group::SendLootRoll()</a>, <a class="el" href="../../#l01067">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -537,7 +683,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00101">ShouldMailRollWonItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00115">ShouldMailRollWonItem()</a>.</p>
 
 </div>
 </div>
@@ -553,7 +699,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, <a class="el" href="../../#l01576">Group::EndRoll()</a>, <a class="el" href="../../#l01151">Group::GroupLoot()</a>, <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>, <a class="el" href="../../#l01093">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01046">Group::SendLootRoll()</a>, <a class="el" href="../../#l01070">Group::SendLootRollWon()</a>, and <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01576">Group::FinishRollOnTimeout()</a>, <a class="el" href="../../#l01148">Group::GroupLoot()</a>, <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>, <a class="el" href="../../#l01090">Group::SendLootAllPassed()</a>, <a class="el" href="../../#l01043">Group::SendLootRoll()</a>, <a class="el" href="../../#l01067">Group::SendLootRollWon()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, <a class="el" href="../../#l00356">TEST_F()</a>, <a class="el" href="../../#l00314">TEST_F()</a>, <a class="el" href="../../#l00279">TEST_F()</a>, <a class="el" href="../../#l00339">TEST_F()</a>, and <a class="el" href="../../#l00407">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -569,7 +715,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01151">Group::GroupLoot()</a>, <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l00956">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01024">Group::SendLootStartRollToPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01148">Group::GroupLoot()</a>, <a class="el" href="../../#l00067">IsVoteAllowed()</a>, <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l00970">Group::SendLootStartRoll()</a>, and <a class="el" href="../../#l01021">Group::SendLootStartRollToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -585,7 +731,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, and <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>, <a class="el" href="../../#l00314">TEST_F()</a>, and <a class="el" href="../../#l00407">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -601,7 +747,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, <a class="el" href="../../#l01632">Group::CountTheRoll()</a>, and <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01661">Group::CountTheRoll()</a>, <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>, <a class="el" href="../../#l00356">TEST_F()</a>, <a class="el" href="../../#l00279">TEST_F()</a>, <a class="el" href="../../#l00339">TEST_F()</a>, and <a class="el" href="../../#l00407">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -617,7 +763,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, <a class="el" href="../../#l01576">Group::EndRoll()</a>, <a class="el" href="../../#l01151">Group::GroupLoot()</a>, <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>, and <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01576">Group::FinishRollOnTimeout()</a>, <a class="el" href="../../#l01148">Group::GroupLoot()</a>, <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>, and <a class="el" href="../../#l00373">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -633,7 +779,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01525">Group::CountRollVote()</a>, <a class="el" href="../../#l01151">Group::GroupLoot()</a>, <a class="el" href="../../#l01316">Group::NeedBeforeGreed()</a>, and <a class="el" href="../../#l01601">Group::RemovePlayerFromRolls()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01527">Group::CountRollVote()</a>, <a class="el" href="../../#l01148">Group::GroupLoot()</a>, <a class="el" href="../../#l01313">Group::NeedBeforeGreed()</a>, and <a class="el" href="../../#l01625">Group::RemovePlayerFromRolls()</a>.</p>
 
 </div>
 </div>
@@ -647,7 +793,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d0a/classRoll.html">Roll</a></li>
-    <li class="footer">Generated on Sat Dec 5 2026 15:05:23 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:13:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

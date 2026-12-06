@@ -22,7 +22,7 @@ var structLoot =
     [ "hasItemForAll", "d8/d62/structLoot.html#a8b867ae30255358053abca74d30685d0", null ],
     [ "hasOverThresholdItem", "d8/d62/structLoot.html#a34abe444a361d02771c3986301a454a6", null ],
     [ "isLooted", "d8/d62/structLoot.html#a306b206993cd60f1b413487feb5f97ac", null ],
-    [ "LootItemInSlot", "d8/d62/structLoot.html#a2106e5b6ebd714a1aa81879f15a96f28", null ],
+    [ "LootItemInSlot", "d8/d62/structLoot.html#a063931ab93be2edd36b9598e79ec5068", null ],
     [ "NotifyItemRemoved", "d8/d62/structLoot.html#ae54068e648f02a15fb56a75a882f6762", null ],
     [ "NotifyMoneyRemoved", "d8/d62/structLoot.html#a35a322b94f95d7b4f3e4ec4dbde7fb41", null ],
     [ "NotifyQuestItemRemoved", "d8/d62/structLoot.html#a8f34f0a0de224889691b459334d66d9f", null ],

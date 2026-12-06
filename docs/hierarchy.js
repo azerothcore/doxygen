@@ -290,6 +290,7 @@ var hierarchy =
         [ "spell_halion_twilight_realm_aura", "d3/dd7/classspell__halion__twilight__realm__aura.html", null ],
         [ "spell_hallows_end_base_fire", "d8/dbf/classspell__hallows__end__base__fire.html", null ],
         [ "spell_hallows_end_candy_pirate_costume", "d2/d29/classspell__hallows__end__candy__pirate__costume.html", null ],
+        [ "spell_hallows_end_conflagration", "d1/d91/classspell__hallows__end__conflagration.html", null ],
         [ "spell_hexlord_unstable_affliction", "d6/d16/classspell__hexlord__unstable__affliction.html", null ],
         [ "spell_hodir_biting_cold_main_aura", "dd/da9/classspell__hodir__biting__cold__main__aura.html", null ],
         [ "spell_hodir_biting_cold_player_aura", "db/df4/classspell__hodir__biting__cold__player__aura.html", null ],
@@ -3533,6 +3534,7 @@ var hierarchy =
     [ "PathMovementBase< Player, TaxiPathNodeList >", "da/d2a/classPathMovementBase.html", [
       [ "FlightPathMovementGenerator", "db/d82/classFlightPathMovementGenerator.html", null ]
     ] ],
+    [ "GroupMgr::PendingEndRoll", "de/d28/structGroupMgr_1_1PendingEndRoll.html", null ],
     [ "PendingSpellCastRequest", "dc/d33/structPendingSpellCastRequest.html", null ],
     [ "PeonRoleplay", "df/d72/structPeonRoleplay.html", null ],
     [ "PeriodicTimer", "d1/db9/structPeriodicTimer.html", null ],
@@ -4821,16 +4823,21 @@ var hierarchy =
       [ "HolidayDateCalculatorTest", "d5/d72/classHolidayDateCalculatorTest.html", null ],
       [ "IntegrationTestFixture", "d2/de4/classIntegrationTestFixture.html", [
         [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
-        [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ]
+        [ "SkillConditionEvaluationTest", "db/d4b/classSkillConditionEvaluationTest.html", null ],
+        [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ],
+        [ "lfg::LFGQueueJoinTest", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html", null ]
       ] ],
       [ "LootTemplateCollectItemIdsTest", "d6/d4f/classLootTemplateCollectItemIdsTest.html", null ],
       [ "LowLevelsMinPlayersOverrideTest", "dd/d7c/classLowLevelsMinPlayersOverrideTest.html", null ],
       [ "MissileBarrageTest", "d9/d82/classMissileBarrageTest.html", null ],
       [ "ModuleLocaleTest", "db/dcb/classModuleLocaleTest.html", null ],
+      [ "PendingInvitesCountTest", "d8/d32/classPendingInvitesCountTest.html", null ],
       [ "PeriodicAbsorbStealthProcTest", "d5/ddc/classPeriodicAbsorbStealthProcTest.html", null ],
       [ "PoolQuestReloadFixTest", "d4/d2d/classPoolQuestReloadFixTest.html", null ],
       [ "ProcChainGuardTest", "d8/d82/classProcChainGuardTest.html", null ],
+      [ "QuestRequiredSkillPointsTest", "d7/d91/classQuestRequiredSkillPointsTest.html", null ],
       [ "RandomBGMinPlayersFilterTest", "df/d35/classRandomBGMinPlayersFilterTest.html", null ],
+      [ "SkillConditionValidationTest", "d0/dfd/classSkillConditionValidationTest.html", null ],
       [ "SpellCritDamageBonusOrderTest", "dd/d47/classSpellCritDamageBonusOrderTest.html", null ],
       [ "SpellProcAttributeTest", "de/d79/classSpellProcAttributeTest.html", null ],
       [ "SpellProcChanceTest", "df/d49/classSpellProcChanceTest.html", null ],

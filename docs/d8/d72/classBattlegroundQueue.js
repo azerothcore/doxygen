@@ -14,6 +14,7 @@ var classBattlegroundQueue =
     [ "CheckSkirmishForSameFaction", "d8/d72/classBattlegroundQueue.html#a6121371548913f7d71a22884fc17a259", null ],
     [ "FillPlayersToBG", "d8/d72/classBattlegroundQueue.html#a1c0726698cae6065abc2e180d0d755fb", null ],
     [ "GetAverageQueueWaitTime", "d8/d72/classBattlegroundQueue.html#a49de2d2dc31c0e780bdae8eb9cec3c29", null ],
+    [ "GetPendingInvitesCount", "d8/d72/classBattlegroundQueue.html#ae8b122cd27624208982a5591e54e7206", null ],
     [ "GetPlayerGroupInfoData", "d8/d72/classBattlegroundQueue.html#a72beb688da54445899c4451537b59ca4", null ],
     [ "GetPlayersCountInGroupsQueue", "d8/d72/classBattlegroundQueue.html#a67b0786459174fcf370c4ab148a5492f", null ],
     [ "GetQueueAnnouncementTimer", "d8/d72/classBattlegroundQueue.html#a6d4c7fefec53bb1491f865075b55c6d3", null ],

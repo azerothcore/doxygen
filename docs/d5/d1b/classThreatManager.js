@@ -16,6 +16,7 @@ var classThreatManager =
     [ "CompareReferencesLT", "d5/d1b/classThreatManager.html#a74fd14c2b312ce7d4d615a02e9617865", null ],
     [ "EvaluateSuppressed", "d5/d1b/classThreatManager.html#a33142681c18b609a64084b691541f638", null ],
     [ "FixateTarget", "d5/d1b/classThreatManager.html#aa2d9f83c7923b58580254be846a1f771", null ],
+    [ "FlagVictimUpdateIfOvertaken", "d5/d1b/classThreatManager.html#aa5dd02c2cd73809da0d16f0917dc1e2c", null ],
     [ "ForwardThreatForAssistingMe", "d5/d1b/classThreatManager.html#a340c969a0b007410e7c8249465b611dc", null ],
     [ "GetAnyTarget", "d5/d1b/classThreatManager.html#a888f9abedaaa80ba341479ad65eb70f2", null ],
     [ "GetCurrentVictim", "d5/d1b/classThreatManager.html#a50f5dcf438ea7dae8ee31bf5b45c48a6", null ],
@@ -67,6 +68,7 @@ var classThreatManager =
     [ "UpdateRedirectInfo", "d5/d1b/classThreatManager.html#a70cdfcc43f2355aab3fdc49f28bb2833", null ],
     [ "UpdateVictim", "d5/d1b/classThreatManager.html#afb2fd4289a42e5dbcaac7d51ecdc7fae", null ],
     [ "UpdateVictimForTesting", "d5/d1b/classThreatManager.html#a4120fe507639ad017d036825662875f1", null ],
+    [ "UpdateVictimIfChanged", "d5/d1b/classThreatManager.html#ad06eda9b170408e6909918f43dc8734a", null ],
     [ "CompareThreatLessThan", "d5/d1b/classThreatManager.html#aec0e6964906625aed78a2fa2b70bcd53", null ],
     [ "debug_commandscript", "d5/d1b/classThreatManager.html#a25aa066ba98678029d373def665bfb42", null ],
     [ "ThreatReference", "d5/d1b/classThreatManager.html#a3b9f29cdbe1670fc06ffb6b8408ee25c", null ],
@@ -85,6 +87,7 @@ var classThreatManager =
     [ "_sortedThreatList", "d5/d1b/classThreatManager.html#a8243fc7fd016a6b996a6531542d7a73c", null ],
     [ "_threatenedByMe", "d5/d1b/classThreatManager.html#a0280ec607bc65e30a0f8d641d3f3e1d2", null ],
     [ "_updateTimer", "d5/d1b/classThreatManager.html#a28082594272f1862847e7aef13da83df", null ],
+    [ "_victimUpdatePending", "d5/d1b/classThreatManager.html#a92c5bf44e649769947e2742913ba3999", null ],
     [ "CompareThreat", "d5/d1b/classThreatManager.html#a814565637e1d04ed9d8cff08c6f01dab", null ],
     [ "THREAT_UPDATE_INTERVAL", "d5/d1b/classThreatManager.html#a5ac32f8a857ba324513b637c3bcd507b", null ]
 ];

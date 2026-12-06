@@ -6,7 +6,5 @@ var structboss__isalien =
     [ "JustEngagedWith", "dc/de3/structboss__isalien.html#a719b2b72f86732f90d55efb90dd6a5a5", null ],
     [ "JustSummoned", "dc/de3/structboss__isalien.html#a84a94a1a8889b48cd02d5cb6a205a487", null ],
     [ "Reset", "dc/de3/structboss__isalien.html#a4995c18e2baa62d05717617d0b1e3529", null ],
-    [ "UpdateAI", "dc/de3/structboss__isalien.html#aa067bea34557a4b2fe840ef305852bc0", null ],
-    [ "_phase", "dc/de3/structboss__isalien.html#a954bbd32948e6c416197199d96142056", null ],
-    [ "_scheduler", "dc/de3/structboss__isalien.html#a8eb56a907e3395b9e81588aab7c07ca6", null ]
+    [ "_phase", "dc/de3/structboss__isalien.html#a954bbd32948e6c416197199d96142056", null ]
 ];

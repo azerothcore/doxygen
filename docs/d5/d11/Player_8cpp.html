@@ -354,7 +354,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000046">Todo:</a></b></dt><dd>: this import is not necessary for compilation and marked as unused by the IDE </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000047">Todo:</a></b></dt><dd>: this import is not necessary for compilation and marked as unused by the IDE </dd></dl>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aaba5b1cb73e3834489f98e5f6f0fc6dead5a7499a6c1f3eb27d35f01be67f400c" name="aaba5b1cb73e3834489f98e5f6f0fc6dead5a7499a6c1f3eb27d35f01be67f400c"></a>CHARACTER_FLAG_NONE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aaba5b1cb73e3834489f98e5f6f0fc6dea092d0044d3d9007a2b863daabc208179" name="aaba5b1cb73e3834489f98e5f6f0fc6dea092d0044d3d9007a2b863daabc208179"></a>CHARACTER_FLAG_UNK1&#160;</td><td class="fielddoc"></td></tr>
@@ -477,24 +477,24 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 6095</span>{</div>
-<div class="line"><span class="lineno"> 6096</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.GetNumRows(); ++i)</div>
-<div class="line"><span class="lineno"> 6097</span>    {</div>
-<div class="line"><span class="lineno"> 6098</span>        <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../de/d2f/structFactionTemplateEntry.html">FactionTemplateEntry</a> <span class="keyword">const</span>* factionTemplate = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.LookupEntry(i))</div>
-<div class="line"><span class="lineno"> 6099</span>        {</div>
-<div class="line"><span class="lineno"> 6100</span>            <span class="keywordflow">if</span> (factionTemplate-&gt;faction == factionId)</div>
-<div class="line"><span class="lineno"> 6101</span>                <span class="keywordflow">return</span> factionTemplate;</div>
-<div class="line"><span class="lineno"> 6102</span>        }</div>
-<div class="line"><span class="lineno"> 6103</span>    }</div>
-<div class="line"><span class="lineno"> 6104</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno"> 6105</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 6093</span>{</div>
+<div class="line"><span class="lineno"> 6094</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.GetNumRows(); ++i)</div>
+<div class="line"><span class="lineno"> 6095</span>    {</div>
+<div class="line"><span class="lineno"> 6096</span>        <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../de/d2f/structFactionTemplateEntry.html">FactionTemplateEntry</a> <span class="keyword">const</span>* factionTemplate = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.LookupEntry(i))</div>
+<div class="line"><span class="lineno"> 6097</span>        {</div>
+<div class="line"><span class="lineno"> 6098</span>            <span class="keywordflow">if</span> (factionTemplate-&gt;faction == factionId)</div>
+<div class="line"><span class="lineno"> 6099</span>                <span class="keywordflow">return</span> factionTemplate;</div>
+<div class="line"><span class="lineno"> 6100</span>        }</div>
+<div class="line"><span class="lineno"> 6101</span>    }</div>
+<div class="line"><span class="lineno"> 6102</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno"> 6103</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_ab92b42f7bf8dc60a8d0d92aa9b1ca5a1"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a></div><div class="ttdeci">DBCStorage&lt; FactionTemplateEntry &gt; sFactionTemplateStore(FactionTemplateEntryfmt)</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="astructFactionTemplateEntry_html"><div class="ttname"><a href="../../de/d2f/structFactionTemplateEntry.html">FactionTemplateEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:975</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06108">Player::RewardReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06106">Player::RewardReputation()</a>.</p>
 
 </div>
 </div>
@@ -520,7 +520,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">  154</span>{ 30, 60, 120 };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l12949">Player::CalculateCorpseReclaimDelay()</a>, and <a class="el" href="../../#l12932">Player::GetCorpseReclaimDelay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l12947">Player::CalculateCorpseReclaimDelay()</a>, and <a class="el" href="../../#l12930">Player::GetCorpseReclaimDelay()</a>.</p>
 
 </div>
 </div>
@@ -544,7 +544,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -568,7 +568,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -592,7 +592,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -616,7 +616,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -640,7 +640,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -675,16 +675,16 @@ Variables</h2></td></tr>
 <div class="ttc" id="aPlayer_8h_html_a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1">RUNE_UNHOLY</a></div><div class="ttdeci">@ RUNE_UNHOLY</div><div class="ttdef"><b>Definition</b> Player.h:386</div></div>
 <div class="ttc" id="aPlayer_8h_html_a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3">RUNE_FROST</a></div><div class="ttdeci">@ RUNE_FROST</div><div class="ttdef"><b>Definition</b> Player.h:387</div></div>
 <div class="ttc" id="aPlayer_8h_html_a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2">RUNE_BLOOD</a></div><div class="ttdeci">@ RUNE_BLOOD</div><div class="ttdef"><b>Definition</b> Player.h:385</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">13473</span>{</div>
-<div class="line"><span class="lineno">13474</span>    <span class="comment">/*0*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2">RUNE_BLOOD</a>,</div>
-<div class="line"><span class="lineno">13475</span>    <span class="comment">/*1*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2">RUNE_BLOOD</a>,</div>
-<div class="line"><span class="lineno">13476</span>    <span class="comment">/*2*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1">RUNE_UNHOLY</a>,</div>
-<div class="line"><span class="lineno">13477</span>    <span class="comment">/*3*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1">RUNE_UNHOLY</a>,</div>
-<div class="line"><span class="lineno">13478</span>    <span class="comment">/*4*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3">RUNE_FROST</a>,</div>
-<div class="line"><span class="lineno">13479</span>    <span class="comment">/*5*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3">RUNE_FROST</a></div>
-<div class="line"><span class="lineno">13480</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">13471</span>{</div>
+<div class="line"><span class="lineno">13472</span>    <span class="comment">/*0*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2">RUNE_BLOOD</a>,</div>
+<div class="line"><span class="lineno">13473</span>    <span class="comment">/*1*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11abd91ec8791180e639b46ec80a00318f2">RUNE_BLOOD</a>,</div>
+<div class="line"><span class="lineno">13474</span>    <span class="comment">/*2*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1">RUNE_UNHOLY</a>,</div>
+<div class="line"><span class="lineno">13475</span>    <span class="comment">/*3*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11a217575c5749a3bb8405012ccb1e2d0b1">RUNE_UNHOLY</a>,</div>
+<div class="line"><span class="lineno">13476</span>    <span class="comment">/*4*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3">RUNE_FROST</a>,</div>
+<div class="line"><span class="lineno">13477</span>    <span class="comment">/*5*/</span> <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a2377260993cd4a14aaab6f5771385e11aac83ea76fc61fd2dbae3c946b9f7a6d3">RUNE_FROST</a></div>
+<div class="line"><span class="lineno">13478</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l13482">Player::InitRunes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13480">Player::InitRunes()</a>.</p>
 
 </div>
 </div>
@@ -708,7 +708,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -732,7 +732,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l04462">Player::IsGhouled()</a>, and <a class="el" href="../../#l04468">Player::RemoveGhoul()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04460">Player::IsGhouled()</a>, and <a class="el" href="../../#l04466">Player::RemoveGhoul()</a>.</p>
 
 </div>
 </div>
@@ -756,7 +756,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l13892">Player::HandleFall()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13890">Player::HandleFall()</a>.</p>
 
 </div>
 </div>
@@ -766,7 +766,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_e83c9d0a1780a629eb22febc87da63b1.html">Entities</a></li><li class="navelem"><a class="el" href="../../dir_47dd4bd942ccc740eef16326f5a4c0e4.html">Player</a></li><li class="navelem"><a class="el" href="../../d5/d11/Player_8cpp.html">Player.cpp</a></li>
-    <li class="footer">Generated on Sat Dec 5 2026 15:04:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:12:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

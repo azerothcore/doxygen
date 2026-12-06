@@ -256,7 +256,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00051">_activeCinematicCameraId</a>, <a class="el" href="../../#l00052">_cinematicCamera</a>, <a class="el" href="../../#l00050">_cinematicDiff</a>, <a class="el" href="../../#l00054">_cinematicUpdateTimer</a>, <a class="el" href="../../#l00049">_player</a>, <a class="el" href="../../#l00166">IntervalTimer::Reset()</a>, and <a class="el" href="../../#l01643">Player::UpdateVisibilityForPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00940">WorldSession::HandleCompleteCinematic()</a>, and <a class="el" href="../../#l00077">UpdateCinematic()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00939">WorldSession::HandleCompleteCinematic()</a>, and <a class="el" href="../../#l00077">UpdateCinematic()</a>.</p>
 
 </div>
 </div>
@@ -310,7 +310,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   46</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d26/classCinematicMgr.html#a3c747cf6679bb2533789581fcb09f246">_remoteSightPosition</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l13237">Player::GetSightPosition()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13235">Player::GetSightPosition()</a>.</p>
 
 </div>
 </div>
@@ -338,7 +338,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   42</span>{ <span class="keywordflow">return</span> (<a class="code hl_variable" href="../../d8/d26/classCinematicMgr.html#aceda58e6f506fbefc70292abb0687411">_cinematicCamera</a> != <span class="keyword">nullptr</span>); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l13237">Player::GetSightPosition()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l13235">Player::GetSightPosition()</a>.</p>
 
 </div>
 </div>
@@ -393,12 +393,12 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   36</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_ae2d0342340981e0015a66c4045a9c70c"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ae2d0342340981e0015a66c4045a9c70c">sCinematicSequencesStore</a></div><div class="ttdeci">DBCStorage&lt; CinematicSequencesEntry &gt; sCinematicSequencesStore(CinematicSequencesEntryfmt)</div></div>
 <div class="ttc" id="aclassCinematicMgr_html_afa5c37702ecdb71e09e552b92fa5ad71"><div class="ttname"><a href="../../d8/d26/classCinematicMgr.html#afa5c37702ecdb71e09e552b92fa5ad71">CinematicMgr::SetActiveCinematicCamera</a></div><div class="ttdeci">void SetActiveCinematicCamera(uint32 cinematicCameraId=0)</div><div class="ttdef"><b>Definition</b> CinematicMgr.h:41</div></div>
-<div class="ttc" id="aclassPlayer_html_aa200b1a7e5ba41136515e6ae9d1afe02"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aa200b1a7e5ba41136515e6ae9d1afe02">Player::SendCinematicStart</a></div><div class="ttdeci">void SendCinematicStart(uint32 CinematicSequenceId) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5792</div></div>
+<div class="ttc" id="aclassPlayer_html_aa200b1a7e5ba41136515e6ae9d1afe02"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aa200b1a7e5ba41136515e6ae9d1afe02">Player::SendCinematicStart</a></div><div class="ttdeci">void SendCinematicStart(uint32 CinematicSequenceId) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5790</div></div>
 <div class="ttc" id="astructCinematicSequencesEntry_html"><div class="ttname"><a href="../../d5/d22/structCinematicSequencesEntry.html">CinematicSequencesEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:740</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00049">_player</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ae2d0342340981e0015a66c4045a9c70c">sCinematicSequencesStore</a>, <a class="el" href="../../#l05792">Player::SendCinematicStart()</a>, and <a class="el" href="../../#l00041">SetActiveCinematicCamera()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00049">_player</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ae2d0342340981e0015a66c4045a9c70c">sCinematicSequencesStore</a>, <a class="el" href="../../#l05790">Player::SendCinematicStart()</a>, and <a class="el" href="../../#l00041">SetActiveCinematicCamera()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00132">debug_commandscript::HandleDebugPlayCinematicCommand()</a>, <a class="el" href="../../#l00800">WorldSession::HandlePlayerLoginFromDB()</a>, and <a class="el" href="../../#l01604">GameObject::Use()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00132">debug_commandscript::HandleDebugPlayCinematicCommand()</a>, <a class="el" href="../../#l00800">WorldSession::HandlePlayerLoginFromDB()</a>, and <a class="el" href="../../#l01603">GameObject::Use()</a>.</p>
 
 </div>
 </div>
@@ -450,7 +450,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00051">_activeCinematicCameraId</a>, <a class="el" href="../../#l00052">_cinematicCamera</a>, <a class="el" href="../../#l00050">_cinematicDiff</a>, <a class="el" href="../../#l00054">_cinematicUpdateTimer</a>, <a class="el" href="../../#l00049">_player</a>, <a class="el" href="../../#l00053">_remoteSightPosition</a>, <a class="el" href="../../#l00254">GetFlyByCameras()</a>, <a class="el" href="../../#l00637">WorldObject::GetMap()</a>, <a class="el" href="../../#l00183">Position::IsPositionValid()</a>, <a class="el" href="../../#l00228">Map::LoadGridsInRange()</a>, <a class="el" href="../../#l00030">MAX_VISIBILITY_DISTANCE</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00166">IntervalTimer::Reset()</a>, and <a class="el" href="../../#l01643">Player::UpdateVisibilityForPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00946">WorldSession::HandleNextCinematicCamera()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00945">WorldSession::HandleNextCinematicCamera()</a>.</p>
 
 </div>
 </div>
@@ -730,7 +730,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d26/classCinematicMgr.html">CinematicMgr</a></li>
-    <li class="footer">Generated on Sat Dec 5 2026 15:05:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 6 2026 15:12:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

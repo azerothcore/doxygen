@@ -1,0 +1,12 @@
+var LootRollValidationTest_8cpp =
+[
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a83e7c86a21350b0e3dcc3bcdca88b660", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a01191fdc90b20dc19b77b1a55902501f", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a4858e20e91df8474fa913e4a4f06c492", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a7cd12e0e03f03ee483ed5f61d02f7a39", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#aab1d9fa8ba3c09228a8e2abdb42c63d8", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#af36576461e5ee304d91e8beb171fef76", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#aa3b3ada4cf45a684f63fcfff89d9c66c", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#aa6d8a01994014af55381705d99be86f8", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a4ab2ae8aea0f20f489f92fdc3be2b32b", null ]
+];

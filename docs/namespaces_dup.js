@@ -6,7 +6,12 @@ var namespaces_dup =
       [ "GetAddonInfo", "de/dfb/namespaceAddonMgr.html#a6edf9a462d4afcaff40e69da1e75cca5", null ],
       [ "GetBannedAddons", "de/dfb/namespaceAddonMgr.html#ad7d0938e7463238a86e8c811e1a58800", null ],
       [ "LoadFromDB", "de/dfb/namespaceAddonMgr.html#aaa12f5b754e6b664dbfb2428478bee03", null ],
-      [ "SaveAddon", "de/dfb/namespaceAddonMgr.html#a85021021149b7eb4d78cbe81e43d3d45", null ]
+      [ "ParseAddonsInfo", "de/dfb/namespaceAddonMgr.html#a272acbeaa72c6b2af08e7f30e5658a06", null ],
+      [ "SaveAddon", "de/dfb/namespaceAddonMgr.html#a85021021149b7eb4d78cbe81e43d3d45", null ],
+      [ "WriteAddonsInfo", "de/dfb/namespaceAddonMgr.html#ae61b9ee61f8919835a3450152dd7734c", null ],
+      [ "MaxAddonNameLength", "de/dfb/namespaceAddonMgr.html#ad4f1d531959965f43b2156e4b5f20214", null ],
+      [ "MaxAddonsCount", "de/dfb/namespaceAddonMgr.html#a84d27098b815027c58d7f1f254bb2315", null ],
+      [ "MaxAddonsUncompressedSize", "de/dfb/namespaceAddonMgr.html#a9711c4b7c7a38b7a3d613d1ca4954ec4", null ]
     ] ],
     [ "ADT", "d0/dfa/namespaceADT.html", "d0/dfa/namespaceADT" ],
     [ "advstd", "d3/d7f/namespaceadvstd.html", null ],

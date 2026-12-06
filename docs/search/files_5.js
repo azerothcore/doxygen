@@ -28,5 +28,6 @@ var searchData=
   ['formulascript_2ecpp_25',['FormulaScript.cpp',['../de/d9d/FormulaScript_8cpp.html',1,'']]],
   ['formulascript_2eh_26',['FormulaScript.h',['../de/d45/FormulaScript_8h.html',1,'']]],
   ['formulastest_2ecpp_27',['FormulasTest.cpp',['../d4/d2a/FormulasTest_8cpp.html',1,'']]],
-  ['frostboltpvptest_2ecpp_28',['FrostboltPvPTest.cpp',['../d8/d71/FrostboltPvPTest_8cpp.html',1,'']]]
+  ['friendstatustest_2ecpp_28',['FriendStatusTest.cpp',['../da/d45/FriendStatusTest_8cpp.html',1,'']]],
+  ['frostboltpvptest_2ecpp_29',['FrostboltPvPTest.cpp',['../d8/d71/FrostboltPvPTest_8cpp.html',1,'']]]
 ];

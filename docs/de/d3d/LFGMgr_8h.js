@@ -55,6 +55,7 @@ var LFGMgr_8h =
       [ "LFG_TIME_ROLECHECK", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7ca9515ecdf2873ba8695755161ba20588e", null ],
       [ "LFG_TIME_BOOT", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7ca5c2d973e50a206ed3db55622d9697c0b", null ],
       [ "LFG_TIME_PROPOSAL", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7ca7c25463752da16999540b959230d1905", null ],
+      [ "LFG_TIME_DECLINE_COOLDOWN", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7caa75bca591a03643a42eeca62a0a31b84", null ],
       [ "LFG_QUEUEUPDATE_INTERVAL", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7cac951b3dea36df017f7463d58209b14f2", null ],
       [ "LFG_SPELL_DUNGEON_COOLDOWN", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7ca3ae4cb3e189406d52dcacbb4f110b158", null ],
       [ "LFG_SPELL_DUNGEON_DESERTER", "de/d3d/LFGMgr_8h.html#a2b5cf5a4940992366122159776b67c7cad66eeedac753103a97f53bb7e31ac898", null ],
@@ -114,5 +115,8 @@ var LFGMgr_8h =
       [ "LFG_UPDATE_FLAG_STATUS", "de/d3d/LFGMgr_8h.html#aa797c078b83927ada0678e683e0ef86fa681e478a8a9974b11422e4b00e07aa67", null ],
       [ "LFG_UPDATE_FLAG_BINDED", "de/d3d/LFGMgr_8h.html#aa797c078b83927ada0678e683e0ef86fa08c8de52d41750ba3b8d4681d09c493c", null ]
     ] ],
-    [ "format_as", "de/d3d/LFGMgr_8h.html#a44b05d5c4dd27aa794f6cec4816524b6", null ]
+    [ "format_as", "de/d3d/LFGMgr_8h.html#a44b05d5c4dd27aa794f6cec4816524b6", null ],
+    [ "IsDungeonQueueBlockedByCooldown", "de/d3d/LFGMgr_8h.html#a94e980d2e0a9fd6e8c6dd8ad5ba3768e", null ],
+    [ "ShouldApplyDungeonCooldown", "de/d3d/LFGMgr_8h.html#a13c9068277835cde65a37528e5c96839", null ],
+    [ "ShouldApplyDungeonDeserter", "de/d3d/LFGMgr_8h.html#a9b9c9faa5b8d41e27aaa897c95ba0394", null ]
 ];
