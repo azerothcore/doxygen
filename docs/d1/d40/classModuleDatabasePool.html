@@ -389,11 +389,11 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassModuleDatabasePool_html_a14d8be56ff08285dba59239cace4ed52"><div class="ttname"><a href="../../d1/d40/classModuleDatabasePool.html#a14d8be56ff08285dba59239cace4ed52">ModuleDatabasePool::TryDirectCommitTransaction</a></div><div class="ttdeci">bool TryDirectCommitTransaction(std::shared_ptr&lt; TransactionBase &gt; transaction)</div><div class="ttdef"><b>Definition</b> ModuleDatabasePool.cpp:463</div></div>
 <div class="ttc" id="aclassModuleDatabasePool_html_a6edab0078d605954baa718fd2d326f70"><div class="ttname"><a href="../../d1/d40/classModuleDatabasePool.html#a6edab0078d605954baa718fd2d326f70">ModuleDatabasePool::_connections</a></div><div class="ttdeci">std::array&lt; std::vector&lt; std::unique_ptr&lt; MySQLConnection &gt; &gt;, IDX_SIZE &gt; _connections</div><div class="ttdef"><b>Definition</b> ModuleDatabasePool.h:140</div></div>
 <div class="ttc" id="aclassModuleDatabasePool_html_adad57b48ecb83b117365850d65771607"><div class="ttname"><a href="../../d1/d40/classModuleDatabasePool.html#adad57b48ecb83b117365850d65771607">ModuleDatabasePool::Enqueue</a></div><div class="ttdeci">void Enqueue(SQLOperation *op)</div><div class="ttdef"><b>Definition</b> ModuleDatabasePool.cpp:526</div></div>
-<div class="ttc" id="aclassTransactionCallback_html"><div class="ttname"><a href="../../db/df0/classTransactionCallback.html">TransactionCallback</a></div><div class="ttdef"><b>Definition</b> Transaction.h:110</div></div>
-<div class="ttc" id="aclassTransactionWithResultTask_html"><div class="ttname"><a href="../../d8/d06/classTransactionWithResultTask.html">TransactionWithResultTask</a></div><div class="ttdef"><b>Definition</b> Transaction.h:97</div></div>
-<div class="ttc" id="aclassTransactionWithResultTask_html_a5bc976207b1d695c8e8c052b0eacc7a6"><div class="ttname"><a href="../../d8/d06/classTransactionWithResultTask.html#a5bc976207b1d695c8e8c052b0eacc7a6">TransactionWithResultTask::GetFuture</a></div><div class="ttdeci">TransactionFuture GetFuture()</div><div class="ttdef"><b>Definition</b> Transaction.h:101</div></div>
+<div class="ttc" id="aclassTransactionCallback_html"><div class="ttname"><a href="../../db/df0/classTransactionCallback.html">TransactionCallback</a></div><div class="ttdef"><b>Definition</b> Transaction.h:113</div></div>
+<div class="ttc" id="aclassTransactionWithResultTask_html"><div class="ttname"><a href="../../d8/d06/classTransactionWithResultTask.html">TransactionWithResultTask</a></div><div class="ttdef"><b>Definition</b> Transaction.h:100</div></div>
+<div class="ttc" id="aclassTransactionWithResultTask_html_a5bc976207b1d695c8e8c052b0eacc7a6"><div class="ttname"><a href="../../d8/d06/classTransactionWithResultTask.html#a5bc976207b1d695c8e8c052b0eacc7a6">TransactionWithResultTask::GetFuture</a></div><div class="ttdeci">TransactionFuture GetFuture()</div><div class="ttdef"><b>Definition</b> Transaction.h:104</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00140">_connections</a>, <a class="el" href="../../#l00526">Enqueue()</a>, <a class="el" href="../../#l00101">TransactionWithResultTask::GetFuture()</a>, <a class="el" href="../../#l00050">IDX_ASYNC</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, and <a class="el" href="../../#l00463">TryDirectCommitTransaction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00140">_connections</a>, <a class="el" href="../../#l00526">Enqueue()</a>, <a class="el" href="../../#l00104">TransactionWithResultTask::GetFuture()</a>, <a class="el" href="../../#l00050">IDX_ASYNC</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, and <a class="el" href="../../#l00463">TryDirectCommitTransaction()</a>.</p>
 
 </div>
 </div>
@@ -542,7 +542,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  425</span>    <a class="code hl_function" href="../../d1/d40/classModuleDatabasePool.html#adad57b48ecb83b117365850d65771607">Enqueue</a>(<span class="keyword">new</span> <a class="code hl_class" href="../../dd/d2c/classTransactionTask.html">TransactionTask</a>(transaction));</div>
 <div class="line"><span class="lineno">  426</span>}</div>
 <div class="ttc" id="aclassModuleDatabasePool_html_a08e7e387d0b0ab0413004e3941b7857d"><div class="ttname"><a href="../../d1/d40/classModuleDatabasePool.html#a08e7e387d0b0ab0413004e3941b7857d">ModuleDatabasePool::DirectCommitTransaction</a></div><div class="ttdeci">void DirectCommitTransaction(std::shared_ptr&lt; TransactionBase &gt; transaction)</div><div class="ttdef"><b>Definition</b> ModuleDatabasePool.cpp:458</div></div>
-<div class="ttc" id="aclassTransactionTask_html"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html">TransactionTask</a></div><div class="ttdef"><b>Definition</b> Transaction.h:76</div></div>
+<div class="ttc" id="aclassTransactionTask_html"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html">TransactionTask</a></div><div class="ttdef"><b>Definition</b> Transaction.h:77</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00140">_connections</a>, <a class="el" href="../../#l00458">DirectCommitTransaction()</a>, <a class="el" href="../../#l00526">Enqueue()</a>, <a class="el" href="../../#l00050">IDX_ASYNC</a>, and <a class="el" href="../../#l00157">LOG_DEBUG</a>.</p>
 
@@ -1841,7 +1841,7 @@ template&lt;typename... Args&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/d40/classModuleDatabasePool.html">ModuleDatabasePool</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 15:12:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 7 2026 18:14:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

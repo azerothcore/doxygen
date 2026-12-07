@@ -189,12 +189,15 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../d5/d87/classNetworkThread.html#a0a14312b55cb8a609062eb7decf4dfe5">NetworkThread&lt; WorldSocket &gt;</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   29</span>    {</div>
 <div class="line"><span class="lineno">   30</span>        sock-&gt;SetSendBufferSize(<a class="code hl_define" href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a>.GetApplicationSendBufferSize());</div>
-<div class="line"><span class="lineno">   31</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnSocketOpen(sock);</div>
-<div class="line"><span class="lineno">   32</span>    }</div>
+<div class="line"><span class="lineno">   31</span>        sock-&gt;SetMaxRecvQueuePackets(<a class="code hl_define" href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a>.GetMaxRecvQueuePackets());</div>
+<div class="line"><span class="lineno">   32</span>        sock-&gt;SetMaxRecvQueueBytes(<a class="code hl_define" href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a>.GetMaxRecvQueueBytes());</div>
+<div class="line"><span class="lineno">   33</span>        sock-&gt;SetMaxSendQueueBytes(<a class="code hl_define" href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a>.GetMaxSendQueueBytes());</div>
+<div class="line"><span class="lineno">   34</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnSocketOpen(sock);</div>
+<div class="line"><span class="lineno">   35</span>    }</div>
 <div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:769</div></div>
-<div class="ttc" id="agroup__u2w_html_ga43ae464e29649083953e305b20b3e27f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a></div><div class="ttdeci">#define sWorldSocketMgr</div><div class="ttdef"><b>Definition</b> WorldSocketMgr.h:64</div></div>
+<div class="ttc" id="agroup__u2w_html_ga43ae464e29649083953e305b20b3e27f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#ga43ae464e29649083953e305b20b3e27f">sWorldSocketMgr</a></div><div class="ttdeci">#define sWorldSocketMgr</div><div class="ttdef"><b>Definition</b> WorldSocketMgr.h:71</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>, and <a class="el" href="../../#l00064">sWorldSocketMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>, and <a class="el" href="../../#l00071">sWorldSocketMgr</a>.</p>
 
 </div>
 </div>
@@ -223,9 +226,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d87/classNetworkThread.html#aeb27226da0b65e1cbbad296cf7b0ce9c">NetworkThread&lt; WorldSocket &gt;</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   35</span>    {</div>
-<div class="line"><span class="lineno">   36</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnSocketClose(sock);</div>
-<div class="line"><span class="lineno">   37</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   38</span>    {</div>
+<div class="line"><span class="lineno">   39</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnSocketClose(sock);</div>
+<div class="line"><span class="lineno">   40</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
 
@@ -240,7 +243,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d07/classWorldSocketThread.html">WorldSocketThread</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 15:13:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 7 2026 18:15:00 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

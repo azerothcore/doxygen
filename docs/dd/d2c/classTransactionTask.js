@@ -4,6 +4,7 @@ var classTransactionTask =
     [ "~TransactionTask", "dd/d2c/classTransactionTask.html#a68bc982f025d40bbc3a7323cd8c96786", null ],
     [ "CleanupOnFailure", "dd/d2c/classTransactionTask.html#adc2f1534bce5a7ce198eeeb510fcb533", null ],
     [ "Execute", "dd/d2c/classTransactionTask.html#aa1c1df059d15fe2077ceea5cfb51ba22", null ],
+    [ "GetTransactionForTest", "dd/d2c/classTransactionTask.html#a6327fb711b6f0d4b95d762684f03c6da", null ],
     [ "TryExecute", "dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f", null ],
     [ "DatabaseWorker", "dd/d2c/classTransactionTask.html#ac8984f2167ec797d478f3a771d1c1c3f", null ],
     [ "DatabaseWorkerPool", "dd/d2c/classTransactionTask.html#a5d89109a06fa4fca3057b99bbfa84e58", null ],

@@ -222,6 +222,7 @@ $(document).ready(function(){initNavTree('functions_func_i.html',''); initResiza
 <li>InitPetCreateSpells()&#160;:&#160;<a class="el" href="df/d14/classPet.html#ac6c70dc906ba28d1bc991fdf9a79225f">Pet</a></li>
 <li>InitPoolsForMap()&#160;:&#160;<a class="el" href="d7/d95/classPoolMgr.html#a36a24dbef88794fdf1e0575ff5e0504c">PoolMgr</a></li>
 <li>InitPossessCreateSpells()&#160;:&#160;<a class="el" href="dd/d80/structCharmInfo.html#a50faf63c5963a2714e87da5d38a8a0ab">CharmInfo</a></li>
+<li>InitPreparedStatementSizesForTest()&#160;:&#160;<a class="el" href="d1/d49/classDatabaseWorkerPool.html#a3a67fe5679c9cbd12e4c3d0dbee259cf">DatabaseWorkerPool&lt; T &gt;</a></li>
 <li>InitPrimaryProfessions()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a1a66666fd7d58e8b9f56e8ff434bbd5c">Player</a></li>
 <li>InitRandomBGResetTime()&#160;:&#160;<a class="el" href="d6/d39/classWorld.html#a8b4558c3da23c7cce145423da37800df">World</a></li>
 <li>InitRBACDataForTest()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a17d5723b8a67e35c6f21425d173e006c">WorldSession</a></li>
@@ -612,7 +613,7 @@ $(document).ready(function(){initNavTree('functions_func_i.html',''); initResiza
 <li>IsCivilian()&#160;:&#160;<a class="el" href="db/dd5/classCreature.html#a32635b706d7ca7c3a97ef09f62635a52">Creature</a></li>
 <li>IsClass()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a966607859ce9c9537038b9ca21b9e827">Player</a>, <a class="el" href="df/dd9/classUnit.html#a59bc8d45ae762a93ec02ba32e7adde56">Unit</a></li>
 <li>IsClientControlled()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a5861302a7c0e64113cfc5bc6d5660fa4">Unit</a></li>
-<li>IsClosed()&#160;:&#160;<a class="el" href="d9/df5/classGmTicket.html#a38e5895697bea89970355a9efe1cf336">GmTicket</a>, <a class="el" href="d5/d4d/classIWorld.html#a3d8424194e6c62e0751d34823740b6e4">IWorld</a>, <a class="el" href="d6/d39/classWorld.html#a89cf02bd1531bd59339fd8b46fa95ddd">World</a></li>
+<li>IsClosed()&#160;:&#160;<a class="el" href="d9/df5/classGmTicket.html#a38e5895697bea89970355a9efe1cf336">GmTicket</a>, <a class="el" href="d5/d4d/classIWorld.html#a3d8424194e6c62e0751d34823740b6e4">IWorld</a>, <a class="el" href="d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">Socket&lt; T &gt;</a>, <a class="el" href="d6/d39/classWorld.html#a89cf02bd1531bd59339fd8b46fa95ddd">World</a></li>
 <li>isCluster()&#160;:&#160;<a class="el" href="d9/de4/structnpc__firework_1_1npc__fireworkAI.html#a4b3cdedaa2a57d23bf9f509cabdaff0c">npc_firework::npc_fireworkAI</a></li>
 <li>IsCODPayment()&#160;:&#160;<a class="el" href="d0/d12/structMail.html#a113aef1ace737f4bf119ee9cec9d69bd">Mail</a></li>
 <li>IsColorValid()&#160;:&#160;<a class="el" href="d4/dde/structLinkValidator.html#a5b13574c40a78f28d15e6b11bc7bd5bc">LinkValidator&lt; T &gt;</a>, <a class="el" href="dd/d30/structLinkValidator_3_01LinkTags_1_1achievement_01_4.html#ab291dc8bdb852a8386c2a3d1bd18cfad">LinkValidator&lt; LinkTags::achievement &gt;</a>, <a class="el" href="d2/de7/structLinkValidator_3_01LinkTags_1_1enchant_01_4.html#ad9f1623f6e04696a0e3520d3996170e4">LinkValidator&lt; LinkTags::enchant &gt;</a>, <a class="el" href="d6/d8b/structLinkValidator_3_01LinkTags_1_1found_01_4.html#ae588303fb9610e1f891c1b0ce266e677">LinkValidator&lt; LinkTags::found &gt;</a>, <a class="el" href="d0/d76/structLinkValidator_3_01LinkTags_1_1glyph_01_4.html#a4e2a1ab20d086987429174f41887bc45">LinkValidator&lt; LinkTags::glyph &gt;</a>, <a class="el" href="de/dbf/structLinkValidator_3_01LinkTags_1_1item_01_4.html#a537a2beaa8321095d2d67b8fb655acea">LinkValidator&lt; LinkTags::item &gt;</a>, <a class="el" href="d3/dfb/structLinkValidator_3_01LinkTags_1_1quest_01_4.html#a6fca3f0ea620fbef8ed532ddb26875a0">LinkValidator&lt; LinkTags::quest &gt;</a>, <a class="el" href="d4/d0f/structLinkValidator_3_01LinkTags_1_1spell_01_4.html#a816b3afba97af88a04cd5a724e9b663c">LinkValidator&lt; LinkTags::spell &gt;</a>, <a class="el" href="d2/dec/structLinkValidator_3_01LinkTags_1_1talent_01_4.html#a4bb1cd2a247136daadfa36f85b50a65d">LinkValidator&lt; LinkTags::talent &gt;</a>, <a class="el" href="d1/dc5/structLinkValidator_3_01LinkTags_1_1trade_01_4.html#a075621e69c80c128ec44cfb4f3ba0cf6">LinkValidator&lt; LinkTags::trade &gt;</a></li>
@@ -912,6 +913,7 @@ $(document).ready(function(){initNavTree('functions_func_i.html',''); initResiza
 <li>IsMasterLootCandidate()&#160;:&#160;<a class="el" href="d0/db7/classGroup.html#a2530f0bc041c8c045772eacd9fd9d28f">Group</a></li>
 <li>isMaxLevel()&#160;:&#160;<a class="el" href="df/da7/classBattleground.html#a1d17b3ef05753e1704566c225a71b6a5">Battleground</a></li>
 <li>IsMaxLevel()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a5081fc9429be3a6c53216bab13388335">Player</a></li>
+<li>IsMechanostrikerSideActive()&#160;:&#160;<a class="el" href="d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ac6a4a1f79b87b315f544b1f58cce4007">instance_ulduar::instance_ulduar_InstanceMapScript</a></li>
 <li>IsMedivhPiece()&#160;:&#160;<a class="el" href="d5/d59/structnpc__echo__of__medivh.html#ac6e38bc98f89ea6f6eabaf0321fe6793">npc_echo_of_medivh</a></li>
 <li>IsMember()&#160;:&#160;<a class="el" href="d4/dc6/classArenaTeam.html#a476434191c70822e40edc7d50fe863b0">ArenaTeam</a>, <a class="el" href="d0/db7/classGroup.html#ab58ef93f327bc8a3e328ee48231aa331">Group</a></li>
 <li>IsMenuItemCoded()&#160;:&#160;<a class="el" href="d7/d22/classGossipMenu.html#abbf16fa0780a4ce02f75e379bfefb2b9">GossipMenu</a></li>
@@ -1030,6 +1032,7 @@ $(document).ready(function(){initNavTree('functions_func_i.html',''); initResiza
 <li>IsReady()&#160;:&#160;<a class="el" href="de/d60/classSpellHistory.html#a3282d6a7184a5cb93bb8703ee86fd808">SpellHistory</a></li>
 <li>IsRealmCompleted()&#160;:&#160;<a class="el" href="d6/d38/classAchievementGlobalMgr.html#a5350b38399c758ed6af49d4526b65d5e">AchievementGlobalMgr</a>, <a class="el" href="d6/d41/classAchievementScript.html#abc54c295c1bcad45e21aed99e43a3713">AchievementScript</a>, <a class="el" href="d2/d73/classScriptMgr.html#a3d667e1ad1e7365eee892ca05438ffeb">ScriptMgr</a></li>
 <li>IsRecurringBillingAccount()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a63a3c1e8ca2c2a7ac0f82e485af083aa">WorldSession</a></li>
+<li>IsRecvQueueExceeded()&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a93443c3cbe8e2e5b044efc4a395f3d2c">WorldSession</a></li>
 <li>isReference()&#160;:&#160;<a class="el" href="db/d14/classLootTemplate.html#acdf75466d9f29ff8a4532c4b6e15bd03">LootTemplate</a></li>
 <li>IsRefundable()&#160;:&#160;<a class="el" href="d0/dae/classItem.html#a9299016cce302d89754528f7cb7ffb2d">Item</a></li>
 <li>IsRefundExpired()&#160;:&#160;<a class="el" href="d0/dae/classItem.html#a7cfb96a246263c6c15c75ad6fbfbaad6">Item</a></li>
@@ -1259,7 +1262,7 @@ $(document).ready(function(){initNavTree('functions_func_i.html',''); initResiza
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sun Dec 6 2026 15:13:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 7 2026 18:15:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

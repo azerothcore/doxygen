@@ -12,6 +12,7 @@ var structinstance__ulduar_1_1instance__ulduar__InstanceMapScript =
     [ "GetHodirChest", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a87ae2c847b85ebefd94de5478a5e5cef", null ],
     [ "Initialize", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a566e3c3ddf7e5ccd03cacadc11033782", null ],
     [ "IsEncounterInProgress", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ad03c27a0167ecd9ee2e560c053b040ca", null ],
+    [ "IsMechanostrikerSideActive", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ac6a4a1f79b87b315f544b1f58cce4007", null ],
     [ "Load", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a4f23dac870942ad3216b56b2302b828a", null ],
     [ "OnCreatureCreate", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#acf3803f7c36401f8d07d338deb85f8bf", null ],
     [ "OnCreatureEvade", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a6704fd5d4ec6ffb02947266dbeb2d114", null ],
@@ -28,12 +29,15 @@ var structinstance__ulduar_1_1instance__ulduar__InstanceMapScript =
     [ "SetHodirChestsLootable", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#aed6f74115655b1c9a9adf600bcfed9c1", null ],
     [ "SpawnLeviathanEncounterVehicles", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a5088f3f2083ec3ed5ba3466abea76252", null ],
     [ "SpawnLeviathanOutro", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a37575ff335471f067f019999881e3114", null ],
+    [ "SpawnMechanostrikerPack", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a8f788ba0b709d7fffbd4ec8296f7cd78", null ],
+    [ "SpawnMechanostrikers", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a0bb02deeb43426aab4f5f3d760fc5589", null ],
     [ "SpawnObservationRingKeepers", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ab20ce8718a0d6f94f5959c4f2d4984c3", null ],
     [ "StartLeviathanOutroSequence", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a4b65bbe64dd521b7386501b42fd470e8", null ],
     [ "SummonLeviathanVehicle", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a7762e59797198c5163d3190a3c55cfc3", null ],
     [ "UnlockLeviathanVehicles", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ab5c95c62c2175575486556bd5eb84910", null ],
     [ "Update", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a10e90c445612261f1433d9323d4b6469", null ],
     [ "_algalonArrivalPending", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a74a1d50b0cbd5b760e97da50665157c0", null ],
+    [ "_eastMechanostrikerGUIDs", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a8292ac9822a6df04cb74f4b41f812a6b", null ],
     [ "_events", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a47588681fe4458e29d1867e908c4998b", null ],
     [ "_formationRhydianGUID", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a84fb90d0fb4cfc519db6e4e0e6ed11e7", null ],
     [ "_hmHodir", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#ab77f8f29c1a367e25934f94e2ddf91f7", null ],
@@ -49,5 +53,6 @@ var structinstance__ulduar_1_1instance__ulduar__InstanceMapScript =
     [ "_leviathanVehiclesUsable", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#aaa3315b262109938f69f6186fe49fdfc", null ],
     [ "_leviathanVisualTowers", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a6ac97df295fdc05b815ccf064d9a26e9", null ],
     [ "_mimironTramUsed", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a5cde0ab5d71242b2f84915f873f46ce2", null ],
-    [ "_repairSGUID", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a2e4fba6a0015e0603ed822a6e1c45de8", null ]
+    [ "_repairSGUID", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a2e4fba6a0015e0603ed822a6e1c45de8", null ],
+    [ "_westMechanostrikerGUIDs", "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a3a0877b8abc335d4f16c38a364085897", null ]
 ];

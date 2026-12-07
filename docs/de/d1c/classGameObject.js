@@ -14,6 +14,7 @@ var classGameObject =
     [ "AIM_Initialize", "de/d1c/classGameObject.html#a8f6ba2c32e1d8902a990dc2cbe5379df", null ],
     [ "AllowSaveToDB", "de/d1c/classGameObject.html#afacf7f1516a6ef175df34000b77e884d", null ],
     [ "BuildValuesUpdate", "de/d1c/classGameObject.html#ac032e3c7ec5f874056b0c55721d7ae32", null ],
+    [ "CanBeUsedDirectlyBy", "de/d1c/classGameObject.html#ac4743648a3b1eec271d1cb6d74d72745", null ],
     [ "CastSpell", "de/d1c/classGameObject.html#a2d36878d7fbf5224e7d8ed39f19206b4", null ],
     [ "CastSpell", "de/d1c/classGameObject.html#a3c2e6f90e1053441c5d356f4a7a7693b", null ],
     [ "CastSpell", "de/d1c/classGameObject.html#aed838a67a319d91cd06c3930dab81bb2", null ],

@@ -42,6 +42,7 @@ var Player_8cpp =
       [ "CHARACTER_FLAG_UNK32", "d5/d11/Player_8cpp.html#aaba5b1cb73e3834489f98e5f6f0fc6deaf4b59210a530d6a1c19fb816841c2258", null ]
     ] ],
     [ "GetAnyFactionTemplateForFaction", "d5/d11/Player_8cpp.html#aaf34abebbe803c845754a0b3d9d408f4", null ],
+    [ "IsRefundableVendorItem", "d5/d11/Player_8cpp.html#ac5468fb9661594e90395d36444dc7969", null ],
     [ "copseReclaimDelay", "d5/d11/Player_8cpp.html#abc12a88106c15ea8ca079d4ddcf9c620", null ],
     [ "FALL_DIST_TOLERANCE", "d5/d11/Player_8cpp.html#a608826e28f0ce8115a83401a8b919cd7", null ],
     [ "FALL_DMG_EQU_INTERCEPT", "d5/d11/Player_8cpp.html#ac63379cd87b9dfd031f82a5dd4d8678d", null ],

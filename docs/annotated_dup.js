@@ -562,7 +562,8 @@ var annotated_dup =
         [ "Hyperlinks", "dc/d97/structWorldPackets_1_1Strings_1_1Hyperlinks.html", "dc/d97/structWorldPackets_1_1Strings_1_1Hyperlinks" ],
         [ "NoHyperlinks", "d9/d29/structWorldPackets_1_1Strings_1_1NoHyperlinks.html", "d9/d29/structWorldPackets_1_1Strings_1_1NoHyperlinks" ],
         [ "RawBytes", "d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html", "d5/d76/structWorldPackets_1_1Strings_1_1RawBytes" ],
-        [ "Utf8", "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html", "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8" ]
+        [ "Utf8", "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html", "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8" ],
+        [ "Utf8Length", "d7/d54/structWorldPackets_1_1Strings_1_1Utf8Length.html", "d7/d54/structWorldPackets_1_1Strings_1_1Utf8Length" ]
       ] ],
       [ "Totem", "d7/d5c/namespaceWorldPackets_1_1Totem.html", [
         [ "TotemCreated", "d1/d48/classWorldPackets_1_1Totem_1_1TotemCreated.html", "d1/d48/classWorldPackets_1_1Totem_1_1TotemCreated" ],
@@ -753,6 +754,7 @@ var annotated_dup =
     [ "AreaTrigger_at_scent_larkorwi", "da/d3b/classAreaTrigger__at__scent__larkorwi.html", "da/d3b/classAreaTrigger__at__scent__larkorwi" ],
     [ "AreaTrigger_at_sentry_point", "d6/dab/classAreaTrigger__at__sentry__point.html", "d6/dab/classAreaTrigger__at__sentry__point" ],
     [ "AreaTrigger_at_stormwright_shelf", "d7/d48/classAreaTrigger__at__stormwright__shelf.html", "d7/d48/classAreaTrigger__at__stormwright__shelf" ],
+    [ "AreaTrigger_at_ulduar_mechanostriker_spawn", "dc/daa/classAreaTrigger__at__ulduar__mechanostriker__spawn.html", "dc/daa/classAreaTrigger__at__ulduar__mechanostriker__spawn" ],
     [ "AreaTriggerScript", "d3/d57/classAreaTriggerScript.html", "d3/d57/classAreaTriggerScript" ],
     [ "AreaTriggerTeleport", "d5/da7/structAreaTriggerTeleport.html", "d5/da7/structAreaTriggerTeleport" ],
     [ "Arena", "d6/d32/classArena.html", "d6/d32/classArena" ],
@@ -2068,6 +2070,7 @@ var annotated_dup =
     [ "LootGroupInvalidSelector", "db/ded/structLootGroupInvalidSelector.html", "db/ded/structLootGroupInvalidSelector" ],
     [ "LootItem", "db/d72/structLootItem.html", "db/d72/structLootItem" ],
     [ "LootItemStorage", "d5/db8/classLootItemStorage.html", "d5/db8/classLootItemStorage" ],
+    [ "LootItemStorageTest", "d5/d18/classLootItemStorageTest.html", "d5/d18/classLootItemStorageTest" ],
     [ "LootScript", "da/dbd/classLootScript.html", "da/dbd/classLootScript" ],
     [ "LootStore", "d1/de0/classLootStore.html", "d1/de0/classLootStore" ],
     [ "LootStoreItem", "d6/d79/structLootStoreItem.html", "d6/d79/structLootStoreItem" ],
@@ -4088,6 +4091,7 @@ var annotated_dup =
     [ "spell_item_power_circle", "d7/d53/classspell__item__power__circle.html", "d7/d53/classspell__item__power__circle" ],
     [ "spell_item_powerful_anti_venom", "d2/dbe/classspell__item__powerful__anti__venom.html", "d2/dbe/classspell__item__powerful__anti__venom" ],
     [ "spell_item_proc_below_pct_damaged", "d5/df9/classspell__item__proc__below__pct__damaged.html", "d5/df9/classspell__item__proc__below__pct__damaged" ],
+    [ "spell_item_proc_on_hot_cast", "d6/dff/classspell__item__proc__on__hot__cast.html", "d6/dff/classspell__item__proc__on__hot__cast" ],
     [ "spell_item_purified_shard_of_the_scale", "d6/d90/classspell__item__purified__shard__of__the__scale.html", "d6/d90/classspell__item__purified__shard__of__the__scale" ],
     [ "spell_item_purify_helboar_meat", "d8/d40/classspell__item__purify__helboar__meat.html", "d8/d40/classspell__item__purify__helboar__meat" ],
     [ "spell_item_pygmy_oil", "da/d74/classspell__item__pygmy__oil.html", "da/d74/classspell__item__pygmy__oil" ],

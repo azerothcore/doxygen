@@ -6,6 +6,7 @@ var classTransactionBase =
     [ "Append", "d1/df7/classTransactionBase.html#aa0a81814abe26d456018c3bc9153cd4d", null ],
     [ "AppendPreparedStatement", "d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f", null ],
     [ "Cleanup", "d1/df7/classTransactionBase.html#a35e0ce11de325a1b286d90a2936d4aa3", null ],
+    [ "GetQueriesForTest", "d1/df7/classTransactionBase.html#a23ff65208037e405ffc7161fc00932c6", null ],
     [ "GetSize", "d1/df7/classTransactionBase.html#a261ad9d7423562ccbe2cac6d75c203bd", null ],
     [ "DatabaseWorkerPool", "d1/df7/classTransactionBase.html#a5d89109a06fa4fca3057b99bbfa84e58", null ],
     [ "ModuleDatabasePool", "d1/df7/classTransactionBase.html#aaeb95f0085e90a3270c273b1873a587d", null ],

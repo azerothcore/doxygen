@@ -159,6 +159,7 @@ var Battleground_8h =
       [ "SPELL_SPIRIT_OF_COMPETITION_PARTICIPANT", "d3/dcf/Battleground_8h.html#ab34783939c140297c9d0c3fb18a5024ea215d25d95dd0e794e6a0bc5d796a3593", null ],
       [ "SPELL_SPIRIT_OF_COMPETITION_WINNER", "d3/dcf/Battleground_8h.html#ab34783939c140297c9d0c3fb18a5024ead07abb84199c4f2954a050e411c61d48", null ]
     ] ],
+    [ "AREA_SPIRIT_HEALER_RANGE", "d3/dcf/Battleground_8h.html#ad898af14499a72f191a0e0330c1fa6fc", null ],
     [ "BG_STARTING_EVENT_COUNT", "d3/dcf/Battleground_8h.html#ad52f89016e62a2e840d6f6d901f45fcb", null ],
     [ "Buff_Entries", "d3/dcf/Battleground_8h.html#a191ff549bae459a9cb89c0ab97383998", null ]
 ];

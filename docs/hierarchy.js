@@ -414,6 +414,7 @@ var hierarchy =
         [ "spell_item_pet_healing", "df/dfc/classspell__item__pet__healing.html", null ],
         [ "spell_item_power_circle", "d7/d53/classspell__item__power__circle.html", null ],
         [ "spell_item_proc_below_pct_damaged", "d5/df9/classspell__item__proc__below__pct__damaged.html", null ],
+        [ "spell_item_proc_on_hot_cast", "d6/dff/classspell__item__proc__on__hot__cast.html", null ],
         [ "spell_item_purified_shard_of_the_scale", "d6/d90/classspell__item__purified__shard__of__the__scale.html", null ],
         [ "spell_item_restless_strength", "d7/da4/classspell__item__restless__strength.html", null ],
         [ "spell_item_rocket_chicken", "df/d8b/classspell__item__rocket__chicken.html", null ],
@@ -3822,6 +3823,7 @@ var hierarchy =
         [ "AreaTrigger_at_scent_larkorwi", "da/d3b/classAreaTrigger__at__scent__larkorwi.html", null ],
         [ "AreaTrigger_at_sentry_point", "d6/dab/classAreaTrigger__at__sentry__point.html", null ],
         [ "AreaTrigger_at_stormwright_shelf", "d7/d48/classAreaTrigger__at__stormwright__shelf.html", null ],
+        [ "AreaTrigger_at_ulduar_mechanostriker_spawn", "dc/daa/classAreaTrigger__at__ulduar__mechanostriker__spawn.html", null ],
         [ "OnlyOnceAreaTriggerScript", "d7/d4b/classOnlyOnceAreaTriggerScript.html", [
           [ "at_hol_hall_of_watchers", "d9/d2c/classat__hol__hall__of__watchers.html", null ],
           [ "at_icc_spire_frostwyrm", "d4/df1/classat__icc__spire__frostwyrm.html", null ],
@@ -4762,12 +4764,11 @@ var hierarchy =
     ] ],
     [ "WorldPackets::String< MaxBytesWithoutNullTerminator, Validators >", "db/de2/classWorldPackets_1_1String.html", null ],
     [ "WorldPackets::String< 100 >", "db/de2/classWorldPackets_1_1String.html", null ],
-    [ "WorldPackets::String< 128, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
-    [ "WorldPackets::String< 15, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
-    [ "WorldPackets::String< 16, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
-    [ "WorldPackets::String< 31, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
+    [ "WorldPackets::String< 128 *4, WorldPackets::Strings::Utf8Length< 128 >, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
+    [ "WorldPackets::String< 15 *4, WorldPackets::Strings::Utf8Length< 15 >, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
+    [ "WorldPackets::String< 31 *4, WorldPackets::Strings::Utf8Length< 31 >, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
     [ "WorldPackets::String< 48 >", "db/de2/classWorldPackets_1_1String.html", null ],
-    [ "WorldPackets::String< 500, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
+    [ "WorldPackets::String< 500 *4, WorldPackets::Strings::Utf8Length< 500 >, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
     [ "StringCompareLessI_T", "d1/d28/structStringCompareLessI__T.html", null ],
     [ "StringTransaction", "da/d95/classStringTransaction.html", null ],
     [ "SummonList", "d6/df5/classSummonList.html", null ],
@@ -4822,6 +4823,7 @@ var hierarchy =
       [ "GameObjectSummonGroupTest", "de/d0c/classGameObjectSummonGroupTest.html", null ],
       [ "HolidayDateCalculatorTest", "d5/d72/classHolidayDateCalculatorTest.html", null ],
       [ "IntegrationTestFixture", "d2/de4/classIntegrationTestFixture.html", [
+        [ "LootItemStorageTest", "d5/d18/classLootItemStorageTest.html", null ],
         [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
         [ "SkillConditionEvaluationTest", "db/d4b/classSkillConditionEvaluationTest.html", null ],
         [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ],
@@ -6232,6 +6234,7 @@ var hierarchy =
     ] ],
     [ "ObjectPosSelector::UsedPos", "d9/dd7/structObjectPosSelector_1_1UsedPos.html", null ],
     [ "WorldPackets::Strings::Utf8", "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html", null ],
+    [ "WorldPackets::Strings::Utf8Length< MaxCharacters >", "d7/d54/structWorldPackets_1_1Strings_1_1Utf8Length.html", null ],
     [ "VampiricBiteTargetSelector", "d8/d86/structVampiricBiteTargetSelector.html", null ],
     [ "std::variant", null, [
       [ "Acore::ChatCommands::Variant< T1, Ts >", "d5/d8c/structAcore_1_1ChatCommands_1_1Variant.html", null ]

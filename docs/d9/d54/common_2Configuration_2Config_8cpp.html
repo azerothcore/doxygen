@@ -126,6 +126,7 @@ $(document).ready(function(){initNavTree('d9/d54/common_2Configuration_2Config_8
 <code>#include &lt;mutex&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 <code>#include &lt;unordered_set&gt;</code><br />
+<code>#include &lt;boost/dll/runtime_symbol_info.hpp&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -195,58 +196,58 @@ template&lt;&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  602</span>{</div>
-<div class="line"><span class="lineno">  603</span>    <span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr = _configOptions.find(name);</div>
-<div class="line"><span class="lineno">  604</span>    <span class="keywordtype">bool</span> notFound = itr == _configOptions.end();</div>
-<div class="line"><span class="lineno">  605</span>    <span class="keyword">auto</span> envVarName = GetEnvVarName(name);</div>
-<div class="line"><span class="lineno">  606</span>    <a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;std::string&gt;</a> envVar = <a class="code hl_function" href="../../d9/d54/common_2Configuration_2Config_8cpp.html#aa22b6bcf6d5dd7e02cab1b0aea10bbee">GetEnvFromCache</a>(name, envVarName);</div>
-<div class="line"><span class="lineno">  607</span>    <span class="keywordflow">if</span> (envVar)</div>
-<div class="line"><span class="lineno">  608</span>    {</div>
-<div class="line"><span class="lineno">  609</span>        <span class="comment">// If showLogs and this key/value pair wasn&#39;t found in the currently saved config</span></div>
-<div class="line"><span class="lineno">  610</span>        <span class="keywordflow">if</span> (showLogs &amp;&amp; (notFound || itr-&gt;second != envVar-&gt;c_str()))</div>
-<div class="line"><span class="lineno">  611</span>        {</div>
-<div class="line"><span class="lineno">  612</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt; Config: Found config value &#39;{}&#39; from environment variable &#39;{}&#39;.&quot;</span>, name, envVarName);</div>
-<div class="line"><span class="lineno">  613</span>            AddKey(name, *envVar, <span class="stringliteral">&quot;ENVIRONMENT&quot;</span>, <span class="keyword">false</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  614</span>        }</div>
-<div class="line"><span class="lineno">  615</span> </div>
-<div class="line"><span class="lineno">  616</span>        <span class="keywordflow">return</span> *envVar;</div>
-<div class="line"><span class="lineno">  617</span>    }</div>
-<div class="line"><span class="lineno">  618</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (notFound)</div>
-<div class="line"><span class="lineno">  619</span>    {</div>
-<div class="line"><span class="lineno">  620</span>        <span class="keywordflow">if</span> (showLogs)</div>
-<div class="line"><span class="lineno">  621</span>        {</div>
-<div class="line"><span class="lineno">  622</span>            <span class="keywordtype">bool</span> isCritical = _criticalConfigOptions.find(name) != _criticalConfigOptions.end();</div>
-<div class="line"><span class="lineno">  623</span>            <a class="code hl_enumeration" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3">ConfigSeverity</a> severity = isCritical ? _policy.criticalOptionSeverity : _policy.missingOptionSeverity;</div>
-<div class="line"><span class="lineno">  624</span> </div>
-<div class="line"><span class="lineno">  625</span>            <span class="keywordflow">if</span> (isCritical)</div>
-<div class="line"><span class="lineno">  626</span>            {</div>
-<div class="line"><span class="lineno">  627</span>                LogWithSeverity(severity, _filename,</div>
-<div class="line"><span class="lineno">  628</span>                    <span class="stringliteral">&quot;&gt; Config:\n\nFATAL ERROR: Missing property {} in config file {}, add \&quot;{} = {}\&quot; to this file or define &#39;{}&#39; as an environment variable.\n\nYour server cannot start without this option!&quot;</span>,</div>
-<div class="line"><span class="lineno">  629</span>                    name, _filename, name, def, envVarName);</div>
-<div class="line"><span class="lineno">  630</span>            }</div>
-<div class="line"><span class="lineno">  631</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  632</span>            {</div>
-<div class="line"><span class="lineno">  633</span>                std::string configs = _filename;</div>
-<div class="line"><span class="lineno">  634</span>                <span class="keywordflow">if</span> (!_moduleConfigFiles.empty())</div>
-<div class="line"><span class="lineno">  635</span>                    configs += <span class="stringliteral">&quot; or module config&quot;</span>;</div>
-<div class="line"><span class="lineno">  636</span> </div>
-<div class="line"><span class="lineno">  637</span>                LogWithSeverity(severity, _filename,</div>
-<div class="line"><span class="lineno">  638</span>                    <span class="stringliteral">&quot;&gt; Config: Missing property {} in config file {}, add \&quot;{} = {}\&quot; to this file or define &#39;{}&#39; as an environment variable.&quot;</span>,</div>
-<div class="line"><span class="lineno">  639</span>                    name, configs, name, def, envVarName);</div>
-<div class="line"><span class="lineno">  640</span>            }</div>
-<div class="line"><span class="lineno">  641</span>        }</div>
-<div class="line"><span class="lineno">  642</span> </div>
-<div class="line"><span class="lineno">  643</span>        <span class="keywordflow">return</span> def;</div>
-<div class="line"><span class="lineno">  644</span>    }</div>
-<div class="line"><span class="lineno">  645</span> </div>
-<div class="line"><span class="lineno">  646</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  647</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  606</span>{</div>
+<div class="line"><span class="lineno">  607</span>    <span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr = _configOptions.find(name);</div>
+<div class="line"><span class="lineno">  608</span>    <span class="keywordtype">bool</span> notFound = itr == _configOptions.end();</div>
+<div class="line"><span class="lineno">  609</span>    <span class="keyword">auto</span> envVarName = GetEnvVarName(name);</div>
+<div class="line"><span class="lineno">  610</span>    <a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;std::string&gt;</a> envVar = <a class="code hl_function" href="../../d9/d54/common_2Configuration_2Config_8cpp.html#aa22b6bcf6d5dd7e02cab1b0aea10bbee">GetEnvFromCache</a>(name, envVarName);</div>
+<div class="line"><span class="lineno">  611</span>    <span class="keywordflow">if</span> (envVar)</div>
+<div class="line"><span class="lineno">  612</span>    {</div>
+<div class="line"><span class="lineno">  613</span>        <span class="comment">// If showLogs and this key/value pair wasn&#39;t found in the currently saved config</span></div>
+<div class="line"><span class="lineno">  614</span>        <span class="keywordflow">if</span> (showLogs &amp;&amp; (notFound || itr-&gt;second != envVar-&gt;c_str()))</div>
+<div class="line"><span class="lineno">  615</span>        {</div>
+<div class="line"><span class="lineno">  616</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt; Config: Found config value &#39;{}&#39; from environment variable &#39;{}&#39;.&quot;</span>, name, envVarName);</div>
+<div class="line"><span class="lineno">  617</span>            AddKey(name, *envVar, <span class="stringliteral">&quot;ENVIRONMENT&quot;</span>, <span class="keyword">false</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  618</span>        }</div>
+<div class="line"><span class="lineno">  619</span> </div>
+<div class="line"><span class="lineno">  620</span>        <span class="keywordflow">return</span> *envVar;</div>
+<div class="line"><span class="lineno">  621</span>    }</div>
+<div class="line"><span class="lineno">  622</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (notFound)</div>
+<div class="line"><span class="lineno">  623</span>    {</div>
+<div class="line"><span class="lineno">  624</span>        <span class="keywordflow">if</span> (showLogs)</div>
+<div class="line"><span class="lineno">  625</span>        {</div>
+<div class="line"><span class="lineno">  626</span>            <span class="keywordtype">bool</span> isCritical = _criticalConfigOptions.find(name) != _criticalConfigOptions.end();</div>
+<div class="line"><span class="lineno">  627</span>            <a class="code hl_enumeration" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3">ConfigSeverity</a> severity = isCritical ? _policy.criticalOptionSeverity : _policy.missingOptionSeverity;</div>
+<div class="line"><span class="lineno">  628</span> </div>
+<div class="line"><span class="lineno">  629</span>            <span class="keywordflow">if</span> (isCritical)</div>
+<div class="line"><span class="lineno">  630</span>            {</div>
+<div class="line"><span class="lineno">  631</span>                LogWithSeverity(severity, _filename,</div>
+<div class="line"><span class="lineno">  632</span>                    <span class="stringliteral">&quot;&gt; Config:\n\nFATAL ERROR: Missing property {} in config file {}, add \&quot;{} = {}\&quot; to this file or define &#39;{}&#39; as an environment variable.\n\nYour server cannot start without this option!&quot;</span>,</div>
+<div class="line"><span class="lineno">  633</span>                    name, _filename, name, def, envVarName);</div>
+<div class="line"><span class="lineno">  634</span>            }</div>
+<div class="line"><span class="lineno">  635</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  636</span>            {</div>
+<div class="line"><span class="lineno">  637</span>                std::string configs = _filename;</div>
+<div class="line"><span class="lineno">  638</span>                <span class="keywordflow">if</span> (!_moduleConfigFiles.empty())</div>
+<div class="line"><span class="lineno">  639</span>                    configs += <span class="stringliteral">&quot; or module config&quot;</span>;</div>
+<div class="line"><span class="lineno">  640</span> </div>
+<div class="line"><span class="lineno">  641</span>                LogWithSeverity(severity, _filename,</div>
+<div class="line"><span class="lineno">  642</span>                    <span class="stringliteral">&quot;&gt; Config: Missing property {} in config file {}, add \&quot;{} = {}\&quot; to this file or define &#39;{}&#39; as an environment variable.&quot;</span>,</div>
+<div class="line"><span class="lineno">  643</span>                    name, configs, name, def, envVarName);</div>
+<div class="line"><span class="lineno">  644</span>            }</div>
+<div class="line"><span class="lineno">  645</span>        }</div>
+<div class="line"><span class="lineno">  646</span> </div>
+<div class="line"><span class="lineno">  647</span>        <span class="keywordflow">return</span> def;</div>
+<div class="line"><span class="lineno">  648</span>    }</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  651</span>}</div>
 <div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:153</div></div>
 <div class="ttc" id="aOptional_8h_html_aaf8f4d77efd311ec7818ab421294ef82"><div class="ttname"><a href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a></div><div class="ttdeci">std::optional&lt; T &gt; Optional</div><div class="ttdoc">Optional helper class to wrap optional values within.</div><div class="ttdef"><b>Definition</b> Optional.h:24</div></div>
-<div class="ttc" id="acommon_2Configuration_2Config_8cpp_html_aa22b6bcf6d5dd7e02cab1b0aea10bbee"><div class="ttname"><a href="../../d9/d54/common_2Configuration_2Config_8cpp.html#aa22b6bcf6d5dd7e02cab1b0aea10bbee">GetEnvFromCache</a></div><div class="ttdeci">Optional&lt; std::string &gt; GetEnvFromCache(std::string const &amp;configName, std::string const &amp;envVarName)</div><div class="ttdef"><b>Definition</b> Config.cpp:489</div></div>
+<div class="ttc" id="acommon_2Configuration_2Config_8cpp_html_aa22b6bcf6d5dd7e02cab1b0aea10bbee"><div class="ttname"><a href="../../d9/d54/common_2Configuration_2Config_8cpp.html#aa22b6bcf6d5dd7e02cab1b0aea10bbee">GetEnvFromCache</a></div><div class="ttdeci">Optional&lt; std::string &gt; GetEnvFromCache(std::string const &amp;configName, std::string const &amp;envVarName)</div><div class="ttdef"><b>Definition</b> Config.cpp:493</div></div>
 <div class="ttc" id="acommon_2Configuration_2Config_8h_html_a05eaca858744a1f9f0e309e7867383e3"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3">ConfigSeverity</a></div><div class="ttdeci">ConfigSeverity</div><div class="ttdef"><b>Definition</b> Config.h:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00039">ConfigPolicy::criticalOptionSeverity</a>, <a class="el" href="../../#l00489">GetEnvFromCache()</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, and <a class="el" href="../../#l00038">ConfigPolicy::missingOptionSeverity</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00039">ConfigPolicy::criticalOptionSeverity</a>, <a class="el" href="../../#l00493">GetEnvFromCache()</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, and <a class="el" href="../../#l00038">ConfigPolicy::missingOptionSeverity</a>.</p>
 
 </div>
 </div>
@@ -275,27 +276,27 @@ template&lt;&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  490</span>{</div>
-<div class="line"><span class="lineno">  491</span>    <span class="keyword">auto</span> foundInCache = _envVarCache.find(envVarName);</div>
-<div class="line"><span class="lineno">  492</span>    <a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;std::string&gt;</a> foundInEnv;</div>
-<div class="line"><span class="lineno">  493</span>    <span class="comment">// If it&#39;s not in the cache</span></div>
-<div class="line"><span class="lineno">  494</span>    <span class="keywordflow">if</span> (foundInCache == _envVarCache.end())</div>
-<div class="line"><span class="lineno">  495</span>    {</div>
-<div class="line"><span class="lineno">  496</span>        <span class="comment">// Check the env itself</span></div>
-<div class="line"><span class="lineno">  497</span>        foundInEnv = EnvVarForIniKey(configName);</div>
-<div class="line"><span class="lineno">  498</span>        <span class="keywordflow">if</span> (foundInEnv)</div>
-<div class="line"><span class="lineno">  499</span>        {</div>
-<div class="line"><span class="lineno">  500</span>            <span class="comment">// If it&#39;s found in the env, put it in the cache</span></div>
-<div class="line"><span class="lineno">  501</span>            _envVarCache.emplace(envVarName, *foundInEnv);</div>
-<div class="line"><span class="lineno">  502</span>        }</div>
-<div class="line"><span class="lineno">  503</span>        <span class="comment">// Return the result of checking env</span></div>
-<div class="line"><span class="lineno">  504</span>        <span class="keywordflow">return</span> foundInEnv;</div>
-<div class="line"><span class="lineno">  505</span>    }</div>
-<div class="line"><span class="lineno">  506</span> </div>
-<div class="line"><span class="lineno">  507</span>    <span class="keywordflow">return</span> foundInCache-&gt;second;</div>
-<div class="line"><span class="lineno">  508</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  494</span>{</div>
+<div class="line"><span class="lineno">  495</span>    <span class="keyword">auto</span> foundInCache = _envVarCache.find(envVarName);</div>
+<div class="line"><span class="lineno">  496</span>    <a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;std::string&gt;</a> foundInEnv;</div>
+<div class="line"><span class="lineno">  497</span>    <span class="comment">// If it&#39;s not in the cache</span></div>
+<div class="line"><span class="lineno">  498</span>    <span class="keywordflow">if</span> (foundInCache == _envVarCache.end())</div>
+<div class="line"><span class="lineno">  499</span>    {</div>
+<div class="line"><span class="lineno">  500</span>        <span class="comment">// Check the env itself</span></div>
+<div class="line"><span class="lineno">  501</span>        foundInEnv = EnvVarForIniKey(configName);</div>
+<div class="line"><span class="lineno">  502</span>        <span class="keywordflow">if</span> (foundInEnv)</div>
+<div class="line"><span class="lineno">  503</span>        {</div>
+<div class="line"><span class="lineno">  504</span>            <span class="comment">// If it&#39;s found in the env, put it in the cache</span></div>
+<div class="line"><span class="lineno">  505</span>            _envVarCache.emplace(envVarName, *foundInEnv);</div>
+<div class="line"><span class="lineno">  506</span>        }</div>
+<div class="line"><span class="lineno">  507</span>        <span class="comment">// Return the result of checking env</span></div>
+<div class="line"><span class="lineno">  508</span>        <span class="keywordflow">return</span> foundInEnv;</div>
+<div class="line"><span class="lineno">  509</span>    }</div>
+<div class="line"><span class="lineno">  510</span> </div>
+<div class="line"><span class="lineno">  511</span>    <span class="keywordflow">return</span> foundInCache-&gt;second;</div>
+<div class="line"><span class="lineno">  512</span>}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00601">ConfigMgr::GetValueDefault&lt; std::string &gt;()</a>, and <a class="el" href="../../#l00534">ConfigMgr::GetValueDefault()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00605">ConfigMgr::GetValueDefault&lt; std::string &gt;()</a>, and <a class="el" href="../../#l00538">ConfigMgr::GetValueDefault()</a>.</p>
 
 </div>
 </div>
@@ -305,7 +306,7 @@ template&lt;&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1070012e9e40376f8468ff0aa5b77c71.html">common</a></li><li class="navelem"><a class="el" href="../../dir_e8df728d6a6e829c2d0f8060a021b576.html">Configuration</a></li><li class="navelem"><a class="el" href="../../d9/d54/common_2Configuration_2Config_8cpp.html">Config.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 15:12:18 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 7 2026 18:13:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

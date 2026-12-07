@@ -124,6 +124,7 @@ var spell__item_8cpp =
     [ "spell_item_darkmoon_card_greatness", "db/da7/classspell__item__darkmoon__card__greatness.html", "db/da7/classspell__item__darkmoon__card__greatness" ],
     [ "spell_item_death_choice", "de/d6c/classspell__item__death__choice.html", "de/d6c/classspell__item__death__choice" ],
     [ "spell_item_trinket_stack< StackSpell, TriggerSpell >", "d5/d26/classspell__item__trinket__stack.html", "d5/d26/classspell__item__trinket__stack" ],
+    [ "spell_item_proc_on_hot_cast", "d6/dff/classspell__item__proc__on__hot__cast.html", "d6/dff/classspell__item__proc__on__hot__cast" ],
     [ "spell_item_soul_preserver", "de/d0e/classspell__item__soul__preserver.html", "de/d0e/classspell__item__soul__preserver" ],
     [ "spell_item_charm_witch_doctor", "d0/d5c/classspell__item__charm__witch__doctor.html", "d0/d5c/classspell__item__charm__witch__doctor" ],
     [ "spell_item_lifegiving_gem", "d5/d34/classspell__item__lifegiving__gem.html", "d5/d34/classspell__item__lifegiving__gem" ],
@@ -723,6 +724,7 @@ var spell__item_8cpp =
       [ "NPC_VENOMHIDE_HATCHLING", "db/d6e/spell__item_8cpp.html#a97fa30f86b938886a3f3790bc8d66846a261d99f1be2393dea82ceaf237878deb", null ]
     ] ],
     [ "AddSC_item_spell_scripts", "db/d6e/spell__item_8cpp.html#a7c83be18daa3cdaab096b0caf49520a2", null ],
+    [ "IsDamageHealOrHoTCast", "db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb", null ],
     [ "WeatherForcast", "db/d6e/spell__item_8cpp.html#a06a241fe0c846d04b962a53fb6dc0d43", null ],
     [ "CreateFortuneSpells", "db/d6e/spell__item_8cpp.html#aebeab6810ce34d1a4abf52cdec763a65", null ]
 ];

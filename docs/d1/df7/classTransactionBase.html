@@ -141,6 +141,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aa0a81814abe26d456018c3bc9153cd4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a261ad9d7423562ccbe2cac6d75c203bd" id="r_a261ad9d7423562ccbe2cac6d75c203bd"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#a261ad9d7423562ccbe2cac6d75c203bd">GetSize</a> () const</td></tr>
 <tr class="separator:a261ad9d7423562ccbe2cac6d75c203bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23ff65208037e405ffc7161fc00932c6" id="r_a23ff65208037e405ffc7161fc00932c6"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> &gt; const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#a23ff65208037e405ffc7161fc00932c6">GetQueriesForTest</a> () const</td></tr>
+<tr class="separator:a23ff65208037e405ffc7161fc00932c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -249,12 +251,12 @@ Friends</h2></td></tr>
 <div class="line"><span class="lineno">   38</span>    <a class="code hl_variable" href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">m_queries</a>.emplace_back(data);</div>
 <div class="line"><span class="lineno">   39</span>}</div>
 <div class="ttc" id="aSQLOperation_8h_html_abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a"><div class="ttname"><a href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a">SQL_ELEMENT_RAW</a></div><div class="ttdeci">@ SQL_ELEMENT_RAW</div><div class="ttdef"><b>Definition</b> SQLOperation.h:28</div></div>
-<div class="ttc" id="aclassTransactionBase_html_a156f1a8316358c05285778e5734eade1"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">TransactionBase::m_queries</a></div><div class="ttdeci">std::vector&lt; SQLElementData &gt; m_queries</div><div class="ttdef"><b>Definition</b> Transaction.h:56</div></div>
+<div class="ttc" id="aclassTransactionBase_html_a156f1a8316358c05285778e5734eade1"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">TransactionBase::m_queries</a></div><div class="ttdeci">std::vector&lt; SQLElementData &gt; m_queries</div><div class="ttdef"><b>Definition</b> Transaction.h:57</div></div>
 <div class="ttc" id="astructSQLElementData_html"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html">SQLElementData</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:34</div></div>
 <div class="ttc" id="astructSQLElementData_html_ae5400b2932fe1a8c514c38fb6bab392f"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html#ae5400b2932fe1a8c514c38fb6bab392f">SQLElementData::element</a></div><div class="ttdeci">std::variant&lt; PreparedStatementBase *, std::string &gt; element</div><div class="ttdef"><b>Definition</b> SQLOperation.h:35</div></div>
 <div class="ttc" id="astructSQLElementData_html_afb3f8dc82da740b1aaae165cb6a5b218"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html#afb3f8dc82da740b1aaae165cb6a5b218">SQLElementData::type</a></div><div class="ttdeci">SQLElementDataType type</div><div class="ttdef"><b>Definition</b> SQLOperation.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00035">SQLElementData::element</a>, <a class="el" href="../../#l00056">m_queries</a>, <a class="el" href="../../#l00028">SQL_ELEMENT_RAW</a>, and <a class="el" href="../../#l00036">SQLElementData::type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00035">SQLElementData::element</a>, <a class="el" href="../../#l00057">m_queries</a>, <a class="el" href="../../#l00028">SQL_ELEMENT_RAW</a>, and <a class="el" href="../../#l00036">SQLElementData::type</a>.</p>
 
 </div>
 </div>
@@ -334,7 +336,7 @@ template&lt;typename... Args&gt; </div>
 <div class="line"><span class="lineno">   48</span>}</div>
 <div class="ttc" id="aSQLOperation_8h_html_abb4a6cfcce013f18b29779f1f435e627af61734e97ffd411ebb8f4275ea05600d"><div class="ttname"><a href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627af61734e97ffd411ebb8f4275ea05600d">SQL_ELEMENT_PREPARED</a></div><div class="ttdeci">@ SQL_ELEMENT_PREPARED</div><div class="ttdef"><b>Definition</b> SQLOperation.h:29</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00068">Transaction&lt; T &gt;::Append()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00069">Transaction&lt; T &gt;::Append()</a>.</p>
 
 </div>
 </div>
@@ -408,10 +410,36 @@ template&lt;typename... Args&gt; </div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 <div class="ttc" id="aLog_8h_html_a0e09b50c268dc6897a1c70aa46de936e"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a0e09b50c268dc6897a1c70aa46de936e">LOG_FATAL</a></div><div class="ttdeci">#define LOG_FATAL(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:141</div></div>
 <div class="ttc" id="aclassPreparedStatementBase_html"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:68</div></div>
-<div class="ttc" id="aclassTransactionBase_html_aa82af96128bfcee997423a54396d40d4"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#aa82af96128bfcee997423a54396d40d4">TransactionBase::_cleanedUp</a></div><div class="ttdeci">bool _cleanedUp</div><div class="ttdef"><b>Definition</b> Transaction.h:59</div></div>
+<div class="ttc" id="aclassTransactionBase_html_aa82af96128bfcee997423a54396d40d4"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#aa82af96128bfcee997423a54396d40d4">TransactionBase::_cleanedUp</a></div><div class="ttdeci">bool _cleanedUp</div><div class="ttdef"><b>Definition</b> Transaction.h:60</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00059">_cleanedUp</a>, <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00141">LOG_FATAL</a>, <a class="el" href="../../#l00056">m_queries</a>, <a class="el" href="../../#l00029">SQL_ELEMENT_PREPARED</a>, and <a class="el" href="../../#l00028">SQL_ELEMENT_RAW</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">_cleanedUp</a>, <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00141">LOG_FATAL</a>, <a class="el" href="../../#l00057">m_queries</a>, <a class="el" href="../../#l00029">SQL_ELEMENT_PREPARED</a>, and <a class="el" href="../../#l00028">SQL_ELEMENT_RAW</a>.</p>
 
+</div>
+</div>
+<a id="a23ff65208037e405ffc7161fc00932c6" name="a23ff65208037e405ffc7161fc00932c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23ff65208037e405ffc7161fc00932c6">&#9670;&#160;</a></span>GetQueriesForTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> &gt; const  &amp; TransactionBase::GetQueriesForTest </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   52</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">m_queries</a>; }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a261ad9d7423562ccbe2cac6d75c203bd" name="a261ad9d7423562ccbe2cac6d75c203bd"></a>
@@ -551,7 +579,7 @@ template&lt;typename T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   59</span>{<span class="keyword">false</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00050">Cleanup()</a>.</p>
 
@@ -591,7 +619,7 @@ template&lt;typename T &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 15:13:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 7 2026 18:14:56 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

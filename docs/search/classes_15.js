@@ -42,5 +42,6 @@ var searchData=
   ['updateworldstate_39',['UpdateWorldState',['../d1/d02/classWorldPackets_1_1WorldState_1_1UpdateWorldState.html',1,'WorldPackets::WorldState']]],
   ['usedpos_40',['UsedPos',['../d9/dd7/structObjectPosSelector_1_1UsedPos.html',1,'ObjectPosSelector']]],
   ['utf8_41',['Utf8',['../d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html',1,'WorldPackets::Strings']]],
-  ['utherbatteredhiltevent_42',['UtherBatteredHiltEvent',['../d7/d6b/classUtherBatteredHiltEvent.html',1,'']]]
+  ['utf8length_42',['Utf8Length',['../d7/d54/structWorldPackets_1_1Strings_1_1Utf8Length.html',1,'WorldPackets::Strings']]],
+  ['utherbatteredhiltevent_43',['UtherBatteredHiltEvent',['../d7/d6b/classUtherBatteredHiltEvent.html',1,'']]]
 ];
