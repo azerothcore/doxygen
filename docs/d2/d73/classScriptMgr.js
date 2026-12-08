@@ -379,6 +379,7 @@ var classScriptMgr =
     [ "OnPlayerGetMaxPersonalArenaRatingRequirement", "d2/d73/classScriptMgr.html#a27aad39f58f1ebba5f813db05344157d", null ],
     [ "OnPlayerGetMaxSkillValue", "d2/d73/classScriptMgr.html#a8d5980664ef79667d90ab64f656a6020", null ],
     [ "OnPlayerGetMaxSkillValueForLevel", "d2/d73/classScriptMgr.html#a57d719f0bcf7df9ba03b7df6ead8c554", null ],
+    [ "OnPlayerGetQuestMinLevel", "d2/d73/classScriptMgr.html#aaa4ab27f8a76f96a0aabda9d9277e507", null ],
     [ "OnPlayerGetQuestRate", "d2/d73/classScriptMgr.html#ad84c12ef3faa14e72a646f85c63e4c79", null ],
     [ "OnPlayerGetReputationPriceDiscount", "d2/d73/classScriptMgr.html#a8a6d2104f5e56dac4977f6155d8a3a9c", null ],
     [ "OnPlayerGetReputationPriceDiscount", "d2/d73/classScriptMgr.html#a8c3a44d736b205744db67a5f7e53ba71", null ],

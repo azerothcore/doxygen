@@ -1,5 +1,6 @@
 var AddonsInfoTest_8cpp =
 [
+    [ "AddonStoreTest", "d0/ddd/classAddonStoreTest.html", "d0/ddd/classAddonStoreTest" ],
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#ab6fe21b970d2d1cf072820c021533971", null ],
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a3e9cb597642899a11c312d3bf78ba995", null ],
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a835c220325b5bd2907f33f8e6071d791", null ],
@@ -15,5 +16,10 @@ var AddonsInfoTest_8cpp =
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a57b073d0ee1b3dcd93d16ffc4bbb1111", null ],
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a73ff7cb41bfe1f8698b9aa732af5eb4b", null ],
     [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#ac42dd1d9f718b7d59107f5e0c7f353cc", null ],
-    [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a6816930d977a6582a4c3dc9bcefb81dd", null ]
+    [ "TEST", "df/d02/AddonsInfoTest_8cpp.html#a6816930d977a6582a4c3dc9bcefb81dd", null ],
+    [ "TEST_F", "df/d02/AddonsInfoTest_8cpp.html#aee8b8a50aa5fa2d7d9defb81b0ea9c6f", null ],
+    [ "TEST_F", "df/d02/AddonsInfoTest_8cpp.html#ad265acd1d782b106b440c2d91af4f6a5", null ],
+    [ "TEST_F", "df/d02/AddonsInfoTest_8cpp.html#a1e32e1583075dfee02bf37c39b9d90c3", null ],
+    [ "TEST_F", "df/d02/AddonsInfoTest_8cpp.html#a122396964e13d3a2d40a05ac74e1c8c4", null ],
+    [ "TEST_F", "df/d02/AddonsInfoTest_8cpp.html#a1bb3358d93e2a5e4a54faab246530e2f", null ]
 ];

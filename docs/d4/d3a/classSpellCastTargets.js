@@ -29,6 +29,7 @@ var classSpellCastTargets =
     [ "HasDstChannel", "d4/d3a/classSpellCastTargets.html#a15689f36c7d61860bb6940eb98a64ea5", null ],
     [ "HasSrc", "d4/d3a/classSpellCastTargets.html#a41a17f4f01188675d365ecb2b4db98bb", null ],
     [ "HasTraj", "d4/d3a/classSpellCastTargets.html#a45632eab24f67bdbfdbf3ea72751f53e", null ],
+    [ "IsValidTrajectory", "d4/d3a/classSpellCastTargets.html#a098a0243f96c11156c0dbdb0051e98e9", null ],
     [ "ModDst", "d4/d3a/classSpellCastTargets.html#a26ba5e0447fd2177dd32e8907fc086ab", null ],
     [ "ModDst", "d4/d3a/classSpellCastTargets.html#a6c2d8069df1fa686494bc552741dab78", null ],
     [ "ModSrc", "d4/d3a/classSpellCastTargets.html#ade0adf5ac613b5cadb186433b8e53a84", null ],

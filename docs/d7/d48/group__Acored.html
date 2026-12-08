@@ -294,120 +294,126 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  125</span>        ::rl_completer_word_break_characters = &amp;BLANK;</div>
 <div class="line"><span class="lineno">  126</span>    }</div>
 <div class="line"><span class="lineno">  127</span>    ::rl_event_hook = &amp;Acore::Impl::Readline::cli_hook_func;</div>
-<div class="line"><span class="lineno">  128</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  129</span> </div>
-<div class="line"><span class="lineno">  130</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<span class="stringliteral">&quot;BeepAtStart&quot;</span>, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  131</span>        printf(<span class="stringliteral">&quot;\a&quot;</span>); <span class="comment">// \a = Alert</span></div>
-<div class="line"><span class="lineno">  132</span> </div>
-<div class="line"><span class="lineno">  133</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">  134</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<span class="stringliteral">&quot;FlashAtStart&quot;</span>, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  135</span>    {</div>
-<div class="line"><span class="lineno">  136</span>        FLASHWINFO fInfo;</div>
-<div class="line"><span class="lineno">  137</span>        fInfo.cbSize = <span class="keyword">sizeof</span>(FLASHWINFO);</div>
-<div class="line"><span class="lineno">  138</span>        fInfo.dwFlags = FLASHW_TRAY | FLASHW_TIMERNOFG;</div>
-<div class="line"><span class="lineno">  139</span>        fInfo.hwnd = GetConsoleWindow();</div>
-<div class="line"><span class="lineno">  140</span>        fInfo.uCount = 0;</div>
-<div class="line"><span class="lineno">  141</span>        fInfo.dwTimeout = 0;</div>
-<div class="line"><span class="lineno">  142</span>        FlashWindowEx(&amp;fInfo);</div>
-<div class="line"><span class="lineno">  143</span>    }</div>
-<div class="line"><span class="lineno">  144</span> </div>
-<div class="line"><span class="lineno">  145</span>    <span class="comment">// Get console input handle once for reading commands</span></div>
-<div class="line"><span class="lineno">  146</span>    HANDLE hStdIn = GetStdHandle(STD_INPUT_HANDLE);</div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">if</span> (hStdIn == INVALID_HANDLE_VALUE)</div>
-<div class="line"><span class="lineno">  148</span>    {</div>
-<div class="line"><span class="lineno">  149</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;Failed to get console input handle&quot;</span>);</div>
-<div class="line"><span class="lineno">  150</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  151</span>    }</div>
-<div class="line"><span class="lineno">  152</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  153</span> </div>
-<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">while</span> (!<a class="code hl_function" href="../../d6/d39/classWorld.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a>())</div>
-<div class="line"><span class="lineno">  156</span>    {</div>
-<div class="line"><span class="lineno">  157</span>        fflush(stdout);</div>
-<div class="line"><span class="lineno">  158</span> </div>
-<div class="line"><span class="lineno">  159</span>        std::string command;</div>
-<div class="line"><span class="lineno">  160</span> </div>
-<div class="line"><span class="lineno">  161</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">  162</span> </div>
-<div class="line"><span class="lineno">  163</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> checkedConsole = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> isRealConsole = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  165</span> </div>
-<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">if</span> (!checkedConsole)</div>
-<div class="line"><span class="lineno">  167</span>        {</div>
-<div class="line"><span class="lineno">  168</span>            DWORD mode = 0;</div>
-<div class="line"><span class="lineno">  169</span>            isRealConsole = GetConsoleMode(hStdIn, &amp;mode);</div>
-<div class="line"><span class="lineno">  170</span>            checkedConsole = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  171</span>        }</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">if</span> (isRealConsole)</div>
-<div class="line"><span class="lineno">  174</span>        {</div>
-<div class="line"><span class="lineno">  175</span>            <span class="comment">// ===== Real Windows Console =====</span></div>
-<div class="line"><span class="lineno">  176</span>            <span class="keywordtype">wchar_t</span> commandbuf[256];</div>
-<div class="line"><span class="lineno">  177</span>            DWORD charsRead = 0;</div>
+<div class="line"><span class="lineno">  128</span>    <span class="comment">// SIGINT and SIGTERM are handled in Main.cpp. Readline&#39;s own handlers would</span></div>
+<div class="line"><span class="lineno">  129</span>    <span class="comment">// take them while it waits for input and raise them again with kill(), and</span></div>
+<div class="line"><span class="lineno">  130</span>    <span class="comment">// another thread may only take that signal after readline has put its</span></div>
+<div class="line"><span class="lineno">  131</span>    <span class="comment">// handlers back. Under a debugger that happens nearly every time, and the</span></div>
+<div class="line"><span class="lineno">  132</span>    <span class="comment">// shutdown can hang for minutes.</span></div>
+<div class="line"><span class="lineno">  133</span>    ::rl_catch_signals = 0;</div>
+<div class="line"><span class="lineno">  134</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  135</span> </div>
+<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<span class="stringliteral">&quot;BeepAtStart&quot;</span>, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  137</span>        printf(<span class="stringliteral">&quot;\a&quot;</span>); <span class="comment">// \a = Alert</span></div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
+<div class="line"><span class="lineno">  140</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<span class="stringliteral">&quot;FlashAtStart&quot;</span>, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  141</span>    {</div>
+<div class="line"><span class="lineno">  142</span>        FLASHWINFO fInfo;</div>
+<div class="line"><span class="lineno">  143</span>        fInfo.cbSize = <span class="keyword">sizeof</span>(FLASHWINFO);</div>
+<div class="line"><span class="lineno">  144</span>        fInfo.dwFlags = FLASHW_TRAY | FLASHW_TIMERNOFG;</div>
+<div class="line"><span class="lineno">  145</span>        fInfo.hwnd = GetConsoleWindow();</div>
+<div class="line"><span class="lineno">  146</span>        fInfo.uCount = 0;</div>
+<div class="line"><span class="lineno">  147</span>        fInfo.dwTimeout = 0;</div>
+<div class="line"><span class="lineno">  148</span>        FlashWindowEx(&amp;fInfo);</div>
+<div class="line"><span class="lineno">  149</span>    }</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="comment">// Get console input handle once for reading commands</span></div>
+<div class="line"><span class="lineno">  152</span>    HANDLE hStdIn = GetStdHandle(STD_INPUT_HANDLE);</div>
+<div class="line"><span class="lineno">  153</span>    <span class="keywordflow">if</span> (hStdIn == INVALID_HANDLE_VALUE)</div>
+<div class="line"><span class="lineno">  154</span>    {</div>
+<div class="line"><span class="lineno">  155</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;Failed to get console input handle&quot;</span>);</div>
+<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  157</span>    }</div>
+<div class="line"><span class="lineno">  158</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  161</span>    <span class="keywordflow">while</span> (!<a class="code hl_function" href="../../d6/d39/classWorld.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a>())</div>
+<div class="line"><span class="lineno">  162</span>    {</div>
+<div class="line"><span class="lineno">  163</span>        fflush(stdout);</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>        std::string command;</div>
+<div class="line"><span class="lineno">  166</span> </div>
+<div class="line"><span class="lineno">  167</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
+<div class="line"><span class="lineno">  168</span> </div>
+<div class="line"><span class="lineno">  169</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> checkedConsole = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  170</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> isRealConsole = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">if</span> (!checkedConsole)</div>
+<div class="line"><span class="lineno">  173</span>        {</div>
+<div class="line"><span class="lineno">  174</span>            DWORD mode = 0;</div>
+<div class="line"><span class="lineno">  175</span>            isRealConsole = GetConsoleMode(hStdIn, &amp;mode);</div>
+<div class="line"><span class="lineno">  176</span>            checkedConsole = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  177</span>        }</div>
 <div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>            <span class="keywordflow">if</span> (ReadConsoleW(hStdIn, commandbuf,</div>
-<div class="line"><span class="lineno">  180</span>                <span class="keyword">sizeof</span>(commandbuf) / <span class="keyword">sizeof</span>(<span class="keywordtype">wchar_t</span>) - 1,</div>
-<div class="line"><span class="lineno">  181</span>                &amp;charsRead, <span class="keyword">nullptr</span>))</div>
-<div class="line"><span class="lineno">  182</span>            {</div>
-<div class="line"><span class="lineno">  183</span>                <span class="keywordflow">if</span> (charsRead &gt; 0)</div>
-<div class="line"><span class="lineno">  184</span>                {</div>
-<div class="line"><span class="lineno">  185</span>                    commandbuf[charsRead] = L<span class="charliteral">&#39;\0&#39;</span>;</div>
-<div class="line"><span class="lineno">  186</span>                    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a>(commandbuf, charsRead, command))</div>
-<div class="line"><span class="lineno">  187</span>                    {</div>
-<div class="line"><span class="lineno">  188</span>                        <a class="code hl_function" href="../../d7/d48/group__Acored.html#ga6553c1ff0337c88fb9f9d94a97f49b9a">PrintCliPrefix</a>();</div>
-<div class="line"><span class="lineno">  189</span>                        <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  190</span>                    }</div>
-<div class="line"><span class="lineno">  191</span>                }</div>
-<div class="line"><span class="lineno">  192</span>            }</div>
-<div class="line"><span class="lineno">  193</span>        }</div>
-<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  195</span>        {</div>
-<div class="line"><span class="lineno">  196</span>            <span class="comment">// ===== Redirected input (pipe) =====</span></div>
-<div class="line"><span class="lineno">  197</span>            <span class="keywordflow">if</span> (!std::getline(std::cin, command))</div>
-<div class="line"><span class="lineno">  198</span>            {</div>
-<div class="line"><span class="lineno">  199</span>                <a class="code hl_function" href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a>(<a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999">SHUTDOWN_EXIT_CODE</a>);</div>
-<div class="line"><span class="lineno">  200</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  201</span>            }</div>
-<div class="line"><span class="lineno">  202</span>        }</div>
-<div class="line"><span class="lineno">  203</span> </div>
-<div class="line"><span class="lineno">  204</span><span class="preprocessor">#else</span></div>
-<div class="line"><span class="lineno">  205</span>        <span class="keywordtype">char</span>* command_str = readline(<a class="code hl_variable" href="../../d7/d48/group__Acored.html#ga77eabd925e8f9aa379616b264e287cea">CLI_PREFIX</a>);</div>
-<div class="line"><span class="lineno">  206</span>        ::rl_bind_key(<span class="charliteral">&#39;\t&#39;</span>, ::rl_complete);</div>
-<div class="line"><span class="lineno">  207</span>        <span class="keywordflow">if</span> (command_str != <span class="keyword">nullptr</span>)</div>
-<div class="line"><span class="lineno">  208</span>        {</div>
-<div class="line"><span class="lineno">  209</span>            command = command_str;</div>
-<div class="line"><span class="lineno">  210</span>            free(command_str);</div>
-<div class="line"><span class="lineno">  211</span>        }</div>
-<div class="line"><span class="lineno">  212</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">if</span> (!command.empty())</div>
-<div class="line"><span class="lineno">  215</span>        {</div>
-<div class="line"><span class="lineno">  216</span>            std::size_t nextLineIndex = command.find_first_of(<span class="stringliteral">&quot;\r\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  217</span>            <span class="keywordflow">if</span> (nextLineIndex != std::string::npos)</div>
-<div class="line"><span class="lineno">  218</span>            {</div>
-<div class="line"><span class="lineno">  219</span>                <span class="keywordflow">if</span> (nextLineIndex == 0)</div>
-<div class="line"><span class="lineno">  220</span>                {</div>
-<div class="line"><span class="lineno">  221</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">  222</span>                    <a class="code hl_function" href="../../d7/d48/group__Acored.html#ga6553c1ff0337c88fb9f9d94a97f49b9a">PrintCliPrefix</a>();</div>
-<div class="line"><span class="lineno">  223</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  224</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  225</span>                }</div>
-<div class="line"><span class="lineno">  226</span> </div>
-<div class="line"><span class="lineno">  227</span>                command.erase(nextLineIndex);</div>
-<div class="line"><span class="lineno">  228</span>            }</div>
-<div class="line"><span class="lineno">  229</span> </div>
-<div class="line"><span class="lineno">  230</span>            fflush(stdout);</div>
-<div class="line"><span class="lineno">  231</span>            <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;QueueCliCommand(<span class="keyword">new</span> <a class="code hl_struct" href="../../de/d80/structCliCommandHolder.html">CliCommandHolder</a>(<span class="keyword">nullptr</span>, command.c_str(), &amp;<a class="code hl_function" href="../../d7/d48/group__Acored.html#gacf6bc075c8e41c95b5633526721136ce">utf8print</a>, &amp;<a class="code hl_function" href="../../d7/d48/group__Acored.html#gaf86bc63df807e80b7a14688e48340fea">commandFinished</a>));</div>
-<div class="line"><span class="lineno">  232</span><span class="preprocessor">#if AC_PLATFORM != AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">  233</span>            add_history(command.c_str());</div>
-<div class="line"><span class="lineno">  234</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  235</span>        }</div>
-<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (feof(stdin))</div>
-<div class="line"><span class="lineno">  237</span>        {</div>
-<div class="line"><span class="lineno">  238</span>            <a class="code hl_function" href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a>(<a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999">SHUTDOWN_EXIT_CODE</a>);</div>
-<div class="line"><span class="lineno">  239</span>        }</div>
-<div class="line"><span class="lineno">  240</span>    }</div>
-<div class="line"><span class="lineno">  241</span>}</div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:145</div></div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">if</span> (isRealConsole)</div>
+<div class="line"><span class="lineno">  180</span>        {</div>
+<div class="line"><span class="lineno">  181</span>            <span class="comment">// ===== Real Windows Console =====</span></div>
+<div class="line"><span class="lineno">  182</span>            <span class="keywordtype">wchar_t</span> commandbuf[256];</div>
+<div class="line"><span class="lineno">  183</span>            DWORD charsRead = 0;</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>            <span class="keywordflow">if</span> (ReadConsoleW(hStdIn, commandbuf,</div>
+<div class="line"><span class="lineno">  186</span>                <span class="keyword">sizeof</span>(commandbuf) / <span class="keyword">sizeof</span>(<span class="keywordtype">wchar_t</span>) - 1,</div>
+<div class="line"><span class="lineno">  187</span>                &amp;charsRead, <span class="keyword">nullptr</span>))</div>
+<div class="line"><span class="lineno">  188</span>            {</div>
+<div class="line"><span class="lineno">  189</span>                <span class="keywordflow">if</span> (charsRead &gt; 0)</div>
+<div class="line"><span class="lineno">  190</span>                {</div>
+<div class="line"><span class="lineno">  191</span>                    commandbuf[charsRead] = L<span class="charliteral">&#39;\0&#39;</span>;</div>
+<div class="line"><span class="lineno">  192</span>                    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a>(commandbuf, charsRead, command))</div>
+<div class="line"><span class="lineno">  193</span>                    {</div>
+<div class="line"><span class="lineno">  194</span>                        <a class="code hl_function" href="../../d7/d48/group__Acored.html#ga6553c1ff0337c88fb9f9d94a97f49b9a">PrintCliPrefix</a>();</div>
+<div class="line"><span class="lineno">  195</span>                        <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  196</span>                    }</div>
+<div class="line"><span class="lineno">  197</span>                }</div>
+<div class="line"><span class="lineno">  198</span>            }</div>
+<div class="line"><span class="lineno">  199</span>        }</div>
+<div class="line"><span class="lineno">  200</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  201</span>        {</div>
+<div class="line"><span class="lineno">  202</span>            <span class="comment">// ===== Redirected input (pipe) =====</span></div>
+<div class="line"><span class="lineno">  203</span>            <span class="keywordflow">if</span> (!std::getline(std::cin, command))</div>
+<div class="line"><span class="lineno">  204</span>            {</div>
+<div class="line"><span class="lineno">  205</span>                <a class="code hl_function" href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a>(<a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999">SHUTDOWN_EXIT_CODE</a>);</div>
+<div class="line"><span class="lineno">  206</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  207</span>            }</div>
+<div class="line"><span class="lineno">  208</span>        }</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span><span class="preprocessor">#else</span></div>
+<div class="line"><span class="lineno">  211</span>        <span class="keywordtype">char</span>* command_str = readline(<a class="code hl_variable" href="../../d7/d48/group__Acored.html#ga77eabd925e8f9aa379616b264e287cea">CLI_PREFIX</a>);</div>
+<div class="line"><span class="lineno">  212</span>        ::rl_bind_key(<span class="charliteral">&#39;\t&#39;</span>, ::rl_complete);</div>
+<div class="line"><span class="lineno">  213</span>        <span class="keywordflow">if</span> (command_str != <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">  214</span>        {</div>
+<div class="line"><span class="lineno">  215</span>            command = command_str;</div>
+<div class="line"><span class="lineno">  216</span>            free(command_str);</div>
+<div class="line"><span class="lineno">  217</span>        }</div>
+<div class="line"><span class="lineno">  218</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">if</span> (!command.empty())</div>
+<div class="line"><span class="lineno">  221</span>        {</div>
+<div class="line"><span class="lineno">  222</span>            std::size_t nextLineIndex = command.find_first_of(<span class="stringliteral">&quot;\r\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  223</span>            <span class="keywordflow">if</span> (nextLineIndex != std::string::npos)</div>
+<div class="line"><span class="lineno">  224</span>            {</div>
+<div class="line"><span class="lineno">  225</span>                <span class="keywordflow">if</span> (nextLineIndex == 0)</div>
+<div class="line"><span class="lineno">  226</span>                {</div>
+<div class="line"><span class="lineno">  227</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
+<div class="line"><span class="lineno">  228</span>                    <a class="code hl_function" href="../../d7/d48/group__Acored.html#ga6553c1ff0337c88fb9f9d94a97f49b9a">PrintCliPrefix</a>();</div>
+<div class="line"><span class="lineno">  229</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  230</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  231</span>                }</div>
+<div class="line"><span class="lineno">  232</span> </div>
+<div class="line"><span class="lineno">  233</span>                command.erase(nextLineIndex);</div>
+<div class="line"><span class="lineno">  234</span>            }</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>            fflush(stdout);</div>
+<div class="line"><span class="lineno">  237</span>            <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;QueueCliCommand(<span class="keyword">new</span> <a class="code hl_struct" href="../../de/d80/structCliCommandHolder.html">CliCommandHolder</a>(<span class="keyword">nullptr</span>, command.c_str(), &amp;<a class="code hl_function" href="../../d7/d48/group__Acored.html#gacf6bc075c8e41c95b5633526721136ce">utf8print</a>, &amp;<a class="code hl_function" href="../../d7/d48/group__Acored.html#gaf86bc63df807e80b7a14688e48340fea">commandFinished</a>));</div>
+<div class="line"><span class="lineno">  238</span><span class="preprocessor">#if AC_PLATFORM != AC_PLATFORM_WINDOWS</span></div>
+<div class="line"><span class="lineno">  239</span>            add_history(command.c_str());</div>
+<div class="line"><span class="lineno">  240</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  241</span>        }</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (feof(stdin))</div>
+<div class="line"><span class="lineno">  243</span>        {</div>
+<div class="line"><span class="lineno">  244</span>            <a class="code hl_function" href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a>(<a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999">SHUTDOWN_EXIT_CODE</a>);</div>
+<div class="line"><span class="lineno">  245</span>        }</div>
+<div class="line"><span class="lineno">  246</span>    }</div>
+<div class="line"><span class="lineno">  247</span>}</div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
 <div class="ttc" id="aUtil_8cpp_html_a5302f395421817e94da66c7535b22e18"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a></div><div class="ttdeci">bool WStrToUtf8(wchar_t const *wstr, std::size_t size, std::string &amp;utf8str)</div><div class="ttdef"><b>Definition</b> Util.cpp:333</div></div>
 <div class="ttc" id="aclassWorld_html_ab0c53f76dd85fb0f2dcfc29b33291d9d"><div class="ttname"><a href="../../d6/d39/classWorld.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a></div><div class="ttdeci">static void StopNow(uint8 exitcode)</div><div class="ttdef"><b>Definition</b> World.h:195</div></div>
 <div class="ttc" id="aclassWorld_html_ae1716f62b00fe8ba87a92850bf4d054c"><div class="ttname"><a href="../../d6/d39/classWorld.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a></div><div class="ttdeci">static bool IsStopped()</div><div class="ttdef"><b>Definition</b> World.h:196</div></div>
@@ -420,7 +426,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="agroup__world_html_gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999"><div class="ttname"><a href="../../df/d17/group__world.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf18aae50edbb1083eb3b45656b52f999">SHUTDOWN_EXIT_CODE</a></div><div class="ttdeci">@ SHUTDOWN_EXIT_CODE</div><div class="ttdef"><b>Definition</b> World.h:53</div></div>
 <div class="ttc" id="astructCliCommandHolder_html"><div class="ttname"><a href="../../de/d80/structCliCommandHolder.html">CliCommandHolder</a></div><div class="ttdoc">Storage class for commands issued for delayed execution.</div><div class="ttdef"><b>Definition</b> IWorld.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00039">CLI_PREFIX</a>, <a class="el" href="../../#l00089">commandFinished()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00041">PrintCliPrefix()</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00053">SHUTDOWN_EXIT_CODE</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00077">utf8print()</a>, and <a class="el" href="../../#l00333">WStrToUtf8()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00039">CLI_PREFIX</a>, <a class="el" href="../../#l00089">commandFinished()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00041">PrintCliPrefix()</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00053">SHUTDOWN_EXIT_CODE</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00077">utf8print()</a>, and <a class="el" href="../../#l00333">WStrToUtf8()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -665,7 +671,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="agroup__Acored_html_gad4c4e5b291e0c6c2dc169a7dbffdfabb"><div class="ttname"><a href="../../d7/d48/group__Acored.html#gad4c4e5b291e0c6c2dc169a7dbffdfabb">FreezeDetector::Handler</a></div><div class="ttdeci">static void Handler(std::weak_ptr&lt; FreezeDetector &gt; freezeDetectorRef, boost::system::error_code const &amp;error)</div><div class="ttdef"><b>Definition</b> Main.cpp:645</div></div>
 <div class="ttc" id="anamespaceAcore_1_1Asio_1_1SteadyTimer_html_a546bd84b57be90f3ceb4cfc0fb92ae1c"><div class="ttname"><a href="../../da/d62/namespaceAcore_1_1Asio_1_1SteadyTimer.html#a546bd84b57be90f3ceb4cfc0fb92ae1c">Acore::Asio::SteadyTimer::GetExpirationTime</a></div><div class="ttdeci">auto GetExpirationTime(int32 seconds)</div><div class="ttdef"><b>Definition</b> SteadyTimer.h:25</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l00025">Acore::Asio::SteadyTimer::GetExpirationTime()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00110">getMSTimeDiff()</a>, <a class="el" href="../../#l00645">FreezeDetector::Handler()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, and <a class="el" href="../../#l00149">World::m_worldLoopCounter</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l00025">Acore::Asio::SteadyTimer::GetExpirationTime()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00110">getMSTimeDiff()</a>, <a class="el" href="../../#l00645">FreezeDetector::Handler()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00149">World::m_worldLoopCounter</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00645">FreezeDetector::Handler()</a>, and <a class="el" href="../../#l00096">FreezeDetector::Start()</a>.</p>
 
@@ -699,7 +705,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="aclassAcore_1_1Net_1_1IpAllowList_html"><div class="ttname"><a href="../../d0/d96/classAcore_1_1Net_1_1IpAllowList.html">Acore::Net::IpAllowList</a></div><div class="ttdef"><b>Definition</b> IpAllowList.h:32</div></div>
 <div class="ttc" id="aclassAcore_1_1Net_1_1IpAllowList_html_a700670a376e94a89d70496b8ba04fa4c"><div class="ttname"><a href="../../d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c">Acore::Net::IpAllowList::Load</a></div><div class="ttdeci">bool Load(std::string_view list, std::string &amp;invalidEntry)</div><div class="ttdef"><b>Definition</b> IpAllowList.cpp:40</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00040">Acore::Net::IpAllowList::Load()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00040">Acore::Net::IpAllowList::Load()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>, and <a class="el" href="../../#l00676">StartRaSocketAcceptor()</a>.</p>
 
@@ -789,7 +795,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="astructRealm_html_a9381717fdc924158ecd61a8f00488fc0"><div class="ttname"><a href="../../d0/d7e/structRealm.html#a9381717fdc924158ecd61a8f00488fc0">Realm::Name</a></div><div class="ttdeci">std::string Name</div><div class="ttdef"><b>Definition</b> Realm.h:75</div></div>
 <div class="ttc" id="astructRealm_html_af77452a4cf7f632d692079615af4737c"><div class="ttname"><a href="../../d0/d7e/structRealm.html#af77452a4cf7f632d692079615af4737c">Realm::Type</a></div><div class="ttdeci">uint8 Type</div><div class="ttdef"><b>Definition</b> Realm.h:76</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00079">Realm::AllowedSecurityLevel</a>, <a class="el" href="../../#l00070">Realm::Build</a>, <a class="el" href="../../#l00071">Realm::ExternalAddress</a>, <a class="el" href="../../#l00077">Realm::Flags</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00072">Realm::LocalAddress</a>, <a class="el" href="../../#l00073">Realm::LocalSubnetMask</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00075">Realm::Name</a>, <a class="el" href="../../#l00080">Realm::PopulationLevel</a>, <a class="el" href="../../#l00074">Realm::Port</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00035">Acore::Asio::Resolver::Resolve()</a>, <a class="el" href="../../#l00078">Realm::Timezone</a>, and <a class="el" href="../../#l00076">Realm::Type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00079">Realm::AllowedSecurityLevel</a>, <a class="el" href="../../#l00070">Realm::Build</a>, <a class="el" href="../../#l00071">Realm::ExternalAddress</a>, <a class="el" href="../../#l00077">Realm::Flags</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00072">Realm::LocalAddress</a>, <a class="el" href="../../#l00073">Realm::LocalSubnetMask</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00075">Realm::Name</a>, <a class="el" href="../../#l00080">Realm::PopulationLevel</a>, <a class="el" href="../../#l00074">Realm::Port</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00035">Acore::Asio::Resolver::Resolve()</a>, <a class="el" href="../../#l00078">Realm::Timezone</a>, and <a class="el" href="../../#l00076">Realm::Type</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -904,81 +910,81 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  194</span>    <span class="comment">// If logs are supposed to be handled async then we need to pass the IoContext into the Log singleton</span></div>
 <div class="line"><span class="lineno">  195</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;Initialize(<a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<span class="stringliteral">&quot;Log.Async.Enable&quot;</span>, <span class="keyword">false</span>) ? ioContext.get() : <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>    <a class="code hl_function" href="../../df/d8c/namespaceAcore_1_1Banner.html#af6170962feecf3d126a80593221a357d">Acore::Banner::Show</a>(<span class="stringliteral">&quot;worldserver-daemon&quot;</span>,</div>
-<div class="line"><span class="lineno">  198</span>        [](std::string_view text)</div>
-<div class="line"><span class="lineno">  199</span>        {</div>
-<div class="line"><span class="lineno">  200</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, text);</div>
-<div class="line"><span class="lineno">  201</span>        },</div>
-<div class="line"><span class="lineno">  202</span>        []()</div>
-<div class="line"><span class="lineno">  203</span>        {</div>
-<div class="line"><span class="lineno">  204</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using configuration file       {}&quot;</span>, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetFilename());</div>
-<div class="line"><span class="lineno">  205</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using SSL version:             {} (library: {})&quot;</span>, OPENSSL_VERSION_TEXT, OpenSSL_version(OPENSSL_VERSION));</div>
-<div class="line"><span class="lineno">  206</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using Boost version:           {}.{}.{}&quot;</span>, BOOST_VERSION / 100000, BOOST_VERSION / 100 % 1000, BOOST_VERSION % 100);</div>
-<div class="line"><span class="lineno">  207</span>        });</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>    <span class="comment">// Cluster.Enabled is known from config here. Fail before DB/network if the</span></div>
-<div class="line"><span class="lineno">  210</span>    <span class="comment">// loaded libsidecar is the stub or does not match the headers we built with.</span></div>
-<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/df6/TC9Sidecar_8h.html#a269ff175e81e59511267ed3605cb45cb">sToCloud9Sidecar</a>-&gt;CheckLibsidecarAbi())</div>
-<div class="line"><span class="lineno">  212</span>        <span class="keywordflow">return</span> 1;</div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>    <a class="code hl_function" href="../../df/d43/namespaceOpenSSLCrypto.html#ae2c343f2efc8fa69b50e1bd35bf410fd">OpenSSLCrypto::threadsSetup</a>();</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    std::shared_ptr&lt;void&gt; opensslHandle(<span class="keyword">nullptr</span>, [](<span class="keywordtype">void</span>*) { <a class="code hl_function" href="../../df/d43/namespaceOpenSSLCrypto.html#af868d9171650614810772c5675c47fd3">OpenSSLCrypto::threadsCleanup</a>(); });</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    <span class="comment">// Seed the OpenSSL&#39;s PRNG here.</span></div>
-<div class="line"><span class="lineno">  219</span>    <span class="comment">// That way it won&#39;t auto-seed when calling BigNumber::SetRand and slow down the first world login</span></div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_class" href="../../d4/d8a/classBigNumber.html">BigNumber</a> seed;</div>
-<div class="line"><span class="lineno">  221</span>    seed.<a class="code hl_function" href="../../d4/d8a/classBigNumber.html#a434f19ba1bf3d2be577cef8f18f9624a">SetRand</a>(16 * 8);</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  224</span>    std::string pidFile = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(<span class="stringliteral">&quot;PidFile&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  225</span>    <span class="keywordflow">if</span> (!pidFile.empty())</div>
-<div class="line"><span class="lineno">  226</span>    {</div>
-<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> pid = <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a8eaff2d3f9402bfbde369f66eb7a8ebb">CreatePIDFile</a>(pidFile))</div>
-<div class="line"><span class="lineno">  228</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server&quot;</span>, <span class="stringliteral">&quot;Daemon PID: {}\n&quot;</span>, pid); <span class="comment">// outError for red color in console</span></div>
-<div class="line"><span class="lineno">  229</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  230</span>        {</div>
-<div class="line"><span class="lineno">  231</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server&quot;</span>, <span class="stringliteral">&quot;Cannot create PID file {} (possible error: permission)\n&quot;</span>, pidFile);</div>
-<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">return</span> 1;</div>
-<div class="line"><span class="lineno">  233</span>        }</div>
-<div class="line"><span class="lineno">  234</span>    }</div>
-<div class="line"><span class="lineno">  235</span> </div>
-<div class="line"><span class="lineno">  236</span>    <span class="comment">// Set signal handlers (this must be done before starting IoContext threads, because otherwise they would unblock and exit)</span></div>
-<div class="line"><span class="lineno">  237</span>    boost::asio::signal_set signals(*ioContext, SIGINT, SIGTERM);</div>
-<div class="line"><span class="lineno">  238</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">  239</span>    signals.add(SIGBREAK);</div>
-<div class="line"><span class="lineno">  240</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  241</span>    signals.async_wait(<a class="code hl_function" href="../../d7/d48/group__Acored.html#gad82d96de9a84a7d0325afcd3121344a4">SignalHandler</a>);</div>
-<div class="line"><span class="lineno">  242</span> </div>
-<div class="line"><span class="lineno">  243</span>    <span class="comment">// Start the Boost based thread pool</span></div>
-<div class="line"><span class="lineno">  244</span>    <span class="keywordtype">int</span> numThreads = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;(<span class="stringliteral">&quot;ThreadPool&quot;</span>, 2);</div>
-<div class="line"><span class="lineno">  245</span>    std::shared_ptr&lt;std::vector&lt;std::thread&gt;&gt; threadPool(<span class="keyword">new</span> std::vector&lt;std::thread&gt;(), [ioContext](std::vector&lt;std::thread&gt;* del)</div>
-<div class="line"><span class="lineno">  246</span>    {</div>
-<div class="line"><span class="lineno">  247</span>        ioContext-&gt;stop();</div>
-<div class="line"><span class="lineno">  248</span>        <span class="keywordflow">for</span> (std::thread&amp; thr : *del)</div>
-<div class="line"><span class="lineno">  249</span>            thr.join();</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>        <span class="keyword">delete</span> del;</div>
-<div class="line"><span class="lineno">  252</span>    });</div>
+<div class="line"><span class="lineno">  197</span>    <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;LoadModulesConfigs();</div>
+<div class="line"><span class="lineno">  198</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;LoadAdditionalFromConfig();</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <a class="code hl_function" href="../../df/d8c/namespaceAcore_1_1Banner.html#af6170962feecf3d126a80593221a357d">Acore::Banner::Show</a>(<span class="stringliteral">&quot;worldserver-daemon&quot;</span>,</div>
+<div class="line"><span class="lineno">  201</span>        [](std::string_view text)</div>
+<div class="line"><span class="lineno">  202</span>        {</div>
+<div class="line"><span class="lineno">  203</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, text);</div>
+<div class="line"><span class="lineno">  204</span>        },</div>
+<div class="line"><span class="lineno">  205</span>        []()</div>
+<div class="line"><span class="lineno">  206</span>        {</div>
+<div class="line"><span class="lineno">  207</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using configuration file       {}&quot;</span>, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetFilename());</div>
+<div class="line"><span class="lineno">  208</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using SSL version:             {} (library: {})&quot;</span>, OPENSSL_VERSION_TEXT, OpenSSL_version(OPENSSL_VERSION));</div>
+<div class="line"><span class="lineno">  209</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;&gt; Using Boost version:           {}.{}.{}&quot;</span>, BOOST_VERSION / 100000, BOOST_VERSION / 100 % 1000, BOOST_VERSION % 100);</div>
+<div class="line"><span class="lineno">  210</span>        });</div>
+<div class="line"><span class="lineno">  211</span> </div>
+<div class="line"><span class="lineno">  212</span>    <span class="comment">// Cluster.Enabled is known from config here. Fail before DB/network if the</span></div>
+<div class="line"><span class="lineno">  213</span>    <span class="comment">// loaded libsidecar is the stub or does not match the headers we built with.</span></div>
+<div class="line"><span class="lineno">  214</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/df6/TC9Sidecar_8h.html#a269ff175e81e59511267ed3605cb45cb">sToCloud9Sidecar</a>-&gt;CheckLibsidecarAbi())</div>
+<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>    <a class="code hl_function" href="../../df/d43/namespaceOpenSSLCrypto.html#ae2c343f2efc8fa69b50e1bd35bf410fd">OpenSSLCrypto::threadsSetup</a>();</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    std::shared_ptr&lt;void&gt; opensslHandle(<span class="keyword">nullptr</span>, [](<span class="keywordtype">void</span>*) { <a class="code hl_function" href="../../df/d43/namespaceOpenSSLCrypto.html#af868d9171650614810772c5675c47fd3">OpenSSLCrypto::threadsCleanup</a>(); });</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>    <span class="comment">// Seed the OpenSSL&#39;s PRNG here.</span></div>
+<div class="line"><span class="lineno">  222</span>    <span class="comment">// That way it won&#39;t auto-seed when calling BigNumber::SetRand and slow down the first world login</span></div>
+<div class="line"><span class="lineno">  223</span>    <a class="code hl_class" href="../../d4/d8a/classBigNumber.html">BigNumber</a> seed;</div>
+<div class="line"><span class="lineno">  224</span>    seed.<a class="code hl_function" href="../../d4/d8a/classBigNumber.html#a434f19ba1bf3d2be577cef8f18f9624a">SetRand</a>(16 * 8);</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  227</span>    std::string pidFile = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(<span class="stringliteral">&quot;PidFile&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  228</span>    <span class="keywordflow">if</span> (!pidFile.empty())</div>
+<div class="line"><span class="lineno">  229</span>    {</div>
+<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> pid = <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a8eaff2d3f9402bfbde369f66eb7a8ebb">CreatePIDFile</a>(pidFile))</div>
+<div class="line"><span class="lineno">  231</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server&quot;</span>, <span class="stringliteral">&quot;Daemon PID: {}\n&quot;</span>, pid); <span class="comment">// outError for red color in console</span></div>
+<div class="line"><span class="lineno">  232</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  233</span>        {</div>
+<div class="line"><span class="lineno">  234</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server&quot;</span>, <span class="stringliteral">&quot;Cannot create PID file {} (possible error: permission)\n&quot;</span>, pidFile);</div>
+<div class="line"><span class="lineno">  235</span>            <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">  236</span>        }</div>
+<div class="line"><span class="lineno">  237</span>    }</div>
+<div class="line"><span class="lineno">  238</span> </div>
+<div class="line"><span class="lineno">  239</span>    <span class="comment">// Set signal handlers (this must be done before starting IoContext threads, because otherwise they would unblock and exit)</span></div>
+<div class="line"><span class="lineno">  240</span>    boost::asio::signal_set signals(*ioContext, SIGINT, SIGTERM);</div>
+<div class="line"><span class="lineno">  241</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
+<div class="line"><span class="lineno">  242</span>    signals.add(SIGBREAK);</div>
+<div class="line"><span class="lineno">  243</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  244</span>    signals.async_wait(<a class="code hl_function" href="../../d7/d48/group__Acored.html#gad82d96de9a84a7d0325afcd3121344a4">SignalHandler</a>);</div>
+<div class="line"><span class="lineno">  245</span> </div>
+<div class="line"><span class="lineno">  246</span>    <span class="comment">// Start the Boost based thread pool</span></div>
+<div class="line"><span class="lineno">  247</span>    <span class="keywordtype">int</span> numThreads = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;(<span class="stringliteral">&quot;ThreadPool&quot;</span>, 2);</div>
+<div class="line"><span class="lineno">  248</span>    std::shared_ptr&lt;std::vector&lt;std::thread&gt;&gt; threadPool(<span class="keyword">new</span> std::vector&lt;std::thread&gt;(), [ioContext](std::vector&lt;std::thread&gt;* del)</div>
+<div class="line"><span class="lineno">  249</span>    {</div>
+<div class="line"><span class="lineno">  250</span>        ioContext-&gt;stop();</div>
+<div class="line"><span class="lineno">  251</span>        <span class="keywordflow">for</span> (std::thread&amp; thr : *del)</div>
+<div class="line"><span class="lineno">  252</span>            thr.join();</div>
 <div class="line"><span class="lineno">  253</span> </div>
-<div class="line"><span class="lineno">  254</span>    <span class="keywordflow">if</span> (numThreads &lt;= 0)</div>
-<div class="line"><span class="lineno">  255</span>    {</div>
-<div class="line"><span class="lineno">  256</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;The number of threads is 0 or less.&quot;</span>);</div>
-<div class="line"><span class="lineno">  257</span>        <span class="keywordflow">return</span> 1;</div>
-<div class="line"><span class="lineno">  258</span>    }</div>
-<div class="line"><span class="lineno">  259</span> </div>
-<div class="line"><span class="lineno">  260</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; numThreads; ++i)</div>
-<div class="line"><span class="lineno">  261</span>    {</div>
-<div class="line"><span class="lineno">  262</span>        threadPool-&gt;push_back(std::thread([ioContext]()</div>
-<div class="line"><span class="lineno">  263</span>        {</div>
-<div class="line"><span class="lineno">  264</span>            ioContext-&gt;run();</div>
-<div class="line"><span class="lineno">  265</span>        }));</div>
-<div class="line"><span class="lineno">  266</span>    }</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>    <span class="comment">// Set process priority according to configuration settings</span></div>
-<div class="line"><span class="lineno">  269</span>    <a class="code hl_function" href="../../d6/da2/ProcessPriority_8cpp.html#ab39209127ac54019d5252a95bc5c7aaf">SetProcessPriority</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;(<a class="code hl_define" href="../../d6/d8e/ProcessPriority_8h.html#a714853b6677573f2aa289978eee5b83f">CONFIG_PROCESSOR_AFFINITY</a>, 0), <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<a class="code hl_define" href="../../d6/d8e/ProcessPriority_8h.html#a04727fe99a83f6b774ac1fb1b8468f3e">CONFIG_HIGH_PRIORITY</a>, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  254</span>        <span class="keyword">delete</span> del;</div>
+<div class="line"><span class="lineno">  255</span>    });</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>    <span class="keywordflow">if</span> (numThreads &lt;= 0)</div>
+<div class="line"><span class="lineno">  258</span>    {</div>
+<div class="line"><span class="lineno">  259</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <span class="stringliteral">&quot;The number of threads is 0 or less.&quot;</span>);</div>
+<div class="line"><span class="lineno">  260</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; numThreads; ++i)</div>
+<div class="line"><span class="lineno">  264</span>    {</div>
+<div class="line"><span class="lineno">  265</span>        threadPool-&gt;push_back(std::thread([ioContext]()</div>
+<div class="line"><span class="lineno">  266</span>        {</div>
+<div class="line"><span class="lineno">  267</span>            ioContext-&gt;run();</div>
+<div class="line"><span class="lineno">  268</span>        }));</div>
+<div class="line"><span class="lineno">  269</span>    }</div>
 <div class="line"><span class="lineno">  270</span> </div>
-<div class="line"><span class="lineno">  271</span>    <span class="comment">// Loading modules configs before scripts</span></div>
-<div class="line"><span class="lineno">  272</span>    <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;LoadModulesConfigs();</div>
+<div class="line"><span class="lineno">  271</span>    <span class="comment">// Set process priority according to configuration settings</span></div>
+<div class="line"><span class="lineno">  272</span>    <a class="code hl_function" href="../../d6/da2/ProcessPriority_8cpp.html#ab39209127ac54019d5252a95bc5c7aaf">SetProcessPriority</a>(<span class="stringliteral">&quot;server.worldserver&quot;</span>, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;(<a class="code hl_define" href="../../d6/d8e/ProcessPriority_8h.html#a714853b6677573f2aa289978eee5b83f">CONFIG_PROCESSOR_AFFINITY</a>, 0), <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;<span class="keywordtype">bool</span>&gt;(<a class="code hl_define" href="../../d6/d8e/ProcessPriority_8h.html#a04727fe99a83f6b774ac1fb1b8468f3e">CONFIG_HIGH_PRIORITY</a>, <span class="keyword">true</span>));</div>
 <div class="line"><span class="lineno">  273</span> </div>
 <div class="line"><span class="lineno">  274</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;SetScriptLoader(<a class="code hl_function" href="../../d8/db3/ScriptLoader_8h.html#abb65cb085124c346fd32ac4b92f0baa9">AddScripts</a>);</div>
 <div class="line"><span class="lineno">  275</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;SetModulesLoader(AddModulesScripts);</div>
@@ -1149,8 +1155,8 @@ Variables</h2></td></tr>
 <div class="ttc" id="aACSoap_8cpp_html_a741dfe0b828ef6195c2941950ea8b15f"><div class="ttname"><a href="../../d2/da4/ACSoap_8cpp.html#a741dfe0b828ef6195c2941950ea8b15f">ACSoapThread</a></div><div class="ttdeci">void ACSoapThread(std::string const &amp;host, uint16 port, Acore::Net::IpAllowList const &amp;allowList)</div><div class="ttdef"><b>Definition</b> ACSoap.cpp:26</div></div>
 <div class="ttc" id="aBattlegroundMgr_8h_html_abe50926a988d0fff4ee6ba0358c6b278"><div class="ttname"><a href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a></div><div class="ttdeci">#define sBattlegroundMgr</div><div class="ttdef"><b>Definition</b> BattlegroundMgr.h:197</div></div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
-<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:153</div></div>
-<div class="ttc" id="aLog_8h_html_ab5487500f5b4b12072043104b916d582"><div class="ttname"><a href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a></div><div class="ttdeci">#define sLog</div><div class="ttdef"><b>Definition</b> Log.h:127</div></div>
+<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:154</div></div>
+<div class="ttc" id="aLog_8h_html_ab5487500f5b4b12072043104b916d582"><div class="ttname"><a href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a></div><div class="ttdeci">#define sLog</div><div class="ttdef"><b>Definition</b> Log.h:128</div></div>
 <div class="ttc" id="aMapMgr_8h_html_a9132749f8376c48b0ca7212eb3293905"><div class="ttname"><a href="../../da/d7b/MapMgr_8h.html#a9132749f8376c48b0ca7212eb3293905">sMapMgr</a></div><div class="ttdeci">#define sMapMgr</div><div class="ttdef"><b>Definition</b> MapMgr.h:220</div></div>
 <div class="ttc" id="aMetric_8h_html_a4e89926204845a9c9e315d6f0abec5ef"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a></div><div class="ttdeci">#define sMetric</div><div class="ttdef"><b>Definition</b> Metric.h:134</div></div>
 <div class="ttc" id="aMetric_8h_html_ad57573999508dbc7a2c953379996b542"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a></div><div class="ttdeci">#define METRIC_EVENT(category, title, description)</div><div class="ttdef"><b>Definition</b> Metric.h:189</div></div>
@@ -1161,7 +1167,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="aRealm_8h_html_ace3f717ac43bef67791faeb2a0b2c1e2a728d61b0842461c34b1f6167e5dcdb68"><div class="ttname"><a href="../../d8/d02/Realm_8h.html#ace3f717ac43bef67791faeb2a0b2c1e2a728d61b0842461c34b1f6167e5dcdb68">REALM_FLAG_OFFLINE</a></div><div class="ttdeci">@ REALM_FLAG_OFFLINE</div><div class="ttdef"><b>Definition</b> Realm.h:29</div></div>
 <div class="ttc" id="aRealm_8h_html_ace3f717ac43bef67791faeb2a0b2c1e2a9e5fc6c089666cb09890f97038c44056"><div class="ttname"><a href="../../d8/d02/Realm_8h.html#ace3f717ac43bef67791faeb2a0b2c1e2a9e5fc6c089666cb09890f97038c44056">REALM_FLAG_VERSION_MISMATCH</a></div><div class="ttdeci">@ REALM_FLAG_VERSION_MISMATCH</div><div class="ttdef"><b>Definition</b> Realm.h:28</div></div>
 <div class="ttc" id="aScriptLoader_8h_html_abb65cb085124c346fd32ac4b92f0baa9"><div class="ttname"><a href="../../d8/db3/ScriptLoader_8h.html#abb65cb085124c346fd32ac4b92f0baa9">AddScripts</a></div><div class="ttdeci">void AddScripts()</div><div class="ttdef"><b>Definition</b> WorldMock.h:29</div></div>
-<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:769</div></div>
+<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:770</div></div>
 <div class="ttc" id="aSecretMgr_8h_html_a5104e1ebeb8cbf71ec16e9492a3ad622"><div class="ttname"><a href="../../d7/d2e/SecretMgr_8h.html#a5104e1ebeb8cbf71ec16e9492a3ad622">sSecretMgr</a></div><div class="ttdeci">#define sSecretMgr</div><div class="ttdef"><b>Definition</b> SecretMgr.h:72</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a54c942141fddf90562c3a37b3b505265a16bf1f8110027872657ed5bc619f6735"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a54c942141fddf90562c3a37b3b505265a16bf1f8110027872657ed5bc619f6735">SERVER_PROCESS_WORLDSERVER</a></div><div class="ttdeci">@ SERVER_PROCESS_WORLDSERVER</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3995</div></div>
 <div class="ttc" id="aTC9Sidecar_8h_html_a269ff175e81e59511267ed3605cb45cb"><div class="ttname"><a href="../../de/df6/TC9Sidecar_8h.html#a269ff175e81e59511267ed3605cb45cb">sToCloud9Sidecar</a></div><div class="ttdeci">#define sToCloud9Sidecar</div><div class="ttdef"><b>Definition</b> TC9Sidecar.h:81</div></div>
@@ -1194,7 +1200,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="anamespaceOpenSSLCrypto_html_af868d9171650614810772c5675c47fd3"><div class="ttname"><a href="../../df/d43/namespaceOpenSSLCrypto.html#af868d9171650614810772c5675c47fd3">OpenSSLCrypto::threadsCleanup</a></div><div class="ttdeci">AC_COMMON_API void threadsCleanup()</div><div class="ttdoc">Needs to be called after threads using openssl are despawned.</div><div class="ttdef"><b>Definition</b> OpenSSLCrypto.cpp:50</div></div>
 <div class="ttc" id="astructAcore_1_1Impl_1_1CurrentServerProcessHolder_html_ab0344571616786baef4511c647a3abea"><div class="ttname"><a href="../../db/d64/structAcore_1_1Impl_1_1CurrentServerProcessHolder.html#ab0344571616786baef4511c647a3abea">Acore::Impl::CurrentServerProcessHolder::_type</a></div><div class="ttdeci">static ServerProcessTypes _type</div><div class="ttdef"><b>Definition</b> SharedDefines.h:4019</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00084">_ACORE_CORE_CONFIG</a>, <a class="el" href="../../#l04019">Acore::Impl::CurrentServerProcessHolder::_type</a>, <a class="el" href="../../#l00148">Acore::AbortHandler()</a>, <a class="el" href="../../#l00026">ACSoapThread()</a>, <a class="el" href="../../#l00029">AddScripts()</a>, <a class="el" href="../../#l00515">ClearOnlineAccounts()</a>, <a class="el" href="../../#l00111">CliThread()</a>, <a class="el" href="../../#l00025">CONFIG_HIGH_PRIORITY</a>, <a class="el" href="../../#l00176">CONFIG_PORT_WORLD</a>, <a class="el" href="../../#l00024">CONFIG_PROCESSOR_AFFINITY</a>, <a class="el" href="../../#l00218">CreatePIDFile()</a>, <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00077">Realm::Flags</a>, <a class="el" href="../../#l00752">GetConsoleArguments()</a>, <a class="el" href="../../#l00194">World::GetExitCode()</a>, <a class="el" href="../../#l00082">GitRevision::GetFullVersion()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00694">LoadIpAllowList()</a>, <a class="el" href="../../#l00704">LoadRealmInfo()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">m_ServiceStatus</a>, <a class="el" href="../../#l00189">METRIC_EVENT</a>, <a class="el" href="../../#l00075">Realm::Name</a>, <a class="el" href="../../#l00080">Realm::PopulationLevel</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00029">REALM_FLAG_OFFLINE</a>, <a class="el" href="../../#l00028">REALM_FLAG_VERSION_MISMATCH</a>, <a class="el" href="../../#l00197">sBattlegroundMgr</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l03995">SERVER_PROCESS_WORLDSERVER</a>, <a class="el" href="../../#l00026">Acore::Module::SetEnableModulesList()</a>, <a class="el" href="../../#l00029">SetProcessPriority()</a>, <a class="el" href="../../#l00071">BigNumber::SetRand()</a>, <a class="el" href="../../#l00022">Acore::Banner::Show()</a>, <a class="el" href="../../#l00525">ShutdownCLIThread()</a>, <a class="el" href="../../#l00639">SignalHandler()</a>, <a class="el" href="../../#l00127">sLog</a>, <a class="el" href="../../#l00220">sMapMgr</a>, <a class="el" href="../../#l00134">sMetric</a>, <a class="el" href="../../#l00102">sOutdoorPvPMgr</a>, <a class="el" href="../../#l00769">sScriptMgr</a>, <a class="el" href="../../#l00072">sSecretMgr</a>, <a class="el" href="../../#l00096">FreezeDetector::Start()</a>, <a class="el" href="../../#l00444">StartDB()</a>, <a class="el" href="../../#l00676">StartRaSocketAcceptor()</a>, <a class="el" href="../../#l00081">sToCloud9Sidecar</a>, <a class="el" href="../../#l00503">StopDB()</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00118">sWorldSessionMgr</a>, <a class="el" href="../../#l00071">sWorldSocketMgr</a>, <a class="el" href="../../#l00050">OpenSSLCrypto::threadsCleanup()</a>, <a class="el" href="../../#l00041">OpenSSLCrypto::threadsSetup()</a>, and <a class="el" href="../../#l00586">WorldUpdateLoop()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00084">_ACORE_CORE_CONFIG</a>, <a class="el" href="../../#l04019">Acore::Impl::CurrentServerProcessHolder::_type</a>, <a class="el" href="../../#l00148">Acore::AbortHandler()</a>, <a class="el" href="../../#l00026">ACSoapThread()</a>, <a class="el" href="../../#l00029">AddScripts()</a>, <a class="el" href="../../#l00515">ClearOnlineAccounts()</a>, <a class="el" href="../../#l00111">CliThread()</a>, <a class="el" href="../../#l00025">CONFIG_HIGH_PRIORITY</a>, <a class="el" href="../../#l00176">CONFIG_PORT_WORLD</a>, <a class="el" href="../../#l00024">CONFIG_PROCESSOR_AFFINITY</a>, <a class="el" href="../../#l00218">CreatePIDFile()</a>, <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00077">Realm::Flags</a>, <a class="el" href="../../#l00752">GetConsoleArguments()</a>, <a class="el" href="../../#l00194">World::GetExitCode()</a>, <a class="el" href="../../#l00082">GitRevision::GetFullVersion()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00694">LoadIpAllowList()</a>, <a class="el" href="../../#l00704">LoadRealmInfo()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">m_ServiceStatus</a>, <a class="el" href="../../#l00189">METRIC_EVENT</a>, <a class="el" href="../../#l00075">Realm::Name</a>, <a class="el" href="../../#l00080">Realm::PopulationLevel</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00029">REALM_FLAG_OFFLINE</a>, <a class="el" href="../../#l00028">REALM_FLAG_VERSION_MISMATCH</a>, <a class="el" href="../../#l00197">sBattlegroundMgr</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l03995">SERVER_PROCESS_WORLDSERVER</a>, <a class="el" href="../../#l00026">Acore::Module::SetEnableModulesList()</a>, <a class="el" href="../../#l00029">SetProcessPriority()</a>, <a class="el" href="../../#l00071">BigNumber::SetRand()</a>, <a class="el" href="../../#l00022">Acore::Banner::Show()</a>, <a class="el" href="../../#l00525">ShutdownCLIThread()</a>, <a class="el" href="../../#l00639">SignalHandler()</a>, <a class="el" href="../../#l00128">sLog</a>, <a class="el" href="../../#l00220">sMapMgr</a>, <a class="el" href="../../#l00134">sMetric</a>, <a class="el" href="../../#l00102">sOutdoorPvPMgr</a>, <a class="el" href="../../#l00770">sScriptMgr</a>, <a class="el" href="../../#l00072">sSecretMgr</a>, <a class="el" href="../../#l00096">FreezeDetector::Start()</a>, <a class="el" href="../../#l00444">StartDB()</a>, <a class="el" href="../../#l00676">StartRaSocketAcceptor()</a>, <a class="el" href="../../#l00081">sToCloud9Sidecar</a>, <a class="el" href="../../#l00503">StopDB()</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00118">sWorldSessionMgr</a>, <a class="el" href="../../#l00071">sWorldSocketMgr</a>, <a class="el" href="../../#l00050">OpenSSLCrypto::threadsCleanup()</a>, <a class="el" href="../../#l00041">OpenSSLCrypto::threadsSetup()</a>, and <a class="el" href="../../#l00586">WorldUpdateLoop()</a>.</p>
 
 </div>
 </div>
@@ -1308,9 +1314,9 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  582</span>        <span class="keyword">delete</span> cliThread;</div>
 <div class="line"><span class="lineno">  583</span>    }</div>
 <div class="line"><span class="lineno">  584</span>}</div>
-<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:157</div></div>
+<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:158</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00157">LOG_DEBUG</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00158">LOG_DEBUG</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -1470,7 +1476,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  500</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  501</span>}</div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_afa9a6509f9913c9c7dd3081523badd7c"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#afa9a6509f9913c9c7dd3081523badd7c">WorldDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; WorldDatabaseConnection &gt; WorldDatabase</div><div class="ttdoc">Accessor to the world database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:20</div></div>
-<div class="ttc" id="aWorldDatabase_8h_html_a736c0fca3c789518de967ddf4d44fc32a403c809e928615ea146d13f34139ba5b"><div class="ttname"><a href="../../d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a403c809e928615ea146d13f34139ba5b">WORLD_UPD_VERSION</a></div><div class="ttdeci">@ WORLD_UPD_VERSION</div><div class="ttdef"><b>Definition</b> WorldDatabase.h:120</div></div>
+<div class="ttc" id="aWorldDatabase_8h_html_a736c0fca3c789518de967ddf4d44fc32a403c809e928615ea146d13f34139ba5b"><div class="ttname"><a href="../../d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a403c809e928615ea146d13f34139ba5b">WORLD_UPD_VERSION</a></div><div class="ttdeci">@ WORLD_UPD_VERSION</div><div class="ttdef"><b>Definition</b> WorldDatabase.h:119</div></div>
 <div class="ttc" id="aclassDatabaseLoader_html"><div class="ttname"><a href="../../d9/d7e/classDatabaseLoader.html">DatabaseLoader</a></div><div class="ttdef"><b>Definition</b> DatabaseLoader.h:33</div></div>
 <div class="ttc" id="aclassDatabaseLoader_html_a48b4a16db3575bc0e3885a6ffd11a8e5af32e2f62e18c4336d9cc446665627f9b"><div class="ttname"><a href="../../d9/d7e/classDatabaseLoader.html#a48b4a16db3575bc0e3885a6ffd11a8e5af32e2f62e18c4336d9cc446665627f9b">DatabaseLoader::DATABASE_MASK_ALL</a></div><div class="ttdeci">@ DATABASE_MASK_ALL</div><div class="ttdef"><b>Definition</b> DatabaseLoader.h:52</div></div>
 <div class="ttc" id="aclassPreparedStatementBase_html_a52fc2e65042c1db51f0923725a0f0ed0"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">PreparedStatementBase::SetData</a></div><div class="ttdeci">Acore::Types::is_default&lt; T &gt; SetData(const uint8 index, T value)</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:77</div></div>
@@ -1478,7 +1484,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="anamespaceGitRevision_html_addcf1401768f04ea13a6e868d9580605"><div class="ttname"><a href="../../d3/d2c/namespaceGitRevision.html#addcf1401768f04ea13a6e868d9580605">GitRevision::GetHash</a></div><div class="ttdeci">AC_COMMON_API char const * GetHash()</div><div class="ttdef"><b>Definition</b> GitRevision.cpp:21</div></div>
 <div class="ttc" id="anamespaceMySQL_html_a70b74137156f0a22792c3cf95c54decc"><div class="ttname"><a href="../../d0/dc2/namespaceMySQL.html#a70b74137156f0a22792c3cf95c54decc">MySQL::Library_Init</a></div><div class="ttdeci">AC_DATABASE_API void Library_Init()</div><div class="ttdef"><b>Definition</b> MySQLThreading.cpp:21</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00053">DatabaseLoader::AddDatabase()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00515">ClearOnlineAccounts()</a>, <a class="el" href="../../#l00052">DatabaseLoader::DATABASE_MASK_ALL</a>, <a class="el" href="../../#l00082">GitRevision::GetFullVersion()</a>, <a class="el" href="../../#l00021">GitRevision::GetHash()</a>, <a class="el" href="../../#l00055">DatabaseLoader::GetUpdateFlags()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00021">MySQL::Library_Init()</a>, <a class="el" href="../../#l00173">DatabaseLoader::Load()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00769">sScriptMgr</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00120">WORLD_UPD_VERSION</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">DatabaseLoader::AddDatabase()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00515">ClearOnlineAccounts()</a>, <a class="el" href="../../#l00052">DatabaseLoader::DATABASE_MASK_ALL</a>, <a class="el" href="../../#l00082">GitRevision::GetFullVersion()</a>, <a class="el" href="../../#l00021">GitRevision::GetHash()</a>, <a class="el" href="../../#l00055">DatabaseLoader::GetUpdateFlags()</a>, <a class="el" href="../../#l00069">Realm::Id</a>, <a class="el" href="../../#l00021">MySQL::Library_Init()</a>, <a class="el" href="../../#l00173">DatabaseLoader::Load()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00117">realm</a>, <a class="el" href="../../#l00043">RealmHandle::Realm</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00770">sScriptMgr</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00119">WORLD_UPD_VERSION</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -1521,7 +1527,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="aclassRASession_html"><div class="ttname"><a href="../../d7/dc0/classRASession.html">RASession</a></div><div class="ttdef"><b>Definition</b> RASession.h:29</div></div>
 <div class="ttc" id="aclassRASession_html_a14690f959786bebc65629254cd8cf4d7"><div class="ttname"><a href="../../d7/dc0/classRASession.html#a14690f959786bebc65629254cd8cf4d7">RASession::SetAllowList</a></div><div class="ttdeci">static void SetAllowList(Acore::Net::IpAllowList allowList)</div><div class="ttdef"><b>Definition</b> RASession.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00694">LoadIpAllowList()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, and <a class="el" href="../../#l00036">RASession::SetAllowList()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00694">LoadIpAllowList()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, and <a class="el" href="../../#l00036">RASession::SetAllowList()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -1554,7 +1560,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  512</span>}</div>
 <div class="ttc" id="anamespaceMySQL_html_aff44554b66bd7ef0e21f1db5beb0b81a"><div class="ttname"><a href="../../d0/dc2/namespaceMySQL.html#aff44554b66bd7ef0e21f1db5beb0b81a">MySQL::Library_End</a></div><div class="ttdeci">AC_DATABASE_API void Library_End()</div><div class="ttdef"><b>Definition</b> MySQLThreading.cpp:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00026">MySQL::Library_End()</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00769">sScriptMgr</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00026">MySQL::Library_End()</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00770">sScriptMgr</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -1673,7 +1679,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">  637</span>}</div>
 <div class="ttc" id="aDuration_8h_html_a1c3834b9e3853535027d58bf21bec81f"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds Milliseconds</div><div class="ttdoc">Milliseconds shorthand typedef.</div><div class="ttdef"><b>Definition</b> Duration.h:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00110">getMSTimeDiff()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">m_ServiceStatus</a>, <a class="el" href="../../#l00149">World::m_worldLoopCounter</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00053">SHUTDOWN_EXIT_CODE</a>, <a class="el" href="../../#l00769">sScriptMgr</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00110">getMSTimeDiff()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">m_ServiceStatus</a>, <a class="el" href="../../#l00149">World::m_worldLoopCounter</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, <a class="el" href="../../#l00053">SHUTDOWN_EXIT_CODE</a>, <a class="el" href="../../#l00770">sScriptMgr</a>, <a class="el" href="../../#l00195">World::StopNow()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
 
@@ -1865,7 +1871,7 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Mon Dec 7 2026 18:13:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 8 2026 17:34:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

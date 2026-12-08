@@ -136,5 +136,6 @@ var boss__northrend__beasts_8cpp =
       [ "EMOTE_TRAMPLE_CRASH", "d4/d9c/boss__northrend__beasts_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3afa538decb9ebb5608387548209c84cf6", null ],
       [ "EMOTE_TRAMPLE_FAIL", "d4/d9c/boss__northrend__beasts_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3aac5c85f7acc8f9da718c8818106bb9ff", null ]
     ] ],
-    [ "AddSC_boss_northrend_beasts", "d4/d9c/boss__northrend__beasts_8cpp.html#a83f325e1cff4b4e92f8f131d86dc14a3", null ]
+    [ "AddSC_boss_northrend_beasts", "d4/d9c/boss__northrend__beasts_8cpp.html#a83f325e1cff4b4e92f8f131d86dc14a3", null ],
+    [ "SnoboldSeatOffset", "d4/d9c/boss__northrend__beasts_8cpp.html#a5dc0969e8ad6f4b70991160f486296f9", null ]
 ];

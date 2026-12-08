@@ -617,15 +617,15 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1121</span>                                    : <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature)</div>
-<div class="line"><span class="lineno"> 1122</span>    {</div>
-<div class="line"><span class="lineno"> 1123</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a> = creature-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a29762f86d0726e4d229df51281b9d710">GetInstanceScript</a>();</div>
-<div class="line"><span class="lineno"> 1124</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1123</span>                                    : <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature)</div>
+<div class="line"><span class="lineno"> 1124</span>    {</div>
+<div class="line"><span class="lineno"> 1125</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a> = creature-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a29762f86d0726e4d229df51281b9d710">GetInstanceScript</a>();</div>
+<div class="line"><span class="lineno"> 1126</span>    }</div>
 <div class="ttc" id="aclassWorldObject_html_a29762f86d0726e4d229df51281b9d710"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a29762f86d0726e4d229df51281b9d710">WorldObject::GetInstanceScript</a></div><div class="ttdeci">InstanceScript * GetInstanceScript() const</div><div class="ttdef"><b>Definition</b> Object.cpp:1245</div></div>
 <div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:202</div></div>
-<div class="ttc" id="astructboss__romulo_html_aae979b72844ff8fcc70956925df4fa9b"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">boss_romulo::instance</a></div><div class="ttdeci">InstanceScript * instance</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1273</div></div>
+<div class="ttc" id="astructboss__romulo_html_aae979b72844ff8fcc70956925df4fa9b"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">boss_romulo::instance</a></div><div class="ttdeci">InstanceScript * instance</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1275</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01245">WorldObject::GetInstanceScript()</a>, and <a class="el" href="../../#l01273">instance</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01245">WorldObject::GetInstanceScript()</a>, and <a class="el" href="../../#l01275">instance</a>.</p>
 
 </div>
 </div>
@@ -680,46 +680,46 @@ Additional Inherited Members</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>It use for recalculation damage or special reaction at damage for attack reaction use AttackedBy called for non DOT damage in <a class="el" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a> also </dd></dl>
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#aca924c2f1f249c2dcffaaea0fa35cd91">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1158</span>    {</div>
-<div class="line"><span class="lineno"> 1159</span>        <span class="keywordflow">if</span> (damage &lt; me-&gt;GetHealth())</div>
-<div class="line"><span class="lineno"> 1160</span>        {</div>
-<div class="line"><span class="lineno"> 1161</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1162</span>        }</div>
-<div class="line"><span class="lineno"> 1163</span> </div>
-<div class="line"><span class="lineno"> 1164</span>        damage = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>() - 1;</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1160</span>    {</div>
+<div class="line"><span class="lineno"> 1161</span>        <span class="keywordflow">if</span> (damage &lt; me-&gt;GetHealth())</div>
+<div class="line"><span class="lineno"> 1162</span>        {</div>
+<div class="line"><span class="lineno"> 1163</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1164</span>        }</div>
 <div class="line"><span class="lineno"> 1165</span> </div>
-<div class="line"><span class="lineno"> 1166</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> == <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a>)</div>
-<div class="line"><span class="lineno"> 1167</span>        {</div>
-<div class="line"><span class="lineno"> 1168</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a>);</div>
-<div class="line"><span class="lineno"> 1169</span>            <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
-<div class="line"><span class="lineno"> 1170</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1171</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> = <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a>;</div>
-<div class="line"><span class="lineno"> 1172</span> </div>
-<div class="line"><span class="lineno"> 1173</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#a1da0c3001bd6009d6bac25a969ed7196">AddEventAtOffset</a>([<span class="keyword">this</span>]</div>
-<div class="line"><span class="lineno"> 1174</span>            {</div>
-<div class="line"><span class="lineno"> 1175</span>                <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#aa8cebd270abd10c02dc688cd9f531214">Resurrect</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
-<div class="line"><span class="lineno"> 1176</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1177</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* julliane = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
-<div class="line"><span class="lineno"> 1178</span>                {</div>
-<div class="line"><span class="lineno"> 1179</span>                    julliane-&gt;AI()-&gt;DoAction(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#a799069d0a443c7cf9b55a60903749846a65ac37704c1df141183385d9b4fd9a05">ACTION_DO_RESURRECT</a>);</div>
-<div class="line"><span class="lineno"> 1180</span>                }</div>
-<div class="line"><span class="lineno"> 1181</span>            }, 3s);</div>
-<div class="line"><span class="lineno"> 1182</span>        }</div>
-<div class="line"><span class="lineno"> 1183</span> </div>
-<div class="line"><span class="lineno"> 1184</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> == <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a> &amp;&amp; !<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a>)</div>
-<div class="line"><span class="lineno"> 1185</span>        {</div>
-<div class="line"><span class="lineno"> 1186</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39">SAY_ROMULO_DEATH2</a>);</div>
-<div class="line"><span class="lineno"> 1187</span>            <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
-<div class="line"><span class="lineno"> 1188</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a866e5d076bf7f5283033eb261172ceb3">DoAction</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#a799069d0a443c7cf9b55a60903749846a99e07a32093eec71300a9921d6d2f862">ACTION_SCHEDULE_RAJ_CHECK</a>);</div>
-<div class="line"><span class="lineno"> 1189</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1190</span>        }</div>
-<div class="line"><span class="lineno"> 1191</span>    }</div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39">SAY_ROMULO_DEATH2</a></div><div class="ttdeci">@ SAY_ROMULO_DEATH2</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:828</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a></div><div class="ttdeci">@ SAY_ROMULO_DEATH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:827</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a></div><div class="ttdeci">@ PHASE_BOTH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:855</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a></div><div class="ttdeci">@ PHASE_ROMULO</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:854</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_aa8cebd270abd10c02dc688cd9f531214"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#aa8cebd270abd10c02dc688cd9f531214">Resurrect</a></div><div class="ttdeci">void Resurrect(Creature *target)</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:885</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_abca938fd60ba1b89947947b5406576fe"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a></div><div class="ttdeci">void PretendToDie(Creature *creature)</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:873</div></div>
+<div class="line"><span class="lineno"> 1166</span>        damage = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a958172d6051b106e3b3c776e4f9f3952">GetHealth</a>() - 1;</div>
+<div class="line"><span class="lineno"> 1167</span> </div>
+<div class="line"><span class="lineno"> 1168</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> == <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a>)</div>
+<div class="line"><span class="lineno"> 1169</span>        {</div>
+<div class="line"><span class="lineno"> 1170</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a>);</div>
+<div class="line"><span class="lineno"> 1171</span>            <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
+<div class="line"><span class="lineno"> 1172</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1173</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> = <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a>;</div>
+<div class="line"><span class="lineno"> 1174</span> </div>
+<div class="line"><span class="lineno"> 1175</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#a1da0c3001bd6009d6bac25a969ed7196">AddEventAtOffset</a>([<span class="keyword">this</span>]</div>
+<div class="line"><span class="lineno"> 1176</span>            {</div>
+<div class="line"><span class="lineno"> 1177</span>                <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#aa8cebd270abd10c02dc688cd9f531214">Resurrect</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
+<div class="line"><span class="lineno"> 1178</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1179</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* julliane = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
+<div class="line"><span class="lineno"> 1180</span>                {</div>
+<div class="line"><span class="lineno"> 1181</span>                    julliane-&gt;AI()-&gt;DoAction(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#a799069d0a443c7cf9b55a60903749846a65ac37704c1df141183385d9b4fd9a05">ACTION_DO_RESURRECT</a>);</div>
+<div class="line"><span class="lineno"> 1182</span>                }</div>
+<div class="line"><span class="lineno"> 1183</span>            }, 3s);</div>
+<div class="line"><span class="lineno"> 1184</span>        }</div>
+<div class="line"><span class="lineno"> 1185</span> </div>
+<div class="line"><span class="lineno"> 1186</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> == <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a> &amp;&amp; !<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a>)</div>
+<div class="line"><span class="lineno"> 1187</span>        {</div>
+<div class="line"><span class="lineno"> 1188</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39">SAY_ROMULO_DEATH2</a>);</div>
+<div class="line"><span class="lineno"> 1189</span>            <a class="code hl_function" href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>);</div>
+<div class="line"><span class="lineno"> 1190</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a866e5d076bf7f5283033eb261172ceb3">DoAction</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#a799069d0a443c7cf9b55a60903749846a99e07a32093eec71300a9921d6d2f862">ACTION_SCHEDULE_RAJ_CHECK</a>);</div>
+<div class="line"><span class="lineno"> 1191</span>            <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1192</span>        }</div>
+<div class="line"><span class="lineno"> 1193</span>    }</div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a009f7b2c7db6772795964d79e824fe39">SAY_ROMULO_DEATH2</a></div><div class="ttdeci">@ SAY_ROMULO_DEATH2</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:830</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a></div><div class="ttdeci">@ SAY_ROMULO_DEATH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:829</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5da0173336cd423c16e1dc39588f8f73b36">PHASE_BOTH</a></div><div class="ttdeci">@ PHASE_BOTH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:857</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a></div><div class="ttdeci">@ PHASE_ROMULO</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:856</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_aa8cebd270abd10c02dc688cd9f531214"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#aa8cebd270abd10c02dc688cd9f531214">Resurrect</a></div><div class="ttdeci">void Resurrect(Creature *target)</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:887</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_abca938fd60ba1b89947947b5406576fe"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#abca938fd60ba1b89947947b5406576fe">PretendToDie</a></div><div class="ttdeci">void PretendToDie(Creature *creature)</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:875</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 <div class="ttc" id="aclassEventProcessor_html_a1da0c3001bd6009d6bac25a969ed7196"><div class="ttname"><a href="../../d2/d58/classEventProcessor.html#a1da0c3001bd6009d6bac25a969ed7196">EventProcessor::AddEventAtOffset</a></div><div class="ttdeci">void AddEventAtOffset(BasicEvent *event, Milliseconds offset, uint8 eventGroup=0)</div><div class="ttdef"><b>Definition</b> EventProcessor.h:108</div></div>
 <div class="ttc" id="aclassInstanceScript_html_a1541c403bcc65b54c0a2c523c8eaf0b1"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">InstanceScript::GetCreature</a></div><div class="ttdeci">Creature * GetCreature(uint32 type)</div><div class="ttdef"><b>Definition</b> InstanceScript.cpp:126</div></div>
@@ -731,10 +731,10 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="akarazhan_8h_html_a799069d0a443c7cf9b55a60903749846a99e07a32093eec71300a9921d6d2f862"><div class="ttname"><a href="../../da/d76/karazhan_8h.html#a799069d0a443c7cf9b55a60903749846a99e07a32093eec71300a9921d6d2f862">ACTION_SCHEDULE_RAJ_CHECK</a></div><div class="ttdeci">@ ACTION_SCHEDULE_RAJ_CHECK</div><div class="ttdef"><b>Definition</b> karazhan.h:212</div></div>
 <div class="ttc" id="akarazhan_8h_html_ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c"><div class="ttname"><a href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a></div><div class="ttdeci">@ DATA_JULIANNE</div><div class="ttdef"><b>Definition</b> karazhan.h:66</div></div>
 <div class="ttc" id="astructScriptedAI_html_a5da7193f0a8713b8fa5e7ff2f19ac3bb"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">ScriptedAI::me</a></div><div class="ttdeci">Creature * me</div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:292</div></div>
-<div class="ttc" id="astructboss__romulo_html_a88ccbe761b4703e4f309d1bb3fca4085"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">boss_romulo::isFakingDeath</a></div><div class="ttdeci">bool isFakingDeath</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1275</div></div>
-<div class="ttc" id="astructboss__romulo_html_ab549436aec35727665150d51f1c25714"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">boss_romulo::phase</a></div><div class="ttdeci">uint32 phase</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1274</div></div>
+<div class="ttc" id="astructboss__romulo_html_a88ccbe761b4703e4f309d1bb3fca4085"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">boss_romulo::isFakingDeath</a></div><div class="ttdeci">bool isFakingDeath</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1277</div></div>
+<div class="ttc" id="astructboss__romulo_html_ab549436aec35727665150d51f1c25714"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">boss_romulo::phase</a></div><div class="ttdeci">uint32 phase</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1276</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00214">ACTION_DO_RESURRECT</a>, <a class="el" href="../../#l00212">ACTION_SCHEDULE_RAJ_CHECK</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l00289">InstanceScript::DoAction()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l01122">Unit::GetHealth()</a>, <a class="el" href="../../#l01273">instance</a>, <a class="el" href="../../#l01275">isFakingDeath</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l01274">phase</a>, <a class="el" href="../../#l00855">PHASE_BOTH</a>, <a class="el" href="../../#l00854">PHASE_ROMULO</a>, <a class="el" href="../../#l00873">PretendToDie()</a>, <a class="el" href="../../#l00885">Resurrect()</a>, <a class="el" href="../../#l00827">SAY_ROMULO_DEATH</a>, and <a class="el" href="../../#l00828">SAY_ROMULO_DEATH2</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00214">ACTION_DO_RESURRECT</a>, <a class="el" href="../../#l00212">ACTION_SCHEDULE_RAJ_CHECK</a>, <a class="el" href="../../#l00108">EventProcessor::AddEventAtOffset()</a>, <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l00289">InstanceScript::DoAction()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l01122">Unit::GetHealth()</a>, <a class="el" href="../../#l01275">instance</a>, <a class="el" href="../../#l01277">isFakingDeath</a>, <a class="el" href="../../#l00749">WorldObject::m_Events</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l01276">phase</a>, <a class="el" href="../../#l00857">PHASE_BOTH</a>, <a class="el" href="../../#l00856">PHASE_ROMULO</a>, <a class="el" href="../../#l00875">PretendToDie()</a>, <a class="el" href="../../#l00887">Resurrect()</a>, <a class="el" href="../../#l00829">SAY_ROMULO_DEATH</a>, and <a class="el" href="../../#l00830">SAY_ROMULO_DEATH2</a>.</p>
 
 </div>
 </div>
@@ -763,29 +763,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a165d336cb3423f9665ed612d2dec76ed">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1133</span>    {</div>
-<div class="line"><span class="lineno"> 1134</span>        <span class="keywordflow">switch</span> (action)</div>
-<div class="line"><span class="lineno"> 1135</span>        {</div>
-<div class="line"><span class="lineno"> 1136</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce">ACTION_FAKING_DEATH</a>:</div>
-<div class="line"><span class="lineno"> 1137</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1138</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 1139</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9">ACTION_COMBAT_SCHEDULE</a>:</div>
-<div class="line"><span class="lineno"> 1140</span>                <a class="code hl_function" href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">ScheduleCombat</a>();</div>
-<div class="line"><span class="lineno"> 1141</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 1142</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d">ACTION_CANCEL_COMBAT</a>:</div>
-<div class="line"><span class="lineno"> 1143</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#aa4076cb693d644584f7475dd4f5f4b5d">CancelGroup</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>);</div>
-<div class="line"><span class="lineno"> 1144</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 1145</span>        }</div>
-<div class="line"><span class="lineno"> 1146</span>    }</div>
-<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9">ACTION_COMBAT_SCHEDULE</a></div><div class="ttdeci">@ ACTION_COMBAT_SCHEDULE</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:867</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce">ACTION_FAKING_DEATH</a></div><div class="ttdeci">@ ACTION_FAKING_DEATH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:866</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d">ACTION_CANCEL_COMBAT</a></div><div class="ttdeci">@ ACTION_CANCEL_COMBAT</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:870</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a></div><div class="ttdeci">@ GROUP_COMBAT</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:860</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1135</span>    {</div>
+<div class="line"><span class="lineno"> 1136</span>        <span class="keywordflow">switch</span> (action)</div>
+<div class="line"><span class="lineno"> 1137</span>        {</div>
+<div class="line"><span class="lineno"> 1138</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce">ACTION_FAKING_DEATH</a>:</div>
+<div class="line"><span class="lineno"> 1139</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1140</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 1141</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9">ACTION_COMBAT_SCHEDULE</a>:</div>
+<div class="line"><span class="lineno"> 1142</span>                <a class="code hl_function" href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">ScheduleCombat</a>();</div>
+<div class="line"><span class="lineno"> 1143</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 1144</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d">ACTION_CANCEL_COMBAT</a>:</div>
+<div class="line"><span class="lineno"> 1145</span>                <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#aa4076cb693d644584f7475dd4f5f4b5d">CancelGroup</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>);</div>
+<div class="line"><span class="lineno"> 1146</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 1147</span>        }</div>
+<div class="line"><span class="lineno"> 1148</span>    }</div>
+<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3a5619e3cac0fffa50502531b533a99bb9">ACTION_COMBAT_SCHEDULE</a></div><div class="ttdeci">@ ACTION_COMBAT_SCHEDULE</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:869</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ad9aa3debcb4eb1e16357ac44b635c2ce">ACTION_FAKING_DEATH</a></div><div class="ttdeci">@ ACTION_FAKING_DEATH</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:868</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a8d5a6d174722836e6e3780a3720b3ce3ae980d225d28236902781a52bc9ceda8d">ACTION_CANCEL_COMBAT</a></div><div class="ttdeci">@ ACTION_CANCEL_COMBAT</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:872</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a></div><div class="ttdeci">@ GROUP_COMBAT</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:862</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_aa4076cb693d644584f7475dd4f5f4b5d"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#aa4076cb693d644584f7475dd4f5f4b5d">TaskScheduler::CancelGroup</a></div><div class="ttdeci">TaskScheduler &amp; CancelGroup(group_t const group)</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:53</div></div>
-<div class="ttc" id="astructboss__romulo_html_a456abfa48f038e904c427179c2a10edb"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">boss_romulo::_scheduler</a></div><div class="ttdeci">TaskScheduler _scheduler</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1276</div></div>
-<div class="ttc" id="astructboss__romulo_html_a4cc20dccb171d1f4d3c680b6b5310e73"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">boss_romulo::ScheduleCombat</a></div><div class="ttdeci">void ScheduleCombat()</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1193</div></div>
+<div class="ttc" id="astructboss__romulo_html_a456abfa48f038e904c427179c2a10edb"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">boss_romulo::_scheduler</a></div><div class="ttdeci">TaskScheduler _scheduler</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1278</div></div>
+<div class="ttc" id="astructboss__romulo_html_a4cc20dccb171d1f4d3c680b6b5310e73"><div class="ttname"><a href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">boss_romulo::ScheduleCombat</a></div><div class="ttdeci">void ScheduleCombat()</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:1195</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01276">_scheduler</a>, <a class="el" href="../../#l00870">ACTION_CANCEL_COMBAT</a>, <a class="el" href="../../#l00867">ACTION_COMBAT_SCHEDULE</a>, <a class="el" href="../../#l00866">ACTION_FAKING_DEATH</a>, <a class="el" href="../../#l00053">TaskScheduler::CancelGroup()</a>, <a class="el" href="../../#l00860">GROUP_COMBAT</a>, <a class="el" href="../../#l01275">isFakingDeath</a>, and <a class="el" href="../../#l01193">ScheduleCombat()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01278">_scheduler</a>, <a class="el" href="../../#l00872">ACTION_CANCEL_COMBAT</a>, <a class="el" href="../../#l00869">ACTION_COMBAT_SCHEDULE</a>, <a class="el" href="../../#l00868">ACTION_FAKING_DEATH</a>, <a class="el" href="../../#l00053">TaskScheduler::CancelGroup()</a>, <a class="el" href="../../#l00862">GROUP_COMBAT</a>, <a class="el" href="../../#l01277">isFakingDeath</a>, and <a class="el" href="../../#l01195">ScheduleCombat()</a>.</p>
 
 </div>
 </div>
@@ -814,17 +814,17 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1237</span>    {</div>
-<div class="line"><span class="lineno"> 1238</span>        <a class="code hl_function" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">ScriptedAI::EnterEvadeMode</a>(reason);</div>
-<div class="line"><span class="lineno"> 1239</span> </div>
-<div class="line"><span class="lineno"> 1240</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a04fbee37682f3a3e08a9ad726eb0223c">SetBossState</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11">DATA_OPERA_PERFORMANCE</a>, <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a936c4a5547a9360243178f726f6b2715">FAIL</a>);</div>
-<div class="line"><span class="lineno"> 1241</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1239</span>    {</div>
+<div class="line"><span class="lineno"> 1240</span>        <a class="code hl_function" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">ScriptedAI::EnterEvadeMode</a>(reason);</div>
+<div class="line"><span class="lineno"> 1241</span> </div>
+<div class="line"><span class="lineno"> 1242</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a04fbee37682f3a3e08a9ad726eb0223c">SetBossState</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11">DATA_OPERA_PERFORMANCE</a>, <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a936c4a5547a9360243178f726f6b2715">FAIL</a>);</div>
+<div class="line"><span class="lineno"> 1243</span>    }</div>
 <div class="ttc" id="aInstanceScript_8h_html_ab6cf09cd975286c705a19a75a947d438a936c4a5547a9360243178f726f6b2715"><div class="ttname"><a href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a936c4a5547a9360243178f726f6b2715">FAIL</a></div><div class="ttdeci">@ FAIL</div><div class="ttdef"><b>Definition</b> InstanceScript.h:60</div></div>
 <div class="ttc" id="aclassCreatureAI_html_afe5dd68e11d20028510eca29d4184778"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">CreatureAI::EnterEvadeMode</a></div><div class="ttdeci">virtual void EnterEvadeMode(EvadeReason why=EVADE_REASON_OTHER)</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:235</div></div>
 <div class="ttc" id="aclassInstanceScript_html_a04fbee37682f3a3e08a9ad726eb0223c"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html#a04fbee37682f3a3e08a9ad726eb0223c">InstanceScript::SetBossState</a></div><div class="ttdeci">virtual bool SetBossState(uint32 id, EncounterState state)</div><div class="ttdef"><b>Definition</b> InstanceScript.cpp:406</div></div>
 <div class="ttc" id="akarazhan_8h_html_ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11"><div class="ttname"><a href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11">DATA_OPERA_PERFORMANCE</a></div><div class="ttdeci">@ DATA_OPERA_PERFORMANCE</div><div class="ttdef"><b>Definition</b> karazhan.h:33</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00033">DATA_OPERA_PERFORMANCE</a>, <a class="el" href="../../#l00235">CreatureAI::EnterEvadeMode()</a>, <a class="el" href="../../#l00060">FAIL</a>, <a class="el" href="../../#l01273">instance</a>, and <a class="el" href="../../#l00406">InstanceScript::SetBossState()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">DATA_OPERA_PERFORMANCE</a>, <a class="el" href="../../#l00235">CreatureAI::EnterEvadeMode()</a>, <a class="el" href="../../#l00060">FAIL</a>, <a class="el" href="../../#l01275">instance</a>, and <a class="el" href="../../#l00406">InstanceScript::SetBossState()</a>.</p>
 
 </div>
 </div>
@@ -853,14 +853,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a8c0eee7b55a8cf3cd5f99cf6fa41b00b">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1244</span>    {</div>
-<div class="line"><span class="lineno"> 1245</span>        <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a>);</div>
-<div class="line"><span class="lineno"> 1246</span> </div>
-<div class="line"><span class="lineno"> 1247</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a04fbee37682f3a3e08a9ad726eb0223c">SetBossState</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11">DATA_OPERA_PERFORMANCE</a>, <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>);</div>
-<div class="line"><span class="lineno"> 1248</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1246</span>    {</div>
+<div class="line"><span class="lineno"> 1247</span>        <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a0dda02ca8b0812b786fac669f561391c">SAY_ROMULO_DEATH</a>);</div>
+<div class="line"><span class="lineno"> 1248</span> </div>
+<div class="line"><span class="lineno"> 1249</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a04fbee37682f3a3e08a9ad726eb0223c">SetBossState</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94af60c19ee0917a7b80fcfaead15b64c11">DATA_OPERA_PERFORMANCE</a>, <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>);</div>
+<div class="line"><span class="lineno"> 1250</span>    }</div>
 <div class="ttc" id="aInstanceScript_8h_html_ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749"><div class="ttname"><a href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a></div><div class="ttdeci">@ DONE</div><div class="ttdef"><b>Definition</b> InstanceScript.h:61</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00033">DATA_OPERA_PERFORMANCE</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l01273">instance</a>, <a class="el" href="../../#l00827">SAY_ROMULO_DEATH</a>, and <a class="el" href="../../#l00406">InstanceScript::SetBossState()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">DATA_OPERA_PERFORMANCE</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l01275">instance</a>, <a class="el" href="../../#l00829">SAY_ROMULO_DEATH</a>, and <a class="el" href="../../#l00406">InstanceScript::SetBossState()</a>.</p>
 
 </div>
 </div>
@@ -891,14 +891,14 @@ Additional Inherited Members</h2></td></tr>
 <p>Called for reaction when initially engaged - this happens <em>after</em> JustEnteredCombat. </p>
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1230</span>    {</div>
-<div class="line"><span class="lineno"> 1231</span>        <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c">SAY_ROMULO_AGGRO</a>);</div>
-<div class="line"><span class="lineno"> 1232</span> </div>
-<div class="line"><span class="lineno"> 1233</span>        <a class="code hl_function" href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">ScheduleCombat</a>();</div>
-<div class="line"><span class="lineno"> 1234</span>    }</div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c">SAY_ROMULO_AGGRO</a></div><div class="ttdeci">@ SAY_ROMULO_AGGRO</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:826</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1232</span>    {</div>
+<div class="line"><span class="lineno"> 1233</span>        <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c">SAY_ROMULO_AGGRO</a>);</div>
+<div class="line"><span class="lineno"> 1234</span> </div>
+<div class="line"><span class="lineno"> 1235</span>        <a class="code hl_function" href="../../d7/d9a/structboss__romulo.html#a4cc20dccb171d1f4d3c680b6b5310e73">ScheduleCombat</a>();</div>
+<div class="line"><span class="lineno"> 1236</span>    }</div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a194fbd5649914540419c9ab385bdfb9c">SAY_ROMULO_AGGRO</a></div><div class="ttdeci">@ SAY_ROMULO_AGGRO</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:828</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00826">SAY_ROMULO_AGGRO</a>, and <a class="el" href="../../#l01193">ScheduleCombat()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00828">SAY_ROMULO_AGGRO</a>, and <a class="el" href="../../#l01195">ScheduleCombat()</a>.</p>
 
 </div>
 </div>
@@ -926,16 +926,16 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a85468652a394c5f2b3b14d822ac2d222">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1149</span>    {</div>
-<div class="line"><span class="lineno"> 1150</span>        <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
-<div class="line"><span class="lineno"> 1151</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* julianne = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
-<div class="line"><span class="lineno"> 1152</span>        {</div>
-<div class="line"><span class="lineno"> 1153</span>            julianne-&gt;DespawnOrUnsummon();</div>
-<div class="line"><span class="lineno"> 1154</span>        }</div>
-<div class="line"><span class="lineno"> 1155</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1151</span>    {</div>
+<div class="line"><span class="lineno"> 1152</span>        <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno"> 1153</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* julianne = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
+<div class="line"><span class="lineno"> 1154</span>        {</div>
+<div class="line"><span class="lineno"> 1155</span>            julianne-&gt;DespawnOrUnsummon();</div>
+<div class="line"><span class="lineno"> 1156</span>        }</div>
+<div class="line"><span class="lineno"> 1157</span>    }</div>
 <div class="ttc" id="aclassCreature_html_ab5bbc9b5cedb702466f5d0c1fcddb8f9"><div class="ttname"><a href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">Creature::DespawnOrUnsummon</a></div><div class="ttdeci">void DespawnOrUnsummon(Milliseconds msTimeToDespawn=0ms, Seconds forcedRespawnTimer=0s)</div><div class="ttdef"><b>Definition</b> Creature.cpp:2252</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l02252">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l01273">instance</a>, and <a class="el" href="../../#l00292">ScriptedAI::me</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l02252">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l01275">instance</a>, and <a class="el" href="../../#l00292">ScriptedAI::me</a>.</p>
 
 </div>
 </div>
@@ -964,15 +964,15 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#ab9ec4de552a9f0b08b8494bb782eed58">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1251</span>    {</div>
-<div class="line"><span class="lineno"> 1252</span>        <span class="keywordflow">if</span> (victim != <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>)</div>
-<div class="line"><span class="lineno"> 1253</span>        {</div>
-<div class="line"><span class="lineno"> 1254</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70">SAY_ROMULO_SLAY</a>);</div>
-<div class="line"><span class="lineno"> 1255</span>        }</div>
-<div class="line"><span class="lineno"> 1256</span>    }</div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70">SAY_ROMULO_SLAY</a></div><div class="ttdeci">@ SAY_ROMULO_SLAY</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:830</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1253</span>    {</div>
+<div class="line"><span class="lineno"> 1254</span>        <span class="keywordflow">if</span> (victim != <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>)</div>
+<div class="line"><span class="lineno"> 1255</span>        {</div>
+<div class="line"><span class="lineno"> 1256</span>            <a class="code hl_enumeration" href="../../d6/d6f/hyjal_8cpp.html#a747a224b6b3195f9a33c56ddc6c7e268">Talk</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70">SAY_ROMULO_SLAY</a>);</div>
+<div class="line"><span class="lineno"> 1257</span>        }</div>
+<div class="line"><span class="lineno"> 1258</span>    }</div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954a19f1f43f33da2e3c24ef30ccc998df70">SAY_ROMULO_SLAY</a></div><div class="ttdeci">@ SAY_ROMULO_SLAY</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:832</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00292">ScriptedAI::me</a>, and <a class="el" href="../../#l00830">SAY_ROMULO_SLAY</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00292">ScriptedAI::me</a>, and <a class="el" href="../../#l00832">SAY_ROMULO_SLAY</a>.</p>
 
 </div>
 </div>
@@ -1000,12 +1000,12 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1127</span>    {</div>
-<div class="line"><span class="lineno"> 1128</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> = <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a>;</div>
-<div class="line"><span class="lineno"> 1129</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1130</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1129</span>    {</div>
+<div class="line"><span class="lineno"> 1130</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#ab549436aec35727665150d51f1c25714">phase</a> = <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a5758656b25bc162c02a7b18b51c37a5dabf9d99ec6294a24686bfbb05f9261fad">PHASE_ROMULO</a>;</div>
+<div class="line"><span class="lineno"> 1131</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1132</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01275">isFakingDeath</a>, <a class="el" href="../../#l01274">phase</a>, and <a class="el" href="../../#l00854">PHASE_ROMULO</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01277">isFakingDeath</a>, <a class="el" href="../../#l01276">phase</a>, and <a class="el" href="../../#l00856">PHASE_ROMULO</a>.</p>
 
 </div>
 </div>
@@ -1031,44 +1031,44 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1194</span>    {</div>
-<div class="line"><span class="lineno"> 1195</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* Julianne = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
-<div class="line"><span class="lineno"> 1196</span>        {</div>
-<div class="line"><span class="lineno"> 1197</span>            <span class="keywordflow">if</span> (Julianne-&gt;GetVictim())</div>
-<div class="line"><span class="lineno"> 1198</span>            {</div>
-<div class="line"><span class="lineno"> 1199</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">AddThreat</a>(Julianne-&gt;GetVictim(), 1.0f);</div>
-<div class="line"><span class="lineno"> 1200</span>                <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">AttackStart</a>(Julianne-&gt;GetVictim());</div>
-<div class="line"><span class="lineno"> 1201</span>            }</div>
-<div class="line"><span class="lineno"> 1202</span>        }</div>
-<div class="line"><span class="lineno"> 1203</span> </div>
-<div class="line"><span class="lineno"> 1204</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(15s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno"> 1205</span>        {</div>
-<div class="line"><span class="lineno"> 1206</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">SelectTarget</a>(<a class="code hl_enumvalue" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a>, 0, 100, <span class="keyword">true</span>, <span class="keyword">false</span>))</div>
-<div class="line"><span class="lineno"> 1207</span>            {</div>
-<div class="line"><span class="lineno"> 1208</span>                <span class="keywordflow">if</span> (target &amp;&amp; !<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ac3e33df0464e0203a3b8f6b7d2ed9a62">HasInArc</a>(M_PI, target))</div>
-<div class="line"><span class="lineno"> 1209</span>                {</div>
-<div class="line"><span class="lineno"> 1210</span>                    DoCast(target, SPELL_BACKWARD_LUNGE);</div>
-<div class="line"><span class="lineno"> 1211</span>                    context.Repeat(15s, 30s);</div>
-<div class="line"><span class="lineno"> 1212</span>                }</div>
-<div class="line"><span class="lineno"> 1213</span>            }</div>
-<div class="line"><span class="lineno"> 1214</span>        }).Schedule(20s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno"> 1215</span>        {</div>
-<div class="line"><span class="lineno"> 1216</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a6ae5c7d15b747433f4d94f80bcebd215">DoCastSelf</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf">SPELL_DARING</a>);</div>
-<div class="line"><span class="lineno"> 1217</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 40s);</div>
-<div class="line"><span class="lineno"> 1218</span>        }).Schedule(25s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno"> 1219</span>        {</div>
-<div class="line"><span class="lineno"> 1220</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a312bb5e7db1887f2d91993ad3558d2fc">DoCastRandomTarget</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d">SPELL_DEADLY_SWATHE</a>);</div>
-<div class="line"><span class="lineno"> 1221</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 25s);</div>
-<div class="line"><span class="lineno"> 1222</span>        }).Schedule(10s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno"> 1223</span>        {</div>
-<div class="line"><span class="lineno"> 1224</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0">SPELL_POISON_THRUST</a>);</div>
-<div class="line"><span class="lineno"> 1225</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(10s, 20s);</div>
-<div class="line"><span class="lineno"> 1226</span>        });</div>
-<div class="line"><span class="lineno"> 1227</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1196</span>    {</div>
+<div class="line"><span class="lineno"> 1197</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* Julianne = <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#aae979b72844ff8fcc70956925df4fa9b">instance</a>-&gt;<a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a1541c403bcc65b54c0a2c523c8eaf0b1">GetCreature</a>(<a class="code hl_enumvalue" href="../../da/d76/karazhan_8h.html#ac1c8b8b6be9767f56555c40adf01ee94a428e94125fd4312ba1329315a980718c">DATA_JULIANNE</a>))</div>
+<div class="line"><span class="lineno"> 1198</span>        {</div>
+<div class="line"><span class="lineno"> 1199</span>            <span class="keywordflow">if</span> (Julianne-&gt;GetVictim())</div>
+<div class="line"><span class="lineno"> 1200</span>            {</div>
+<div class="line"><span class="lineno"> 1201</span>                <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">AddThreat</a>(Julianne-&gt;GetVictim(), 1.0f);</div>
+<div class="line"><span class="lineno"> 1202</span>                <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">AttackStart</a>(Julianne-&gt;GetVictim());</div>
+<div class="line"><span class="lineno"> 1203</span>            }</div>
+<div class="line"><span class="lineno"> 1204</span>        }</div>
+<div class="line"><span class="lineno"> 1205</span> </div>
+<div class="line"><span class="lineno"> 1206</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(15s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno"> 1207</span>        {</div>
+<div class="line"><span class="lineno"> 1208</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">SelectTarget</a>(<a class="code hl_enumvalue" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a>, 0, 100, <span class="keyword">true</span>, <span class="keyword">false</span>))</div>
+<div class="line"><span class="lineno"> 1209</span>            {</div>
+<div class="line"><span class="lineno"> 1210</span>                <span class="keywordflow">if</span> (target &amp;&amp; !<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ac3e33df0464e0203a3b8f6b7d2ed9a62">HasInArc</a>(M_PI, target))</div>
+<div class="line"><span class="lineno"> 1211</span>                {</div>
+<div class="line"><span class="lineno"> 1212</span>                    DoCast(target, SPELL_BACKWARD_LUNGE);</div>
+<div class="line"><span class="lineno"> 1213</span>                    context.Repeat(15s, 30s);</div>
+<div class="line"><span class="lineno"> 1214</span>                }</div>
+<div class="line"><span class="lineno"> 1215</span>            }</div>
+<div class="line"><span class="lineno"> 1216</span>        }).Schedule(20s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno"> 1217</span>        {</div>
+<div class="line"><span class="lineno"> 1218</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a6ae5c7d15b747433f4d94f80bcebd215">DoCastSelf</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf">SPELL_DARING</a>);</div>
+<div class="line"><span class="lineno"> 1219</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 40s);</div>
+<div class="line"><span class="lineno"> 1220</span>        }).Schedule(25s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno"> 1221</span>        {</div>
+<div class="line"><span class="lineno"> 1222</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a312bb5e7db1887f2d91993ad3558d2fc">DoCastRandomTarget</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d">SPELL_DEADLY_SWATHE</a>);</div>
+<div class="line"><span class="lineno"> 1223</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 25s);</div>
+<div class="line"><span class="lineno"> 1224</span>        }).Schedule(10s, <a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#adccf7b5c922f18baf152b93911a95324a8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a>, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno"> 1225</span>        {</div>
+<div class="line"><span class="lineno"> 1226</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_enumvalue" href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0">SPELL_POISON_THRUST</a>);</div>
+<div class="line"><span class="lineno"> 1227</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(10s, 20s);</div>
+<div class="line"><span class="lineno"> 1228</span>        });</div>
+<div class="line"><span class="lineno"> 1229</span>    }</div>
 <div class="ttc" id="aUnitAI_8h_html_a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23"><div class="ttname"><a href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a></div><div class="ttdeci">@ Random</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d">SPELL_DEADLY_SWATHE</a></div><div class="ttdeci">@ SPELL_DEADLY_SWATHE</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:840</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0">SPELL_POISON_THRUST</a></div><div class="ttdeci">@ SPELL_POISON_THRUST</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:841</div></div>
-<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf">SPELL_DARING</a></div><div class="ttdeci">@ SPELL_DARING</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:839</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954ade0a24f024c57f016f0123d0f5aa949d">SPELL_DEADLY_SWATHE</a></div><div class="ttdeci">@ SPELL_DEADLY_SWATHE</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:842</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954aed991346eef8d13bf2de120729b2ffc0">SPELL_POISON_THRUST</a></div><div class="ttdeci">@ SPELL_POISON_THRUST</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:843</div></div>
+<div class="ttc" id="abosses__opera_8cpp_html_a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf"><div class="ttname"><a href="../../d1/dbd/bosses__opera_8cpp.html#a47f6a3f6e2be02297f20c1a7f3875954afc8730eeada50823970c6e15e2717cdf">SPELL_DARING</a></div><div class="ttdeci">@ SPELL_DARING</div><div class="ttdef"><b>Definition</b> bosses_opera.cpp:841</div></div>
 <div class="ttc" id="aclassTaskContext_html"><div class="ttname"><a href="../../db/ddb/classTaskContext.html">TaskContext</a></div><div class="ttdef"><b>Definition</b> TaskScheduler.h:422</div></div>
 <div class="ttc" id="aclassTaskContext_html_a380c596857dd0030414db5e8d28a3dda"><div class="ttname"><a href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">TaskContext::Repeat</a></div><div class="ttdeci">TaskContext &amp; Repeat(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;duration)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:494</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a0e0579d2a2397de5a79c756d5e59a830"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">TaskScheduler::Schedule</a></div><div class="ttdeci">TaskScheduler &amp; Schedule(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;time, task_handler_t const &amp;task)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:233</div></div>
@@ -1077,13 +1077,13 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUnitAI_html_a6ae5c7d15b747433f4d94f80bcebd215"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a6ae5c7d15b747433f4d94f80bcebd215">UnitAI::DoCastSelf</a></div><div class="ttdeci">SpellCastResult DoCastSelf(uint32 spellId, bool triggered=false)</div><div class="ttdef"><b>Definition</b> UnitAI.h:399</div></div>
 <div class="ttc" id="aclassUnitAI_html_ac5b181f1036962caaf140369b22e807b"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">UnitAI::SelectTarget</a></div><div class="ttdeci">Unit * SelectTarget(SelectTargetMethod targetType, uint32 position=0, float dist=0.0f, bool playerOnly=false, bool withTank=true, int32 aura=0)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:108</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
-<div class="ttc" id="aclassUnit_html_a3b4dad985e3b5dde28d89afc956999e4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">Unit::AddThreat</a></div><div class="ttdeci">void AddThreat(Unit *victim, float fThreat, SpellSchoolMask schoolMask=SPELL_SCHOOL_MASK_NORMAL, SpellInfo const *threatSpell=nullptr)</div><div class="ttdef"><b>Definition</b> Unit.cpp:11330</div></div>
+<div class="ttc" id="aclassUnit_html_a3b4dad985e3b5dde28d89afc956999e4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a3b4dad985e3b5dde28d89afc956999e4">Unit::AddThreat</a></div><div class="ttdeci">void AddThreat(Unit *victim, float fThreat, SpellSchoolMask schoolMask=SPELL_SCHOOL_MASK_NORMAL, SpellInfo const *threatSpell=nullptr)</div><div class="ttdef"><b>Definition</b> Unit.cpp:11329</div></div>
 <div class="ttc" id="astructPosition_html_ac3e33df0464e0203a3b8f6b7d2ed9a62"><div class="ttname"><a href="../../d0/df4/structPosition.html#ac3e33df0464e0203a3b8f6b7d2ed9a62">Position::HasInArc</a></div><div class="ttdeci">bool HasInArc(float arcangle, Position const *pos, float targetRadius=0.0f) const</div><div class="ttdef"><b>Definition</b> Position.cpp:148</div></div>
 <div class="ttc" id="astructScriptedAI_html_a4c91d8d2c1a6e8b234c1c4f15936c7a4"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a4c91d8d2c1a6e8b234c1c4f15936c7a4">ScriptedAI::AttackStart</a></div><div class="ttdeci">void AttackStart(Unit *) override</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:228</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01276">_scheduler</a>, <a class="el" href="../../#l11330">Unit::AddThreat()</a>, <a class="el" href="../../#l00228">ScriptedAI::AttackStart()</a>, <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l00297">UnitAI::DoCastRandomTarget()</a>, <a class="el" href="../../#l00399">UnitAI::DoCastSelf()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l00860">GROUP_COMBAT</a>, <a class="el" href="../../#l00148">Position::HasInArc()</a>, <a class="el" href="../../#l01273">instance</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00839">SPELL_DARING</a>, <a class="el" href="../../#l00840">SPELL_DEADLY_SWATHE</a>, and <a class="el" href="../../#l00841">SPELL_POISON_THRUST</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01278">_scheduler</a>, <a class="el" href="../../#l11329">Unit::AddThreat()</a>, <a class="el" href="../../#l00228">ScriptedAI::AttackStart()</a>, <a class="el" href="../../#l00066">DATA_JULIANNE</a>, <a class="el" href="../../#l00297">UnitAI::DoCastRandomTarget()</a>, <a class="el" href="../../#l00399">UnitAI::DoCastSelf()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00126">InstanceScript::GetCreature()</a>, <a class="el" href="../../#l00862">GROUP_COMBAT</a>, <a class="el" href="../../#l00148">Position::HasInArc()</a>, <a class="el" href="../../#l01275">instance</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00841">SPELL_DARING</a>, <a class="el" href="../../#l00842">SPELL_DEADLY_SWATHE</a>, and <a class="el" href="../../#l00843">SPELL_POISON_THRUST</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01132">DoAction()</a>, and <a class="el" href="../../#l01229">JustEngagedWith()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01134">DoAction()</a>, and <a class="el" href="../../#l01231">JustEngagedWith()</a>.</p>
 
 </div>
 </div>
@@ -1114,24 +1114,24 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../d7/d9a/structboss__romulo.html#ab13e2a4ebe8a1956f6de460cdb9b199d" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1259</span>    {</div>
-<div class="line"><span class="lineno"> 1260</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff);</div>
-<div class="line"><span class="lineno"> 1261</span> </div>
-<div class="line"><span class="lineno"> 1262</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
-<div class="line"><span class="lineno"> 1263</span>        {</div>
-<div class="line"><span class="lineno"> 1264</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1265</span>        }</div>
-<div class="line"><span class="lineno"> 1266</span> </div>
-<div class="line"><span class="lineno"> 1267</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a>)</div>
-<div class="line"><span class="lineno"> 1268</span>        {</div>
-<div class="line"><span class="lineno"> 1269</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">DoMeleeAttackIfReady</a>();</div>
-<div class="line"><span class="lineno"> 1270</span>        }</div>
-<div class="line"><span class="lineno"> 1271</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1261</span>    {</div>
+<div class="line"><span class="lineno"> 1262</span>        <a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a456abfa48f038e904c427179c2a10edb">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff);</div>
+<div class="line"><span class="lineno"> 1263</span> </div>
+<div class="line"><span class="lineno"> 1264</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
+<div class="line"><span class="lineno"> 1265</span>        {</div>
+<div class="line"><span class="lineno"> 1266</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1267</span>        }</div>
+<div class="line"><span class="lineno"> 1268</span> </div>
+<div class="line"><span class="lineno"> 1269</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d7/d9a/structboss__romulo.html#a88ccbe761b4703e4f309d1bb3fca4085">isFakingDeath</a>)</div>
+<div class="line"><span class="lineno"> 1270</span>        {</div>
+<div class="line"><span class="lineno"> 1271</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">DoMeleeAttackIfReady</a>();</div>
+<div class="line"><span class="lineno"> 1272</span>        }</div>
+<div class="line"><span class="lineno"> 1273</span>    }</div>
 <div class="ttc" id="aclassCreatureAI_html_ae03ccfe1e27501ed9ccbfecdbd3c4e39"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">CreatureAI::UpdateVictim</a></div><div class="ttdeci">bool UpdateVictim()</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:350</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a35c0891c7aded13c6ae7ecd2e6d480a9"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">TaskScheduler::Update</a></div><div class="ttdeci">TaskScheduler &amp; Update(success_t const &amp;callback=EmptyCallback)</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:27</div></div>
 <div class="ttc" id="aclassUnitAI_html_a348a472089a9be6210b58aace8fafa9f"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">UnitAI::DoMeleeAttackIfReady</a></div><div class="ttdeci">void DoMeleeAttackIfReady()</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:41</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01276">_scheduler</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l01275">isFakingDeath</a>, <a class="el" href="../../#l00027">TaskScheduler::Update()</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01278">_scheduler</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l01277">isFakingDeath</a>, <a class="el" href="../../#l00027">TaskScheduler::Update()</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
 
 </div>
 </div>
@@ -1156,7 +1156,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01132">DoAction()</a>, <a class="el" href="../../#l01193">ScheduleCombat()</a>, and <a class="el" href="../../#l01258">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01134">DoAction()</a>, <a class="el" href="../../#l01195">ScheduleCombat()</a>, and <a class="el" href="../../#l01260">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1180,7 +1180,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01121">boss_romulo()</a>, <a class="el" href="../../#l01157">DamageTaken()</a>, <a class="el" href="../../#l01236">EnterEvadeMode()</a>, <a class="el" href="../../#l01243">JustDied()</a>, <a class="el" href="../../#l01148">JustReachedHome()</a>, and <a class="el" href="../../#l01193">ScheduleCombat()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01123">boss_romulo()</a>, <a class="el" href="../../#l01159">DamageTaken()</a>, <a class="el" href="../../#l01238">EnterEvadeMode()</a>, <a class="el" href="../../#l01245">JustDied()</a>, <a class="el" href="../../#l01150">JustReachedHome()</a>, and <a class="el" href="../../#l01195">ScheduleCombat()</a>.</p>
 
 </div>
 </div>
@@ -1204,7 +1204,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01157">DamageTaken()</a>, <a class="el" href="../../#l01132">DoAction()</a>, <a class="el" href="../../#l01126">Reset()</a>, and <a class="el" href="../../#l01258">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01159">DamageTaken()</a>, <a class="el" href="../../#l01134">DoAction()</a>, <a class="el" href="../../#l01128">Reset()</a>, and <a class="el" href="../../#l01260">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1228,7 +1228,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01157">DamageTaken()</a>, and <a class="el" href="../../#l01126">Reset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01159">DamageTaken()</a>, and <a class="el" href="../../#l01128">Reset()</a>.</p>
 
 </div>
 </div>
@@ -1241,7 +1241,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d7/d9a/structboss__romulo.html">boss_romulo</a></li>
-    <li class="footer">Generated on Mon Dec 7 2026 18:14:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 8 2026 17:34:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

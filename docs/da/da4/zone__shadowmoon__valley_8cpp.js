@@ -34,6 +34,11 @@ var zone__shadowmoon__valley_8cpp =
     [ "EVENT_AREA_RADIUS", "da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769", null ],
     [ "EVENT_COOLDOWN", "da/da4/zone__shadowmoon__valley_8cpp.html#a4154053cb93b323fc74dd05d04a20d7e", null ],
     [ "QUEST_BATTLE_OF_THE_CRIMSON_WATCH", "da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f", null ],
+    [ "BattleOfTheCrimsonWatch", "da/da4/zone__shadowmoon__valley_8cpp.html#ac512ae2de51f8bf7614a7eac81c05307", [
+      [ "SAY_TORLOTH_KNEEL", "da/da4/zone__shadowmoon__valley_8cpp.html#ac512ae2de51f8bf7614a7eac81c05307a0101fd4806fc0d4e2bf479eb2e218491", null ],
+      [ "SAY_TORLOTH_ANSWER", "da/da4/zone__shadowmoon__valley_8cpp.html#ac512ae2de51f8bf7614a7eac81c05307ae493088f84e94482438ed5b4c9e644cb", null ],
+      [ "SAY_TORLOTH_ATTACK", "da/da4/zone__shadowmoon__valley_8cpp.html#ac512ae2de51f8bf7614a7eac81c05307aa992b1fedecb7bd9314b1cca9b89e863", null ]
+    ] ],
     [ "DragonmawPeon", "da/da4/zone__shadowmoon__valley_8cpp.html#ae554d834b3961877059bec92621b0103", [
       [ "SAY_1", "da/da4/zone__shadowmoon__valley_8cpp.html#ae554d834b3961877059bec92621b0103a307d891e05530d70a32ad2047cfe6dab", null ],
       [ "SAY_POISONED_1", "da/da4/zone__shadowmoon__valley_8cpp.html#ae554d834b3961877059bec92621b0103a1b5f3041ee91b4a664528018eed0166e", null ],

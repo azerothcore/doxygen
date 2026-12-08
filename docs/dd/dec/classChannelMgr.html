@@ -148,6 +148,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a92540d37b38ccc032665fa220349a4ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a89dbd4095eeeb79ae59947beb2d2cd17" id="r_a89dbd4095eeeb79ae59947beb2d2cd17"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/d48/classChannel.html">Channel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a> (std::string const &amp;name, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *p, bool pkt=true)</td></tr>
 <tr class="separator:a89dbd4095eeeb79ae59947beb2d2cd17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ec168628908d261aca2de0dd0b816f5" id="r_a0ec168628908d261aca2de0dd0b816f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a0ec168628908d261aca2de0dd0b816f5">LeftChannel</a> (std::string const &amp;name)</td></tr>
+<tr class="separator:a0ec168628908d261aca2de0dd0b816f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26ffff762f0aa2d28be005fb2d914821" id="r_a26ffff762f0aa2d28be005fb2d914821"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/dec/classChannelMgr.html#a84c686f095464d67f750309244a47ba5">ChannelMap</a> const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a26ffff762f0aa2d28be005fb2d914821">GetChannels</a> () const</td></tr>
 <tr class="separator:a26ffff762f0aa2d28be005fb2d914821"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -155,6 +157,10 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a62fd837572c3c88d8848115c98587401" id="r_a62fd837572c3c88d8848115c98587401"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">forTeam</a> (<a class="el" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> teamId)</td></tr>
 <tr class="separator:a62fd837572c3c88d8848115c98587401"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d81bd85c038b2a23cc69e27b7f64403" id="r_a5d81bd85c038b2a23cc69e27b7f64403"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a5d81bd85c038b2a23cc69e27b7f64403">MatchesBuiltInChannelPattern</a> (std::string_view name, std::string_view pattern)</td></tr>
+<tr class="separator:a5d81bd85c038b2a23cc69e27b7f64403"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fbb7a6c3ae7d3bbc0e4239f5f6a843c" id="r_a1fbb7a6c3ae7d3bbc0e4239f5f6a843c"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a1fbb7a6c3ae7d3bbc0e4239f5f6a843c">IsBuiltInChannelName</a> (std::string_view name)</td></tr>
+<tr class="separator:a1fbb7a6c3ae7d3bbc0e4239f5f6a843c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a73e822c758aacb7f959407b100b9aff6" id="r_a73e822c758aacb7f959407b100b9aff6"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a73e822c758aacb7f959407b100b9aff6">LoadChannels</a> ()</td></tr>
 <tr class="separator:a73e822c758aacb7f959407b100b9aff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4fa043d2c61f5013d62b192d46bd453a" id="r_a4fa043d2c61f5013d62b192d46bd453a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dec/classChannelMgr.html#a4fa043d2c61f5013d62b192d46bd453a">LoadChannelRights</a> ()</td></tr>
@@ -242,9 +248,9 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   34</span>                              : <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">_teamId</a>(teamId)</div>
-<div class="line"><span class="lineno">   35</span>    { }</div>
-<div class="ttc" id="aclassChannelMgr_html_a1ac5de545c0cb91088176fae883748ed"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">ChannelMgr::_teamId</a></div><div class="ttdeci">TeamId _teamId</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:53</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>                              : <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">_teamId</a>(teamId)</div>
+<div class="line"><span class="lineno">   36</span>    { }</div>
+<div class="ttc" id="aclassChannelMgr_html_a1ac5de545c0cb91088176fae883748ed"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">ChannelMgr::_teamId</a></div><div class="ttdeci">TeamId _teamId</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:57</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -262,15 +268,15 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   26</span>{</div>
-<div class="line"><span class="lineno">   27</span>    <span class="keywordflow">for</span> (ChannelMap::iterator itr = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.begin(); itr != <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">   28</span>        <span class="keyword">delete</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">   29</span> </div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.clear();</div>
-<div class="line"><span class="lineno">   31</span>}</div>
-<div class="ttc" id="aclassChannelMgr_html_a823810bd463e51a0fb007712717f13dd"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">ChannelMgr::channels</a></div><div class="ttdeci">ChannelMap channels</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:52</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
+<div class="line"><span class="lineno">   28</span>    <span class="keywordflow">for</span> (ChannelMap::iterator itr = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.begin(); itr != <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">   29</span>        <span class="keyword">delete</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">   30</span> </div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.clear();</div>
+<div class="line"><span class="lineno">   32</span>}</div>
+<div class="ttc" id="aclassChannelMgr_html_a823810bd463e51a0fb007712717f13dd"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">ChannelMgr::channels</a></div><div class="ttdeci">ChannelMap channels</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:56</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00052">channels</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00056">channels</a>.</p>
 
 </div>
 </div>
@@ -298,30 +304,30 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
-<div class="line"><span class="lineno">   35</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a> allianceChannelMgr(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">   36</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a> hordeChannelMgr(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
-<div class="line"><span class="lineno">   37</span> </div>
-<div class="line"><span class="lineno">   38</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a879f8d504a1145cd0389319cbbda6281">CONFIG_ALLOW_TWO_SIDE_INTERACTION_CHANNEL</a>))</div>
-<div class="line"><span class="lineno">   39</span>        <span class="keywordflow">return</span> &amp;allianceChannelMgr;        <span class="comment">// cross-faction</span></div>
-<div class="line"><span class="lineno">   40</span> </div>
-<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">if</span> (teamId == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>)</div>
-<div class="line"><span class="lineno">   42</span>        <span class="keywordflow">return</span> &amp;allianceChannelMgr;</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>    <span class="keywordflow">if</span> (teamId == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>)</div>
-<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">return</span> &amp;hordeChannelMgr;</div>
-<div class="line"><span class="lineno">   46</span> </div>
-<div class="line"><span class="lineno">   47</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   48</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>{</div>
+<div class="line"><span class="lineno">   36</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a> allianceChannelMgr(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">   37</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a> hordeChannelMgr(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
+<div class="line"><span class="lineno">   38</span> </div>
+<div class="line"><span class="lineno">   39</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a879f8d504a1145cd0389319cbbda6281">CONFIG_ALLOW_TWO_SIDE_INTERACTION_CHANNEL</a>))</div>
+<div class="line"><span class="lineno">   40</span>        <span class="keywordflow">return</span> &amp;allianceChannelMgr;        <span class="comment">// cross-faction</span></div>
+<div class="line"><span class="lineno">   41</span> </div>
+<div class="line"><span class="lineno">   42</span>    <span class="keywordflow">if</span> (teamId == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>)</div>
+<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">return</span> &amp;allianceChannelMgr;</div>
+<div class="line"><span class="lineno">   44</span> </div>
+<div class="line"><span class="lineno">   45</span>    <span class="keywordflow">if</span> (teamId == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>)</div>
+<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">return</span> &amp;hordeChannelMgr;</div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   49</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a></div><div class="ttdeci">@ TEAM_HORDE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:749</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a879f8d504a1145cd0389319cbbda6281"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a879f8d504a1145cd0389319cbbda6281">CONFIG_ALLOW_TWO_SIDE_INTERACTION_CHANNEL</a></div><div class="ttdeci">@ CONFIG_ALLOW_TWO_SIDE_INTERACTION_CHANNEL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:34</div></div>
-<div class="ttc" id="aclassChannelMgr_html"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html">ChannelMgr</a></div><div class="ttdef"><b>Definition</b> ChannelMgr.h:29</div></div>
+<div class="ttc" id="aclassChannelMgr_html"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html">ChannelMgr</a></div><div class="ttdef"><b>Definition</b> ChannelMgr.h:30</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00034">CONFIG_ALLOW_TWO_SIDE_INTERACTION_CHANNEL</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>, and <a class="el" href="../../#l00749">TEAM_HORDE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00267">WorldSession::HandleChannelAnnouncements()</a>, <a class="el" href="../../#l00237">WorldSession::HandleChannelBan()</a>, <a class="el" href="../../#l00207">WorldSession::HandleChannelInvite()</a>, <a class="el" href="../../#l00222">WorldSession::HandleChannelKick()</a>, <a class="el" href="../../#l00092">WorldSession::HandleChannelList()</a>, <a class="el" href="../../#l00279">WorldSession::HandleChannelModerateOpcode()</a>, <a class="el" href="../../#l00147">WorldSession::HandleChannelModerator()</a>, <a class="el" href="../../#l00177">WorldSession::HandleChannelMute()</a>, <a class="el" href="../../#l00135">WorldSession::HandleChannelOwner()</a>, <a class="el" href="../../#l00105">WorldSession::HandleChannelPassword()</a>, <a class="el" href="../../#l00120">WorldSession::HandleChannelSetOwner()</a>, <a class="el" href="../../#l00252">WorldSession::HandleChannelUnban()</a>, <a class="el" href="../../#l00162">WorldSession::HandleChannelUnmoderator()</a>, <a class="el" href="../../#l00192">WorldSession::HandleChannelUnmute()</a>, <a class="el" href="../../#l00298">WorldSession::HandleGetChannelMemberCount()</a>, <a class="el" href="../../#l00025">WorldSession::HandleJoinChannel()</a>, <a class="el" href="../../#l00076">WorldSession::HandleLeaveChannel()</a>, <a class="el" href="../../#l00061">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l00321">WorldSession::HandleSetChannelWatch()</a>, <a class="el" href="../../#l00050">LoadChannels()</a>, <a class="el" href="../../#l00478">Player::UpdateLFGChannel()</a>, and <a class="el" href="../../#l00516">Player::UpdateLocalChannels()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05057">Player::CleanupChannels()</a>, <a class="el" href="../../#l00289">WorldSession::HandleChannelAnnouncements()</a>, <a class="el" href="../../#l00254">WorldSession::HandleChannelBan()</a>, <a class="el" href="../../#l00219">WorldSession::HandleChannelInvite()</a>, <a class="el" href="../../#l00234">WorldSession::HandleChannelKick()</a>, <a class="el" href="../../#l00104">WorldSession::HandleChannelList()</a>, <a class="el" href="../../#l00301">WorldSession::HandleChannelModerateOpcode()</a>, <a class="el" href="../../#l00159">WorldSession::HandleChannelModerator()</a>, <a class="el" href="../../#l00189">WorldSession::HandleChannelMute()</a>, <a class="el" href="../../#l00147">WorldSession::HandleChannelOwner()</a>, <a class="el" href="../../#l00117">WorldSession::HandleChannelPassword()</a>, <a class="el" href="../../#l00132">WorldSession::HandleChannelSetOwner()</a>, <a class="el" href="../../#l00274">WorldSession::HandleChannelUnban()</a>, <a class="el" href="../../#l00174">WorldSession::HandleChannelUnmoderator()</a>, <a class="el" href="../../#l00204">WorldSession::HandleChannelUnmute()</a>, <a class="el" href="../../#l00320">WorldSession::HandleGetChannelMemberCount()</a>, <a class="el" href="../../#l00025">WorldSession::HandleJoinChannel()</a>, <a class="el" href="../../#l00083">WorldSession::HandleLeaveChannel()</a>, <a class="el" href="../../#l00061">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l00343">WorldSession::HandleSetChannelWatch()</a>, <a class="el" href="../../#l00051">LoadChannels()</a>, <a class="el" href="../../#l00466">TEST_F()</a>, <a class="el" href="../../#l00439">TEST_F()</a>, <a class="el" href="../../#l00425">TEST_F()</a>, <a class="el" href="../../#l00394">TEST_F()</a>, <a class="el" href="../../#l00292">TEST_F()</a>, <a class="el" href="../../#l00350">TEST_F()</a>, <a class="el" href="../../#l00329">TEST_F()</a>, <a class="el" href="../../#l00313">TEST_F()</a>, <a class="el" href="../../#l00478">Player::UpdateLFGChannel()</a>, and <a class="el" href="../../#l00516">Player::UpdateLocalChannels()</a>.</p>
 
 </div>
 </div>
@@ -356,33 +362,35 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
-<div class="line"><span class="lineno">  141</span>    std::wstring wname;</div>
-<div class="line"><span class="lineno">  142</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname);</div>
-<div class="line"><span class="lineno">  143</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
-<div class="line"><span class="lineno">  144</span> </div>
-<div class="line"><span class="lineno">  145</span>    ChannelMap::const_iterator i = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.find(wname);</div>
-<div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end())</div>
-<div class="line"><span class="lineno">  148</span>    {</div>
-<div class="line"><span class="lineno">  149</span>        <span class="keywordflow">if</span> (pkt)</div>
-<div class="line"><span class="lineno">  150</span>        {</div>
-<div class="line"><span class="lineno">  151</span>            <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
-<div class="line"><span class="lineno">  152</span>            <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#ae85b95eac40037d5066efa17fb484bc5">MakeNotOnPacket</a>(&amp;data, name);</div>
-<div class="line"><span class="lineno">  153</span>            player-&gt;SendDirectMessage(&amp;data);</div>
-<div class="line"><span class="lineno">  154</span>        }</div>
-<div class="line"><span class="lineno">  155</span> </div>
-<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  157</span>    }</div>
-<div class="line"><span class="lineno">  158</span> </div>
-<div class="line"><span class="lineno">  159</span>    <span class="keywordflow">return</span> i-&gt;second;</div>
-<div class="line"><span class="lineno">  160</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  204</span>{</div>
+<div class="line"><span class="lineno">  205</span>    std::wstring wname;</div>
+<div class="line"><span class="lineno">  206</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname);</div>
+<div class="line"><span class="lineno">  207</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>    ChannelMap::const_iterator i = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.find(wname);</div>
+<div class="line"><span class="lineno">  210</span> </div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end())</div>
+<div class="line"><span class="lineno">  212</span>    {</div>
+<div class="line"><span class="lineno">  213</span>        <span class="keywordflow">if</span> (pkt)</div>
+<div class="line"><span class="lineno">  214</span>        {</div>
+<div class="line"><span class="lineno">  215</span>            <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
+<div class="line"><span class="lineno">  216</span>            <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#ae85b95eac40037d5066efa17fb484bc5">MakeNotOnPacket</a>(&amp;data, name);</div>
+<div class="line"><span class="lineno">  217</span>            player-&gt;SendDirectMessage(&amp;data);</div>
+<div class="line"><span class="lineno">  218</span>        }</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  221</span>    }</div>
+<div class="line"><span class="lineno">  222</span> </div>
+<div class="line"><span class="lineno">  223</span>    <span class="keywordflow">return</span> i-&gt;second;</div>
+<div class="line"><span class="lineno">  224</span>}</div>
 <div class="ttc" id="aUtil_8cpp_html_a096388bd1034eb78e43e5d60cc4f657a"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a></div><div class="ttdeci">bool Utf8toWStr(char const *utf8str, std::size_t csize, wchar_t *wstr, std::size_t &amp;wsize)</div><div class="ttdef"><b>Definition</b> Util.cpp:281</div></div>
 <div class="ttc" id="aUtil_8cpp_html_a58af07e1af657c56b4a20b6c7ef83615"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a></div><div class="ttdeci">void wstrToLower(std::wstring &amp;str)</div><div class="ttdef"><b>Definition</b> Util.cpp:382</div></div>
-<div class="ttc" id="aclassChannelMgr_html_ae85b95eac40037d5066efa17fb484bc5"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#ae85b95eac40037d5066efa17fb484bc5">ChannelMgr::MakeNotOnPacket</a></div><div class="ttdeci">void MakeNotOnPacket(WorldPacket *data, std::string const &amp;name)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:225</div></div>
+<div class="ttc" id="aclassChannelMgr_html_ae85b95eac40037d5066efa17fb484bc5"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#ae85b95eac40037d5066efa17fb484bc5">ChannelMgr::MakeNotOnPacket</a></div><div class="ttdeci">void MakeNotOnPacket(WorldPacket *data, std::string const &amp;name)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:309</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00052">channels</a>, <a class="el" href="../../#l00225">MakeNotOnPacket()</a>, <a class="el" href="../../#l05790">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00056">channels</a>, <a class="el" href="../../#l00309">MakeNotOnPacket()</a>, <a class="el" href="../../#l05836">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00466">TEST_F()</a>, <a class="el" href="../../#l00439">TEST_F()</a>, <a class="el" href="../../#l00425">TEST_F()</a>, <a class="el" href="../../#l00394">TEST_F()</a>, <a class="el" href="../../#l00350">TEST_F()</a>, and <a class="el" href="../../#l00329">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -409,18 +417,18 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  209</span>{</div>
-<div class="line"><span class="lineno">  210</span>    std::string nameStr = name;</div>
-<div class="line"><span class="lineno">  211</span>    std::transform(nameStr.begin(), nameStr.end(), nameStr.begin(), ::tolower);</div>
-<div class="line"><span class="lineno">  212</span>    ChannelRightsMap::const_iterator itr = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.find(nameStr);</div>
-<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.end())</div>
-<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">return</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  215</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#aecb848ba8e3cfa8ccdb84a1f62a26ab9">channelRightsEmpty</a>;</div>
-<div class="line"><span class="lineno">  216</span>}</div>
-<div class="ttc" id="aclassChannelMgr_html_adfc7c2e0156b2dc290c1c0f307a6911f"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">ChannelMgr::channels_rights</a></div><div class="ttdeci">static ChannelRightsMap channels_rights</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:54</div></div>
-<div class="ttc" id="aclassChannelMgr_html_aecb848ba8e3cfa8ccdb84a1f62a26ab9"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#aecb848ba8e3cfa8ccdb84a1f62a26ab9">ChannelMgr::channelRightsEmpty</a></div><div class="ttdeci">static ChannelRights channelRightsEmpty</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:55</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  293</span>{</div>
+<div class="line"><span class="lineno">  294</span>    std::string nameStr = name;</div>
+<div class="line"><span class="lineno">  295</span>    std::transform(nameStr.begin(), nameStr.end(), nameStr.begin(), ::tolower);</div>
+<div class="line"><span class="lineno">  296</span>    ChannelRightsMap::const_iterator itr = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.find(nameStr);</div>
+<div class="line"><span class="lineno">  297</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.end())</div>
+<div class="line"><span class="lineno">  298</span>        <span class="keywordflow">return</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  299</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#aecb848ba8e3cfa8ccdb84a1f62a26ab9">channelRightsEmpty</a>;</div>
+<div class="line"><span class="lineno">  300</span>}</div>
+<div class="ttc" id="aclassChannelMgr_html_adfc7c2e0156b2dc290c1c0f307a6911f"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">ChannelMgr::channels_rights</a></div><div class="ttdeci">static ChannelRightsMap channels_rights</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:58</div></div>
+<div class="ttc" id="aclassChannelMgr_html_aecb848ba8e3cfa8ccdb84a1f62a26ab9"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#aecb848ba8e3cfa8ccdb84a1f62a26ab9">ChannelMgr::channelRightsEmpty</a></div><div class="ttdeci">static ChannelRights channelRightsEmpty</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:59</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">channelRightsEmpty</a>, and <a class="el" href="../../#l00054">channels_rights</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00059">channelRightsEmpty</a>, and <a class="el" href="../../#l00058">channels_rights</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00030">Channel::Channel()</a>.</p>
 
@@ -448,9 +456,9 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   43</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00052">channels</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00056">channels</a>.</p>
 
 </div>
 </div>
@@ -479,27 +487,132 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
-<div class="line"><span class="lineno">  123</span>    std::wstring wname;</div>
-<div class="line"><span class="lineno">  124</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname);</div>
-<div class="line"><span class="lineno">  125</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
-<div class="line"><span class="lineno">  126</span> </div>
-<div class="line"><span class="lineno">  127</span>    ChannelMap::const_iterator i = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.find(wname);</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>    <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end())</div>
-<div class="line"><span class="lineno">  130</span>    {</div>
-<div class="line"><span class="lineno">  131</span>        <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* nchan = <span class="keyword">new</span> <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>(name, channelId, 0, <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">_teamId</a>);</div>
-<div class="line"><span class="lineno">  132</span>        <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>[wname] = nchan;</div>
-<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">return</span> nchan;</div>
-<div class="line"><span class="lineno">  134</span>    }</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">return</span> i-&gt;second;</div>
-<div class="line"><span class="lineno">  137</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{</div>
+<div class="line"><span class="lineno">  182</span>    std::wstring wname;</div>
+<div class="line"><span class="lineno">  183</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname))</div>
+<div class="line"><span class="lineno">  184</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  185</span> </div>
+<div class="line"><span class="lineno">  186</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    ChannelMap::const_iterator i = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.find(wname);</div>
+<div class="line"><span class="lineno">  189</span> </div>
+<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end())</div>
+<div class="line"><span class="lineno">  191</span>    {</div>
+<div class="line"><span class="lineno">  192</span>        <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* nchan = <span class="keyword">new</span> <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>(name, channelId, 0, <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a1ac5de545c0cb91088176fae883748ed">_teamId</a>);</div>
+<div class="line"><span class="lineno">  193</span>        <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>[wname] = nchan;</div>
+<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">return</span> nchan;</div>
+<div class="line"><span class="lineno">  195</span>    }</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>    <span class="keywordflow">if</span> (i-&gt;second-&gt;GetChannelId() != channelId)</div>
+<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <span class="keywordflow">return</span> i-&gt;second;</div>
+<div class="line"><span class="lineno">  201</span>}</div>
 <div class="ttc" id="aclassChannel_html"><div class="ttname"><a href="../../d2/d48/classChannel.html">Channel</a></div><div class="ttdef"><b>Definition</b> Channel.h:144</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00053">_teamId</a>, <a class="el" href="../../#l00052">channels</a>, <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00057">_teamId</a>, <a class="el" href="../../#l00056">channels</a>, <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00478">Player::UpdateLFGChannel()</a>, and <a class="el" href="../../#l00516">Player::UpdateLocalChannels()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00292">TEST_F()</a>, <a class="el" href="../../#l00350">TEST_F()</a>, <a class="el" href="../../#l00313">TEST_F()</a>, <a class="el" href="../../#l00478">Player::UpdateLFGChannel()</a>, and <a class="el" href="../../#l00516">Player::UpdateLocalChannels()</a>.</p>
+
+</div>
+</div>
+<a id="a1fbb7a6c3ae7d3bbc0e4239f5f6a843c" name="a1fbb7a6c3ae7d3bbc0e4239f5f6a843c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fbb7a6c3ae7d3bbc0e4239f5f6a843c">&#9670;&#160;</a></span>IsBuiltInChannelName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ChannelMgr::IsBuiltInChannelName </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
+<div class="line"><span class="lineno">  160</span>    <span class="keywordflow">if</span> (name.empty())</div>
+<div class="line"><span class="lineno">  161</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5051ef9efb0ac2391beac3e522356fc8">sChatChannelsStore</a>.GetNumRows(); ++i)</div>
+<div class="line"><span class="lineno">  164</span>    {</div>
+<div class="line"><span class="lineno">  165</span>        <a class="code hl_struct" href="../../d3/db7/structChatChannelsEntry.html">ChatChannelsEntry</a> <span class="keyword">const</span>* entry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5051ef9efb0ac2391beac3e522356fc8">sChatChannelsStore</a>.LookupEntry(i);</div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">if</span> (!entry)</div>
+<div class="line"><span class="lineno">  167</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  168</span> </div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> locale = 0; locale &lt; <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>; ++locale)</div>
+<div class="line"><span class="lineno">  170</span>        {</div>
+<div class="line"><span class="lineno">  171</span>            <span class="keywordtype">char</span> <span class="keyword">const</span>* pattern = entry-&gt;<a class="code hl_variable" href="../../d3/db7/structChatChannelsEntry.html#ad8b550cf444d66eede00abcf2cefec22">pattern</a>[locale];</div>
+<div class="line"><span class="lineno">  172</span>            <span class="keywordflow">if</span> (pattern &amp;&amp; *pattern &amp;&amp; <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a5d81bd85c038b2a23cc69e27b7f64403">MatchesBuiltInChannelPattern</a>(name, pattern))</div>
+<div class="line"><span class="lineno">  173</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  174</span>        }</div>
+<div class="line"><span class="lineno">  175</span>    }</div>
+<div class="line"><span class="lineno">  176</span> </div>
+<div class="line"><span class="lineno">  177</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  178</span>}</div>
+<div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a></div><div class="ttdeci">@ TOTAL_LOCALES</div><div class="ttdef"><b>Definition</b> Common.h:137</div></div>
+<div class="ttc" id="aDBCStores_8cpp_html_a5051ef9efb0ac2391beac3e522356fc8"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a5051ef9efb0ac2391beac3e522356fc8">sChatChannelsStore</a></div><div class="ttdeci">DBCStorage&lt; ChatChannelsEntry &gt; sChatChannelsStore(ChatChannelsEntryfmt)</div></div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aclassChannelMgr_html_a5d81bd85c038b2a23cc69e27b7f64403"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a5d81bd85c038b2a23cc69e27b7f64403">ChannelMgr::MatchesBuiltInChannelPattern</a></div><div class="ttdeci">static bool MatchesBuiltInChannelPattern(std::string_view name, std::string_view pattern)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:129</div></div>
+<div class="ttc" id="astructChatChannelsEntry_html"><div class="ttname"><a href="../../d3/db7/structChatChannelsEntry.html">ChatChannelsEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:670</div></div>
+<div class="ttc" id="astructChatChannelsEntry_html_ad8b550cf444d66eede00abcf2cefec22"><div class="ttname"><a href="../../d3/db7/structChatChannelsEntry.html#ad8b550cf444d66eede00abcf2cefec22">ChatChannelsEntry::pattern</a></div><div class="ttdeci">char const  * pattern[16]</div><div class="ttdef"><b>Definition</b> DBCStructure.h:673</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00129">MatchesBuiltInChannelPattern()</a>, <a class="el" href="../../#l00673">ChatChannelsEntry::pattern</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a5051ef9efb0ac2391beac3e522356fc8">sChatChannelsStore</a>, and <a class="el" href="../../#l00137">TOTAL_LOCALES</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00025">WorldSession::HandleJoinChannel()</a>, <a class="el" href="../../#l00051">LoadChannels()</a>, and <a class="el" href="../../#l00275">TEST_F()</a>.</p>
+
+</div>
+</div>
+<a id="a0ec168628908d261aca2de0dd0b816f5" name="a0ec168628908d261aca2de0dd0b816f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ec168628908d261aca2de0dd0b816f5">&#9670;&#160;</a></span>LeftChannel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ChannelMgr::LeftChannel </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  227</span>{</div>
+<div class="line"><span class="lineno">  228</span>    std::wstring wname;</div>
+<div class="line"><span class="lineno">  229</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname))</div>
+<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  231</span> </div>
+<div class="line"><span class="lineno">  232</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>    ChannelMap::iterator i = <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.find(wname);</div>
+<div class="line"><span class="lineno">  235</span>    <span class="keywordflow">if</span> (i == <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.end())</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* channel = i-&gt;second;</div>
+<div class="line"><span class="lineno">  239</span>    <span class="keywordflow">if</span> (channel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>() == 0 &amp;&amp; !channel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a0b4763580aadb148db8c9e0e8b5f76c3">IsConstant</a>() &amp;&amp; channel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#aa772ea10591db4d007fefdd0ba6f62b3">GetChannelDBId</a>() == 0)</div>
+<div class="line"><span class="lineno">  240</span>    {</div>
+<div class="line"><span class="lineno">  241</span>        <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>.erase(i);</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keyword">delete</span> channel;</div>
+<div class="line"><span class="lineno">  243</span>    }</div>
+<div class="line"><span class="lineno">  244</span>}</div>
+<div class="ttc" id="aclassChannel_html_a0b4763580aadb148db8c9e0e8b5f76c3"><div class="ttname"><a href="../../d2/d48/classChannel.html#a0b4763580aadb148db8c9e0e8b5f76c3">Channel::IsConstant</a></div><div class="ttdeci">bool IsConstant() const</div><div class="ttdef"><b>Definition</b> Channel.h:182</div></div>
+<div class="ttc" id="aclassChannel_html_aa772ea10591db4d007fefdd0ba6f62b3"><div class="ttname"><a href="../../d2/d48/classChannel.html#aa772ea10591db4d007fefdd0ba6f62b3">Channel::GetChannelDBId</a></div><div class="ttdeci">uint32 GetChannelDBId() const</div><div class="ttdef"><b>Definition</b> Channel.h:181</div></div>
+<div class="ttc" id="aclassChannel_html_ad570d93768850b33f99ad8529460c42f"><div class="ttname"><a href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">Channel::GetNumPlayers</a></div><div class="ttdeci">uint32 GetNumPlayers() const</div><div class="ttdef"><b>Definition</b> Channel.h:187</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00056">channels</a>, <a class="el" href="../../#l00181">Channel::GetChannelDBId()</a>, <a class="el" href="../../#l00187">Channel::GetNumPlayers()</a>, <a class="el" href="../../#l00182">Channel::IsConstant()</a>, <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l05057">Player::CleanupChannels()</a>, and <a class="el" href="../../#l00292">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -525,61 +638,60 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">  169</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.clear();</div>
-<div class="line"><span class="lineno">  170</span> </div>
-<div class="line"><span class="lineno">  171</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT name, flags, speakdelay, joinmessage, delaymessage, moderators FROM channels_rights&quot;</span>);</div>
-<div class="line"><span class="lineno">  172</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  173</span>    {</div>
-<div class="line"><span class="lineno">  174</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Channel Rights!&quot;</span>);</div>
-<div class="line"><span class="lineno">  175</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  176</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  177</span>    }</div>
-<div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">  180</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  181</span>    {</div>
-<div class="line"><span class="lineno">  182</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  183</span>        std::set&lt;uint32&gt; moderators;</div>
-<div class="line"><span class="lineno">  184</span>        <span class="keyword">auto</span> moderatorList = fields[5].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string_view&gt;();</div>
-<div class="line"><span class="lineno">  185</span> </div>
-<div class="line"><span class="lineno">  186</span>        <span class="keywordflow">if</span> (!moderatorList.empty())</div>
-<div class="line"><span class="lineno">  187</span>        {</div>
-<div class="line"><span class="lineno">  188</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr : <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Tokenize</a>(moderatorList, <span class="stringliteral">&#39; &#39;</span>, false))</div>
-<div class="line"><span class="lineno">  189</span>            {</div>
-<div class="line"><span class="lineno">  190</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> moderator_acc = Acore::StringTo&lt;uint64&gt;(itr).value_or(0);</div>
-<div class="line"><span class="lineno">  191</span> </div>
-<div class="line"><span class="lineno">  192</span>                <span class="keywordflow">if</span> (moderator_acc &amp;&amp; ((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>)moderator_acc) == moderator_acc)</div>
-<div class="line"><span class="lineno">  193</span>                {</div>
-<div class="line"><span class="lineno">  194</span>                    moderators.insert((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>)moderator_acc);</div>
-<div class="line"><span class="lineno">  195</span>                }</div>
-<div class="line"><span class="lineno">  196</span>            }</div>
-<div class="line"><span class="lineno">  197</span>        }</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>        <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a17ce7f88be65f0432ab663dd264eb16e">SetChannelRightsFor</a>(fields[0].Get&lt;std::string&gt;(), fields[1].Get&lt;uint32&gt;(), fields[2].Get&lt;uint32&gt;(), fields[3].Get&lt;std::string&gt;(), fields[4].Get&lt;std::string&gt;(), moderators);</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>        ++count;</div>
-<div class="line"><span class="lineno">  202</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  203</span> </div>
-<div class="line"><span class="lineno">  204</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Channel Rights in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  205</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  206</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
+<div class="line"><span class="lineno">  252</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">  253</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>.clear();</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT name, flags, speakdelay, joinmessage, delaymessage, moderators FROM channels_rights&quot;</span>);</div>
+<div class="line"><span class="lineno">  256</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  257</span>    {</div>
+<div class="line"><span class="lineno">  258</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Channel Rights!&quot;</span>);</div>
+<div class="line"><span class="lineno">  259</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  260</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  264</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  265</span>    {</div>
+<div class="line"><span class="lineno">  266</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  267</span>        std::set&lt;uint32&gt; moderators;</div>
+<div class="line"><span class="lineno">  268</span>        <span class="keyword">auto</span> moderatorList = fields[5].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string_view&gt;();</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>        <span class="keywordflow">if</span> (!moderatorList.empty())</div>
+<div class="line"><span class="lineno">  271</span>        {</div>
+<div class="line"><span class="lineno">  272</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr : <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Tokenize</a>(moderatorList, <span class="stringliteral">&#39; &#39;</span>, false))</div>
+<div class="line"><span class="lineno">  273</span>            {</div>
+<div class="line"><span class="lineno">  274</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> moderator_acc = Acore::StringTo&lt;uint64&gt;(itr).value_or(0);</div>
+<div class="line"><span class="lineno">  275</span> </div>
+<div class="line"><span class="lineno">  276</span>                <span class="keywordflow">if</span> (moderator_acc &amp;&amp; ((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>)moderator_acc) == moderator_acc)</div>
+<div class="line"><span class="lineno">  277</span>                {</div>
+<div class="line"><span class="lineno">  278</span>                    moderators.insert((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>)moderator_acc);</div>
+<div class="line"><span class="lineno">  279</span>                }</div>
+<div class="line"><span class="lineno">  280</span>            }</div>
+<div class="line"><span class="lineno">  281</span>        }</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>        <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a17ce7f88be65f0432ab663dd264eb16e">SetChannelRightsFor</a>(fields[0].Get&lt;std::string&gt;(), fields[1].Get&lt;uint32&gt;(), fields[2].Get&lt;uint32&gt;(), fields[3].Get&lt;std::string&gt;(), fields[4].Get&lt;std::string&gt;(), moderators);</div>
+<div class="line"><span class="lineno">  284</span> </div>
+<div class="line"><span class="lineno">  285</span>        ++count;</div>
+<div class="line"><span class="lineno">  286</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  287</span> </div>
+<div class="line"><span class="lineno">  288</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Channel Rights in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  290</span>}</div>
 <div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:27</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
-<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:153</div></div>
-<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:149</div></div>
+<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:154</div></div>
+<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:150</div></div>
 <div class="ttc" id="aTimer_8h_html_a23a2c8663a05f2b03a6f85501972e8c0"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a></div><div class="ttdeci">uint32 GetMSTimeDiffToNow(uint32 oldMSTime)</div><div class="ttdef"><b>Definition</b> Timer.h:131</div></div>
 <div class="ttc" id="aTimer_8h_html_a4476c8e13ea790c3536f2749105f9cb9"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a></div><div class="ttdeci">uint32 getMSTime()</div><div class="ttdef"><b>Definition</b> Timer.h:103</div></div>
-<div class="ttc" id="aclassChannelMgr_html_a17ce7f88be65f0432ab663dd264eb16e"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a17ce7f88be65f0432ab663dd264eb16e">ChannelMgr::SetChannelRightsFor</a></div><div class="ttdeci">static void SetChannelRightsFor(std::string const &amp;name, uint32 const &amp;flags, uint32 const &amp;speakDelay, std::string const &amp;joinmessage, std::string const &amp;speakmessage, std::set&lt; uint32 &gt; const &amp;moderators)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:218</div></div>
+<div class="ttc" id="aclassChannelMgr_html_a17ce7f88be65f0432ab663dd264eb16e"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a17ce7f88be65f0432ab663dd264eb16e">ChannelMgr::SetChannelRightsFor</a></div><div class="ttdeci">static void SetChannelRightsFor(std::string const &amp;name, uint32 const &amp;flags, uint32 const &amp;speakDelay, std::string const &amp;joinmessage, std::string const &amp;speakmessage, std::set&lt; uint32 &gt; const &amp;moderators)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:302</div></div>
 <div class="ttc" id="aclassField_html"><div class="ttname"><a href="../../d7/d24/classField.html">Field</a></div><div class="ttdoc">Class used to access individual fields of database query result.</div><div class="ttdef"><b>Definition</b> Field.h:99</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
 <div class="ttc" id="anamespaceAcore_html"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html">Acore</a></div><div class="ttdef"><b>Definition</b> AsioHacksFwd.h:47</div></div>
 <div class="ttc" id="anamespaceAcore_html_a6b121485ace4118b9006db1fb89f90f2"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a></div><div class="ttdeci">std::vector&lt; std::string_view &gt; Tokenize(std::string_view str, char sep, bool keepEmpty)</div><div class="ttdef"><b>Definition</b> Tokenize.cpp:20</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00054">channels_rights</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00149">LOG_WARN</a>, <a class="el" href="../../#l00218">SetChannelRightsFor()</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00058">channels_rights</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00302">SetChannelRightsFor()</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00302">World::SetInitialWorldSettings()</a>.</p>
 
@@ -607,86 +719,94 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
-<div class="line"><span class="lineno">   52</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">   53</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>    <span class="comment">//                                                    0          1     2     3         4          5</span></div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT channelId, name, team, announce, ownership, password FROM channels ORDER BY channelId ASC&quot;</span>);</div>
-<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 channels. DB table `channels` is empty.&quot;</span>);</div>
-<div class="line"><span class="lineno">   60</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   61</span>    }</div>
-<div class="line"><span class="lineno">   62</span> </div>
-<div class="line"><span class="lineno">   63</span>    std::vector&lt;std::pair&lt;std::string, uint32&gt;&gt; toDelete;</div>
-<div class="line"><span class="lineno">   64</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">   65</span>    {</div>
-<div class="line"><span class="lineno">   66</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">   67</span> </div>
-<div class="line"><span class="lineno">   68</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> channelDBId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   69</span>        std::string channelName = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">   70</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> team = <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a>(fields[2].Get&lt;uint32&gt;());</div>
-<div class="line"><span class="lineno">   71</span>        std::string password = fields[5].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>{</div>
+<div class="line"><span class="lineno">   53</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>    <span class="comment">//                                                    0          1     2     3         4          5</span></div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT channelId, name, team, announce, ownership, password FROM channels ORDER BY channelId ASC&quot;</span>);</div>
+<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">   59</span>    {</div>
+<div class="line"><span class="lineno">   60</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 channels. DB table `channels` is empty.&quot;</span>);</div>
+<div class="line"><span class="lineno">   61</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   62</span>    }</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>    std::vector&lt;std::pair&lt;std::string, uint32&gt;&gt; toDelete;</div>
+<div class="line"><span class="lineno">   65</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">   66</span>    {</div>
+<div class="line"><span class="lineno">   67</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">   68</span> </div>
+<div class="line"><span class="lineno">   69</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> channelDBId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">if</span> (channelDBId &gt; <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a>)</div>
+<div class="line"><span class="lineno">   71</span>            <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a> = channelDBId;</div>
 <div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>        std::wstring channelWName;</div>
-<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(channelName, channelWName))</div>
-<div class="line"><span class="lineno">   75</span>        {</div>
-<div class="line"><span class="lineno">   76</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Failed to load channel &#39;{}&#39; from database - invalid utf8 sequence? Deleted.&quot;</span>, channelName);</div>
-<div class="line"><span class="lineno">   77</span>            toDelete.emplace_back(channelName, team);</div>
-<div class="line"><span class="lineno">   78</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   79</span>        }</div>
-<div class="line"><span class="lineno">   80</span> </div>
-<div class="line"><span class="lineno">   81</span>        <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* mgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">forTeam</a>(team);</div>
-<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">if</span> (!mgr)</div>
-<div class="line"><span class="lineno">   83</span>        {</div>
-<div class="line"><span class="lineno">   84</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Failed to load custom chat channel &#39;{}&#39; from database - invalid team {}. Deleted.&quot;</span>, channelName, team);</div>
-<div class="line"><span class="lineno">   85</span>            toDelete.emplace_back(channelName, team);</div>
-<div class="line"><span class="lineno">   86</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   87</span>        }</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>        <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* newChannel = <span class="keyword">new</span> <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>(channelName, 0, channelDBId, team, fields[3].Get&lt;uint8&gt;(), fields[4].Get&lt;uint8&gt;());</div>
-<div class="line"><span class="lineno">   90</span>        newChannel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a5238e1b4133ac9d8a495fefeded33f50">SetPassword</a>(password);</div>
-<div class="line"><span class="lineno">   91</span>        mgr-&gt;<a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>[channelWName] = newChannel;</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> banResult = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT playerGUID, banTime FROM channels_bans WHERE channelId = {}&quot;</span>, channelDBId))</div>
-<div class="line"><span class="lineno">   94</span>        {</div>
-<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">   96</span>            {</div>
-<div class="line"><span class="lineno">   97</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* banFields = banResult-&gt;Fetch();</div>
-<div class="line"><span class="lineno">   98</span>                <span class="keywordflow">if</span> (!banFields)</div>
-<div class="line"><span class="lineno">   99</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  100</span>                newChannel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a823cf051e190465f7486feb695c99d13">AddBan</a>(ObjectGuid::Create&lt;HighGuid::Player&gt;(banFields[0].Get&lt;uint32&gt;()), banFields[1].Get&lt;uint32&gt;());</div>
-<div class="line"><span class="lineno">  101</span>            } <span class="keywordflow">while</span> (banResult-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  102</span>        }</div>
-<div class="line"><span class="lineno">  103</span> </div>
-<div class="line"><span class="lineno">  104</span>        <span class="keywordflow">if</span> (channelDBId &gt; <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a>)</div>
-<div class="line"><span class="lineno">  105</span>            <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a> = channelDBId;</div>
-<div class="line"><span class="lineno">  106</span>        ++count;</div>
-<div class="line"><span class="lineno">  107</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  108</span> </div>
-<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; pair : toDelete)</div>
-<div class="line"><span class="lineno">  110</span>    {</div>
-<div class="line"><span class="lineno">  111</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a083d904d5262a1cce22dae87881ae7ab">CHAR_DEL_CHANNEL</a>);</div>
-<div class="line"><span class="lineno">  112</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, pair.first);</div>
-<div class="line"><span class="lineno">  113</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, pair.second);</div>
-<div class="line"><span class="lineno">  114</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Execute(stmt);</div>
-<div class="line"><span class="lineno">  115</span>    }</div>
+<div class="line"><span class="lineno">   73</span>        std::string channelName = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">   74</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> team = <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a>(fields[2].Get&lt;uint32&gt;());</div>
+<div class="line"><span class="lineno">   75</span>        std::string password = fields[5].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>        std::wstring channelWName;</div>
+<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(channelName, channelWName))</div>
+<div class="line"><span class="lineno">   79</span>        {</div>
+<div class="line"><span class="lineno">   80</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Failed to load channel &#39;{}&#39; from database - invalid utf8 sequence? Deleted.&quot;</span>, channelName);</div>
+<div class="line"><span class="lineno">   81</span>            toDelete.emplace_back(channelName, team);</div>
+<div class="line"><span class="lineno">   82</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   83</span>        }</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a1fbb7a6c3ae7d3bbc0e4239f5f6a843c">IsBuiltInChannelName</a>(channelName))</div>
+<div class="line"><span class="lineno">   86</span>        {</div>
+<div class="line"><span class="lineno">   87</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Skipping saved custom channel &#39;{}&#39; from database - matches a built-in channel pattern.&quot;</span>, channelName);</div>
+<div class="line"><span class="lineno">   88</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   89</span>        }</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>        <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* mgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">forTeam</a>(team);</div>
+<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">if</span> (!mgr)</div>
+<div class="line"><span class="lineno">   93</span>        {</div>
+<div class="line"><span class="lineno">   94</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Failed to load custom chat channel &#39;{}&#39; from database - invalid team {}. Deleted.&quot;</span>, channelName, team);</div>
+<div class="line"><span class="lineno">   95</span>            toDelete.emplace_back(channelName, team);</div>
+<div class="line"><span class="lineno">   96</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   97</span>        }</div>
+<div class="line"><span class="lineno">   98</span> </div>
+<div class="line"><span class="lineno">   99</span>        <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* newChannel = <span class="keyword">new</span> <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>(channelName, 0, channelDBId, team, fields[3].Get&lt;uint8&gt;(), fields[4].Get&lt;uint8&gt;());</div>
+<div class="line"><span class="lineno">  100</span>        newChannel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a5238e1b4133ac9d8a495fefeded33f50">SetPassword</a>(password);</div>
+<div class="line"><span class="lineno">  101</span>        mgr-&gt;<a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#a823810bd463e51a0fb007712717f13dd">channels</a>[channelWName] = newChannel;</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> banResult = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT playerGUID, banTime FROM channels_bans WHERE channelId = {}&quot;</span>, channelDBId))</div>
+<div class="line"><span class="lineno">  104</span>        {</div>
+<div class="line"><span class="lineno">  105</span>            <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  106</span>            {</div>
+<div class="line"><span class="lineno">  107</span>                <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* banFields = banResult-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  108</span>                <span class="keywordflow">if</span> (!banFields)</div>
+<div class="line"><span class="lineno">  109</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  110</span>                newChannel-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a823cf051e190465f7486feb695c99d13">AddBan</a>(ObjectGuid::Create&lt;HighGuid::Player&gt;(banFields[0].Get&lt;uint32&gt;()), banFields[1].Get&lt;uint32&gt;());</div>
+<div class="line"><span class="lineno">  111</span>            } <span class="keywordflow">while</span> (banResult-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  112</span>        }</div>
+<div class="line"><span class="lineno">  113</span> </div>
+<div class="line"><span class="lineno">  114</span>        ++count;</div>
+<div class="line"><span class="lineno">  115</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
 <div class="line"><span class="lineno">  116</span> </div>
-<div class="line"><span class="lineno">  117</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} channels in {}ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  118</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  119</span>}</div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; pair : toDelete)</div>
+<div class="line"><span class="lineno">  118</span>    {</div>
+<div class="line"><span class="lineno">  119</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a083d904d5262a1cce22dae87881ae7ab">CHAR_DEL_CHANNEL</a>);</div>
+<div class="line"><span class="lineno">  120</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, pair.first);</div>
+<div class="line"><span class="lineno">  121</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, pair.second);</div>
+<div class="line"><span class="lineno">  122</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Execute(stmt);</div>
+<div class="line"><span class="lineno">  123</span>    }</div>
+<div class="line"><span class="lineno">  124</span> </div>
+<div class="line"><span class="lineno">  125</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} channels in {}ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  126</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  127</span>}</div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a083d904d5262a1cce22dae87881ae7ab"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a083d904d5262a1cce22dae87881ae7ab">CHAR_DEL_CHANNEL</a></div><div class="ttdeci">@ CHAR_DEL_CHANNEL</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:186</div></div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:145</div></div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a></div><div class="ttdeci">TeamId</div><div class="ttdef"><b>Definition</b> SharedDefines.h:747</div></div>
-<div class="ttc" id="aclassChannelMgr_html_a41bbe928d2e50c899a10b4b7da0e1a68"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a></div><div class="ttdeci">static uint32 _channelIdMax</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:49</div></div>
-<div class="ttc" id="aclassChannelMgr_html_a62fd837572c3c88d8848115c98587401"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a></div><div class="ttdeci">static ChannelMgr * forTeam(TeamId teamId)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:33</div></div>
+<div class="ttc" id="aclassChannelMgr_html_a1fbb7a6c3ae7d3bbc0e4239f5f6a843c"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a1fbb7a6c3ae7d3bbc0e4239f5f6a843c">ChannelMgr::IsBuiltInChannelName</a></div><div class="ttdeci">static bool IsBuiltInChannelName(std::string_view name)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:158</div></div>
+<div class="ttc" id="aclassChannelMgr_html_a41bbe928d2e50c899a10b4b7da0e1a68"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a41bbe928d2e50c899a10b4b7da0e1a68">ChannelMgr::_channelIdMax</a></div><div class="ttdeci">static uint32 _channelIdMax</div><div class="ttdef"><b>Definition</b> ChannelMgr.h:53</div></div>
+<div class="ttc" id="aclassChannelMgr_html_a62fd837572c3c88d8848115c98587401"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a></div><div class="ttdeci">static ChannelMgr * forTeam(TeamId teamId)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:34</div></div>
 <div class="ttc" id="aclassChannel_html_a5238e1b4133ac9d8a495fefeded33f50"><div class="ttname"><a href="../../d2/d48/classChannel.html#a5238e1b4133ac9d8a495fefeded33f50">Channel::SetPassword</a></div><div class="ttdeci">void SetPassword(std::string const &amp;npassword)</div><div class="ttdef"><b>Definition</b> Channel.h:186</div></div>
 <div class="ttc" id="aclassChannel_html_a823cf051e190465f7486feb695c99d13"><div class="ttname"><a href="../../d2/d48/classChannel.html#a823cf051e190465f7486feb695c99d13">Channel::AddBan</a></div><div class="ttdeci">void AddBan(ObjectGuid guid, uint32 time)</div><div class="ttdef"><b>Definition</b> Channel.h:196</div></div>
 <div class="ttc" id="aclassPreparedStatementBase_html_a52fc2e65042c1db51f0923725a0f0ed0"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">PreparedStatementBase::SetData</a></div><div class="ttdeci">Acore::Types::is_default&lt; T &gt; SetData(const uint8 index, T value)</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:77</div></div>
 <div class="ttc" id="aclassPreparedStatement_html"><div class="ttname"><a href="../../d7/d0f/classPreparedStatement.html">PreparedStatement</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:157</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00049">_channelIdMax</a>, <a class="el" href="../../#l00196">Channel::AddBan()</a>, <a class="el" href="../../#l00052">channels</a>, <a class="el" href="../../#l00186">CHAR_DEL_CHANNEL</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00033">forTeam()</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00149">LOG_WARN</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00186">Channel::SetPassword()</a>, and <a class="el" href="../../#l00281">Utf8toWStr()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_channelIdMax</a>, <a class="el" href="../../#l00196">Channel::AddBan()</a>, <a class="el" href="../../#l00056">channels</a>, <a class="el" href="../../#l00186">CHAR_DEL_CHANNEL</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00034">forTeam()</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00158">IsBuiltInChannelName()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00186">Channel::SetPassword()</a>, and <a class="el" href="../../#l00281">Utf8toWStr()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00302">World::SetInitialWorldSettings()</a>.</p>
 
@@ -725,17 +845,83 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  226</span>{</div>
-<div class="line"><span class="lineno">  227</span>    data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">Initialize</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba46061daa881554bf58b14725b6cd969d">SMSG_CHANNEL_NOTIFY</a>, 1 + name.size());</div>
-<div class="line"><span class="lineno">  228</span>    (*data) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(5) &lt;&lt; name;</div>
-<div class="line"><span class="lineno">  229</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  310</span>{</div>
+<div class="line"><span class="lineno">  311</span>    data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">Initialize</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba46061daa881554bf58b14725b6cd969d">SMSG_CHANNEL_NOTIFY</a>, 1 + name.size());</div>
+<div class="line"><span class="lineno">  312</span>    (*data) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(5) &lt;&lt; name;</div>
+<div class="line"><span class="lineno">  313</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html_a6b7d58fb0230383629fa888d3aa9dbd8"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">WorldPacket::Initialize</a></div><div class="ttdeci">void Initialize(uint16 opcode, std::size_t newres=200)</div><div class="ttdef"><b>Definition</b> WorldPacket.h:68</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba46061daa881554bf58b14725b6cd969d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba46061daa881554bf58b14725b6cd969d">SMSG_CHANNEL_NOTIFY</a></div><div class="ttdeci">@ SMSG_CHANNEL_NOTIFY</div><div class="ttdef"><b>Definition</b> Opcodes.h:183</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00068">WorldPacket::Initialize()</a>, and <a class="el" href="../../#l00183">SMSG_CHANNEL_NOTIFY</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00139">GetChannel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00203">GetChannel()</a>.</p>
+
+</div>
+</div>
+<a id="a5d81bd85c038b2a23cc69e27b7f64403" name="a5d81bd85c038b2a23cc69e27b7f64403"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d81bd85c038b2a23cc69e27b7f64403">&#9670;&#160;</a></span>MatchesBuiltInChannelPattern()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ChannelMgr::MatchesBuiltInChannelPattern </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>pattern</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
+<div class="line"><span class="lineno">  131</span>    <span class="keywordflow">if</span> (name.empty() || pattern.empty())</div>
+<div class="line"><span class="lineno">  132</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  133</span> </div>
+<div class="line"><span class="lineno">  134</span>    std::wstring wname;</div>
+<div class="line"><span class="lineno">  135</span>    std::wstring wpattern;</div>
+<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, wname) || !<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(pattern, wpattern))</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wname);</div>
+<div class="line"><span class="lineno">  140</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(wpattern);</div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>    std::size_t placeholder = wpattern.find(L<span class="stringliteral">&quot;%s&quot;</span>);</div>
+<div class="line"><span class="lineno">  143</span>    <span class="keywordflow">if</span> (placeholder == std::wstring::npos)</div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">return</span> wname == wpattern;</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>    std::wstring_view prefix(wpattern.data(), placeholder);</div>
+<div class="line"><span class="lineno">  147</span>    std::wstring_view suffix(wpattern.data() + placeholder + 2, wpattern.size() - placeholder - 2);</div>
+<div class="line"><span class="lineno">  148</span>    <span class="keywordflow">if</span> (prefix.empty() &amp;&amp; suffix.empty())</div>
+<div class="line"><span class="lineno">  149</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="keywordflow">if</span> (wname.size() &lt; prefix.size() + suffix.size())</div>
+<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>    std::wstring_view wnameView(wname);</div>
+<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">return</span> wnameView.starts_with(prefix) &amp;&amp; wnameView.ends_with(suffix);</div>
+<div class="line"><span class="lineno">  156</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00281">Utf8toWStr()</a>, and <a class="el" href="../../#l00382">wstrToLower()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00158">IsBuiltInChannelName()</a>, and <a class="el" href="../../#l00242">TEST()</a>.</p>
 
 </div>
 </div>
@@ -796,16 +982,16 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  219</span>{</div>
-<div class="line"><span class="lineno">  220</span>    std::string nameStr = name;</div>
-<div class="line"><span class="lineno">  221</span>    std::transform(nameStr.begin(), nameStr.end(), nameStr.begin(), ::tolower);</div>
-<div class="line"><span class="lineno">  222</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>[nameStr] = <a class="code hl_class" href="../../d1/d9c/classChannelRights.html">ChannelRights</a>(flags, speakDelay, joinmessage, speakmessage, moderators);</div>
-<div class="line"><span class="lineno">  223</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  303</span>{</div>
+<div class="line"><span class="lineno">  304</span>    std::string nameStr = name;</div>
+<div class="line"><span class="lineno">  305</span>    std::transform(nameStr.begin(), nameStr.end(), nameStr.begin(), ::tolower);</div>
+<div class="line"><span class="lineno">  306</span>    <a class="code hl_variable" href="../../dd/dec/classChannelMgr.html#adfc7c2e0156b2dc290c1c0f307a6911f">channels_rights</a>[nameStr] = <a class="code hl_class" href="../../d1/d9c/classChannelRights.html">ChannelRights</a>(flags, speakDelay, joinmessage, speakmessage, moderators);</div>
+<div class="line"><span class="lineno">  307</span>}</div>
 <div class="ttc" id="aclassChannelRights_html"><div class="ttname"><a href="../../d1/d9c/classChannelRights.html">ChannelRights</a></div><div class="ttdef"><b>Definition</b> Channel.h:119</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00054">channels_rights</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00058">channels_rights</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00166">LoadChannelRights()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00250">LoadChannelRights()</a>.</p>
 
 </div>
 </div>
@@ -830,7 +1016,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00030">Channel::Channel()</a>, and <a class="el" href="../../#l00050">LoadChannels()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00030">Channel::Channel()</a>, and <a class="el" href="../../#l00051">LoadChannels()</a>.</p>
 
 </div>
 </div>
@@ -854,7 +1040,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00121">GetJoinChannel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00180">GetJoinChannel()</a>.</p>
 
 </div>
 </div>
@@ -878,7 +1064,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00208">GetChannelRightsFor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00292">GetChannelRightsFor()</a>.</p>
 
 </div>
 </div>
@@ -902,7 +1088,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00139">GetChannel()</a>, <a class="el" href="../../#l00043">GetChannels()</a>, <a class="el" href="../../#l00121">GetJoinChannel()</a>, <a class="el" href="../../#l00050">LoadChannels()</a>, and <a class="el" href="../../#l00025">~ChannelMgr()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00203">GetChannel()</a>, <a class="el" href="../../#l00045">GetChannels()</a>, <a class="el" href="../../#l00180">GetJoinChannel()</a>, <a class="el" href="../../#l00226">LeftChannel()</a>, <a class="el" href="../../#l00051">LoadChannels()</a>, and <a class="el" href="../../#l00026">~ChannelMgr()</a>.</p>
 
 </div>
 </div>
@@ -926,7 +1112,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00208">GetChannelRightsFor()</a>, <a class="el" href="../../#l00166">LoadChannelRights()</a>, and <a class="el" href="../../#l00218">SetChannelRightsFor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00292">GetChannelRightsFor()</a>, <a class="el" href="../../#l00250">LoadChannelRights()</a>, and <a class="el" href="../../#l00302">SetChannelRightsFor()</a>.</p>
 
 </div>
 </div>
@@ -940,7 +1126,7 @@ Static Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a></li>
-    <li class="footer">Generated on Mon Dec 7 2026 18:14:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 8 2026 17:34:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

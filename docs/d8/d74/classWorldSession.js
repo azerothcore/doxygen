@@ -165,7 +165,7 @@ var classWorldSession =
     [ "HandleChatIgnoredOpcode", "d8/d74/classWorldSession.html#a1c82b6eeae76354f061cd11c05300e36", null ],
     [ "HandleClearChannelWatch", "d8/d74/classWorldSession.html#a638720d6f2ed8e721355a9c480a685ee", null ],
     [ "HandleClearTradeItemOpcode", "d8/d74/classWorldSession.html#a47f3035a702dcec5384d575593efd0c9", null ],
-    [ "HandleClientCastFlags", "d8/d74/classWorldSession.html#ae6908334727a614f4e09f21c02712db1", null ],
+    [ "HandleClientCastFlags", "d8/d74/classWorldSession.html#a336929eb1117c3d8bb076ffc4f0b0001", null ],
     [ "HandleComplainOpcode", "d8/d74/classWorldSession.html#af1df6024a65853c2ef938cc998b9a963", null ],
     [ "HandleCompleteCinematic", "d8/d74/classWorldSession.html#a1c42138fac458f098897b12be5e5df6a", null ],
     [ "HandleContactListOpcode", "d8/d74/classWorldSession.html#a714ae1e4a6ac84491eddd68ee4ee0b64", null ],

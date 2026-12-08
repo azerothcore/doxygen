@@ -3,7 +3,7 @@ var classCharacterCreateInfo =
     [ "CharacterCreateInfo", "db/d17/classCharacterCreateInfo.html#a9b19c0f868654d27235e0d0291a5603c", null ],
     [ "Player", "db/d17/classCharacterCreateInfo.html#a7f4241aa9ecc051c75f779af132a52ed", null ],
     [ "WorldSession", "db/d17/classCharacterCreateInfo.html#a65b5c30bf4f5f118a199e378d903aaf6", null ],
-    [ "CharCount", "db/d17/classCharacterCreateInfo.html#aad61b8ca0caf09d6b62ee9fffd78cceb", null ],
+    [ "CharCount", "db/d17/classCharacterCreateInfo.html#a41b886dfe1cbf6c8f5957df952a87f3b", null ],
     [ "Class", "db/d17/classCharacterCreateInfo.html#a41e354593f59bc8546688a37c2a5e504", null ],
     [ "Face", "db/d17/classCharacterCreateInfo.html#aba49d87691e9d2b10d430450c3f66493", null ],
     [ "FacialHair", "db/d17/classCharacterCreateInfo.html#a5a88b2c2556dd1239c417ea4fcc55287", null ],

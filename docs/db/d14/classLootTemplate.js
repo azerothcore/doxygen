@@ -17,7 +17,7 @@ var classLootTemplate =
     [ "HasQuestDropForPlayer", "db/d14/classLootTemplate.html#a7835ebf003ae3d665656efcc923daaeb", null ],
     [ "isReference", "db/d14/classLootTemplate.html#acdf75466d9f29ff8a4532c4b6e15bd03", null ],
     [ "operator=", "db/d14/classLootTemplate.html#a92de3d68e0ec2ab31b1dd17279a3f832", null ],
-    [ "Process", "db/d14/classLootTemplate.html#ae3f86961858f299f8e7ca683733bb127", null ],
+    [ "Process", "db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451", null ],
     [ "Verify", "db/d14/classLootTemplate.html#adedb1f03278aaeac63deb3dd32e07329", null ],
     [ "Entries", "db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621", null ],
     [ "Groups", "db/d14/classLootTemplate.html#aec4552a98c1e27935da8ef29c9449f87", null ]

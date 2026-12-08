@@ -388,10 +388,6 @@ var spell__generic_8cpp =
       [ "SPELL_GEN_OBSIDIAN_ARMOR_SHADOW", "d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8dad9659f2c1b7d203e357d2bdad19a070b", null ],
       [ "SPELL_GEN_OBSIDIAN_ARMOR_ARCANE", "d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8dabbd024cb4ce4b22bd7f2e3aa89b6d9c0", null ]
     ] ],
-    [ "ParachuteSpells", "d1/de4/spell__generic_8cpp.html#ae4bc3e7d07ba40d0ecf20c20c5530306", [
-      [ "SPELL_PARACHUTE", "d1/de4/spell__generic_8cpp.html#ae4bc3e7d07ba40d0ecf20c20c5530306a0e716768b8b569aa1680571370c2109b", null ],
-      [ "SPELL_PARACHUTE_BUFF", "d1/de4/spell__generic_8cpp.html#ae4bc3e7d07ba40d0ecf20c20c5530306a52f2c779f7f0ec9d4d1ff881df2aa3ea", null ]
-    ] ],
     [ "ParalyticPoison", "d1/de4/spell__generic_8cpp.html#af267de29cc246d78c69d002987a0d390", [
       [ "SPELL_PARALYSIS", "d1/de4/spell__generic_8cpp.html#af267de29cc246d78c69d002987a0d390a62b62ee700c42cd4b681146f102a4592", null ]
     ] ],

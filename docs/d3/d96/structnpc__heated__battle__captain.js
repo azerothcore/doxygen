@@ -1,0 +1,28 @@
+var structnpc__heated__battle__captain =
+[
+    [ "npc_heated_battle_captain", "d3/d96/structnpc__heated__battle__captain.html#a465392f486fcb3398e43005616187be3", null ],
+    [ "BeginHold", "d3/d96/structnpc__heated__battle__captain.html#aff7e598ed20c82a3b560f525d7f27666", null ],
+    [ "BeginMarch", "d3/d96/structnpc__heated__battle__captain.html#a80acde71a37fd5b834d3a01d0e394cdf", null ],
+    [ "CallStrafe", "d3/d96/structnpc__heated__battle__captain.html#a64a7b0e7a285ec8959bef841efeaeb3d", null ],
+    [ "DestinationOf", "d3/d96/structnpc__heated__battle__captain.html#a3b02cda0f9c1e21be4fe207309f12ee7", null ],
+    [ "DoAction", "d3/d96/structnpc__heated__battle__captain.html#ac9227f27b9b163105ecf3bd595ca465e", null ],
+    [ "IsIskandar", "d3/d96/structnpc__heated__battle__captain.html#afb4d0e34023eeef80806eeb4bcbc64a3", null ],
+    [ "JustEngagedWith", "d3/d96/structnpc__heated__battle__captain.html#a6e8382375b476dbf6b745b857d70a437", null ],
+    [ "JustRespawned", "d3/d96/structnpc__heated__battle__captain.html#a24f2439ea342ea8653cce8e1f84d6277", null ],
+    [ "LaneFor", "d3/d96/structnpc__heated__battle__captain.html#a996dd5e5dde14a137281482eb3b2f110", null ],
+    [ "NextMarch", "d3/d96/structnpc__heated__battle__captain.html#afa26ad773a3e23969bce0490f04405ac", null ],
+    [ "PathFor", "d3/d96/structnpc__heated__battle__captain.html#a31c2a18a4f9086215a9ea872d93003ce", null ],
+    [ "Reset", "d3/d96/structnpc__heated__battle__captain.html#acd57ddb96271965d6c76e874be526382", null ],
+    [ "ScheduleGhoulSummons", "d3/d96/structnpc__heated__battle__captain.html#a2ea8791ca39171a6e6c2ebbc96eec7cd", null ],
+    [ "SummonStrafingDragon", "d3/d96/structnpc__heated__battle__captain.html#aa2596510dd07a28d3e0f92193e5aa9d0", null ],
+    [ "SummonWave", "d3/d96/structnpc__heated__battle__captain.html#ad4006d044d41dc1858f32b56c2b34c3c", null ],
+    [ "TextFor", "d3/d96/structnpc__heated__battle__captain.html#aa6695fee9597f5a66dc428b9db22a074", null ],
+    [ "UpdateAI", "d3/d96/structnpc__heated__battle__captain.html#a43bffebf7f40e16047a548c72e2b9836", null ],
+    [ "WaveGroupFor", "d3/d96/structnpc__heated__battle__captain.html#aa18afa63e6fc0fe47e631e39c581d7bb", null ],
+    [ "WaypointPathEnded", "d3/d96/structnpc__heated__battle__captain.html#aca6360c2e6a361c345954d595ad32e4c", null ],
+    [ "_deployed", "d3/d96/structnpc__heated__battle__captain.html#ab9a387bacf8d760e1eea542a3365c291", null ],
+    [ "_march", "d3/d96/structnpc__heated__battle__captain.html#a46c8d4e92df9a28ab5de3d5958962ab6", null ],
+    [ "_marching", "d3/d96/structnpc__heated__battle__captain.html#a9db5ad3e085184b2d9dbf6e1b918a33a", null ],
+    [ "_station", "d3/d96/structnpc__heated__battle__captain.html#a877fa6aa3d856622014c676b05dc9724", null ],
+    [ "_wave", "d3/d96/structnpc__heated__battle__captain.html#af432d61f2d818fad6b5cbfdf9d0d1bdd", null ]
+];

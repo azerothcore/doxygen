@@ -86,6 +86,7 @@ var classSpellMgr =
     [ "LoadSpellTargetPositions", "da/d90/classSpellMgr.html#a6fedac5a7c8e66606b363266ed413dba", null ],
     [ "LoadSpellThreats", "da/d90/classSpellMgr.html#a639ed2f06c1e6457882c02bee9da7dcb", null ],
     [ "SetSpellDifficultyId", "da/d90/classSpellMgr.html#a1d78ba697367cda75056836937d7976e", null ],
+    [ "SetSpellInfoForTest", "da/d90/classSpellMgr.html#a4c284b11fadf0abfba8d47d37e1bdf95", null ],
     [ "UnloadSpellInfoChains", "da/d90/classSpellMgr.html#afa249eca149df213b191ea7009e51fe6", null ],
     [ "UnloadSpellInfoImplicitTargetConditionLists", "da/d90/classSpellMgr.html#ac325f4a1c1164352f4a4f1adf1be9ce0", null ],
     [ "UnloadSpellInfoStore", "da/d90/classSpellMgr.html#a2b2cc6f3ee5006297dff23eb8567db29", null ],

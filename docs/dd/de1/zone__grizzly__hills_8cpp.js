@@ -15,6 +15,7 @@ var zone__grizzly__hills_8cpp =
     [ "npc_lake_frog", "df/d57/classnpc__lake__frog.html", "df/d57/classnpc__lake__frog" ],
     [ "npc_lake_frog::npc_lake_frogAI", "d0/d5a/structnpc__lake__frog_1_1npc__lake__frogAI.html", "d0/d5a/structnpc__lake__frog_1_1npc__lake__frogAI" ],
     [ "spell_shredder_delivery", "dd/d55/classspell__shredder__delivery.html", "dd/d55/classspell__shredder__delivery" ],
+    [ "spell_refurbished_shredder_self_destruct_aura", "d7/dd6/classspell__refurbished__shredder__self__destruct__aura.html", "d7/dd6/classspell__refurbished__shredder__self__destruct__aura" ],
     [ "spell_infected_worgen_bite_aura", "d8/daa/classspell__infected__worgen__bite__aura.html", "d8/daa/classspell__infected__worgen__bite__aura" ],
     [ "spell_vehicle_warhead_fuse", "d6/d66/classspell__vehicle__warhead__fuse.html", "d6/d66/classspell__vehicle__warhead__fuse" ],
     [ "spell_warhead_detonate", "d4/dc6/classspell__warhead__detonate.html", "d4/dc6/classspell__warhead__detonate" ],
@@ -75,6 +76,9 @@ var zone__grizzly__hills_8cpp =
       [ "SPELL_DUST_FIELD", "dd/de1/zone__grizzly__hills_8cpp.html#ae6a86a430917408e4ae1069c216df8caa082c55dac60e1f7decc47914ff323ecb", null ],
       [ "ITEM_ANDERHOLS_SLIDER_CIDER", "dd/de1/zone__grizzly__hills_8cpp.html#ae6a86a430917408e4ae1069c216df8caa87dd31147530587136b5ad9170479572", null ],
       [ "NPC_OUTHOUSE_BUNNY_GRIZZLY", "dd/de1/zone__grizzly__hills_8cpp.html#ae6a86a430917408e4ae1069c216df8caa9612c8f571f4554fb83167760aff32b1", null ]
+    ] ],
+    [ "RefurbishedShredder", "dd/de1/zone__grizzly__hills_8cpp.html#a2bb94a8000080e7c62e4db093c15cbb0", [
+      [ "SPELL_SELF_DESTRUCT_EFFECT", "dd/de1/zone__grizzly__hills_8cpp.html#a2bb94a8000080e7c62e4db093c15cbb0a9ef9c288a5be4a54752bb7e2f681f6a7", null ]
     ] ],
     [ "renewskirmisher", "dd/de1/zone__grizzly__hills_8cpp.html#a61340ebbe92b0d68f329d315640b1b8b", [
       [ "NPC_WOUNDED_SKIRMISHER", "dd/de1/zone__grizzly__hills_8cpp.html#a61340ebbe92b0d68f329d315640b1b8ba3a5bea5a9e88625c715ee7a262041564", null ]

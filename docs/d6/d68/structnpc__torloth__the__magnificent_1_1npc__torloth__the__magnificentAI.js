@@ -9,6 +9,7 @@ var structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI =
     [ "AggroTargetGUID", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#a826ecad9e9a06050a3ebc0861bf52c1e", null ],
     [ "AnimationCount", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#afbe712b9e3dfe97417e1e621f4eff113", null ],
     [ "AnimationTimer", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#a2485ad15002946c0c5b2ebce65221629", null ],
+    [ "IntroDone", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#a9a71825b8e4c2ff4e8770d35ac98a9e7", null ],
     [ "LordIllidanGUID", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#ad135529fe083af2ce3e79823213d2735", null ],
     [ "SpellTimer1", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#a991868074e39e2a4d06c37afc642a756", null ],
     [ "SpellTimer2", "d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html#a7da30509a017de1392cc3ba181a0dc53", null ],

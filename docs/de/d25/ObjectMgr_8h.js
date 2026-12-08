@@ -153,6 +153,7 @@ var ObjectMgr_8h =
       [ "SKILL_RANGE_RANK", "de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a74c910b835e0492fb79550380d3f163b", null ],
       [ "SKILL_RANGE_NONE", "de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a45a5df47172b7b6a42469001aaf5a980", null ]
     ] ],
+    [ "ForEachRaceClass", "de/d25/ObjectMgr_8h.html#a6af8192da14696321abd7b03d39d74ad", null ],
     [ "GetLanguageDescByID", "de/d25/ObjectMgr_8h.html#a5e723b66ad85198f3b0625903f5edac6", null ],
     [ "GetScriptCommandName", "de/d25/ObjectMgr_8h.html#a46371802334fe0589dc4f2b065b590e5", null ],
     [ "GetScriptsMapByType", "de/d25/ObjectMgr_8h.html#a34339a53afbec181844cc9d936d1d9a2", null ],

@@ -17,6 +17,7 @@ var classLog =
     [ "GetTimestampStr", "d0/d77/classLog.html#a9b11fb99bed178e9c8516ae7e7e925a6", null ],
     [ "Initialize", "d0/d77/classLog.html#ac5cdb6fc6240888fd7719f3888dc3dbb", null ],
     [ "instance", "d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6", null ],
+    [ "LoadAdditionalFromConfig", "d0/d77/classLog.html#ad411393eef0563894d47f014727e32ec", null ],
     [ "LoadFromConfig", "d0/d77/classLog.html#a66e501b6951649526caf61b6bcfe4cac", null ],
     [ "NextAppenderId", "d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2", null ],
     [ "operator=", "d0/d77/classLog.html#a9f29fd7fcc4c1e71cd61c0cd25174142", null ],

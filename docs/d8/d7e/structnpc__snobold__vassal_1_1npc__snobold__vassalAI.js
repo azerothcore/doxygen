@@ -5,6 +5,7 @@ var structnpc__snobold__vassal_1_1npc__snobold__vassalAI =
     [ "BoardGormok", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#ae4cbc6294abd9796025ccdf95ce367b8", null ],
     [ "DoAction", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#a8beac97ea5f7c797d2ae52e2f3c3be50", null ],
     [ "EnterEvadeMode", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#af90a7a944c7429677d088c83557cfca8", null ],
+    [ "FallOffCarrier", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#a4ac726a9514bf0922016e2d684754fe2", null ],
     [ "GetGormok", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#af15be2c0361e5bfa835438e7fcd1372c", null ],
     [ "JustDied", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#aef408460584a17f15a84e8a6435c6348", null ],
     [ "LoseCarrier", "d8/d7e/structnpc__snobold__vassal_1_1npc__snobold__vassalAI.html#ae048456834db0f1903624ee1ca32941b", null ],

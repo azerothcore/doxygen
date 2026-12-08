@@ -38,6 +38,7 @@ var structLoot =
     [ "PlayerNonQuestNonFFAConditionalItems", "d8/d62/structLoot.html#a1605dee7854650a8e9c8574da5172f2a", null ],
     [ "PlayerQuestItems", "d8/d62/structLoot.html#a5b9b97721ac10af3f7c0565c023b03ad", null ],
     [ "PlayersLooting", "d8/d62/structLoot.html#a2a807fdaa67f37677e66c7e8b3f92959", null ],
+    [ "professionDropRate", "d8/d62/structLoot.html#af805d720fbcf737b619adfe16aa41051", null ],
     [ "quest_items", "d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825", null ],
     [ "roundRobinPlayer", "d8/d62/structLoot.html#a65d385158f0ed6ca4cb241dd4cce4aa4", null ],
     [ "sourceGameObject", "d8/d62/structLoot.html#ad6d73c9192e736f43618dbccb520e52d", null ],

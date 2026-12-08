@@ -19,6 +19,7 @@ var hallows__end_8cpp =
     [ "go_loosely_turned_soil", "dd/db6/classgo__loosely__turned__soil.html", "dd/db6/classgo__loosely__turned__soil" ],
     [ "go_loosely_turned_soil::go_loosely_turned_soilAI", "d7/df4/structgo__loosely__turned__soil_1_1go__loosely__turned__soilAI.html", "d7/df4/structgo__loosely__turned__soil_1_1go__loosely__turned__soilAI" ],
     [ "go_pumpkin_shrine", "d3/d8f/classgo__pumpkin__shrine.html", "d3/d8f/classgo__pumpkin__shrine" ],
+    [ "go_pumpkin_shrine::go_pumpkin_shrineAI", "de/dfe/structgo__pumpkin__shrine_1_1go__pumpkin__shrineAI.html", "de/dfe/structgo__pumpkin__shrine_1_1go__pumpkin__shrineAI" ],
     [ "costumedOrphan", "d3/dec/hallows__end_8cpp.html#a230696e3ca1a62064c000f63cb1a1ed6", [
       [ "QUEST_LET_THE_FIRES_COME_A", "d3/dec/hallows__end_8cpp.html#a230696e3ca1a62064c000f63cb1a1ed6a0ea1a24d4c5f770b952f01797e3297e4", null ],
       [ "QUEST_LET_THE_FIRES_COME_H", "d3/dec/hallows__end_8cpp.html#a230696e3ca1a62064c000f63cb1a1ed6aa7ed0bc8742db8f6eddfc4f7e1f8b65a", null ],
@@ -130,5 +131,6 @@ var hallows__end_8cpp =
     [ "trickyTreat", "d3/dec/hallows__end_8cpp.html#a77168211fde0b44663506fd8ac169f26", [
       [ "SPELL_UPSET_TUMMY", "d3/dec/hallows__end_8cpp.html#a77168211fde0b44663506fd8ac169f26a40cb9fc3f255c93f0d24e243407ef0cd", null ]
     ] ],
-    [ "AddSC_event_hallows_end_scripts", "d3/dec/hallows__end_8cpp.html#a70705fe4a0f9a88d8f185363054af273", null ]
+    [ "AddSC_event_hallows_end_scripts", "d3/dec/hallows__end_8cpp.html#a70705fe4a0f9a88d8f185363054af273", null ],
+    [ "CanSeeHorsemanSummoner", "d3/dec/hallows__end_8cpp.html#a3c1e6d22cf3dbe4b30345b364160dd32", null ]
 ];

@@ -20,7 +20,8 @@ var UnitDefines_8h =
       [ "CLASS_CONTEXT_EQUIP_ARMOR_CLASS", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046ae88c29759e9b6a10ef79745a9ba2f012", null ],
       [ "CLASS_CONTEXT_WEAPON_SWAP", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046a57f56e5d8cc3b04c8d7ef0de02505b3c", null ],
       [ "CLASS_CONTEXT_GRAVEYARD", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046a0bc67cfc8a19dad930b2ebc885a2c0c8", null ],
-      [ "CLASS_CONTEXT_CLASS_TRAINER", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046a42b2fd60bada8be5d2dd22c457ad6f0b", null ]
+      [ "CLASS_CONTEXT_CLASS_TRAINER", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046a42b2fd60bada8be5d2dd22c457ad6f0b", null ],
+      [ "CLASS_CONTEXT_WAND_SCHOOL", "d7/df1/UnitDefines_8h.html#a2a9983288cb2a06108c1d1a94c96c046aedc79a9ca12348663adeb88f07f8b91a", null ]
     ] ],
     [ "MovementFlags", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9d", [
       [ "MOVEMENTFLAG_NONE", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed", null ],

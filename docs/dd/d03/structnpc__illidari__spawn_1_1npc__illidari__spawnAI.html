@@ -612,7 +612,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1095</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1117</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
 <div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:202</div></div>
 </div><!-- fragment -->
 </div>
@@ -643,21 +643,21 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a8c0eee7b55a8cf3cd5f99cf6fa41b00b">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1110</span>        {</div>
-<div class="line"><span class="lineno"> 1111</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a6f6a5dc263a9c68e7712b01da2065dd9">RemoveCorpse</a>();</div>
-<div class="line"><span class="lineno"> 1112</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* LordIllidan = (<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a8d1cda6b98832b29fcb437c654fd8ae9">ObjectAccessor::GetCreature</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">LordIllidanGUID</a>)))</div>
-<div class="line"><span class="lineno"> 1113</span>                <span class="keywordflow">if</span> (LordIllidan)</div>
-<div class="line"><span class="lineno"> 1114</span>                    <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI</a>, LordIllidan-&gt;AI())-&gt;LiveCounter();</div>
-<div class="line"><span class="lineno"> 1115</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1132</span>        {</div>
+<div class="line"><span class="lineno"> 1133</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a6f6a5dc263a9c68e7712b01da2065dd9">RemoveCorpse</a>();</div>
+<div class="line"><span class="lineno"> 1134</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* LordIllidan = (<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a8d1cda6b98832b29fcb437c654fd8ae9">ObjectAccessor::GetCreature</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">LordIllidanGUID</a>)))</div>
+<div class="line"><span class="lineno"> 1135</span>                <span class="keywordflow">if</span> (LordIllidan)</div>
+<div class="line"><span class="lineno"> 1136</span>                    <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI</a>, LordIllidan-&gt;AI())-&gt;LiveCounter();</div>
+<div class="line"><span class="lineno"> 1137</span>        }</div>
 <div class="ttc" id="aUnitAI_8h_html_a0476b18cfebeb691aabb4344ec4f8af3"><div class="ttname"><a href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a></div><div class="ttdeci">#define CAST_AI(a, b)</div><div class="ttdef"><b>Definition</b> UnitAI.h:26</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 <div class="ttc" id="aclassCreature_html_a6f6a5dc263a9c68e7712b01da2065dd9"><div class="ttname"><a href="../../db/dd5/classCreature.html#a6f6a5dc263a9c68e7712b01da2065dd9">Creature::RemoveCorpse</a></div><div class="ttdeci">void RemoveCorpse(bool setSpawnTime=true, bool skipVisibility=false)</div><div class="ttdef"><b>Definition</b> Creature.cpp:420</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a8d1cda6b98832b29fcb437c654fd8ae9"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a8d1cda6b98832b29fcb437c654fd8ae9">ObjectAccessor::GetCreature</a></div><div class="ttdeci">Creature * GetCreature(WorldObject const &amp;u, ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:234</div></div>
 <div class="ttc" id="astructScriptedAI_html_a5da7193f0a8713b8fa5e7ff2f19ac3bb"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">ScriptedAI::me</a></div><div class="ttdeci">Creature * me</div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:292</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a11b411dd0b5a32a7bdd0c44242a42372"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">npc_illidari_spawn::npc_illidari_spawnAI::LordIllidanGUID</a></div><div class="ttdeci">ObjectGuid LordIllidanGUID</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1097</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:949</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a11b411dd0b5a32a7bdd0c44242a42372"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">npc_illidari_spawn::npc_illidari_spawnAI::LordIllidanGUID</a></div><div class="ttdeci">ObjectGuid LordIllidanGUID</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1119</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:971</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00026">CAST_AI</a>, <a class="el" href="../../#l00234">ObjectAccessor::GetCreature()</a>, <a class="el" href="../../#l01097">LordIllidanGUID</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, and <a class="el" href="../../#l00420">Creature::RemoveCorpse()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00026">CAST_AI</a>, <a class="el" href="../../#l00234">ObjectAccessor::GetCreature()</a>, <a class="el" href="../../#l01119">LordIllidanGUID</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, and <a class="el" href="../../#l00420">Creature::RemoveCorpse()</a>.</p>
 
 </div>
 </div>
@@ -688,7 +688,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Called for reaction when initially engaged - this happens <em>after</em> JustEnteredCombat. </p>
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1107</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1129</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -716,14 +716,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1102</span>        {</div>
-<div class="line"><span class="lineno"> 1103</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">LordIllidanGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
-<div class="line"><span class="lineno"> 1104</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1105</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1124</span>        {</div>
+<div class="line"><span class="lineno"> 1125</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a11b411dd0b5a32a7bdd0c44242a42372">LordIllidanGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
+<div class="line"><span class="lineno"> 1126</span>            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1127</span>        }</div>
 <div class="ttc" id="aclassObjectGuid_html_af6aafb4610723c7f14523fef243b1b65"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">ObjectGuid::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a1e48e4dea7bc1ba0f3d6be2f03b6813e"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">npc_illidari_spawn::npc_illidari_spawnAI::Timers</a></div><div class="ttdeci">bool Timers</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1099</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a1e48e4dea7bc1ba0f3d6be2f03b6813e"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">npc_illidari_spawn::npc_illidari_spawnAI::Timers</a></div><div class="ttdeci">bool Timers</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1121</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l01097">LordIllidanGUID</a>, and <a class="el" href="../../#l01099">Timers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l01119">LordIllidanGUID</a>, and <a class="el" href="../../#l01121">Timers</a>.</p>
 
 </div>
 </div>
@@ -754,90 +754,90 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#add4ea6366614e9fb86e85613bfb910ba" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1118</span>        {</div>
-<div class="line"><span class="lineno"> 1119</span>            <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
-<div class="line"><span class="lineno"> 1120</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1121</span> </div>
-<div class="line"><span class="lineno"> 1122</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a>)</div>
-<div class="line"><span class="lineno"> 1123</span>            {</div>
-<div class="line"><span class="lineno"> 1124</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)<span class="comment">//Illidari Soldier</span></div>
-<div class="line"><span class="lineno"> 1125</span>                {</div>
-<div class="line"><span class="lineno"> 1126</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
-<div class="line"><span class="lineno"> 1127</span>                }</div>
-<div class="line"><span class="lineno"> 1128</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22074)<span class="comment">//Illidari Mind Breaker</span></div>
-<div class="line"><span class="lineno"> 1129</span>                {</div>
-<div class="line"><span class="lineno"> 1130</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 10 * 1000);</div>
-<div class="line"><span class="lineno"> 1131</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
-<div class="line"><span class="lineno"> 1132</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
-<div class="line"><span class="lineno"> 1133</span>                }</div>
-<div class="line"><span class="lineno"> 1134</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 19797)<span class="comment">// Illidari Highlord</span></div>
-<div class="line"><span class="lineno"> 1135</span>                {</div>
-<div class="line"><span class="lineno"> 1136</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
-<div class="line"><span class="lineno"> 1137</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
-<div class="line"><span class="lineno"> 1138</span>                }</div>
-<div class="line"><span class="lineno"> 1139</span>                <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1140</span>            }</div>
-<div class="line"><span class="lineno"> 1141</span>            <span class="comment">//Illidari Soldier</span></div>
-<div class="line"><span class="lineno"> 1142</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)</div>
-<div class="line"><span class="lineno"> 1143</span>            {</div>
-<div class="line"><span class="lineno"> 1144</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1145</span>                {</div>
-<div class="line"><span class="lineno"> 1146</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].SpellId);<span class="comment">//Spellbreaker</span></div>
-<div class="line"><span class="lineno"> 1147</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 5 * 1000);</div>
-<div class="line"><span class="lineno"> 1148</span>                }</div>
-<div class="line"><span class="lineno"> 1149</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1150</span>            }</div>
-<div class="line"><span class="lineno"> 1151</span>            <span class="comment">//Illidari Mind Breaker</span></div>
-<div class="line"><span class="lineno"> 1152</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22074)</div>
-<div class="line"><span class="lineno"> 1153</span>            {</div>
-<div class="line"><span class="lineno"> 1154</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1155</span>                {</div>
-<div class="line"><span class="lineno"> 1156</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">SelectTarget</a>(<a class="code hl_enumvalue" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a>, 0))</div>
-<div class="line"><span class="lineno"> 1157</span>                    {</div>
-<div class="line"><span class="lineno"> 1158</span>                        <span class="keywordflow">if</span> (target-&gt;IsPlayer())</div>
-<div class="line"><span class="lineno"> 1159</span>                        {</div>
-<div class="line"><span class="lineno"> 1160</span>                            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(target, <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].SpellId); <span class="comment">//Focused Bursts</span></div>
-<div class="line"><span class="lineno"> 1161</span>                            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 5 * 1000);</div>
-<div class="line"><span class="lineno"> 1162</span>                        }</div>
-<div class="line"><span class="lineno"> 1163</span>                        <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = 2000;</div>
-<div class="line"><span class="lineno"> 1164</span>                    }</div>
-<div class="line"><span class="lineno"> 1165</span>                }</div>
-<div class="line"><span class="lineno"> 1166</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1167</span> </div>
-<div class="line"><span class="lineno"> 1168</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1169</span>                {</div>
-<div class="line"><span class="lineno"> 1170</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].SpellId);<span class="comment">//Psychic Scream</span></div>
-<div class="line"><span class="lineno"> 1171</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 13 * 1000);</div>
-<div class="line"><span class="lineno"> 1172</span>                }</div>
-<div class="line"><span class="lineno"> 1173</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1174</span> </div>
-<div class="line"><span class="lineno"> 1175</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1176</span>                {</div>
-<div class="line"><span class="lineno"> 1177</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].SpellId);<span class="comment">//Mind Blast</span></div>
-<div class="line"><span class="lineno"> 1178</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 8 * 1000);</div>
-<div class="line"><span class="lineno"> 1179</span>                }</div>
-<div class="line"><span class="lineno"> 1180</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1181</span>            }</div>
-<div class="line"><span class="lineno"> 1182</span>            <span class="comment">//Illidari Highlord</span></div>
-<div class="line"><span class="lineno"> 1183</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 19797)</div>
-<div class="line"><span class="lineno"> 1184</span>            {</div>
-<div class="line"><span class="lineno"> 1185</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1186</span>                {</div>
-<div class="line"><span class="lineno"> 1187</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].SpellId);<span class="comment">//Curse Of Flames</span></div>
-<div class="line"><span class="lineno"> 1188</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 10 * 1000);</div>
-<div class="line"><span class="lineno"> 1189</span>                }</div>
-<div class="line"><span class="lineno"> 1190</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1191</span> </div>
-<div class="line"><span class="lineno"> 1192</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1193</span>                {</div>
-<div class="line"><span class="lineno"> 1194</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].SpellId);<span class="comment">//Flamestrike</span></div>
-<div class="line"><span class="lineno"> 1195</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 7 * 13000);</div>
-<div class="line"><span class="lineno"> 1196</span>                }</div>
-<div class="line"><span class="lineno"> 1197</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1198</span>            }</div>
-<div class="line"><span class="lineno"> 1199</span> </div>
-<div class="line"><span class="lineno"> 1200</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">DoMeleeAttackIfReady</a>();</div>
-<div class="line"><span class="lineno"> 1201</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1140</span>        {</div>
+<div class="line"><span class="lineno"> 1141</span>            <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
+<div class="line"><span class="lineno"> 1142</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1143</span> </div>
+<div class="line"><span class="lineno"> 1144</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a>)</div>
+<div class="line"><span class="lineno"> 1145</span>            {</div>
+<div class="line"><span class="lineno"> 1146</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)<span class="comment">//Illidari Soldier</span></div>
+<div class="line"><span class="lineno"> 1147</span>                {</div>
+<div class="line"><span class="lineno"> 1148</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
+<div class="line"><span class="lineno"> 1149</span>                }</div>
+<div class="line"><span class="lineno"> 1150</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22074)<span class="comment">//Illidari Mind Breaker</span></div>
+<div class="line"><span class="lineno"> 1151</span>                {</div>
+<div class="line"><span class="lineno"> 1152</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 10 * 1000);</div>
+<div class="line"><span class="lineno"> 1153</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
+<div class="line"><span class="lineno"> 1154</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
+<div class="line"><span class="lineno"> 1155</span>                }</div>
+<div class="line"><span class="lineno"> 1156</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 19797)<span class="comment">// Illidari Highlord</span></div>
+<div class="line"><span class="lineno"> 1157</span>                {</div>
+<div class="line"><span class="lineno"> 1158</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
+<div class="line"><span class="lineno"> 1159</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">Timer1</a> + (rand() % 4 * 1000);</div>
+<div class="line"><span class="lineno"> 1160</span>                }</div>
+<div class="line"><span class="lineno"> 1161</span>                <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e">Timers</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1162</span>            }</div>
+<div class="line"><span class="lineno"> 1163</span>            <span class="comment">//Illidari Soldier</span></div>
+<div class="line"><span class="lineno"> 1164</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22075)</div>
+<div class="line"><span class="lineno"> 1165</span>            {</div>
+<div class="line"><span class="lineno"> 1166</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1167</span>                {</div>
+<div class="line"><span class="lineno"> 1168</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].SpellId);<span class="comment">//Spellbreaker</span></div>
+<div class="line"><span class="lineno"> 1169</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[0].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 5 * 1000);</div>
+<div class="line"><span class="lineno"> 1170</span>                }</div>
+<div class="line"><span class="lineno"> 1171</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1172</span>            }</div>
+<div class="line"><span class="lineno"> 1173</span>            <span class="comment">//Illidari Mind Breaker</span></div>
+<div class="line"><span class="lineno"> 1174</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 22074)</div>
+<div class="line"><span class="lineno"> 1175</span>            {</div>
+<div class="line"><span class="lineno"> 1176</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1177</span>                {</div>
+<div class="line"><span class="lineno"> 1178</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#ac5b181f1036962caaf140369b22e807b">SelectTarget</a>(<a class="code hl_enumvalue" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a>, 0))</div>
+<div class="line"><span class="lineno"> 1179</span>                    {</div>
+<div class="line"><span class="lineno"> 1180</span>                        <span class="keywordflow">if</span> (target-&gt;IsPlayer())</div>
+<div class="line"><span class="lineno"> 1181</span>                        {</div>
+<div class="line"><span class="lineno"> 1182</span>                            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(target, <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].SpellId); <span class="comment">//Focused Bursts</span></div>
+<div class="line"><span class="lineno"> 1183</span>                            <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[1].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 5 * 1000);</div>
+<div class="line"><span class="lineno"> 1184</span>                        }</div>
+<div class="line"><span class="lineno"> 1185</span>                        <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = 2000;</div>
+<div class="line"><span class="lineno"> 1186</span>                    }</div>
+<div class="line"><span class="lineno"> 1187</span>                }</div>
+<div class="line"><span class="lineno"> 1188</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1189</span> </div>
+<div class="line"><span class="lineno"> 1190</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1191</span>                {</div>
+<div class="line"><span class="lineno"> 1192</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].SpellId);<span class="comment">//Psychic Scream</span></div>
+<div class="line"><span class="lineno"> 1193</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[2].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 13 * 1000);</div>
+<div class="line"><span class="lineno"> 1194</span>                }</div>
+<div class="line"><span class="lineno"> 1195</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1196</span> </div>
+<div class="line"><span class="lineno"> 1197</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1198</span>                {</div>
+<div class="line"><span class="lineno"> 1199</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].SpellId);<span class="comment">//Mind Blast</span></div>
+<div class="line"><span class="lineno"> 1200</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[3].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 8 * 1000);</div>
+<div class="line"><span class="lineno"> 1201</span>                }</div>
+<div class="line"><span class="lineno"> 1202</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">SpellTimer3</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1203</span>            }</div>
+<div class="line"><span class="lineno"> 1204</span>            <span class="comment">//Illidari Highlord</span></div>
+<div class="line"><span class="lineno"> 1205</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 19797)</div>
+<div class="line"><span class="lineno"> 1206</span>            {</div>
+<div class="line"><span class="lineno"> 1207</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1208</span>                {</div>
+<div class="line"><span class="lineno"> 1209</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].SpellId);<span class="comment">//Curse Of Flames</span></div>
+<div class="line"><span class="lineno"> 1210</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[4].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 10 * 1000);</div>
+<div class="line"><span class="lineno"> 1211</span>                }</div>
+<div class="line"><span class="lineno"> 1212</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">SpellTimer1</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1213</span> </div>
+<div class="line"><span class="lineno"> 1214</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1215</span>                {</div>
+<div class="line"><span class="lineno"> 1216</span>                    <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].SpellId);<span class="comment">//Flamestrike</span></div>
+<div class="line"><span class="lineno"> 1217</span>                    <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a>[5].<a class="code hl_variable" href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">Timer2</a> + (rand() % 7 * 13000);</div>
+<div class="line"><span class="lineno"> 1218</span>                }</div>
+<div class="line"><span class="lineno"> 1219</span>                <span class="keywordflow">else</span> <a class="code hl_variable" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">SpellTimer2</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1220</span>            }</div>
+<div class="line"><span class="lineno"> 1221</span> </div>
+<div class="line"><span class="lineno"> 1222</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">DoMeleeAttackIfReady</a>();</div>
+<div class="line"><span class="lineno"> 1223</span>        }</div>
 <div class="ttc" id="aUnitAI_8h_html_a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23"><div class="ttname"><a href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">SelectTargetMethod::Random</a></div><div class="ttdeci">@ Random</div></div>
 <div class="ttc" id="aclassCreatureAI_html_ae03ccfe1e27501ed9ccbfecdbd3c4e39"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">CreatureAI::UpdateVictim</a></div><div class="ttdeci">bool UpdateVictim()</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:350</div></div>
 <div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:123</div></div>
@@ -848,12 +848,12 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
 <div class="ttc" id="astructSpawnSpells_html_a108dee679b1f5d9fb8351f7b4b4f3a56"><div class="ttname"><a href="../../da/d7e/structSpawnSpells.html#a108dee679b1f5d9fb8351f7b4b4f3a56">SpawnSpells::Timer2</a></div><div class="ttdeci">uint32 Timer2</div><div class="ttdef"><b>Definition</b> zone_silithus.cpp:264</div></div>
 <div class="ttc" id="astructSpawnSpells_html_a9a35c148286e88f48b174be8b74fc5d0"><div class="ttname"><a href="../../da/d7e/structSpawnSpells.html#a9a35c148286e88f48b174be8b74fc5d0">SpawnSpells::Timer1</a></div><div class="ttdeci">uint32 Timer1</div><div class="ttdef"><b>Definition</b> zone_silithus.cpp:264</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a644616bab96e1bd9bbe2500bf1b14988"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer2</a></div><div class="ttdeci">uint32 SpellTimer2</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1098</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a9889f9673292613dc46387862f3e8849"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer3</a></div><div class="ttdeci">uint32 SpellTimer3</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1098</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_afbf1b352275c0fd16fdf252eac9e0c4a"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer1</a></div><div class="ttdeci">uint32 SpellTimer1</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1098</div></div>
-<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a1d25fd6452855fb4166558c34940caff"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a></div><div class="ttdeci">static SpawnSpells SpawnCast[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:761</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a644616bab96e1bd9bbe2500bf1b14988"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a644616bab96e1bd9bbe2500bf1b14988">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer2</a></div><div class="ttdeci">uint32 SpellTimer2</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1120</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_a9889f9673292613dc46387862f3e8849"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#a9889f9673292613dc46387862f3e8849">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer3</a></div><div class="ttdeci">uint32 SpellTimer3</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1120</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html_afbf1b352275c0fd16fdf252eac9e0c4a"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html#afbf1b352275c0fd16fdf252eac9e0c4a">npc_illidari_spawn::npc_illidari_spawnAI::SpellTimer1</a></div><div class="ttdeci">uint32 SpellTimer1</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1120</div></div>
+<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a1d25fd6452855fb4166558c34940caff"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a1d25fd6452855fb4166558c34940caff">SpawnCast</a></div><div class="ttdeci">static SpawnSpells SpawnCast[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:769</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00761">SpawnCast</a>, <a class="el" href="../../#l01098">SpellTimer1</a>, <a class="el" href="../../#l01098">SpellTimer2</a>, <a class="el" href="../../#l01098">SpellTimer3</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer1</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer2</a>, <a class="el" href="../../#l01099">Timers</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00175">UnitAI::DoCast()</a>, <a class="el" href="../../#l00274">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23">Random</a>, <a class="el" href="../../#l00108">UnitAI::SelectTarget()</a>, <a class="el" href="../../#l00769">SpawnCast</a>, <a class="el" href="../../#l01120">SpellTimer1</a>, <a class="el" href="../../#l01120">SpellTimer2</a>, <a class="el" href="../../#l01120">SpellTimer3</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer1</a>, <a class="el" href="../../#l00264">SpawnSpells::Timer2</a>, <a class="el" href="../../#l01121">Timers</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
 
 </div>
 </div>
@@ -870,7 +870,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01109">JustDied()</a>, and <a class="el" href="../../#l01101">Reset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01131">JustDied()</a>, and <a class="el" href="../../#l01123">Reset()</a>.</p>
 
 </div>
 </div>
@@ -886,7 +886,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01117">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01139">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -902,7 +902,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01117">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01139">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -918,7 +918,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01117">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01139">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -934,7 +934,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01101">Reset()</a>, and <a class="el" href="../../#l01117">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01123">Reset()</a>, and <a class="el" href="../../#l01139">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -947,7 +947,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/d18/classnpc__illidari__spawn.html">npc_illidari_spawn</a></li><li class="navelem"><a class="el" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawnAI</a></li>
-    <li class="footer">Generated on Mon Dec 7 2026 18:14:20 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 8 2026 17:34:58 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -2,6 +2,7 @@ var LootMgr_8cpp =
 [
     [ "LootGroupInvalidSelector", "db/ded/structLootGroupInvalidSelector.html", "db/ded/structLootGroupInvalidSelector" ],
     [ "LootTemplate::LootGroup", "de/d92/classLootTemplate_1_1LootGroup.html", "de/d92/classLootTemplate_1_1LootGroup" ],
+    [ "CalculateDropAmount", "d8/d03/LootMgr_8cpp.html#a7dcae7e0a0b8541698f3eba9c4cce5be", null ],
     [ "LoadLootTemplates_Creature", "d8/d03/LootMgr_8cpp.html#a2ffebb5466d0f97fdaa495088a046a51", null ],
     [ "LoadLootTemplates_Disenchant", "d8/d03/LootMgr_8cpp.html#aa6e191c54a43255f4cc43af79b20c817", null ],
     [ "LoadLootTemplates_Fishing", "d8/d03/LootMgr_8cpp.html#a5f88815e67cdbdaebef659559cd0d954", null ],
@@ -17,6 +18,8 @@ var LootMgr_8cpp =
     [ "LoadLootTemplates_Spell", "d8/d03/LootMgr_8cpp.html#a1c69325fc9720f428891b814817eb762", null ],
     [ "operator<<", "d8/d03/LootMgr_8cpp.html#ac7f789f6da959300694693d249113e9f", null ],
     [ "operator<<", "d8/d03/LootMgr_8cpp.html#a08df83acd4a8d8591eebb3753e121fc7", null ],
+    [ "RateForLootSource", "d8/d03/LootMgr_8cpp.html#a8b48443b654790245763da952ba6c751", null ],
+    [ "ScalableDropRate", "d8/d03/LootMgr_8cpp.html#ab92a7d58ab6549fd5b73808723863c09", null ],
     [ "LootTemplates_Creature", "d8/d03/LootMgr_8cpp.html#a867a728f0e7d52d0c546457d9199bbe0", null ],
     [ "LootTemplates_Disenchant", "d8/d03/LootMgr_8cpp.html#a5df89c4848d191ab038eed9a8f81b913", null ],
     [ "LootTemplates_Fishing", "d8/d03/LootMgr_8cpp.html#af45baef147256b11372c092b0ac53f91", null ],

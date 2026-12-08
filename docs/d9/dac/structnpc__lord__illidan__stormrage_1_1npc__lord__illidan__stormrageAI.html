@@ -624,7 +624,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  950</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">  972</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
 <div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:202</div></div>
 </div><!-- fragment -->
 </div>
@@ -655,7 +655,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#ae120634c255d365f1567e341e2cf1feb">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  983</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1005</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -681,81 +681,81 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  988</span>        {</div>
-<div class="line"><span class="lineno">  989</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>);</div>
-<div class="line"><span class="lineno">  990</span>            <span class="keywordflow">if</span> (!player)</div>
-<div class="line"><span class="lineno">  991</span>            {</div>
-<div class="line"><span class="lineno">  992</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  993</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  994</span>            }</div>
-<div class="line"><span class="lineno">  995</span> </div>
-<div class="line"><span class="lineno">  996</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* EventGroup = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>())</div>
-<div class="line"><span class="lineno">  997</span>            {</div>
-<div class="line"><span class="lineno">  998</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> GroupMemberCount = 0;</div>
-<div class="line"><span class="lineno">  999</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> DeadMemberCount = 0;</div>
-<div class="line"><span class="lineno"> 1000</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FailedMemberCount = 0;</div>
-<div class="line"><span class="lineno"> 1001</span> </div>
-<div class="line"><span class="lineno"> 1002</span>                <a class="code hl_typedef" href="../../d0/db7/classGroup.html#a4d8e5cbe8212d17dcdce9950344026dc">Group::MemberSlotList</a> <span class="keyword">const</span>&amp; members = EventGroup-&gt;GetMemberSlots();</div>
-<div class="line"><span class="lineno"> 1003</span> </div>
-<div class="line"><span class="lineno"> 1004</span>                <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f">Group::member_citerator</a> itr = members.begin(); itr != members.end(); ++itr)</div>
-<div class="line"><span class="lineno"> 1005</span>                {</div>
-<div class="line"><span class="lineno"> 1006</span>                    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* GroupMember = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, itr-&gt;guid);</div>
-<div class="line"><span class="lineno"> 1007</span>                    <span class="keywordflow">if</span> (!GroupMember)</div>
-<div class="line"><span class="lineno"> 1008</span>                        <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1009</span>                    <span class="keywordflow">if</span> (!GroupMember-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769">EVENT_AREA_RADIUS</a>) &amp;&amp; GroupMember-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">GetQuestStatus</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>) == <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>)</div>
-<div class="line"><span class="lineno"> 1010</span>                    {</div>
-<div class="line"><span class="lineno"> 1011</span>                        GroupMember-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac66aea564f92c5f3c38d5819a0a0b4e4">FailQuest</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
-<div class="line"><span class="lineno"> 1012</span>                        ++FailedMemberCount;</div>
-<div class="line"><span class="lineno"> 1013</span>                    }</div>
-<div class="line"><span class="lineno"> 1014</span>                    ++GroupMemberCount;</div>
-<div class="line"><span class="lineno"> 1015</span> </div>
-<div class="line"><span class="lineno"> 1016</span>                    <span class="keywordflow">if</span> (GroupMember-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">isDead</a>())</div>
-<div class="line"><span class="lineno"> 1017</span>                        ++DeadMemberCount;</div>
-<div class="line"><span class="lineno"> 1018</span>                }</div>
-<div class="line"><span class="lineno"> 1019</span> </div>
-<div class="line"><span class="lineno"> 1020</span>                <span class="keywordflow">if</span> (GroupMemberCount == FailedMemberCount)</div>
-<div class="line"><span class="lineno"> 1021</span>                {</div>
-<div class="line"><span class="lineno"> 1022</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1023</span>                }</div>
-<div class="line"><span class="lineno"> 1024</span> </div>
-<div class="line"><span class="lineno"> 1025</span>                <span class="keywordflow">if</span> (GroupMemberCount == DeadMemberCount)</div>
-<div class="line"><span class="lineno"> 1026</span>                {</div>
-<div class="line"><span class="lineno"> 1027</span>                    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f">Group::member_citerator</a> itr = members.begin(); itr != members.end(); ++itr)</div>
-<div class="line"><span class="lineno"> 1028</span>                    {</div>
-<div class="line"><span class="lineno"> 1029</span>                        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* groupMember = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, itr-&gt;guid))</div>
-<div class="line"><span class="lineno"> 1030</span>                            <span class="keywordflow">if</span> (groupMember-&gt;GetQuestStatus(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>) == <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>)</div>
-<div class="line"><span class="lineno"> 1031</span>                                groupMember-&gt;FailQuest(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
-<div class="line"><span class="lineno"> 1032</span>                    }</div>
-<div class="line"><span class="lineno"> 1033</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1034</span>                }</div>
-<div class="line"><span class="lineno"> 1035</span>            }</div>
-<div class="line"><span class="lineno"> 1036</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">isDead</a>() || !player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769">EVENT_AREA_RADIUS</a>))</div>
-<div class="line"><span class="lineno"> 1037</span>            {</div>
-<div class="line"><span class="lineno"> 1038</span>                player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac66aea564f92c5f3c38d5819a0a0b4e4">FailQuest</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
-<div class="line"><span class="lineno"> 1039</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1040</span>            }</div>
-<div class="line"><span class="lineno"> 1041</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1010</span>        {</div>
+<div class="line"><span class="lineno"> 1011</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>);</div>
+<div class="line"><span class="lineno"> 1012</span>            <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno"> 1013</span>            {</div>
+<div class="line"><span class="lineno"> 1014</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1015</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1016</span>            }</div>
+<div class="line"><span class="lineno"> 1017</span> </div>
+<div class="line"><span class="lineno"> 1018</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* EventGroup = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>())</div>
+<div class="line"><span class="lineno"> 1019</span>            {</div>
+<div class="line"><span class="lineno"> 1020</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> GroupMemberCount = 0;</div>
+<div class="line"><span class="lineno"> 1021</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> DeadMemberCount = 0;</div>
+<div class="line"><span class="lineno"> 1022</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FailedMemberCount = 0;</div>
+<div class="line"><span class="lineno"> 1023</span> </div>
+<div class="line"><span class="lineno"> 1024</span>                <a class="code hl_typedef" href="../../d0/db7/classGroup.html#a4d8e5cbe8212d17dcdce9950344026dc">Group::MemberSlotList</a> <span class="keyword">const</span>&amp; members = EventGroup-&gt;GetMemberSlots();</div>
+<div class="line"><span class="lineno"> 1025</span> </div>
+<div class="line"><span class="lineno"> 1026</span>                <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f">Group::member_citerator</a> itr = members.begin(); itr != members.end(); ++itr)</div>
+<div class="line"><span class="lineno"> 1027</span>                {</div>
+<div class="line"><span class="lineno"> 1028</span>                    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* GroupMember = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, itr-&gt;guid);</div>
+<div class="line"><span class="lineno"> 1029</span>                    <span class="keywordflow">if</span> (!GroupMember)</div>
+<div class="line"><span class="lineno"> 1030</span>                        <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1031</span>                    <span class="keywordflow">if</span> (!GroupMember-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769">EVENT_AREA_RADIUS</a>) &amp;&amp; GroupMember-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">GetQuestStatus</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>) == <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>)</div>
+<div class="line"><span class="lineno"> 1032</span>                    {</div>
+<div class="line"><span class="lineno"> 1033</span>                        GroupMember-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac66aea564f92c5f3c38d5819a0a0b4e4">FailQuest</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
+<div class="line"><span class="lineno"> 1034</span>                        ++FailedMemberCount;</div>
+<div class="line"><span class="lineno"> 1035</span>                    }</div>
+<div class="line"><span class="lineno"> 1036</span>                    ++GroupMemberCount;</div>
+<div class="line"><span class="lineno"> 1037</span> </div>
+<div class="line"><span class="lineno"> 1038</span>                    <span class="keywordflow">if</span> (GroupMember-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">isDead</a>())</div>
+<div class="line"><span class="lineno"> 1039</span>                        ++DeadMemberCount;</div>
+<div class="line"><span class="lineno"> 1040</span>                }</div>
+<div class="line"><span class="lineno"> 1041</span> </div>
+<div class="line"><span class="lineno"> 1042</span>                <span class="keywordflow">if</span> (GroupMemberCount == FailedMemberCount)</div>
+<div class="line"><span class="lineno"> 1043</span>                {</div>
+<div class="line"><span class="lineno"> 1044</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1045</span>                }</div>
+<div class="line"><span class="lineno"> 1046</span> </div>
+<div class="line"><span class="lineno"> 1047</span>                <span class="keywordflow">if</span> (GroupMemberCount == DeadMemberCount)</div>
+<div class="line"><span class="lineno"> 1048</span>                {</div>
+<div class="line"><span class="lineno"> 1049</span>                    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f">Group::member_citerator</a> itr = members.begin(); itr != members.end(); ++itr)</div>
+<div class="line"><span class="lineno"> 1050</span>                    {</div>
+<div class="line"><span class="lineno"> 1051</span>                        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* groupMember = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, itr-&gt;guid))</div>
+<div class="line"><span class="lineno"> 1052</span>                            <span class="keywordflow">if</span> (groupMember-&gt;GetQuestStatus(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>) == <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>)</div>
+<div class="line"><span class="lineno"> 1053</span>                                groupMember-&gt;FailQuest(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
+<div class="line"><span class="lineno"> 1054</span>                    }</div>
+<div class="line"><span class="lineno"> 1055</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1056</span>                }</div>
+<div class="line"><span class="lineno"> 1057</span>            }</div>
+<div class="line"><span class="lineno"> 1058</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">isDead</a>() || !player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769">EVENT_AREA_RADIUS</a>))</div>
+<div class="line"><span class="lineno"> 1059</span>            {</div>
+<div class="line"><span class="lineno"> 1060</span>                player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac66aea564f92c5f3c38d5819a0a0b4e4">FailQuest</a>(<a class="code hl_define" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>);</div>
+<div class="line"><span class="lineno"> 1061</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1062</span>            }</div>
+<div class="line"><span class="lineno"> 1063</span>        }</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aQuestDef_8h_html_abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a></div><div class="ttdeci">@ QUEST_STATUS_INCOMPLETE</div><div class="ttdef"><b>Definition</b> QuestDef.h:103</div></div>
 <div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:186</div></div>
 <div class="ttc" id="aclassGroup_html_a4d8e5cbe8212d17dcdce9950344026dc"><div class="ttname"><a href="../../d0/db7/classGroup.html#a4d8e5cbe8212d17dcdce9950344026dc">Group::MemberSlotList</a></div><div class="ttdeci">std::list&lt; MemberSlot &gt; MemberSlotList</div><div class="ttdef"><b>Definition</b> Group.h:197</div></div>
 <div class="ttc" id="aclassGroup_html_acf674ef40632cc826df77bc2e0d4896f"><div class="ttname"><a href="../../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f">Group::member_citerator</a></div><div class="ttdeci">MemberSlotList::const_iterator member_citerator</div><div class="ttdef"><b>Definition</b> Group.h:198</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1077</div></div>
-<div class="ttc" id="aclassPlayer_html_a99fc00f9ac903dbe9adcadc5f7415abb"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">Player::GetGroup</a></div><div class="ttdeci">Group * GetGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2491</div></div>
-<div class="ttc" id="aclassPlayer_html_ab98c62b0161d702e4219c8277f8f5349"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">Player::GetQuestStatus</a></div><div class="ttdeci">QuestStatus GetQuestStatus(uint32 quest_id) const</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1504</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1078</div></div>
+<div class="ttc" id="aclassPlayer_html_a99fc00f9ac903dbe9adcadc5f7415abb"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">Player::GetGroup</a></div><div class="ttdeci">Group * GetGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2505</div></div>
+<div class="ttc" id="aclassPlayer_html_ab98c62b0161d702e4219c8277f8f5349"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">Player::GetQuestStatus</a></div><div class="ttdeci">QuestStatus GetQuestStatus(uint32 quest_id) const</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1511</div></div>
 <div class="ttc" id="aclassPlayer_html_ac66aea564f92c5f3c38d5819a0a0b4e4"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac66aea564f92c5f3c38d5819a0a0b4e4">Player::FailQuest</a></div><div class="ttdeci">void FailQuest(uint32 quest_id)</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:912</div></div>
-<div class="ttc" id="aclassUnit_html_afd7aa5f7719cba4d967bb7f009582d2f"><div class="ttname"><a href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">Unit::isDead</a></div><div class="ttdeci">bool isDead() const</div><div class="ttdef"><b>Definition</b> Unit.h:1807</div></div>
+<div class="ttc" id="aclassUnit_html_afd7aa5f7719cba4d967bb7f009582d2f"><div class="ttname"><a href="../../df/dd9/classUnit.html#afd7aa5f7719cba4d967bb7f009582d2f">Unit::isDead</a></div><div class="ttdeci">bool isDead() const</div><div class="ttdef"><b>Definition</b> Unit.h:1808</div></div>
 <div class="ttc" id="aclassWorldObject_html_aaeea293a6966a717f17113370d364168"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">WorldObject::IsWithinDistInMap</a></div><div class="ttdeci">bool IsWithinDistInMap(WorldObject const *obj, float dist2compare, bool is3D=true, bool incOwnRadius=true, bool incTargetRadius=true) const</div><div class="ttdef"><b>Definition</b> Object.cpp:1384</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a86236181ddfead8560067378e385f244"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer(Map const *, ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:244</div></div>
 <div class="ttc" id="astructScriptedAI_html_a5da7193f0a8713b8fa5e7ff2f19ac3bb"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">ScriptedAI::me</a></div><div class="ttdeci">Creature * me</div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:292</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_aba564e34f0358d6c2a3c6ae91e17bf10"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::Failed</a></div><div class="ttdeci">bool Failed</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:962</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_af30c5c09f0262479b8920269f7bf198a"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::PlayerGUID</a></div><div class="ttdeci">ObjectGuid PlayerGUID</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:952</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_aba564e34f0358d6c2a3c6ae91e17bf10"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::Failed</a></div><div class="ttdeci">bool Failed</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:984</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_af30c5c09f0262479b8920269f7bf198a"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::PlayerGUID</a></div><div class="ttdeci">ObjectGuid PlayerGUID</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:974</div></div>
 <div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a310a37ec148e2e37c1123f9ced34020f"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a310a37ec148e2e37c1123f9ced34020f">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a></div><div class="ttdeci">#define QUEST_BATTLE_OF_THE_CRIMSON_WATCH</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:694</div></div>
 <div class="ttc" id="azone__shadowmoon__valley_8cpp_html_ab69ef601d31d0264381d9af5e06f7769"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#ab69ef601d31d0264381d9af5e06f7769">EVENT_AREA_RADIUS</a></div><div class="ttdeci">#define EVENT_AREA_RADIUS</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:695</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00695">EVENT_AREA_RADIUS</a>, <a class="el" href="../../#l00962">Failed</a>, <a class="el" href="../../#l00912">Player::FailQuest()</a>, <a class="el" href="../../#l02491">Player::GetGroup()</a>, <a class="el" href="../../#l00244">ObjectAccessor::GetPlayer()</a>, <a class="el" href="../../#l01504">Player::GetQuestStatus()</a>, <a class="el" href="../../#l01807">Unit::isDead()</a>, <a class="el" href="../../#l01384">WorldObject::IsWithinDistInMap()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00952">PlayerGUID</a>, <a class="el" href="../../#l00694">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>, and <a class="el" href="../../#l00103">QUEST_STATUS_INCOMPLETE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00695">EVENT_AREA_RADIUS</a>, <a class="el" href="../../#l00984">Failed</a>, <a class="el" href="../../#l00912">Player::FailQuest()</a>, <a class="el" href="../../#l02505">Player::GetGroup()</a>, <a class="el" href="../../#l00244">ObjectAccessor::GetPlayer()</a>, <a class="el" href="../../#l01511">Player::GetQuestStatus()</a>, <a class="el" href="../../#l01808">Unit::isDead()</a>, <a class="el" href="../../#l01384">WorldObject::IsWithinDistInMap()</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00974">PlayerGUID</a>, <a class="el" href="../../#l00694">QUEST_BATTLE_OF_THE_CRIMSON_WATCH</a>, and <a class="el" href="../../#l00103">QUEST_STATUS_INCOMPLETE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -786,7 +786,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Called for reaction when initially engaged - this happens <em>after</em> JustEnteredCombat. </p>
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  980</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1002</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -812,15 +812,15 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1044</span>        {</div>
-<div class="line"><span class="lineno"> 1045</span>            --<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>;</div>
-<div class="line"><span class="lineno"> 1046</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>)</div>
-<div class="line"><span class="lineno"> 1047</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1048</span>        }</div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a448ba6e2b21273b8e07b6d0a79e856e2"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::Announced</a></div><div class="ttdeci">bool Announced</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:961</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_ab86239a6470a82749f96eb5515c46c59"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::LiveCount</a></div><div class="ttdeci">int8 LiveCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:957</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1066</span>        {</div>
+<div class="line"><span class="lineno"> 1067</span>            --<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>;</div>
+<div class="line"><span class="lineno"> 1068</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>)</div>
+<div class="line"><span class="lineno"> 1069</span>                <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1070</span>        }</div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a448ba6e2b21273b8e07b6d0a79e856e2"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::Announced</a></div><div class="ttdeci">bool Announced</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:983</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_ab86239a6470a82749f96eb5515c46c59"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::LiveCount</a></div><div class="ttdeci">int8 LiveCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:979</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00961">Announced</a>, and <a class="el" href="../../#l00957">LiveCount</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00983">Announced</a>, and <a class="el" href="../../#l00979">LiveCount</a>.</p>
 
 </div>
 </div>
@@ -849,7 +849,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a1280f8bcf72254ad31c453b810615f87">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  981</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1003</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -877,28 +877,28 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  965</span>        {</div>
-<div class="line"><span class="lineno">  966</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
-<div class="line"><span class="lineno">  967</span> </div>
-<div class="line"><span class="lineno">  968</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> = 10000;</div>
-<div class="line"><span class="lineno">  969</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> = 7000;</div>
-<div class="line"><span class="lineno">  970</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a> = 0;</div>
-<div class="line"><span class="lineno">  971</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> = 0;</div>
-<div class="line"><span class="lineno">  972</span> </div>
-<div class="line"><span class="lineno">  973</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">EventStarted</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  974</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  975</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  976</span> </div>
-<div class="line"><span class="lineno">  977</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a08f6c21ed1d05cf54e8351b80e152c90">SetVisible</a>(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  978</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  987</span>        {</div>
+<div class="line"><span class="lineno">  988</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
+<div class="line"><span class="lineno">  989</span> </div>
+<div class="line"><span class="lineno">  990</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> = 10000;</div>
+<div class="line"><span class="lineno">  991</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> = 7000;</div>
+<div class="line"><span class="lineno">  992</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a> = 0;</div>
+<div class="line"><span class="lineno">  993</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> = 0;</div>
+<div class="line"><span class="lineno">  994</span> </div>
+<div class="line"><span class="lineno">  995</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">EventStarted</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  996</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  997</span>            <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  998</span> </div>
+<div class="line"><span class="lineno">  999</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a08f6c21ed1d05cf54e8351b80e152c90">SetVisible</a>(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno"> 1000</span>        }</div>
 <div class="ttc" id="aclassObjectGuid_html_af6aafb4610723c7f14523fef243b1b65"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">ObjectGuid::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
-<div class="ttc" id="aclassUnit_html_a08f6c21ed1d05cf54e8351b80e152c90"><div class="ttname"><a href="../../df/dd9/classUnit.html#a08f6c21ed1d05cf54e8351b80e152c90">Unit::SetVisible</a></div><div class="ttdeci">void SetVisible(bool x)</div><div class="ttdef"><b>Definition</b> Unit.cpp:10978</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a41b3b39d2ea0eeca4b60960f3a903ee8"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::EventStarted</a></div><div class="ttdeci">bool EventStarted</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:960</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a7037e4b43f274f3e2ce45143c029b070"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::AnnounceTimer</a></div><div class="ttdeci">uint32 AnnounceTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:955</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_abdd03400f582e9477bb376e2b34e7a0e"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveCount</a></div><div class="ttdeci">uint8 WaveCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:958</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_ae727157e6b52817051fea075c2cb7cb1"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveTimer</a></div><div class="ttdeci">uint32 WaveTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:954</div></div>
+<div class="ttc" id="aclassUnit_html_a08f6c21ed1d05cf54e8351b80e152c90"><div class="ttname"><a href="../../df/dd9/classUnit.html#a08f6c21ed1d05cf54e8351b80e152c90">Unit::SetVisible</a></div><div class="ttdeci">void SetVisible(bool x)</div><div class="ttdef"><b>Definition</b> Unit.cpp:10977</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a41b3b39d2ea0eeca4b60960f3a903ee8"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::EventStarted</a></div><div class="ttdeci">bool EventStarted</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:982</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a7037e4b43f274f3e2ce45143c029b070"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::AnnounceTimer</a></div><div class="ttdeci">uint32 AnnounceTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:977</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_abdd03400f582e9477bb376e2b34e7a0e"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveCount</a></div><div class="ttdeci">uint8 WaveCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:980</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_ae727157e6b52817051fea075c2cb7cb1"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveTimer</a></div><div class="ttdeci">uint32 WaveTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:976</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00961">Announced</a>, <a class="el" href="../../#l00955">AnnounceTimer</a>, <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l00960">EventStarted</a>, <a class="el" href="../../#l00962">Failed</a>, <a class="el" href="../../#l00957">LiveCount</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00952">PlayerGUID</a>, <a class="el" href="../../#l10978">Unit::SetVisible()</a>, <a class="el" href="../../#l00958">WaveCount</a>, and <a class="el" href="../../#l00954">WaveTimer</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00983">Announced</a>, <a class="el" href="../../#l00977">AnnounceTimer</a>, <a class="el" href="../../#l00141">ObjectGuid::Clear()</a>, <a class="el" href="../../#l00982">EventStarted</a>, <a class="el" href="../../#l00984">Failed</a>, <a class="el" href="../../#l00979">LiveCount</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00974">PlayerGUID</a>, <a class="el" href="../../#l10977">Unit::SetVisible()</a>, <a class="el" href="../../#l00980">WaveCount</a>, and <a class="el" href="../../#l00976">WaveTimer</a>.</p>
 
 </div>
 </div>
@@ -916,97 +916,97 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1206</span>{</div>
-<div class="line"><span class="lineno"> 1207</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> count = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#ad51fb68e41e04490f658a4c4f62612bd">SpawnCount</a>;</div>
-<div class="line"><span class="lineno"> 1208</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> locIndex = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#a2d5f42a6b1a309c8db74febcedf457eb">UsedSpawnPoint</a>;</div>
-<div class="line"><span class="lineno"> 1209</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FelguardCount = 0;</div>
-<div class="line"><span class="lineno"> 1210</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> DreadlordCount = 0;</div>
-<div class="line"><span class="lineno"> 1211</span> </div>
-<div class="line"><span class="lineno"> 1212</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; count; ++i)</div>
-<div class="line"><span class="lineno"> 1213</span>    {</div>
-<div class="line"><span class="lineno"> 1214</span>        <a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* Spawn = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno"> 1215</span>        <span class="keywordtype">float</span> X = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#ac81cc1119b7ac8ac70ee635f2e3d4bb7">x</a>;</div>
-<div class="line"><span class="lineno"> 1216</span>        <span class="keywordtype">float</span> Y = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a10fbad67977d8dd3911eb629c1797684">y</a>;</div>
-<div class="line"><span class="lineno"> 1217</span>        <span class="keywordtype">float</span> Z = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a69fc2438e52f6c0de3af13900ff38166">z</a>;</div>
-<div class="line"><span class="lineno"> 1218</span>        <span class="keywordtype">float</span> O = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a3785e9b55ea3a7140086ce1f86232109">o</a>;</div>
-<div class="line"><span class="lineno"> 1219</span>        Spawn = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a281443862a125a418ce0816efd0a3cc2">SummonCreature</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].CreatureId, X, Y, Z, O, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a7fcc17b9aac93c81619414e6af366e39">TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</a>, 60000);</div>
-<div class="line"><span class="lineno"> 1220</span>        ++<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>;</div>
-<div class="line"><span class="lineno"> 1221</span> </div>
-<div class="line"><span class="lineno"> 1222</span>        <span class="keywordflow">if</span> (Spawn)</div>
-<div class="line"><span class="lineno"> 1223</span>        {</div>
-<div class="line"><span class="lineno"> 1224</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> == 0)<span class="comment">//1 Wave</span></div>
-<div class="line"><span class="lineno"> 1225</span>            {</div>
-<div class="line"><span class="lineno"> 1226</span>                <span class="keywordflow">if</span> (rand() % 3 == 1 &amp;&amp; FelguardCount &lt; 2)</div>
-<div class="line"><span class="lineno"> 1227</span>                {</div>
-<div class="line"><span class="lineno"> 1228</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(18654);</div>
-<div class="line"><span class="lineno"> 1229</span>                    ++FelguardCount;</div>
-<div class="line"><span class="lineno"> 1230</span>                }</div>
-<div class="line"><span class="lineno"> 1231</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (DreadlordCount &lt; 3)</div>
-<div class="line"><span class="lineno"> 1232</span>                {</div>
-<div class="line"><span class="lineno"> 1233</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(19991);</div>
-<div class="line"><span class="lineno"> 1234</span>                    ++DreadlordCount;</div>
-<div class="line"><span class="lineno"> 1235</span>                }</div>
-<div class="line"><span class="lineno"> 1236</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (FelguardCount &lt; 2)</div>
-<div class="line"><span class="lineno"> 1237</span>                {</div>
-<div class="line"><span class="lineno"> 1238</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(18654);</div>
-<div class="line"><span class="lineno"> 1239</span>                    ++FelguardCount;</div>
-<div class="line"><span class="lineno"> 1240</span>                }</div>
-<div class="line"><span class="lineno"> 1241</span>            }</div>
-<div class="line"><span class="lineno"> 1242</span> </div>
-<div class="line"><span class="lineno"> 1243</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 3)<span class="comment">//1-3 Wave</span></div>
-<div class="line"><span class="lineno"> 1244</span>            {</div>
-<div class="line"><span class="lineno"> 1245</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>)</div>
-<div class="line"><span class="lineno"> 1246</span>                {</div>
-<div class="line"><span class="lineno"> 1247</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* target = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>))</div>
-<div class="line"><span class="lineno"> 1248</span>                    {</div>
-<div class="line"><span class="lineno"> 1249</span>                        <span class="keywordtype">float</span> x, y, z;</div>
-<div class="line"><span class="lineno"> 1250</span>                        target-&gt;GetPosition(x, y, z);</div>
-<div class="line"><span class="lineno"> 1251</span>                        Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a35fb18b3487e4b5f746102c7038e563f">MovePoint</a>(0, x, y, z);</div>
-<div class="line"><span class="lineno"> 1252</span>                    }</div>
-<div class="line"><span class="lineno"> 1253</span>                }</div>
-<div class="line"><span class="lineno"> 1254</span>                <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawn::npc_illidari_spawnAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;LordIllidanGUID = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno"> 1255</span>            }</div>
-<div class="line"><span class="lineno"> 1256</span> </div>
-<div class="line"><span class="lineno"> 1257</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].CreatureId == 22076) <span class="comment">// Torloth</span></div>
-<div class="line"><span class="lineno"> 1258</span>            {</div>
-<div class="line"><span class="lineno"> 1259</span>                <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;LordIllidanGUID = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno"> 1260</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>)</div>
-<div class="line"><span class="lineno"> 1261</span>                    <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;AggroTargetGUID = <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>;</div>
-<div class="line"><span class="lineno"> 1262</span>            }</div>
-<div class="line"><span class="lineno"> 1263</span>        }</div>
-<div class="line"><span class="lineno"> 1264</span>    }</div>
-<div class="line"><span class="lineno"> 1265</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 3)</div>
-<div class="line"><span class="lineno"> 1266</span>    {</div>
-<div class="line"><span class="lineno"> 1267</span>        ++<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>;</div>
-<div class="line"><span class="lineno"> 1268</span>        <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#aa57ff686c5fde12269e231333d8a8bef">SpawnTimer</a>;</div>
-<div class="line"><span class="lineno"> 1269</span>        <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#a6346259269af7f2936f959f87288dd69">YellTimer</a>;</div>
-<div class="line"><span class="lineno"> 1270</span>    }</div>
-<div class="line"><span class="lineno"> 1271</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1228</span>{</div>
+<div class="line"><span class="lineno"> 1229</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> count = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#ad51fb68e41e04490f658a4c4f62612bd">SpawnCount</a>;</div>
+<div class="line"><span class="lineno"> 1230</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> locIndex = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#a2d5f42a6b1a309c8db74febcedf457eb">UsedSpawnPoint</a>;</div>
+<div class="line"><span class="lineno"> 1231</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FelguardCount = 0;</div>
+<div class="line"><span class="lineno"> 1232</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> DreadlordCount = 0;</div>
+<div class="line"><span class="lineno"> 1233</span> </div>
+<div class="line"><span class="lineno"> 1234</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; count; ++i)</div>
+<div class="line"><span class="lineno"> 1235</span>    {</div>
+<div class="line"><span class="lineno"> 1236</span>        <a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* Spawn = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno"> 1237</span>        <span class="keywordtype">float</span> X = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#ac81cc1119b7ac8ac70ee635f2e3d4bb7">x</a>;</div>
+<div class="line"><span class="lineno"> 1238</span>        <span class="keywordtype">float</span> Y = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a10fbad67977d8dd3911eb629c1797684">y</a>;</div>
+<div class="line"><span class="lineno"> 1239</span>        <span class="keywordtype">float</span> Z = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a69fc2438e52f6c0de3af13900ff38166">z</a>;</div>
+<div class="line"><span class="lineno"> 1240</span>        <span class="keywordtype">float</span> O = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a>[locIndex + i].<a class="code hl_variable" href="../../d3/d98/structLocation.html#a3785e9b55ea3a7140086ce1f86232109">o</a>;</div>
+<div class="line"><span class="lineno"> 1241</span>        Spawn = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a281443862a125a418ce0816efd0a3cc2">SummonCreature</a>(<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].CreatureId, X, Y, Z, O, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a7fcc17b9aac93c81619414e6af366e39">TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</a>, 60000);</div>
+<div class="line"><span class="lineno"> 1242</span>        ++<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a>;</div>
+<div class="line"><span class="lineno"> 1243</span> </div>
+<div class="line"><span class="lineno"> 1244</span>        <span class="keywordflow">if</span> (Spawn)</div>
+<div class="line"><span class="lineno"> 1245</span>        {</div>
+<div class="line"><span class="lineno"> 1246</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> == 0)<span class="comment">//1 Wave</span></div>
+<div class="line"><span class="lineno"> 1247</span>            {</div>
+<div class="line"><span class="lineno"> 1248</span>                <span class="keywordflow">if</span> (rand() % 3 == 1 &amp;&amp; FelguardCount &lt; 2)</div>
+<div class="line"><span class="lineno"> 1249</span>                {</div>
+<div class="line"><span class="lineno"> 1250</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(18654);</div>
+<div class="line"><span class="lineno"> 1251</span>                    ++FelguardCount;</div>
+<div class="line"><span class="lineno"> 1252</span>                }</div>
+<div class="line"><span class="lineno"> 1253</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (DreadlordCount &lt; 3)</div>
+<div class="line"><span class="lineno"> 1254</span>                {</div>
+<div class="line"><span class="lineno"> 1255</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(19991);</div>
+<div class="line"><span class="lineno"> 1256</span>                    ++DreadlordCount;</div>
+<div class="line"><span class="lineno"> 1257</span>                }</div>
+<div class="line"><span class="lineno"> 1258</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (FelguardCount &lt; 2)</div>
+<div class="line"><span class="lineno"> 1259</span>                {</div>
+<div class="line"><span class="lineno"> 1260</span>                    Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(18654);</div>
+<div class="line"><span class="lineno"> 1261</span>                    ++FelguardCount;</div>
+<div class="line"><span class="lineno"> 1262</span>                }</div>
+<div class="line"><span class="lineno"> 1263</span>            }</div>
+<div class="line"><span class="lineno"> 1264</span> </div>
+<div class="line"><span class="lineno"> 1265</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 3)<span class="comment">//1-3 Wave</span></div>
+<div class="line"><span class="lineno"> 1266</span>            {</div>
+<div class="line"><span class="lineno"> 1267</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>)</div>
+<div class="line"><span class="lineno"> 1268</span>                {</div>
+<div class="line"><span class="lineno"> 1269</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* target = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a>(*<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>, <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>))</div>
+<div class="line"><span class="lineno"> 1270</span>                    {</div>
+<div class="line"><span class="lineno"> 1271</span>                        <span class="keywordtype">float</span> x, y, z;</div>
+<div class="line"><span class="lineno"> 1272</span>                        target-&gt;GetPosition(x, y, z);</div>
+<div class="line"><span class="lineno"> 1273</span>                        Spawn-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a35fb18b3487e4b5f746102c7038e563f">MovePoint</a>(0, x, y, z);</div>
+<div class="line"><span class="lineno"> 1274</span>                    }</div>
+<div class="line"><span class="lineno"> 1275</span>                }</div>
+<div class="line"><span class="lineno"> 1276</span>                <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawn::npc_illidari_spawnAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;LordIllidanGUID = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno"> 1277</span>            }</div>
+<div class="line"><span class="lineno"> 1278</span> </div>
+<div class="line"><span class="lineno"> 1279</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].CreatureId == 22076) <span class="comment">// Torloth</span></div>
+<div class="line"><span class="lineno"> 1280</span>            {</div>
+<div class="line"><span class="lineno"> 1281</span>                <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;LordIllidanGUID = <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno"> 1282</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>)</div>
+<div class="line"><span class="lineno"> 1283</span>                    <a class="code hl_define" href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a>(<a class="code hl_struct" href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a>, Spawn-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())-&gt;AggroTargetGUID = <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a>;</div>
+<div class="line"><span class="lineno"> 1284</span>            }</div>
+<div class="line"><span class="lineno"> 1285</span>        }</div>
+<div class="line"><span class="lineno"> 1286</span>    }</div>
+<div class="line"><span class="lineno"> 1287</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 3)</div>
+<div class="line"><span class="lineno"> 1288</span>    {</div>
+<div class="line"><span class="lineno"> 1289</span>        ++<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>;</div>
+<div class="line"><span class="lineno"> 1290</span>        <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#aa57ff686c5fde12269e231333d8a8bef">SpawnTimer</a>;</div>
+<div class="line"><span class="lineno"> 1291</span>        <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> = <a class="code hl_variable" href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a>[<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a>].<a class="code hl_variable" href="../../df/d31/structWaveDataCreature.html#a6346259269af7f2936f959f87288dd69">YellTimer</a>;</div>
+<div class="line"><span class="lineno"> 1292</span>    }</div>
+<div class="line"><span class="lineno"> 1293</span>}</div>
 <div class="ttc" id="aObject_8h_html_a38c6d8d01cbe0c49b035f348f7724148a7fcc17b9aac93c81619414e6af366e39"><div class="ttname"><a href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a7fcc17b9aac93c81619414e6af366e39">TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</a></div><div class="ttdeci">@ TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</div><div class="ttdef"><b>Definition</b> Object.h:50</div></div>
 <div class="ttc" id="aUnitAI_8h_html_a0476b18cfebeb691aabb4344ec4f8af3"><div class="ttname"><a href="../../d9/d55/UnitAI_8h.html#a0476b18cfebeb691aabb4344ec4f8af3">CAST_AI</a></div><div class="ttdeci">#define CAST_AI(a, b)</div><div class="ttdef"><b>Definition</b> UnitAI.h:26</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 <div class="ttc" id="aclassCreature_html_af2188eef9620b5af52ef2d3ac142db67"><div class="ttname"><a href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">Creature::AI</a></div><div class="ttdeci">CreatureAI * AI() const</div><div class="ttdef"><b>Definition</b> Creature.h:143</div></div>
 <div class="ttc" id="aclassMotionMaster_html_a35fb18b3487e4b5f746102c7038e563f"><div class="ttname"><a href="../../de/d3b/classMotionMaster.html#a35fb18b3487e4b5f746102c7038e563f">MotionMaster::MovePoint</a></div><div class="ttdeci">void MovePoint(uint32 id, Position const &amp;pos, ForcedMovement forcedMovement=FORCED_MOVEMENT_NONE, float speed=0.f, bool generatePath=true, bool forceDestination=true, std::optional&lt; AnimTier &gt; animTier=std::nullopt)</div><div class="ttdef"><b>Definition</b> MotionMaster.h:241</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassUnit_html_a4a04a3f22c3b0d6f4933993ac0cc7aa4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">Unit::GetMotionMaster</a></div><div class="ttdeci">MotionMaster * GetMotionMaster()</div><div class="ttdef"><b>Definition</b> Unit.h:1767</div></div>
+<div class="ttc" id="aclassUnit_html_a4a04a3f22c3b0d6f4933993ac0cc7aa4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">Unit::GetMotionMaster</a></div><div class="ttdeci">MotionMaster * GetMotionMaster()</div><div class="ttdef"><b>Definition</b> Unit.h:1768</div></div>
 <div class="ttc" id="aclassUnit_html_a53272c8e2c7356a9d42271d0889e7433"><div class="ttname"><a href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">Unit::SetDisplayId</a></div><div class="ttdeci">virtual void SetDisplayId(uint32 modelId, std::optional&lt; float &gt; displayScale={})</div><div class="ttdef"><b>Definition</b> Unit.cpp:12903</div></div>
 <div class="ttc" id="aclassWorldObject_html_a281443862a125a418ce0816efd0a3cc2"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a281443862a125a418ce0816efd0a3cc2">WorldObject::SummonCreature</a></div><div class="ttdeci">TempSummon * SummonCreature(uint32 id, Position const &amp;pos, TempSummonType spwtype=TEMPSUMMON_MANUAL_DESPAWN, uint32 despwtime=0, uint32 vehId=0, SummonPropertiesEntry const *properties=nullptr, bool visibleBySummonerOnly=false, Vehicle *boardOn=nullptr, int8 boardSeat=-1) const</div><div class="ttdef"><b>Definition</b> Object.cpp:2466</div></div>
-<div class="ttc" id="astructLocation_html_a10fbad67977d8dd3911eb629c1797684"><div class="ttname"><a href="../../d3/d98/structLocation.html#a10fbad67977d8dd3911eb629c1797684">Location::y</a></div><div class="ttdeci">float y</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:717</div></div>
-<div class="ttc" id="astructLocation_html_a3785e9b55ea3a7140086ce1f86232109"><div class="ttname"><a href="../../d3/d98/structLocation.html#a3785e9b55ea3a7140086ce1f86232109">Location::o</a></div><div class="ttdeci">float o</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:717</div></div>
-<div class="ttc" id="astructLocation_html_a69fc2438e52f6c0de3af13900ff38166"><div class="ttname"><a href="../../d3/d98/structLocation.html#a69fc2438e52f6c0de3af13900ff38166">Location::z</a></div><div class="ttdeci">float z</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:717</div></div>
-<div class="ttc" id="astructLocation_html_ac81cc1119b7ac8ac70ee635f2e3d4bb7"><div class="ttname"><a href="../../d3/d98/structLocation.html#ac81cc1119b7ac8ac70ee635f2e3d4bb7">Location::x</a></div><div class="ttdeci">float x</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:717</div></div>
-<div class="ttc" id="astructWaveDataCreature_html_a2d5f42a6b1a309c8db74febcedf457eb"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#a2d5f42a6b1a309c8db74febcedf457eb">WaveDataCreature::UsedSpawnPoint</a></div><div class="ttdeci">uint8 UsedSpawnPoint</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:744</div></div>
-<div class="ttc" id="astructWaveDataCreature_html_a6346259269af7f2936f959f87288dd69"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#a6346259269af7f2936f959f87288dd69">WaveDataCreature::YellTimer</a></div><div class="ttdeci">uint32 YellTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:745</div></div>
-<div class="ttc" id="astructWaveDataCreature_html_aa57ff686c5fde12269e231333d8a8bef"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#aa57ff686c5fde12269e231333d8a8bef">WaveDataCreature::SpawnTimer</a></div><div class="ttdeci">uint32 SpawnTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:745</div></div>
-<div class="ttc" id="astructWaveDataCreature_html_ad51fb68e41e04490f658a4c4f62612bd"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#ad51fb68e41e04490f658a4c4f62612bd">WaveDataCreature::SpawnCount</a></div><div class="ttdeci">uint8 SpawnCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:744</div></div>
-<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawn::npc_illidari_spawnAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1094</div></div>
-<div class="ttc" id="astructnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI_html"><div class="ttname"><a href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:789</div></div>
-<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a49b9a0d378851fc27feacce144995fc1"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a></div><div class="ttdeci">static Location SpawnLocation[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:721</div></div>
-<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_acdf75daa27951ff92fc1ee8b171d064a"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a></div><div class="ttdeci">static WaveDataCreature WavesInfo[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:748</div></div>
+<div class="ttc" id="astructLocation_html_a10fbad67977d8dd3911eb629c1797684"><div class="ttname"><a href="../../d3/d98/structLocation.html#a10fbad67977d8dd3911eb629c1797684">Location::y</a></div><div class="ttdeci">float y</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:725</div></div>
+<div class="ttc" id="astructLocation_html_a3785e9b55ea3a7140086ce1f86232109"><div class="ttname"><a href="../../d3/d98/structLocation.html#a3785e9b55ea3a7140086ce1f86232109">Location::o</a></div><div class="ttdeci">float o</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:725</div></div>
+<div class="ttc" id="astructLocation_html_a69fc2438e52f6c0de3af13900ff38166"><div class="ttname"><a href="../../d3/d98/structLocation.html#a69fc2438e52f6c0de3af13900ff38166">Location::z</a></div><div class="ttdeci">float z</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:725</div></div>
+<div class="ttc" id="astructLocation_html_ac81cc1119b7ac8ac70ee635f2e3d4bb7"><div class="ttname"><a href="../../d3/d98/structLocation.html#ac81cc1119b7ac8ac70ee635f2e3d4bb7">Location::x</a></div><div class="ttdeci">float x</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:725</div></div>
+<div class="ttc" id="astructWaveDataCreature_html_a2d5f42a6b1a309c8db74febcedf457eb"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#a2d5f42a6b1a309c8db74febcedf457eb">WaveDataCreature::UsedSpawnPoint</a></div><div class="ttdeci">uint8 UsedSpawnPoint</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:752</div></div>
+<div class="ttc" id="astructWaveDataCreature_html_a6346259269af7f2936f959f87288dd69"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#a6346259269af7f2936f959f87288dd69">WaveDataCreature::YellTimer</a></div><div class="ttdeci">uint32 YellTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:753</div></div>
+<div class="ttc" id="astructWaveDataCreature_html_aa57ff686c5fde12269e231333d8a8bef"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#aa57ff686c5fde12269e231333d8a8bef">WaveDataCreature::SpawnTimer</a></div><div class="ttdeci">uint32 SpawnTimer</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:753</div></div>
+<div class="ttc" id="astructWaveDataCreature_html_ad51fb68e41e04490f658a4c4f62612bd"><div class="ttname"><a href="../../df/d31/structWaveDataCreature.html#ad51fb68e41e04490f658a4c4f62612bd">WaveDataCreature::SpawnCount</a></div><div class="ttdeci">uint8 SpawnCount</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:752</div></div>
+<div class="ttc" id="astructnpc__illidari__spawn_1_1npc__illidari__spawnAI_html"><div class="ttname"><a href="../../dd/d03/structnpc__illidari__spawn_1_1npc__illidari__spawnAI.html">npc_illidari_spawn::npc_illidari_spawnAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1116</div></div>
+<div class="ttc" id="astructnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI_html"><div class="ttname"><a href="../../d6/d68/structnpc__torloth__the__magnificent_1_1npc__torloth__the__magnificentAI.html">npc_torloth_the_magnificent::npc_torloth_the_magnificentAI</a></div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:797</div></div>
+<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_a49b9a0d378851fc27feacce144995fc1"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#a49b9a0d378851fc27feacce144995fc1">SpawnLocation</a></div><div class="ttdeci">static Location SpawnLocation[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:729</div></div>
+<div class="ttc" id="azone__shadowmoon__valley_8cpp_html_acdf75daa27951ff92fc1ee8b171d064a"><div class="ttname"><a href="../../da/da4/zone__shadowmoon__valley_8cpp.html#acdf75daa27951ff92fc1ee8b171d064a">WavesInfo</a></div><div class="ttdeci">static WaveDataCreature WavesInfo[]</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:756</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00143">Creature::AI()</a>, <a class="el" href="../../#l00955">AnnounceTimer</a>, <a class="el" href="../../#l00026">CAST_AI</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l01767">Unit::GetMotionMaster()</a>, <a class="el" href="../../#l00244">ObjectAccessor::GetPlayer()</a>, <a class="el" href="../../#l00957">LiveCount</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00241">MotionMaster::MovePoint()</a>, <a class="el" href="../../#l00717">Location::o</a>, <a class="el" href="../../#l00952">PlayerGUID</a>, <a class="el" href="../../#l12903">Unit::SetDisplayId()</a>, <a class="el" href="../../#l00744">WaveDataCreature::SpawnCount</a>, <a class="el" href="../../#l00721">SpawnLocation</a>, <a class="el" href="../../#l00745">WaveDataCreature::SpawnTimer</a>, <a class="el" href="../../#l02466">WorldObject::SummonCreature()</a>, <a class="el" href="../../#l00050">TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</a>, <a class="el" href="../../#l00744">WaveDataCreature::UsedSpawnPoint</a>, <a class="el" href="../../#l00958">WaveCount</a>, <a class="el" href="../../#l00748">WavesInfo</a>, <a class="el" href="../../#l00954">WaveTimer</a>, <a class="el" href="../../#l00717">Location::x</a>, <a class="el" href="../../#l00717">Location::y</a>, <a class="el" href="../../#l00745">WaveDataCreature::YellTimer</a>, and <a class="el" href="../../#l00717">Location::z</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00143">Creature::AI()</a>, <a class="el" href="../../#l00977">AnnounceTimer</a>, <a class="el" href="../../#l00026">CAST_AI</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l01768">Unit::GetMotionMaster()</a>, <a class="el" href="../../#l00244">ObjectAccessor::GetPlayer()</a>, <a class="el" href="../../#l00979">LiveCount</a>, <a class="el" href="../../#l00292">ScriptedAI::me</a>, <a class="el" href="../../#l00241">MotionMaster::MovePoint()</a>, <a class="el" href="../../#l00725">Location::o</a>, <a class="el" href="../../#l00974">PlayerGUID</a>, <a class="el" href="../../#l12903">Unit::SetDisplayId()</a>, <a class="el" href="../../#l00752">WaveDataCreature::SpawnCount</a>, <a class="el" href="../../#l00729">SpawnLocation</a>, <a class="el" href="../../#l00753">WaveDataCreature::SpawnTimer</a>, <a class="el" href="../../#l02466">WorldObject::SummonCreature()</a>, <a class="el" href="../../#l00050">TEMPSUMMON_TIMED_OR_DEAD_DESPAWN</a>, <a class="el" href="../../#l00752">WaveDataCreature::UsedSpawnPoint</a>, <a class="el" href="../../#l00980">WaveCount</a>, <a class="el" href="../../#l00756">WavesInfo</a>, <a class="el" href="../../#l00976">WaveTimer</a>, <a class="el" href="../../#l00725">Location::x</a>, <a class="el" href="../../#l00725">Location::y</a>, <a class="el" href="../../#l00753">WaveDataCreature::YellTimer</a>, and <a class="el" href="../../#l00725">Location::z</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1037,36 +1037,36 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af7166b3c7401a74615cdb5c0964200f6" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1051</span>        {</div>
-<div class="line"><span class="lineno"> 1052</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a> || !<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">EventStarted</a>)</div>
-<div class="line"><span class="lineno"> 1053</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1054</span> </div>
-<div class="line"><span class="lineno"> 1055</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a> &amp;&amp; <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 4)</div>
-<div class="line"><span class="lineno"> 1056</span>            {</div>
-<div class="line"><span class="lineno"> 1057</span>                <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> &amp;&amp; <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1058</span>                {</div>
-<div class="line"><span class="lineno"> 1059</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1060</span>                }</div>
-<div class="line"><span class="lineno"> 1061</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1062</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1063</span> </div>
-<div class="line"><span class="lineno"> 1064</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> &lt;= diff)</div>
-<div class="line"><span class="lineno"> 1065</span>                {</div>
-<div class="line"><span class="lineno"> 1066</span>                    <a class="code hl_function" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a240ee54d49248a1700e767568fe93648">SummonNextWave</a>();</div>
-<div class="line"><span class="lineno"> 1067</span>                }</div>
-<div class="line"><span class="lineno"> 1068</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1069</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> -= diff;</div>
-<div class="line"><span class="lineno"> 1070</span>            }</div>
-<div class="line"><span class="lineno"> 1071</span>            <a class="code hl_function" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aef1607c2132ae78b45d4f209a4320a88">CheckEventFail</a>();</div>
-<div class="line"><span class="lineno"> 1072</span> </div>
-<div class="line"><span class="lineno"> 1073</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a>)</div>
-<div class="line"><span class="lineno"> 1074</span>                <a class="code hl_function" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">EnterEvadeMode</a>();</div>
-<div class="line"><span class="lineno"> 1075</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1073</span>        {</div>
+<div class="line"><span class="lineno"> 1074</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#af30c5c09f0262479b8920269f7bf198a">PlayerGUID</a> || !<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a41b3b39d2ea0eeca4b60960f3a903ee8">EventStarted</a>)</div>
+<div class="line"><span class="lineno"> 1075</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1076</span> </div>
+<div class="line"><span class="lineno"> 1077</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ab86239a6470a82749f96eb5515c46c59">LiveCount</a> &amp;&amp; <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e">WaveCount</a> &lt; 4)</div>
+<div class="line"><span class="lineno"> 1078</span>            {</div>
+<div class="line"><span class="lineno"> 1079</span>                <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> &amp;&amp; <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1080</span>                {</div>
+<div class="line"><span class="lineno"> 1081</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a448ba6e2b21273b8e07b6d0a79e856e2">Announced</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1082</span>                }</div>
+<div class="line"><span class="lineno"> 1083</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1084</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a7037e4b43f274f3e2ce45143c029b070">AnnounceTimer</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1085</span> </div>
+<div class="line"><span class="lineno"> 1086</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> &lt;= diff)</div>
+<div class="line"><span class="lineno"> 1087</span>                {</div>
+<div class="line"><span class="lineno"> 1088</span>                    <a class="code hl_function" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a240ee54d49248a1700e767568fe93648">SummonNextWave</a>();</div>
+<div class="line"><span class="lineno"> 1089</span>                }</div>
+<div class="line"><span class="lineno"> 1090</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1091</span>                    <a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#ae727157e6b52817051fea075c2cb7cb1">WaveTimer</a> -= diff;</div>
+<div class="line"><span class="lineno"> 1092</span>            }</div>
+<div class="line"><span class="lineno"> 1093</span>            <a class="code hl_function" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aef1607c2132ae78b45d4f209a4320a88">CheckEventFail</a>();</div>
+<div class="line"><span class="lineno"> 1094</span> </div>
+<div class="line"><span class="lineno"> 1095</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aba564e34f0358d6c2a3c6ae91e17bf10">Failed</a>)</div>
+<div class="line"><span class="lineno"> 1096</span>                <a class="code hl_function" href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">EnterEvadeMode</a>();</div>
+<div class="line"><span class="lineno"> 1097</span>        }</div>
 <div class="ttc" id="aclassCreatureAI_html_afe5dd68e11d20028510eca29d4184778"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#afe5dd68e11d20028510eca29d4184778">CreatureAI::EnterEvadeMode</a></div><div class="ttdeci">virtual void EnterEvadeMode(EvadeReason why=EVADE_REASON_OTHER)</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:235</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a240ee54d49248a1700e767568fe93648"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a240ee54d49248a1700e767568fe93648">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::SummonNextWave</a></div><div class="ttdeci">void SummonNextWave()</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1205</div></div>
-<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_aef1607c2132ae78b45d4f209a4320a88"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aef1607c2132ae78b45d4f209a4320a88">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::CheckEventFail</a></div><div class="ttdeci">void CheckEventFail()</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:987</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_a240ee54d49248a1700e767568fe93648"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#a240ee54d49248a1700e767568fe93648">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::SummonNextWave</a></div><div class="ttdeci">void SummonNextWave()</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1227</div></div>
+<div class="ttc" id="astructnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI_html_aef1607c2132ae78b45d4f209a4320a88"><div class="ttname"><a href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#aef1607c2132ae78b45d4f209a4320a88">npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::CheckEventFail</a></div><div class="ttdeci">void CheckEventFail()</div><div class="ttdef"><b>Definition</b> zone_shadowmoon_valley.cpp:1009</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00961">Announced</a>, <a class="el" href="../../#l00955">AnnounceTimer</a>, <a class="el" href="../../#l00987">CheckEventFail()</a>, <a class="el" href="../../#l00235">CreatureAI::EnterEvadeMode()</a>, <a class="el" href="../../#l00960">EventStarted</a>, <a class="el" href="../../#l00962">Failed</a>, <a class="el" href="../../#l00957">LiveCount</a>, <a class="el" href="../../#l00952">PlayerGUID</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, <a class="el" href="../../#l00958">WaveCount</a>, and <a class="el" href="../../#l00954">WaveTimer</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00983">Announced</a>, <a class="el" href="../../#l00977">AnnounceTimer</a>, <a class="el" href="../../#l01009">CheckEventFail()</a>, <a class="el" href="../../#l00235">CreatureAI::EnterEvadeMode()</a>, <a class="el" href="../../#l00982">EventStarted</a>, <a class="el" href="../../#l00984">Failed</a>, <a class="el" href="../../#l00979">LiveCount</a>, <a class="el" href="../../#l00974">PlayerGUID</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, <a class="el" href="../../#l00980">WaveCount</a>, and <a class="el" href="../../#l00976">WaveTimer</a>.</p>
 
 </div>
 </div>
@@ -1083,7 +1083,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01043">LiveCounter()</a>, <a class="el" href="../../#l00964">Reset()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01065">LiveCounter()</a>, <a class="el" href="../../#l00986">Reset()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1099,7 +1099,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00964">Reset()</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00986">Reset()</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1115,7 +1115,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00964">Reset()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00986">Reset()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1131,7 +1131,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00987">CheckEventFail()</a>, <a class="el" href="../../#l00964">Reset()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01009">CheckEventFail()</a>, <a class="el" href="../../#l00986">Reset()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1147,7 +1147,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01043">LiveCounter()</a>, <a class="el" href="../../#l00964">Reset()</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01065">LiveCounter()</a>, <a class="el" href="../../#l00986">Reset()</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1163,7 +1163,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00987">CheckEventFail()</a>, <a class="el" href="../../#l00964">Reset()</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01009">CheckEventFail()</a>, <a class="el" href="../../#l00986">Reset()</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1179,7 +1179,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00964">Reset()</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00986">Reset()</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1195,7 +1195,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00964">Reset()</a>, <a class="el" href="../../#l01205">SummonNextWave()</a>, and <a class="el" href="../../#l01050">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00986">Reset()</a>, <a class="el" href="../../#l01227">SummonNextWave()</a>, and <a class="el" href="../../#l01072">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1208,7 +1208,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d2/d60/classnpc__lord__illidan__stormrage.html">npc_lord_illidan_stormrage</a></li><li class="navelem"><a class="el" href="../../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html">npc_lord_illidan_stormrageAI</a></li>
-    <li class="footer">Generated on Mon Dec 7 2026 18:14:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 8 2026 17:34:59 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

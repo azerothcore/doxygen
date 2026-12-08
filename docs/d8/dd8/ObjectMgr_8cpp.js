@@ -13,6 +13,7 @@ var ObjectMgr_8cpp =
     [ "CheckGOLockId", "d8/dd8/ObjectMgr_8cpp.html#abc01124dd1fecdf98bbe1948541557b0", null ],
     [ "CheckGONoDamageImmuneId", "d8/dd8/ObjectMgr_8cpp.html#a288e20914d793779cf9f2bfd9951b812", null ],
     [ "CheckGOSpellId", "d8/dd8/ObjectMgr_8cpp.html#a288fa8c196f7adce5d43050849366b84", null ],
+    [ "ForEachRaceClass", "d8/dd8/ObjectMgr_8cpp.html#a6af8192da14696321abd7b03d39d74ad", null ],
     [ "GetLanguageDescByID", "d8/dd8/ObjectMgr_8cpp.html#a5e723b66ad85198f3b0625903f5edac6", null ],
     [ "GetRealmLanguageType", "d8/dd8/ObjectMgr_8cpp.html#a1d95dafadc9b3a7d7bc91fa7f188d464", null ],
     [ "GetScriptCommandName", "d8/dd8/ObjectMgr_8cpp.html#a46371802334fe0589dc4f2b065b590e5", null ],

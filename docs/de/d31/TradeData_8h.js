@@ -1,6 +1,7 @@
 var TradeData_8h =
 [
     [ "TradeData", "d8/d94/classTradeData.html", "d8/d94/classTradeData" ],
+    [ "TradeData::SentSlot", "d0/dbb/structTradeData_1_1SentSlot.html", "d0/dbb/structTradeData_1_1SentSlot" ],
     [ "TradeSlots", "de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62", [
       [ "TRADE_SLOT_COUNT", "de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488", null ],
       [ "TRADE_SLOT_TRADED_COUNT", "de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62ab52f8b8c3be8445987c622e4dfacaa79", null ],

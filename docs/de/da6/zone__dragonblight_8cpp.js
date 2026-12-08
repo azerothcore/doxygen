@@ -15,8 +15,9 @@ var zone__dragonblight_8cpp =
     [ "spell_q12237_rescue_villager", "d0/dc2/classspell__q12237__rescue__villager.html", "d0/dc2/classspell__q12237__rescue__villager" ],
     [ "spell_q12237_drop_off_villager", "da/d53/classspell__q12237__drop__off__villager.html", "da/d53/classspell__q12237__drop__off__villager" ],
     [ "spell_call_wintergarde_gryphon", "d7/d16/classspell__call__wintergarde__gryphon.html", "d7/d16/classspell__call__wintergarde__gryphon" ],
-    [ "npc_heated_battle", "d3/dcd/classnpc__heated__battle.html", "d3/dcd/classnpc__heated__battle" ],
-    [ "npc_heated_battle::npc_heated_battleAI", "d4/d27/structnpc__heated__battle_1_1npc__heated__battleAI.html", "d4/d27/structnpc__heated__battle_1_1npc__heated__battleAI" ],
+    [ "npc_heated_battle_captain", "d3/d96/structnpc__heated__battle__captain.html", "d3/d96/structnpc__heated__battle__captain" ],
+    [ "npc_ruby_strafe_bunny", "db/dd2/structnpc__ruby__strafe__bunny.html", "db/dd2/structnpc__ruby__strafe__bunny" ],
+    [ "spell_ruby_arrow", "dd/dfb/classspell__ruby__arrow.html", "dd/dfb/classspell__ruby__arrow" ],
     [ "spell_q12478_frostmourne_cavern", "d9/d6a/classspell__q12478__frostmourne__cavern.html", "d9/d6a/classspell__q12478__frostmourne__cavern" ],
     [ "spell_q12243_fire_upon_the_waters_aura", "d6/d06/classspell__q12243__fire__upon__the__waters__aura.html", "d6/d06/classspell__q12243__fire__upon__the__waters__aura" ],
     [ "WretchedGhoulCleaner", "de/dbb/classWretchedGhoulCleaner.html", "de/dbb/classWretchedGhoulCleaner" ],
@@ -198,6 +199,53 @@ var zone__dragonblight_8cpp =
     [ "HandOverReins", "de/da6/zone__dragonblight_8cpp.html#acd832c3c5d57da8cf312e263814c7aea", [
       [ "SPELL_ONSLAUGHT_RIDING_CROP", "de/da6/zone__dragonblight_8cpp.html#acd832c3c5d57da8cf312e263814c7aeaa573a11861b4a28744ad0cc06e7764bf6", null ]
     ] ],
+    [ "HeatedBattleCaptainGroup", "de/da6/zone__dragonblight_8cpp.html#a5c7151753e9945e4fe70e35eee2c8fcf", [
+      [ "GROUP_COMBAT", "de/da6/zone__dragonblight_8cpp.html#a5c7151753e9945e4fe70e35eee2c8fcfa8a276adfb1bc4c990d9fcd7622ee8b44", null ],
+      [ "GROUP_STATION", "de/da6/zone__dragonblight_8cpp.html#a5c7151753e9945e4fe70e35eee2c8fcfa9e7f9d8bc3958816398f775f30a97b22", null ],
+      [ "GROUP_GHOUL", "de/da6/zone__dragonblight_8cpp.html#a5c7151753e9945e4fe70e35eee2c8fcfa20a310b5ac32127335b7514c566fc092", null ]
+    ] ],
+    [ "HeatedBattleCaptainMarch", "de/da6/zone__dragonblight_8cpp.html#a84dd981fda8d3166cc2a6b9e573a92cd", [
+      [ "MARCH_SOUTH_TO_EAST", "de/da6/zone__dragonblight_8cpp.html#a84dd981fda8d3166cc2a6b9e573a92cdae6ecf5290b81bfadbbc49d66217c28f0", null ],
+      [ "MARCH_EAST_TO_SOUTH", "de/da6/zone__dragonblight_8cpp.html#a84dd981fda8d3166cc2a6b9e573a92cda8968d1a0014bb81e12a9794984714496", null ],
+      [ "MARCH_SOUTH_TO_SHRINE", "de/da6/zone__dragonblight_8cpp.html#a84dd981fda8d3166cc2a6b9e573a92cdab1d2a9aed422e70ad6ff447ff886a803", null ],
+      [ "MARCH_CAMP_TO_SOUTH", "de/da6/zone__dragonblight_8cpp.html#a84dd981fda8d3166cc2a6b9e573a92cda7e3c9856b54f224193d04d619bc30459", null ]
+    ] ],
+    [ "HeatedBattleCaptainNpcs", "de/da6/zone__dragonblight_8cpp.html#a3977d1f7c202011855f97bbd464042b5", [
+      [ "NPC_CAPTAIN_ISKANDAR", "de/da6/zone__dragonblight_8cpp.html#a3977d1f7c202011855f97bbd464042b5a4971658694f66fe2cb7e95ed7f51673d", null ],
+      [ "NPC_CAPTAIN_DRAYZEN", "de/da6/zone__dragonblight_8cpp.html#a3977d1f7c202011855f97bbd464042b5a466dbd602c6b65473d0b592bb7e8590e", null ]
+    ] ],
+    [ "HeatedBattleCaptainSpells", "de/da6/zone__dragonblight_8cpp.html#a25725b60935c2b841464aefe9bee7e55", [
+      [ "SPELL_CLEAVE", "de/da6/zone__dragonblight_8cpp.html#a25725b60935c2b841464aefe9bee7e55a0de0a536dbf18ec5c2e76cfee1d751eb", null ],
+      [ "SPELL_MORTAL_STRIKE", "de/da6/zone__dragonblight_8cpp.html#a25725b60935c2b841464aefe9bee7e55a7794ace87705e2898f8b60f1f5228110", null ],
+      [ "SPELL_WHIRLWIND", "de/da6/zone__dragonblight_8cpp.html#a25725b60935c2b841464aefe9bee7e55aed3f27157e41ec7644a53b6f9a827801", null ],
+      [ "SPELL_SUMMON_FRIGID_GHOUL", "de/da6/zone__dragonblight_8cpp.html#a25725b60935c2b841464aefe9bee7e55af004785b4715a4b5700325c20d376683", null ]
+    ] ],
+    [ "HeatedBattleCaptainStation", "de/da6/zone__dragonblight_8cpp.html#a209449459dd387023ff4b2e692219d42", [
+      [ "STATION_CAMP", "de/da6/zone__dragonblight_8cpp.html#a209449459dd387023ff4b2e692219d42a3febfe43d12370124d3cf1776c6a1df4", null ],
+      [ "STATION_SOUTH_PASS", "de/da6/zone__dragonblight_8cpp.html#a209449459dd387023ff4b2e692219d42a313a092c0995204fa626862a12a2300a", null ],
+      [ "STATION_EAST_PASS", "de/da6/zone__dragonblight_8cpp.html#a209449459dd387023ff4b2e692219d42a3f8f628602a936608838653e928cb35c", null ],
+      [ "STATION_SHRINE", "de/da6/zone__dragonblight_8cpp.html#a209449459dd387023ff4b2e692219d42a1948828c06b120a5d033e6b7f09bb70c", null ]
+    ] ],
+    [ "HeatedBattleCaptainTexts", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8c", [
+      [ "SAY_MOVE_TO_SOUTH", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8cabcaea421b77779833887a9267aa752c1", null ],
+      [ "SAY_MOVE_TO_EAST", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8ca846eb079544e3ef3329850acd27a2434", null ],
+      [ "SAY_MOVE_TO_SHRINE", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8ca35338cbfe6b5f821cc7cfcd4aa3fd9e3", null ],
+      [ "SAY_EMBERWYRM", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8cae0ddbf62081930851c301df69f0deb11", null ],
+      [ "SAY_SHRINE_HOLD", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8cac9133555ca1fd9c7efd95dd033117b65", null ],
+      [ "SAY_DRAGON_STRAFE", "de/da6/zone__dragonblight_8cpp.html#a19715920dd1cab427cef203848a05f8ca70a775f725ddaf96a09e986a1d70be6a", null ]
+    ] ],
+    [ "HeatedBattleWaveGroup", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3", [
+      [ "WAVE_SOUTH_NECROMANCER", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3aa702b5a667481a169b108636296d5c23", null ],
+      [ "WAVE_SOUTH_ABOMINATION_2", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3a672a8c524ef3128a5759247c8b09f729", null ],
+      [ "WAVE_SOUTH_ABOMINATION_4", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3a327017f409d1e20a8d90218610a937ae", null ],
+      [ "WAVE_SOUTH_ABOMINATION_6", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3ab39f874c6a6240c7a76940f938e4aa2b", null ],
+      [ "WAVE_EAST_GEISTS", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3a964e0e92271697ea6ddc4ee4ef88c9d6", null ],
+      [ "WAVE_EAST_ABOMINATION", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3aba6d21b18b20a78d9209aaf51acb03ed", null ],
+      [ "WAVE_SHRINE_GARRISON", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3ab1dfcd51286e87e803c3df4a8bb8cd28", null ],
+      [ "WAVE_HORDE_GEISTS", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3aa8c19d3f62c1c691744642f873b2fee9", null ],
+      [ "WAVE_HORDE_ABOMINATION", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3aee888d66f168d3d6b8f9c61b01d383c1", null ],
+      [ "WAVE_HORDE_NECROMANCER", "de/da6/zone__dragonblight_8cpp.html#a32284326e54e0b8e1f45f1b66d906be3ad92770ef04820c62986584525829caa8", null ]
+    ] ],
     [ "hourglass", "de/da6/zone__dragonblight_8cpp.html#a899f4711d1fde124f3c06a4c145b8c7d", [
       [ "NPC_FUTURE_HOURGLASS", "de/da6/zone__dragonblight_8cpp.html#a899f4711d1fde124f3c06a4c145b8c7dab0da84f1072398e65d4060561e1d774a", null ],
       [ "NPC_FUTURE_YOU", "de/da6/zone__dragonblight_8cpp.html#a899f4711d1fde124f3c06a4c145b8c7dac9a1161872f3f60cc90f0bf4f9ea654d", null ],
@@ -236,6 +284,25 @@ var zone__dragonblight_8cpp =
     [ "LapsingDream", "de/da6/zone__dragonblight_8cpp.html#a0f6db0f26cee19495049a38dd6de5343", [
       [ "SPELL_LAPSING_DREAM_SLOW", "de/da6/zone__dragonblight_8cpp.html#a0f6db0f26cee19495049a38dd6de5343ab8308c4bf290727ffce6fde3d92cd2b1", null ]
     ] ],
+    [ "RubyStrafeLane", "de/da6/zone__dragonblight_8cpp.html#a7e5110723fd459eee085c8573b0d2424", [
+      [ "LANE_EAST_PASS", "de/da6/zone__dragonblight_8cpp.html#a7e5110723fd459eee085c8573b0d2424af259f3026e93554fb04192b76a2a619e", null ],
+      [ "LANE_SOUTH_PASS", "de/da6/zone__dragonblight_8cpp.html#a7e5110723fd459eee085c8573b0d2424afaa46f3c5cad47c55cdc3992e3b84d8c", null ],
+      [ "LANE_HORDE_PASS", "de/da6/zone__dragonblight_8cpp.html#a7e5110723fd459eee085c8573b0d2424ab8a9477f5b0c782a682984d58058c57d", null ],
+      [ "LANE_EMBERWYRM", "de/da6/zone__dragonblight_8cpp.html#a7e5110723fd459eee085c8573b0d2424a54f48b01e0d3bba358107a540dd3658a", null ]
+    ] ],
+    [ "RubyStrafeNpcs", "de/da6/zone__dragonblight_8cpp.html#a402562133cc994c8b2e6797b13c19a71", [
+      [ "NPC_RUBY_KEEPER", "de/da6/zone__dragonblight_8cpp.html#a402562133cc994c8b2e6797b13c19a71a0c67b79947a72bd9beee4dbc20e3bffc", null ],
+      [ "NPC_EMBERWYRM", "de/da6/zone__dragonblight_8cpp.html#a402562133cc994c8b2e6797b13c19a71a033e87300b18bc2f824c372e639c4d21", null ]
+    ] ],
+    [ "RubyStrafeSpells", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17", [
+      [ "SPELL_RUBY_INFERNO_STRAFE", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a33358dbee77e56a3a46eb4926fd47f51", null ],
+      [ "SPELL_RUBY_INFERNO_EFFECT", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17ab5b43993efbba1c0de2724f703bf9df5", null ],
+      [ "SPELL_RUBY_INFERNO", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17ada1c491c859745931caeedf62b8a0253", null ],
+      [ "SPELL_EMBER_FLAME_STRAFE", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a5db7092886c89bf67acabab54b3e22f0", null ],
+      [ "SPELL_EMBER_FLAME_EFFECT", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17aef88824d289749dac2fc2edc16d0bd6b", null ],
+      [ "SPELL_EMBER_FLAME", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a43c4c70f99aaa27a203734f7738934f3", null ],
+      [ "SPELL_SUMMON_DAHLIAS_TEARS", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a2e8f3ce1494ee0702d7d4b6756e36112", null ]
+    ] ],
     [ "StrengthenAncientsMisc", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51ac", [
       [ "SAY_WALKER_FRIENDLY", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51acaddd53882ac63b1106f8e8512adeead4c", null ],
       [ "SAY_WALKER_ENEMY", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51aca5bdd8b63e6a77c139d6ac9c078b58ef8", null ],
@@ -268,5 +335,8 @@ var zone__dragonblight_8cpp =
     ] ],
     [ "AddSC_dragonblight", "de/da6/zone__dragonblight_8cpp.html#a38e919623fe3ebbad2d835976d70b1e2", null ],
     [ "AudienceMobs", "de/da6/zone__dragonblight_8cpp.html#aa0bde757544a3b1dcc305bff0e6ca9bb", null ],
-    [ "PosTalkLocations", "de/da6/zone__dragonblight_8cpp.html#a5f1eac793b3bed36b380734fb1cddb9b", null ]
+    [ "HORDE_STRAFE_INTERVAL", "de/da6/zone__dragonblight_8cpp.html#a5e070c0aaae8cf1a8adc08ebc300eb24", null ],
+    [ "PosTalkLocations", "de/da6/zone__dragonblight_8cpp.html#a5f1eac793b3bed36b380734fb1cddb9b", null ],
+    [ "STRAFE_TO_MARCH_DELAY", "de/da6/zone__dragonblight_8cpp.html#aa4ad401877eba768485fc01398972bfd", null ],
+    [ "WAVE_INTERVAL", "de/da6/zone__dragonblight_8cpp.html#aac3b8f0f3ffb5c2af444ec1f97d4816f", null ]
 ];

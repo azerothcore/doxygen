@@ -535,7 +535,8 @@ var Player_8h =
       [ "TELE_TO_SPELL", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a8487b61066dab8a7ed85701246847da0", null ],
       [ "TELE_TO_NOT_LEAVE_VEHICLE", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a7d44ab9d02457d23afc54587609923a7", null ],
       [ "TELE_TO_WITH_PET", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a0b772e79bf8a6e5d3fe2d0d2e7ad7990", null ],
-      [ "TELE_TO_NOT_LEAVE_TAXI", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a1d9eb2253b4b58ba1fc15f7f80e11c89", null ]
+      [ "TELE_TO_NOT_LEAVE_TAXI", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a1d9eb2253b4b58ba1fc15f7f80e11c89", null ],
+      [ "TELE_TO_TRANSPORT_TELEPORT", "da/dbf/Player_8h.html#a19f261ab504f8e06e9488bd5a3c23075a57291d95c36722ee9ea88045dd9ea2a6", null ]
     ] ],
     [ "TransferAbortReason", "da/dbf/Player_8h.html#a34b87c411e3511dc8bde293dc2b25210", [
       [ "TRANSFER_ABORT_NONE", "da/dbf/Player_8h.html#a34b87c411e3511dc8bde293dc2b25210a94adad34950b792cb6e5b8d9d2aa7780", null ],

@@ -3,6 +3,7 @@ var structboss__kaelthas =
     [ "boss_kaelthas", "d4/df5/structboss__kaelthas.html#a345f77793c34abb61f6bf29eed7d22fd", null ],
     [ "AttackStart", "d4/df5/structboss__kaelthas.html#a861636c35e70116ddea722519bd08831", null ],
     [ "CheckEvadeIfOutOfCombatArea", "d4/df5/structboss__kaelthas.html#a8974fcc10874e2dab89f7bc9f71afe6d", null ],
+    [ "EnterEvadeMode", "d4/df5/structboss__kaelthas.html#ae40eb228773ab8a057b6ca57d5cc5708", null ],
     [ "ExecuteMiddleEvent", "d4/df5/structboss__kaelthas.html#a42b6d919db655b50c2bd0214b9663fc9", null ],
     [ "IntroduceNewAdvisor", "d4/df5/structboss__kaelthas.html#a20b4a5967fdb39ee634dc3cf468dc657", null ],
     [ "JustDied", "d4/df5/structboss__kaelthas.html#af749ddef90aa3175879ed586d5defa01", null ],

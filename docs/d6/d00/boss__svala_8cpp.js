@@ -51,5 +51,6 @@ var boss__svala_8cpp =
       [ "NPC_FLAME_BRAZIER", "d6/d00/boss__svala_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a179adf98fa515e251aaec56c68352847", null ]
     ] ],
     [ "AddSC_boss_svala", "d6/d00/boss__svala_8cpp.html#a195da0593c7dcda5b370c27054549a29", null ],
+    [ "AscendPos", "d6/d00/boss__svala_8cpp.html#a64fd76be6781c72315ec5468d9441eaa", null ],
     [ "RitualChannelerLoc", "d6/d00/boss__svala_8cpp.html#a63dcbd403d2085f41f78ea6b55e0aebe", null ]
 ];

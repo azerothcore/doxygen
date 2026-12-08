@@ -1,6 +1,7 @@
 var structnpc__iron__watcher_1_1npc__iron__watcherAI =
 [
     [ "npc_iron_watcherAI", "dd/d58/structnpc__iron__watcher_1_1npc__iron__watcherAI.html#a5f0c3d759dfba81cb2010d2a0b479909", null ],
+    [ "EnterEvadeMode", "dd/d58/structnpc__iron__watcher_1_1npc__iron__watcherAI.html#a1761ff4376e22d2a664922d631c157d1", null ],
     [ "MovementInform", "dd/d58/structnpc__iron__watcher_1_1npc__iron__watcherAI.html#aaf329f0160efa778abdebf86b1cf230b", null ],
     [ "Reset", "dd/d58/structnpc__iron__watcher_1_1npc__iron__watcherAI.html#a878f26cd41ccb9d777f9db00e2e30568", null ],
     [ "SpellHit", "dd/d58/structnpc__iron__watcher_1_1npc__iron__watcherAI.html#afce7cebdb4a49d9e5618ac211b235c6b", null ],

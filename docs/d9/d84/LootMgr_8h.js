@@ -84,6 +84,7 @@ var LootMgr_8h =
       [ "ROLL_DISENCHANT", "d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa80420a7e03a1ec9e4383cfe5ba8a1010", null ],
       [ "MAX_ROLL_TYPE", "d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa24bcdb3d971392027fe44810f01679b0", null ]
     ] ],
+    [ "CalculateDropAmount", "d9/d84/LootMgr_8h.html#a7dcae7e0a0b8541698f3eba9c4cce5be", null ],
     [ "LoadLootTables", "d9/d84/LootMgr_8h.html#a6d5971f1b453e4607e38ca9468ee867f", null ],
     [ "LoadLootTemplates_Creature", "d9/d84/LootMgr_8h.html#a2ffebb5466d0f97fdaa495088a046a51", null ],
     [ "LoadLootTemplates_Disenchant", "d9/d84/LootMgr_8h.html#aa6e191c54a43255f4cc43af79b20c817", null ],
@@ -100,6 +101,8 @@ var LootMgr_8h =
     [ "LoadLootTemplates_Spell", "d9/d84/LootMgr_8h.html#a1c69325fc9720f428891b814817eb762", null ],
     [ "operator<<", "d9/d84/LootMgr_8h.html#ac7f789f6da959300694693d249113e9f", null ],
     [ "operator<<", "d9/d84/LootMgr_8h.html#a08df83acd4a8d8591eebb3753e121fc7", null ],
+    [ "RateForLootSource", "d9/d84/LootMgr_8h.html#a8b48443b654790245763da952ba6c751", null ],
+    [ "ScalableDropRate", "d9/d84/LootMgr_8h.html#ab92a7d58ab6549fd5b73808723863c09", null ],
     [ "LootTemplates_Creature", "d9/d84/LootMgr_8h.html#a60e4571187c2d3ad1cc7ecec58b29b6b", null ],
     [ "LootTemplates_Disenchant", "d9/d84/LootMgr_8h.html#a18264c3977d9cc716aa034d667a706e7", null ],
     [ "LootTemplates_Fishing", "d9/d84/LootMgr_8h.html#a130d622342828cab6b845b2c9868dd38", null ],
