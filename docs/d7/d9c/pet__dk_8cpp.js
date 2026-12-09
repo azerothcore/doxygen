@@ -17,5 +17,7 @@ var pet__dk_8cpp =
       [ "SPELL_GHOUL_FRENZY", "d7/d9c/pet__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a2fdf938edf5866750c211e24220b701b", null ],
       [ "SPELL_GARGOYLE_STRIKE", "d7/d9c/pet__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a74639ec42972cefdd2205530da747e4b", null ]
     ] ],
-    [ "AddSC_deathknight_pet_scripts", "d7/d9c/pet__dk_8cpp.html#ac6a5b089240cd6b996928b3e7f9137b3", null ]
+    [ "AddSC_deathknight_pet_scripts", "d7/d9c/pet__dk_8cpp.html#ac6a5b089240cd6b996928b3e7f9137b3", null ],
+    [ "FollowOwner", "d7/d9c/pet__dk_8cpp.html#a1567e26025e4b64ee23e83fbf6d7a90b", null ],
+    [ "HoldPosition", "d7/d9c/pet__dk_8cpp.html#a01419f86da7800b826041f45596c2597", null ]
 ];

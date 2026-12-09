@@ -157,6 +157,13 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a7778ef71834bb8afdcc5c18763a697f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf79f0425c38fb83e0d0727dc42e0af3" id="r_abf79f0425c38fb83e0d0727dc42e0af3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#abf79f0425c38fb83e0d0727dc42e0af3">SetMaxWriteQueueBytes</a> (std::size_t maxWriteQueueBytes)</td></tr>
 <tr class="separator:abf79f0425c38fb83e0d0727dc42e0af3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c1baf7473d45903ef086fa7ac081da6" id="r_a4c1baf7473d45903ef086fa7ac081da6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#a4c1baf7473d45903ef086fa7ac081da6">SetPreAuthTimeout</a> (std::chrono::milliseconds timeout)</td></tr>
+<tr class="separator:a4c1baf7473d45903ef086fa7ac081da6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac30bf1f6d8a6db3da7e3efb3019c56df" id="r_ac30bf1f6d8a6db3da7e3efb3019c56df"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#ac30bf1f6d8a6db3da7e3efb3019c56df">IsPreAuthTimedOut</a> (std::chrono::steady_clock::time_point now=std::chrono::steady_clock::now()) const</td></tr>
+<tr class="separator:ac30bf1f6d8a6db3da7e3efb3019c56df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7d784c3c72bd47e2be56974cd111071" id="r_af7d784c3c72bd47e2be56974cd111071"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Cancel</a> ()</td></tr>
+<tr class="memdesc:af7d784c3c72bd47e2be56974cd111071"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels pending async socket operations. Must only be called on the socket's network thread.  <br /></td></tr>
+<tr class="separator:af7d784c3c72bd47e2be56974cd111071"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af7e10e251e6a419b44d7e87339343c2a" id="r_af7e10e251e6a419b44d7e87339343c2a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a> ()</td></tr>
 <tr class="separator:af7e10e251e6a419b44d7e87339343c2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a161ac86aeb04ffb4881594a588df0ff8" id="r_a161ac86aeb04ffb4881594a588df0ff8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#a161ac86aeb04ffb4881594a588df0ff8">DelayedCloseSocket</a> ()</td></tr>
@@ -214,6 +221,10 @@ Private Attributes</h2></td></tr>
 <tr class="separator:afd3e05d1d3f0079e2771558580a92ace"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a90e0ed7fcf294898d3d866e0c2293127" id="r_a90e0ed7fcf294898d3d866e0c2293127"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272">ProxyHeaderReadingState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a></td></tr>
 <tr class="separator:a90e0ed7fcf294898d3d866e0c2293127"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cde79ea580043125880fec2bccfb00b" id="r_a4cde79ea580043125880fec2bccfb00b"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#a4cde79ea580043125880fec2bccfb00b">_connectTime</a></td></tr>
+<tr class="separator:a4cde79ea580043125880fec2bccfb00b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28600e5b9afb60ab9164e571950f1bc1" id="r_a28600e5b9afb60ab9164e571950f1bc1"><td class="memItemLeft" align="right" valign="top">std::chrono::milliseconds&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d33/classSocket.html#a28600e5b9afb60ab9164e571950f1bc1">_preAuthTimeout</a> {0}</td></tr>
+<tr class="separator:a28600e5b9afb60ab9164e571950f1bc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class T&gt;<br />
@@ -243,25 +254,26 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   73</span>                                                 : <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>(std::move(socket)), <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a>(<a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.remote_endpoint().address()),</div>
-<div class="line"><span class="lineno">   74</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a>(<a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.remote_endpoint().port()), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>(<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>), <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a>(<span class="keyword">false</span>),</div>
-<div class="line"><span class="lineno">   75</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a>(<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c">PROXY_HEADER_READING_STATE_NOT_STARTED</a>)</div>
-<div class="line"><span class="lineno">   76</span>    {</div>
-<div class="line"><span class="lineno">   77</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a38f46c8d6dd9a13ee51d4a429837ae9b">Resize</a>(<a class="code hl_define" href="../../da/d75/Socket_8h.html#a16ba013af02b9d4400b5e47d8daa022b">READ_BLOCK_SIZE</a>);</div>
-<div class="line"><span class="lineno">   78</span>    }</div>
-<div class="ttc" id="aSocket_8h_html_a16ba013af02b9d4400b5e47d8daa022b"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a16ba013af02b9d4400b5e47d8daa022b">READ_BLOCK_SIZE</a></div><div class="ttdeci">#define READ_BLOCK_SIZE</div><div class="ttdef"><b>Definition</b> Socket.h:33</div></div>
-<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c">PROXY_HEADER_READING_STATE_NOT_STARTED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_NOT_STARTED</div><div class="ttdef"><b>Definition</b> Socket.h:56</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   74</span>                                                 : <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>(std::move(socket)), <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a>(<a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.remote_endpoint().address()),</div>
+<div class="line"><span class="lineno">   75</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a>(<a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.remote_endpoint().port()), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>(<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>), <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a>(<span class="keyword">false</span>),</div>
+<div class="line"><span class="lineno">   76</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a>(<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c">PROXY_HEADER_READING_STATE_NOT_STARTED</a>), <a class="code hl_variable" href="../../d4/d33/classSocket.html#a4cde79ea580043125880fec2bccfb00b">_connectTime</a>(std::chrono::steady_clock::now())</div>
+<div class="line"><span class="lineno">   77</span>    {</div>
+<div class="line"><span class="lineno">   78</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a38f46c8d6dd9a13ee51d4a429837ae9b">Resize</a>(<a class="code hl_define" href="../../da/d75/Socket_8h.html#a16ba013af02b9d4400b5e47d8daa022b">READ_BLOCK_SIZE</a>);</div>
+<div class="line"><span class="lineno">   79</span>    }</div>
+<div class="ttc" id="aSocket_8h_html_a16ba013af02b9d4400b5e47d8daa022b"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a16ba013af02b9d4400b5e47d8daa022b">READ_BLOCK_SIZE</a></div><div class="ttdeci">#define READ_BLOCK_SIZE</div><div class="ttdef"><b>Definition</b> Socket.h:34</div></div>
+<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a0bd44a601a6d6745f442535a457fc67c">PROXY_HEADER_READING_STATE_NOT_STARTED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_NOT_STARTED</div><div class="ttdef"><b>Definition</b> Socket.h:57</div></div>
 <div class="ttc" id="aSocket_8h_html_af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274"><div class="ttname"><a href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a></div><div class="ttdeci">@ Open</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_a38f46c8d6dd9a13ee51d4a429837ae9b"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a38f46c8d6dd9a13ee51d4a429837ae9b">MessageBuffer::Resize</a></div><div class="ttdeci">void Resize(size_type bytes)</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:52</div></div>
-<div class="ttc" id="aclassSocket_html_a05fad5da80cfb8c885839b74123329a6"><div class="ttname"><a href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">Socket::_socket</a></div><div class="ttdeci">IoContextTcpSocket _socket</div><div class="ttdef"><b>Definition</b> Socket.h:475</div></div>
-<div class="ttc" id="aclassSocket_html_a3a90e7ac98df91df2cb0d34a63a82fc0"><div class="ttname"><a href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">Socket::_remotePort</a></div><div class="ttdeci">uint16 _remotePort</div><div class="ttdef"><b>Definition</b> Socket.h:478</div></div>
-<div class="ttc" id="aclassSocket_html_a691b6826b99a376b5f09fb9461ebc76a"><div class="ttname"><a href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">Socket::_remoteAddress</a></div><div class="ttdeci">boost::asio::ip::address _remoteAddress</div><div class="ttdef"><b>Definition</b> Socket.h:477</div></div>
-<div class="ttc" id="aclassSocket_html_a87a839ed939d2765499d81ff55585f2a"><div class="ttname"><a href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">Socket::_state</a></div><div class="ttdeci">std::atomic&lt; SocketState &gt; _state</div><div class="ttdef"><b>Definition</b> Socket.h:485</div></div>
-<div class="ttc" id="aclassSocket_html_a90e0ed7fcf294898d3d866e0c2293127"><div class="ttname"><a href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">Socket::_proxyHeaderReadingState</a></div><div class="ttdeci">ProxyHeaderReadingState _proxyHeaderReadingState</div><div class="ttdef"><b>Definition</b> Socket.h:489</div></div>
-<div class="ttc" id="aclassSocket_html_ad06cbfa1d83dd5c1d4c2a087c3078d70"><div class="ttname"><a href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">Socket::_readBuffer</a></div><div class="ttdeci">MessageBuffer _readBuffer</div><div class="ttdef"><b>Definition</b> Socket.h:480</div></div>
-<div class="ttc" id="aclassSocket_html_afd3e05d1d3f0079e2771558580a92ace"><div class="ttname"><a href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">Socket::_isWritingAsync</a></div><div class="ttdeci">bool _isWritingAsync</div><div class="ttdef"><b>Definition</b> Socket.h:487</div></div>
+<div class="ttc" id="aclassSocket_html_a05fad5da80cfb8c885839b74123329a6"><div class="ttname"><a href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">Socket::_socket</a></div><div class="ttdeci">IoContextTcpSocket _socket</div><div class="ttdef"><b>Definition</b> Socket.h:519</div></div>
+<div class="ttc" id="aclassSocket_html_a3a90e7ac98df91df2cb0d34a63a82fc0"><div class="ttname"><a href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">Socket::_remotePort</a></div><div class="ttdeci">uint16 _remotePort</div><div class="ttdef"><b>Definition</b> Socket.h:522</div></div>
+<div class="ttc" id="aclassSocket_html_a4cde79ea580043125880fec2bccfb00b"><div class="ttname"><a href="../../d4/d33/classSocket.html#a4cde79ea580043125880fec2bccfb00b">Socket::_connectTime</a></div><div class="ttdeci">std::chrono::steady_clock::time_point _connectTime</div><div class="ttdef"><b>Definition</b> Socket.h:534</div></div>
+<div class="ttc" id="aclassSocket_html_a691b6826b99a376b5f09fb9461ebc76a"><div class="ttname"><a href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">Socket::_remoteAddress</a></div><div class="ttdeci">boost::asio::ip::address _remoteAddress</div><div class="ttdef"><b>Definition</b> Socket.h:521</div></div>
+<div class="ttc" id="aclassSocket_html_a87a839ed939d2765499d81ff55585f2a"><div class="ttname"><a href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">Socket::_state</a></div><div class="ttdeci">std::atomic&lt; SocketState &gt; _state</div><div class="ttdef"><b>Definition</b> Socket.h:529</div></div>
+<div class="ttc" id="aclassSocket_html_a90e0ed7fcf294898d3d866e0c2293127"><div class="ttname"><a href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">Socket::_proxyHeaderReadingState</a></div><div class="ttdeci">ProxyHeaderReadingState _proxyHeaderReadingState</div><div class="ttdef"><b>Definition</b> Socket.h:533</div></div>
+<div class="ttc" id="aclassSocket_html_ad06cbfa1d83dd5c1d4c2a087c3078d70"><div class="ttname"><a href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">Socket::_readBuffer</a></div><div class="ttdeci">MessageBuffer _readBuffer</div><div class="ttdef"><b>Definition</b> Socket.h:524</div></div>
+<div class="ttc" id="aclassSocket_html_afd3e05d1d3f0079e2771558580a92ace"><div class="ttname"><a href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">Socket::_isWritingAsync</a></div><div class="ttdeci">bool _isWritingAsync</div><div class="ttdef"><b>Definition</b> Socket.h:531</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00033">READ_BLOCK_SIZE</a>, and <a class="el" href="../../#l00052">MessageBuffer::Resize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00034">READ_BLOCK_SIZE</a>, and <a class="el" href="../../#l00052">MessageBuffer::Resize()</a>.</p>
 
 </div>
 </div>
@@ -289,14 +301,14 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   81</span>    {</div>
-<div class="line"><span class="lineno">   82</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>;</div>
-<div class="line"><span class="lineno">   83</span>        boost::system::error_code error;</div>
-<div class="line"><span class="lineno">   84</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.close(error);</div>
-<div class="line"><span class="lineno">   85</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   82</span>    {</div>
+<div class="line"><span class="lineno">   83</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>;</div>
+<div class="line"><span class="lineno">   84</span>        boost::system::error_code error;</div>
+<div class="line"><span class="lineno">   85</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.close(error);</div>
+<div class="line"><span class="lineno">   86</span>    }</div>
 <div class="ttc" id="aSocket_8h_html_af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e"><div class="ttname"><a href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a></div><div class="ttdeci">@ Closed</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>.</p>
 
 </div>
 </div>
@@ -325,33 +337,33 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  230</span>    {</div>
-<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a>)</div>
-<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  235</span> </div>
-<div class="line"><span class="lineno">  236</span><span class="preprocessor">#ifdef AC_SOCKET_USE_IOCP</span></div>
-<div class="line"><span class="lineno">  237</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; buffer = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.front();</div>
-<div class="line"><span class="lineno">  238</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_write_some(boost::asio::buffer(buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>()), std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::WriteHandler</a>,</div>
-<div class="line"><span class="lineno">  239</span>            this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
-<div class="line"><span class="lineno">  240</span><span class="preprocessor">#else</span></div>
-<div class="line"><span class="lineno">  241</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_wait(boost::asio::socket_base::wait_write, [self = this-&gt;shared_from_this()](boost::system::error_code error)</div>
-<div class="line"><span class="lineno">  242</span>        {</div>
-<div class="line"><span class="lineno">  243</span>            self-&gt;WriteHandlerWrapper(error, 0);</div>
-<div class="line"><span class="lineno">  244</span>        });</div>
-<div class="line"><span class="lineno">  245</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  246</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  247</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  268</span>    {</div>
+<div class="line"><span class="lineno">  269</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a>)</div>
+<div class="line"><span class="lineno">  270</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  271</span> </div>
+<div class="line"><span class="lineno">  272</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  273</span> </div>
+<div class="line"><span class="lineno">  274</span><span class="preprocessor">#ifdef AC_SOCKET_USE_IOCP</span></div>
+<div class="line"><span class="lineno">  275</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; buffer = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.front();</div>
+<div class="line"><span class="lineno">  276</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_write_some(boost::asio::buffer(buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>()), std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::WriteHandler</a>,</div>
+<div class="line"><span class="lineno">  277</span>            this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
+<div class="line"><span class="lineno">  278</span><span class="preprocessor">#else</span></div>
+<div class="line"><span class="lineno">  279</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_wait(boost::asio::socket_base::wait_write, [self = this-&gt;shared_from_this()](boost::system::error_code error)</div>
+<div class="line"><span class="lineno">  280</span>        {</div>
+<div class="line"><span class="lineno">  281</span>            self-&gt;WriteHandlerWrapper(error, 0);</div>
+<div class="line"><span class="lineno">  282</span>        });</div>
+<div class="line"><span class="lineno">  283</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  284</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  285</span>    }</div>
 <div class="ttc" id="aclassMessageBuffer_html"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a></div><div class="ttdef"><b>Definition</b> MessageBuffer.h:26</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_a78f07c4d5aaa7d405ddf8ca2c6d39f11"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">MessageBuffer::GetReadPointer</a></div><div class="ttdeci">uint8 * GetReadPointer()</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:58</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_a8ae995ff5da60ca581e3539a511780be"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">MessageBuffer::GetActiveSize</a></div><div class="ttdeci">size_type GetActiveSize() const</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:64</div></div>
-<div class="ttc" id="aclassSocket_html"><div class="ttname"><a href="../../d4/d33/classSocket.html">Socket</a></div><div class="ttdef"><b>Definition</b> Socket.h:69</div></div>
-<div class="ttc" id="aclassSocket_html_a56e1175a1c6d8dc62d7c06076ba37147"><div class="ttname"><a href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">Socket::_writeQueue</a></div><div class="ttdeci">std::queue&lt; MessageBuffer &gt; _writeQueue</div><div class="ttdef"><b>Definition</b> Socket.h:481</div></div>
+<div class="ttc" id="aclassSocket_html"><div class="ttname"><a href="../../d4/d33/classSocket.html">Socket</a></div><div class="ttdef"><b>Definition</b> Socket.h:70</div></div>
+<div class="ttc" id="aclassSocket_html_a56e1175a1c6d8dc62d7c06076ba37147"><div class="ttname"><a href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">Socket::_writeQueue</a></div><div class="ttdeci">std::queue&lt; MessageBuffer &gt; _writeQueue</div><div class="ttdef"><b>Definition</b> Socket.h:525</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00487">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00481">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, and <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00531">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00525">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, and <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>.</p>
 
 </div>
 </div>
@@ -379,26 +391,26 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  121</span>    {</div>
-<div class="line"><span class="lineno">  122</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
-<div class="line"><span class="lineno">  123</span>        {</div>
-<div class="line"><span class="lineno">  124</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  125</span>        }</div>
-<div class="line"><span class="lineno">  126</span> </div>
-<div class="line"><span class="lineno">  127</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
-<div class="line"><span class="lineno">  128</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
-<div class="line"><span class="lineno">  129</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
-<div class="line"><span class="lineno">  130</span>            std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::ReadHandlerInternal</a>, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
-<div class="line"><span class="lineno">  131</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  143</span>    {</div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
+<div class="line"><span class="lineno">  145</span>        {</div>
+<div class="line"><span class="lineno">  146</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  147</span>        }</div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
+<div class="line"><span class="lineno">  150</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
+<div class="line"><span class="lineno">  151</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
+<div class="line"><span class="lineno">  152</span>            std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::ReadHandlerInternal</a>, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
+<div class="line"><span class="lineno">  153</span>    }</div>
 <div class="ttc" id="aclassMessageBuffer_html_a3cfe272533d018af34b8e83cf7a05138"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">MessageBuffer::GetRemainingSpace</a></div><div class="ttdeci">size_type GetRemainingSpace() const</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:65</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_a960c58291dd38003298dbcf85d649568"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">MessageBuffer::GetWritePointer</a></div><div class="ttdeci">uint8 * GetWritePointer()</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:59</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_addcd9e859b706753af59a696d7b91c30"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">MessageBuffer::EnsureFreeSpace</a></div><div class="ttdeci">void EnsureFreeSpace()</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:84</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_ae323e0a33bb1fa30100aa1e63a2cc6b8"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">MessageBuffer::Normalize</a></div><div class="ttdeci">void Normalize()</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:69</div></div>
-<div class="ttc" id="aclassSocket_html_af6865d7d857579a362047017956440ca"><div class="ttname"><a href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">Socket::IsOpen</a></div><div class="ttdeci">bool IsOpen() const</div><div class="ttdef"><b>Definition</b> Socket.h:189</div></div>
+<div class="ttc" id="aclassSocket_html_af6865d7d857579a362047017956440ca"><div class="ttname"><a href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">Socket::IsOpen</a></div><div class="ttdeci">bool IsOpen() const</div><div class="ttdef"><b>Definition</b> Socket.h:211</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00189">Socket&lt; T &gt;::IsOpen()</a>, and <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, and <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00260">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00298">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
 
 </div>
 </div>
@@ -426,24 +438,24 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  134</span>    {</div>
-<div class="line"><span class="lineno">  135</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
-<div class="line"><span class="lineno">  136</span>        {</div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  138</span>        }</div>
-<div class="line"><span class="lineno">  139</span> </div>
-<div class="line"><span class="lineno">  140</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98">PROXY_HEADER_READING_STATE_STARTED</a>;</div>
-<div class="line"><span class="lineno">  141</span> </div>
-<div class="line"><span class="lineno">  142</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
-<div class="line"><span class="lineno">  143</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
-<div class="line"><span class="lineno">  144</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
-<div class="line"><span class="lineno">  145</span>            std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::ProxyReadHeaderHandler</a>, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
-<div class="line"><span class="lineno">  146</span>    }</div>
-<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98">PROXY_HEADER_READING_STATE_STARTED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_STARTED</div><div class="ttdef"><b>Definition</b> Socket.h:57</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  156</span>    {</div>
+<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
+<div class="line"><span class="lineno">  158</span>        {</div>
+<div class="line"><span class="lineno">  159</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  160</span>        }</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98">PROXY_HEADER_READING_STATE_STARTED</a>;</div>
+<div class="line"><span class="lineno">  163</span> </div>
+<div class="line"><span class="lineno">  164</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
+<div class="line"><span class="lineno">  165</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
+<div class="line"><span class="lineno">  166</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
+<div class="line"><span class="lineno">  167</span>            std::bind(&amp;<a class="code hl_class" href="../../d4/d33/classSocket.html">Socket&lt;T&gt;::ProxyReadHeaderHandler</a>, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
+<div class="line"><span class="lineno">  168</span>    }</div>
+<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a6b5e85386b6638d1a72fa2520f355c98">PROXY_HEADER_READING_STATE_STARTED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_STARTED</div><div class="ttdef"><b>Definition</b> Socket.h:58</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00489">Socket&lt; T &gt;::_proxyHeaderReadingState</a>, <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00189">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>, and <a class="el" href="../../#l00057">PROXY_HEADER_READING_STATE_STARTED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00533">Socket&lt; T &gt;::_proxyHeaderReadingState</a>, <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>, and <a class="el" href="../../#l00058">PROXY_HEADER_READING_STATE_STARTED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
 
 </div>
 </div>
@@ -472,20 +484,57 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  149</span>    {</div>
-<div class="line"><span class="lineno">  150</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
-<div class="line"><span class="lineno">  151</span>        {</div>
-<div class="line"><span class="lineno">  152</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  153</span>        }</div>
-<div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
-<div class="line"><span class="lineno">  156</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
-<div class="line"><span class="lineno">  159</span>            std::bind(callback, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
-<div class="line"><span class="lineno">  160</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  171</span>    {</div>
+<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
+<div class="line"><span class="lineno">  173</span>        {</div>
+<div class="line"><span class="lineno">  174</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  175</span>        }</div>
+<div class="line"><span class="lineno">  176</span> </div>
+<div class="line"><span class="lineno">  177</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#ae323e0a33bb1fa30100aa1e63a2cc6b8">Normalize</a>();</div>
+<div class="line"><span class="lineno">  178</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#addcd9e859b706753af59a696d7b91c30">EnsureFreeSpace</a>();</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.async_read_some(boost::asio::buffer(<a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568">GetWritePointer</a>(), <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138">GetRemainingSpace</a>()),</div>
+<div class="line"><span class="lineno">  181</span>            std::bind(callback, this-&gt;shared_from_this(), std::placeholders::_1, std::placeholders::_2));</div>
+<div class="line"><span class="lineno">  182</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00189">Socket&lt; T &gt;::IsOpen()</a>, and <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00084">MessageBuffer::EnsureFreeSpace()</a>, <a class="el" href="../../#l00065">MessageBuffer::GetRemainingSpace()</a>, <a class="el" href="../../#l00059">MessageBuffer::GetWritePointer()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, and <a class="el" href="../../#l00069">MessageBuffer::Normalize()</a>.</p>
+
+</div>
+</div>
+<a id="af7d784c3c72bd47e2be56974cd111071" name="af7d784c3c72bd47e2be56974cd111071"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7d784c3c72bd47e2be56974cd111071">&#9670;&#160;</a></span>Cancel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d4/d33/classSocket.html">Socket</a>&lt; T &gt;::Cancel </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cancels pending async socket operations. Must only be called on the socket's network thread. </p>
+<div class="fragment"><div class="line"><span class="lineno">  228</span>    {</div>
+<div class="line"><span class="lineno">  229</span>        boost::system::error_code error;</div>
+<div class="line"><span class="lineno">  230</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.cancel(error);</div>
+<div class="line"><span class="lineno">  231</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>.</p>
 
 </div>
 </div>
@@ -513,34 +562,34 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  196</span>    {</div>
-<div class="line"><span class="lineno">  197</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>;</div>
-<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>))</div>
-<div class="line"><span class="lineno">  199</span>        {</div>
-<div class="line"><span class="lineno">  200</span>            <span class="comment">// If it was Closing, try to transition to Closed</span></div>
-<div class="line"><span class="lineno">  201</span>            expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>;</div>
-<div class="line"><span class="lineno">  202</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>))</div>
-<div class="line"><span class="lineno">  203</span>                <span class="keywordflow">return</span>; <span class="comment">// Already closed</span></div>
-<div class="line"><span class="lineno">  204</span>        }</div>
-<div class="line"><span class="lineno">  205</span> </div>
-<div class="line"><span class="lineno">  206</span>        boost::system::error_code shutdownError;</div>
-<div class="line"><span class="lineno">  207</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.shutdown(boost::asio::socket_base::shutdown_send, shutdownError);</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>        <span class="keywordflow">if</span> (shutdownError)</div>
-<div class="line"><span class="lineno">  210</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::CloseSocket: {} errored when shutting down socket: {} ({})&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(),</div>
-<div class="line"><span class="lineno">  211</span>                shutdownError.value(), shutdownError.message());</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>        <a class="code hl_function" href="../../d4/d33/classSocket.html#a8082c8dd26c52c7fc417a574335f5742">OnClose</a>();</div>
-<div class="line"><span class="lineno">  214</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  234</span>    {</div>
+<div class="line"><span class="lineno">  235</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>;</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>))</div>
+<div class="line"><span class="lineno">  237</span>        {</div>
+<div class="line"><span class="lineno">  238</span>            <span class="comment">// If it was Closing, try to transition to Closed</span></div>
+<div class="line"><span class="lineno">  239</span>            expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>;</div>
+<div class="line"><span class="lineno">  240</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>))</div>
+<div class="line"><span class="lineno">  241</span>                <span class="keywordflow">return</span>; <span class="comment">// Already closed</span></div>
+<div class="line"><span class="lineno">  242</span>        }</div>
+<div class="line"><span class="lineno">  243</span> </div>
+<div class="line"><span class="lineno">  244</span>        boost::system::error_code shutdownError;</div>
+<div class="line"><span class="lineno">  245</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.shutdown(boost::asio::socket_base::shutdown_send, shutdownError);</div>
+<div class="line"><span class="lineno">  246</span> </div>
+<div class="line"><span class="lineno">  247</span>        <span class="keywordflow">if</span> (shutdownError)</div>
+<div class="line"><span class="lineno">  248</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::CloseSocket: {} errored when shutting down socket: {} ({})&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(),</div>
+<div class="line"><span class="lineno">  249</span>                shutdownError.value(), shutdownError.message());</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>        <a class="code hl_function" href="../../d4/d33/classSocket.html#a8082c8dd26c52c7fc417a574335f5742">OnClose</a>();</div>
+<div class="line"><span class="lineno">  252</span>    }</div>
 <div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:158</div></div>
-<div class="ttc" id="aSocket_8h_html_af8f6bcfe82815814726ab4f90ea013e7"><div class="ttname"><a href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a></div><div class="ttdeci">SocketState</div><div class="ttdef"><b>Definition</b> Socket.h:49</div></div>
+<div class="ttc" id="aSocket_8h_html_af8f6bcfe82815814726ab4f90ea013e7"><div class="ttname"><a href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a></div><div class="ttdeci">SocketState</div><div class="ttdef"><b>Definition</b> Socket.h:50</div></div>
 <div class="ttc" id="aSocket_8h_html_af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e"><div class="ttname"><a href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a></div><div class="ttdeci">@ Closing</div></div>
-<div class="ttc" id="aclassSocket_html_a328c412cd257eebe6018d8f095d20cb6"><div class="ttname"><a href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">Socket::GetRemoteIpAddress</a></div><div class="ttdeci">boost::asio::ip::address GetRemoteIpAddress() const</div><div class="ttdef"><b>Definition</b> Socket.h:110</div></div>
-<div class="ttc" id="aclassSocket_html_a8082c8dd26c52c7fc417a574335f5742"><div class="ttname"><a href="../../d4/d33/classSocket.html#a8082c8dd26c52c7fc417a574335f5742">Socket::OnClose</a></div><div class="ttdeci">virtual void OnClose()</div><div class="ttdef"><b>Definition</b> Socket.h:226</div></div>
+<div class="ttc" id="aclassSocket_html_a328c412cd257eebe6018d8f095d20cb6"><div class="ttname"><a href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">Socket::GetRemoteIpAddress</a></div><div class="ttdeci">boost::asio::ip::address GetRemoteIpAddress() const</div><div class="ttdef"><b>Definition</b> Socket.h:132</div></div>
+<div class="ttc" id="aclassSocket_html_a8082c8dd26c52c7fc417a574335f5742"><div class="ttname"><a href="../../d4/d33/classSocket.html#a8082c8dd26c52c7fc417a574335f5742">Socket::OnClose</a></div><div class="ttdeci">virtual void OnClose()</div><div class="ttdef"><b>Definition</b> Socket.h:264</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, <a class="el" href="../../#l00110">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00226">Socket&lt; T &gt;::OnClose()</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, <a class="el" href="../../#l00132">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00264">Socket&lt; T &gt;::OnClose()</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00260">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>, <a class="el" href="../../#l00298">Socket&lt; T &gt;::ReadHandlerInternal()</a>, and <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>.</p>
 
 </div>
 </div>
@@ -570,12 +619,12 @@ template&lt;class T &gt; </div>
 </div><div class="memdoc">
 
 <p>Marks the socket for closing after write buffer becomes empty. </p>
-<div class="fragment"><div class="line"><span class="lineno">  218</span>    {</div>
-<div class="line"><span class="lineno">  219</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>;</div>
-<div class="line"><span class="lineno">  220</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>);</div>
-<div class="line"><span class="lineno">  221</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  256</span>    {</div>
+<div class="line"><span class="lineno">  257</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> expected = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>;</div>
+<div class="line"><span class="lineno">  258</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.compare_exchange_strong(expected, <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>);</div>
+<div class="line"><span class="lineno">  259</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
 
 </div>
 </div>
@@ -603,9 +652,9 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  187</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  209</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00489">Socket&lt; T &gt;::_proxyHeaderReadingState</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00533">Socket&lt; T &gt;::_proxyHeaderReadingState</a>.</p>
 
 </div>
 </div>
@@ -633,11 +682,11 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  223</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  261</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
 
 </div>
 </div>
@@ -665,13 +714,13 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  111</span>    {</div>
-<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a>;</div>
-<div class="line"><span class="lineno">  113</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  133</span>    {</div>
+<div class="line"><span class="lineno">  134</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a>;</div>
+<div class="line"><span class="lineno">  135</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00477">Socket&lt; T &gt;::_remoteAddress</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00521">Socket&lt; T &gt;::_remoteAddress</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00249">Socket&lt; T &gt;::SetNoDelay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00287">Socket&lt; T &gt;::SetNoDelay()</a>.</p>
 
 </div>
 </div>
@@ -699,11 +748,11 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  116</span>    {</div>
-<div class="line"><span class="lineno">  117</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a>;</div>
-<div class="line"><span class="lineno">  118</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  138</span>    {</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a>;</div>
+<div class="line"><span class="lineno">  140</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00478">Socket&lt; T &gt;::_remotePort</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00522">Socket&lt; T &gt;::_remotePort</a>.</p>
 
 </div>
 </div>
@@ -731,10 +780,10 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  192</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.load(std::memory_order_relaxed); }</div>
-<div class="ttc" id="aclassSocket_html_a880efdbf891a8a0b5a50f6fa7fea4c06"><div class="ttname"><a href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">Socket::_writeQueueBytes</a></div><div class="ttdeci">std::atomic&lt; std::size_t &gt; _writeQueueBytes</div><div class="ttdef"><b>Definition</b> Socket.h:482</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  214</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.load(std::memory_order_relaxed); }</div>
+<div class="ttc" id="aclassSocket_html_a880efdbf891a8a0b5a50f6fa7fea4c06"><div class="ttname"><a href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">Socket::_writeQueueBytes</a></div><div class="ttdeci">std::atomic&lt; std::size_t &gt; _writeQueueBytes</div><div class="ttdef"><b>Definition</b> Socket.h:526</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00482">Socket&lt; T &gt;::_writeQueueBytes</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00526">Socket&lt; T &gt;::_writeQueueBytes</a>.</p>
 
 </div>
 </div>
@@ -762,70 +811,70 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  416</span>    {</div>
-<div class="line"><span class="lineno">  417</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
-<div class="line"><span class="lineno">  418</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; queuedMessage = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.front();</div>
-<div class="line"><span class="lineno">  421</span> </div>
-<div class="line"><span class="lineno">  422</span>        std::size_t bytesToSend = queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>();</div>
-<div class="line"><span class="lineno">  423</span> </div>
-<div class="line"><span class="lineno">  424</span>        boost::system::error_code error;</div>
-<div class="line"><span class="lineno">  425</span>        std::size_t bytesSent = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.write_some(boost::asio::buffer(queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), bytesToSend), error);</div>
-<div class="line"><span class="lineno">  426</span> </div>
-<div class="line"><span class="lineno">  427</span>        <span class="keywordflow">if</span> (error)</div>
-<div class="line"><span class="lineno">  428</span>        {</div>
-<div class="line"><span class="lineno">  429</span>            <span class="keywordflow">if</span> (error == boost::asio::error::would_block || error == boost::asio::error::try_again)</div>
-<div class="line"><span class="lineno">  430</span>            {</div>
-<div class="line"><span class="lineno">  431</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
-<div class="line"><span class="lineno">  432</span>            }</div>
-<div class="line"><span class="lineno">  433</span> </div>
-<div class="line"><span class="lineno">  434</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  435</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
-<div class="line"><span class="lineno">  436</span> </div>
-<div class="line"><span class="lineno">  437</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
-<div class="line"><span class="lineno">  438</span>            {</div>
-<div class="line"><span class="lineno">  439</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  440</span>            }</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  443</span>        }</div>
-<div class="line"><span class="lineno">  444</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (bytesSent == 0)</div>
-<div class="line"><span class="lineno">  445</span>        {</div>
-<div class="line"><span class="lineno">  446</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  447</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
-<div class="line"><span class="lineno">  448</span> </div>
-<div class="line"><span class="lineno">  449</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
-<div class="line"><span class="lineno">  450</span>            {</div>
-<div class="line"><span class="lineno">  451</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  452</span>            }</div>
-<div class="line"><span class="lineno">  453</span> </div>
-<div class="line"><span class="lineno">  454</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  455</span>        }</div>
-<div class="line"><span class="lineno">  456</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (bytesSent &lt; bytesToSend) <span class="comment">// now n &gt; 0</span></div>
-<div class="line"><span class="lineno">  457</span>        {</div>
-<div class="line"><span class="lineno">  458</span>            queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(bytesSent);</div>
-<div class="line"><span class="lineno">  459</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesSent, std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  460</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
-<div class="line"><span class="lineno">  461</span>        }</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  464</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
+<div class="fragment"><div class="line"><span class="lineno">  460</span>    {</div>
+<div class="line"><span class="lineno">  461</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
+<div class="line"><span class="lineno">  462</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; queuedMessage = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.front();</div>
 <div class="line"><span class="lineno">  465</span> </div>
-<div class="line"><span class="lineno">  466</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
-<div class="line"><span class="lineno">  467</span>        {</div>
-<div class="line"><span class="lineno">  468</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  469</span>        }</div>
+<div class="line"><span class="lineno">  466</span>        std::size_t bytesToSend = queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>();</div>
+<div class="line"><span class="lineno">  467</span> </div>
+<div class="line"><span class="lineno">  468</span>        boost::system::error_code error;</div>
+<div class="line"><span class="lineno">  469</span>        std::size_t bytesSent = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.write_some(boost::asio::buffer(queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), bytesToSend), error);</div>
 <div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>        <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty();</div>
-<div class="line"><span class="lineno">  472</span>    }</div>
+<div class="line"><span class="lineno">  471</span>        <span class="keywordflow">if</span> (error)</div>
+<div class="line"><span class="lineno">  472</span>        {</div>
+<div class="line"><span class="lineno">  473</span>            <span class="keywordflow">if</span> (error == boost::asio::error::would_block || error == boost::asio::error::try_again)</div>
+<div class="line"><span class="lineno">  474</span>            {</div>
+<div class="line"><span class="lineno">  475</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
+<div class="line"><span class="lineno">  476</span>            }</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  479</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
+<div class="line"><span class="lineno">  480</span> </div>
+<div class="line"><span class="lineno">  481</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
+<div class="line"><span class="lineno">  482</span>            {</div>
+<div class="line"><span class="lineno">  483</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  484</span>            }</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  487</span>        }</div>
+<div class="line"><span class="lineno">  488</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (bytesSent == 0)</div>
+<div class="line"><span class="lineno">  489</span>        {</div>
+<div class="line"><span class="lineno">  490</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  491</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
+<div class="line"><span class="lineno">  492</span> </div>
+<div class="line"><span class="lineno">  493</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
+<div class="line"><span class="lineno">  494</span>            {</div>
+<div class="line"><span class="lineno">  495</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  496</span>            }</div>
+<div class="line"><span class="lineno">  497</span> </div>
+<div class="line"><span class="lineno">  498</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  499</span>        }</div>
+<div class="line"><span class="lineno">  500</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (bytesSent &lt; bytesToSend) <span class="comment">// now n &gt; 0</span></div>
+<div class="line"><span class="lineno">  501</span>        {</div>
+<div class="line"><span class="lineno">  502</span>            queuedMessage.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(bytesSent);</div>
+<div class="line"><span class="lineno">  503</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesSent, std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  504</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
+<div class="line"><span class="lineno">  505</span>        }</div>
+<div class="line"><span class="lineno">  506</span> </div>
+<div class="line"><span class="lineno">  507</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_sub(bytesToSend, std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  508</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.pop();</div>
+<div class="line"><span class="lineno">  509</span> </div>
+<div class="line"><span class="lineno">  510</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty())</div>
+<div class="line"><span class="lineno">  511</span>        {</div>
+<div class="line"><span class="lineno">  512</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  513</span>        }</div>
+<div class="line"><span class="lineno">  514</span> </div>
+<div class="line"><span class="lineno">  515</span>        <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty();</div>
+<div class="line"><span class="lineno">  516</span>    }</div>
 <div class="ttc" id="aclassMessageBuffer_html_a4e1d57cb13b6e270e336a36e21959c94"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">MessageBuffer::ReadCompleted</a></div><div class="ttdeci">void ReadCompleted(size_type bytes)</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:61</div></div>
-<div class="ttc" id="aclassSocket_html_abe1fda1e35b6ad5b4ea3a28681d8b1d1"><div class="ttname"><a href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">Socket::AsyncProcessQueue</a></div><div class="ttdeci">bool AsyncProcessQueue()</div><div class="ttdef"><b>Definition</b> Socket.h:229</div></div>
-<div class="ttc" id="aclassSocket_html_af7e10e251e6a419b44d7e87339343c2a"><div class="ttname"><a href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">Socket::CloseSocket</a></div><div class="ttdeci">void CloseSocket()</div><div class="ttdef"><b>Definition</b> Socket.h:195</div></div>
+<div class="ttc" id="aclassSocket_html_abe1fda1e35b6ad5b4ea3a28681d8b1d1"><div class="ttname"><a href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">Socket::AsyncProcessQueue</a></div><div class="ttdeci">bool AsyncProcessQueue()</div><div class="ttdef"><b>Definition</b> Socket.h:267</div></div>
+<div class="ttc" id="aclassSocket_html_af7e10e251e6a419b44d7e87339343c2a"><div class="ttname"><a href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">Socket::CloseSocket</a></div><div class="ttdeci">void CloseSocket()</div><div class="ttdef"><b>Definition</b> Socket.h:233</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../#l00481">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00482">Socket&lt; T &gt;::_writeQueueBytes</a>, <a class="el" href="../../#l00229">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>, and <a class="el" href="../../#l00061">MessageBuffer::ReadCompleted()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../#l00525">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00526">Socket&lt; T &gt;::_writeQueueBytes</a>, <a class="el" href="../../#l00267">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>, and <a class="el" href="../../#l00061">MessageBuffer::ReadCompleted()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00089">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00408">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00452">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
 
 </div>
 </div>
@@ -853,11 +902,11 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  190</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  212</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00408">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>, <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00452">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
 
 </div>
 </div>
@@ -885,11 +934,46 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  189</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  211</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">SocketState::Open</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, and <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7ac3bf447eabe632720a3aa1a7ce401274">Open</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00120">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00133">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, and <a class="el" href="../../#l00148">Socket&lt; T &gt;::AsyncReadWithCallback()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00155">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00170">Socket&lt; T &gt;::AsyncReadWithCallback()</a>, <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, and <a class="el" href="../../#l00298">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
+
+</div>
+</div>
+<a id="ac30bf1f6d8a6db3da7e3efb3019c56df" name="ac30bf1f6d8a6db3da7e3efb3019c56df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac30bf1f6d8a6db3da7e3efb3019c56df">&#9670;&#160;</a></span>IsPreAuthTimedOut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d4/d33/classSocket.html">Socket</a>&lt; T &gt;::IsPreAuthTimedOut </td>
+          <td>(</td>
+          <td class="paramtype">std::chrono::steady_clock::time_point&#160;</td>
+          <td class="paramname"><em>now</em> = <code>std::chrono::steady_clock::now()</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  221</span>    {</div>
+<div class="line"><span class="lineno">  222</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d4/d33/classSocket.html#a28600e5b9afb60ab9164e571950f1bc1">_preAuthTimeout</a>.count() &gt; 0 &amp;&amp;</div>
+<div class="line"><span class="lineno">  223</span>            std::chrono::duration_cast&lt;std::chrono::milliseconds&gt;(now - <a class="code hl_variable" href="../../d4/d33/classSocket.html#a4cde79ea580043125880fec2bccfb00b">_connectTime</a>) &gt;= <a class="code hl_variable" href="../../d4/d33/classSocket.html#a28600e5b9afb60ab9164e571950f1bc1">_preAuthTimeout</a>;</div>
+<div class="line"><span class="lineno">  224</span>    }</div>
+<div class="ttc" id="aclassSocket_html_a28600e5b9afb60ab9164e571950f1bc1"><div class="ttname"><a href="../../d4/d33/classSocket.html#a28600e5b9afb60ab9164e571950f1bc1">Socket::_preAuthTimeout</a></div><div class="ttdeci">std::chrono::milliseconds _preAuthTimeout</div><div class="ttdef"><b>Definition</b> Socket.h:535</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00534">Socket&lt; T &gt;::_connectTime</a>, and <a class="el" href="../../#l00535">Socket&lt; T &gt;::_preAuthTimeout</a>.</p>
 
 </div>
 </div>
@@ -919,9 +1003,9 @@ template&lt;class T &gt; </div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="../../d2/d1b/classWorldSocket.html#adc9c6839b43aec6349a58506cec0b1de">WorldSocket</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  226</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno">  264</span>{ }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>.</p>
 
 </div>
 </div>
@@ -960,126 +1044,129 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  276</span>    {</div>
-<div class="line"><span class="lineno">  277</span>        <span class="keywordflow">if</span> (error)</div>
-<div class="line"><span class="lineno">  278</span>        {</div>
-<div class="line"><span class="lineno">  279</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  280</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  281</span>        }</div>
-<div class="line"><span class="lineno">  282</span> </div>
-<div class="line"><span class="lineno">  283</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a5287bc1c7f82e3abcf3ee0d8daf8798b">WriteCompleted</a>(transferredBytes);</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; packet = <a class="code hl_function" href="../../d4/d33/classSocket.html#a043c2ffaa4a78ad3a1bcefa3b3714746">GetReadBuffer</a>();</div>
-<div class="line"><span class="lineno">  286</span> </div>
-<div class="line"><span class="lineno">  287</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> minimumProxyProtocolV2Size = 28;</div>
-<div class="line"><span class="lineno">  288</span>        <span class="keywordflow">if</span> (packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>() &lt; minimumProxyProtocolV2Size)</div>
-<div class="line"><span class="lineno">  289</span>        {</div>
-<div class="line"><span class="lineno">  290</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
-<div class="line"><span class="lineno">  291</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  292</span>        }</div>
-<div class="line"><span class="lineno">  293</span> </div>
-<div class="line"><span class="lineno">  294</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>* readPointer = packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>();</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> signatureSize = 12;</div>
-<div class="line"><span class="lineno">  297</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> expectedSignature[signatureSize] = {0x0D, 0x0A, 0x0D, 0x0A, 0x00, 0x0D, 0x0A, 0x51, 0x55, 0x49, 0x54, 0x0A};</div>
-<div class="line"><span class="lineno">  298</span>        <span class="keywordflow">if</span> (memcmp(packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), expectedSignature, signatureSize) != 0)</div>
-<div class="line"><span class="lineno">  299</span>        {</div>
-<div class="line"><span class="lineno">  300</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
-<div class="line"><span class="lineno">  301</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: received bad PROXY Protocol v2 signature for {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
-<div class="line"><span class="lineno">  302</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  303</span>        }</div>
-<div class="line"><span class="lineno">  304</span> </div>
-<div class="line"><span class="lineno">  305</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> version = (readPointer[signatureSize] &amp; 0xF0) &gt;&gt; 4;</div>
-<div class="line"><span class="lineno">  306</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> command = (readPointer[signatureSize] &amp; 0xF);</div>
-<div class="line"><span class="lineno">  307</span> </div>
-<div class="line"><span class="lineno">  308</span>        <span class="keywordflow">if</span> (version != 2)</div>
-<div class="line"><span class="lineno">  309</span>        {</div>
-<div class="line"><span class="lineno">  310</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
-<div class="line"><span class="lineno">  311</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: received bad PROXY Protocol v2 signature for {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
-<div class="line"><span class="lineno">  312</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  313</span>        }</div>
-<div class="line"><span class="lineno">  314</span> </div>
-<div class="line"><span class="lineno">  315</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> addressFamily = readPointer[13];</div>
-<div class="line"><span class="lineno">  316</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> len = (readPointer[14] &lt;&lt; 8) | readPointer[15];</div>
-<div class="line"><span class="lineno">  317</span>        <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(len+16) &gt; packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>())</div>
-<div class="line"><span class="lineno">  318</span>        {</div>
-<div class="line"><span class="lineno">  319</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
-<div class="line"><span class="lineno">  320</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  321</span>        }</div>
-<div class="line"><span class="lineno">  322</span> </div>
-<div class="line"><span class="lineno">  323</span>        <span class="comment">// Connection created by a proxy itself (health checks?), ignore and do nothing.</span></div>
-<div class="line"><span class="lineno">  324</span>        <span class="keywordflow">if</span> (command == 0)</div>
-<div class="line"><span class="lineno">  325</span>        {</div>
-<div class="line"><span class="lineno">  326</span>            packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(len+16);</div>
-<div class="line"><span class="lineno">  327</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a>;</div>
-<div class="line"><span class="lineno">  328</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  329</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  317</span>    {</div>
+<div class="line"><span class="lineno">  318</span>        <span class="keywordflow">if</span> (error)</div>
+<div class="line"><span class="lineno">  319</span>        {</div>
+<div class="line"><span class="lineno">  320</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  321</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  322</span>        }</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
+<div class="line"><span class="lineno">  325</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  326</span> </div>
+<div class="line"><span class="lineno">  327</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a5287bc1c7f82e3abcf3ee0d8daf8798b">WriteCompleted</a>(transferredBytes);</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a>&amp; packet = <a class="code hl_function" href="../../d4/d33/classSocket.html#a043c2ffaa4a78ad3a1bcefa3b3714746">GetReadBuffer</a>();</div>
 <div class="line"><span class="lineno">  330</span> </div>
-<div class="line"><span class="lineno">  331</span>        <span class="keyword">auto</span> remainingLen = packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>() - 16;</div>
-<div class="line"><span class="lineno">  332</span>        readPointer += 16; <span class="comment">// Skip strait to address.</span></div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>        <span class="keywordflow">switch</span> (addressFamily) {</div>
-<div class="line"><span class="lineno">  335</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a>:</div>
-<div class="line"><span class="lineno">  336</span>            {</div>
-<div class="line"><span class="lineno">  337</span>                <span class="keywordflow">if</span> (remainingLen &lt; 12)</div>
-<div class="line"><span class="lineno">  338</span>                {</div>
-<div class="line"><span class="lineno">  339</span>                    <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
-<div class="line"><span class="lineno">  340</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  341</span>                }</div>
-<div class="line"><span class="lineno">  342</span> </div>
-<div class="line"><span class="lineno">  343</span>                boost::asio::ip::address_v4::bytes_type b;</div>
-<div class="line"><span class="lineno">  344</span>                <span class="keyword">auto</span> addressSize = <span class="keyword">sizeof</span>(b);</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>                std::copy(readPointer, readPointer+addressSize, b.begin());</div>
-<div class="line"><span class="lineno">  347</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a> = boost::asio::ip::address_v4(b);</div>
+<div class="line"><span class="lineno">  331</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> minimumProxyProtocolV2Size = 28;</div>
+<div class="line"><span class="lineno">  332</span>        <span class="keywordflow">if</span> (packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>() &lt; minimumProxyProtocolV2Size)</div>
+<div class="line"><span class="lineno">  333</span>        {</div>
+<div class="line"><span class="lineno">  334</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
+<div class="line"><span class="lineno">  335</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  336</span>        }</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>* readPointer = packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>();</div>
+<div class="line"><span class="lineno">  339</span> </div>
+<div class="line"><span class="lineno">  340</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> signatureSize = 12;</div>
+<div class="line"><span class="lineno">  341</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> expectedSignature[signatureSize] = {0x0D, 0x0A, 0x0D, 0x0A, 0x00, 0x0D, 0x0A, 0x51, 0x55, 0x49, 0x54, 0x0A};</div>
+<div class="line"><span class="lineno">  342</span>        <span class="keywordflow">if</span> (memcmp(packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11">GetReadPointer</a>(), expectedSignature, signatureSize) != 0)</div>
+<div class="line"><span class="lineno">  343</span>        {</div>
+<div class="line"><span class="lineno">  344</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
+<div class="line"><span class="lineno">  345</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: received bad PROXY Protocol v2 signature for {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
+<div class="line"><span class="lineno">  346</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  347</span>        }</div>
 <div class="line"><span class="lineno">  348</span> </div>
-<div class="line"><span class="lineno">  349</span>                readPointer += 2 * addressSize; <span class="comment">// Skip server address.</span></div>
-<div class="line"><span class="lineno">  350</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a> = (readPointer[0] &lt;&lt; 8) | readPointer[1];</div>
+<div class="line"><span class="lineno">  349</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> version = (readPointer[signatureSize] &amp; 0xF0) &gt;&gt; 4;</div>
+<div class="line"><span class="lineno">  350</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> command = (readPointer[signatureSize] &amp; 0xF);</div>
 <div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  353</span>            }</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a>:</div>
-<div class="line"><span class="lineno">  356</span>            {</div>
-<div class="line"><span class="lineno">  357</span>                <span class="keywordflow">if</span> (remainingLen &lt; 36)</div>
-<div class="line"><span class="lineno">  358</span>                {</div>
-<div class="line"><span class="lineno">  359</span>                    <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
-<div class="line"><span class="lineno">  360</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  361</span>                }</div>
-<div class="line"><span class="lineno">  362</span> </div>
-<div class="line"><span class="lineno">  363</span>                boost::asio::ip::address_v6::bytes_type b;</div>
-<div class="line"><span class="lineno">  364</span>                <span class="keyword">auto</span> addressSize = <span class="keyword">sizeof</span>(b);</div>
-<div class="line"><span class="lineno">  365</span> </div>
-<div class="line"><span class="lineno">  366</span>                std::copy(readPointer, readPointer+addressSize, b.begin());</div>
-<div class="line"><span class="lineno">  367</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a> = boost::asio::ip::address_v6(b);</div>
-<div class="line"><span class="lineno">  368</span> </div>
-<div class="line"><span class="lineno">  369</span>                readPointer += 2 * addressSize; <span class="comment">// Skip server address.</span></div>
-<div class="line"><span class="lineno">  370</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a> = (readPointer[0] &lt;&lt; 8) | readPointer[1];</div>
-<div class="line"><span class="lineno">  371</span> </div>
-<div class="line"><span class="lineno">  372</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  373</span>            }</div>
+<div class="line"><span class="lineno">  352</span>        <span class="keywordflow">if</span> (version != 2)</div>
+<div class="line"><span class="lineno">  353</span>        {</div>
+<div class="line"><span class="lineno">  354</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
+<div class="line"><span class="lineno">  355</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: received bad PROXY Protocol v2 signature for {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
+<div class="line"><span class="lineno">  356</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  357</span>        }</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> addressFamily = readPointer[13];</div>
+<div class="line"><span class="lineno">  360</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> len = (readPointer[14] &lt;&lt; 8) | readPointer[15];</div>
+<div class="line"><span class="lineno">  361</span>        <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(len+16) &gt; packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>())</div>
+<div class="line"><span class="lineno">  362</span>        {</div>
+<div class="line"><span class="lineno">  363</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
+<div class="line"><span class="lineno">  364</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  365</span>        }</div>
+<div class="line"><span class="lineno">  366</span> </div>
+<div class="line"><span class="lineno">  367</span>        <span class="comment">// Connection created by a proxy itself (health checks?), ignore and do nothing.</span></div>
+<div class="line"><span class="lineno">  368</span>        <span class="keywordflow">if</span> (command == 0)</div>
+<div class="line"><span class="lineno">  369</span>        {</div>
+<div class="line"><span class="lineno">  370</span>            packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(len+16);</div>
+<div class="line"><span class="lineno">  371</span>            <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a>;</div>
+<div class="line"><span class="lineno">  372</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  373</span>        }</div>
 <div class="line"><span class="lineno">  374</span> </div>
-<div class="line"><span class="lineno">  375</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  376</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
-<div class="line"><span class="lineno">  377</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: unsupported address family type {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
-<div class="line"><span class="lineno">  378</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  379</span>        }</div>
-<div class="line"><span class="lineno">  380</span> </div>
-<div class="line"><span class="lineno">  381</span>        packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(len+16);</div>
-<div class="line"><span class="lineno">  382</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a>;</div>
-<div class="line"><span class="lineno">  383</span>    }</div>
+<div class="line"><span class="lineno">  375</span>        <span class="keyword">auto</span> remainingLen = packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>() - 16;</div>
+<div class="line"><span class="lineno">  376</span>        readPointer += 16; <span class="comment">// Skip strait to address.</span></div>
+<div class="line"><span class="lineno">  377</span> </div>
+<div class="line"><span class="lineno">  378</span>        <span class="keywordflow">switch</span> (addressFamily) {</div>
+<div class="line"><span class="lineno">  379</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a>:</div>
+<div class="line"><span class="lineno">  380</span>            {</div>
+<div class="line"><span class="lineno">  381</span>                <span class="keywordflow">if</span> (remainingLen &lt; 12)</div>
+<div class="line"><span class="lineno">  382</span>                {</div>
+<div class="line"><span class="lineno">  383</span>                    <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
+<div class="line"><span class="lineno">  384</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  385</span>                }</div>
+<div class="line"><span class="lineno">  386</span> </div>
+<div class="line"><span class="lineno">  387</span>                boost::asio::ip::address_v4::bytes_type b;</div>
+<div class="line"><span class="lineno">  388</span>                <span class="keyword">auto</span> addressSize = <span class="keyword">sizeof</span>(b);</div>
+<div class="line"><span class="lineno">  389</span> </div>
+<div class="line"><span class="lineno">  390</span>                std::copy(readPointer, readPointer+addressSize, b.begin());</div>
+<div class="line"><span class="lineno">  391</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a> = boost::asio::ip::address_v4(b);</div>
+<div class="line"><span class="lineno">  392</span> </div>
+<div class="line"><span class="lineno">  393</span>                readPointer += 2 * addressSize; <span class="comment">// Skip server address.</span></div>
+<div class="line"><span class="lineno">  394</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a> = (readPointer[0] &lt;&lt; 8) | readPointer[1];</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  397</span>            }</div>
+<div class="line"><span class="lineno">  398</span> </div>
+<div class="line"><span class="lineno">  399</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a>:</div>
+<div class="line"><span class="lineno">  400</span>            {</div>
+<div class="line"><span class="lineno">  401</span>                <span class="keywordflow">if</span> (remainingLen &lt; 36)</div>
+<div class="line"><span class="lineno">  402</span>                {</div>
+<div class="line"><span class="lineno">  403</span>                    <a class="code hl_function" href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">AsyncReadProxyHeader</a>();</div>
+<div class="line"><span class="lineno">  404</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  405</span>                }</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>                boost::asio::ip::address_v6::bytes_type b;</div>
+<div class="line"><span class="lineno">  408</span>                <span class="keyword">auto</span> addressSize = <span class="keyword">sizeof</span>(b);</div>
+<div class="line"><span class="lineno">  409</span> </div>
+<div class="line"><span class="lineno">  410</span>                std::copy(readPointer, readPointer+addressSize, b.begin());</div>
+<div class="line"><span class="lineno">  411</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a691b6826b99a376b5f09fb9461ebc76a">_remoteAddress</a> = boost::asio::ip::address_v6(b);</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>                readPointer += 2 * addressSize; <span class="comment">// Skip server address.</span></div>
+<div class="line"><span class="lineno">  414</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a3a90e7ac98df91df2cb0d34a63a82fc0">_remotePort</a> = (readPointer[0] &lt;&lt; 8) | readPointer[1];</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  417</span>            }</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  420</span>                <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a>;</div>
+<div class="line"><span class="lineno">  421</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::ProxyReadHeaderHandler: unsupported address family type {}&quot;</span>, <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string());</div>
+<div class="line"><span class="lineno">  422</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  423</span>        }</div>
+<div class="line"><span class="lineno">  424</span> </div>
+<div class="line"><span class="lineno">  425</span>        packet.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a4e1d57cb13b6e270e336a36e21959c94">ReadCompleted</a>(len+16);</div>
+<div class="line"><span class="lineno">  426</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a90e0ed7fcf294898d3d866e0c2293127">_proxyHeaderReadingState</a> = <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a>;</div>
+<div class="line"><span class="lineno">  427</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
-<div class="ttc" id="aSocket_8h_html_a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a></div><div class="ttdeci">@ PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</div><div class="ttdef"><b>Definition</b> Socket.h:64</div></div>
-<div class="ttc" id="aSocket_8h_html_a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a></div><div class="ttdeci">@ PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</div><div class="ttdef"><b>Definition</b> Socket.h:63</div></div>
-<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_FINISHED</div><div class="ttdef"><b>Definition</b> Socket.h:58</div></div>
-<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_FAILED</div><div class="ttdef"><b>Definition</b> Socket.h:59</div></div>
+<div class="ttc" id="aSocket_8h_html_a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a5b0f57dac80a77ad98bc0d371a22f699">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a></div><div class="ttdeci">@ PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</div><div class="ttdef"><b>Definition</b> Socket.h:65</div></div>
+<div class="ttc" id="aSocket_8h_html_a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a7ddce6d0420753babeb6258ada50eec1a9d87d0a8da10465b32fd9a322c2a8575">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a></div><div class="ttdeci">@ PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</div><div class="ttdef"><b>Definition</b> Socket.h:64</div></div>
+<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a2898c80db946e4ae677297c1954470fb">PROXY_HEADER_READING_STATE_FINISHED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_FINISHED</div><div class="ttdef"><b>Definition</b> Socket.h:59</div></div>
+<div class="ttc" id="aSocket_8h_html_aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f"><div class="ttname"><a href="../../da/d75/Socket_8h.html#aa514bb66fa404b5b180297bb005c3272a7a96033158689ba0590a86245f58922f">PROXY_HEADER_READING_STATE_FAILED</a></div><div class="ttdeci">@ PROXY_HEADER_READING_STATE_FAILED</div><div class="ttdef"><b>Definition</b> Socket.h:60</div></div>
 <div class="ttc" id="aclassMessageBuffer_html_a5287bc1c7f82e3abcf3ee0d8daf8798b"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html#a5287bc1c7f82e3abcf3ee0d8daf8798b">MessageBuffer::WriteCompleted</a></div><div class="ttdeci">void WriteCompleted(size_type bytes)</div><div class="ttdef"><b>Definition</b> MessageBuffer.h:62</div></div>
-<div class="ttc" id="aclassSocket_html_a043c2ffaa4a78ad3a1bcefa3b3714746"><div class="ttname"><a href="../../d4/d33/classSocket.html#a043c2ffaa4a78ad3a1bcefa3b3714746">Socket::GetReadBuffer</a></div><div class="ttdeci">MessageBuffer &amp; GetReadBuffer()</div><div class="ttdef"><b>Definition</b> Socket.h:223</div></div>
-<div class="ttc" id="aclassSocket_html_a27051d60024c654bcd2540df51cdb566"><div class="ttname"><a href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">Socket::AsyncReadProxyHeader</a></div><div class="ttdeci">void AsyncReadProxyHeader()</div><div class="ttdef"><b>Definition</b> Socket.h:133</div></div>
+<div class="ttc" id="aclassSocket_html_a043c2ffaa4a78ad3a1bcefa3b3714746"><div class="ttname"><a href="../../d4/d33/classSocket.html#a043c2ffaa4a78ad3a1bcefa3b3714746">Socket::GetReadBuffer</a></div><div class="ttdeci">MessageBuffer &amp; GetReadBuffer()</div><div class="ttdef"><b>Definition</b> Socket.h:261</div></div>
+<div class="ttc" id="aclassSocket_html_a27051d60024c654bcd2540df51cdb566"><div class="ttname"><a href="../../d4/d33/classSocket.html#a27051d60024c654bcd2540df51cdb566">Socket::AsyncReadProxyHeader</a></div><div class="ttdeci">void AsyncReadProxyHeader()</div><div class="ttdef"><b>Definition</b> Socket.h:155</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00489">Socket&lt; T &gt;::_proxyHeaderReadingState</a>, <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00477">Socket&lt; T &gt;::_remoteAddress</a>, <a class="el" href="../../#l00478">Socket&lt; T &gt;::_remotePort</a>, <a class="el" href="../../#l00133">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, <a class="el" href="../../#l00223">Socket&lt; T &gt;::GetReadBuffer()</a>, <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>, <a class="el" href="../../#l00110">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00063">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a>, <a class="el" href="../../#l00064">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a>, <a class="el" href="../../#l00059">PROXY_HEADER_READING_STATE_FAILED</a>, <a class="el" href="../../#l00058">PROXY_HEADER_READING_STATE_FINISHED</a>, <a class="el" href="../../#l00061">MessageBuffer::ReadCompleted()</a>, and <a class="el" href="../../#l00062">MessageBuffer::WriteCompleted()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00533">Socket&lt; T &gt;::_proxyHeaderReadingState</a>, <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00521">Socket&lt; T &gt;::_remoteAddress</a>, <a class="el" href="../../#l00522">Socket&lt; T &gt;::_remotePort</a>, <a class="el" href="../../#l00155">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00064">MessageBuffer::GetActiveSize()</a>, <a class="el" href="../../#l00261">Socket&lt; T &gt;::GetReadBuffer()</a>, <a class="el" href="../../#l00058">MessageBuffer::GetReadPointer()</a>, <a class="el" href="../../#l00132">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00064">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V4</a>, <a class="el" href="../../#l00065">PROXY_HEADER_ADDRESS_FAMILY_AND_PROTOCOL_TCP_V6</a>, <a class="el" href="../../#l00060">PROXY_HEADER_READING_STATE_FAILED</a>, <a class="el" href="../../#l00059">PROXY_HEADER_READING_STATE_FINISHED</a>, <a class="el" href="../../#l00061">MessageBuffer::ReadCompleted()</a>, and <a class="el" href="../../#l00062">MessageBuffer::WriteCompleted()</a>.</p>
 
 </div>
 </div>
@@ -1108,33 +1195,33 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  163</span>    {</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">IsClosed</a>())</div>
-<div class="line"><span class="lineno">  165</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>        std::size_t <span class="keyword">const</span> activeSize = buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>();</div>
-<div class="line"><span class="lineno">  168</span>        std::size_t <span class="keyword">const</span> queuedBytes = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.load(std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> &gt; 0 &amp;&amp;</div>
-<div class="line"><span class="lineno">  170</span>            (queuedBytes &gt; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> || activeSize &gt; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> - queuedBytes))</div>
-<div class="line"><span class="lineno">  171</span>        {</div>
-<div class="line"><span class="lineno">  172</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>,</div>
-<div class="line"><span class="lineno">  173</span>                <span class="stringliteral">&quot;Socket::QueuePacket: closing connection {} because write queue exceeded limit ({} + {} &gt; {} bytes)&quot;</span>,</div>
-<div class="line"><span class="lineno">  174</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(), queuedBytes, activeSize, <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a>);</div>
-<div class="line"><span class="lineno">  175</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  176</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  177</span>        }</div>
-<div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.push(std::move(buffer));</div>
-<div class="line"><span class="lineno">  180</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_add(activeSize, std::memory_order_relaxed);</div>
-<div class="line"><span class="lineno">  181</span> </div>
-<div class="line"><span class="lineno">  182</span><span class="preprocessor">#ifdef AC_SOCKET_USE_IOCP</span></div>
-<div class="line"><span class="lineno">  183</span>        <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
-<div class="line"><span class="lineno">  184</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  185</span>    }</div>
-<div class="ttc" id="aclassSocket_html_a15946299a14467987df31a6dbc726fc8"><div class="ttname"><a href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">Socket::_maxWriteQueueBytes</a></div><div class="ttdeci">std::size_t _maxWriteQueueBytes</div><div class="ttdef"><b>Definition</b> Socket.h:483</div></div>
-<div class="ttc" id="aclassSocket_html_a539bbcc90fda044e0f2fe552789b5c17"><div class="ttname"><a href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">Socket::IsClosed</a></div><div class="ttdeci">bool IsClosed() const</div><div class="ttdef"><b>Definition</b> Socket.h:190</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  185</span>    {</div>
+<div class="line"><span class="lineno">  186</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">IsClosed</a>())</div>
+<div class="line"><span class="lineno">  187</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  188</span> </div>
+<div class="line"><span class="lineno">  189</span>        std::size_t <span class="keyword">const</span> activeSize = buffer.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be">GetActiveSize</a>();</div>
+<div class="line"><span class="lineno">  190</span>        std::size_t <span class="keyword">const</span> queuedBytes = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.load(std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  191</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> &gt; 0 &amp;&amp;</div>
+<div class="line"><span class="lineno">  192</span>            (queuedBytes &gt; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> || activeSize &gt; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> - queuedBytes))</div>
+<div class="line"><span class="lineno">  193</span>        {</div>
+<div class="line"><span class="lineno">  194</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network&quot;</span>,</div>
+<div class="line"><span class="lineno">  195</span>                <span class="stringliteral">&quot;Socket::QueuePacket: closing connection {} because write queue exceeded limit ({} + {} &gt; {} bytes)&quot;</span>,</div>
+<div class="line"><span class="lineno">  196</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(), queuedBytes, activeSize, <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a>);</div>
+<div class="line"><span class="lineno">  197</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  198</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  199</span>        }</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.push(std::move(buffer));</div>
+<div class="line"><span class="lineno">  202</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a880efdbf891a8a0b5a50f6fa7fea4c06">_writeQueueBytes</a>.fetch_add(activeSize, std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span><span class="preprocessor">#ifdef AC_SOCKET_USE_IOCP</span></div>
+<div class="line"><span class="lineno">  205</span>        <a class="code hl_function" href="../../d4/d33/classSocket.html#abe1fda1e35b6ad5b4ea3a28681d8b1d1">AsyncProcessQueue</a>();</div>
+<div class="line"><span class="lineno">  206</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  207</span>    }</div>
+<div class="ttc" id="aclassSocket_html_a15946299a14467987df31a6dbc726fc8"><div class="ttname"><a href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">Socket::_maxWriteQueueBytes</a></div><div class="ttdeci">std::size_t _maxWriteQueueBytes</div><div class="ttdef"><b>Definition</b> Socket.h:527</div></div>
+<div class="ttc" id="aclassSocket_html_a539bbcc90fda044e0f2fe552789b5c17"><div class="ttname"><a href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">Socket::IsClosed</a></div><div class="ttdeci">bool IsClosed() const</div><div class="ttdef"><b>Definition</b> Socket.h:212</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00483">Socket&lt; T &gt;::_maxWriteQueueBytes</a>, <a class="el" href="../../#l00481">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00482">Socket&lt; T &gt;::_writeQueueBytes</a>, <a class="el" href="../../#l00229">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00110">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00190">Socket&lt; T &gt;::IsClosed()</a>, and <a class="el" href="../../#l00146">LOG_ERROR</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00527">Socket&lt; T &gt;::_maxWriteQueueBytes</a>, <a class="el" href="../../#l00525">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00526">Socket&lt; T &gt;::_writeQueueBytes</a>, <a class="el" href="../../#l00267">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00132">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, <a class="el" href="../../#l00212">Socket&lt; T &gt;::IsClosed()</a>, and <a class="el" href="../../#l00146">LOG_ERROR</a>.</p>
 
 </div>
 </div>
@@ -1165,7 +1252,7 @@ template&lt;class T &gt; </div>
 
 <p>Implemented in <a class="el" href="../../d8/df8/classAuthSession.html#ab454aea5dde8d1d80c1f899e731045a8">AuthSession</a>, and <a class="el" href="../../d2/d1b/classWorldSocket.html#aee1f0385b10a6985540576fa32efb32d">WorldSocket</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00260">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00298">Socket&lt; T &gt;::ReadHandlerInternal()</a>.</p>
 
 </div>
 </div>
@@ -1204,22 +1291,25 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  261</span>    {</div>
-<div class="line"><span class="lineno">  262</span>        <span class="keywordflow">if</span> (error)</div>
-<div class="line"><span class="lineno">  263</span>        {</div>
-<div class="line"><span class="lineno">  264</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
-<div class="line"><span class="lineno">  265</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  266</span>        }</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a5287bc1c7f82e3abcf3ee0d8daf8798b">WriteCompleted</a>(transferredBytes);</div>
-<div class="line"><span class="lineno">  269</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/d33/classSocket.html#a37457482e2a5b21acc433aa122a02e87">ReadHandler</a>() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5">SocketReadCallbackResult::KeepReading</a>)</div>
-<div class="line"><span class="lineno">  270</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#aa07b98bd510373e35257ed4a4898701c">AsyncRead</a>();</div>
-<div class="line"><span class="lineno">  271</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>    {</div>
+<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">if</span> (error)</div>
+<div class="line"><span class="lineno">  301</span>        {</div>
+<div class="line"><span class="lineno">  302</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  304</span>        }</div>
+<div class="line"><span class="lineno">  305</span> </div>
+<div class="line"><span class="lineno">  306</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#af6865d7d857579a362047017956440ca">IsOpen</a>())</div>
+<div class="line"><span class="lineno">  307</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">_readBuffer</a>.<a class="code hl_function" href="../../df/d9d/classMessageBuffer.html#a5287bc1c7f82e3abcf3ee0d8daf8798b">WriteCompleted</a>(transferredBytes);</div>
+<div class="line"><span class="lineno">  310</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/d33/classSocket.html#a37457482e2a5b21acc433aa122a02e87">ReadHandler</a>() == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5">SocketReadCallbackResult::KeepReading</a>)</div>
+<div class="line"><span class="lineno">  311</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#aa07b98bd510373e35257ed4a4898701c">AsyncRead</a>();</div>
+<div class="line"><span class="lineno">  312</span>    }</div>
 <div class="ttc" id="aSocket_8h_html_a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5">SocketReadCallbackResult::KeepReading</a></div><div class="ttdeci">@ KeepReading</div></div>
 <div class="ttc" id="aclassSocket_html_a37457482e2a5b21acc433aa122a02e87"><div class="ttname"><a href="../../d4/d33/classSocket.html#a37457482e2a5b21acc433aa122a02e87">Socket::ReadHandler</a></div><div class="ttdeci">virtual SocketReadCallbackResult ReadHandler()=0</div></div>
-<div class="ttc" id="aclassSocket_html_aa07b98bd510373e35257ed4a4898701c"><div class="ttname"><a href="../../d4/d33/classSocket.html#aa07b98bd510373e35257ed4a4898701c">Socket::AsyncRead</a></div><div class="ttdeci">void AsyncRead()</div><div class="ttdef"><b>Definition</b> Socket.h:120</div></div>
+<div class="ttc" id="aclassSocket_html_aa07b98bd510373e35257ed4a4898701c"><div class="ttname"><a href="../../d4/d33/classSocket.html#aa07b98bd510373e35257ed4a4898701c">Socket::AsyncRead</a></div><div class="ttdeci">void AsyncRead()</div><div class="ttdef"><b>Definition</b> Socket.h:142</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00480">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00120">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5">KeepReading</a>, <a class="el" href="../../d4/d33/classSocket.html#a37457482e2a5b21acc433aa122a02e87">Socket&lt; T &gt;::ReadHandler()</a>, and <a class="el" href="../../#l00062">MessageBuffer::WriteCompleted()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00524">Socket&lt; T &gt;::_readBuffer</a>, <a class="el" href="../../#l00142">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a0d4c2f1850364968984f50e42be91be5">KeepReading</a>, <a class="el" href="../../d4/d33/classSocket.html#a37457482e2a5b21acc433aa122a02e87">Socket&lt; T &gt;::ReadHandler()</a>, and <a class="el" href="../../#l00062">MessageBuffer::WriteCompleted()</a>.</p>
 
 </div>
 </div>
@@ -1248,11 +1338,11 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  193</span>{ <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> = maxWriteQueueBytes; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  215</span>{ <a class="code hl_variable" href="../../d4/d33/classSocket.html#a15946299a14467987df31a6dbc726fc8">_maxWriteQueueBytes</a> = maxWriteQueueBytes; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00483">Socket&lt; T &gt;::_maxWriteQueueBytes</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00527">Socket&lt; T &gt;::_maxWriteQueueBytes</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00095">WorldSocket::SetMaxSendQueueBytes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00096">WorldSocket::SetMaxSendQueueBytes()</a>.</p>
 
 </div>
 </div>
@@ -1281,16 +1371,47 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  250</span>    {</div>
-<div class="line"><span class="lineno">  251</span>        boost::system::error_code err;</div>
-<div class="line"><span class="lineno">  252</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.set_option(tcp::no_delay(enable), err);</div>
-<div class="line"><span class="lineno">  253</span> </div>
-<div class="line"><span class="lineno">  254</span>        <span class="keywordflow">if</span> (err)</div>
-<div class="line"><span class="lineno">  255</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::SetNoDelay: failed to set_option(boost::asio::ip::tcp::no_delay) for {} - {} ({})&quot;</span>,</div>
-<div class="line"><span class="lineno">  256</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(), err.value(), err.message());</div>
-<div class="line"><span class="lineno">  257</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  288</span>    {</div>
+<div class="line"><span class="lineno">  289</span>        boost::system::error_code err;</div>
+<div class="line"><span class="lineno">  290</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#a05fad5da80cfb8c885839b74123329a6">_socket</a>.set_option(tcp::no_delay(enable), err);</div>
+<div class="line"><span class="lineno">  291</span> </div>
+<div class="line"><span class="lineno">  292</span>        <span class="keywordflow">if</span> (err)</div>
+<div class="line"><span class="lineno">  293</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;Socket::SetNoDelay: failed to set_option(boost::asio::ip::tcp::no_delay) for {} - {} ({})&quot;</span>,</div>
+<div class="line"><span class="lineno">  294</span>                <a class="code hl_function" href="../../d4/d33/classSocket.html#a328c412cd257eebe6018d8f095d20cb6">GetRemoteIpAddress</a>().to_string(), err.value(), err.message());</div>
+<div class="line"><span class="lineno">  295</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00475">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00110">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, and <a class="el" href="../../#l00158">LOG_DEBUG</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00519">Socket&lt; T &gt;::_socket</a>, <a class="el" href="../../#l00132">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, and <a class="el" href="../../#l00158">LOG_DEBUG</a>.</p>
+
+</div>
+</div>
+<a id="a4c1baf7473d45903ef086fa7ac081da6" name="a4c1baf7473d45903ef086fa7ac081da6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c1baf7473d45903ef086fa7ac081da6">&#9670;&#160;</a></span>SetPreAuthTimeout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d4/d33/classSocket.html">Socket</a>&lt; T &gt;::SetPreAuthTimeout </td>
+          <td>(</td>
+          <td class="paramtype">std::chrono::milliseconds&#160;</td>
+          <td class="paramname"><em>timeout</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  217</span>{ <a class="code hl_variable" href="../../d4/d33/classSocket.html#a28600e5b9afb60ab9164e571950f1bc1">_preAuthTimeout</a> = timeout; }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00535">Socket&lt; T &gt;::_preAuthTimeout</a>.</p>
 
 </div>
 </div>
@@ -1349,28 +1470,50 @@ template&lt;class T &gt; </div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="../../d8/df8/classAuthSession.html#a60c796bbf2a8a4d52eb75bb7ae567c7d">AuthSession</a>, and <a class="el" href="../../d2/d1b/classWorldSocket.html#a1b11e808ff20d12fe3741fa2362d4e80">WorldSocket</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   90</span>    {</div>
-<div class="line"><span class="lineno">   91</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> state = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load();</div>
-<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">if</span> (state == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>)</div>
-<div class="line"><span class="lineno">   93</span>        {</div>
-<div class="line"><span class="lineno">   94</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   95</span>        }</div>
-<div class="line"><span class="lineno">   96</span> </div>
-<div class="line"><span class="lineno">   97</span><span class="preprocessor">#ifndef AC_SOCKET_USE_IOCP</span></div>
-<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> || (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty() &amp;&amp; state != <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>))</div>
-<div class="line"><span class="lineno">   99</span>        {</div>
-<div class="line"><span class="lineno">  100</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  101</span>        }</div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">for</span> (; <a class="code hl_function" href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">HandleQueue</a>();)</div>
-<div class="line"><span class="lineno">  104</span>            ;</div>
-<div class="line"><span class="lineno">  105</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  106</span> </div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  108</span>    }</div>
-<div class="ttc" id="aclassSocket_html_abfadec68920ead4693d2f5343738e580"><div class="ttname"><a href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">Socket::HandleQueue</a></div><div class="ttdeci">bool HandleQueue()</div><div class="ttdef"><b>Definition</b> Socket.h:415</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   91</span>    {</div>
+<div class="line"><span class="lineno">   92</span>        <a class="code hl_enumeration" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7">SocketState</a> state = <a class="code hl_variable" href="../../d4/d33/classSocket.html#a87a839ed939d2765499d81ff55585f2a">_state</a>.load();</div>
+<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">if</span> (state == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">SocketState::Closed</a>)</div>
+<div class="line"><span class="lineno">   94</span>        {</div>
+<div class="line"><span class="lineno">   95</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Cancel</a>();</div>
+<div class="line"><span class="lineno">   96</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   97</span>        }</div>
+<div class="line"><span class="lineno">   98</span> </div>
+<div class="line"><span class="lineno">   99</span><span class="preprocessor">#ifndef AC_SOCKET_USE_IOCP</span></div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> || (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty() &amp;&amp; state != <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>))</div>
+<div class="line"><span class="lineno">  101</span>        {</div>
+<div class="line"><span class="lineno">  102</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  103</span>        }</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty() &amp;&amp; state == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>)</div>
+<div class="line"><span class="lineno">  106</span>        {</div>
+<div class="line"><span class="lineno">  107</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  108</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Cancel</a>();</div>
+<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  110</span>        }</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">for</span> (; <a class="code hl_function" href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">HandleQueue</a>();)</div>
+<div class="line"><span class="lineno">  113</span>            ;</div>
+<div class="line"><span class="lineno">  114</span> </div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">IsClosed</a>())</div>
+<div class="line"><span class="lineno">  116</span>        {</div>
+<div class="line"><span class="lineno">  117</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Cancel</a>();</div>
+<div class="line"><span class="lineno">  118</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  119</span>        }</div>
+<div class="line"><span class="lineno">  120</span><span class="preprocessor">#else</span></div>
+<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> &amp;&amp; <a class="code hl_variable" href="../../d4/d33/classSocket.html#a56e1175a1c6d8dc62d7c06076ba37147">_writeQueue</a>.empty() &amp;&amp; state == <a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">SocketState::Closing</a>)</div>
+<div class="line"><span class="lineno">  122</span>        {</div>
+<div class="line"><span class="lineno">  123</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7e10e251e6a419b44d7e87339343c2a">CloseSocket</a>();</div>
+<div class="line"><span class="lineno">  124</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Cancel</a>();</div>
+<div class="line"><span class="lineno">  125</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  126</span>        }</div>
+<div class="line"><span class="lineno">  127</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  128</span> </div>
+<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  130</span>    }</div>
+<div class="ttc" id="aclassSocket_html_abfadec68920ead4693d2f5343738e580"><div class="ttname"><a href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">Socket::HandleQueue</a></div><div class="ttdeci">bool HandleQueue()</div><div class="ttdef"><b>Definition</b> Socket.h:459</div></div>
+<div class="ttc" id="aclassSocket_html_af7d784c3c72bd47e2be56974cd111071"><div class="ttname"><a href="../../d4/d33/classSocket.html#af7d784c3c72bd47e2be56974cd111071">Socket::Cancel</a></div><div class="ttdeci">void Cancel()</div><div class="ttdoc">Cancels pending async socket operations. Must only be called on the socket's network thread.</div><div class="ttdef"><b>Definition</b> Socket.h:227</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00487">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00485">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../#l00481">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, and <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00531">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00529">Socket&lt; T &gt;::_state</a>, <a class="el" href="../../#l00525">Socket&lt; T &gt;::_writeQueue</a>, <a class="el" href="../../#l00227">Socket&lt; T &gt;::Cancel()</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a03f4a47830f97377a35321051685071e">Closed</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../da/d75/Socket_8h.html#af8f6bcfe82815814726ab4f90ea013e7a5c8de6f894682fdb1786037b2040a26e">Closing</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00212">Socket&lt; T &gt;::IsClosed()</a>.</p>
 
 </div>
 </div>
@@ -1409,17 +1552,43 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  409</span>    {</div>
-<div class="line"><span class="lineno">  410</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  411</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">IsClosed</a>())</div>
-<div class="line"><span class="lineno">  412</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">HandleQueue</a>();</div>
-<div class="line"><span class="lineno">  413</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  453</span>    {</div>
+<div class="line"><span class="lineno">  454</span>        <a class="code hl_variable" href="../../d4/d33/classSocket.html#afd3e05d1d3f0079e2771558580a92ace">_isWritingAsync</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  455</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d4/d33/classSocket.html#a539bbcc90fda044e0f2fe552789b5c17">IsClosed</a>())</div>
+<div class="line"><span class="lineno">  456</span>            <a class="code hl_function" href="../../d4/d33/classSocket.html#abfadec68920ead4693d2f5343738e580">HandleQueue</a>();</div>
+<div class="line"><span class="lineno">  457</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00487">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00190">Socket&lt; T &gt;::IsClosed()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00531">Socket&lt; T &gt;::_isWritingAsync</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00212">Socket&lt; T &gt;::IsClosed()</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a4cde79ea580043125880fec2bccfb00b" name="a4cde79ea580043125880fec2bccfb00b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cde79ea580043125880fec2bccfb00b">&#9670;&#160;</a></span>_connectTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::chrono::steady_clock::time_point <a class="el" href="../../d4/d33/classSocket.html">Socket</a>&lt; T &gt;::_connectTime</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00219">Socket&lt; T &gt;::IsPreAuthTimedOut()</a>.</p>
+
+</div>
+</div>
 <a id="afd3e05d1d3f0079e2771558580a92ace" name="afd3e05d1d3f0079e2771558580a92ace"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afd3e05d1d3f0079e2771558580a92ace">&#9670;&#160;</a></span>_isWritingAsync</h2>
 
@@ -1442,7 +1611,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00229">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00089">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00408">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00267">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00452">Socket&lt; T &gt;::WriteHandlerWrapper()</a>.</p>
 
 </div>
 </div>
@@ -1467,10 +1636,37 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  483</span>{<a class="code hl_variable" href="../../d4/d33/classSocket.html#a208369c1cb12a1324548ba2ccce2c670">DEFAULT_MAX_WRITE_QUEUE_BYTES</a>};</div>
-<div class="ttc" id="aclassSocket_html_a208369c1cb12a1324548ba2ccce2c670"><div class="ttname"><a href="../../d4/d33/classSocket.html#a208369c1cb12a1324548ba2ccce2c670">Socket::DEFAULT_MAX_WRITE_QUEUE_BYTES</a></div><div class="ttdeci">static constexpr std::size_t DEFAULT_MAX_WRITE_QUEUE_BYTES</div><div class="ttdef"><b>Definition</b> Socket.h:71</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  527</span>{<a class="code hl_variable" href="../../d4/d33/classSocket.html#a208369c1cb12a1324548ba2ccce2c670">DEFAULT_MAX_WRITE_QUEUE_BYTES</a>};</div>
+<div class="ttc" id="aclassSocket_html_a208369c1cb12a1324548ba2ccce2c670"><div class="ttname"><a href="../../d4/d33/classSocket.html#a208369c1cb12a1324548ba2ccce2c670">Socket::DEFAULT_MAX_WRITE_QUEUE_BYTES</a></div><div class="ttdeci">static constexpr std::size_t DEFAULT_MAX_WRITE_QUEUE_BYTES</div><div class="ttdef"><b>Definition</b> Socket.h:72</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00193">Socket&lt; T &gt;::SetMaxWriteQueueBytes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00215">Socket&lt; T &gt;::SetMaxWriteQueueBytes()</a>.</p>
+
+</div>
+</div>
+<a id="a28600e5b9afb60ab9164e571950f1bc1" name="a28600e5b9afb60ab9164e571950f1bc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28600e5b9afb60ab9164e571950f1bc1">&#9670;&#160;</a></span>_preAuthTimeout</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::chrono::milliseconds <a class="el" href="../../d4/d33/classSocket.html">Socket</a>&lt; T &gt;::_preAuthTimeout {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  535</span>{0};</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00219">Socket&lt; T &gt;::IsPreAuthTimedOut()</a>, and <a class="el" href="../../#l00217">Socket&lt; T &gt;::SetPreAuthTimeout()</a>.</p>
 
 </div>
 </div>
@@ -1496,7 +1692,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00133">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00187">Socket&lt; T &gt;::GetProxyHeaderReadingState()</a>, and <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00155">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00209">Socket&lt; T &gt;::GetProxyHeaderReadingState()</a>, and <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
 
 </div>
 </div>
@@ -1522,7 +1718,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00120">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00133">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00148">Socket&lt; T &gt;::AsyncReadWithCallback()</a>, <a class="el" href="../../#l00223">Socket&lt; T &gt;::GetReadBuffer()</a>, <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00260">Socket&lt; T &gt;::ReadHandlerInternal()</a>, and <a class="el" href="../../#l00073">Socket&lt; T &gt;::Socket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00155">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00170">Socket&lt; T &gt;::AsyncReadWithCallback()</a>, <a class="el" href="../../#l00261">Socket&lt; T &gt;::GetReadBuffer()</a>, <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>, <a class="el" href="../../#l00298">Socket&lt; T &gt;::ReadHandlerInternal()</a>, and <a class="el" href="../../#l00074">Socket&lt; T &gt;::Socket()</a>.</p>
 
 </div>
 </div>
@@ -1548,7 +1744,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00110">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, and <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00132">Socket&lt; T &gt;::GetRemoteIpAddress()</a>, and <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
 
 </div>
 </div>
@@ -1574,7 +1770,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00115">Socket&lt; T &gt;::GetRemotePort()</a>, and <a class="el" href="../../#l00275">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00137">Socket&lt; T &gt;::GetRemotePort()</a>, and <a class="el" href="../../#l00316">Socket&lt; T &gt;::ProxyReadHeaderHandler()</a>.</p>
 
 </div>
 </div>
@@ -1600,7 +1796,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00229">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00120">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00133">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00148">Socket&lt; T &gt;::AsyncReadWithCallback()</a>, <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00249">Socket&lt; T &gt;::SetNoDelay()</a>, and <a class="el" href="../../#l00080">Socket&lt; T &gt;::~Socket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00267">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00142">Socket&lt; T &gt;::AsyncRead()</a>, <a class="el" href="../../#l00155">Socket&lt; T &gt;::AsyncReadProxyHeader()</a>, <a class="el" href="../../#l00170">Socket&lt; T &gt;::AsyncReadWithCallback()</a>, <a class="el" href="../../#l00227">Socket&lt; T &gt;::Cancel()</a>, <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00287">Socket&lt; T &gt;::SetNoDelay()</a>, and <a class="el" href="../../#l00081">Socket&lt; T &gt;::~Socket()</a>.</p>
 
 </div>
 </div>
@@ -1626,7 +1822,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00195">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00217">Socket&lt; T &gt;::DelayedCloseSocket()</a>, <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00190">Socket&lt; T &gt;::IsClosed()</a>, <a class="el" href="../../#l00189">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../#l00089">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00080">Socket&lt; T &gt;::~Socket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00233">Socket&lt; T &gt;::CloseSocket()</a>, <a class="el" href="../../#l00255">Socket&lt; T &gt;::DelayedCloseSocket()</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00212">Socket&lt; T &gt;::IsClosed()</a>, <a class="el" href="../../#l00211">Socket&lt; T &gt;::IsOpen()</a>, <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>, and <a class="el" href="../../#l00081">Socket&lt; T &gt;::~Socket()</a>.</p>
 
 </div>
 </div>
@@ -1652,7 +1848,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00229">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00089">Socket&lt; T &gt;::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00267">Socket&lt; T &gt;::AsyncProcessQueue()</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>, and <a class="el" href="../../#l00090">Socket&lt; T &gt;::Update()</a>.</p>
 
 </div>
 </div>
@@ -1677,9 +1873,9 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  482</span>{0};</div>
+<div class="fragment"><div class="line"><span class="lineno">  526</span>{0};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00192">Socket&lt; T &gt;::GetWriteQueueBytes()</a>, <a class="el" href="../../#l00415">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00162">Socket&lt; T &gt;::QueuePacket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00214">Socket&lt; T &gt;::GetWriteQueueBytes()</a>, <a class="el" href="../../#l00459">Socket&lt; T &gt;::HandleQueue()</a>, and <a class="el" href="../../#l00184">Socket&lt; T &gt;::QueuePacket()</a>.</p>
 
 </div>
 </div>
@@ -1716,7 +1912,7 @@ template&lt;class T &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d4/d33/classSocket.html">Socket</a></li>
-    <li class="footer">Generated on Tue Dec 8 2026 17:35:09 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 19:53:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -49,7 +49,13 @@ var zone__storm__peaks_8cpp =
       [ "SPELL_THUNDERING_STOMP", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda626925ba86f88514659778da36ed7122", null ],
       [ "SPELL_STORM_HAMMER", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda4fdbea404819b5f53d2fa2195205c8de", null ],
       [ "SPELL_SHATTERED_EYES", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda0ab0f58505a9df3f497f065b7b82c995", null ],
-      [ "SPELL_STORM_HAMMER_DUMMY", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36edac135fe33f063d714edde9a2a5c3216e4", null ]
+      [ "SPELL_STORM_HAMMER_DUMMY", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36edac135fe33f063d714edde9a2a5c3216e4", null ],
+      [ "SPELL_WARMING_UP", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda20a09063372eeed1b9c7808e6bb1f8d8", null ],
+      [ "TALK_EMOTE_REELS", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda67a5db17a74c71eb1851cedecd5a4b35", null ],
+      [ "TALK_EMOTE_LOSES_FOOTING", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda77e7b79e192deb1b6bfdf5f54c4f2683", null ],
+      [ "TALK_EMOTE_AGGRO", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda4293d9fb2f603ed47802f2e80da472e5", null ],
+      [ "TALK_EMOTE_PACE_QUICKENS", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda00a0a8ef2aba8f152a405323ad70e582", null ],
+      [ "TALK_EMOTE_ROARS", "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36edae24dddbd5dffd2dc192322ca5a26d863", null ]
     ] ],
     [ "eTimeLost", "dd/db2/zone__storm__peaks_8cpp.html#ae562cc946c36ab373babd16dad7493d7", [
       [ "NPC_TIME_LOST_PROTO_DRAKE", "dd/db2/zone__storm__peaks_8cpp.html#ae562cc946c36ab373babd16dad7493d7a5d38574cee111f6e50341380b20c0c26", null ],

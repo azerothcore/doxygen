@@ -1,5 +1,12 @@
 var classWarden =
 [
+    [ "HandshakeState", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0", [
+      [ "WaitingModuleReply", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9", null ],
+      [ "TransferringModule", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f", null ],
+      [ "WaitingHashResult", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd", null ],
+      [ "Ready", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b", null ],
+      [ "Failed", "db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca", null ]
+    ] ],
     [ "Warden", "db/d5c/classWarden.html#a03da361299bfb94003f9cfd2bd751f73", null ],
     [ "~Warden", "db/d5c/classWarden.html#affe98268403db8e661541e7cc2b4714c", null ],
     [ "ApplyPenalty", "db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6", null ],
@@ -11,6 +18,7 @@ var classWarden =
     [ "GetPayloadMgr", "db/d5c/classWarden.html#a00480a14958d2b3cffd2c29be090894e", null ],
     [ "HandleData", "db/d5c/classWarden.html#a8a627a1e0c10ec3ef5b566b9b21f8d69", null ],
     [ "HandleHashResult", "db/d5c/classWarden.html#afac740e6d1e2b7c9df4a282b43fa24b5", null ],
+    [ "HandlePacket", "db/d5c/classWarden.html#ad1b836c7328c9cb5d305b2c7766472ef", null ],
     [ "Init", "db/d5c/classWarden.html#acf842c95b7d7ab5eb5a4f539a487d449", null ],
     [ "InitializeModule", "db/d5c/classWarden.html#ab8bfafc802aa201500682bb39cee6e32", null ],
     [ "IsCheckInProgress", "db/d5c/classWarden.html#af79f135bbac6904b2f80485ae838f570", null ],
@@ -28,6 +36,7 @@ var classWarden =
     [ "_checkTimer", "db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c", null ],
     [ "_clientResponseTimer", "db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229", null ],
     [ "_dataSent", "db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a", null ],
+    [ "_handshakeState", "db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8", null ],
     [ "_initialized", "db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654", null ],
     [ "_inputCrypto", "db/d5c/classWarden.html#a2290a6e3a863b9a49941e7ecad9e2db7", null ],
     [ "_inputKey", "db/d5c/classWarden.html#a5949bd3821517bff75d1915ffdfd3e82", null ],

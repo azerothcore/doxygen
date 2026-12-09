@@ -1,5 +1,8 @@
 var NAVTREEINDEX48 =
 {
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a6b9058e7062c970438c79f08103c3c61":[7,0,11,27,2],
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a79b2d93c2929aaddac1004aed4ecdd85":[5,0,32,27,1],
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a79b2d93c2929aaddac1004aed4ecdd85":[7,0,11,27,1],
 "d1/dd4/Item_8h.html":[8,0,0,0,1,2,16,4,3],
 "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa":[8,0,0,0,1,2,16,4,3,10],
 "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585":[8,0,0,0,1,2,16,4,3,10,82],
@@ -246,8 +249,5 @@ var NAVTREEINDEX48 =
 "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aa1df9e85fd9caa7e9a3eaca54c0f5494":[8,0,0,0,1,3,9,11,44,1],
 "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246adea40db7f41c66b6468b60477e5469e6":[8,0,0,0,1,3,9,11,44,0],
 "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aef142cf9f2a11810eb7c5af834e0f5d6":[8,0,0,0,1,3,9,11,44,2],
-"d1/dd6/WorldSocket_8cpp.html":[8,0,0,0,1,2,39,9],
-"d1/dd6/WorldSocket_8cpp.html#a3ec87fe2f43cce4ee6bfb90744e72a0d":[8,0,0,0,1,2,39,9,2],
-"d1/dd7/structboss__yoggsaron.html":[7,0,808],
-"d1/dd7/structboss__yoggsaron.html#a0a11e2b828a90ca1ba72d7c19804e654":[7,0,808,15]
+"d1/dd6/WorldSocket_8cpp.html":[8,0,0,0,1,2,39,9]
 };

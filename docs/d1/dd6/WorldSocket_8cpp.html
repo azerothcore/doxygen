@@ -132,6 +132,7 @@ $(document).ready(function(){initNavTree('d1/dd6/WorldSocket_8cpp.html','../../'
 <code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSessionMgr.h</a>&quot;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
 <code>#include &lt;list&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;zlib.h&gt;</code><br />
@@ -188,67 +189,67 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
-<div class="line"><span class="lineno">   51</span>    z_stream c_stream;</div>
-<div class="line"><span class="lineno">   52</span> </div>
-<div class="line"><span class="lineno">   53</span>    c_stream.zalloc = (alloc_func)0;</div>
-<div class="line"><span class="lineno">   54</span>    c_stream.zfree = (free_func)0;</div>
-<div class="line"><span class="lineno">   55</span>    c_stream.opaque = (voidpf)0;</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    <span class="comment">// default Z_BEST_SPEED (1)</span></div>
-<div class="line"><span class="lineno">   58</span>    <span class="keywordtype">int</span> z_res = deflateInit(&amp;c_stream, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8d6c819ed576d421792df703a33d093e">CONFIG_COMPRESSION</a>));</div>
-<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
-<div class="line"><span class="lineno">   60</span>    {</div>
-<div class="line"><span class="lineno">   61</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflateInit) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
-<div class="line"><span class="lineno">   62</span>        *dst_size = 0;</div>
-<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   64</span>    }</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>    c_stream.next_out = (Bytef*)dst;</div>
-<div class="line"><span class="lineno">   67</span>    c_stream.avail_out = *dst_size;</div>
-<div class="line"><span class="lineno">   68</span>    c_stream.next_in = (Bytef*)src;</div>
-<div class="line"><span class="lineno">   69</span>    c_stream.avail_in = (uInt)src_size;</div>
-<div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>    z_res = deflate(&amp;c_stream, Z_NO_FLUSH);</div>
-<div class="line"><span class="lineno">   72</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
-<div class="line"><span class="lineno">   73</span>    {</div>
-<div class="line"><span class="lineno">   74</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
-<div class="line"><span class="lineno">   75</span>        *dst_size = 0;</div>
-<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   77</span>    }</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">if</span> (c_stream.avail_in != 0)</div>
-<div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate not greedy)&quot;</span>);</div>
-<div class="line"><span class="lineno">   82</span>        *dst_size = 0;</div>
-<div class="line"><span class="lineno">   83</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   84</span>    }</div>
-<div class="line"><span class="lineno">   85</span> </div>
-<div class="line"><span class="lineno">   86</span>    z_res = deflate(&amp;c_stream, Z_FINISH);</div>
-<div class="line"><span class="lineno">   87</span>    <span class="keywordflow">if</span> (z_res != Z_STREAM_END)</div>
-<div class="line"><span class="lineno">   88</span>    {</div>
-<div class="line"><span class="lineno">   89</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate should report Z_STREAM_END instead {} ({})&quot;</span>, z_res, zError(z_res));</div>
-<div class="line"><span class="lineno">   90</span>        *dst_size = 0;</div>
-<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   92</span>    }</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>    z_res = deflateEnd(&amp;c_stream);</div>
-<div class="line"><span class="lineno">   95</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
-<div class="line"><span class="lineno">   96</span>    {</div>
-<div class="line"><span class="lineno">   97</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflateEnd) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
-<div class="line"><span class="lineno">   98</span>        *dst_size = 0;</div>
-<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  100</span>    }</div>
-<div class="line"><span class="lineno">  101</span> </div>
-<div class="line"><span class="lineno">  102</span>    *dst_size = c_stream.total_out;</div>
-<div class="line"><span class="lineno">  103</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
+<div class="line"><span class="lineno">   52</span>    z_stream c_stream;</div>
+<div class="line"><span class="lineno">   53</span> </div>
+<div class="line"><span class="lineno">   54</span>    c_stream.zalloc = (alloc_func)0;</div>
+<div class="line"><span class="lineno">   55</span>    c_stream.zfree = (free_func)0;</div>
+<div class="line"><span class="lineno">   56</span>    c_stream.opaque = (voidpf)0;</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>    <span class="comment">// default Z_BEST_SPEED (1)</span></div>
+<div class="line"><span class="lineno">   59</span>    <span class="keywordtype">int</span> z_res = deflateInit(&amp;c_stream, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8d6c819ed576d421792df703a33d093e">CONFIG_COMPRESSION</a>));</div>
+<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
+<div class="line"><span class="lineno">   61</span>    {</div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflateInit) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
+<div class="line"><span class="lineno">   63</span>        *dst_size = 0;</div>
+<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   65</span>    }</div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>    c_stream.next_out = (Bytef*)dst;</div>
+<div class="line"><span class="lineno">   68</span>    c_stream.avail_out = *dst_size;</div>
+<div class="line"><span class="lineno">   69</span>    c_stream.next_in = (Bytef*)src;</div>
+<div class="line"><span class="lineno">   70</span>    c_stream.avail_in = (uInt)src_size;</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>    z_res = deflate(&amp;c_stream, Z_NO_FLUSH);</div>
+<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
+<div class="line"><span class="lineno">   74</span>    {</div>
+<div class="line"><span class="lineno">   75</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
+<div class="line"><span class="lineno">   76</span>        *dst_size = 0;</div>
+<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   78</span>    }</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>    <span class="keywordflow">if</span> (c_stream.avail_in != 0)</div>
+<div class="line"><span class="lineno">   81</span>    {</div>
+<div class="line"><span class="lineno">   82</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate not greedy)&quot;</span>);</div>
+<div class="line"><span class="lineno">   83</span>        *dst_size = 0;</div>
+<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   85</span>    }</div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>    z_res = deflate(&amp;c_stream, Z_FINISH);</div>
+<div class="line"><span class="lineno">   88</span>    <span class="keywordflow">if</span> (z_res != Z_STREAM_END)</div>
+<div class="line"><span class="lineno">   89</span>    {</div>
+<div class="line"><span class="lineno">   90</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflate should report Z_STREAM_END instead {} ({})&quot;</span>, z_res, zError(z_res));</div>
+<div class="line"><span class="lineno">   91</span>        *dst_size = 0;</div>
+<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   93</span>    }</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    z_res = deflateEnd(&amp;c_stream);</div>
+<div class="line"><span class="lineno">   96</span>    <span class="keywordflow">if</span> (z_res != Z_OK)</div>
+<div class="line"><span class="lineno">   97</span>    {</div>
+<div class="line"><span class="lineno">   98</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;entities.object&quot;</span>, <span class="stringliteral">&quot;Can&#39;t compress update packet (zlib: deflateEnd) Error code: {} ({})&quot;</span>, z_res, zError(z_res));</div>
+<div class="line"><span class="lineno">   99</span>        *dst_size = 0;</div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  101</span>    }</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>    *dst_size = c_stream.total_out;</div>
+<div class="line"><span class="lineno">  104</span>}</div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8d6c819ed576d421792df703a33d093e"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8d6c819ed576d421792df703a33d093e">CONFIG_COMPRESSION</a></div><div class="ttdeci">@ CONFIG_COMPRESSION</div><div class="ttdef"><b>Definition</b> WorldConfig.h:171</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00171">CONFIG_COMPRESSION</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00105">EncryptableAndCompressiblePacket::CompressIfNeeded()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00106">EncryptableAndCompressiblePacket::CompressIfNeeded()</a>.</p>
 
 </div>
 </div>
@@ -258,7 +259,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_315286625446b425c001eecd2b17ef1a.html">Server</a></li><li class="navelem"><a class="el" href="../../d1/dd6/WorldSocket_8cpp.html">WorldSocket.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 8 2026 17:34:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 19:52:35 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

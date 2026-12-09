@@ -3694,6 +3694,7 @@ var hierarchy =
     [ "RegularGrid2D< T, Node, NodeCreatorFunc, PositionFunc >", "db/d62/classRegularGrid2D.html", [
       [ "DynTreeImpl", "da/d8d/structDynTreeImpl.html", null ]
     ] ],
+    [ "WorldSession::RejectedPacketLogLimiter", "d6/df9/classWorldSession_1_1RejectedPacketLogLimiter.html", null ],
     [ "RepRewardRate", "d6/d6e/structRepRewardRate.html", null ],
     [ "RepSpilloverTemplate", "d7/db1/structRepSpilloverTemplate.html", null ],
     [ "ReputationMgr", "dd/db3/classReputationMgr.html", null ],
@@ -3703,6 +3704,7 @@ var hierarchy =
     [ "Acore::Asio::Resolver", "d9/dac/classAcore_1_1Asio_1_1Resolver.html", null ],
     [ "Acore::RespawnDo", "d3/d6d/classAcore_1_1RespawnDo.html", null ],
     [ "Map::RespawnEntry", "db/d2b/structMap_1_1RespawnEntry.html", null ],
+    [ "WorldSession::RejectedPacketLogLimiter::Result", "d1/d59/structWorldSession_1_1RejectedPacketLogLimiter_1_1Result.html", null ],
     [ "ResultIterator< T >", "dc/d21/structResultIterator.html", null ],
     [ "ResultSet", "d0/d92/classResultSet.html", null ],
     [ "RotfaceHeightCheck", "d3/d23/structRotfaceHeightCheck.html", null ],

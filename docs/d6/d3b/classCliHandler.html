@@ -300,6 +300,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a29884cdfd271e022362709b125e152f3 inherit pub_static_methods_classChatHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac1e660df0286be7cd7e97ed7ad6e3fe2 inherit pub_static_methods_classChatHandler" id="r_ac1e660df0286be7cd7e97ed7ad6e3fe2"><td class="memItemLeft" align="right" valign="top">static char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d38/classChatHandler.html#ac1e660df0286be7cd7e97ed7ad6e3fe2">LineFromMessage</a> (char *&amp;pos)</td></tr>
 <tr class="separator:ac1e660df0286be7cd7e97ed7ad6e3fe2 inherit pub_static_methods_classChatHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47871f18b5aaffee29f3b8deaee340bd inherit pub_static_methods_classChatHandler" id="r_a47871f18b5aaffee29f3b8deaee340bd"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d38/classChatHandler.html#a47871f18b5aaffee29f3b8deaee340bd">TrimTrailingIncompleteUtf8</a> (std::string &amp;str)</td></tr>
+<tr class="separator:a47871f18b5aaffee29f3b8deaee340bd inherit pub_static_methods_classChatHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classChatHandler"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classChatHandler')"><img src="../../closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="../../d6/d38/classChatHandler.html">ChatHandler</a></td></tr>
 <tr class="memitem:aae585fad45749fd46fa28d36fdad9760 inherit pro_methods_classChatHandler" id="r_aae585fad45749fd46fa28d36fdad9760"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d38/classChatHandler.html#aae585fad45749fd46fa28d36fdad9760">ChatHandler</a> ()</td></tr>
 <tr class="separator:aae585fad45749fd46fa28d36fdad9760 inherit pro_methods_classChatHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -354,9 +356,9 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  259</span>: <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>(callbackArg), <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(zprint) { }</div>
-<div class="ttc" id="aclassCliHandler_html_aa1fafd68fca180506cc15680b695db9e"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">CliHandler::m_callbackArg</a></div><div class="ttdeci">void * m_callbackArg</div><div class="ttdef"><b>Definition</b> Chat.h:275</div></div>
-<div class="ttc" id="aclassCliHandler_html_aadeaa84ce5d26951f506a2656c1d64d2"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">CliHandler::m_print</a></div><div class="ttdeci">Print * m_print</div><div class="ttdef"><b>Definition</b> Chat.h:276</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  263</span>: <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>(callbackArg), <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(zprint) { }</div>
+<div class="ttc" id="aclassCliHandler_html_aa1fafd68fca180506cc15680b695db9e"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">CliHandler::m_callbackArg</a></div><div class="ttdeci">void * m_callbackArg</div><div class="ttdef"><b>Definition</b> Chat.h:279</div></div>
+<div class="ttc" id="aclassCliHandler_html_aadeaa84ce5d26951f506a2656c1d64d2"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">CliHandler::m_print</a></div><div class="ttdeci">Print * m_print</div><div class="ttdef"><b>Definition</b> Chat.h:280</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -386,14 +388,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#ac910f883652c712f97b8db31fb4bd609">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  894</span>{</div>
-<div class="line"><span class="lineno">  895</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(entry);</div>
-<div class="line"><span class="lineno">  896</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  967</span>{</div>
+<div class="line"><span class="lineno">  968</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(entry);</div>
+<div class="line"><span class="lineno">  969</span>}</div>
 <div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1749</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01749">sObjectMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00921">GetNameLink()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00994">GetNameLink()</a>.</p>
 
 </div>
 </div>
@@ -432,9 +434,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#a050e5644f350519a1f3d564c84d31108">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  899</span>{</div>
-<div class="line"><span class="lineno">  900</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetModuleString(module, <span class="keywordtype">id</span>, <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332">LocaleConstant</a>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetDBCLocaleIndex()));</div>
-<div class="line"><span class="lineno">  901</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  972</span>{</div>
+<div class="line"><span class="lineno">  973</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetModuleString(module, <span class="keywordtype">id</span>, <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332">LocaleConstant</a>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetDBCLocaleIndex()));</div>
+<div class="line"><span class="lineno">  974</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332">LocaleConstant</a></div><div class="ttdeci">LocaleConstant</div><div class="ttdef"><b>Definition</b> Common.h:125</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01749">sObjectMgr</a>.</p>
@@ -465,13 +467,13 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#a0e2b0a9da9e25f17c2f995505eeea940">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  922</span>{</div>
-<div class="line"><span class="lineno">  923</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/d3b/classCliHandler.html#ab12ec41c55bc5f92461abff538a76b66">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa012cb9ca2063fe13199f511675130927">LANG_CONSOLE_COMMAND</a>);</div>
-<div class="line"><span class="lineno">  924</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  995</span>{</div>
+<div class="line"><span class="lineno">  996</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/d3b/classCliHandler.html#ab12ec41c55bc5f92461abff538a76b66">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa012cb9ca2063fe13199f511675130927">LANG_CONSOLE_COMMAND</a>);</div>
+<div class="line"><span class="lineno">  997</span>}</div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa012cb9ca2063fe13199f511675130927"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa012cb9ca2063fe13199f511675130927">LANG_CONSOLE_COMMAND</a></div><div class="ttdeci">@ LANG_CONSOLE_COMMAND</div><div class="ttdef"><b>Definition</b> Language.h:216</div></div>
-<div class="ttc" id="aclassCliHandler_html_ab12ec41c55bc5f92461abff538a76b66"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#ab12ec41c55bc5f92461abff538a76b66">CliHandler::GetAcoreString</a></div><div class="ttdeci">std::string GetAcoreString(uint32 entry) const override</div><div class="ttdef"><b>Definition</b> Chat.cpp:893</div></div>
+<div class="ttc" id="aclassCliHandler_html_ab12ec41c55bc5f92461abff538a76b66"><div class="ttname"><a href="../../d6/d3b/classCliHandler.html#ab12ec41c55bc5f92461abff538a76b66">CliHandler::GetAcoreString</a></div><div class="ttdeci">std::string GetAcoreString(uint32 entry) const override</div><div class="ttdef"><b>Definition</b> Chat.cpp:966</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00893">GetAcoreString()</a>, and <a class="el" href="../../#l00216">LANG_CONSOLE_COMMAND</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00966">GetAcoreString()</a>, and <a class="el" href="../../#l00216">LANG_CONSOLE_COMMAND</a>.</p>
 
 </div>
 </div>
@@ -499,9 +501,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#a6cfa4cd171866cacb272e996aa75e487">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  977</span>{</div>
-<div class="line"><span class="lineno">  978</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDefaultDbcLocale();</div>
-<div class="line"><span class="lineno">  979</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1050</span>{</div>
+<div class="line"><span class="lineno"> 1051</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDefaultDbcLocale();</div>
+<div class="line"><span class="lineno"> 1052</span>}</div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00337">sWorld</a>.</p>
@@ -532,9 +534,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#a8621cc03a3c12dcad208c11a9402c1c6">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  982</span>{</div>
-<div class="line"><span class="lineno">  983</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetDBCLocaleIndex();</div>
-<div class="line"><span class="lineno">  984</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1055</span>{</div>
+<div class="line"><span class="lineno"> 1056</span>    <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetDBCLocaleIndex();</div>
+<div class="line"><span class="lineno"> 1057</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01749">sObjectMgr</a>.</p>
 
@@ -564,9 +566,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#a85e675a33e68c0a03d12797ce8647c7c">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  987</span>{</div>
-<div class="line"><span class="lineno">  988</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  989</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1060</span>{</div>
+<div class="line"><span class="lineno"> 1061</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1062</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -595,9 +597,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#acfb8fb0453dd4025de15a909f78b206c">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  927</span>{</div>
-<div class="line"><span class="lineno">  928</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  929</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1000</span>{</div>
+<div class="line"><span class="lineno"> 1001</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1002</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -626,19 +628,19 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#ab4ff10db3aa0048ff04bad699507869c">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  910</span>{</div>
-<div class="line"><span class="lineno">  911</span>    <span class="keywordflow">if</span> (str.empty())</div>
-<div class="line"><span class="lineno">  912</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  913</span> </div>
-<div class="line"><span class="lineno">  914</span>    <span class="comment">// Console allows using commands both with and without leading indicator</span></div>
-<div class="line"><span class="lineno">  915</span>    <span class="keywordflow">if</span> (str[0] == <span class="charliteral">&#39;.&#39;</span> || str[0] == <span class="charliteral">&#39;!&#39;</span>)</div>
-<div class="line"><span class="lineno">  916</span>        str = str.substr(1);</div>
-<div class="line"><span class="lineno">  917</span> </div>
-<div class="line"><span class="lineno">  918</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/d38/classChatHandler.html#adb2eb23afa00d3651e0c8ca426e76cd6">_ParseCommands</a>(str);</div>
-<div class="line"><span class="lineno">  919</span>}</div>
-<div class="ttc" id="aclassChatHandler_html_adb2eb23afa00d3651e0c8ca426e76cd6"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#adb2eb23afa00d3651e0c8ca426e76cd6">ChatHandler::_ParseCommands</a></div><div class="ttdeci">bool _ParseCommands(std::string_view text)</div><div class="ttdef"><b>Definition</b> Chat.cpp:236</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  983</span>{</div>
+<div class="line"><span class="lineno">  984</span>    <span class="keywordflow">if</span> (str.empty())</div>
+<div class="line"><span class="lineno">  985</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  986</span> </div>
+<div class="line"><span class="lineno">  987</span>    <span class="comment">// Console allows using commands both with and without leading indicator</span></div>
+<div class="line"><span class="lineno">  988</span>    <span class="keywordflow">if</span> (str[0] == <span class="charliteral">&#39;.&#39;</span> || str[0] == <span class="charliteral">&#39;!&#39;</span>)</div>
+<div class="line"><span class="lineno">  989</span>        str = str.substr(1);</div>
+<div class="line"><span class="lineno">  990</span> </div>
+<div class="line"><span class="lineno">  991</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d6/d38/classChatHandler.html#adb2eb23afa00d3651e0c8ca426e76cd6">_ParseCommands</a>(str);</div>
+<div class="line"><span class="lineno">  992</span>}</div>
+<div class="ttc" id="aclassChatHandler_html_adb2eb23afa00d3651e0c8ca426e76cd6"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#adb2eb23afa00d3651e0c8ca426e76cd6">ChatHandler::_ParseCommands</a></div><div class="ttdeci">bool _ParseCommands(std::string_view text)</div><div class="ttdef"><b>Definition</b> Chat.cpp:309</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00236">ChatHandler::_ParseCommands()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00309">ChatHandler::_ParseCommands()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l01724">World::ProcessCliCommands()</a>.</p>
 
@@ -679,12 +681,12 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d38/classChatHandler.html#ac1ed346507097817b3f8e00f0ae657a0">ChatHandler</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  904</span>{</div>
-<div class="line"><span class="lineno">  905</span>    <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(<a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>, str);</div>
-<div class="line"><span class="lineno">  906</span>    <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(<a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>, <span class="stringliteral">&quot;\r\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  907</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  977</span>{</div>
+<div class="line"><span class="lineno">  978</span>    <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(<a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>, str);</div>
+<div class="line"><span class="lineno">  979</span>    <a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aadeaa84ce5d26951f506a2656c1d64d2">m_print</a>(<a class="code hl_variable" href="../../d6/d3b/classCliHandler.html#aa1fafd68fca180506cc15680b695db9e">m_callbackArg</a>, <span class="stringliteral">&quot;\r\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  980</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00275">m_callbackArg</a>, and <a class="el" href="../../#l00276">m_print</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00279">m_callbackArg</a>, and <a class="el" href="../../#l00280">m_print</a>.</p>
 
 </div>
 </div>
@@ -709,7 +711,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00903">SendSysMessage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00976">SendSysMessage()</a>.</p>
 
 </div>
 </div>
@@ -733,7 +735,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00903">SendSysMessage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00976">SendSysMessage()</a>.</p>
 
 </div>
 </div>
@@ -747,7 +749,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/d3b/classCliHandler.html">CliHandler</a></li>
-    <li class="footer">Generated on Tue Dec 8 2026 17:34:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 19:52:54 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

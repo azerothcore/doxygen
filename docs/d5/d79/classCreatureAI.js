@@ -61,6 +61,8 @@ var classCreatureAI =
     [ "OnTeleportUnreacheablePlayer", "d5/d79/classCreatureAI.html#afa92eeb50af35d0c7ab49c90509d0a57", null ],
     [ "OwnerAttacked", "d5/d79/classCreatureAI.html#a48a05eee4e4b8bf6a6256368bb7bcb5e", null ],
     [ "OwnerAttackedBy", "d5/d79/classCreatureAI.html#ab55568d181b4b424e51293f6e8618807", null ],
+    [ "OwnerChangedPetReactState", "d5/d79/classCreatureAI.html#a42bb29ff0f520e0f6c5f703f47a0b1b3", null ],
+    [ "OwnerCommandedPet", "d5/d79/classCreatureAI.html#abcf4801ca871089b2ed4550c23cb1143", null ],
     [ "PassengerBoarded", "d5/d79/classCreatureAI.html#ac5f77a4717d02695e089042fa12f5c1e", null ],
     [ "PathEndReached", "d5/d79/classCreatureAI.html#a7f8df8722e2c7f1cc29875db3f27d9fd", null ],
     [ "PetStopAttack", "d5/d79/classCreatureAI.html#ae16f47644ea272cf4ba3aa5f6c7256ee", null ],

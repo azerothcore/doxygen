@@ -1,5 +1,8 @@
 var NAVTREEINDEX46 =
 {
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaabaf4e1cc28b587b76690edc4e5738fb":[8,0,0,0,1,2,3,2,5,16,42],
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaacd86506f23ffef5327e4d747f1c82bb":[8,0,0,0,1,2,3,2,5,16,47],
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaacf291aa22d320776664fc49e057aae6":[8,0,0,0,1,2,3,2,5,16,181],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaaeb0a6bcd65122e2de28034f08baa7a7":[8,0,0,0,1,2,3,2,5,16,31],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaaf59e3054ca8582e258de99e02a156f9":[8,0,0,0,1,2,3,2,5,16,173],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaaf71d3ce4f2654e5fc036f6328aa5844":[8,0,0,0,1,2,3,2,5,16,99],
@@ -234,8 +237,8 @@ var NAVTREEINDEX46 =
 "d1/dc3/classspell__gluth__decimate.html#afa9d5c6fd0666a7fa1a6f4d5acabe782":[7,0,3220,0],
 "d1/dc3/structAcore_1_1dependant__false.html":[5,0,0,62],
 "d1/dc3/structAcore_1_1dependant__false.html":[7,0,0,50],
-"d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[7,0,0,50,0],
 "d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[5,0,0,62,0],
+"d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[7,0,0,50,0],
 "d1/dc3/struct__Spell.html":[7,0,17],
 "d1/dc3/struct__Spell.html#a16909465a3a20dbab6e3ca2e3c807f17":[7,0,17,2],
 "d1/dc3/struct__Spell.html#a39657ff9e561a3c86a671f7b3c78ef98":[7,0,17,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX46 =
 "d1/dc3/struct__Spell.html#af6973a8a9a258a87a916bcd431c33d8d":[7,0,17,4],
 "d1/dc4/Channel_8cpp.html":[8,0,0,0,1,2,11,0,0],
 "d1/dc4/structFormationInfo.html":[7,0,1100],
-"d1/dc4/structFormationInfo.html#a3b59ee5129e208cc3df407a921362393":[7,0,1100,3],
-"d1/dc4/structFormationInfo.html#a84298ff533bebc633689742c7f9299ae":[7,0,1100,6],
-"d1/dc4/structFormationInfo.html#a928ce7047d511c316a5367faf7f96673":[7,0,1100,2],
-"d1/dc4/structFormationInfo.html#acc308b497de18211b99eec4311b256a4":[7,0,1100,7]
+"d1/dc4/structFormationInfo.html#a3b59ee5129e208cc3df407a921362393":[7,0,1100,3]
 };

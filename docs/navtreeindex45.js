@@ -1,6 +1,9 @@
 var NAVTREEINDEX45 =
 {
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[7,0,0,84,0],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[5,0,0,96,0],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#af27a870fb654a130bf1e4ac1472fdffc":[5,0,0,96,4],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#af27a870fb654a130bf1e4ac1472fdffc":[7,0,0,84,4],
 "d1/dc1/classnpc__anachronos__the__ancient.html":[7,0,1648],
 "d1/dc1/classnpc__anachronos__the__ancient.html#a345c801231907d98f2ab2425b1d35cbc":[7,0,1648,2],
 "d1/dc1/classnpc__anachronos__the__ancient.html#a720884359886e6f881190471005f4cfc":[7,0,1648,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX45 =
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9f776489dc53e46a169aac7570ca5eff":[8,0,0,0,1,2,3,2,5,16,141],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa049a3bc085d7c444769e9ef4fed84b8":[8,0,0,0,1,2,3,2,5,16,59],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa38ed4cf3a3e1f6009755b2cd6b6a904":[8,0,0,0,1,2,3,2,5,16,137],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa71495c92815c4b64db665826c8b9968":[8,0,0,0,1,2,3,2,5,16,20],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaabaf4e1cc28b587b76690edc4e5738fb":[8,0,0,0,1,2,3,2,5,16,42],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaacd86506f23ffef5327e4d747f1c82bb":[8,0,0,0,1,2,3,2,5,16,47],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaacf291aa22d320776664fc49e057aae6":[8,0,0,0,1,2,3,2,5,16,181]
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa71495c92815c4b64db665826c8b9968":[8,0,0,0,1,2,3,2,5,16,20]
 };

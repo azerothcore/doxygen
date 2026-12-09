@@ -1,5 +1,7 @@
 var WorldSession_8h =
 [
+    [ "WorldSession::RejectedPacketLogLimiter", "d6/df9/classWorldSession_1_1RejectedPacketLogLimiter.html", "d6/df9/classWorldSession_1_1RejectedPacketLogLimiter" ],
+    [ "WorldSession::RejectedPacketLogLimiter::Result", "d1/d59/structWorldSession_1_1RejectedPacketLogLimiter_1_1Result.html", "d1/d59/structWorldSession_1_1RejectedPacketLogLimiter_1_1Result" ],
     [ "WorldSession::DosProtection", "d5/d08/classWorldSession_1_1DosProtection.html", "d5/d08/classWorldSession_1_1DosProtection" ],
     [ "GLOBAL_CACHE_MASK", "d2/dec/group__u2w.html#gabaf56bd86a496e0886a553118d6ffb08", null ],
     [ "NUM_ACCOUNT_DATA_TYPES", "d2/dec/group__u2w.html#gafb353aeb5e84007c9b55aa50ba6e3ddc", null ],

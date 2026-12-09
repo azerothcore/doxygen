@@ -54,5 +54,6 @@ var classWorldSocket =
     [ "_worldSessionLock", "d2/d1b/classWorldSocket.html#adc472d4cbd4e523fec08693480e88904", null ],
     [ "DEFAULT_MAX_RECV_QUEUE_BYTES", "d2/d1b/classWorldSocket.html#a35033e54a921ca1373cb48b84c93a152", null ],
     [ "DEFAULT_MAX_RECV_QUEUE_PACKETS", "d2/d1b/classWorldSocket.html#aa8b3e632b85046f947497fb7e730e5d7", null ],
-    [ "DEFAULT_MAX_SEND_QUEUE_BYTES", "d2/d1b/classWorldSocket.html#a46e3fe2d6bd7d8f3fa301d609914c848", null ]
+    [ "DEFAULT_MAX_SEND_QUEUE_BYTES", "d2/d1b/classWorldSocket.html#a46e3fe2d6bd7d8f3fa301d609914c848", null ],
+    [ "DEFAULT_PRE_AUTH_TIMEOUT", "d2/d1b/classWorldSocket.html#a1a507d613d7a3cda02d063bd731e2c83", null ]
 ];

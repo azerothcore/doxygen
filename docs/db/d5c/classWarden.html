@@ -109,6 +109,7 @@ $(document).ready(function(){initNavTree('db/d5c/classWarden.html','../../'); in
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pri-types">Private Types</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="../../d6/d10/classWarden-members.html">List of all members</a>  </div>
@@ -160,6 +161,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aaa0f7ae79a6d556be416db3618de5205"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a672b7fbce362f9a220547cfd435c32ac" id="r_a672b7fbce362f9a220547cfd435c32ac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#a672b7fbce362f9a220547cfd435c32ac">RequestModule</a> ()</td></tr>
 <tr class="separator:a672b7fbce362f9a220547cfd435c32ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1b836c7328c9cb5d305b2c7766472ef" id="r_ad1b836c7328c9cb5d305b2c7766472ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#ad1b836c7328c9cb5d305b2c7766472ef">HandlePacket</a> (<a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> &amp;recvData)</td></tr>
+<tr class="separator:ad1b836c7328c9cb5d305b2c7766472ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a05eb38fbef6832e25febbb9816ad58fc" id="r_a05eb38fbef6832e25febbb9816ad58fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> const diff)</td></tr>
 <tr class="separator:a05eb38fbef6832e25febbb9816ad58fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1e558aa0a1471397094853ba61c11f32" id="r_a1e558aa0a1471397094853ba61c11f32"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#a1e558aa0a1471397094853ba61c11f32">DecryptData</a> (<a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> *buffer, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> length)</td></tr>
@@ -177,6 +180,22 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a9c50637f4a3b27de83ba64b1e4067a9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6327ec057f90a964e8c48eff3de994e" id="r_ae6327ec057f90a964e8c48eff3de994e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#ae6327ec057f90a964e8c48eff3de994e">BuildChecksum</a> (<a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> const *data, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> length)</td></tr>
 <tr class="separator:ae6327ec057f90a964e8c48eff3de994e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-types" name="pri-types"></a>
+Private Types</h2></td></tr>
+<tr class="memitem:a7895fb90f6a3e28c85b264b0f319efd0" id="r_a7895fb90f6a3e28c85b264b0f319efd0"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0">HandshakeState</a> : uint8 { <br />
+&#160;&#160;<a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">WaitingModuleReply</a>
+, <br />
+&#160;&#160;<a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">TransferringModule</a>
+, <br />
+&#160;&#160;<a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">WaitingHashResult</a>
+, <br />
+&#160;&#160;<a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">Ready</a>
+, <br />
+&#160;&#160;<a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a>
+<br />
+ }</td></tr>
+<tr class="separator:a7895fb90f6a3e28c85b264b0f319efd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -210,6 +229,8 @@ Private Attributes</h2></td></tr>
 <tr class="separator:a97082594839d6393adc59cfd553e6219"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4bb614b2dcabf334bee33142dd99ead3" id="r_a4bb614b2dcabf334bee33142dd99ead3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#a4bb614b2dcabf334bee33142dd99ead3">_interruptCounter</a> = 0</td></tr>
 <tr class="separator:a4bb614b2dcabf334bee33142dd99ead3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf1aedbae3150fe295322495199b33f8" id="r_abf1aedbae3150fe295322495199b33f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0">HandshakeState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">HandshakeState::WaitingModuleReply</a></td></tr>
+<tr class="separator:abf1aedbae3150fe295322495199b33f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -219,7 +240,49 @@ Friends</h2></td></tr>
 <tr class="separator:ac5a815f5f6527a3588c6cd138a02f7d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"></div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="a7895fb90f6a3e28c85b264b0f319efd0" name="a7895fb90f6a3e28c85b264b0f319efd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7895fb90f6a3e28c85b264b0f319efd0">&#9670;&#160;</a></span>HandshakeState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0">Warden::HandshakeState</a> : <a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9" name="a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9"></a>WaitingModuleReply&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f" name="a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f"></a>TransferringModule&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd" name="a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd"></a>WaitingHashResult&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b" name="a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b"></a>Ready&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca" name="a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca"></a>Failed&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
+<div class="line"><span class="lineno">  142</span>        <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">WaitingModuleReply</a>,</div>
+<div class="line"><span class="lineno">  143</span>        <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">TransferringModule</a>,</div>
+<div class="line"><span class="lineno">  144</span>        <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">WaitingHashResult</a>,</div>
+<div class="line"><span class="lineno">  145</span>        <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">Ready</a>,</div>
+<div class="line"><span class="lineno">  146</span>        <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a></div>
+<div class="line"><span class="lineno">  147</span>    };</div>
+<div class="ttc" id="aclassWarden_html_a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">Warden::HandshakeState::WaitingHashResult</a></div><div class="ttdeci">@ WaitingHashResult</div></div>
+<div class="ttc" id="aclassWarden_html_a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">Warden::HandshakeState::TransferringModule</a></div><div class="ttdeci">@ TransferringModule</div></div>
+<div class="ttc" id="aclassWarden_html_a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca">Warden::HandshakeState::Failed</a></div><div class="ttdeci">@ Failed</div></div>
+<div class="ttc" id="aclassWarden_html_a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">Warden::HandshakeState::Ready</a></div><div class="ttdeci">@ Ready</div></div>
+<div class="ttc" id="aclassWarden_html_a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">Warden::HandshakeState::WaitingModuleReply</a></div><div class="ttdeci">@ WaitingModuleReply</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a03da361299bfb94003f9cfd2bd751f73" name="a03da361299bfb94003f9cfd2bd751f73"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a03da361299bfb94003f9cfd2bd751f73">&#9670;&#160;</a></span>Warden()</h2>
 
@@ -241,19 +304,19 @@ Friends</h2></td></tr>
 <div class="line"><span class="lineno">   35</span>    memset(<a class="code hl_variable" href="../../db/d5c/classWarden.html#a5df981bbab9e8d8bb4bd57830b9f0ecb">_outputKey</a>, 0, <span class="keyword">sizeof</span>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#a5df981bbab9e8d8bb4bd57830b9f0ecb">_outputKey</a>));</div>
 <div class="line"><span class="lineno">   36</span>    memset(<a class="code hl_variable" href="../../db/d5c/classWarden.html#a64c5aff3e071b8190fcf5aa3f4e61d0c">_seed</a>, 0, <span class="keyword">sizeof</span>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#a64c5aff3e071b8190fcf5aa3f4e61d0c">_seed</a>));</div>
 <div class="line"><span class="lineno">   37</span>}</div>
-<div class="ttc" id="aclassWarden_html_a1b578b6824a704c33e136c5d2fa0241c"><div class="ttname"><a href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">Warden::_checkTimer</a></div><div class="ttdeci">uint32 _checkTimer</div><div class="ttdef"><b>Definition</b> Warden.h:145</div></div>
-<div class="ttc" id="aclassWarden_html_a26834a0b56572c83ddf665ba5feb3229"><div class="ttname"><a href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">Warden::_clientResponseTimer</a></div><div class="ttdeci">uint32 _clientResponseTimer</div><div class="ttdef"><b>Definition</b> Warden.h:146</div></div>
-<div class="ttc" id="aclassWarden_html_a5949bd3821517bff75d1915ffdfd3e82"><div class="ttname"><a href="../../db/d5c/classWarden.html#a5949bd3821517bff75d1915ffdfd3e82">Warden::_inputKey</a></div><div class="ttdeci">uint8 _inputKey[16]</div><div class="ttdef"><b>Definition</b> Warden.h:140</div></div>
-<div class="ttc" id="aclassWarden_html_a5df981bbab9e8d8bb4bd57830b9f0ecb"><div class="ttname"><a href="../../db/d5c/classWarden.html#a5df981bbab9e8d8bb4bd57830b9f0ecb">Warden::_outputKey</a></div><div class="ttdeci">uint8 _outputKey[16]</div><div class="ttdef"><b>Definition</b> Warden.h:141</div></div>
-<div class="ttc" id="aclassWarden_html_a64c5aff3e071b8190fcf5aa3f4e61d0c"><div class="ttname"><a href="../../db/d5c/classWarden.html#a64c5aff3e071b8190fcf5aa3f4e61d0c">Warden::_seed</a></div><div class="ttdeci">uint8 _seed[16]</div><div class="ttdef"><b>Definition</b> Warden.h:142</div></div>
-<div class="ttc" id="aclassWarden_html_a76a5a99f32011ad4dd9bc004dc9bf102"><div class="ttname"><a href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">Warden::_module</a></div><div class="ttdeci">ClientWardenModule * _module</div><div class="ttdef"><b>Definition</b> Warden.h:148</div></div>
-<div class="ttc" id="aclassWarden_html_a97082594839d6393adc59cfd553e6219"><div class="ttname"><a href="../../db/d5c/classWarden.html#a97082594839d6393adc59cfd553e6219">Warden::_checkInProgress</a></div><div class="ttdeci">bool _checkInProgress</div><div class="ttdef"><b>Definition</b> Warden.h:151</div></div>
-<div class="ttc" id="aclassWarden_html_ab67c63af0423210e927a7ce349de762a"><div class="ttname"><a href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">Warden::_dataSent</a></div><div class="ttdeci">bool _dataSent</div><div class="ttdef"><b>Definition</b> Warden.h:147</div></div>
-<div class="ttc" id="aclassWarden_html_ac39706645f201fed3c8ff7c1cf3d2654"><div class="ttname"><a href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">Warden::_initialized</a></div><div class="ttdeci">bool _initialized</div><div class="ttdef"><b>Definition</b> Warden.h:149</div></div>
-<div class="ttc" id="aclassWarden_html_aef445e5a6406a0bb5874c3de8f42bd88"><div class="ttname"><a href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">Warden::_session</a></div><div class="ttdeci">WorldSession * _session</div><div class="ttdef"><b>Definition</b> Warden.h:138</div></div>
-<div class="ttc" id="aclassWarden_html_afa01784ae3fa6815dd7f746f52ffb4b4"><div class="ttname"><a href="../../db/d5c/classWarden.html#afa01784ae3fa6815dd7f746f52ffb4b4">Warden::_interrupted</a></div><div class="ttdeci">bool _interrupted</div><div class="ttdef"><b>Definition</b> Warden.h:150</div></div>
+<div class="ttc" id="aclassWarden_html_a1b578b6824a704c33e136c5d2fa0241c"><div class="ttname"><a href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">Warden::_checkTimer</a></div><div class="ttdeci">uint32 _checkTimer</div><div class="ttdef"><b>Definition</b> Warden.h:156</div></div>
+<div class="ttc" id="aclassWarden_html_a26834a0b56572c83ddf665ba5feb3229"><div class="ttname"><a href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">Warden::_clientResponseTimer</a></div><div class="ttdeci">uint32 _clientResponseTimer</div><div class="ttdef"><b>Definition</b> Warden.h:157</div></div>
+<div class="ttc" id="aclassWarden_html_a5949bd3821517bff75d1915ffdfd3e82"><div class="ttname"><a href="../../db/d5c/classWarden.html#a5949bd3821517bff75d1915ffdfd3e82">Warden::_inputKey</a></div><div class="ttdeci">uint8 _inputKey[16]</div><div class="ttdef"><b>Definition</b> Warden.h:151</div></div>
+<div class="ttc" id="aclassWarden_html_a5df981bbab9e8d8bb4bd57830b9f0ecb"><div class="ttname"><a href="../../db/d5c/classWarden.html#a5df981bbab9e8d8bb4bd57830b9f0ecb">Warden::_outputKey</a></div><div class="ttdeci">uint8 _outputKey[16]</div><div class="ttdef"><b>Definition</b> Warden.h:152</div></div>
+<div class="ttc" id="aclassWarden_html_a64c5aff3e071b8190fcf5aa3f4e61d0c"><div class="ttname"><a href="../../db/d5c/classWarden.html#a64c5aff3e071b8190fcf5aa3f4e61d0c">Warden::_seed</a></div><div class="ttdeci">uint8 _seed[16]</div><div class="ttdef"><b>Definition</b> Warden.h:153</div></div>
+<div class="ttc" id="aclassWarden_html_a76a5a99f32011ad4dd9bc004dc9bf102"><div class="ttname"><a href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">Warden::_module</a></div><div class="ttdeci">ClientWardenModule * _module</div><div class="ttdef"><b>Definition</b> Warden.h:159</div></div>
+<div class="ttc" id="aclassWarden_html_a97082594839d6393adc59cfd553e6219"><div class="ttname"><a href="../../db/d5c/classWarden.html#a97082594839d6393adc59cfd553e6219">Warden::_checkInProgress</a></div><div class="ttdeci">bool _checkInProgress</div><div class="ttdef"><b>Definition</b> Warden.h:162</div></div>
+<div class="ttc" id="aclassWarden_html_ab67c63af0423210e927a7ce349de762a"><div class="ttname"><a href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">Warden::_dataSent</a></div><div class="ttdeci">bool _dataSent</div><div class="ttdef"><b>Definition</b> Warden.h:158</div></div>
+<div class="ttc" id="aclassWarden_html_ac39706645f201fed3c8ff7c1cf3d2654"><div class="ttname"><a href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">Warden::_initialized</a></div><div class="ttdeci">bool _initialized</div><div class="ttdef"><b>Definition</b> Warden.h:160</div></div>
+<div class="ttc" id="aclassWarden_html_aef445e5a6406a0bb5874c3de8f42bd88"><div class="ttname"><a href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">Warden::_session</a></div><div class="ttdeci">WorldSession * _session</div><div class="ttdef"><b>Definition</b> Warden.h:149</div></div>
+<div class="ttc" id="aclassWarden_html_afa01784ae3fa6815dd7f746f52ffb4b4"><div class="ttname"><a href="../../db/d5c/classWarden.html#afa01784ae3fa6815dd7f746f52ffb4b4">Warden::_interrupted</a></div><div class="ttdeci">bool _interrupted</div><div class="ttdef"><b>Definition</b> Warden.h:161</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00140">_inputKey</a>, <a class="el" href="../../#l00141">_outputKey</a>, and <a class="el" href="../../#l00142">_seed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">_inputKey</a>, <a class="el" href="../../#l00152">_outputKey</a>, and <a class="el" href="../../#l00153">_seed</a>.</p>
 
 </div>
 </div>
@@ -288,9 +351,9 @@ Friends</h2></td></tr>
 <div class="line"><span class="lineno">   46</span>    }</div>
 <div class="line"><span class="lineno">   47</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a> = <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">   48</span>}</div>
-<div class="ttc" id="astructClientWardenModule_html_a22e1d740e6c3094fea83eb1a44e40944"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#a22e1d740e6c3094fea83eb1a44e40944">ClientWardenModule::CompressedData</a></div><div class="ttdeci">uint8 * CompressedData</div><div class="ttdef"><b>Definition</b> Warden.h:97</div></div>
+<div class="ttc" id="astructClientWardenModule_html_a22e1d740e6c3094fea83eb1a44e40944"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#a22e1d740e6c3094fea83eb1a44e40944">ClientWardenModule::CompressedData</a></div><div class="ttdeci">uint8 * CompressedData</div><div class="ttdef"><b>Definition</b> Warden.h:98</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_initialized</a>, <a class="el" href="../../#l00148">_module</a>, and <a class="el" href="../../#l00097">ClientWardenModule::CompressedData</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00160">_initialized</a>, <a class="el" href="../../#l00159">_module</a>, and <a class="el" href="../../#l00098">ClientWardenModule::CompressedData</a>.</p>
 
 </div>
 </div>
@@ -320,84 +383,84 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
-<div class="line"><span class="lineno">  201</span>    <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> <span class="keyword">const</span>* checkData = <a class="code hl_define" href="../../db/d90/WardenCheckMgr_8h.html#a367963ecc82479f8bea3aea9e235a85c">sWardenCheckMgr</a>-&gt;GetWardenDataById(checkId);</div>
-<div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> action = <a class="code hl_enumeration" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a>(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>));</div>
-<div class="line"><span class="lineno">  204</span>    std::string causeMsg;</div>
-<div class="line"><span class="lineno">  205</span>    <span class="keywordflow">if</span> (checkId &amp;&amp; checkData)</div>
-<div class="line"><span class="lineno">  206</span>    {</div>
-<div class="line"><span class="lineno">  207</span>        action = checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">Action</a>;</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>        <span class="keywordflow">if</span> (checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>.empty())</div>
-<div class="line"><span class="lineno">  210</span>        {</div>
-<div class="line"><span class="lineno">  211</span>            causeMsg = <span class="stringliteral">&quot;Warden id &quot;</span> + std::to_string(checkId) + <span class="stringliteral">&quot; violation&quot;</span>;</div>
-<div class="line"><span class="lineno">  212</span>        }</div>
-<div class="line"><span class="lineno">  213</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  214</span>        {</div>
-<div class="line"><span class="lineno">  215</span>            causeMsg = <span class="stringliteral">&quot;Warden: &quot;</span> + checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>;</div>
-<div class="line"><span class="lineno">  216</span>        }</div>
-<div class="line"><span class="lineno">  217</span>    }</div>
-<div class="line"><span class="lineno">  218</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  219</span>    {</div>
-<div class="line"><span class="lineno">  220</span>        <span class="comment">// if its not warden check id based, reason must be always provided</span></div>
-<div class="line"><span class="lineno">  221</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(!reason.empty());</div>
-<div class="line"><span class="lineno">  222</span>        causeMsg = reason;</div>
-<div class="line"><span class="lineno">  223</span>    }</div>
-<div class="line"><span class="lineno">  224</span> </div>
-<div class="line"><span class="lineno">  225</span>    <span class="keywordflow">switch</span> (action)</div>
-<div class="line"><span class="lineno">  226</span>    {</div>
-<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a886d1d7fc710f19b1f98a28dd6652d81">WARDEN_ACTION_LOG</a>:</div>
-<div class="line"><span class="lineno">  228</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  229</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>:</div>
-<div class="line"><span class="lineno">  230</span>        {</div>
-<div class="line"><span class="lineno">  231</span>            <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">KickPlayer</a>(causeMsg.find(<span class="stringliteral">&quot;Warden&quot;</span>) != std::string::npos ? causeMsg : <span class="stringliteral">&quot;Warden: &quot;</span> + causeMsg);</div>
-<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  233</span>        }</div>
-<div class="line"><span class="lineno">  234</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>:</div>
-<div class="line"><span class="lineno">  235</span>        {</div>
-<div class="line"><span class="lineno">  236</span>            std::stringstream duration;</div>
-<div class="line"><span class="lineno">  237</span>            duration &lt;&lt; <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a1a3d232fd7b2a56c54e41f3d8bf2f8b4">CONFIG_WARDEN_CLIENT_BAN_DURATION</a>) &lt;&lt; <span class="stringliteral">&quot;s&quot;</span>;</div>
-<div class="line"><span class="lineno">  238</span>            std::string accountName;</div>
-<div class="line"><span class="lineno">  239</span>            <a class="code hl_function" href="../../df/d72/classAccountMgr.html#af911e3860ec519c541d6df35468ee41b">AccountMgr::GetName</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), accountName);</div>
-<div class="line"><span class="lineno">  240</span>            <a class="code hl_define" href="../../d2/d76/BanMgr_8h.html#a7d5e9b6aab3c8157bcf25fa0f070bb17">sBan</a>-&gt;BanAccount(accountName, duration.str(), causeMsg, <span class="stringliteral">&quot;Server&quot;</span>);</div>
-<div class="line"><span class="lineno">  241</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  242</span>        }</div>
-<div class="line"><span class="lineno">  243</span>    }</div>
-<div class="line"><span class="lineno">  244</span> </div>
-<div class="line"><span class="lineno">  245</span>    std::string reportMsg;</div>
-<div class="line"><span class="lineno">  246</span>    <span class="keywordflow">if</span> (checkId)</div>
-<div class="line"><span class="lineno">  247</span>    {</div>
-<div class="line"><span class="lineno">  248</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a> <span class="keyword">const</span>* plr = <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>())</div>
-<div class="line"><span class="lineno">  249</span>        {</div>
-<div class="line"><span class="lineno">  250</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Player {} (guid {}, account id: {}) failed warden {} check ({}). Action: {}&quot;</span>;</div>
-<div class="line"><span class="lineno">  251</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, plr-&gt;GetName(), plr-&gt;GetGUID().GetCounter(), <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(),</div>
-<div class="line"><span class="lineno">  252</span>                                           checkId, ((checkData &amp;&amp; !checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>.empty()) ? checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a> : <span class="stringliteral">&quot;&lt;warden comment is not set&gt;&quot;</span>),</div>
-<div class="line"><span class="lineno">  253</span>                                           <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
-<div class="line"><span class="lineno">  254</span>        }</div>
-<div class="line"><span class="lineno">  255</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  256</span>        {</div>
-<div class="line"><span class="lineno">  257</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Account id: {} failed warden {} check. Action: {}&quot;</span>;</div>
-<div class="line"><span class="lineno">  258</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), checkId, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
-<div class="line"><span class="lineno">  259</span>        }</div>
-<div class="line"><span class="lineno">  260</span>    }</div>
-<div class="line"><span class="lineno">  261</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  262</span>    {</div>
-<div class="line"><span class="lineno">  263</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a> <span class="keyword">const</span>* plr = <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>())</div>
-<div class="line"><span class="lineno">  264</span>        {</div>
-<div class="line"><span class="lineno">  265</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Player {} (guid {}, account id: {}) triggered warden penalty by reason: {}. Action: {}&quot;</span>;</div>
-<div class="line"><span class="lineno">  266</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, plr-&gt;GetName(), plr-&gt;GetGUID().GetCounter(), <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), causeMsg, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
-<div class="line"><span class="lineno">  267</span>        }</div>
-<div class="line"><span class="lineno">  268</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  269</span>        {</div>
-<div class="line"><span class="lineno">  270</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Account id: {} failed warden {} check. Action: {}&quot;</span>;</div>
-<div class="line"><span class="lineno">  271</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), causeMsg, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
+<div class="fragment"><div class="line"><span class="lineno">  218</span>{</div>
+<div class="line"><span class="lineno">  219</span>    <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> <span class="keyword">const</span>* checkData = <a class="code hl_define" href="../../db/d90/WardenCheckMgr_8h.html#a367963ecc82479f8bea3aea9e235a85c">sWardenCheckMgr</a>-&gt;GetWardenDataById(checkId);</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> action = <a class="code hl_enumeration" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a>(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>));</div>
+<div class="line"><span class="lineno">  222</span>    std::string causeMsg;</div>
+<div class="line"><span class="lineno">  223</span>    <span class="keywordflow">if</span> (checkId &amp;&amp; checkData)</div>
+<div class="line"><span class="lineno">  224</span>    {</div>
+<div class="line"><span class="lineno">  225</span>        action = checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">Action</a>;</div>
+<div class="line"><span class="lineno">  226</span> </div>
+<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">if</span> (checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>.empty())</div>
+<div class="line"><span class="lineno">  228</span>        {</div>
+<div class="line"><span class="lineno">  229</span>            causeMsg = <span class="stringliteral">&quot;Warden id &quot;</span> + std::to_string(checkId) + <span class="stringliteral">&quot; violation&quot;</span>;</div>
+<div class="line"><span class="lineno">  230</span>        }</div>
+<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  232</span>        {</div>
+<div class="line"><span class="lineno">  233</span>            causeMsg = <span class="stringliteral">&quot;Warden: &quot;</span> + checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>;</div>
+<div class="line"><span class="lineno">  234</span>        }</div>
+<div class="line"><span class="lineno">  235</span>    }</div>
+<div class="line"><span class="lineno">  236</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  237</span>    {</div>
+<div class="line"><span class="lineno">  238</span>        <span class="comment">// if its not warden check id based, reason must be always provided</span></div>
+<div class="line"><span class="lineno">  239</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(!reason.empty());</div>
+<div class="line"><span class="lineno">  240</span>        causeMsg = reason;</div>
+<div class="line"><span class="lineno">  241</span>    }</div>
+<div class="line"><span class="lineno">  242</span> </div>
+<div class="line"><span class="lineno">  243</span>    <span class="keywordflow">switch</span> (action)</div>
+<div class="line"><span class="lineno">  244</span>    {</div>
+<div class="line"><span class="lineno">  245</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a886d1d7fc710f19b1f98a28dd6652d81">WARDEN_ACTION_LOG</a>:</div>
+<div class="line"><span class="lineno">  246</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  247</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>:</div>
+<div class="line"><span class="lineno">  248</span>        {</div>
+<div class="line"><span class="lineno">  249</span>            <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">KickPlayer</a>(causeMsg.find(<span class="stringliteral">&quot;Warden&quot;</span>) != std::string::npos ? causeMsg : <span class="stringliteral">&quot;Warden: &quot;</span> + causeMsg);</div>
+<div class="line"><span class="lineno">  250</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  251</span>        }</div>
+<div class="line"><span class="lineno">  252</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>:</div>
+<div class="line"><span class="lineno">  253</span>        {</div>
+<div class="line"><span class="lineno">  254</span>            std::stringstream duration;</div>
+<div class="line"><span class="lineno">  255</span>            duration &lt;&lt; <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a1a3d232fd7b2a56c54e41f3d8bf2f8b4">CONFIG_WARDEN_CLIENT_BAN_DURATION</a>) &lt;&lt; <span class="stringliteral">&quot;s&quot;</span>;</div>
+<div class="line"><span class="lineno">  256</span>            std::string accountName;</div>
+<div class="line"><span class="lineno">  257</span>            <a class="code hl_function" href="../../df/d72/classAccountMgr.html#af911e3860ec519c541d6df35468ee41b">AccountMgr::GetName</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), accountName);</div>
+<div class="line"><span class="lineno">  258</span>            <a class="code hl_define" href="../../d2/d76/BanMgr_8h.html#a7d5e9b6aab3c8157bcf25fa0f070bb17">sBan</a>-&gt;BanAccount(accountName, duration.str(), causeMsg, <span class="stringliteral">&quot;Server&quot;</span>);</div>
+<div class="line"><span class="lineno">  259</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  260</span>        }</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    std::string reportMsg;</div>
+<div class="line"><span class="lineno">  264</span>    <span class="keywordflow">if</span> (checkId)</div>
+<div class="line"><span class="lineno">  265</span>    {</div>
+<div class="line"><span class="lineno">  266</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a> <span class="keyword">const</span>* plr = <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>())</div>
+<div class="line"><span class="lineno">  267</span>        {</div>
+<div class="line"><span class="lineno">  268</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Player {} (guid {}, account id: {}) failed warden {} check ({}). Action: {}&quot;</span>;</div>
+<div class="line"><span class="lineno">  269</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, plr-&gt;GetName(), plr-&gt;GetGUID().GetCounter(), <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(),</div>
+<div class="line"><span class="lineno">  270</span>                                           checkId, ((checkData &amp;&amp; !checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a>.empty()) ? checkData-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a> : <span class="stringliteral">&quot;&lt;warden comment is not set&gt;&quot;</span>),</div>
+<div class="line"><span class="lineno">  271</span>                                           <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
 <div class="line"><span class="lineno">  272</span>        }</div>
-<div class="line"><span class="lineno">  273</span>    }</div>
-<div class="line"><span class="lineno">  274</span> </div>
-<div class="line"><span class="lineno">  275</span>    reportMsg = <span class="stringliteral">&quot;Warden: &quot;</span> + reportMsg;</div>
-<div class="line"><span class="lineno">  276</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;&gt; Warden: {}&quot;</span>, reportMsg);</div>
-<div class="line"><span class="lineno">  277</span>}</div>
+<div class="line"><span class="lineno">  273</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  274</span>        {</div>
+<div class="line"><span class="lineno">  275</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Account id: {} failed warden {} check. Action: {}&quot;</span>;</div>
+<div class="line"><span class="lineno">  276</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), checkId, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
+<div class="line"><span class="lineno">  277</span>        }</div>
+<div class="line"><span class="lineno">  278</span>    }</div>
+<div class="line"><span class="lineno">  279</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  280</span>    {</div>
+<div class="line"><span class="lineno">  281</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a> <span class="keyword">const</span>* plr = <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>())</div>
+<div class="line"><span class="lineno">  282</span>        {</div>
+<div class="line"><span class="lineno">  283</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Player {} (guid {}, account id: {}) triggered warden penalty by reason: {}. Action: {}&quot;</span>;</div>
+<div class="line"><span class="lineno">  284</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, plr-&gt;GetName(), plr-&gt;GetGUID().GetCounter(), <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), causeMsg, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
+<div class="line"><span class="lineno">  285</span>        }</div>
+<div class="line"><span class="lineno">  286</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  287</span>        {</div>
+<div class="line"><span class="lineno">  288</span>            std::string <span class="keyword">const</span> reportFormat = <span class="stringliteral">&quot;Account id: {} failed warden {} check. Action: {}&quot;</span>;</div>
+<div class="line"><span class="lineno">  289</span>            reportMsg = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(reportFormat, <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), causeMsg, <a class="code hl_function" href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a>(action));</div>
+<div class="line"><span class="lineno">  290</span>        }</div>
+<div class="line"><span class="lineno">  291</span>    }</div>
+<div class="line"><span class="lineno">  292</span> </div>
+<div class="line"><span class="lineno">  293</span>    reportMsg = <span class="stringliteral">&quot;Warden: &quot;</span> + reportMsg;</div>
+<div class="line"><span class="lineno">  294</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;&gt; Warden: {}&quot;</span>, reportMsg);</div>
+<div class="line"><span class="lineno">  295</span>}</div>
 <div class="ttc" id="aBanMgr_8h_html_a7d5e9b6aab3c8157bcf25fa0f070bb17"><div class="ttname"><a href="../../d2/d76/BanMgr_8h.html#a7d5e9b6aab3c8157bcf25fa0f070bb17">sBan</a></div><div class="ttdeci">#define sBan</div><div class="ttdef"><b>Definition</b> BanMgr.h:48</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
@@ -407,23 +470,23 @@ Friends</h2></td></tr>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a></div><div class="ttdeci">@ WARDEN_ACTION_KICK</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:28</div></div>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a></div><div class="ttdeci">@ WARDEN_ACTION_BAN</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:29</div></div>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1a886d1d7fc710f19b1f98a28dd6652d81"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a886d1d7fc710f19b1f98a28dd6652d81">WARDEN_ACTION_LOG</a></div><div class="ttdeci">@ WARDEN_ACTION_LOG</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:27</div></div>
-<div class="ttc" id="aWarden_8cpp_html_a4e3c0063e5bf94a2e640c7b887fe14fc"><div class="ttname"><a href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a></div><div class="ttdeci">static std::string GetWardenActionStr(uint32 action)</div><div class="ttdef"><b>Definition</b> Warden.cpp:184</div></div>
+<div class="ttc" id="aWarden_8cpp_html_a4e3c0063e5bf94a2e640c7b887fe14fc"><div class="ttname"><a href="../../d8/de3/Warden_8cpp.html#a4e3c0063e5bf94a2e640c7b887fe14fc">GetWardenActionStr</a></div><div class="ttdeci">static std::string GetWardenActionStr(uint32 action)</div><div class="ttdef"><b>Definition</b> Warden.cpp:202</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a1a3d232fd7b2a56c54e41f3d8bf2f8b4"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a1a3d232fd7b2a56c54e41f3d8bf2f8b4">CONFIG_WARDEN_CLIENT_BAN_DURATION</a></div><div class="ttdeci">@ CONFIG_WARDEN_CLIENT_BAN_DURATION</div><div class="ttdef"><b>Definition</b> WorldConfig.h:351</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a></div><div class="ttdeci">@ CONFIG_WARDEN_CLIENT_FAIL_ACTION</div><div class="ttdef"><b>Definition</b> WorldConfig.h:350</div></div>
 <div class="ttc" id="aclassAccountMgr_html_af911e3860ec519c541d6df35468ee41b"><div class="ttname"><a href="../../df/d72/classAccountMgr.html#af911e3860ec519c541d6df35468ee41b">AccountMgr::GetName</a></div><div class="ttdeci">static bool GetName(uint32 accountId, std::string &amp;name)</div><div class="ttdef"><b>Definition</b> AccountMgr.cpp:276</div></div>
 <div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1078</div></div>
-<div class="ttc" id="aclassWorldSession_html_a62c786bcb829a021c267e7eb56809952"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">WorldSession::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:509</div></div>
-<div class="ttc" id="aclassWorldSession_html_a9fa5510daf576fe281d1961430902dd9"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">WorldSession::GetAccountId</a></div><div class="ttdeci">uint32 GetAccountId() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:508</div></div>
-<div class="ttc" id="aclassWorldSession_html_ad84e1251e6fb43fe3aed0ea2a27f018b"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">WorldSession::KickPlayer</a></div><div class="ttdeci">void KickPlayer(bool setKicked=true)</div><div class="ttdef"><b>Definition</b> WorldSession.h:557</div></div>
+<div class="ttc" id="aclassWorldSession_html_a62c786bcb829a021c267e7eb56809952"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">WorldSession::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:512</div></div>
+<div class="ttc" id="aclassWorldSession_html_a9fa5510daf576fe281d1961430902dd9"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">WorldSession::GetAccountId</a></div><div class="ttdeci">uint32 GetAccountId() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:511</div></div>
+<div class="ttc" id="aclassWorldSession_html_ad84e1251e6fb43fe3aed0ea2a27f018b"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">WorldSession::KickPlayer</a></div><div class="ttdeci">void KickPlayer(bool setKicked=true)</div><div class="ttdef"><b>Definition</b> WorldSession.h:561</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
 <div class="ttc" id="astructWardenCheck_html"><div class="ttname"><a href="../../db/d29/structWardenCheck.html">WardenCheck</a></div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:44</div></div>
 <div class="ttc" id="astructWardenCheck_html_a0aba96ac9e7af155a1d9bdf120afae25"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">WardenCheck::Action</a></div><div class="ttdeci">uint32 Action</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:53</div></div>
 <div class="ttc" id="astructWardenCheck_html_a6abdb409f49751b2f6aa8df88c349ba2"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">WardenCheck::Comment</a></div><div class="ttdeci">std::string Comment</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:50</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00138">_session</a>, <a class="el" href="../../#l00053">WardenCheck::Action</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00050">WardenCheck::Comment</a>, <a class="el" href="../../#l00351">CONFIG_WARDEN_CLIENT_BAN_DURATION</a>, <a class="el" href="../../#l00350">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00508">WorldSession::GetAccountId()</a>, <a class="el" href="../../#l00276">AccountMgr::GetName()</a>, <a class="el" href="../../#l00509">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00184">GetWardenActionStr()</a>, <a class="el" href="../../#l00557">WorldSession::KickPlayer()</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00048">sBan</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00089">sWardenCheckMgr</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00028">WARDEN_ACTION_KICK</a>, and <a class="el" href="../../#l00027">WARDEN_ACTION_LOG</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_session</a>, <a class="el" href="../../#l00053">WardenCheck::Action</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00050">WardenCheck::Comment</a>, <a class="el" href="../../#l00351">CONFIG_WARDEN_CLIENT_BAN_DURATION</a>, <a class="el" href="../../#l00350">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00511">WorldSession::GetAccountId()</a>, <a class="el" href="../../#l00276">AccountMgr::GetName()</a>, <a class="el" href="../../#l00512">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00202">GetWardenActionStr()</a>, <a class="el" href="../../#l00561">WorldSession::KickPlayer()</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00048">sBan</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00089">sWardenCheckMgr</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00028">WARDEN_ACTION_KICK</a>, and <a class="el" href="../../#l00027">WARDEN_ACTION_LOG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, and <a class="el" href="../../#l00279">ProcessLuaCheckResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, and <a class="el" href="../../#l00297">ProcessLuaCheckResponse()</a>.</p>
 
 </div>
 </div>
@@ -460,26 +523,26 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  171</span>{</div>
-<div class="line"><span class="lineno">  172</span>    <a class="code hl_struct" href="../../de/d0a/unionkeyData.html">keyData</a> hash{};</div>
-<div class="line"><span class="lineno">  173</span>    hash.<a class="code hl_variable" href="../../de/d0a/unionkeyData.html#a3a2997d203c186bc3cd54a9ba4235319">bytes</a> = <a class="code hl_function" href="../../d9/d36/classAcore_1_1Impl_1_1GenericHash.html#a42db9cd1a68778340bfdb7c7a8a049de">Acore::Crypto::SHA1::GetDigestOf</a>(data, std::size_t(length));</div>
-<div class="line"><span class="lineno">  174</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> checkSum = 0;</div>
-<div class="line"><span class="lineno">  175</span> </div>
-<div class="line"><span class="lineno">  176</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 5; ++i)</div>
-<div class="line"><span class="lineno">  177</span>    {</div>
-<div class="line"><span class="lineno">  178</span>        checkSum = checkSum ^ hash.ints[i];</div>
-<div class="line"><span class="lineno">  179</span>    }</div>
-<div class="line"><span class="lineno">  180</span> </div>
-<div class="line"><span class="lineno">  181</span>    <span class="keywordflow">return</span> checkSum;</div>
-<div class="line"><span class="lineno">  182</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>{</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_struct" href="../../de/d0a/unionkeyData.html">keyData</a> hash{};</div>
+<div class="line"><span class="lineno">  191</span>    hash.<a class="code hl_variable" href="../../de/d0a/unionkeyData.html#a3a2997d203c186bc3cd54a9ba4235319">bytes</a> = <a class="code hl_function" href="../../d9/d36/classAcore_1_1Impl_1_1GenericHash.html#a42db9cd1a68778340bfdb7c7a8a049de">Acore::Crypto::SHA1::GetDigestOf</a>(data, std::size_t(length));</div>
+<div class="line"><span class="lineno">  192</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> checkSum = 0;</div>
+<div class="line"><span class="lineno">  193</span> </div>
+<div class="line"><span class="lineno">  194</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 5; ++i)</div>
+<div class="line"><span class="lineno">  195</span>    {</div>
+<div class="line"><span class="lineno">  196</span>        checkSum = checkSum ^ hash.ints[i];</div>
+<div class="line"><span class="lineno">  197</span>    }</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>    <span class="keywordflow">return</span> checkSum;</div>
+<div class="line"><span class="lineno">  200</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aclassAcore_1_1Impl_1_1GenericHash_html_a42db9cd1a68778340bfdb7c7a8a049de"><div class="ttname"><a href="../../d9/d36/classAcore_1_1Impl_1_1GenericHash.html#a42db9cd1a68778340bfdb7c7a8a049de">Acore::Impl::GenericHash::GetDigestOf</a></div><div class="ttdeci">static Digest GetDigestOf(uint8 const *data, std::size_t len)</div><div class="ttdef"><b>Definition</b> CryptoHash.h:48</div></div>
-<div class="ttc" id="aunionkeyData_html"><div class="ttname"><a href="../../de/d0a/unionkeyData.html">keyData</a></div><div class="ttdef"><b>Definition</b> Warden.cpp:165</div></div>
-<div class="ttc" id="aunionkeyData_html_a3a2997d203c186bc3cd54a9ba4235319"><div class="ttname"><a href="../../de/d0a/unionkeyData.html#a3a2997d203c186bc3cd54a9ba4235319">keyData::bytes</a></div><div class="ttdeci">std::array&lt; uint8, 20 &gt; bytes</div><div class="ttdef"><b>Definition</b> Warden.cpp:166</div></div>
+<div class="ttc" id="aunionkeyData_html"><div class="ttname"><a href="../../de/d0a/unionkeyData.html">keyData</a></div><div class="ttdef"><b>Definition</b> Warden.cpp:183</div></div>
+<div class="ttc" id="aunionkeyData_html_a3a2997d203c186bc3cd54a9ba4235319"><div class="ttname"><a href="../../de/d0a/unionkeyData.html#a3a2997d203c186bc3cd54a9ba4235319">keyData::bytes</a></div><div class="ttdeci">std::array&lt; uint8, 20 &gt; bytes</div><div class="ttdef"><b>Definition</b> Warden.cpp:184</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00166">keyData::bytes</a>, and <a class="el" href="../../#l00048">Acore::Impl::GenericHash&lt; HashCreator, DigestLength &gt;::GetDigestOf()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00184">keyData::bytes</a>, and <a class="el" href="../../#l00048">Acore::Impl::GenericHash&lt; HashCreator, DigestLength &gt;::GetDigestOf()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, and <a class="el" href="../../#l00143">IsValidCheckSum()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, and <a class="el" href="../../#l00161">IsValidCheckSum()</a>.</p>
 
 </div>
 </div>
@@ -508,13 +571,15 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{</div>
-<div class="line"><span class="lineno">  135</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#a2290a6e3a863b9a49941e7ecad9e2db7">_inputCrypto</a>.<a class="code hl_function" href="../../da/d88/classAcore_1_1Crypto_1_1ARC4.html#a4023480221891e0d1ccd7a92aabd173c">UpdateData</a>(buffer, length);</div>
-<div class="line"><span class="lineno">  136</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>{</div>
+<div class="line"><span class="lineno">  153</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#a2290a6e3a863b9a49941e7ecad9e2db7">_inputCrypto</a>.<a class="code hl_function" href="../../da/d88/classAcore_1_1Crypto_1_1ARC4.html#a4023480221891e0d1ccd7a92aabd173c">UpdateData</a>(buffer, length);</div>
+<div class="line"><span class="lineno">  154</span>}</div>
 <div class="ttc" id="aclassAcore_1_1Crypto_1_1ARC4_html_a4023480221891e0d1ccd7a92aabd173c"><div class="ttname"><a href="../../da/d88/classAcore_1_1Crypto_1_1ARC4.html#a4023480221891e0d1ccd7a92aabd173c">Acore::Crypto::ARC4::UpdateData</a></div><div class="ttdeci">void UpdateData(uint8 *data, std::size_t len)</div><div class="ttdef"><b>Definition</b> ARC4.cpp:44</div></div>
-<div class="ttc" id="aclassWarden_html_a2290a6e3a863b9a49941e7ecad9e2db7"><div class="ttname"><a href="../../db/d5c/classWarden.html#a2290a6e3a863b9a49941e7ecad9e2db7">Warden::_inputCrypto</a></div><div class="ttdeci">Acore::Crypto::ARC4 _inputCrypto</div><div class="ttdef"><b>Definition</b> Warden.h:143</div></div>
+<div class="ttc" id="aclassWarden_html_a2290a6e3a863b9a49941e7ecad9e2db7"><div class="ttname"><a href="../../db/d5c/classWarden.html#a2290a6e3a863b9a49941e7ecad9e2db7">Warden::_inputCrypto</a></div><div class="ttdeci">Acore::Crypto::ARC4 _inputCrypto</div><div class="ttdef"><b>Definition</b> Warden.h:154</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00143">_inputCrypto</a>, and <a class="el" href="../../#l00044">Acore::Crypto::ARC4::UpdateData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00154">_inputCrypto</a>, and <a class="el" href="../../#l00044">Acore::Crypto::ARC4::UpdateData()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
 
 </div>
 </div>
@@ -543,14 +608,14 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  139</span>{</div>
-<div class="line"><span class="lineno">  140</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#a4e23f5a6d7fdeefed9c2511831ce0928">_outputCrypto</a>.<a class="code hl_function" href="../../da/d88/classAcore_1_1Crypto_1_1ARC4.html#a4023480221891e0d1ccd7a92aabd173c">UpdateData</a>(buffer, length);</div>
-<div class="line"><span class="lineno">  141</span>}</div>
-<div class="ttc" id="aclassWarden_html_a4e23f5a6d7fdeefed9c2511831ce0928"><div class="ttname"><a href="../../db/d5c/classWarden.html#a4e23f5a6d7fdeefed9c2511831ce0928">Warden::_outputCrypto</a></div><div class="ttdeci">Acore::Crypto::ARC4 _outputCrypto</div><div class="ttdef"><b>Definition</b> Warden.h:144</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>{</div>
+<div class="line"><span class="lineno">  158</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#a4e23f5a6d7fdeefed9c2511831ce0928">_outputCrypto</a>.<a class="code hl_function" href="../../da/d88/classAcore_1_1Crypto_1_1ARC4.html#a4023480221891e0d1ccd7a92aabd173c">UpdateData</a>(buffer, length);</div>
+<div class="line"><span class="lineno">  159</span>}</div>
+<div class="ttc" id="aclassWarden_html_a4e23f5a6d7fdeefed9c2511831ce0928"><div class="ttname"><a href="../../db/d5c/classWarden.html#a4e23f5a6d7fdeefed9c2511831ce0928">Warden::_outputCrypto</a></div><div class="ttdeci">Acore::Crypto::ARC4 _outputCrypto</div><div class="ttdef"><b>Definition</b> Warden.h:155</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00144">_outputCrypto</a>, and <a class="el" href="../../#l00044">Acore::Crypto::ARC4::UpdateData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00155">_outputCrypto</a>, and <a class="el" href="../../#l00044">Acore::Crypto::ARC4::UpdateData()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, <a class="el" href="../../#l00185">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>, <a class="el" href="../../#l00092">WardenMac::RequestHash()</a>, <a class="el" href="../../#l00214">WardenWin::RequestHash()</a>, <a class="el" href="../../#l00076">RequestModule()</a>, and <a class="el" href="../../#l00050">SendModuleToClient()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, <a class="el" href="../../#l00195">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>, <a class="el" href="../../#l00092">WardenMac::RequestHash()</a>, <a class="el" href="../../#l00214">WardenWin::RequestHash()</a>, <a class="el" href="../../#l00078">RequestModule()</a>, and <a class="el" href="../../#l00050">SendModuleToClient()</a>.</p>
 
 </div>
 </div>
@@ -578,6 +643,8 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implemented in <a class="el" href="../../dd/d0d/classWardenWin.html#a2a0e780572b1870f692803caa1ef673d">WardenWin</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00586">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -622,12 +689,12 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  316</span>{</div>
-<div class="line"><span class="lineno">  317</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../db/d5c/classWarden.html#a6331604c865f2719c9d6e3960ce5c112">_payloadMgr</a>;</div>
-<div class="line"><span class="lineno">  318</span>}</div>
-<div class="ttc" id="aclassWarden_html_a6331604c865f2719c9d6e3960ce5c112"><div class="ttname"><a href="../../db/d5c/classWarden.html#a6331604c865f2719c9d6e3960ce5c112">Warden::_payloadMgr</a></div><div class="ttdeci">WardenPayloadMgr _payloadMgr</div><div class="ttdef"><b>Definition</b> Warden.h:139</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
+<div class="line"><span class="lineno">  335</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../db/d5c/classWarden.html#a6331604c865f2719c9d6e3960ce5c112">_payloadMgr</a>;</div>
+<div class="line"><span class="lineno">  336</span>}</div>
+<div class="ttc" id="aclassWarden_html_a6331604c865f2719c9d6e3960ce5c112"><div class="ttname"><a href="../../db/d5c/classWarden.html#a6331604c865f2719c9d6e3960ce5c112">Warden::_payloadMgr</a></div><div class="ttdeci">WardenPayloadMgr _payloadMgr</div><div class="ttdef"><b>Definition</b> Warden.h:150</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00139">_payloadMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_payloadMgr</a>.</p>
 
 </div>
 </div>
@@ -657,6 +724,8 @@ Friends</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../db/d32/classWardenMac.html#a024be47d39641cb0e7654b0e0999e444">WardenMac</a>, and <a class="el" href="../../dd/d0d/classWardenWin.html#a9860f6b2c0beb6d730b02c99e6172690">WardenWin</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
+
 </div>
 </div>
 <a id="afac740e6d1e2b7c9df4a282b43fa24b5" name="afac740e6d1e2b7c9df4a282b43fa24b5"></a>
@@ -684,6 +753,121 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implemented in <a class="el" href="../../db/d32/classWardenMac.html#a7feb3f82b2e0efd8427d6d8bcabaf17c">WardenMac</a>, and <a class="el" href="../../dd/d0d/classWardenWin.html#a05ab06f2a7928affab20fd1b795a2d3f">WardenWin</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
+
+</div>
+</div>
+<a id="ad1b836c7328c9cb5d305b2c7766472ef" name="ad1b836c7328c9cb5d305b2c7766472ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1b836c7328c9cb5d305b2c7766472ef">&#9670;&#160;</a></span>HandlePacket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Warden::HandlePacket </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> &amp;&#160;</td>
+          <td class="paramname"><em>recvData</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  339</span>{</div>
+<div class="line"><span class="lineno">  340</span>    <a class="code hl_function" href="../../db/d5c/classWarden.html#a1e558aa0a1471397094853ba61c11f32">DecryptData</a>(recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#af0e8fd90f17049711204ae51a4ac86e4">contents</a>(), recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  341</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> opcode;</div>
+<div class="line"><span class="lineno">  342</span>    recvData &gt;&gt; opcode;</div>
+<div class="line"><span class="lineno">  343</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Got packet, opcode {:02X}, size {}&quot;</span>, opcode, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>()));</div>
+<div class="line"><span class="lineno">  344</span>    recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a45e6b7d03df82a0be6eab9975193881e">hexlike</a>();</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    <span class="keywordflow">switch</span> (opcode)</div>
+<div class="line"><span class="lineno">  347</span>    {</div>
+<div class="line"><span class="lineno">  348</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a>:</div>
+<div class="line"><span class="lineno">  349</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> != <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">HandshakeState::WaitingModuleReply</a>)</div>
+<div class="line"><span class="lineno">  350</span>            {</div>
+<div class="line"><span class="lineno">  351</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Ignoring unexpected WARDEN_CMSG_MODULE_MISSING in state {}&quot;</span>,</div>
+<div class="line"><span class="lineno">  352</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a>));</div>
+<div class="line"><span class="lineno">  353</span>                recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  354</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  355</span>            }</div>
+<div class="line"><span class="lineno">  356</span> </div>
+<div class="line"><span class="lineno">  357</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#aaa0f7ae79a6d556be416db3618de5205">SendModuleToClient</a>();</div>
+<div class="line"><span class="lineno">  358</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  359</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a>:</div>
+<div class="line"><span class="lineno">  360</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> != <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">HandshakeState::WaitingModuleReply</a></div>
+<div class="line"><span class="lineno">  361</span>                &amp;&amp; <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> != <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">HandshakeState::TransferringModule</a>)</div>
+<div class="line"><span class="lineno">  362</span>            {</div>
+<div class="line"><span class="lineno">  363</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Ignoring unexpected WARDEN_CMSG_MODULE_OK in state {}&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a>));</div>
+<div class="line"><span class="lineno">  364</span>                recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  365</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  366</span>            }</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>            <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">HandshakeState::WaitingHashResult</a>;</div>
+<div class="line"><span class="lineno">  369</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#a671f914efeb5689fe3b9177fb868e09e">RequestHash</a>();</div>
+<div class="line"><span class="lineno">  370</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  371</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>:</div>
+<div class="line"><span class="lineno">  372</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> != <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">HandshakeState::Ready</a> || !<a class="code hl_variable" href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">_dataSent</a>)</div>
+<div class="line"><span class="lineno">  373</span>            {</div>
+<div class="line"><span class="lineno">  374</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Ignoring unexpected WARDEN_CMSG_CHEAT_CHECKS_RESULT in state {} (dataSent: {})&quot;</span>,</div>
+<div class="line"><span class="lineno">  375</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a>), <a class="code hl_variable" href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">_dataSent</a>);</div>
+<div class="line"><span class="lineno">  376</span>                recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  377</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  378</span>            }</div>
+<div class="line"><span class="lineno">  379</span> </div>
+<div class="line"><span class="lineno">  380</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#a8a627a1e0c10ec3ef5b566b9b21f8d69">HandleData</a>(recvData);</div>
+<div class="line"><span class="lineno">  381</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  382</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51adaac6c4f6f3ac87386438a5228ba617f">WARDEN_CMSG_MEM_CHECKS_RESULT</a>:</div>
+<div class="line"><span class="lineno">  383</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;NYI WARDEN_CMSG_MEM_CHECKS_RESULT received!&quot;</span>);</div>
+<div class="line"><span class="lineno">  384</span>            recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  385</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  386</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a>:</div>
+<div class="line"><span class="lineno">  387</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> != <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">HandshakeState::WaitingHashResult</a>)</div>
+<div class="line"><span class="lineno">  388</span>            {</div>
+<div class="line"><span class="lineno">  389</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Ignoring unexpected WARDEN_CMSG_HASH_RESULT in state {}&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a>));</div>
+<div class="line"><span class="lineno">  390</span>                recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  391</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  392</span>            }</div>
+<div class="line"><span class="lineno">  393</span> </div>
+<div class="line"><span class="lineno">  394</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#afac740e6d1e2b7c9df4a282b43fa24b5">HandleHashResult</a>(recvData);</div>
+<div class="line"><span class="lineno">  395</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a>)</div>
+<div class="line"><span class="lineno">  396</span>            {</div>
+<div class="line"><span class="lineno">  397</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">HandshakeState::Ready</a>;</div>
+<div class="line"><span class="lineno">  398</span>                <a class="code hl_function" href="../../db/d5c/classWarden.html#ab8bfafc802aa201500682bb39cee6e32">InitializeModule</a>();</div>
+<div class="line"><span class="lineno">  399</span>            }</div>
+<div class="line"><span class="lineno">  400</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  401</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca">HandshakeState::Failed</a>;</div>
+<div class="line"><span class="lineno">  402</span> </div>
+<div class="line"><span class="lineno">  403</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  404</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a5a2e35d214965eb7dccec345e261fadc">WARDEN_CMSG_MODULE_FAILED</a>:</div>
+<div class="line"><span class="lineno">  405</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;NYI WARDEN_CMSG_MODULE_FAILED received!&quot;</span>);</div>
+<div class="line"><span class="lineno">  406</span>            recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  407</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  408</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  409</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Got unknown warden opcode {:02X} of size {}.&quot;</span>, opcode, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>() - 1));</div>
+<div class="line"><span class="lineno">  410</span>            recvData.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">rfinish</a>();</div>
+<div class="line"><span class="lineno">  411</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  412</span>    }</div>
+<div class="line"><span class="lineno">  413</span>}</div>
+<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:158</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a></div><div class="ttdeci">@ WARDEN_CMSG_MODULE_MISSING</div><div class="ttdef"><b>Definition</b> Warden.h:30</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a></div><div class="ttdeci">@ WARDEN_CMSG_HASH_RESULT</div><div class="ttdef"><b>Definition</b> Warden.h:34</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a5a2e35d214965eb7dccec345e261fadc"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a5a2e35d214965eb7dccec345e261fadc">WARDEN_CMSG_MODULE_FAILED</a></div><div class="ttdeci">@ WARDEN_CMSG_MODULE_FAILED</div><div class="ttdef"><b>Definition</b> Warden.h:36</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a></div><div class="ttdeci">@ WARDEN_CMSG_CHEAT_CHECKS_RESULT</div><div class="ttdef"><b>Definition</b> Warden.h:32</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a></div><div class="ttdeci">@ WARDEN_CMSG_MODULE_OK</div><div class="ttdef"><b>Definition</b> Warden.h:31</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51adaac6c4f6f3ac87386438a5228ba617f"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51adaac6c4f6f3ac87386438a5228ba617f">WARDEN_CMSG_MEM_CHECKS_RESULT</a></div><div class="ttdeci">@ WARDEN_CMSG_MEM_CHECKS_RESULT</div><div class="ttdef"><b>Definition</b> Warden.h:33</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a0be375370879a95ef6ec68cc8916ab61"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">ByteBuffer::size</a></div><div class="ttdeci">std::size_t size() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:444</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a45e6b7d03df82a0be6eab9975193881e"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a45e6b7d03df82a0be6eab9975193881e">ByteBuffer::hexlike</a></div><div class="ttdeci">void hexlike() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.cpp:188</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a68aceada27f7897fbb59c13264ad9517"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a68aceada27f7897fbb59c13264ad9517">ByteBuffer::rfinish</a></div><div class="ttdeci">void rfinish()</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:325</div></div>
+<div class="ttc" id="aclassByteBuffer_html_af0e8fd90f17049711204ae51a4ac86e4"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#af0e8fd90f17049711204ae51a4ac86e4">ByteBuffer::contents</a></div><div class="ttdeci">uint8 * contents()</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:424</div></div>
+<div class="ttc" id="aclassWarden_html_a1e558aa0a1471397094853ba61c11f32"><div class="ttname"><a href="../../db/d5c/classWarden.html#a1e558aa0a1471397094853ba61c11f32">Warden::DecryptData</a></div><div class="ttdeci">void DecryptData(uint8 *buffer, uint32 length)</div><div class="ttdef"><b>Definition</b> Warden.cpp:151</div></div>
+<div class="ttc" id="aclassWarden_html_a671f914efeb5689fe3b9177fb868e09e"><div class="ttname"><a href="../../db/d5c/classWarden.html#a671f914efeb5689fe3b9177fb868e09e">Warden::RequestHash</a></div><div class="ttdeci">virtual void RequestHash()=0</div></div>
+<div class="ttc" id="aclassWarden_html_a8a627a1e0c10ec3ef5b566b9b21f8d69"><div class="ttname"><a href="../../db/d5c/classWarden.html#a8a627a1e0c10ec3ef5b566b9b21f8d69">Warden::HandleData</a></div><div class="ttdeci">virtual void HandleData(ByteBuffer &amp;buff)=0</div></div>
+<div class="ttc" id="aclassWarden_html_aaa0f7ae79a6d556be416db3618de5205"><div class="ttname"><a href="../../db/d5c/classWarden.html#aaa0f7ae79a6d556be416db3618de5205">Warden::SendModuleToClient</a></div><div class="ttdeci">void SendModuleToClient()</div><div class="ttdef"><b>Definition</b> Warden.cpp:50</div></div>
+<div class="ttc" id="aclassWarden_html_ab8bfafc802aa201500682bb39cee6e32"><div class="ttname"><a href="../../db/d5c/classWarden.html#ab8bfafc802aa201500682bb39cee6e32">Warden::InitializeModule</a></div><div class="ttdeci">virtual void InitializeModule()=0</div></div>
+<div class="ttc" id="aclassWarden_html_abf1aedbae3150fe295322495199b33f8"><div class="ttname"><a href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">Warden::_handshakeState</a></div><div class="ttdeci">HandshakeState _handshakeState</div><div class="ttdef"><b>Definition</b> Warden.h:164</div></div>
+<div class="ttc" id="aclassWarden_html_afac740e6d1e2b7c9df4a282b43fa24b5"><div class="ttname"><a href="../../db/d5c/classWarden.html#afac740e6d1e2b7c9df4a282b43fa24b5">Warden::HandleHashResult</a></div><div class="ttdeci">virtual void HandleHashResult(ByteBuffer &amp;buff)=0</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00158">_dataSent</a>, <a class="el" href="../../#l00164">_handshakeState</a>, <a class="el" href="../../#l00160">_initialized</a>, <a class="el" href="../../#l00424">ByteBuffer::contents()</a>, <a class="el" href="../../#l00151">DecryptData()</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a>, <a class="el" href="../../db/d5c/classWarden.html#a8a627a1e0c10ec3ef5b566b9b21f8d69">HandleData()</a>, <a class="el" href="../../db/d5c/classWarden.html#afac740e6d1e2b7c9df4a282b43fa24b5">HandleHashResult()</a>, <a class="el" href="../../#l00188">ByteBuffer::hexlike()</a>, <a class="el" href="../../db/d5c/classWarden.html#ab8bfafc802aa201500682bb39cee6e32">InitializeModule()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0ae7d31fc0602fb2ede144d18cdffd816b">Ready</a>, <a class="el" href="../../db/d5c/classWarden.html#a671f914efeb5689fe3b9177fb868e09e">RequestHash()</a>, <a class="el" href="../../#l00325">ByteBuffer::rfinish()</a>, <a class="el" href="../../#l00050">SendModuleToClient()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">TransferringModule</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa008af2dca5cff35ed0638baf1991abd">WaitingHashResult</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">WaitingModuleReply</a>, <a class="el" href="../../#l00032">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>, <a class="el" href="../../#l00034">WARDEN_CMSG_HASH_RESULT</a>, <a class="el" href="../../#l00033">WARDEN_CMSG_MEM_CHECKS_RESULT</a>, <a class="el" href="../../#l00036">WARDEN_CMSG_MODULE_FAILED</a>, <a class="el" href="../../#l00030">WARDEN_CMSG_MODULE_MISSING</a>, and <a class="el" href="../../#l00031">WARDEN_CMSG_MODULE_OK</a>.</p>
 
 </div>
 </div>
@@ -750,6 +934,8 @@ Friends</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../db/d32/classWardenMac.html#a4fceef34e83db1a357d9eadce35efdef">WardenMac</a>, and <a class="el" href="../../dd/d0d/classWardenWin.html#a2082c6a634c5b1f6cb63d376ff9a9695">WardenWin</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
+
 </div>
 </div>
 <a id="af79f135bbac6904b2f80485ae838f570" name="af79f135bbac6904b2f80485ae838f570"></a>
@@ -801,11 +987,13 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  160</span>{</div>
-<div class="line"><span class="lineno">  161</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a>;</div>
-<div class="line"><span class="lineno">  162</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  178</span>{</div>
+<div class="line"><span class="lineno">  179</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a>;</div>
+<div class="line"><span class="lineno">  180</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_initialized</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00160">_initialized</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00369">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -848,26 +1036,25 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  144</span>{</div>
-<div class="line"><span class="lineno">  145</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> newChecksum = <a class="code hl_function" href="../../db/d5c/classWarden.html#ae6327ec057f90a964e8c48eff3de994e">BuildChecksum</a>(data, length);</div>
-<div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">if</span> (checksum != newChecksum)</div>
-<div class="line"><span class="lineno">  148</span>    {</div>
-<div class="line"><span class="lineno">  149</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;CHECKSUM IS NOT VALID&quot;</span>);</div>
-<div class="line"><span class="lineno">  150</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  151</span>    }</div>
-<div class="line"><span class="lineno">  152</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  153</span>    {</div>
-<div class="line"><span class="lineno">  154</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;CHECKSUM IS VALID&quot;</span>);</div>
-<div class="line"><span class="lineno">  155</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  156</span>    }</div>
-<div class="line"><span class="lineno">  157</span>}</div>
-<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:158</div></div>
-<div class="ttc" id="aclassWarden_html_ae6327ec057f90a964e8c48eff3de994e"><div class="ttname"><a href="../../db/d5c/classWarden.html#ae6327ec057f90a964e8c48eff3de994e">Warden::BuildChecksum</a></div><div class="ttdeci">static uint32 BuildChecksum(uint8 const *data, uint32 length)</div><div class="ttdef"><b>Definition</b> Warden.cpp:170</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  162</span>{</div>
+<div class="line"><span class="lineno">  163</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> newChecksum = <a class="code hl_function" href="../../db/d5c/classWarden.html#ae6327ec057f90a964e8c48eff3de994e">BuildChecksum</a>(data, length);</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>    <span class="keywordflow">if</span> (checksum != newChecksum)</div>
+<div class="line"><span class="lineno">  166</span>    {</div>
+<div class="line"><span class="lineno">  167</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;CHECKSUM IS NOT VALID&quot;</span>);</div>
+<div class="line"><span class="lineno">  168</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  169</span>    }</div>
+<div class="line"><span class="lineno">  170</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  171</span>    {</div>
+<div class="line"><span class="lineno">  172</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;CHECKSUM IS VALID&quot;</span>);</div>
+<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  174</span>    }</div>
+<div class="line"><span class="lineno">  175</span>}</div>
+<div class="ttc" id="aclassWarden_html_ae6327ec057f90a964e8c48eff3de994e"><div class="ttname"><a href="../../db/d5c/classWarden.html#ae6327ec057f90a964e8c48eff3de994e">Warden::BuildChecksum</a></div><div class="ttdeci">static uint32 BuildChecksum(uint8 const *data, uint32 length)</div><div class="ttdef"><b>Definition</b> Warden.cpp:188</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00170">BuildChecksum()</a>, and <a class="el" href="../../#l00158">LOG_DEBUG</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">BuildChecksum()</a>, and <a class="el" href="../../#l00158">LOG_DEBUG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00583">WardenWin::HandleData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">WardenWin::HandleData()</a>.</p>
 
 </div>
 </div>
@@ -886,46 +1073,46 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  280</span>{</div>
-<div class="line"><span class="lineno">  281</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">char</span> WARDEN_TOKEN[] = <span class="stringliteral">&quot;_TW\t&quot;</span>;</div>
-<div class="line"><span class="lineno">  282</span>    <span class="comment">// if msg starts with WARDEN_TOKEN</span></div>
-<div class="line"><span class="lineno">  283</span>    <span class="keywordflow">if</span> (msg.rfind(WARDEN_TOKEN, 0) != 0)</div>
-<div class="line"><span class="lineno">  284</span>    {</div>
-<div class="line"><span class="lineno">  285</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  286</span>    }</div>
-<div class="line"><span class="lineno">  287</span> </div>
-<div class="line"><span class="lineno">  288</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> <span class="keywordtype">id</span> = 0;</div>
-<div class="line"><span class="lineno">  289</span> </div>
-<div class="line"><span class="lineno">  290</span>    {</div>
-<div class="line"><span class="lineno">  291</span>        std::stringstream msg2(msg);</div>
-<div class="line"><span class="lineno">  292</span>        std::string temp;</div>
-<div class="line"><span class="lineno">  293</span>        <span class="keywordflow">while</span> (msg2 &gt;&gt; temp)</div>
-<div class="line"><span class="lineno">  294</span>        {</div>
-<div class="line"><span class="lineno">  295</span>            <span class="comment">// Found check id - stop loop</span></div>
-<div class="line"><span class="lineno">  296</span>            <span class="keywordflow">if</span> (std::stringstream(temp) &gt;&gt; <span class="keywordtype">id</span>)</div>
-<div class="line"><span class="lineno">  297</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  298</span>        }</div>
-<div class="line"><span class="lineno">  299</span>    }</div>
-<div class="line"><span class="lineno">  300</span> </div>
-<div class="line"><span class="lineno">  301</span>    <span class="keywordflow">if</span> (id &lt; sWardenCheckMgr-&gt;GetMaxValidCheckId())</div>
+<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
+<div class="line"><span class="lineno">  299</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">char</span> WARDEN_TOKEN[] = <span class="stringliteral">&quot;_TW\t&quot;</span>;</div>
+<div class="line"><span class="lineno">  300</span>    <span class="comment">// if msg starts with WARDEN_TOKEN</span></div>
+<div class="line"><span class="lineno">  301</span>    <span class="keywordflow">if</span> (msg.rfind(WARDEN_TOKEN, 0) != 0)</div>
 <div class="line"><span class="lineno">  302</span>    {</div>
-<div class="line"><span class="lineno">  303</span>        <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> <span class="keyword">const</span>* check = <a class="code hl_define" href="../../db/d90/WardenCheckMgr_8h.html#a367963ecc82479f8bea3aea9e235a85c">sWardenCheckMgr</a>-&gt;GetWardenDataById(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  304</span>        <span class="keywordflow">if</span> (check &amp;&amp; check-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">Type</a> == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>)</div>
-<div class="line"><span class="lineno">  305</span>        {</div>
-<div class="line"><span class="lineno">  306</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">ApplyPenalty</a>(<span class="keywordtype">id</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  307</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  308</span>        }</div>
-<div class="line"><span class="lineno">  309</span>    }</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>    <a class="code hl_function" href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">ApplyPenalty</a>(0, <span class="stringliteral">&quot;Sent bogus Lua check response for Warden&quot;</span>);</div>
-<div class="line"><span class="lineno">  312</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  313</span>}</div>
+<div class="line"><span class="lineno">  303</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  304</span>    }</div>
+<div class="line"><span class="lineno">  305</span> </div>
+<div class="line"><span class="lineno">  306</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> <span class="keywordtype">id</span> = 0;</div>
+<div class="line"><span class="lineno">  307</span> </div>
+<div class="line"><span class="lineno">  308</span>    {</div>
+<div class="line"><span class="lineno">  309</span>        std::stringstream msg2(msg);</div>
+<div class="line"><span class="lineno">  310</span>        std::string temp;</div>
+<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">while</span> (msg2 &gt;&gt; temp)</div>
+<div class="line"><span class="lineno">  312</span>        {</div>
+<div class="line"><span class="lineno">  313</span>            <span class="comment">// Found check id - stop loop</span></div>
+<div class="line"><span class="lineno">  314</span>            <span class="keywordflow">if</span> (std::stringstream(temp) &gt;&gt; <span class="keywordtype">id</span>)</div>
+<div class="line"><span class="lineno">  315</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  316</span>        }</div>
+<div class="line"><span class="lineno">  317</span>    }</div>
+<div class="line"><span class="lineno">  318</span> </div>
+<div class="line"><span class="lineno">  319</span>    <span class="keywordflow">if</span> (id &lt; sWardenCheckMgr-&gt;GetMaxValidCheckId())</div>
+<div class="line"><span class="lineno">  320</span>    {</div>
+<div class="line"><span class="lineno">  321</span>        <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> <span class="keyword">const</span>* check = <a class="code hl_define" href="../../db/d90/WardenCheckMgr_8h.html#a367963ecc82479f8bea3aea9e235a85c">sWardenCheckMgr</a>-&gt;GetWardenDataById(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  322</span>        <span class="keywordflow">if</span> (check &amp;&amp; check-&gt;<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">Type</a> == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>)</div>
+<div class="line"><span class="lineno">  323</span>        {</div>
+<div class="line"><span class="lineno">  324</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">ApplyPenalty</a>(<span class="keywordtype">id</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  325</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  326</span>        }</div>
+<div class="line"><span class="lineno">  327</span>    }</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>    <a class="code hl_function" href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">ApplyPenalty</a>(0, <span class="stringliteral">&quot;Sent bogus Lua check response for Warden&quot;</span>);</div>
+<div class="line"><span class="lineno">  330</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  331</span>}</div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
-<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a></div><div class="ttdeci">@ LUA_EVAL_CHECK</div><div class="ttdef"><b>Definition</b> Warden.h:52</div></div>
-<div class="ttc" id="aclassWarden_html_a3aae296cc62f62e9deef0ec2dbb774f6"><div class="ttname"><a href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">Warden::ApplyPenalty</a></div><div class="ttdeci">void ApplyPenalty(uint16 checkId, std::string const &amp;reason)</div><div class="ttdef"><b>Definition</b> Warden.cpp:199</div></div>
+<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a></div><div class="ttdeci">@ LUA_EVAL_CHECK</div><div class="ttdef"><b>Definition</b> Warden.h:53</div></div>
+<div class="ttc" id="aclassWarden_html_a3aae296cc62f62e9deef0ec2dbb774f6"><div class="ttname"><a href="../../db/d5c/classWarden.html#a3aae296cc62f62e9deef0ec2dbb774f6">Warden::ApplyPenalty</a></div><div class="ttdeci">void ApplyPenalty(uint16 checkId, std::string const &amp;reason)</div><div class="ttdef"><b>Definition</b> Warden.cpp:217</div></div>
 <div class="ttc" id="astructWardenCheck_html_aca31cdb700dca4801dfa514812639c70"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">WardenCheck::Type</a></div><div class="ttdeci">uint8 Type</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">ApplyPenalty()</a>, <a class="el" href="../../#l00052">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00089">sWardenCheckMgr</a>, and <a class="el" href="../../#l00045">WardenCheck::Type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00217">ApplyPenalty()</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00089">sWardenCheckMgr</a>, and <a class="el" href="../../#l00045">WardenCheck::Type</a>.</p>
 
 </div>
 </div>
@@ -954,7 +1141,7 @@ Friends</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../db/d32/classWardenMac.html#a2437a3a5650305b05fc22d312d0006da">WardenMac</a>, and <a class="el" href="../../dd/d0d/classWardenWin.html#a9a3e9b53f66e97a615c288058b9adcf3">WardenWin</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00098">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00586">TEST_F()</a>, and <a class="el" href="../../#l00103">Update()</a>.</p>
 
 </div>
 </div>
@@ -983,6 +1170,8 @@ Friends</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../db/d32/classWardenMac.html#af031f18554c5a96b4eb39371a92b9c51">WardenMac</a>, and <a class="el" href="../../dd/d0d/classWardenWin.html#abb53eb2b1d9dc95f8e77d12d4086c6c1">WardenWin</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
+
 </div>
 </div>
 <a id="a672b7fbce362f9a220547cfd435c32ac" name="a672b7fbce362f9a220547cfd435c32ac"></a>
@@ -999,39 +1188,42 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
-<div class="line"><span class="lineno">   78</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Request module&quot;</span>);</div>
-<div class="line"><span class="lineno">   79</span> </div>
-<div class="line"><span class="lineno">   80</span>    <span class="comment">// Create packet structure</span></div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a> request{};</div>
-<div class="line"><span class="lineno">   82</span>    request.<a class="code hl_variable" href="../../d6/d36/structWardenModuleUse.html#a6042a93c52d18e3a74d3cd46ac3d940f">Command</a> = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30">WARDEN_SMSG_MODULE_USE</a>;</div>
-<div class="line"><span class="lineno">   83</span> </div>
-<div class="line"><span class="lineno">   84</span>    memcpy(request.ModuleId, <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#af1e6a5cc01ee05432be5c41c88d84794">Id</a>.data(), 16);</div>
-<div class="line"><span class="lineno">   85</span>    memcpy(request.ModuleKey, <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ad100540b5c6722a19c938b134a985aed">Key</a>.data(), 16);</div>
-<div class="line"><span class="lineno">   86</span>    request.Size = <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">CompressedSize</a>;</div>
-<div class="line"><span class="lineno">   87</span> </div>
-<div class="line"><span class="lineno">   88</span>    <a class="code hl_function" href="../../d0/d7e/ByteConverter_8h.html#a9d20b1e463a04f0a22d79ca802902be6">EndianConvert</a>(request.Size);</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>    <span class="comment">// Encrypt with warden RC4 key.</span></div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_function" href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">EncryptData</a>((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;request, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
+<div class="fragment"><div class="line"><span class="lineno">   79</span>{</div>
+<div class="line"><span class="lineno">   80</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Request module&quot;</span>);</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">HandshakeState::WaitingModuleReply</a>;</div>
+<div class="line"><span class="lineno">   83</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> = 0;</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>    <span class="comment">// Create packet structure</span></div>
+<div class="line"><span class="lineno">   86</span>    <a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a> request{};</div>
+<div class="line"><span class="lineno">   87</span>    request.<a class="code hl_variable" href="../../d6/d36/structWardenModuleUse.html#a6042a93c52d18e3a74d3cd46ac3d940f">Command</a> = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30">WARDEN_SMSG_MODULE_USE</a>;</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>    memcpy(request.ModuleId, <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#af1e6a5cc01ee05432be5c41c88d84794">Id</a>.data(), 16);</div>
+<div class="line"><span class="lineno">   90</span>    memcpy(request.ModuleKey, <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ad100540b5c6722a19c938b134a985aed">Key</a>.data(), 16);</div>
+<div class="line"><span class="lineno">   91</span>    request.Size = <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">CompressedSize</a>;</div>
 <div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
-<div class="line"><span class="lineno">   94</span>    pkt.append((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;request, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
-<div class="line"><span class="lineno">   95</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">SendPacket</a>(&amp;pkt);</div>
-<div class="line"><span class="lineno">   96</span>}</div>
+<div class="line"><span class="lineno">   93</span>    <a class="code hl_function" href="../../d0/d7e/ByteConverter_8h.html#a9d20b1e463a04f0a22d79ca802902be6">EndianConvert</a>(request.Size);</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    <span class="comment">// Encrypt with warden RC4 key.</span></div>
+<div class="line"><span class="lineno">   96</span>    <a class="code hl_function" href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">EncryptData</a>((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;request, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
+<div class="line"><span class="lineno">   99</span>    pkt.append((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;request, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a>));</div>
+<div class="line"><span class="lineno">  100</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">SendPacket</a>(&amp;pkt);</div>
+<div class="line"><span class="lineno">  101</span>}</div>
 <div class="ttc" id="aByteConverter_8h_html_a9d20b1e463a04f0a22d79ca802902be6"><div class="ttname"><a href="../../d0/d7e/ByteConverter_8h.html#a9d20b1e463a04f0a22d79ca802902be6">EndianConvert</a></div><div class="ttdeci">void EndianConvert(T &amp;val)</div><div class="ttdef"><b>Definition</b> ByteConverter.h:47</div></div>
-<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30">WARDEN_SMSG_MODULE_USE</a></div><div class="ttdeci">@ WARDEN_SMSG_MODULE_USE</div><div class="ttdef"><b>Definition</b> Warden.h:38</div></div>
-<div class="ttc" id="aclassWarden_html_a1880eaaeb13cca6852cf9c51fa29d339"><div class="ttname"><a href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">Warden::EncryptData</a></div><div class="ttdeci">void EncryptData(uint8 *buffer, uint32 length)</div><div class="ttdef"><b>Definition</b> Warden.cpp:138</div></div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51ad8b63ed3f3ec8941563402a5eacf9d30">WARDEN_SMSG_MODULE_USE</a></div><div class="ttdeci">@ WARDEN_SMSG_MODULE_USE</div><div class="ttdef"><b>Definition</b> Warden.h:39</div></div>
+<div class="ttc" id="aclassWarden_html_a1880eaaeb13cca6852cf9c51fa29d339"><div class="ttname"><a href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">Warden::EncryptData</a></div><div class="ttdeci">void EncryptData(uint8 *buffer, uint32 length)</div><div class="ttdef"><b>Definition</b> Warden.cpp:156</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
-<div class="ttc" id="aclassWorldSession_html_a2c74b80ca9b81765049e315813b29269"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">WorldSession::SendPacket</a></div><div class="ttdeci">void SendPacket(WorldPacket const *packet)</div><div class="ttdoc">Send a packet to the client.</div><div class="ttdef"><b>Definition</b> WorldSession.cpp:312</div></div>
+<div class="ttc" id="aclassWorldSession_html_a2c74b80ca9b81765049e315813b29269"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">WorldSession::SendPacket</a></div><div class="ttdeci">void SendPacket(WorldPacket const *packet)</div><div class="ttdoc">Send a packet to the client.</div><div class="ttdef"><b>Definition</b> WorldSession.cpp:314</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a></div><div class="ttdeci">@ SMSG_WARDEN_DATA</div><div class="ttdef"><b>Definition</b> Opcodes.h:772</div></div>
-<div class="ttc" id="astructClientWardenModule_html_ab57879b41c825623a989db13a53f2f4e"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">ClientWardenModule::CompressedSize</a></div><div class="ttdeci">uint32 CompressedSize</div><div class="ttdef"><b>Definition</b> Warden.h:96</div></div>
-<div class="ttc" id="astructClientWardenModule_html_ad100540b5c6722a19c938b134a985aed"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#ad100540b5c6722a19c938b134a985aed">ClientWardenModule::Key</a></div><div class="ttdeci">std::array&lt; uint8, 16 &gt; Key</div><div class="ttdef"><b>Definition</b> Warden.h:95</div></div>
-<div class="ttc" id="astructClientWardenModule_html_af1e6a5cc01ee05432be5c41c88d84794"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#af1e6a5cc01ee05432be5c41c88d84794">ClientWardenModule::Id</a></div><div class="ttdeci">std::array&lt; uint8, 16 &gt; Id</div><div class="ttdef"><b>Definition</b> Warden.h:94</div></div>
-<div class="ttc" id="astructWardenModuleUse_html"><div class="ttname"><a href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a></div><div class="ttdef"><b>Definition</b> Warden.h:66</div></div>
-<div class="ttc" id="astructWardenModuleUse_html_a6042a93c52d18e3a74d3cd46ac3d940f"><div class="ttname"><a href="../../d6/d36/structWardenModuleUse.html#a6042a93c52d18e3a74d3cd46ac3d940f">WardenModuleUse::Command</a></div><div class="ttdeci">uint8 Command</div><div class="ttdef"><b>Definition</b> Warden.h:67</div></div>
+<div class="ttc" id="astructClientWardenModule_html_ab57879b41c825623a989db13a53f2f4e"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">ClientWardenModule::CompressedSize</a></div><div class="ttdeci">uint32 CompressedSize</div><div class="ttdef"><b>Definition</b> Warden.h:97</div></div>
+<div class="ttc" id="astructClientWardenModule_html_ad100540b5c6722a19c938b134a985aed"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#ad100540b5c6722a19c938b134a985aed">ClientWardenModule::Key</a></div><div class="ttdeci">std::array&lt; uint8, 16 &gt; Key</div><div class="ttdef"><b>Definition</b> Warden.h:96</div></div>
+<div class="ttc" id="astructClientWardenModule_html_af1e6a5cc01ee05432be5c41c88d84794"><div class="ttname"><a href="../../d8/dd5/structClientWardenModule.html#af1e6a5cc01ee05432be5c41c88d84794">ClientWardenModule::Id</a></div><div class="ttdeci">std::array&lt; uint8, 16 &gt; Id</div><div class="ttdef"><b>Definition</b> Warden.h:95</div></div>
+<div class="ttc" id="astructWardenModuleUse_html"><div class="ttname"><a href="../../d6/d36/structWardenModuleUse.html">WardenModuleUse</a></div><div class="ttdef"><b>Definition</b> Warden.h:67</div></div>
+<div class="ttc" id="astructWardenModuleUse_html_a6042a93c52d18e3a74d3cd46ac3d940f"><div class="ttname"><a href="../../d6/d36/structWardenModuleUse.html#a6042a93c52d18e3a74d3cd46ac3d940f">WardenModuleUse::Command</a></div><div class="ttdeci">uint8 Command</div><div class="ttdef"><b>Definition</b> Warden.h:68</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_module</a>, <a class="el" href="../../#l00138">_session</a>, <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l00067">WardenModuleUse::Command</a>, <a class="el" href="../../#l00096">ClientWardenModule::CompressedSize</a>, <a class="el" href="../../#l00138">EncryptData()</a>, <a class="el" href="../../#l00047">EndianConvert()</a>, <a class="el" href="../../#l00094">ClientWardenModule::Id</a>, <a class="el" href="../../#l00095">ClientWardenModule::Key</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00312">WorldSession::SendPacket()</a>, <a class="el" href="../../#l00772">SMSG_WARDEN_DATA</a>, and <a class="el" href="../../#l00038">WARDEN_SMSG_MODULE_USE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00157">_clientResponseTimer</a>, <a class="el" href="../../#l00164">_handshakeState</a>, <a class="el" href="../../#l00159">_module</a>, <a class="el" href="../../#l00149">_session</a>, <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l00068">WardenModuleUse::Command</a>, <a class="el" href="../../#l00097">ClientWardenModule::CompressedSize</a>, <a class="el" href="../../#l00156">EncryptData()</a>, <a class="el" href="../../#l00047">EndianConvert()</a>, <a class="el" href="../../#l00095">ClientWardenModule::Id</a>, <a class="el" href="../../#l00096">ClientWardenModule::Key</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00314">WorldSession::SendPacket()</a>, <a class="el" href="../../#l00772">SMSG_WARDEN_DATA</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">WaitingModuleReply</a>, and <a class="el" href="../../#l00039">WARDEN_SMSG_MODULE_USE</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00037">WardenMac::Init()</a>, and <a class="el" href="../../#l00114">WardenWin::Init()</a>.</p>
 
@@ -1054,34 +1246,38 @@ Friends</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
 <div class="line"><span class="lineno">   52</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Send module to client&quot;</span>);</div>
 <div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>    <span class="comment">// Create packet structure</span></div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_struct" href="../../d7/dc9/structWardenModuleTransfer.html">WardenModuleTransfer</a> packet;</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> sizeLeft = <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">CompressedSize</a>;</div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> pos = 0;</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> burstSize;</div>
-<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">while</span> (sizeLeft &gt; 0)</div>
-<div class="line"><span class="lineno">   61</span>    {</div>
-<div class="line"><span class="lineno">   62</span>        burstSize = sizeLeft &lt; 500 ? sizeLeft : 500;</div>
-<div class="line"><span class="lineno">   63</span>        packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#a65dc9a4861ab63743146c65a0a6249f2">Command</a> = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a>;</div>
-<div class="line"><span class="lineno">   64</span>        packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#a279f37acfa44c06ae14c5a544dd7baf6">DataSize</a> = burstSize;</div>
-<div class="line"><span class="lineno">   65</span>        memcpy(packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#abda0f8cc15c7fb45fa81fcf5ccad8d08">Data</a>, &amp;<a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#a22e1d740e6c3094fea83eb1a44e40944">CompressedData</a>[pos], burstSize);</div>
-<div class="line"><span class="lineno">   66</span>        sizeLeft -= burstSize;</div>
-<div class="line"><span class="lineno">   67</span>        pos += burstSize;</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>        <a class="code hl_function" href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">EncryptData</a>((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;packet, burstSize + 3);</div>
-<div class="line"><span class="lineno">   70</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt1(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>, burstSize + 3);</div>
-<div class="line"><span class="lineno">   71</span>        pkt1.append((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;packet, burstSize + 3);</div>
-<div class="line"><span class="lineno">   72</span>        <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">SendPacket</a>(&amp;pkt1);</div>
-<div class="line"><span class="lineno">   73</span>    }</div>
-<div class="line"><span class="lineno">   74</span>}</div>
-<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a></div><div class="ttdeci">@ WARDEN_SMSG_MODULE_CACHE</div><div class="ttdef"><b>Definition</b> Warden.h:39</div></div>
-<div class="ttc" id="astructWardenModuleTransfer_html"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html">WardenModuleTransfer</a></div><div class="ttdef"><b>Definition</b> Warden.h:74</div></div>
-<div class="ttc" id="astructWardenModuleTransfer_html_a279f37acfa44c06ae14c5a544dd7baf6"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#a279f37acfa44c06ae14c5a544dd7baf6">WardenModuleTransfer::DataSize</a></div><div class="ttdeci">uint16 DataSize</div><div class="ttdef"><b>Definition</b> Warden.h:76</div></div>
-<div class="ttc" id="astructWardenModuleTransfer_html_a65dc9a4861ab63743146c65a0a6249f2"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#a65dc9a4861ab63743146c65a0a6249f2">WardenModuleTransfer::Command</a></div><div class="ttdeci">uint8 Command</div><div class="ttdef"><b>Definition</b> Warden.h:75</div></div>
-<div class="ttc" id="astructWardenModuleTransfer_html_abda0f8cc15c7fb45fa81fcf5ccad8d08"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#abda0f8cc15c7fb45fa81fcf5ccad8d08">WardenModuleTransfer::Data</a></div><div class="ttdeci">uint8 Data[500]</div><div class="ttdef"><b>Definition</b> Warden.h:77</div></div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_variable" href="../../db/d5c/classWarden.html#abf1aedbae3150fe295322495199b33f8">_handshakeState</a> = <a class="code hl_enumvalue" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">HandshakeState::TransferringModule</a>;</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>    <span class="comment">// Create packet structure</span></div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_struct" href="../../d7/dc9/structWardenModuleTransfer.html">WardenModuleTransfer</a> packet;</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> sizeLeft = <a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#ab57879b41c825623a989db13a53f2f4e">CompressedSize</a>;</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> pos = 0;</div>
+<div class="line"><span class="lineno">   61</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> burstSize;</div>
+<div class="line"><span class="lineno">   62</span>    <span class="keywordflow">while</span> (sizeLeft &gt; 0)</div>
+<div class="line"><span class="lineno">   63</span>    {</div>
+<div class="line"><span class="lineno">   64</span>        burstSize = sizeLeft &lt; 500 ? sizeLeft : 500;</div>
+<div class="line"><span class="lineno">   65</span>        packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#a65dc9a4861ab63743146c65a0a6249f2">Command</a> = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a>;</div>
+<div class="line"><span class="lineno">   66</span>        packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#a279f37acfa44c06ae14c5a544dd7baf6">DataSize</a> = burstSize;</div>
+<div class="line"><span class="lineno">   67</span>        memcpy(packet.<a class="code hl_variable" href="../../d7/dc9/structWardenModuleTransfer.html#abda0f8cc15c7fb45fa81fcf5ccad8d08">Data</a>, &amp;<a class="code hl_variable" href="../../db/d5c/classWarden.html#a76a5a99f32011ad4dd9bc004dc9bf102">_module</a>-&gt;<a class="code hl_variable" href="../../d8/dd5/structClientWardenModule.html#a22e1d740e6c3094fea83eb1a44e40944">CompressedData</a>[pos], burstSize);</div>
+<div class="line"><span class="lineno">   68</span>        sizeLeft -= burstSize;</div>
+<div class="line"><span class="lineno">   69</span>        pos += burstSize;</div>
+<div class="line"><span class="lineno">   70</span> </div>
+<div class="line"><span class="lineno">   71</span>        <a class="code hl_function" href="../../db/d5c/classWarden.html#a1880eaaeb13cca6852cf9c51fa29d339">EncryptData</a>((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;packet, burstSize + 3);</div>
+<div class="line"><span class="lineno">   72</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt1(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>, burstSize + 3);</div>
+<div class="line"><span class="lineno">   73</span>        pkt1.append((<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*)&amp;packet, burstSize + 3);</div>
+<div class="line"><span class="lineno">   74</span>        <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a2c74b80ca9b81765049e315813b29269">SendPacket</a>(&amp;pkt1);</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
+<div class="line"><span class="lineno">   76</span>}</div>
+<div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a></div><div class="ttdeci">@ WARDEN_SMSG_MODULE_CACHE</div><div class="ttdef"><b>Definition</b> Warden.h:40</div></div>
+<div class="ttc" id="astructWardenModuleTransfer_html"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html">WardenModuleTransfer</a></div><div class="ttdef"><b>Definition</b> Warden.h:75</div></div>
+<div class="ttc" id="astructWardenModuleTransfer_html_a279f37acfa44c06ae14c5a544dd7baf6"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#a279f37acfa44c06ae14c5a544dd7baf6">WardenModuleTransfer::DataSize</a></div><div class="ttdeci">uint16 DataSize</div><div class="ttdef"><b>Definition</b> Warden.h:77</div></div>
+<div class="ttc" id="astructWardenModuleTransfer_html_a65dc9a4861ab63743146c65a0a6249f2"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#a65dc9a4861ab63743146c65a0a6249f2">WardenModuleTransfer::Command</a></div><div class="ttdeci">uint8 Command</div><div class="ttdef"><b>Definition</b> Warden.h:76</div></div>
+<div class="ttc" id="astructWardenModuleTransfer_html_abda0f8cc15c7fb45fa81fcf5ccad8d08"><div class="ttname"><a href="../../d7/dc9/structWardenModuleTransfer.html#abda0f8cc15c7fb45fa81fcf5ccad8d08">WardenModuleTransfer::Data</a></div><div class="ttdeci">uint8 Data[500]</div><div class="ttdef"><b>Definition</b> Warden.h:78</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_module</a>, <a class="el" href="../../#l00138">_session</a>, <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l00075">WardenModuleTransfer::Command</a>, <a class="el" href="../../#l00097">ClientWardenModule::CompressedData</a>, <a class="el" href="../../#l00096">ClientWardenModule::CompressedSize</a>, <a class="el" href="../../#l00077">WardenModuleTransfer::Data</a>, <a class="el" href="../../#l00076">WardenModuleTransfer::DataSize</a>, <a class="el" href="../../#l00138">EncryptData()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00312">WorldSession::SendPacket()</a>, <a class="el" href="../../#l00772">SMSG_WARDEN_DATA</a>, and <a class="el" href="../../#l00039">WARDEN_SMSG_MODULE_CACHE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00164">_handshakeState</a>, <a class="el" href="../../#l00159">_module</a>, <a class="el" href="../../#l00149">_session</a>, <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l00076">WardenModuleTransfer::Command</a>, <a class="el" href="../../#l00098">ClientWardenModule::CompressedData</a>, <a class="el" href="../../#l00097">ClientWardenModule::CompressedSize</a>, <a class="el" href="../../#l00078">WardenModuleTransfer::Data</a>, <a class="el" href="../../#l00077">WardenModuleTransfer::DataSize</a>, <a class="el" href="../../#l00156">EncryptData()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00314">WorldSession::SendPacket()</a>, <a class="el" href="../../#l00772">SMSG_WARDEN_DATA</a>, <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aa5469c2d5b0892c027b0328cdc39d23f">TransferringModule</a>, and <a class="el" href="../../#l00040">WARDEN_SMSG_MODULE_CACHE</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>.</p>
 
 </div>
 </div>
@@ -1100,44 +1296,61 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   99</span>{</div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a>)</div>
-<div class="line"><span class="lineno">  101</span>    {</div>
-<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  103</span>    }</div>
-<div class="line"><span class="lineno">  104</span> </div>
-<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">_dataSent</a>)</div>
+<div class="fragment"><div class="line"><span class="lineno">  104</span>{</div>
+<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d5c/classWarden.html#ac39706645f201fed3c8ff7c1cf3d2654">_initialized</a>)</div>
 <div class="line"><span class="lineno">  106</span>    {</div>
-<div class="line"><span class="lineno">  107</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxClientResponseDelay = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>);</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">if</span> (maxClientResponseDelay &gt; 0)</div>
-<div class="line"><span class="lineno">  109</span>        {</div>
-<div class="line"><span class="lineno">  110</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> &gt; maxClientResponseDelay * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>)</div>
-<div class="line"><span class="lineno">  111</span>            {</div>
-<div class="line"><span class="lineno">  112</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">KickPlayer</a>(<span class="stringliteral">&quot;Warden: clientResponseTimer &gt; maxClientResponseDelay (Warden::Update)&quot;</span>);</div>
-<div class="line"><span class="lineno">  113</span>            }</div>
-<div class="line"><span class="lineno">  114</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  115</span>            {</div>
-<div class="line"><span class="lineno">  116</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> += diff;</div>
-<div class="line"><span class="lineno">  117</span>            }</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a45102a9088a4a2d697240116a2275827">IsInQueue</a>())</div>
+<div class="line"><span class="lineno">  108</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> maxClientResponseDelay = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>);</div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">if</span> (maxClientResponseDelay &gt; 0)</div>
+<div class="line"><span class="lineno">  112</span>        {</div>
+<div class="line"><span class="lineno">  113</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> maxDelayMs = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(maxClientResponseDelay) * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>;</div>
+<div class="line"><span class="lineno">  114</span>            <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(<a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a>) + diff &gt; maxDelayMs)</div>
+<div class="line"><span class="lineno">  115</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">KickPlayer</a>(<span class="stringliteral">&quot;Warden: handshake timeout&quot;</span>);</div>
+<div class="line"><span class="lineno">  116</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  117</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> += diff;</div>
 <div class="line"><span class="lineno">  118</span>        }</div>
-<div class="line"><span class="lineno">  119</span>    }</div>
-<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  121</span>    {</div>
-<div class="line"><span class="lineno">  122</span>        <span class="keywordflow">if</span> (diff &gt;= <a class="code hl_variable" href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">_checkTimer</a>)</div>
-<div class="line"><span class="lineno">  123</span>        {</div>
-<div class="line"><span class="lineno">  124</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks</a>();</div>
-<div class="line"><span class="lineno">  125</span>        }</div>
-<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  121</span>    }</div>
+<div class="line"><span class="lineno">  122</span> </div>
+<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">_dataSent</a>)</div>
+<div class="line"><span class="lineno">  124</span>    {</div>
+<div class="line"><span class="lineno">  125</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxClientResponseDelay = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>);</div>
+<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">if</span> (maxClientResponseDelay &gt; 0)</div>
 <div class="line"><span class="lineno">  127</span>        {</div>
-<div class="line"><span class="lineno">  128</span>            <a class="code hl_variable" href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">_checkTimer</a> -= diff;</div>
-<div class="line"><span class="lineno">  129</span>        }</div>
-<div class="line"><span class="lineno">  130</span>    }</div>
-<div class="line"><span class="lineno">  131</span>}</div>
+<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> &gt; maxClientResponseDelay * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>)</div>
+<div class="line"><span class="lineno">  129</span>            {</div>
+<div class="line"><span class="lineno">  130</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#aef445e5a6406a0bb5874c3de8f42bd88">_session</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ad84e1251e6fb43fe3aed0ea2a27f018b">KickPlayer</a>(<span class="stringliteral">&quot;Warden: clientResponseTimer &gt; maxClientResponseDelay (Warden::Update)&quot;</span>);</div>
+<div class="line"><span class="lineno">  131</span>            }</div>
+<div class="line"><span class="lineno">  132</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  133</span>            {</div>
+<div class="line"><span class="lineno">  134</span>                <a class="code hl_variable" href="../../db/d5c/classWarden.html#a26834a0b56572c83ddf665ba5feb3229">_clientResponseTimer</a> += diff;</div>
+<div class="line"><span class="lineno">  135</span>            }</div>
+<div class="line"><span class="lineno">  136</span>        }</div>
+<div class="line"><span class="lineno">  137</span>    }</div>
+<div class="line"><span class="lineno">  138</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  139</span>    {</div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">if</span> (diff &gt;= <a class="code hl_variable" href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">_checkTimer</a>)</div>
+<div class="line"><span class="lineno">  141</span>        {</div>
+<div class="line"><span class="lineno">  142</span>            <a class="code hl_function" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks</a>();</div>
+<div class="line"><span class="lineno">  143</span>        }</div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  145</span>        {</div>
+<div class="line"><span class="lineno">  146</span>            <a class="code hl_variable" href="../../db/d5c/classWarden.html#a1b578b6824a704c33e136c5d2fa0241c">_checkTimer</a> -= diff;</div>
+<div class="line"><span class="lineno">  147</span>        }</div>
+<div class="line"><span class="lineno">  148</span>    }</div>
+<div class="line"><span class="lineno">  149</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
+<div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a></div><div class="ttdeci">@ CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:348</div></div>
 <div class="ttc" id="aclassWarden_html_ae4d9116061d9e4544e5f4291fd2f7428"><div class="ttname"><a href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">Warden::RequestChecks</a></div><div class="ttdeci">virtual void RequestChecks()=0</div></div>
+<div class="ttc" id="aclassWorldSession_html_a45102a9088a4a2d697240116a2275827"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a45102a9088a4a2d697240116a2275827">WorldSession::IsInQueue</a></div><div class="ttdeci">bool IsInQueue() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:533</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">_checkTimer</a>, <a class="el" href="../../#l00146">_clientResponseTimer</a>, <a class="el" href="../../#l00147">_dataSent</a>, <a class="el" href="../../#l00149">_initialized</a>, <a class="el" href="../../#l00138">_session</a>, <a class="el" href="../../#l00348">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00557">WorldSession::KickPlayer()</a>, <a class="el" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks()</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00156">_checkTimer</a>, <a class="el" href="../../#l00157">_clientResponseTimer</a>, <a class="el" href="../../#l00158">_dataSent</a>, <a class="el" href="../../#l00160">_initialized</a>, <a class="el" href="../../#l00149">_session</a>, <a class="el" href="../../#l00348">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00533">WorldSession::IsInQueue()</a>, <a class="el" href="../../#l00561">WorldSession::KickPlayer()</a>, <a class="el" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks()</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00409">TEST_F()</a>, <a class="el" href="../../#l00393">TEST_F()</a>, <a class="el" href="../../#l00369">TEST_F()</a>, and <a class="el" href="../../#l00586">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1207,7 +1420,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, <a class="el" href="../../#l00259">WardenWin::IsCheckInProgress()</a>, and <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, <a class="el" href="../../#l00269">WardenWin::IsCheckInProgress()</a>, and <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>.</p>
 
 </div>
 </div>
@@ -1231,7 +1444,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, and <a class="el" href="../../#l00098">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, and <a class="el" href="../../#l00103">Update()</a>.</p>
 
 </div>
 </div>
@@ -1255,7 +1468,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00209">WardenMac::HandleData()</a>, <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, and <a class="el" href="../../#l00098">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00219">WardenMac::HandleData()</a>, <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00078">RequestModule()</a>, and <a class="el" href="../../#l00103">Update()</a>.</p>
 
 </div>
 </div>
@@ -1279,7 +1492,31 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00267">WardenWin::ForceChecks()</a>, <a class="el" href="../../#l00209">WardenMac::HandleData()</a>, <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, <a class="el" href="../../#l00185">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>, and <a class="el" href="../../#l00098">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00277">WardenWin::ForceChecks()</a>, <a class="el" href="../../#l00219">WardenMac::HandleData()</a>, <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, <a class="el" href="../../#l00338">HandlePacket()</a>, <a class="el" href="../../#l00195">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>, and <a class="el" href="../../#l00103">Update()</a>.</p>
+
+</div>
+</div>
+<a id="abf1aedbae3150fe295322495199b33f8" name="abf1aedbae3150fe295322495199b33f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf1aedbae3150fe295322495199b33f8">&#9670;&#160;</a></span>_handshakeState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0">HandshakeState</a> Warden::_handshakeState = <a class="el" href="../../db/d5c/classWarden.html#a7895fb90f6a3e28c85b264b0f319efd0aef51663062c49cda19cc53df0251a9b9">HandshakeState::WaitingModuleReply</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00338">HandlePacket()</a>, <a class="el" href="../../#l00078">RequestModule()</a>, and <a class="el" href="../../#l00050">SendModuleToClient()</a>.</p>
 
 </div>
 </div>
@@ -1303,7 +1540,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00159">IsInitialized()</a>, <a class="el" href="../../#l00098">Update()</a>, and <a class="el" href="../../#l00039">~Warden()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00338">HandlePacket()</a>, <a class="el" href="../../#l00177">IsInitialized()</a>, <a class="el" href="../../#l00103">Update()</a>, and <a class="el" href="../../#l00039">~Warden()</a>.</p>
 
 </div>
 </div>
@@ -1327,7 +1564,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00133">DecryptData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, and <a class="el" href="../../#l00114">WardenWin::Init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00151">DecryptData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, and <a class="el" href="../../#l00114">WardenWin::Init()</a>.</p>
 
 </div>
 </div>
@@ -1351,7 +1588,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>, and <a class="el" href="../../#l00031">Warden()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>, and <a class="el" href="../../#l00031">Warden()</a>.</p>
 
 </div>
 </div>
@@ -1375,7 +1612,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00267">WardenWin::ForceChecks()</a>, and <a class="el" href="../../#l00583">WardenWin::HandleData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00277">WardenWin::ForceChecks()</a>, and <a class="el" href="../../#l00593">WardenWin::HandleData()</a>.</p>
 
 </div>
 </div>
@@ -1399,7 +1636,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00267">WardenWin::ForceChecks()</a>, and <a class="el" href="../../#l00583">WardenWin::HandleData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00277">WardenWin::ForceChecks()</a>, and <a class="el" href="../../#l00593">WardenWin::HandleData()</a>.</p>
 
 </div>
 </div>
@@ -1423,7 +1660,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00076">RequestModule()</a>, <a class="el" href="../../#l00050">SendModuleToClient()</a>, and <a class="el" href="../../#l00039">~Warden()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00078">RequestModule()</a>, <a class="el" href="../../#l00050">SendModuleToClient()</a>, and <a class="el" href="../../#l00039">~Warden()</a>.</p>
 
 </div>
 </div>
@@ -1447,7 +1684,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00138">EncryptData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, and <a class="el" href="../../#l00114">WardenWin::Init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00156">EncryptData()</a>, <a class="el" href="../../#l00125">WardenMac::HandleHashResult()</a>, <a class="el" href="../../#l00231">WardenWin::HandleHashResult()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, and <a class="el" href="../../#l00114">WardenWin::Init()</a>.</p>
 
 </div>
 </div>
@@ -1495,7 +1732,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00315">GetPayloadMgr()</a>, <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, and <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00333">GetPayloadMgr()</a>, <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, and <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>.</p>
 
 </div>
 </div>
@@ -1543,7 +1780,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00199">ApplyPenalty()</a>, <a class="el" href="../../#l00564">WardenWin::GetExpectedResult()</a>, <a class="el" href="../../#l00209">WardenMac::HandleData()</a>, <a class="el" href="../../#l00583">WardenWin::HandleData()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, <a class="el" href="../../#l00185">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00278">WardenWin::RequestChecks()</a>, <a class="el" href="../../#l00092">WardenMac::RequestHash()</a>, <a class="el" href="../../#l00214">WardenWin::RequestHash()</a>, <a class="el" href="../../#l00076">RequestModule()</a>, <a class="el" href="../../#l00050">SendModuleToClient()</a>, and <a class="el" href="../../#l00098">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00217">ApplyPenalty()</a>, <a class="el" href="../../#l00574">WardenWin::GetExpectedResult()</a>, <a class="el" href="../../#l00219">WardenMac::HandleData()</a>, <a class="el" href="../../#l00593">WardenWin::HandleData()</a>, <a class="el" href="../../#l00037">WardenMac::Init()</a>, <a class="el" href="../../#l00114">WardenWin::Init()</a>, <a class="el" href="../../#l00157">WardenWin::InitializeModule()</a>, <a class="el" href="../../#l00195">WardenMac::RequestChecks()</a>, <a class="el" href="../../#l00288">WardenWin::RequestChecks()</a>, <a class="el" href="../../#l00092">WardenMac::RequestHash()</a>, <a class="el" href="../../#l00214">WardenWin::RequestHash()</a>, <a class="el" href="../../#l00078">RequestModule()</a>, <a class="el" href="../../#l00050">SendModuleToClient()</a>, and <a class="el" href="../../#l00103">Update()</a>.</p>
 
 </div>
 </div>
@@ -1557,7 +1794,7 @@ Friends</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d5c/classWarden.html">Warden</a></li>
-    <li class="footer">Generated on Tue Dec 8 2026 17:35:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 19:53:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

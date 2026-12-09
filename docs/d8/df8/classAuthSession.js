@@ -9,6 +9,7 @@ var classAuthSession =
     [ "HandleReconnectChallenge", "d8/df8/classAuthSession.html#a92f8fee9db6cdfb62545ff42c88c023f", null ],
     [ "HandleReconnectProof", "d8/df8/classAuthSession.html#ad7fa3ea3aee1d1ffa324a293c2ca0b08", null ],
     [ "InitHandlers", "d8/df8/classAuthSession.html#a45e41d4d4ff52d386cf3363313d5e9e8", null ],
+    [ "IsAuthed", "d8/df8/classAuthSession.html#a16d8f04b87b0b8c9db01bf2d622f52d7", null ],
     [ "LogonChallengeCallback", "d8/df8/classAuthSession.html#ab5bfe50f5cc0bbf745eb38c337c73d77", null ],
     [ "ReadHandler", "d8/df8/classAuthSession.html#ab454aea5dde8d1d80c1f899e731045a8", null ],
     [ "RealmListCallback", "d8/df8/classAuthSession.html#a4d4c3ad60e60b22499f97ba9b3b2ea9b", null ],
@@ -28,5 +29,6 @@ var classAuthSession =
     [ "_sessionKey", "d8/df8/classAuthSession.html#a0cee323a4befb136e34065b6dba4e328", null ],
     [ "_srp6", "d8/df8/classAuthSession.html#a0325e66f862e10e6aed85e7ddf8eedca", null ],
     [ "_status", "d8/df8/classAuthSession.html#a47f346c78a1bca5917cbbfc502086395", null ],
-    [ "_totpSecret", "d8/df8/classAuthSession.html#ac48aab93700877bf5761593b13477ce0", null ]
+    [ "_totpSecret", "d8/df8/classAuthSession.html#ac48aab93700877bf5761593b13477ce0", null ],
+    [ "DEFAULT_PRE_AUTH_TIMEOUT", "d8/df8/classAuthSession.html#a07b7fa94b9384d0cde5534c973df92fe", null ]
 ];

@@ -1,10 +1,10 @@
 var NAVTREEINDEX18 =
 {
-"d0/db0/classAcore_1_1AhoCorasick.html#a8454549daa1da98e8e0579acac2f4915":[7,0,0,10,9],
+"d0/db0/classAcore_1_1AhoCorasick.html#a8454549daa1da98e8e0579acac2f4915":[5,0,0,22,9],
 "d0/db0/classAcore_1_1AhoCorasick.html#acadbe68a1fac7c78d834e3e41e90c03c":[5,0,0,22,4],
 "d0/db0/classAcore_1_1AhoCorasick.html#acadbe68a1fac7c78d834e3e41e90c03c":[7,0,0,10,4],
-"d0/db0/classAcore_1_1AhoCorasick.html#adc4ef2a2b7484c5f7423c5227391166d":[7,0,0,10,6],
 "d0/db0/classAcore_1_1AhoCorasick.html#adc4ef2a2b7484c5f7423c5227391166d":[5,0,0,22,6],
+"d0/db0/classAcore_1_1AhoCorasick.html#adc4ef2a2b7484c5f7423c5227391166d":[7,0,0,10,6],
 "d0/db0/classSpellProcIntegrationTest.html":[7,0,4569],
 "d0/db0/classSpellProcIntegrationTest.html#a5d3dc5ba1a52545537d327fec12ea1cb":[7,0,4569,0],
 "d0/db0/classspell__rog__cheat__death.html":[7,0,4088],
