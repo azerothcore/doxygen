@@ -1,5 +1,9 @@
 var NAVTREEINDEX15 =
 {
+"d0/d91/BattlegroundIC_8h.html#a67542132aad133362f567c46b4e4f7a6ae2d5a899d728221f325071162b9b06f6":[8,0,0,0,1,2,8,1,11,9,0],
+"d0/d91/BattlegroundIC_8h.html#a67542132aad133362f567c46b4e4f7a6ae468372403dd1d7dda44080ae2b24872":[8,0,0,0,1,2,8,1,11,9,1],
+"d0/d91/BattlegroundIC_8h.html#a690e5ee407144bfeb6f7b0a455b8f53b":[8,0,0,0,1,2,8,1,11,32],
+"d0/d91/BattlegroundIC_8h.html#a71b0e269aeb3b8da9a975016d0de52ce":[8,0,0,0,1,2,8,1,11,29],
 "d0/d91/BattlegroundIC_8h.html#a75ea916b6d0c07069c96f12f7cdec125":[8,0,0,0,1,2,8,1,11,30],
 "d0/d91/BattlegroundIC_8h.html#a791f951302a382136863381970015c01":[8,0,0,0,1,2,8,1,11,38],
 "d0/d91/BattlegroundIC_8h.html#a8f5367d77caf45f4dbfce2a525fe5d71":[8,0,0,0,1,2,8,1,11,31],
@@ -237,17 +241,13 @@ var NAVTREEINDEX15 =
 "d0/d95/structnpc__ahune__ice__spear__bunny.html#aecc30efddcf4ae9bd93504e1d727ee87":[7,0,1634,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html":[5,0,0,10,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html":[7,0,0,6,0],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[5,0,0,10,0,3],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[7,0,0,6,0,3],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[7,0,0,6,0,5],
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a0159568a92bdaa94e04c14bbb9e3ab38":[5,0,0,10,0,3],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[5,0,0,10,0,5],
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a2065a5d25c9228806145081732b0d6c1":[7,0,0,6,0,5],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a35ea3d6f9c06bbc7530ea83eae5a3b91":[7,0,0,6,0,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a35ea3d6f9c06bbc7530ea83eae5a3b91":[5,0,0,10,0,0],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a5d746da7f52c1e6c94d6b84988fa128e":[7,0,0,6,0,1],
 "d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a5d746da7f52c1e6c94d6b84988fa128e":[5,0,0,10,0,1],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c":[5,0,0,10,0,2],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c":[7,0,0,6,0,2],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#ad72bf2995558e7fde0a6ebb7cede9dbd":[7,0,0,6,0,4],
-"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#ad72bf2995558e7fde0a6ebb7cede9dbd":[5,0,0,10,0,4],
-"d0/d96/classspell__pal__seal__of__righteousness.html":[7,0,3850]
+"d0/d96/classAcore_1_1Net_1_1IpAllowList.html#a700670a376e94a89d70496b8ba04fa4c":[7,0,0,6,0,2]
 };

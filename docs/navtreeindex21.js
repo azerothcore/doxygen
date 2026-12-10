@@ -1,5 +1,9 @@
 var NAVTREEINDEX21 =
 {
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#ad1c14442e0f1b5d9ee43639077c75876":[5,0,0,73,4],
+"d0/dd5/boss__lady__vashj_8cpp.html":[8,0,0,0,1,3,7,2,0,2],
+"d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,7,2,0,2,9],
+"d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,7,2,0,2,9,7],
 "d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe":[8,0,0,0,1,3,7,2,0,2,9,1],
 "d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1a5461412b384205358aa84ef0f5a2ab02":[8,0,0,0,1,3,7,2,0,2,9,4],
 "d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1a97d6311a09542d730f5553f8aae5aa15":[8,0,0,0,1,3,7,2,0,2,9,5],
@@ -74,8 +78,8 @@ var NAVTREEINDEX21 =
 "d0/ddc/WardenPayloadMgr_8h.html":[8,0,0,0,1,2,47,9],
 "d0/ddc/structAcore_1_1Impl_1_1ChatCommands_1_1tag__base_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__ba89f35040b292f2255d19712dc69ed3.html":[7,0,0,5,0,30],
 "d0/ddc/structAcore_1_1Impl_1_1ChatCommands_1_1tag__base_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__ba89f35040b292f2255d19712dc69ed3.html":[5,0,0,8,0,30],
-"d0/ddc/structAcore_1_1Impl_1_1ChatCommands_1_1tag__base_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__ba89f35040b292f2255d19712dc69ed3.html#a20bf3321a2bb91eead362115f5c9bcc7":[5,0,0,8,0,30,0],
 "d0/ddc/structAcore_1_1Impl_1_1ChatCommands_1_1tag__base_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__ba89f35040b292f2255d19712dc69ed3.html#a20bf3321a2bb91eead362115f5c9bcc7":[7,0,0,5,0,30,0],
+"d0/ddc/structAcore_1_1Impl_1_1ChatCommands_1_1tag__base_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__ba89f35040b292f2255d19712dc69ed3.html#a20bf3321a2bb91eead362115f5c9bcc7":[5,0,0,8,0,30,0],
 "d0/ddd/PlayerTaxi_8h.html":[8,0,0,0,1,2,16,7,13],
 "d0/ddd/classAddonStoreTest.html":[7,0,136],
 "d0/ddd/classAddonStoreTest.html#a95fe65cf6948fed7f1367ef579374d95":[7,0,136,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX21 =
 "d0/de3/classspell__putricide__eat__ooze.html":[7,0,3923],
 "d0/de3/classspell__putricide__eat__ooze.html#a2ba03324afacf8da8e5fe6bc725e4d2f":[7,0,3923,1],
 "d0/de3/classspell__putricide__eat__ooze.html#a36d575c6a63e94905bf435bc9d39e588":[7,0,3923,3],
-"d0/de3/classspell__putricide__eat__ooze.html#a9b0e0427b7f8abbd0e9d556ccc581aeb":[7,0,3923,2],
-"d0/de3/classspell__putricide__eat__ooze.html#a9f3cef57312626ae1884c36ad4bfdca6":[7,0,3923,0],
-"d0/de3/classspell__putricide__eat__ooze.html#afc4a6277e3a7419b6a4aaa99f6697b91":[7,0,3923,4],
-"d0/de3/structCinematicCameraEntry.html":[7,0,903],
-"d0/de3/structCinematicCameraEntry.html#a36958c346c8554d9ab1cfb73ac583818":[7,0,903,0]
+"d0/de3/classspell__putricide__eat__ooze.html#a9b0e0427b7f8abbd0e9d556ccc581aeb":[7,0,3923,2]
 };

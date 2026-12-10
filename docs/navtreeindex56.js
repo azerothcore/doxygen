@@ -1,5 +1,9 @@
 var NAVTREEINDEX56 =
 {
+"d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999f":[8,0,0,0,1,3,7,5,0,1,5],
+"d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa0c95ddbc88fcd9b2e563ff7ed23c44a8":[8,0,0,0,1,3,7,5,0,1,5,0],
+"d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa14ef942a9e83dcfe0a6529f12da04ac8":[8,0,0,0,1,3,7,5,0,1,5,7],
+"d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa2f261d39734bd8bbdd0d2ebc5d36d497":[8,0,0,0,1,3,7,5,0,1,5,6],
 "d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa70df1095d0d6c77b1319b8e736c30ee6":[8,0,0,0,1,3,7,5,0,1,5,2],
 "d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa762fc4712832789d7785d560437e179b":[8,0,0,0,1,3,7,5,0,1,5,5],
 "d2/d25/arcatraz_8h.html#a57d2d4154291532e405ab880a40a999fa8017abd9a122264870cc629ad5dcca3a":[8,0,0,0,1,3,7,5,0,1,5,3],
@@ -212,10 +216,10 @@ var NAVTREEINDEX56 =
 "d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html":[5,0,0,135],
 "d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#a2fc41ec89b1887f33b0e3932807e7159":[7,0,0,123,0],
 "d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#a2fc41ec89b1887f33b0e3932807e7159":[5,0,0,135,0],
-"d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#a8f946789292320ea8b205dec5d1e1975":[7,0,0,123,2],
 "d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#a8f946789292320ea8b205dec5d1e1975":[5,0,0,135,2],
-"d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#ac66207a4d1dbc9f59269127ee91f0657":[7,0,0,123,1],
+"d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#a8f946789292320ea8b205dec5d1e1975":[7,0,0,123,2],
 "d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#ac66207a4d1dbc9f59269127ee91f0657":[5,0,0,135,1],
+"d2/d29/structAcore_1_1WorldObjectSpellConeTargetCheck.html#ac66207a4d1dbc9f59269127ee91f0657":[7,0,0,123,1],
 "d2/d2b/classConfusedMovementGenerator.html":[7,0,931],
 "d2/d2b/classConfusedMovementGenerator.html#a02b83b879cc31fb1a0e2f90e97556ba1":[7,0,931,13],
 "d2/d2b/classConfusedMovementGenerator.html#a212665e4306ca335181c255573d30a06":[7,0,931,2],
@@ -233,10 +237,10 @@ var NAVTREEINDEX56 =
 "d2/d2b/classConfusedMovementGenerator.html#af597e5c544e56c255b179a08290f4ccb":[7,0,931,3],
 "d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html":[7,0,13,10,3],
 "d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html":[5,0,35,10,3],
-"d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a35a93d9abeeb029f3da080487423f495":[7,0,13,10,3,1],
 "d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a35a93d9abeeb029f3da080487423f495":[5,0,35,10,3,1],
-"d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a9b4350d37291b9b714be1563b28dcb43":[7,0,13,10,3,0],
+"d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a35a93d9abeeb029f3da080487423f495":[7,0,13,10,3,1],
 "d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a9b4350d37291b9b714be1563b28dcb43":[5,0,35,10,3,0],
+"d2/d2b/classWorldPackets_1_1Misc_1_1DurabilityDamageDeath.html#a9b4350d37291b9b714be1563b28dcb43":[7,0,13,10,3,0],
 "d2/d2b/structnpc__pool__of__tar.html":[7,0,2105],
 "d2/d2b/structnpc__pool__of__tar.html#a03de46dfa133992d094ab607a49b7236":[7,0,2105,0],
 "d2/d2b/structnpc__pool__of__tar.html#a61886862df88b41bf0c6959c9a564cea":[7,0,2105,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX56 =
 "d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebd":[8,0,0,0,1,2,16,11,2,8],
 "d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda687679964e834b0ca1543e4dd62ad47f":[8,0,0,0,1,2,16,11,2,8,0],
 "d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda73464121f88e583ed4c4f89280fd7d68":[8,0,0,0,1,2,16,11,2,8,4],
-"d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda80a2f688d9270400c0a412df595754d9":[8,0,0,0,1,2,16,11,2,8,1],
-"d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda84c681da1fcd67b223f97fd81f534434":[8,0,0,0,1,2,16,11,2,8,2],
-"d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda94e6111f7ab9d0e57b77b1b3f70faab1":[8,0,0,0,1,2,16,11,2,8,5],
-"d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda9bc45bf37416c880275746bf261a4097":[8,0,0,0,1,2,16,11,2,8,3],
-"d2/d2c/VehicleDefines_8h.html#a2dadb2596b27d20ebbc12696cb7b9a74":[8,0,0,0,1,2,16,11,2,5]
+"d2/d2c/VehicleDefines_8h.html#a0d0e3226055ad5266e487b58fd01cebda80a2f688d9270400c0a412df595754d9":[8,0,0,0,1,2,16,11,2,8,1]
 };

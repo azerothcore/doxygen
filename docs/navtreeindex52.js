@@ -1,11 +1,15 @@
 var NAVTREEINDEX52 =
 {
+"d1/df9/structAcore_1_1GameObjectWorker.html#a47a10a6790179eb5b78cbb66dd9d7b54":[5,0,0,74,2],
+"d1/df9/structAcore_1_1GameObjectWorker.html#a47a10a6790179eb5b78cbb66dd9d7b54":[7,0,0,62,2],
+"d1/df9/structAcore_1_1GameObjectWorker.html#a754197d7a9aa3203cda964cbee81ae9a":[5,0,0,74,1],
+"d1/df9/structAcore_1_1GameObjectWorker.html#a754197d7a9aa3203cda964cbee81ae9a":[7,0,0,62,1],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a79dd3983b007d982bbb1f0b33c5c7a54":[5,0,0,74,0],
 "d1/df9/structAcore_1_1GameObjectWorker.html#a79dd3983b007d982bbb1f0b33c5c7a54":[7,0,0,62,0],
-"d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[5,0,0,74,3],
 "d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[7,0,0,62,3],
-"d1/df9/structAcore_1_1GameObjectWorker.html#accfe66385f5bbfb461d0493c22fde20e":[7,0,0,62,4],
+"d1/df9/structAcore_1_1GameObjectWorker.html#abeaa251f909368e3ebeeff4dcefbda94":[5,0,0,74,3],
 "d1/df9/structAcore_1_1GameObjectWorker.html#accfe66385f5bbfb461d0493c22fde20e":[5,0,0,74,4],
+"d1/df9/structAcore_1_1GameObjectWorker.html#accfe66385f5bbfb461d0493c22fde20e":[7,0,0,62,4],
 "d1/df9/structnpc__azure__raider.html":[7,0,1685],
 "d1/df9/structnpc__azure__raider.html#a3579986a1769467cb17d3b15242e0551":[7,0,1685,1],
 "d1/df9/structnpc__azure__raider.html#a7aa0c785e976167ef384d7c4dac3294f":[7,0,1685,2],
@@ -203,8 +207,8 @@ var NAVTREEINDEX52 =
 "d2/d08/structPlayerCreateInfoSkill.html":[7,0,2467],
 "d2/d08/structPlayerCreateInfoSkill.html#a3f28221b1c8e91bf9f2fa6337e81c952":[7,0,2467,1],
 "d2/d08/structPlayerCreateInfoSkill.html#a61797c7cb799308a7c20a954d287be17":[7,0,2467,0],
-"d2/d09/ClearChannelWatchTest_8cpp.html":[8,0,0,0,2,2,0,17,8],
-"d2/d09/ClearChannelWatchTest_8cpp.html#ac3fe67ebb1ed7999fac81514c1874512":[8,0,0,0,2,2,0,17,8,0],
+"d2/d09/ClearChannelWatchTest_8cpp.html":[8,0,0,0,2,2,0,17,9],
+"d2/d09/ClearChannelWatchTest_8cpp.html#ac3fe67ebb1ed7999fac81514c1874512":[8,0,0,0,2,2,0,17,9,0],
 "d2/d09/classspell__hun__pet__heart__of__the__phoenix.html":[7,0,3320],
 "d2/d09/classspell__hun__pet__heart__of__the__phoenix.html#a005565dd77de97b5aa04553a1d6a0185":[7,0,3320,0],
 "d2/d09/classspell__hun__pet__heart__of__the__phoenix.html#a169b60644259855f0614271e4769f6b9":[7,0,3320,3],
@@ -244,10 +248,6 @@ var NAVTREEINDEX52 =
 "d2/d0b/classOPvPCapturePointZM__Graveyard.html#ad501fe77b1d678cb593be6a0a8afd0a8":[7,0,2393,11],
 "d2/d0b/classOPvPCapturePointZM__Graveyard.html#ae16e1448e5c21daea0a56ede78b3174a":[7,0,2393,1],
 "d2/d0b/classOPvPCapturePointZM__Graveyard.html#ae907325621c0c0a40fc1e7761b81e832":[7,0,2393,10],
-"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html":[7,0,13,13,2],
 "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html":[5,0,35,13,2],
-"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html#a25b3a4b44bcda9bec898aca1a88b90ed":[5,0,35,13,2,2],
-"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html#a25b3a4b44bcda9bec898aca1a88b90ed":[7,0,13,13,2,2],
-"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html#a32b15c490da02bc5020653a9e9bfbd68":[5,0,35,13,2,3],
-"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html#a32b15c490da02bc5020653a9e9bfbd68":[7,0,13,13,2,3]
+"d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html":[7,0,13,13,2]
 };

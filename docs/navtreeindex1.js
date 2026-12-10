@@ -1,5 +1,7 @@
 var NAVTREEINDEX1 =
 {
+"d0/d0a/classinstance__the__stockade.html#a7a5a4adcd71ae5d22e6729a2d11d68d3":[7,0,1390,2],
+"d0/d0a/classnpc__hyjal__thrall.html":[7,0,1919],
 "d0/d0a/classnpc__hyjal__thrall.html#a232f085f208a47f7fae08128de1d06b8":[7,0,1919,1],
 "d0/d0a/classnpc__hyjal__thrall.html#a699b5df19e4e84166348ecfba2dd0172":[7,0,1919,2],
 "d0/d0a/classnpc__hyjal__thrall.html#af833f26d79d34655c010aa04f984a94a":[7,0,1919,3],
@@ -20,8 +22,8 @@ var NAVTREEINDEX1 =
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a440899ae5e52fedea316b7caa550455e":[5,0,0,24,0],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a8411b275c6aad74eac83147a6d06fb0b":[5,0,0,24,4],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a8411b275c6aad74eac83147a6d06fb0b":[7,0,0,12,4],
-"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[5,0,0,24,1],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[7,0,0,12,1],
+"d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#a95c87356617b135cc3ab0aec74e9f9c9":[5,0,0,24,1],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#ac3ca671167fe5dbc8f9798327a8a3fcf":[7,0,0,12,2],
 "d0/d0b/classAcore_1_1AllCreaturesMatchingOneEntryInRange.html#ac3ca671167fe5dbc8f9798327a8a3fcf":[5,0,0,24,2],
 "d0/d0b/classboss__acidmaw.html":[7,0,385],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f":[7,0,4545,7],
 "d0/d15/classspell__dk__improved__frost__presence.html":[7,0,2884],
 "d0/d15/classspell__dk__improved__frost__presence.html#a9517667d1f79557b3ec2ef6fdfd1bc1b":[7,0,2884,2],
-"d0/d15/classspell__dk__improved__frost__presence.html#a9a93b47a1f24554a94e364b07f74ba55":[7,0,2884,0],
-"d0/d15/classspell__dk__improved__frost__presence.html#abb7f01239b5a982ded0244d781c4d856":[7,0,2884,1],
-"d0/d15/classspell__dk__improved__frost__presence.html#abc30fd53a7f9234755c292db533ba99c":[7,0,2884,4]
+"d0/d15/classspell__dk__improved__frost__presence.html#a9a93b47a1f24554a94e364b07f74ba55":[7,0,2884,0]
 };

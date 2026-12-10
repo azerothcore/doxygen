@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html":[7,0,11,27],
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a07ea1ce999e5cea578af77cb47280748":[7,0,11,27,0],
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a07ea1ce999e5cea578af77cb47280748":[5,0,32,27,0],
+"d1/dd3/structVMAP_1_1WorldModel__Raw.html#a6b9058e7062c970438c79f08103c3c61":[5,0,32,27,2],
 "d1/dd3/structVMAP_1_1WorldModel__Raw.html#a6b9058e7062c970438c79f08103c3c61":[7,0,11,27,2],
 "d1/dd3/structVMAP_1_1WorldModel__Raw.html#a79b2d93c2929aaddac1004aed4ecdd85":[5,0,32,27,1],
 "d1/dd3/structVMAP_1_1WorldModel__Raw.html#a79b2d93c2929aaddac1004aed4ecdd85":[7,0,11,27,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "d1/dd5/spell__warlock_8cpp.html#a4245c2f90407b49fba1c8eb66fd58570af475dcd791391d00772aba22b47140a6":[8,0,0,0,1,3,9,11,45,30],
 "d1/dd5/spell__warlock_8cpp.html#a4245c2f90407b49fba1c8eb66fd58570af7a9a877ac9116db61ec310ae310c87a":[8,0,0,0,1,3,9,11,45,22],
 "d1/dd5/spell__warlock_8cpp.html#a4245c2f90407b49fba1c8eb66fd58570af914cb62745580fca35088f980b2759d":[8,0,0,0,1,3,9,11,45,23],
-"d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246":[8,0,0,0,1,3,9,11,44],
-"d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aa1df9e85fd9caa7e9a3eaca54c0f5494":[8,0,0,0,1,3,9,11,44,1],
-"d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246adea40db7f41c66b6468b60477e5469e6":[8,0,0,0,1,3,9,11,44,0],
-"d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aef142cf9f2a11810eb7c5af834e0f5d6":[8,0,0,0,1,3,9,11,44,2],
-"d1/dd6/WorldSocket_8cpp.html":[8,0,0,0,1,2,39,9]
+"d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246":[8,0,0,0,1,3,9,11,44]
 };

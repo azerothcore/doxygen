@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22a1f717cbdbf022e4a06ee03fc9f5de651":[8,0,0,0,1,3,2,14,4,4,12],
+"d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22a2c4234c075da474e1859f08d620f20d3":[8,0,0,0,1,3,2,14,4,4,2],
+"d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22a3b58fab6ae3b11b6b0ae322a3ad6c607":[8,0,0,0,1,3,2,14,4,4,13],
+"d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22a47c752fff069f3e55065795eef2a9bfe":[8,0,0,0,1,3,2,14,4,4,4],
 "d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22a8ba2c136c061cd6a3d69d50eb92aa4b6":[8,0,0,0,1,3,2,14,4,4,14],
 "d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22aa5fdc5f00160ab94a4848d6a849afffd":[8,0,0,0,1,3,2,14,4,4,1],
 "d1/d79/boss__nalorakk_8cpp.html#acb9ca3a790c820be5cc99570142bda22aa7c7463b7793dc7152cc6d82ae369710":[8,0,0,0,1,3,2,14,4,4,10],
@@ -79,18 +83,18 @@ var NAVTREEINDEX38 =
 "d1/d81/ScriptObject_8cpp.html#a37068ff91511f7df359c3cf9be0e8d72":[8,0,0,0,1,2,38,5,0],
 "d1/d81/ScriptObject_8cpp.html#aacb4fdedfc86aea6c855e3be41e0c6e1":[8,0,0,0,1,2,38,5,2],
 "d1/d81/ScriptObject_8cpp.html#aad36f2a434a53db1767a65fa0a1dffdc":[8,0,0,0,1,2,38,5,1],
-"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html":[5,0,0,25],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html":[7,0,0,13],
+"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html":[5,0,0,25],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a02aca6b65bd5ea49d510bb8d901e1322":[7,0,0,13,0],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a02aca6b65bd5ea49d510bb8d901e1322":[5,0,0,25,0],
-"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a0cb7d140b51d52e0db5b8d9f70250ced":[7,0,0,13,2],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a0cb7d140b51d52e0db5b8d9f70250ced":[5,0,0,25,2],
+"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a0cb7d140b51d52e0db5b8d9f70250ced":[7,0,0,13,2],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a99f472f33c0e5a6a76d6ffc08af2783b":[5,0,0,25,1],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#a99f472f33c0e5a6a76d6ffc08af2783b":[7,0,0,13,1],
-"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#abf653360d2ee482728fb137a37fe0512":[7,0,0,13,4],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#abf653360d2ee482728fb137a37fe0512":[5,0,0,25,4],
-"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#ade8cc66e1cd421550d2674e3ad960f48":[5,0,0,25,3],
+"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#abf653360d2ee482728fb137a37fe0512":[7,0,0,13,4],
 "d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#ade8cc66e1cd421550d2674e3ad960f48":[7,0,0,13,3],
+"d1/d84/classAcore_1_1AllCreaturesOfEntryInRange.html#ade8cc66e1cd421550d2674e3ad960f48":[5,0,0,25,3],
 "d1/d85/boss__high__botanist__freywinn_8cpp.html":[8,0,0,0,1,3,7,5,1,1],
 "d1/d85/boss__high__botanist__freywinn_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,7,5,1,1,2],
 "d1/d85/boss__high__botanist__freywinn_8cpp.html#a16774215bba3b38580ea51987d64cff1a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,7,5,1,1,2,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "d1/d88/boss__flame__leviathan_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31afa10a9e0fe21a6b98cae7739cf7a53c8":[8,0,0,0,1,3,5,9,2,3,41,8],
 "d1/d88/boss__flame__leviathan_8cpp.html#aa9a1c9184b96f553f89f128ccd3416a2":[8,0,0,0,1,3,5,9,2,3,43],
 "d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1":[8,0,0,0,1,3,5,9,2,3,34],
-"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a07faa54533adef9ff9cd67857f7455e7":[8,0,0,0,1,3,5,9,2,3,34,6],
-"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a0b28eb3a3391541940a0757fb35fc58c":[8,0,0,0,1,3,5,9,2,3,34,2],
-"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a1449fe1d21eacce2126fef058bb32ec3":[8,0,0,0,1,3,5,9,2,3,34,3],
-"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a15537159a53b5109dfb3fe413dbbe45d":[8,0,0,0,1,3,5,9,2,3,34,0],
-"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a22fa755486a1fb689392a1b568e9ad02":[8,0,0,0,1,3,5,9,2,3,34,10]
+"d1/d88/boss__flame__leviathan_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a07faa54533adef9ff9cd67857f7455e7":[8,0,0,0,1,3,5,9,2,3,34,6]
 };

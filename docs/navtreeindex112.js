@@ -1,5 +1,14 @@
 var NAVTREEINDEX112 =
 {
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019dab1ecb5371f199c636ad30f27d8412c1d":[8,0,0,0,1,3,10,10,48,18],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019dab8967a4fe3cc57dd578132552bf2060a":[8,0,0,0,1,3,10,10,48,12],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019dabd6da16418a611dea007fcd2b85f0d66":[8,0,0,0,1,3,10,10,48,6],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019daca814190f26fa0d623e48632ce992bf0":[8,0,0,0,1,3,10,10,48,11],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019daceca888c0085fa12632ede9f7d139e3e":[8,0,0,0,1,3,10,10,48,10],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019dae113277224eacbd5e8ca9db8d9584b9e":[8,0,0,0,1,3,10,10,48,2],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019daf5a7ad5586e926fcd3a9033ee6f3c4db":[8,0,0,0,1,3,10,10,48,5],
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019daf89a629eabad381f7eb710a133e24697":[8,0,0,0,1,3,10,10,48,4],
+"d3/da1/npc__professions_8cpp.html#a4a7703edef712ecf4dd5183e9aac1507":[8,0,0,0,1,3,10,10,24],
 "d3/da1/npc__professions_8cpp.html#a553a2e987489bbbe9941f53012dcf60c":[8,0,0,0,1,3,10,10,60],
 "d3/da1/npc__professions_8cpp.html#a5a8868c7390091889fe754dde032a899":[8,0,0,0,1,3,10,10,25],
 "d3/da1/npc__professions_8cpp.html#a5c7af2a030ca8c7d55256393e57ffaeb":[8,0,0,0,1,3,10,10,53],
@@ -141,8 +150,8 @@ var NAVTREEINDEX112 =
 "d3/da6/classspell__gen__oracle__wolvar__reputation.html#a4d683270dc086454630475d39f0105e8":[7,0,3154,3],
 "d3/da6/classspell__gen__oracle__wolvar__reputation.html#ad9d1823fa4302334419e6f9a01f0a728":[7,0,3154,2],
 "d3/da6/classspell__gen__oracle__wolvar__reputation.html#af5d0fc4e596c04c6ca3faf4079f6b602":[7,0,3154,0],
-"d3/da7/structboost_1_1asio_1_1time__traits.html":[7,0,2,0,1],
 "d3/da7/structboost_1_1asio_1_1time__traits.html":[5,0,7,0,1],
+"d3/da7/structboost_1_1asio_1_1time__traits.html":[7,0,2,0,1],
 "d3/da8/chat__log_8cpp.html":[8,0,0,0,1,3,10,4],
 "d3/da8/chat__log_8cpp.html#ae796ad81a78a552e5c31fcf6c5c135fa":[8,0,0,0,1,3,10,4,1],
 "d3/da8/classArenaTeamMgr.html":[7,0,207],
@@ -240,14 +249,5 @@ var NAVTREEINDEX112 =
 "d3/da9/classWorldState.html#a9d3901ed4c6fd2440118bdebdcb632f4":[7,0,4799,79],
 "d3/da9/classWorldState.html#a9f240edaae8866dc573d5b3816196193":[7,0,4799,25],
 "d3/da9/classWorldState.html#aa0bc6726c3515b63dbbd28072b36f108":[7,0,4799,46],
-"d3/da9/classWorldState.html#aa0ccc9b698e2449bbde90e85b3e6eda8":[7,0,4799,63],
-"d3/da9/classWorldState.html#aa0cf4fec23a9aa71346996c46d38c58b":[7,0,4799,32],
-"d3/da9/classWorldState.html#aa45877b4064df238a02c64f33990fba4":[7,0,4799,33],
-"d3/da9/classWorldState.html#aa69e44277bc638ba017ee7fda781d03a":[7,0,4799,3],
-"d3/da9/classWorldState.html#aaccc044b7005ac0a58304310ee549fbc":[7,0,4799,30],
-"d3/da9/classWorldState.html#aafb3f551a1002c2b5fb0dfd85e03b2a1":[7,0,4799,44],
-"d3/da9/classWorldState.html#ab6e287b6be058d7260edbbf86d112305":[7,0,4799,47],
-"d3/da9/classWorldState.html#ab72df8ce99ca52de6ca74c532eef2836":[7,0,4799,54],
-"d3/da9/classWorldState.html#ab82b11875771d0efc209c452e4bc0ffd":[7,0,4799,34],
-"d3/da9/classWorldState.html#ab9226767ddacaf1bbdbfc911e5f63956":[7,0,4799,6]
+"d3/da9/classWorldState.html#aa0ccc9b698e2449bbde90e85b3e6eda8":[7,0,4799,63]
 };

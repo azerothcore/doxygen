@@ -390,7 +390,9 @@ var annotated_dup =
         [ "SetSheathed", "de/d58/classWorldPackets_1_1Combat_1_1SetSheathed.html", "de/d58/classWorldPackets_1_1Combat_1_1SetSheathed" ]
       ] ],
       [ "CombatLog", "d8/de5/namespaceWorldPackets_1_1CombatLog.html", [
-        [ "EnvironmentalDamageLog", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog.html", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog" ]
+        [ "BrokenAura", "d4/da2/structWorldPackets_1_1CombatLog_1_1BrokenAura.html", "d4/da2/structWorldPackets_1_1CombatLog_1_1BrokenAura" ],
+        [ "EnvironmentalDamageLog", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog.html", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog" ],
+        [ "SpellBreakLog", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog.html", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog" ]
       ] ],
       [ "Guild", "dd/dcf/namespaceWorldPackets_1_1Guild.html", [
         [ "AcceptGuildInvite", "db/d7b/classWorldPackets_1_1Guild_1_1AcceptGuildInvite.html", "db/d7b/classWorldPackets_1_1Guild_1_1AcceptGuildInvite" ],

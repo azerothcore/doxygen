@@ -1,5 +1,9 @@
 var NAVTREEINDEX10 =
 {
+"d0/d76/classBattlefieldWG.html#a7098643d332585cb1e5dce34dd020260":[7,0,331,16],
+"d0/d76/classBattlefieldWG.html#a72600062827b5864f5df89d32cae340a":[7,0,331,20],
+"d0/d76/classBattlefieldWG.html#a79bbbafc8663038fecdfa4c138bcfdc2":[7,0,331,32],
+"d0/d76/classBattlefieldWG.html#a79eeadac3a43f70fa7adf67609eb3fed":[7,0,331,53],
 "d0/d76/classBattlefieldWG.html#a7ef5a828ca28b98eb8c2a9ef7a6810f0":[7,0,331,3],
 "d0/d76/classBattlefieldWG.html#a7f6940850c0398367f71a683dda04620":[7,0,331,39],
 "d0/d76/classBattlefieldWG.html#a87f27f28c490e35f0ecefd7d4a6be273":[7,0,331,48],
@@ -245,9 +249,5 @@ var NAVTREEINDEX10 =
 "d0/d7d/structboss__zelfan.html#a169e72dfe50c5199bf0053828888095b":[7,0,827,0],
 "d0/d7d/structboss__zelfan.html#a4e83c11ad95ea4dbea893a08671f17af":[7,0,827,1],
 "d0/d7e/ByteConverter_8h.html":[8,0,0,0,0,15,3],
-"d0/d7e/ByteConverter_8h.html#a1fa1c447bec92bbf436d429b422cc2e7":[8,0,0,0,0,15,3,12],
-"d0/d7e/ByteConverter_8h.html#a2adbd00f9fd7adfc4bd3d26ae1565a0b":[8,0,0,0,0,15,3,13],
-"d0/d7e/ByteConverter_8h.html#a3717e304a2b8b074fcd513ca8e0db116":[8,0,0,0,0,15,3,3],
-"d0/d7e/ByteConverter_8h.html#a49a7404e8b8e7030c609822047db18e8":[8,0,0,0,0,15,3,4],
-"d0/d7e/ByteConverter_8h.html#a5628479f846d755da3ff53b0e2a66c26":[8,0,0,0,0,15,3,1]
+"d0/d7e/ByteConverter_8h.html#a1fa1c447bec92bbf436d429b422cc2e7":[8,0,0,0,0,15,3,12]
 };

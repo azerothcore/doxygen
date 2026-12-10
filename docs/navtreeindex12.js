@@ -1,5 +1,9 @@
 var NAVTREEINDEX12 =
 {
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ab5bfc257883a48feb1411e5ac2e12ac8":[8,0,0,0,1,3,5,6,2,41],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#abcc8b4173b497b80b4bba227b93ed8af":[8,0,0,0,1,3,5,6,2,28],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1aa1bd1b7e0ba91dcb83a7dc941c378":[8,0,0,0,1,3,5,6,2,29],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cba":[8,0,0,0,1,3,5,6,2,24],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa0372452c04359d2aeb35db3ee266a34f":[8,0,0,0,1,3,5,6,2,24,7],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,5,6,2,24,12],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#ac1bcc1bab902038a2a8b365328833cbaa11be7e72f2a2152b43692a0db42b0a62":[8,0,0,0,1,3,5,6,2,24,0],
@@ -93,8 +97,8 @@ var NAVTREEINDEX12 =
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88a22cc94ada0c254f3d3848e67f5701588":[8,0,0,0,1,3,7,10,15,2],
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88a74a22ffd9e172700137c4a85ec978333":[8,0,0,0,1,3,7,10,15,1],
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88acaf3b07d165603ce6a87d5e137c8bc6c":[8,0,0,0,1,3,7,10,15,0],
-"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html":[8,0,0,0,2,2,0,6,13],
-"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#aa443095c7d1ee6423c16313f9bdbcbf8":[8,0,0,0,2,2,0,6,13,0],
+"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html":[8,0,0,0,2,2,0,6,14],
+"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#aa443095c7d1ee6423c16313f9bdbcbf8":[8,0,0,0,2,2,0,6,14,0],
 "d0/d81/ThreatManager_8h.html":[8,0,0,0,1,2,12,3],
 "d0/d81/structGtNPCManaCostScalerEntry.html":[7,0,1280],
 "d0/d81/structGtNPCManaCostScalerEntry.html#a4d2880eb4c15dca8148ee5aa21920e6d":[7,0,1280,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX12 =
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea75ef4d1e6056b5570a4e1c6be2d463b9":[8,0,0,0,1,3,5,9,2,11,21,20],
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea8517299b5b8f1b3ed032bec1d42768e3":[8,0,0,0,1,3,5,9,2,11,21,11],
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eaa5d59e4b281fb461c970e113b7cd295c":[8,0,0,0,1,3,5,9,2,11,21,18],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eaa9d9164c1aa4fdd7cfd6dadf8ffa7463":[8,0,0,0,1,3,5,9,2,11,21,2],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eab3c9f30ad8c44d4526908b272d4e907c":[8,0,0,0,1,3,5,9,2,11,21,12],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eab647179de05cf207bcf48c6d563c19d5":[8,0,0,0,1,3,5,9,2,11,21,14],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eab7600ccde0218732ebbe89419eb31aa3":[8,0,0,0,1,3,5,9,2,11,21,19],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eabab228bec1bbd5a4d2c5b1ad136d4a32":[8,0,0,0,1,3,5,9,2,11,21,3]
+"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11eaa9d9164c1aa4fdd7cfd6dadf8ffa7463":[8,0,0,0,1,3,5,9,2,11,21,2]
 };

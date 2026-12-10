@@ -1,5 +1,12 @@
 var NAVTREEINDEX79 =
 {
+"d2/ddc/structnpc__escortAI.html#ac0b0fe06c694cbc0490fa3965c7c38ee":[7,0,1825,20],
+"d2/ddc/structnpc__escortAI.html#ac2cf14b3755ee8fae2e3269dcd86806a":[7,0,1825,21],
+"d2/ddc/structnpc__escortAI.html#ac36492d6f0c5c8bf5ced30c4be2cafc6":[7,0,1825,10],
+"d2/ddc/structnpc__escortAI.html#ac6e603264a1da8dbdb6cda486b19174a":[7,0,1825,41],
+"d2/ddc/structnpc__escortAI.html#acefdd8616d780460f8f8e3323f9be251":[7,0,1825,31],
+"d2/ddc/structnpc__escortAI.html#adc33982e554a1e7e4fe2e91ff5d883e4":[7,0,1825,24],
+"d2/ddc/structnpc__escortAI.html#ade0edd492d70535eef1d22a0fb32d753":[7,0,1825,30],
 "d2/ddc/structnpc__escortAI.html#ae25140568b7dccf0ab73aa87452bd985":[7,0,1825,18],
 "d2/ddc/structnpc__escortAI.html#ae4df5980d742911c1599614780942c02":[7,0,1825,37],
 "d2/ddc/structnpc__escortAI.html#aed1525b79824e29e0f93419c0b6b26e2":[7,0,1825,34],
@@ -242,12 +249,5 @@ var NAVTREEINDEX79 =
 "d2/de9/classSpellInfo.html#a499a7b0b0c717fc7760b36c86ac4f8c4":[7,0,4543,35],
 "d2/de9/classSpellInfo.html#a49b3ca759c4a7aaa0f97c01c9273e39b":[7,0,4543,79],
 "d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382":[7,0,4543,164],
-"d2/de9/classSpellInfo.html#a49c70ec610efb184d46fb39737bd4a1a":[7,0,4543,47],
-"d2/de9/classSpellInfo.html#a4afa7469294880951d516fb010a75b74":[7,0,4543,181],
-"d2/de9/classSpellInfo.html#a4b82e530c085010e7247ae0862301ac9":[7,0,4543,179],
-"d2/de9/classSpellInfo.html#a4c7c234798883a938f264f5ef9825e0a":[7,0,4543,116],
-"d2/de9/classSpellInfo.html#a4d9302963bfb1a7adbf9403a9ba0b7eb":[7,0,4543,71],
-"d2/de9/classSpellInfo.html#a4e28f041950aff97f628956390a51616":[7,0,4543,91],
-"d2/de9/classSpellInfo.html#a4f75c2549377f879be98ad02cb3282e1":[7,0,4543,31],
-"d2/de9/classSpellInfo.html#a4fa29bd816428ad9a9f5f07cdf040840":[7,0,4543,52]
+"d2/de9/classSpellInfo.html#a49c70ec610efb184d46fb39737bd4a1a":[7,0,4543,47]
 };

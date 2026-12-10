@@ -1,5 +1,9 @@
 var NAVTREEINDEX44 =
 {
+"d1/dba/ChatCommand_8h.html#a6f2659123367a36f37046e5604215d6babafd7322c6e97d25b6299b5d6fe8920b":[8,0,0,0,1,2,11,1,1,12,0],
+"d1/dba/ChatCommand_8h.html#a7aa1549a95f760a19b9b7ffd8e669626":[8,0,0,0,1,2,11,1,1,10],
+"d1/dba/ChatCommand_8h.html#a7dd784bc8e3d7db1d11c46886088ad76":[8,0,0,0,1,2,11,1,1,11],
+"d1/dba/ChatCommand_8h.html#a81e8830ce306f6cfbcd04c92d3e0cc7f":[8,0,0,0,1,2,11,1,1,17],
 "d1/dba/ChatCommand_8h.html#a9a1f396a96afbd90b5c426315c8ba37d":[8,0,0,0,1,2,11,1,1,14],
 "d1/dba/ChatCommand_8h.html#aca39508e7753f6ca5d9aa21a854c0a77":[8,0,0,0,1,2,11,1,1,18],
 "d1/dba/ChatCommand_8h.html#ade19080af583292883b932d83992c6fe":[8,0,0,0,1,2,11,1,1,15],
@@ -38,12 +42,12 @@ var NAVTREEINDEX44 =
 "d1/dba/classspell__rog__nerves__of__steel.html#acf7851d34fa2368c9e711e8b3943c09b":[7,0,4102,2],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html":[5,0,0,58],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html":[7,0,0,46],
-"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a3116f6245816ba8fb9edb5995faa9927":[7,0,0,46,3],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a3116f6245816ba8fb9edb5995faa9927":[5,0,0,58,3],
+"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a3116f6245816ba8fb9edb5995faa9927":[7,0,0,46,3],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a8b346c55d80a8ed92afa2e1f591f5807":[5,0,0,58,2],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#a8b346c55d80a8ed92afa2e1f591f5807":[7,0,0,46,2],
-"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[5,0,0,58,0],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[7,0,0,46,0],
+"d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa144cd2c5b69351afd312084c0e97f0d":[5,0,0,58,0],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa69e9bd551895ca3497d1bfbe5fa79ba":[5,0,0,58,1],
 "d1/dba/structAcore_1_1CreatureRelocationNotifier.html#aa69e9bd551895ca3497d1bfbe5fa79ba":[7,0,0,46,1],
 "d1/dbb/instance__utgarde__keep_8cpp.html":[8,0,0,0,1,3,5,10,0,3],
@@ -242,12 +246,8 @@ var NAVTREEINDEX44 =
 "d1/dc0/classspell__q12620__the__lifewarden__wrath.html#af698a946e07235c18c8b785a1f775ec9":[7,0,4009,1],
 "d1/dc0/classspell__q12620__the__lifewarden__wrath.html#afd34935d8ab7d66589ca3c99ba0bfe48":[7,0,4009,0],
 "d1/dc1/DatabaseLoader_8cpp.html":[8,0,0,0,1,1,0,6],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[7,0,0,84],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[5,0,0,96],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html":[7,0,0,84],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[5,0,0,96,3],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[7,0,0,84,3],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[5,0,0,96,1],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[7,0,0,84,1],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[7,0,0,84,2],
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[5,0,0,96,2]
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a182fbf6b5cc68fb0eba6be26568c9d78":[7,0,0,84,3]
 };

@@ -1,5 +1,14 @@
 var NAVTREEINDEX137 =
 {
+"d4/d7b/boss__nefarian_8cpp.html#adf13623d55f10ef40921c7b99c739897a07be0e41afe50505304d9a24f6165fb3":[8,0,0,0,1,3,2,1,2,6,17,2],
+"d4/d7b/boss__nefarian_8cpp.html#adf13623d55f10ef40921c7b99c739897a09833188939fe77088ed4fb2cfedb875":[8,0,0,0,1,3,2,1,2,6,17,0],
+"d4/d7b/boss__nefarian_8cpp.html#adf13623d55f10ef40921c7b99c739897a6596b4c264ab163a34c17c6ea798adcb":[8,0,0,0,1,3,2,1,2,6,17,1],
+"d4/d7b/boss__nefarian_8cpp.html#adfa10abf5147b705424851c637956f84":[8,0,0,0,1,3,2,1,2,6,15],
+"d4/d7b/boss__nefarian_8cpp.html#adfa10abf5147b705424851c637956f84a406ea878db72c029e757f6cfc9804118":[8,0,0,0,1,3,2,1,2,6,15,1],
+"d4/d7b/boss__nefarian_8cpp.html#adfa10abf5147b705424851c637956f84af1faeb7f45a958be04b8e98454512450":[8,0,0,0,1,3,2,1,2,6,15,0],
+"d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1":[8,0,0,0,1,3,2,1,2,6,13],
+"d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a0aa540ef524cc39bb6cbece66204482d":[8,0,0,0,1,3,2,1,2,6,13,21],
+"d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a0f85c6b0c7e9fc82c3ce4d36ecad809c":[8,0,0,0,1,3,2,1,2,6,13,25],
 "d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a1cce16ebce256d7e502f25efab676a3e":[8,0,0,0,1,3,2,1,2,6,13,20],
 "d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a25d9bfbe97fa9d66406d8dd48799eb4a":[8,0,0,0,1,3,2,1,2,6,13,14],
 "d4/d7b/boss__nefarian_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a2867ab9328928a5bdaab3248d0a6c7c2":[8,0,0,0,1,3,2,1,2,6,13,4],
@@ -240,14 +249,5 @@ var NAVTREEINDEX137 =
 "d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32a988a4726d42f52109aaea76886c06a0c":[8,0,0,0,1,3,5,2,1,1,44,1],
 "d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32ad35e819f76f4eb002fec00f3d198a539":[8,0,0,0,1,3,5,2,1,1,44,7],
 "d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32addae30652a33bc9f0e76cc83001a1e01":[8,0,0,0,1,3,5,2,1,1,44,8],
-"d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32aeb802f458f64640302204ab62d58950e":[8,0,0,0,1,3,5,2,1,1,44,4],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4":[8,0,0,0,1,3,5,2,1,1,38],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4a2ef49125cbf2c3261a8f962c712845c4":[8,0,0,0,1,3,5,2,1,1,38,5],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4a6ac442a1e8a292467e972e8ecb46da3a":[8,0,0,0,1,3,5,2,1,1,38,2],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4a77fe0257581854d6ade661a14f6bda5d":[8,0,0,0,1,3,5,2,1,1,38,3],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4a9a6d5858587723b4297b813e721b2992":[8,0,0,0,1,3,5,2,1,1,38,1],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4abefae65b429eb037a9c2feb0b0b43a28":[8,0,0,0,1,3,5,2,1,1,38,6],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4aee372975ab7ca64a6e65ca533d4462ce":[8,0,0,0,1,3,5,2,1,1,38,0],
-"d4/d81/boss__faction__champions_8cpp.html#a6c63234af4b68450f9c014e3614bc8f4af95cdd50d2420e04e3c789a75137a787":[8,0,0,0,1,3,5,2,1,1,38,4],
-"d4/d81/boss__faction__champions_8cpp.html#a704df41bc78df4d7a7b69667678bd967":[8,0,0,0,1,3,5,2,1,1,64]
+"d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32aeb802f458f64640302204ab62d58950e":[8,0,0,0,1,3,5,2,1,1,44,4]
 };

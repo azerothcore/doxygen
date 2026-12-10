@@ -1,7 +1,9 @@
 var NAVTREEINDEX3 =
 {
-"d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ac02e770af167d14f978954cf5ac74487":[5,0,0,140,0],
+"d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ab246baa9a8ce259d8190ac1c8318c75d":[7,0,0,128,6],
+"d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ab246baa9a8ce259d8190ac1c8318c75d":[5,0,0,140,6],
 "d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ac02e770af167d14f978954cf5ac74487":[7,0,0,128,0],
+"d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ac02e770af167d14f978954cf5ac74487":[5,0,0,140,0],
 "d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ac2ae2ce8dc49ce7469142383e6e097d4":[5,0,0,140,5],
 "d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ac2ae2ce8dc49ce7469142383e6e097d4":[7,0,0,128,5],
 "d0/d23/classAcore_1_1WorldWorldTextBuilder.html#ad5e85ced19572dcd5ae75caa7e50cbf6":[5,0,0,140,1],
@@ -81,18 +83,18 @@ var NAVTREEINDEX3 =
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html":[7,0,0,77],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a021acff6bdb6aef9ab24c19d8798884f":[5,0,0,89,6],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a021acff6bdb6aef9ab24c19d8798884f":[7,0,0,77,6],
-"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a11c197d3eea1a8ded0b20f707e6ed5d0":[5,0,0,89,4],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a11c197d3eea1a8ded0b20f707e6ed5d0":[7,0,0,77,4],
-"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a41a3b1c4d1f27a2d727e7a18e2e30a7d":[5,0,0,89,2],
+"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a11c197d3eea1a8ded0b20f707e6ed5d0":[5,0,0,89,4],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a41a3b1c4d1f27a2d727e7a18e2e30a7d":[7,0,0,77,2],
-"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a724cf058a6bcf02864a49bb288e32ce6":[5,0,0,89,5],
+"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a41a3b1c4d1f27a2d727e7a18e2e30a7d":[5,0,0,89,2],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a724cf058a6bcf02864a49bb288e32ce6":[7,0,0,77,5],
-"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#aaef0deb21e2470b45cafc22a8c4d18a5":[7,0,0,77,0],
+"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#a724cf058a6bcf02864a49bb288e32ce6":[5,0,0,89,5],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#aaef0deb21e2470b45cafc22a8c4d18a5":[5,0,0,89,0],
+"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#aaef0deb21e2470b45cafc22a8c4d18a5":[7,0,0,77,0],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#ab1734490a3db95ad715756e85ecfaf77":[7,0,0,77,1],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#ab1734490a3db95ad715756e85ecfaf77":[5,0,0,89,1],
-"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#afd12795ef0cd99e05e4e21f869582416":[7,0,0,77,3],
 "d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#afd12795ef0cd99e05e4e21f869582416":[5,0,0,89,3],
+"d0/d28/classAcore_1_1MostHPPercentMissingInRange.html#afd12795ef0cd99e05e4e21f869582416":[7,0,0,77,3],
 "d0/d28/classat__trigger__the__beast__movement.html":[7,0,259],
 "d0/d28/classat__trigger__the__beast__movement.html#a333d685d765497a950fde35067d876a1":[7,0,259,1],
 "d0/d28/classat__trigger__the__beast__movement.html#a9534f4b71deab4a2a9a94a36e2946fc7":[7,0,259,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX3 =
 "d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#a1fb9824baee2d8d83e030da307f21fc3":[7,0,1330,0,5],
 "d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#a2937e4ea47af542a476bd3399ecc7233":[7,0,1330,0,3],
 "d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#a3cbff5742e05f6cf0544807bce64b1d0":[7,0,1330,0,6],
-"d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#a4c6594eb7fa1f7213c89ea5af6c70ae0":[7,0,1330,0,0],
-"d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#aa4bedf168359eaf5332476a6de99c830":[7,0,1330,0,1],
-"d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#aca09d4856d5c3e1831ea8753a50a3b71":[7,0,1330,0,4]
+"d0/d32/structinstance__arcatraz_1_1instance__arcatraz__InstanceMapScript.html#a4c6594eb7fa1f7213c89ea5af6c70ae0":[7,0,1330,0,0]
 };

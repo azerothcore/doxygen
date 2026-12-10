@@ -33,8 +33,8 @@ var SocialMgr_8h =
       [ "FRIEND_MUTE_REMOVED", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7270ef148661ace387f52103905d195f", null ],
       [ "FRIEND_MUTE_AMBIGUOUS", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ae215b63983c7ca72200e8f4d04e5bc64", null ],
       [ "FRIEND_UNK1", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a1e6d34e24913928a0d022781725e06e4", null ],
-      [ "FRIEND_UNK2", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6aa5d0d1f4a55638adce21fe455c9260a0", null ],
-      [ "FRIEND_UNK3", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7129dc2f5f014f3a5c8754e5967c7493", null ],
+      [ "FRIEND_FLAGS_CHANGED", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776", null ],
+      [ "FRIEND_AREA_CHANGED", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2", null ],
       [ "FRIEND_UNKNOWN", "dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6af5cefc89c7948b429922f49807af1349", null ]
     ] ],
     [ "FriendStatus", "dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104", [

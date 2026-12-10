@@ -1,5 +1,12 @@
 var NAVTREEINDEX68 =
 {
+"d2/d5e/structbrann__bronzebeard.html#ae488ba45b110913217dd06cfac32f4d7":[7,0,841,8],
+"d2/d5e/structbrann__bronzebeard.html#aec1209ef5852b691cf01854d0d4779fb":[7,0,841,18],
+"d2/d5e/structbrann__bronzebeard.html#afe8fa175ababc71303c37e68d540eb1e":[7,0,841,12],
+"d2/d5f/ReadItemPacketsTest_8cpp.html":[8,0,0,0,2,2,0,17,23],
+"d2/d5f/ReadItemPacketsTest_8cpp.html#a43f2c50486401c2d2e653762e95f27b5":[8,0,0,0,2,2,0,17,23,1],
+"d2/d5f/ReadItemPacketsTest_8cpp.html#a622b42f267b55600e98ed931100b8a21":[8,0,0,0,2,2,0,17,23,0],
+"d2/d5f/ReadItemPacketsTest_8cpp.html#af63dcb06922436f306698a4852cff087":[8,0,0,0,2,2,0,17,23,2],
 "d2/d5f/Tokenize_8h.html":[8,0,0,0,0,15,38],
 "d2/d5f/Tokenize_8h.html#a6b121485ace4118b9006db1fb89f90f2":[8,0,0,0,0,15,38,3],
 "d2/d5f/Tokenize_8h.html#a6d70d7cc315896984da481f843d6f95f":[8,0,0,0,0,15,38,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX68 =
 "d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#a4ab3dc211231f94ca371a089b9ab9461":[7,0,777,0,12],
 "d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#a9dc0074d598b5432fbdc94b9bb8e012e":[7,0,777,0,7],
 "d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#aacd9b128f978fe9c8a996cf725f05359":[7,0,777,0,11],
-"d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#ab5f5b6eec491cc063ed131bbd8bf2c3c":[7,0,777,0,18],
-"d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#ac3637feea95738fdd9b34ee3b5a8dea4":[7,0,777,0,0],
-"d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#ac70447a7f7a0ac3628c0e2db11ce766d":[7,0,777,0,2],
-"d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#adde5d9c1a18f8dfe836925d9cb8391be":[7,0,777,0,10],
-"d2/d6e/TemporarySummon_8h.html":[8,0,0,0,1,2,16,1,9],
-"d2/d6e/TemporarySummon_8h.html#ac8a8d6d0515f6d559068f8aaae56e188":[8,0,0,0,1,2,16,1,9,7],
-"d2/d6e/TemporarySummon_8h.html#ac8a8d6d0515f6d559068f8aaae56e188a0550300777cb9771bd92e040ccef0270":[8,0,0,0,1,2,16,1,9,7,2],
-"d2/d6e/TemporarySummon_8h.html#ac8a8d6d0515f6d559068f8aaae56e188a13183f62876c427760b46d785c8dba3a":[8,0,0,0,1,2,16,1,9,7,0]
+"d2/d6d/structboss__valithria__dreamwalker_1_1boss__valithria__dreamwalkerAI.html#ab5f5b6eec491cc063ed131bbd8bf2c3c":[7,0,777,0,18]
 };

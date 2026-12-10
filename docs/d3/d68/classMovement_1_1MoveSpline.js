@@ -53,6 +53,7 @@ var classMovement_1_1MoveSpline =
     [ "spline", "d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882", null ],
     [ "splineflags", "d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de", null ],
     [ "time_passed", "d3/d68/classMovement_1_1MoveSpline.html#a43b26a2cb5d7047054b6bdbd35e170e1", null ],
+    [ "VehicleExitVoluntary", "d3/d68/classMovement_1_1MoveSpline.html#a78427f2113dd88dd3692f0970fed6d07", null ],
     [ "velocity", "d3/d68/classMovement_1_1MoveSpline.html#a44f034889aa24fc63fb99feb7bba52cf", null ],
     [ "vertical_acceleration", "d3/d68/classMovement_1_1MoveSpline.html#a9cd70abff5088d0fc9a32a9a6091c541", null ]
 ];

@@ -1,5 +1,14 @@
 var NAVTREEINDEX108 =
 {
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea23181bc5d97b665b24bea51ecc0d6c56":[8,0,0,0,1,3,5,2,0,5,5,70],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2632b061747eecb74329bf52dc0ff7f4":[8,0,0,0,1,3,5,2,0,5,5,1],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea29bc3a574f7bad7ca64d4a46785ff567":[8,0,0,0,1,3,5,2,0,5,5,62],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2e94451fa3a29223d966e293d9ed5408":[8,0,0,0,1,3,5,2,0,5,5,63],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2fb2486067511b59a16a0a1a519b2f93":[8,0,0,0,1,3,5,2,0,5,5,24],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea33968ce775ddb13fe1cc272a807a2975":[8,0,0,0,1,3,5,2,0,5,5,16],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea378894502f1e8e3791e47e3f575659b8":[8,0,0,0,1,3,5,2,0,5,5,18],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea3c10c1e4d8dd709ef6a037cfceb99022":[8,0,0,0,1,3,5,2,0,5,5,29],
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea3d17478b96e4bdf5c35ccdf9fc1b06a8":[8,0,0,0,1,3,5,2,0,5,5,43],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea40853faaa00ffecc06be122d3590b569":[8,0,0,0,1,3,5,2,0,5,5,44],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea40d53462571abefaa7187fed1012e6cb":[8,0,0,0,1,3,5,2,0,5,5,2],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea4182333d4d190903fdf1602680182654":[8,0,0,0,1,3,5,2,0,5,5,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX108 =
 "d3/d88/SpellHandler_8cpp.html":[8,0,0,0,1,2,22,30],
 "d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html":[7,0,13,1,1],
 "d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html":[5,0,35,1,1],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a35252d9ee72257a0771f3faa274f8029":[7,0,13,1,1,0],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a35252d9ee72257a0771f3faa274f8029":[5,0,35,1,1,0],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a3cc5c6b822a697df900826b64b5b9759":[5,0,35,1,1,2],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a3cc5c6b822a697df900826b64b5b9759":[7,0,13,1,1,2],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a85d1ef6fb9fa60702803171edc0b421f":[5,0,35,1,1,4],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a85d1ef6fb9fa60702803171edc0b421f":[7,0,13,1,1,4],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a8e1253e8e74bc1489e3cfbc7779db155":[5,0,35,1,1,3],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a8e1253e8e74bc1489e3cfbc7779db155":[7,0,13,1,1,3],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#ae955f181fe7b36ba360d5b8e9a53db45":[7,0,13,1,1,1],
-"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#ae955f181fe7b36ba360d5b8e9a53db45":[5,0,35,1,1,1]
+"d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html#a35252d9ee72257a0771f3faa274f8029":[5,0,35,1,1,0]
 };

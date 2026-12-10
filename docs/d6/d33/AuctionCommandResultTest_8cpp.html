@@ -112,12 +112,19 @@ $(document).ready(function(){initNavTree('d6/d33/AuctionCommandResultTest_8cpp.h
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">AuctionHouseMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Item.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/AuctionHouseScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -140,10 +147,26 @@ Functions</h2></td></tr>
 <tr class="separator:a16203bfd2fbf4cc81fab2dc196a5a010"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26b316524c9b8f8c934fdce260d47387" id="r_a26b316524c9b8f8c934fdce260d47387"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a26b316524c9b8f8c934fdce260d47387">TEST_F</a> (AuctionCommandResultTest, HigherBidCarriesBidderBidAndMinIncrement)</td></tr>
 <tr class="separator:a26b316524c9b8f8c934fdce260d47387"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31d943d1be1ad5e0d5a241d6ddd85ad2" id="r_a31d943d1be1ad5e0d5a241d6ddd85ad2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a31d943d1be1ad5e0d5a241d6ddd85ad2">TEST_F</a> (AuctionHandlerResultsTest, BidAtOrBelowCurrentBidGetsHigherBid)</td></tr>
+<tr class="separator:a31d943d1be1ad5e0d5a241d6ddd85ad2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1af412493ae67c6a346ef1c7d3f4df77" id="r_a1af412493ae67c6a346ef1c7d3f4df77"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a1af412493ae67c6a346ef1c7d3f4df77">TEST_F</a> (AuctionHandlerResultsTest, BidEqualToCurrentBidGetsHigherBid)</td></tr>
+<tr class="separator:a1af412493ae67c6a346ef1c7d3f4df77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a588e86c8021441ab141c0a247bd19000" id="r_a588e86c8021441ab141c0a247bd19000"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a588e86c8021441ab141c0a247bd19000">TEST_F</a> (AuctionHandlerResultsTest, BidBelowIncrementGetsBidIncrement)</td></tr>
+<tr class="separator:a588e86c8021441ab141c0a247bd19000"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43dd8bc8f8e7ca8ca6d858d1652c7a04" id="r_a43dd8bc8f8e7ca8ca6d858d1652c7a04"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a43dd8bc8f8e7ca8ca6d858d1652c7a04">TEST_F</a> (AuctionHandlerResultsTest, BidBelowStartBidIsIgnored)</td></tr>
+<tr class="separator:a43dd8bc8f8e7ca8ca6d858d1652c7a04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af6e558098a5aa5de968f8604c02d7a67" id="r_af6e558098a5aa5de968f8604c02d7a67"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#af6e558098a5aa5de968f8604c02d7a67">TEST_F</a> (AuctionHandlerResultsTest, HighBidderRaiseWithoutTheDifferenceGetsNotEnoughMoney)</td></tr>
+<tr class="separator:af6e558098a5aa5de968f8604c02d7a67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3f735e8a6909a61a68542324920b002" id="r_ae3f735e8a6909a61a68542324920b002"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#ae3f735e8a6909a61a68542324920b002">TEST_F</a> (AuctionHandlerResultsTest, SellSoulboundItemGetsCannotTradeThat)</td></tr>
+<tr class="separator:ae3f735e8a6909a61a68542324920b002"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a470bcce9c7e129f15d2dc428e1ab8fec" id="r_a470bcce9c7e129f15d2dc428e1ab8fec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#a470bcce9c7e129f15d2dc428e1ab8fec">TEST_F</a> (AuctionHandlerResultsTest, SellMoreThanTheStackGetsTriedToSplitMoreThanCount)</td></tr>
+<tr class="separator:a470bcce9c7e129f15d2dc428e1ab8fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae344d469a04859673a7eb89da01a3051" id="r_ae344d469a04859673a7eb89da01a3051"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html#ae344d469a04859673a7eb89da01a3051">TEST_F</a> (AuctionHandlerResultsTest, CancelWithoutTheCutGetsNotEnoughMoney)</td></tr>
+<tr class="separator:ae344d469a04859673a7eb89da01a3051"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a08202b1571c22270df9f609d61aaacd9" name="a08202b1571c22270df9f609d61aaacd9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a08202b1571c22270df9f609d61aaacd9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a08202b1571c22270df9f609d61aaacd9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -167,14 +190,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{</div>
-<div class="line"><span class="lineno">  135</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9001, 10500, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
-<div class="line"><span class="lineno">  136</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  137</span> </div>
-<div class="line"><span class="lineno">  138</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9001, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  139</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 525u);</div>
-<div class="line"><span class="lineno">  140</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  141</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  293</span>{</div>
+<div class="line"><span class="lineno">  294</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9001, 10500, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
+<div class="line"><span class="lineno">  295</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  296</span> </div>
+<div class="line"><span class="lineno">  297</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9001, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  298</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 525u);</div>
+<div class="line"><span class="lineno">  299</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  300</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a></div><div class="ttdeci">@ AUCTION_PLACE_BID</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:66</div></div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a></div><div class="ttdeci">@ ERR_AUCTION_OK</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:51</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
@@ -189,7 +212,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a63109af2952afff212c50c36863e325b" name="a63109af2952afff212c50c36863e325b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63109af2952afff212c50c36863e325b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a63109af2952afff212c50c36863e325b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -213,13 +236,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  165</span>{</div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9004, 12000, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
-<div class="line"><span class="lineno">  167</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9004, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  170</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  171</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  324</span>{</div>
+<div class="line"><span class="lineno">  325</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9004, 12000, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
+<div class="line"><span class="lineno">  326</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9004, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  329</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  330</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a></div><div class="ttdeci">@ AUCTION_CANCEL</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:65</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">AUCTION_CANCEL</a>, <a class="el" href="../../#l00051">ERR_AUCTION_OK</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00077">WorldSession::SendAuctionCommandResult()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
@@ -227,7 +250,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="af544b8203c6af56f1c8cee88b65fabcd" name="af544b8203c6af56f1c8cee88b65fabcd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af544b8203c6af56f1c8cee88b65fabcd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af544b8203c6af56f1c8cee88b65fabcd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -251,12 +274,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  175</span>{</div>
-<div class="line"><span class="lineno">  176</span>    session-&gt;SendAuctionCommandResult(<span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a>);</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a>);</div>
-<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  180</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
+<div class="line"><span class="lineno">  335</span>    session-&gt;SendAuctionCommandResult(<span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a>);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a>);</div>
+<div class="line"><span class="lineno">  338</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  339</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a></div><div class="ttdeci">@ ERR_AUCTION_ITEM_NOT_FOUND</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:55</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00055">ERR_AUCTION_ITEM_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00077">WorldSession::SendAuctionCommandResult()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
@@ -264,7 +287,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a26b316524c9b8f8c934fdce260d47387" name="a26b316524c9b8f8c934fdce260d47387"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26b316524c9b8f8c934fdce260d47387">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a26b316524c9b8f8c934fdce260d47387">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -288,17 +311,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
-<div class="line"><span class="lineno">  195</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bidder = ObjectGuid::Create&lt;HighGuid::Player&gt;(42);</div>
-<div class="line"><span class="lineno">  196</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9005, 20000, bidder);</div>
-<div class="line"><span class="lineno">  197</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9005, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), bidder.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 20000u);</div>
-<div class="line"><span class="lineno">  202</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1000u);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  204</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  353</span>{</div>
+<div class="line"><span class="lineno">  354</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bidder = ObjectGuid::Create&lt;HighGuid::Player&gt;(42);</div>
+<div class="line"><span class="lineno">  355</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9005, 20000, bidder);</div>
+<div class="line"><span class="lineno">  356</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
+<div class="line"><span class="lineno">  357</span> </div>
+<div class="line"><span class="lineno">  358</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9005, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
+<div class="line"><span class="lineno">  359</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), bidder.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 20000u);</div>
+<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1000u);</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  363</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a></div><div class="ttdeci">@ ERR_AUCTION_HIGHER_BID</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:56</div></div>
 <div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:121</div></div>
@@ -309,7 +332,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a16203bfd2fbf4cc81fab2dc196a5a010" name="a16203bfd2fbf4cc81fab2dc196a5a010"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a16203bfd2fbf4cc81fab2dc196a5a010">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a16203bfd2fbf4cc81fab2dc196a5a010">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -333,13 +356,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  184</span>{</div>
-<div class="line"><span class="lineno">  185</span>    session-&gt;SendAuctionCommandResult(<span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e">EQUIP_ERR_ITEM_NOT_FOUND</a>);</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>);</div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e">EQUIP_ERR_ITEM_NOT_FOUND</a>));</div>
-<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  190</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  343</span>{</div>
+<div class="line"><span class="lineno">  344</span>    session-&gt;SendAuctionCommandResult(<span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e">EQUIP_ERR_ITEM_NOT_FOUND</a>);</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>);</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e">EQUIP_ERR_ITEM_NOT_FOUND</a>));</div>
+<div class="line"><span class="lineno">  348</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  349</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a></div><div class="ttdeci">@ AUCTION_SELL_ITEM</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:64</div></div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a></div><div class="ttdeci">@ ERR_AUCTION_INVENTORY</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:52</div></div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b1b5966ea1ccbf5ee6d1d4a244b272e">EQUIP_ERR_ITEM_NOT_FOUND</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_NOT_FOUND</div><div class="ttdef"><b>Definition</b> Item.h:70</div></div>
@@ -349,7 +372,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ab19d83b54d3dd4c00e1943ae8463bad2" name="ab19d83b54d3dd4c00e1943ae8463bad2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab19d83b54d3dd4c00e1943ae8463bad2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab19d83b54d3dd4c00e1943ae8463bad2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -373,13 +396,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  156</span>{</div>
-<div class="line"><span class="lineno">  157</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9003, 0, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  158</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9003, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  161</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  162</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  315</span>{</div>
+<div class="line"><span class="lineno">  316</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9003, 0, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  317</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  318</span> </div>
+<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9003, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  321</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:123</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00064">AUCTION_SELL_ITEM</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00051">ERR_AUCTION_OK</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00077">WorldSession::SendAuctionCommandResult()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
@@ -387,7 +410,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="af3c90ca5b8609b505031bc61c1ecdac4" name="af3c90ca5b8609b505031bc61c1ecdac4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af3c90ca5b8609b505031bc61c1ecdac4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af3c90ca5b8609b505031bc61c1ecdac4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -411,16 +434,356 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  145</span>{</div>
-<div class="line"><span class="lineno">  146</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9002, 10, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
-<div class="line"><span class="lineno">  147</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  148</span> </div>
-<div class="line"><span class="lineno">  149</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9002, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
-<div class="line"><span class="lineno">  150</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1u);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
-<div class="line"><span class="lineno">  152</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  304</span>{</div>
+<div class="line"><span class="lineno">  305</span>    <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> auction = MakeAuction(9002, 10, ObjectGuid::Create&lt;HighGuid::Player&gt;(1));</div>
+<div class="line"><span class="lineno">  306</span>    session-&gt;SendAuctionCommandResult(&amp;auction, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  307</span> </div>
+<div class="line"><span class="lineno">  308</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(9002, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>);</div>
+<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1u);</div>
+<div class="line"><span class="lineno">  310</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  311</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00051">ERR_AUCTION_OK</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00077">WorldSession::SendAuctionCommandResult()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a31d943d1be1ad5e0d5a241d6ddd85ad2" name="a31d943d1be1ad5e0d5a241d6ddd85ad2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31d943d1be1ad5e0d5a241d6ddd85ad2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BidAtOrBelowCurrentBidGetsHigherBid&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  368</span>{</div>
+<div class="line"><span class="lineno">  369</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> owner = ObjectGuid::Create&lt;HighGuid::Player&gt;(9602);</div>
+<div class="line"><span class="lineno">  370</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bidder = ObjectGuid::Create&lt;HighGuid::Player&gt;(9603);</div>
+<div class="line"><span class="lineno">  371</span>    ListAuction(owner, 20000, bidder);</div>
+<div class="line"><span class="lineno">  372</span>    Actor-&gt;SetMoney(100000);</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>    SendPlaceBid(15000);</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(TEST_AUCTION_ID, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), bidder.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
+<div class="line"><span class="lineno">  378</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 20000u);</div>
+<div class="line"><span class="lineno">  379</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1000u);</div>
+<div class="line"><span class="lineno">  380</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  381</span>    EXPECT_EQ(House()-&gt;GetAuction(TEST_AUCTION_ID)-&gt;bidder, bidder);</div>
+<div class="line"><span class="lineno">  382</span>    EXPECT_EQ(Actor-&gt;GetMoney(), 100000u);</div>
+<div class="line"><span class="lineno">  383</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00056">ERR_AUCTION_HIGHER_BID</a>, <a class="el" href="../../#l00145">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a588e86c8021441ab141c0a247bd19000" name="a588e86c8021441ab141c0a247bd19000"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a588e86c8021441ab141c0a247bd19000">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BidBelowIncrementGetsBidIncrement&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  402</span>{</div>
+<div class="line"><span class="lineno">  403</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bidder = ObjectGuid::Create&lt;HighGuid::Player&gt;(9603);</div>
+<div class="line"><span class="lineno">  404</span>    ListAuction(ObjectGuid::Create&lt;HighGuid::Player&gt;(9602), 20000, bidder);</div>
+<div class="line"><span class="lineno">  405</span>    Actor-&gt;SetMoney(100000);</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    SendPlaceBid(20500);</div>
+<div class="line"><span class="lineno">  408</span> </div>
+<div class="line"><span class="lineno">  409</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(TEST_AUCTION_ID, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74">ERR_AUCTION_BID_INCREMENT</a>);</div>
+<div class="line"><span class="lineno">  410</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  411</span>    EXPECT_EQ(House()-&gt;GetAuction(TEST_AUCTION_ID)-&gt;bid, 20000u);</div>
+<div class="line"><span class="lineno">  412</span>}</div>
+<div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74">ERR_AUCTION_BID_INCREMENT</a></div><div class="ttdeci">@ ERR_AUCTION_BID_INCREMENT</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:57</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00057">ERR_AUCTION_BID_INCREMENT</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a43dd8bc8f8e7ca8ca6d858d1652c7a04" name="a43dd8bc8f8e7ca8ca6d858d1652c7a04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43dd8bc8f8e7ca8ca6d858d1652c7a04">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BidBelowStartBidIsIgnored&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  416</span>{</div>
+<div class="line"><span class="lineno">  417</span>    ListAuction(ObjectGuid::Create&lt;HighGuid::Player&gt;(9602), 0, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  418</span>    Actor-&gt;SetMoney(100000);</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    SendPlaceBid(9000);</div>
+<div class="line"><span class="lineno">  421</span> </div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_TRUE(AuctionResultCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  423</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>.</p>
+
+</div>
+</div>
+<a id="a1af412493ae67c6a346ef1c7d3f4df77" name="a1af412493ae67c6a346ef1c7d3f4df77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1af412493ae67c6a346ef1c7d3f4df77">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BidEqualToCurrentBidGetsHigherBid&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  386</span>{</div>
+<div class="line"><span class="lineno">  387</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bidder = ObjectGuid::Create&lt;HighGuid::Player&gt;(9603);</div>
+<div class="line"><span class="lineno">  388</span>    ListAuction(ObjectGuid::Create&lt;HighGuid::Player&gt;(9602), 20000, bidder);</div>
+<div class="line"><span class="lineno">  389</span>    Actor-&gt;SetMoney(100000);</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>    SendPlaceBid(20000);</div>
+<div class="line"><span class="lineno">  392</span> </div>
+<div class="line"><span class="lineno">  393</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(TEST_AUCTION_ID, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>);</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), bidder.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
+<div class="line"><span class="lineno">  395</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 20000u);</div>
+<div class="line"><span class="lineno">  396</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1000u);</div>
+<div class="line"><span class="lineno">  397</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  398</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00056">ERR_AUCTION_HIGHER_BID</a>, <a class="el" href="../../#l00145">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="ae344d469a04859673a7eb89da01a3051" name="ae344d469a04859673a7eb89da01a3051"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae344d469a04859673a7eb89da01a3051">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CancelWithoutTheCutGetsNotEnoughMoney&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  470</span>{</div>
+<div class="line"><span class="lineno">  471</span>    ListAuction(Actor-&gt;GetGUID(), 10000, ObjectGuid::Create&lt;HighGuid::Player&gt;(9603));</div>
+<div class="line"><span class="lineno">  472</span>    Actor-&gt;SetMoney(1000);</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    SendRemoveItem();</div>
+<div class="line"><span class="lineno">  475</span> </div>
+<div class="line"><span class="lineno">  476</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(TEST_AUCTION_ID, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a>);</div>
+<div class="line"><span class="lineno">  477</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  478</span>    EXPECT_NE(House()-&gt;GetAuction(TEST_AUCTION_ID), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  479</span>    EXPECT_EQ(Actor-&gt;GetMoney(), 1000u);</div>
+<div class="line"><span class="lineno">  480</span>}</div>
+<div class="ttc" id="aAuctionHouseMgr_8h_html_acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a></div><div class="ttdeci">@ ERR_AUCTION_NOT_ENOUGHT_MONEY</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:54</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00065">AUCTION_CANCEL</a>, <a class="el" href="../../#l00054">ERR_AUCTION_NOT_ENOUGHT_MONEY</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="af6e558098a5aa5de968f8604c02d7a67" name="af6e558098a5aa5de968f8604c02d7a67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6e558098a5aa5de968f8604c02d7a67">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">HighBidderRaiseWithoutTheDifferenceGetsNotEnoughMoney&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  427</span>{</div>
+<div class="line"><span class="lineno">  428</span>    ListAuction(ObjectGuid::Create&lt;HighGuid::Player&gt;(9602), 20000, Actor-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  429</span>    Actor-&gt;SetMoney(500);</div>
+<div class="line"><span class="lineno">  430</span> </div>
+<div class="line"><span class="lineno">  431</span>    SendPlaceBid(21000);</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(TEST_AUCTION_ID, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a>);</div>
+<div class="line"><span class="lineno">  434</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  435</span>    EXPECT_EQ(Actor-&gt;GetMoney(), 500u);</div>
+<div class="line"><span class="lineno">  436</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00066">AUCTION_PLACE_BID</a>, <a class="el" href="../../#l00054">ERR_AUCTION_NOT_ENOUGHT_MONEY</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a470bcce9c7e129f15d2dc428e1ab8fec" name="a470bcce9c7e129f15d2dc428e1ab8fec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a470bcce9c7e129f15d2dc428e1ab8fec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SellMoreThanTheStackGetsTriedToSplitMoreThanCount&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  455</span>{</div>
+<div class="line"><span class="lineno">  456</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = AddItemToBackpack(5);</div>
+<div class="line"><span class="lineno">  457</span>    ASSERT_NE(item, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>    SendSellItem(item, 10);</div>
+<div class="line"><span class="lineno">  460</span> </div>
+<div class="line"><span class="lineno">  461</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>);</div>
+<div class="line"><span class="lineno">  462</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faab5cd4a340004a45093ed51e576051fed">EQUIP_ERR_TRIED_TO_SPLIT_MORE_THAN_COUNT</a>));</div>
+<div class="line"><span class="lineno">  463</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  464</span>    EXPECT_EQ(item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 5u);</div>
+<div class="line"><span class="lineno">  465</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faab5cd4a340004a45093ed51e576051fed"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faab5cd4a340004a45093ed51e576051fed">EQUIP_ERR_TRIED_TO_SPLIT_MORE_THAN_COUNT</a></div><div class="ttdeci">@ EQUIP_ERR_TRIED_TO_SPLIT_MORE_THAN_COUNT</div><div class="ttdef"><b>Definition</b> Item.h:73</div></div>
+<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:220</div></div>
+<div class="ttc" id="aclassItem_html_acfce1d883f464dc73696f17c62d5ba5c"><div class="ttname"><a href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">Item::GetCount</a></div><div class="ttdeci">uint32 GetCount() const</div><div class="ttdef"><b>Definition</b> Item.h:272</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00064">AUCTION_SELL_ITEM</a>, <a class="el" href="../../#l00073">EQUIP_ERR_TRIED_TO_SPLIT_MORE_THAN_COUNT</a>, <a class="el" href="../../#l00052">ERR_AUCTION_INVENTORY</a>, <a class="el" href="../../#l00272">Item::GetCount()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="ae3f735e8a6909a61a68542324920b002" name="ae3f735e8a6909a61a68542324920b002"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3f735e8a6909a61a68542324920b002">&#9670;&#160;</a></span>TEST_F() <span class="overload">[15/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AuctionHandlerResultsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SellSoulboundItemGetsCannotTradeThat&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  441</span>{</div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = AddItemToBackpack(1);</div>
+<div class="line"><span class="lineno">  443</span>    ASSERT_NE(item, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  444</span>    item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a29d45523ff35ed1ea4b5c89b00e6ffdc">SetBinding</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  445</span> </div>
+<div class="line"><span class="lineno">  446</span>    SendSellItem(item, 1);</div>
+<div class="line"><span class="lineno">  447</span> </div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>&amp; packet = Result(0, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>, <a class="code hl_enumvalue" href="../../d0/d38/AuctionHouseMgr_8h.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>);</div>
+<div class="line"><span class="lineno">  449</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa28d43de2d6b304ce9b349390f71eb552">EQUIP_ERR_CANNOT_TRADE_THAT</a>));</div>
+<div class="line"><span class="lineno">  450</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  451</span>    EXPECT_EQ(Actor-&gt;GetItemByGuid(item-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()), item);</div>
+<div class="line"><span class="lineno">  452</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa28d43de2d6b304ce9b349390f71eb552"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa28d43de2d6b304ce9b349390f71eb552">EQUIP_ERR_CANNOT_TRADE_THAT</a></div><div class="ttdeci">@ EQUIP_ERR_CANNOT_TRADE_THAT</div><div class="ttdef"><b>Definition</b> Item.h:125</div></div>
+<div class="ttc" id="aclassItem_html_a29d45523ff35ed1ea4b5c89b00e6ffdc"><div class="ttname"><a href="../../d0/dae/classItem.html#a29d45523ff35ed1ea4b5c89b00e6ffdc">Item::SetBinding</a></div><div class="ttdeci">void SetBinding(bool val)</div><div class="ttdef"><b>Definition</b> Item.h:235</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00064">AUCTION_SELL_ITEM</a>, <a class="el" href="../../#l00125">EQUIP_ERR_CANNOT_TRADE_THAT</a>, <a class="el" href="../../#l00052">ERR_AUCTION_INVENTORY</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00235">Item::SetBinding()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
 
 </div>
 </div>
@@ -430,7 +793,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d6/d33/AuctionCommandResultTest_8cpp.html">AuctionCommandResultTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 9 2026 19:52:38 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 10 2026 21:52:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

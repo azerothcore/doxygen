@@ -1,5 +1,12 @@
 var NAVTREEINDEX66 =
 {
+"d2/d52/classProcEventInfoBuilder.html#a3883e3ba66735492617a9907cdde3794":[7,0,2512,5],
+"d2/d52/classProcEventInfoBuilder.html#a38c50e7852d5c87d2774372fbde47bc9":[7,0,2512,0],
+"d2/d52/classProcEventInfoBuilder.html#a3d2adb99c5291a29b2265c4d834b8df0":[7,0,2512,19],
+"d2/d52/classProcEventInfoBuilder.html#a42ec10664e0fdad98e02267099f0e73c":[7,0,2512,9],
+"d2/d52/classProcEventInfoBuilder.html#a4a2faf802f7ef682e7be2b7ada7a0ff5":[7,0,2512,3],
+"d2/d52/classProcEventInfoBuilder.html#a4d207196177033340282dd33b11c9d82":[7,0,2512,4],
+"d2/d52/classProcEventInfoBuilder.html#a58ea480d734bfccb3835a2a29618c8ea":[7,0,2512,22],
 "d2/d52/classProcEventInfoBuilder.html#a5c0b48710a9526e1dc8202a92a91e852":[7,0,2512,12],
 "d2/d52/classProcEventInfoBuilder.html#a5e6cc0a9d3a3afc81453d606116450d7":[7,0,2512,21],
 "d2/d52/classProcEventInfoBuilder.html#a71180307b8e60ec02f11f388f43df126":[7,0,2512,24],
@@ -174,8 +181,8 @@ var NAVTREEINDEX66 =
 "d2/d59/classspell__the__lich__king__summon__spirit__bomb.html#a03ed4f257c313ba33361c16f313fdfcc":[7,0,4316,2],
 "d2/d59/classspell__the__lich__king__summon__spirit__bomb.html#a2c6acef52962f606130d643cbd93104b":[7,0,4316,1],
 "d2/d59/classspell__the__lich__king__summon__spirit__bomb.html#a910663e3fb2534c0e3aefcfd0adfe2fb":[7,0,4316,0],
-"d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html":[7,0,13,0,3],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html":[5,0,35,0,3],
+"d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html":[7,0,13,0,3],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a55a6609863b0d3ef966f222526268acb":[5,0,35,0,3,1],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a55a6609863b0d3ef966f222526268acb":[7,0,13,0,3,1],
 "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html#a93b60814becc451c38f06f9702a9e027":[5,0,35,0,3,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX66 =
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a372cb82fcaa08acf2a52e7bc36fb296a":[8,0,0,0,1,3,4,1,1,5,15,50],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a4ac8a3150b6eb23a3ce7da96f9846aea":[8,0,0,0,1,3,4,1,1,5,15,45],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a53306e524922601305b02255e96c414b":[8,0,0,0,1,3,4,1,1,5,15,55],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a55b0ca5c2bc550a9f30e1825ba457233":[8,0,0,0,1,3,4,1,1,5,15,1],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a55f178f44bd0c9167dc1ea28975b53fd":[8,0,0,0,1,3,4,1,1,5,15,12],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a61c64eb2a4a8ade9626471903916c484":[8,0,0,0,1,3,4,1,1,5,15,46],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a65322a1bd7e5a8dc6f8b12e4d69a1d5e":[8,0,0,0,1,3,4,1,1,5,15,21],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a6da80157e1c819ac99ab909020261819":[8,0,0,0,1,3,4,1,1,5,15,19],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a703e51c62541bccb8a76ae7126657930":[8,0,0,0,1,3,4,1,1,5,15,27],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a7199c003a6d0e6097a9d84920f216a48":[8,0,0,0,1,3,4,1,1,5,15,28],
-"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a7c0ae6dd24985b165c1c6d930a1033fb":[8,0,0,0,1,3,4,1,1,5,15,7]
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a55b0ca5c2bc550a9f30e1825ba457233":[8,0,0,0,1,3,4,1,1,5,15,1]
 };

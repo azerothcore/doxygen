@@ -1,7 +1,11 @@
 var NAVTREEINDEX45 =
 {
-"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[7,0,0,84,0],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[5,0,0,96,1],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a256c64e6c82d98349b958647d98bf4ce":[7,0,0,84,1],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[5,0,0,96,2],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#a52e2c64f8209ab364f4e85e1f4e947dc":[7,0,0,84,2],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[5,0,0,96,0],
+"d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#ab0e4734202edf26b69881ab85abe1d93":[7,0,0,84,0],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#af27a870fb654a130bf1e4ac1472fdffc":[5,0,0,96,4],
 "d1/dc1/classAcore_1_1NearestGameObjectFishingHole.html#af27a870fb654a130bf1e4ac1472fdffc":[7,0,0,84,4],
 "d1/dc1/classnpc__anachronos__the__ancient.html":[7,0,1648],
@@ -245,9 +249,5 @@ var NAVTREEINDEX45 =
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca97b732775c8c2019bc2a3c4765e502b5":[8,0,0,0,1,2,3,2,5,16,78],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca99cfbc2c588d11cb93773d05f9f6d557":[8,0,0,0,1,2,3,2,5,16,45],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9c10f992061f37ee14613c5483834ec5":[8,0,0,0,1,2,3,2,5,16,160],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9cd30bf2a849e55d8b774e31014592d9":[8,0,0,0,1,2,3,2,5,16,27],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9f776489dc53e46a169aac7570ca5eff":[8,0,0,0,1,2,3,2,5,16,141],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa049a3bc085d7c444769e9ef4fed84b8":[8,0,0,0,1,2,3,2,5,16,59],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa38ed4cf3a3e1f6009755b2cd6b6a904":[8,0,0,0,1,2,3,2,5,16,137],
-"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaa71495c92815c4b64db665826c8b9968":[8,0,0,0,1,2,3,2,5,16,20]
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9cd30bf2a849e55d8b774e31014592d9":[8,0,0,0,1,2,3,2,5,16,27]
 };

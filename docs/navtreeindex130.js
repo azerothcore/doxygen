@@ -1,5 +1,14 @@
 var NAVTREEINDEX130 =
 {
+"d4/d35/structAcore_1_1Crypto_1_1Argon2.html#ae23bd592ac284f3068c36688d084c24f":[5,0,0,4,2,0],
+"d4/d35/structAcore_1_1Crypto_1_1Argon2.html#ae23bd592ac284f3068c36688d084c24f":[7,0,0,2,2,0],
+"d4/d36/classspell__zulfarrak__unlocking.html":[7,0,4520],
+"d4/d36/classspell__zulfarrak__unlocking.html#a32bfb203e9ecfbcfa75f6c3e7a17fade":[7,0,4520,0],
+"d4/d36/classspell__zulfarrak__unlocking.html#a5dcac6f609ec93074ec3ce195101f592":[7,0,4520,2],
+"d4/d36/classspell__zulfarrak__unlocking.html#a646a42455b6a46c9f7cbb4b0229122cd":[7,0,4520,1],
+"d4/d37/WardenCheckMgr_8cpp.html":[8,0,0,0,1,2,47,4],
+"d4/d37/structFileCloser.html":[7,0,1080],
+"d4/d37/structFileCloser.html#a92cee61e659d819612af9d8f340661ab":[7,0,1080,0],
 "d4/d37/structnpc__general__andorov.html":[7,0,1863],
 "d4/d37/structnpc__general__andorov.html#a0d1122895c25211ca4c71cb651f13cef":[7,0,1863,11],
 "d4/d37/structnpc__general__andorov.html#a230803b7f29829118d105ec768941ffa":[7,0,1863,7],
@@ -240,14 +249,5 @@ var NAVTREEINDEX130 =
 "d4/d3e/classBattlegroundSA.html#a5327dd6d4574782db4dd5a8239453740":[7,0,357,6],
 "d4/d3e/classBattlegroundSA.html#a55df44ff982350d61a20380e23eaa54e":[7,0,357,1],
 "d4/d3e/classBattlegroundSA.html#a59755f5bca1508b107dfa7048a7c91f2":[7,0,357,18],
-"d4/d3e/classBattlegroundSA.html#a5eadd31adcd3f742a55ccd6c7c879869":[7,0,357,10],
-"d4/d3e/classBattlegroundSA.html#a65962dc7e02c24036ad22a64b9fbd0d8":[7,0,357,8],
-"d4/d3e/classBattlegroundSA.html#a6843b616a8624b44dd3f762db0be0a42":[7,0,357,38],
-"d4/d3e/classBattlegroundSA.html#a6892124c18718bbcf818b26055c1ee32":[7,0,357,30],
-"d4/d3e/classBattlegroundSA.html#a6ae46b33fdedd6b0a827e4005bde3530":[7,0,357,47],
-"d4/d3e/classBattlegroundSA.html#a6cee2cd28f6e7bc444e3912a3e41523e":[7,0,357,5],
-"d4/d3e/classBattlegroundSA.html#a6df9ca3027678829f03413fe39fa3000":[7,0,357,54],
-"d4/d3e/classBattlegroundSA.html#a7b5aaf717ffc9735d0a5ea4defed46ce":[7,0,357,2],
-"d4/d3e/classBattlegroundSA.html#a7c2aa11d70a2e37942993e58afa525f9":[7,0,357,9],
-"d4/d3e/classBattlegroundSA.html#a805974e647577e8259f4f16a99e84ad0":[7,0,357,35]
+"d4/d3e/classBattlegroundSA.html#a5eadd31adcd3f742a55ccd6c7c879869":[7,0,357,10]
 };

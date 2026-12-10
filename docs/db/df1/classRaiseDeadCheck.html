@@ -163,9 +163,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2068</span>: <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">_caster</a>(caster), <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">_spell</a>(spell) { }</div>
-<div class="ttc" id="aclassRaiseDeadCheck_html_a4029b1508e82a8cb4e77a55433fbe37f"><div class="ttname"><a href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">RaiseDeadCheck::_spell</a></div><div class="ttdeci">Spell const  * _spell</div><div class="ttdef"><b>Definition</b> spell_dk.cpp:2089</div></div>
-<div class="ttc" id="aclassRaiseDeadCheck_html_a7b1647934c5e64de65d38b9fba2d343a"><div class="ttname"><a href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">RaiseDeadCheck::_caster</a></div><div class="ttdeci">Player const  * _caster</div><div class="ttdef"><b>Definition</b> spell_dk.cpp:2088</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 2069</span>: <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">_caster</a>(caster), <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">_spell</a>(spell) { }</div>
+<div class="ttc" id="aclassRaiseDeadCheck_html_a4029b1508e82a8cb4e77a55433fbe37f"><div class="ttname"><a href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">RaiseDeadCheck::_spell</a></div><div class="ttdeci">Spell const  * _spell</div><div class="ttdef"><b>Definition</b> spell_dk.cpp:2090</div></div>
+<div class="ttc" id="aclassRaiseDeadCheck_html_a7b1647934c5e64de65d38b9fba2d343a"><div class="ttname"><a href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">RaiseDeadCheck::_caster</a></div><div class="ttdeci">Player const  * _caster</div><div class="ttdef"><b>Definition</b> spell_dk.cpp:2089</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -193,29 +193,29 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2071</span>    {</div>
-<div class="line"><span class="lineno"> 2072</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = obj-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">ToUnit</a>())</div>
-<div class="line"><span class="lineno"> 2073</span>        {</div>
-<div class="line"><span class="lineno"> 2074</span>            <span class="comment">// The core runs CheckEffectTarget (line of sight) after this hook; a corpse it drops there would leave the</span></div>
-<div class="line"><span class="lineno"> 2075</span>            <span class="comment">// spell with no target, so no ghoul would rise and nothing would end Raise Dead&#39;s cooldown hold.</span></div>
-<div class="line"><span class="lineno"> 2076</span>            <span class="keywordflow">if</span> (!target-&gt;IsAlive()</div>
-<div class="line"><span class="lineno"> 2077</span>                    &amp;&amp; <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">_caster</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acc6d1e4f6f7f6dbf9bc6b9ce55bf542d">isHonorOrXPTarget</a>(target)</div>
-<div class="line"><span class="lineno"> 2078</span>                    &amp;&amp; target-&gt;GetCreatureType() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa081dd4c50ec012ba7dce62a4766dd852">CREATURE_TYPE_HUMANOID</a></div>
-<div class="line"><span class="lineno"> 2079</span>                    &amp;&amp; target-&gt;GetDisplayId() == target-&gt;GetNativeDisplayId()</div>
-<div class="line"><span class="lineno"> 2080</span>                    &amp;&amp; <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">_spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77">CheckEffectTarget</a>(target, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>))</div>
-<div class="line"><span class="lineno"> 2081</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2082</span>        }</div>
-<div class="line"><span class="lineno"> 2083</span> </div>
-<div class="line"><span class="lineno"> 2084</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2085</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2072</span>    {</div>
+<div class="line"><span class="lineno"> 2073</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = obj-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">ToUnit</a>())</div>
+<div class="line"><span class="lineno"> 2074</span>        {</div>
+<div class="line"><span class="lineno"> 2075</span>            <span class="comment">// The core runs CheckEffectTarget (line of sight) after this hook; a corpse it drops there would leave the</span></div>
+<div class="line"><span class="lineno"> 2076</span>            <span class="comment">// spell with no target, so no ghoul would rise and nothing would end Raise Dead&#39;s cooldown hold.</span></div>
+<div class="line"><span class="lineno"> 2077</span>            <span class="keywordflow">if</span> (!target-&gt;IsAlive()</div>
+<div class="line"><span class="lineno"> 2078</span>                    &amp;&amp; <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a7b1647934c5e64de65d38b9fba2d343a">_caster</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acc6d1e4f6f7f6dbf9bc6b9ce55bf542d">isHonorOrXPTarget</a>(target)</div>
+<div class="line"><span class="lineno"> 2079</span>                    &amp;&amp; target-&gt;GetCreatureType() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa081dd4c50ec012ba7dce62a4766dd852">CREATURE_TYPE_HUMANOID</a></div>
+<div class="line"><span class="lineno"> 2080</span>                    &amp;&amp; target-&gt;GetDisplayId() == target-&gt;GetNativeDisplayId()</div>
+<div class="line"><span class="lineno"> 2081</span>                    &amp;&amp; <a class="code hl_variable" href="../../db/df1/classRaiseDeadCheck.html#a4029b1508e82a8cb4e77a55433fbe37f">_spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77">CheckEffectTarget</a>(target, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>))</div>
+<div class="line"><span class="lineno"> 2082</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2083</span>        }</div>
+<div class="line"><span class="lineno"> 2084</span> </div>
+<div class="line"><span class="lineno"> 2085</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2086</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a></div><div class="ttdeci">@ EFFECT_1</div><div class="ttdef"><b>Definition</b> SharedDefines.h:32</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a5bc40f1116d89138cda8ebd1a04694dfa081dd4c50ec012ba7dce62a4766dd852"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa081dd4c50ec012ba7dce62a4766dd852">CREATURE_TYPE_HUMANOID</a></div><div class="ttdeci">@ CREATURE_TYPE_HUMANOID</div><div class="ttdef"><b>Definition</b> SharedDefines.h:2628</div></div>
 <div class="ttc" id="aclassObject_html_afd88f95deffad982ca0b5ef16b6244e8"><div class="ttname"><a href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">Object::ToUnit</a></div><div class="ttdeci">Unit * ToUnit()</div><div class="ttdef"><b>Definition</b> Object.h:216</div></div>
-<div class="ttc" id="aclassPlayer_html_acc6d1e4f6f7f6dbf9bc6b9ce55bf542d"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#acc6d1e4f6f7f6dbf9bc6b9ce55bf542d">Player::isHonorOrXPTarget</a></div><div class="ttdeci">bool isHonorOrXPTarget(Unit *victim) const</div><div class="ttdef"><b>Definition</b> Player.cpp:12870</div></div>
+<div class="ttc" id="aclassPlayer_html_acc6d1e4f6f7f6dbf9bc6b9ce55bf542d"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#acc6d1e4f6f7f6dbf9bc6b9ce55bf542d">Player::isHonorOrXPTarget</a></div><div class="ttdeci">bool isHonorOrXPTarget(Unit *victim) const</div><div class="ttdef"><b>Definition</b> Player.cpp:12895</div></div>
 <div class="ttc" id="aclassSpell_html_a94b9d3dd0ca28b8c6e14d33beeeb1c77"><div class="ttname"><a href="../../d1/d16/classSpell.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77">Spell::CheckEffectTarget</a></div><div class="ttdeci">bool CheckEffectTarget(Unit const *target, uint32 eff) const</div><div class="ttdef"><b>Definition</b> Spell.cpp:8443</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02088">_caster</a>, <a class="el" href="../../#l02089">_spell</a>, <a class="el" href="../../#l08443">Spell::CheckEffectTarget()</a>, <a class="el" href="../../#l02628">CREATURE_TYPE_HUMANOID</a>, <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l12870">Player::isHonorOrXPTarget()</a>, and <a class="el" href="../../#l00216">Object::ToUnit()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02089">_caster</a>, <a class="el" href="../../#l02090">_spell</a>, <a class="el" href="../../#l08443">Spell::CheckEffectTarget()</a>, <a class="el" href="../../#l02628">CREATURE_TYPE_HUMANOID</a>, <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l12895">Player::isHonorOrXPTarget()</a>, and <a class="el" href="../../#l00216">Object::ToUnit()</a>.</p>
 
 </div>
 </div>
@@ -240,7 +240,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02070">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02071">operator()()</a>.</p>
 
 </div>
 </div>
@@ -264,7 +264,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02070">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02071">operator()()</a>.</p>
 
 </div>
 </div>
@@ -277,7 +277,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/df1/classRaiseDeadCheck.html">RaiseDeadCheck</a></li>
-    <li class="footer">Generated on Wed Dec 9 2026 19:53:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 10 2026 21:53:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

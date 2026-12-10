@@ -1,5 +1,12 @@
 var NAVTREEINDEX94 =
 {
+"d2/dfc/structnpc__sanguine__spirit.html#a1e9a9a8dfaf5475b99d53b6b14db25f0":[7,0,2164,0],
+"d2/dfc/structnpc__sanguine__spirit.html#ab92451fe70fd8c444a1c9d0bc318f624":[7,0,2164,1],
+"d2/dfc/structnpc__sanguine__spirit.html#abb07fe0308c3cce7ab5e239e66d65c52":[7,0,2164,2],
+"d2/dfd/GuildMgr_8cpp.html":[8,0,0,0,1,2,21,2],
+"d2/dfd/classspell__putricide__ooze__tank__protection.html":[7,0,3934],
+"d2/dfd/classspell__putricide__ooze__tank__protection.html#a5eace3a973165eb82ae95b8052bb9476":[7,0,3934,1],
+"d2/dfd/classspell__putricide__ooze__tank__protection.html#a6d63b76821dbbd025bec1e8d48c8e9c9":[7,0,3934,0],
 "d2/dfd/classspell__putricide__ooze__tank__protection.html#aa5b01193a7b6e58935c261c80e6a0d9a":[7,0,3934,2],
 "d2/dfd/classspell__putricide__ooze__tank__protection.html#ad2a7488006b16840e02b450cc9150289":[7,0,3934,3],
 "d2/dfd/structnpc__overlord__drakuru__betrayal.html":[7,0,2066],
@@ -242,12 +249,5 @@ var NAVTREEINDEX94 =
 "d3/d09/zone__borean__tundra_8cpp.html":[8,0,0,0,1,3,5,15],
 "d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63":[8,0,0,0,1,3,5,15,41],
 "d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a00fbd016fd2d9b96169d12e566a5f18b":[8,0,0,0,1,3,5,15,41,14],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a03eb3fbd461caea2766069505bcc98fc":[8,0,0,0,1,3,5,15,41,5],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a1be6ad902b54f0728784a87648cc6f34":[8,0,0,0,1,3,5,15,41,8],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a30078164e52737fa2b6a8f104679f92e":[8,0,0,0,1,3,5,15,41,13],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a311569cd83833273dedd306741de1fb0":[8,0,0,0,1,3,5,15,41,0],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a41b83a1daa9ad366991e5060a40f2e4d":[8,0,0,0,1,3,5,15,41,4],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a45e5844211ccec39e79a23cc3b8d9792":[8,0,0,0,1,3,5,15,41,2],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a5282aa8baeddaebbbbd95036cea7ee41":[8,0,0,0,1,3,5,15,41,7],
-"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a5b9ec4336af97ffcd0a090c21c3b5213":[8,0,0,0,1,3,5,15,41,10]
+"d3/d09/zone__borean__tundra_8cpp.html#a002c7c6e5f91f239b9a80bf855ab9a63a03eb3fbd461caea2766069505bcc98fc":[8,0,0,0,1,3,5,15,41,5]
 };

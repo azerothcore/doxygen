@@ -1,5 +1,14 @@
 var NAVTREEINDEX127 =
 {
+"d4/d1e/halls__of__reflection_8h.html#a49ee35d748884fa2195f780f9a793cbc":[8,0,0,0,1,3,5,4,1,3,24],
+"d4/d1e/halls__of__reflection_8h.html#a4b037ec65303d25a68c021f74469ed89":[8,0,0,0,1,3,5,4,1,3,22],
+"d4/d1e/halls__of__reflection_8h.html#a4c2bc3675210067addc243db33b08b0f":[8,0,0,0,1,3,5,4,1,3,23],
+"d4/d1e/halls__of__reflection_8h.html#a4d3b1c72008efc9e89536a95f68309f5":[8,0,0,0,1,3,5,4,1,3,15],
+"d4/d1e/halls__of__reflection_8h.html#a522fc216a60819fe0679360554c8ca8d":[8,0,0,0,1,3,5,4,1,3,43],
+"d4/d1e/halls__of__reflection_8h.html#a577d371656ae1dd03d8c1f07c5d8bb9e":[8,0,0,0,1,3,5,4,1,3,32],
+"d4/d1e/halls__of__reflection_8h.html#a606a8e08422114cbf6ecdf6500953ae3":[8,0,0,0,1,3,5,4,1,3,10],
+"d4/d1e/halls__of__reflection_8h.html#a634b95fe8487271fb0def915be02e297":[8,0,0,0,1,3,5,4,1,3,11],
+"d4/d1e/halls__of__reflection_8h.html#a68a3aa965a19156844e14a626767467c":[8,0,0,0,1,3,5,4,1,3,6],
 "d4/d1e/halls__of__reflection_8h.html#a68a3aa965a19156844e14a626767467ca0d9dcd83fa1a4ebf8a56d956c5933d82":[8,0,0,0,1,3,5,4,1,3,6,27],
 "d4/d1e/halls__of__reflection_8h.html#a68a3aa965a19156844e14a626767467ca0f6cf26fa182baba3748dbad819d1ca3":[8,0,0,0,1,3,5,4,1,3,6,10],
 "d4/d1e/halls__of__reflection_8h.html#a68a3aa965a19156844e14a626767467ca10bb07ccca335d4d912bae2b3bc02eb8":[8,0,0,0,1,3,5,4,1,3,6,42],
@@ -240,14 +249,5 @@ var NAVTREEINDEX127 =
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a5bd342133be8c2137b831460acc9298cadefef1415deef4d3924af79d3a5078eb":[8,0,0,0,1,3,7,4,3,3,6,2],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#ac067b2628f6d2b9e977f96710b7e4348":[8,0,0,0,1,3,7,4,3,3,10],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#acafc38a049cd1f64588bdb4e0e6c28a0":[8,0,0,0,1,3,7,4,3,3,7],
-"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#af15910a401b19f3cc0b637b36cc198a3":[8,0,0,0,1,3,7,4,3,3,9],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html":[7,0,478,0],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#a3a97178599b9053c23a079ed1a2ed163":[7,0,478,0,0],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#a6f7a6e66abcf4f4dd685bbb805920900":[7,0,478,0,3],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#a7ac2e510568a9dad710beaad42db0544":[7,0,478,0,1],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#a830dfa4fed62b4588ea8866174d3653a":[7,0,478,0,2],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#a9febd1d69c27140ddd2ac018181c67ec":[7,0,478,0,8],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#aa4fac163e31dcd9353238f993259d5ec":[7,0,478,0,6],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#aa5cd735c22d46e1b756f87f3952033a1":[7,0,478,0,4],
-"d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html#acee81492b9b751df587a3a2cdd691ab3":[7,0,478,0,5]
+"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#af15910a401b19f3cc0b637b36cc198a3":[8,0,0,0,1,3,7,4,3,3,9]
 };

@@ -1,5 +1,14 @@
 var NAVTREEINDEX107 =
 {
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a1d1bc38db91214bc88c6ecc703934325":[8,0,0,0,1,3,5,6,15,6,22],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a23104506a4ba53f1e8cf906944de87c3":[8,0,0,0,1,3,5,6,15,6,10],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a27e6c937f6d93b8807a0682bbe8ef5bd":[8,0,0,0,1,3,5,6,15,6,2],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a2941eba88668b58cd6d09bd8a0802c69":[8,0,0,0,1,3,5,6,15,6,16],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a42f86ba9146752b4721bb6dcfad92a3b":[8,0,0,0,1,3,5,6,15,6,14],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a6784c8b2e1b8fbd3e42f5f64fd73b600":[8,0,0,0,1,3,5,6,15,6,18],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a925b3af6dfca3057d9b8e0fd702e3e6d":[8,0,0,0,1,3,5,6,15,6,11],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a96ba5041e8419b0ae7d2386c4cd9f60c":[8,0,0,0,1,3,5,6,15,6,0],
+"d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a970847415f89f620f20d1f55e45d0340":[8,0,0,0,1,3,5,6,15,6,19],
 "d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1a9af0f8f9a5a3bb1ba892bf0c75962f38":[8,0,0,0,1,3,5,6,15,6,6],
 "d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1aadd1209086ec5353482fdb9c9c09040d":[8,0,0,0,1,3,5,6,15,6,17],
 "d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1ab53590f687a8e150441453d07c61cefb":[8,0,0,0,1,3,5,6,15,6,4],
@@ -181,10 +190,10 @@ var NAVTREEINDEX107 =
 "d3/d7f/structgo__sister__mercy.html#a3c29ef699afe163b9a505f472709a795":[7,0,1221,0],
 "d3/d7f/structgo__sister__mercy.html#a5ad9020e2717ef93d97a742ec16b14e6":[7,0,1221,1],
 "d3/d80/WorldSocket_8h.html":[8,0,0,0,1,2,39,10],
-"d3/d80/structlfg_1_1LfgJoinResultData.html":[7,0,5,4],
 "d3/d80/structlfg_1_1LfgJoinResultData.html":[5,0,18,4],
-"d3/d80/structlfg_1_1LfgJoinResultData.html#a1d711d49a6b49f55eb3771352b294b95":[5,0,18,4,0],
+"d3/d80/structlfg_1_1LfgJoinResultData.html":[7,0,5,4],
 "d3/d80/structlfg_1_1LfgJoinResultData.html#a1d711d49a6b49f55eb3771352b294b95":[7,0,5,4,0],
+"d3/d80/structlfg_1_1LfgJoinResultData.html#a1d711d49a6b49f55eb3771352b294b95":[5,0,18,4,0],
 "d3/d80/structlfg_1_1LfgJoinResultData.html#a2eee5e81651a7a9be245e4b717ab53ed":[7,0,5,4,3],
 "d3/d80/structlfg_1_1LfgJoinResultData.html#a2eee5e81651a7a9be245e4b717ab53ed":[5,0,18,4,3],
 "d3/d80/structlfg_1_1LfgJoinResultData.html#aa713cbc1930962d520883523f6f6446c":[7,0,5,4,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX107 =
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea1548a038515f4c6ece721e0210f3da01":[8,0,0,0,1,3,5,2,0,5,5,28],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea16c472690c557a5d5c6c1763d272c210":[8,0,0,0,1,3,5,2,0,5,5,9],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea1cd3c7e48f2aa790df35ea974652cd3e":[8,0,0,0,1,3,5,2,0,5,5,13],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea20f3eb7e50e2348c6e52fc29d675adc6":[8,0,0,0,1,3,5,2,0,5,5,38],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea23181bc5d97b665b24bea51ecc0d6c56":[8,0,0,0,1,3,5,2,0,5,5,70],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2632b061747eecb74329bf52dc0ff7f4":[8,0,0,0,1,3,5,2,0,5,5,1],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea29bc3a574f7bad7ca64d4a46785ff567":[8,0,0,0,1,3,5,2,0,5,5,62],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2e94451fa3a29223d966e293d9ed5408":[8,0,0,0,1,3,5,2,0,5,5,63],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea2fb2486067511b59a16a0a1a519b2f93":[8,0,0,0,1,3,5,2,0,5,5,24],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea33968ce775ddb13fe1cc272a807a2975":[8,0,0,0,1,3,5,2,0,5,5,16],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea378894502f1e8e3791e47e3f575659b8":[8,0,0,0,1,3,5,2,0,5,5,18],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea3c10c1e4d8dd709ef6a037cfceb99022":[8,0,0,0,1,3,5,2,0,5,5,29],
-"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea3d17478b96e4bdf5c35ccdf9fc1b06a8":[8,0,0,0,1,3,5,2,0,5,5,43]
+"d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea20f3eb7e50e2348c6e52fc29d675adc6":[8,0,0,0,1,3,5,2,0,5,5,38]
 };

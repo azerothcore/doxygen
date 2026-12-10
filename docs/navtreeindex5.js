@@ -1,5 +1,7 @@
 var NAVTREEINDEX5 =
 {
+"d0/d40/boss__bloodboil_8cpp.html#a5bd342133be8c2137b831460acc9298cac45a9d6e7dda3549a3982ecad4e4aaee":[8,0,0,0,1,3,7,1,1,5,20],
+"d0/d40/boss__bloodboil_8cpp.html#a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f":[8,0,0,0,1,3,7,1,1,5,10],
 "d0/d40/boss__bloodboil_8cpp.html#a5bd342133be8c2137b831460acc9298cade0aa6c1be930acb8a2c24b33d4bf306":[8,0,0,0,1,3,7,1,1,5,4],
 "d0/d40/boss__bloodboil_8cpp.html#a5bd342133be8c2137b831460acc9298cadf3afbc2b964263bac911e2331a82757":[8,0,0,0,1,3,7,1,1,5,21],
 "d0/d40/boss__bloodboil_8cpp.html#a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0":[8,0,0,0,1,3,7,1,1,5,9],
@@ -18,14 +20,14 @@ var NAVTREEINDEX5 =
 "d0/d40/structnpc__pet__gen__imp__in__a__bottle.html#a982ec923536c2c33353a3673aa425b6a":[7,0,2081,3],
 "d0/d40/structnpc__pet__gen__imp__in__a__bottle.html#a9fde3fd30d48068a3ad1a19f65c61bf2":[7,0,2081,1],
 "d0/d40/structnpc__pet__gen__imp__in__a__bottle.html#aa32b7770c2719d77d46fcf6d22989284":[7,0,2081,0],
-"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html":[7,0,13,0,1],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html":[5,0,35,0,1],
-"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a08d2992816ee94b6757c2811b54ed437":[7,0,13,0,1,2],
+"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html":[7,0,13,0,1],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a08d2992816ee94b6757c2811b54ed437":[5,0,35,0,1,2],
+"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a08d2992816ee94b6757c2811b54ed437":[7,0,13,0,1,2],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a1cdb7e9c7da7e646af14ac4ac3b7e950":[7,0,13,0,1,0],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a1cdb7e9c7da7e646af14ac4ac3b7e950":[5,0,35,0,1,0],
-"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a2a482b716f537866a815085ead9cfd38":[7,0,13,0,1,1],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a2a482b716f537866a815085ead9cfd38":[5,0,35,0,1,1],
+"d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#a2a482b716f537866a815085ead9cfd38":[7,0,13,0,1,1],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#aaf2cd8c1c3d67301cc40af78f138daa0":[7,0,13,0,1,3],
 "d0/d41/classWorldPackets_1_1Bank_1_1AutoStoreBankItem.html#aaf2cd8c1c3d67301cc40af78f138daa0":[5,0,35,0,1,3],
 "d0/d41/classspell__magic__eater__food.html":[7,0,3699],
@@ -247,7 +249,5 @@ var NAVTREEINDEX5 =
 "d0/d50/structBGData.html#a8eff26fd78b5763501a3f5460de4e551":[7,0,374,4],
 "d0/d50/structBGData.html#a91ccfa5183ef5996fb4bdf78567c09ba":[7,0,374,0],
 "d0/d50/structBGData.html#a94047ac71676b7914e058aac8a8cb0ea":[7,0,374,3],
-"d0/d50/structBGData.html#ab7374e7b8fc6607dd6b4f04385e80ca3":[7,0,374,1],
-"d0/d50/structBGData.html#ac97f7cafb6ae69a12588e40328cdc0cb":[7,0,374,7],
-"d0/d50/structnpc__coldflame_1_1npc__coldflameAI.html":[7,0,1743,0]
+"d0/d50/structBGData.html#ab7374e7b8fc6607dd6b4f04385e80ca3":[7,0,374,1]
 };

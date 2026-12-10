@@ -9,6 +9,7 @@ var dir_7ee4929d46277e5eb29eea0f8a31fa60 =
     [ "FrostboltPvPTest.cpp", "d8/d71/FrostboltPvPTest_8cpp.html", "d8/d71/FrostboltPvPTest_8cpp" ],
     [ "GroundingTotemTest.cpp", "da/d9f/GroundingTotemTest_8cpp.html", "da/d9f/GroundingTotemTest_8cpp" ],
     [ "PeriodicAbsorbStealthProcTest.cpp", "da/d99/PeriodicAbsorbStealthProcTest_8cpp.html", "da/d99/PeriodicAbsorbStealthProcTest_8cpp" ],
+    [ "SpellBreakLogTest.cpp", "da/db5/SpellBreakLogTest_8cpp.html", "da/db5/SpellBreakLogTest_8cpp" ],
     [ "SpellCritDamageBonusOrderTest.cpp", "dd/d37/SpellCritDamageBonusOrderTest_8cpp.html", "dd/d37/SpellCritDamageBonusOrderTest_8cpp" ],
     [ "SpellDispelLogTest.cpp", "dd/d56/SpellDispelLogTest_8cpp.html", "dd/d56/SpellDispelLogTest_8cpp" ],
     [ "SpellImmunityTest.cpp", "d5/dbf/SpellImmunityTest_8cpp.html", "d5/dbf/SpellImmunityTest_8cpp" ],

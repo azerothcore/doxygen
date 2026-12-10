@@ -1,5 +1,12 @@
 var NAVTREEINDEX93 =
 {
+"d2/df6/DBCStores_8h.html#a2716d67338fbea59bf1c51d98cc2c72c":[8,0,0,0,1,2,14,1,58],
+"d2/df6/DBCStores_8h.html#a2879747df040c70730409e55a89083fd":[8,0,0,0,1,2,14,1,12],
+"d2/df6/DBCStores_8h.html#a28dfc2366b9d4de47a6095d963a4bc35":[8,0,0,0,1,2,14,1,29],
+"d2/df6/DBCStores_8h.html#a2b4e37a2d421c3cd682ce97113facb88":[8,0,0,0,1,2,14,1,59],
+"d2/df6/DBCStores_8h.html#a2ba5a4e116c0c4625f03f4e54a6dddd9":[8,0,0,0,1,2,14,1,87],
+"d2/df6/DBCStores_8h.html#a2c23b656948cafc6ca79fd3d887ba6cc":[8,0,0,0,1,2,14,1,84],
+"d2/df6/DBCStores_8h.html#a2d7fd7538dc4d37ee5830fd0d8d92f2a":[8,0,0,0,1,2,14,1,126],
 "d2/df6/DBCStores_8h.html#a2e1f7642e168310ccb753658f1cbd84c":[8,0,0,0,1,2,14,1,100],
 "d2/df6/DBCStores_8h.html#a2f846cf57275e67141135e1405200ac4":[8,0,0,0,1,2,14,1,124],
 "d2/df6/DBCStores_8h.html#a30af7e6070cc27a332c6c13c04f9d940":[8,0,0,0,1,2,14,1,132],
@@ -242,12 +249,5 @@ var NAVTREEINDEX93 =
 "d2/dfc/instance__serpent__shrine_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1":[8,0,0,0,1,3,7,2,0,6,10],
 "d2/dfc/instance__serpent__shrine_8cpp.html#accf317168271361913093466ba7f8f0e":[8,0,0,0,1,3,7,2,0,6,9],
 "d2/dfc/instance__serpent__shrine_8cpp.html#af7ba92b4a76e9cb7835c84a49f9c2052":[8,0,0,0,1,3,7,2,0,6,14],
-"d2/dfc/structnpc__sanguine__spirit.html":[7,0,2164],
-"d2/dfc/structnpc__sanguine__spirit.html#a1e9a9a8dfaf5475b99d53b6b14db25f0":[7,0,2164,0],
-"d2/dfc/structnpc__sanguine__spirit.html#ab92451fe70fd8c444a1c9d0bc318f624":[7,0,2164,1],
-"d2/dfc/structnpc__sanguine__spirit.html#abb07fe0308c3cce7ab5e239e66d65c52":[7,0,2164,2],
-"d2/dfd/GuildMgr_8cpp.html":[8,0,0,0,1,2,21,2],
-"d2/dfd/classspell__putricide__ooze__tank__protection.html":[7,0,3934],
-"d2/dfd/classspell__putricide__ooze__tank__protection.html#a5eace3a973165eb82ae95b8052bb9476":[7,0,3934,1],
-"d2/dfd/classspell__putricide__ooze__tank__protection.html#a6d63b76821dbbd025bec1e8d48c8e9c9":[7,0,3934,0]
+"d2/dfc/structnpc__sanguine__spirit.html":[7,0,2164]
 };

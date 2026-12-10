@@ -1,5 +1,12 @@
 var NAVTREEINDEX71 =
 {
+"d2/d73/classScriptMgr.html#ac4949c2b8ebbb37785284944ce1c2ed1":[7,0,2602,440],
+"d2/d73/classScriptMgr.html#ac4a27c720040f8753c04186f121f1389":[7,0,2602,366],
+"d2/d73/classScriptMgr.html#ac4dc7cc2d86009c3f5689a39752b726a":[7,0,2602,216],
+"d2/d73/classScriptMgr.html#ac59b00f34040fae7801cfe3304bc2ecb":[7,0,2602,262],
+"d2/d73/classScriptMgr.html#ac5c04cb586d4ee8cf8e0e41d504ed420":[7,0,2602,483],
+"d2/d73/classScriptMgr.html#ac5f50a8d50aa5db26b84f3eb79a68d3a":[7,0,2602,231],
+"d2/d73/classScriptMgr.html#ac64a3028829b15227e3e25cb3f7e597d":[7,0,2602,320],
 "d2/d73/classScriptMgr.html#ac711d374d625f051a7e78eff2fbfa5e3":[7,0,2602,40],
 "d2/d73/classScriptMgr.html#ac756c6fba0cc477d4d383dd70448400b":[7,0,2602,22],
 "d2/d73/classScriptMgr.html#ac76245af2abc4af41ef999ac8f6fc55b":[7,0,2602,152],
@@ -242,12 +249,5 @@ var NAVTREEINDEX71 =
 "d2/d7d/classGroupReference.html#a458157654c27def9b36b68ae099ca7b3":[7,0,1271,6],
 "d2/d7d/classGroupReference.html#a4c15e8dbb9f990f9ab66c5e1466d0616":[7,0,1271,8],
 "d2/d7d/classGroupReference.html#a528073b16a119cfa81e6f37c6e72cc03":[7,0,1271,9],
-"d2/d7d/classGroupReference.html#a6f8f406f1209dd7060904d40f5424b41":[7,0,1271,3],
-"d2/d7d/classGroupReference.html#a8217ca810bc251005dfe8a2e3b810e1e":[7,0,1271,2],
-"d2/d7d/classGroupReference.html#aa7c8acd113fefc7b6d2b9dff94bb047c":[7,0,1271,7],
-"d2/d7d/classGroupReference.html#ab1a008e85d413c67696d4d568a98bde7":[7,0,1271,0],
-"d2/d7d/classGroupReference.html#ab586405a850b0985e6b9f08cc6bdf32e":[7,0,1271,1],
-"d2/d7d/classGroupReference.html#ac913ec0703c28cda068375d01c9cd72d":[7,0,1271,4],
-"d2/d7d/classspell__winter__veil__mistletoe.html":[7,0,4471],
-"d2/d7d/classspell__winter__veil__mistletoe.html#a05059d25127cd8d3aa51e4374963f9d9":[7,0,4471,1]
+"d2/d7d/classGroupReference.html#a6f8f406f1209dd7060904d40f5424b41":[7,0,1271,3]
 };

@@ -111,7 +111,9 @@ $(document).ready(function(){initNavTree('da/d45/FriendStatusTest_8cpp.html','..
   <div class="headertitle"><div class="title">FriendStatusTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">CharacterCache.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SocialMgr.h</a>&quot;</code><br />
@@ -119,6 +121,7 @@ $(document).ready(function(){initNavTree('da/d45/FriendStatusTest_8cpp.html','..
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -137,10 +140,170 @@ Functions</h2></td></tr>
 <tr class="separator:a15f15947537ee88ce83c9422ce705eda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7cbf61a25dbdd204a0421f0e535b2c89" id="r_a7cbf61a25dbdd204a0421f0e535b2c89"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a7cbf61a25dbdd204a0421f0e535b2c89">TEST_F</a> (FriendStatusTest, AddIgnoreInvalidNameSendsNotFound)</td></tr>
 <tr class="separator:a7cbf61a25dbdd204a0421f0e535b2c89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd167cb87412f8ff9bf604fb8dd769d4" id="r_afd167cb87412f8ff9bf604fb8dd769d4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#afd167cb87412f8ff9bf604fb8dd769d4">TEST_F</a> (FriendStatusTest, AddFriendAlreadyFriendPreservesNote)</td></tr>
+<tr class="separator:afd167cb87412f8ff9bf604fb8dd769d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91d9f3d211cddc07f26b4b09f1d3d9ae" id="r_a91d9f3d211cddc07f26b4b09f1d3d9ae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a91d9f3d211cddc07f26b4b09f1d3d9ae">TEST_F</a> (FriendStatusTest, RafFlagSetForOnlineLinkedAccountsOnly)</td></tr>
+<tr class="separator:a91d9f3d211cddc07f26b4b09f1d3d9ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8eed106fe0750b4f38d301f7fffdb383" id="r_a8eed106fe0750b4f38d301f7fffdb383"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a8eed106fe0750b4f38d301f7fffdb383">TEST_F</a> (FriendStatusTest, ContactListIncludesRafFlagWhenOnlineAndZeroWhenOffline)</td></tr>
+<tr class="separator:a8eed106fe0750b4f38d301f7fffdb383"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25e5ecb5a841907c2492817e1ad73713" id="r_a25e5ecb5a841907c2492817e1ad73713"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a25e5ecb5a841907c2492817e1ad73713">TEST_F</a> (FriendStatusTest, BroadcastFriendOnlineSetsRafPerRecipient)</td></tr>
+<tr class="separator:a25e5ecb5a841907c2492817e1ad73713"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f72e27209e5c4524c0151c62968b301" id="r_a6f72e27209e5c4524c0151c62968b301"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a6f72e27209e5c4524c0151c62968b301">TEST_F</a> (FriendStatusTest, ToggleAfkAndDndBroadcastFlagsChangedWithPerRecipientRaf)</td></tr>
+<tr class="separator:a6f72e27209e5c4524c0151c62968b301"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d4a60cc79385feb001d2431e37c19e9" id="r_a4d4a60cc79385feb001d2431e37c19e9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a4d4a60cc79385feb001d2431e37c19e9">TEST_F</a> (FriendStatusTest, UpdateZoneBroadcastsAreaChangedOnlyOnZoneChange)</td></tr>
+<tr class="separator:a4d4a60cc79385feb001d2431e37c19e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32120d7be20e1fb121ffd8424edff95b" id="r_a32120d7be20e1fb121ffd8424edff95b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html#a32120d7be20e1fb121ffd8424edff95b">TEST_F</a> (FriendStatusTest, AddAndRemoveFriendUpdateBroadcastIndexAndSkipGMAccount)</td></tr>
+<tr class="separator:a32120d7be20e1fb121ffd8424edff95b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a32120d7be20e1fb121ffd8424edff95b" name="a32120d7be20e1fb121ffd8424edff95b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32120d7be20e1fb121ffd8424edff95b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AddAndRemoveFriendUpdateBroadcastIndexAndSkipGMAccount&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  605</span>{</div>
+<div class="line"><span class="lineno">  606</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* lister = CreateSocialTestPlayer(9274, <span class="stringliteral">&quot;IdxLister&quot;</span>, 1014, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  607</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* friendPlayer = CreateSocialTestPlayer(9275, <span class="stringliteral">&quot;IdxFriend&quot;</span>, 1015, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  608</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* gmFriend = CreateSocialTestPlayer(9276, <span class="stringliteral">&quot;IdxGm&quot;</span>, 1016, 0, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1">SEC_GAMEMASTER</a>);</div>
+<div class="line"><span class="lineno">  609</span> </div>
+<div class="line"><span class="lineno">  610</span>    ASSERT_TRUE(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#af7bf3dd0cddc41715d5122829aa5f281">AddToSocialList</a>(friendPlayer-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>));</div>
+<div class="line"><span class="lineno">  611</span>    ASSERT_TRUE(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#af7bf3dd0cddc41715d5122829aa5f281">AddToSocialList</a>(gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>));</div>
+<div class="line"><span class="lineno">  612</span>    DrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  613</span> </div>
+<div class="line"><span class="lineno">  614</span>    <span class="comment">// Online normal friend broadcasts via index populated by AddToSocialList</span></div>
+<div class="line"><span class="lineno">  615</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  616</span>    friendPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  617</span>    EXPECT_EQ(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).size(), 1u);</div>
+<div class="line"><span class="lineno">  618</span> </div>
+<div class="line"><span class="lineno">  619</span>    <span class="comment">// Unfriending removes the lister from the broadcast index</span></div>
+<div class="line"><span class="lineno">  620</span>    lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a422b92edba3d2b3a7eaa5749dbceea4f">RemoveFromSocialList</a>(friendPlayer-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>);</div>
+<div class="line"><span class="lineno">  621</span>    DrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  622</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  623</span>    friendPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  624</span>    EXPECT_TRUE(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).empty());</div>
+<div class="line"><span class="lineno">  625</span> </div>
+<div class="line"><span class="lineno">  626</span>    <span class="comment">// GM account shown offline by GetFriendInfo does not broadcast flag/area changes</span></div>
+<div class="line"><span class="lineno">  627</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  628</span>    gmFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  629</span>    gmFriend-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(12, 12);</div>
+<div class="line"><span class="lineno">  630</span>    gmFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(12, 12);</div>
+<div class="line"><span class="lineno">  631</span>    gmFriend-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(1519, 1519);</div>
+<div class="line"><span class="lineno">  632</span>    gmFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(1519, 1519);</div>
+<div class="line"><span class="lineno">  633</span>    EXPECT_TRUE(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).empty());</div>
+<div class="line"><span class="lineno">  634</span>}</div>
+<div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1">SEC_GAMEMASTER</a></div><div class="ttdeci">@ SEC_GAMEMASTER</div><div class="ttdef"><b>Definition</b> Common.h:59</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a></div><div class="ttdeci">@ SOCIAL_FLAG_FRIEND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:41</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_a422b92edba3d2b3a7eaa5749dbceea4f"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a422b92edba3d2b3a7eaa5749dbceea4f">PlayerSocial::RemoveFromSocialList</a></div><div class="ttdeci">void RemoveFromSocialList(ObjectGuid const &amp;friend_guid, SocialFlag flag)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:158</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_af7bf3dd0cddc41715d5122829aa5f281"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#af7bf3dd0cddc41715d5122829aa5f281">PlayerSocial::AddToSocialList</a></div><div class="ttdeci">bool AddToSocialList(ObjectGuid const &amp;friend_guid, SocialFlag flag)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:120</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2018</div></div>
+<div class="ttc" id="aclassPlayer_html_a6fd5c54594f0f9addc0d0eda27aaa3e6"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">Player::UpdateZone</a></div><div class="ttdeci">void UpdateZone(uint32 newZone, uint32 newArea, bool force=false)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:1315</div></div>
+<div class="ttc" id="aclassPlayer_html_ab03454a30b79964240545cccaa2a685a"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">Player::ToggleAFK</a></div><div class="ttdeci">void ToggleAFK()</div><div class="ttdef"><b>Definition</b> Player.cpp:1372</div></div>
+<div class="ttc" id="aclassPlayer_html_ac0a2e3d06c31e2d9286edca3ffcaf74d"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">Player::GetSocial</a></div><div class="ttdeci">PlayerSocial * GetSocial()</div><div class="ttdef"><b>Definition</b> Player.h:1151</div></div>
+<div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
+<div class="ttc" id="aclassTestPlayer_html_a9d44e2c31835e2709ca16a76d7d83e4a"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">TestPlayer::SetZoneAndAreaForTest</a></div><div class="ttdeci">void SetZoneAndAreaForTest(uint32 zoneId, uint32 areaId)</div><div class="ttdef"><b>Definition</b> TestPlayer.h:49</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a></div><div class="ttdeci">@ SMSG_FRIEND_STATUS</div><div class="ttdef"><b>Definition</b> Opcodes.h:134</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00120">PlayerSocial::AddToSocialList()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l00158">PlayerSocial::RemoveFromSocialList()</a>, <a class="el" href="../../#l00059">SEC_GAMEMASTER</a>, <a class="el" href="../../#l00049">TestPlayer::SetZoneAndAreaForTest()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, <a class="el" href="../../#l01372">Player::ToggleAFK()</a>, and <a class="el" href="../../#l01315">Player::UpdateZone()</a>.</p>
+
+</div>
+</div>
+<a id="afd167cb87412f8ff9bf604fb8dd769d4" name="afd167cb87412f8ff9bf604fb8dd769d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd167cb87412f8ff9bf604fb8dd769d4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AddFriendAlreadyFriendPreservesNote&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  320</span>{</div>
+<div class="line"><span class="lineno">  321</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a3e9acd34a74d7c8d2293422261c70fe7">CONFIG_ALLOW_GM_FRIEND</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  322</span>    Viewer-&gt;setTeamId(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> friendGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9260);</div>
+<div class="line"><span class="lineno">  325</span>    RegisterCharacterCache(friendGuid, 9260, <span class="stringliteral">&quot;Alreadyfriend&quot;</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  326</span>    ViewerSocial-&gt;SetSocialEntryForTest(friendGuid, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;keep&quot;</span>);</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>    DrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a>, 32);</div>
+<div class="line"><span class="lineno">  331</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;Alreadyfriend&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    Viewer-&gt;GetSession()-&gt;HandleAddFriendOpcode(recv);</div>
+<div class="line"><span class="lineno">  334</span> </div>
+<div class="line"><span class="lineno">  335</span>    <span class="keyword">auto</span> <span class="keyword">const</span> statusPackets = FindPackets(Viewer-&gt;GetSession(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  336</span>    ASSERT_EQ(statusPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(statusPackets[0].Packet);</div>
+<div class="line"><span class="lineno">  339</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  340</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  341</span>    response &gt;&gt; status &gt;&gt; guid;</div>
+<div class="line"><span class="lineno">  342</span> </div>
+<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a2e8be35fe935dc75714c2f8564cc09d7">FRIEND_ALREADY</a>));</div>
+<div class="line"><span class="lineno">  344</span>    EXPECT_EQ(guid, friendGuid);</div>
+<div class="line"><span class="lineno">  345</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  346</span> </div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_EQ(DrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>    <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a> fi;</div>
+<div class="line"><span class="lineno">  350</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(Viewer, friendGuid, fi);</div>
+<div class="line"><span class="lineno">  351</span>    EXPECT_EQ(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">Note</a>, <span class="stringliteral">&quot;keep&quot;</span>);</div>
+<div class="line"><span class="lineno">  352</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a></div><div class="ttdeci">@ RACE_HUMAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:71</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a2e8be35fe935dc75714c2f8564cc09d7"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a2e8be35fe935dc75714c2f8564cc09d7">FRIEND_ALREADY</a></div><div class="ttdeci">@ FRIEND_ALREADY</div><div class="ttdef"><b>Definition</b> SocialMgr.h:76</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a92fb5a2c05247f56e16516cd911d570c"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a></div><div class="ttdeci">#define sSocialMgr</div><div class="ttdef"><b>Definition</b> SocialMgr.h:154</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a3e9acd34a74d7c8d2293422261c70fe7"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a3e9acd34a74d7c8d2293422261c70fe7">CONFIG_ALLOW_GM_FRIEND</a></div><div class="ttdeci">@ CONFIG_ALLOW_GM_FRIEND</div><div class="ttdef"><b>Definition</b> WorldConfig.h:45</div></div>
+<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:121</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a></div><div class="ttdeci">@ CMSG_ADD_FRIEND</div><div class="ttdef"><b>Definition</b> Opcodes.h:135</div></div>
+<div class="ttc" id="astructFriendInfo_html"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html">FriendInfo</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:50</div></div>
+<div class="ttc" id="astructFriendInfo_html_aa9aea70eba08de460ff9cc5c622ca75f"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">FriendInfo::Note</a></div><div class="ttdeci">std::string Note</div><div class="ttdef"><b>Definition</b> SocialMgr.h:56</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00135">CMSG_ADD_FRIEND</a>, <a class="el" href="../../#l00045">CONFIG_ALLOW_GM_FRIEND</a>, <a class="el" href="../../#l00076">FRIEND_ALREADY</a>, <a class="el" href="../../#l00056">FriendInfo::Note</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, <a class="el" href="../../#l00154">sSocialMgr</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
+
+</div>
+</div>
 <a id="afded232c72c3d3d62f92a1a2734ccb82" name="afded232c72c3d3d62f92a1a2734ccb82"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afded232c72c3d3d62f92a1a2734ccb82">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afded232c72c3d3d62f92a1a2734ccb82">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -164,39 +327,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a>, 32);</div>
-<div class="line"><span class="lineno">  169</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;Bad Name&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  170</span> </div>
-<div class="line"><span class="lineno">  171</span>    Viewer-&gt;GetSession()-&gt;HandleAddFriendOpcode(recv);</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  174</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  175</span> </div>
-<div class="line"><span class="lineno">  176</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_EQ(response.size(), 9u);</div>
-<div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  180</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  181</span>    response &gt;&gt; status &gt;&gt; guid;</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a>));</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  186</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a></div><div class="ttdeci">@ FRIEND_NOT_FOUND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:70</div></div>
-<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:121</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
+<div class="line"><span class="lineno">  252</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a>, 32);</div>
+<div class="line"><span class="lineno">  253</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;Bad Name&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>    Viewer-&gt;GetSession()-&gt;HandleAddFriendOpcode(recv);</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  258</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  259</span> </div>
+<div class="line"><span class="lineno">  260</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(response.size(), 9u);</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  264</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  265</span>    response &gt;&gt; status &gt;&gt; guid;</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a>));</div>
+<div class="line"><span class="lineno">  268</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  269</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  270</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a></div><div class="ttdeci">@ FRIEND_NOT_FOUND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:72</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:123</div></div>
-<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a></div><div class="ttdeci">@ CMSG_ADD_FRIEND</div><div class="ttdef"><b>Definition</b> Opcodes.h:135</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00135">CMSG_ADD_FRIEND</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00070">FRIEND_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00135">CMSG_ADD_FRIEND</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00072">FRIEND_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
 
 </div>
 </div>
 <a id="a1b10a0748cde5903da021f13359096dc" name="a1b10a0748cde5903da021f13359096dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1b10a0748cde5903da021f13359096dc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b10a0748cde5903da021f13359096dc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220,33 +379,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  144</span>{</div>
-<div class="line"><span class="lineno">  145</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a>, 32);</div>
-<div class="line"><span class="lineno">  146</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;NoSuchFriend&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;note&quot;</span>);</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>    Viewer-&gt;GetSession()-&gt;HandleAddFriendOpcode(recv);</div>
-<div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  154</span>    EXPECT_EQ(response.size(), 9u);</div>
-<div class="line"><span class="lineno">  155</span> </div>
-<div class="line"><span class="lineno">  156</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  157</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  158</span>    response &gt;&gt; status &gt;&gt; guid;</div>
-<div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a>));</div>
-<div class="line"><span class="lineno">  161</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  162</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  163</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  228</span>{</div>
+<div class="line"><span class="lineno">  229</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac01d41f1fb1d642efd02f3406bd127b5">CMSG_ADD_FRIEND</a>, 32);</div>
+<div class="line"><span class="lineno">  230</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;NoSuchFriend&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;note&quot;</span>);</div>
+<div class="line"><span class="lineno">  231</span> </div>
+<div class="line"><span class="lineno">  232</span>    Viewer-&gt;GetSession()-&gt;HandleAddFriendOpcode(recv);</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  235</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  236</span> </div>
+<div class="line"><span class="lineno">  237</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  238</span>    EXPECT_EQ(response.size(), 9u);</div>
+<div class="line"><span class="lineno">  239</span> </div>
+<div class="line"><span class="lineno">  240</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  241</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  242</span>    response &gt;&gt; status &gt;&gt; guid;</div>
+<div class="line"><span class="lineno">  243</span> </div>
+<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a3c63eb65c08b5deffd0a8e52e8622c8d">FRIEND_NOT_FOUND</a>));</div>
+<div class="line"><span class="lineno">  245</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  247</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00135">CMSG_ADD_FRIEND</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00070">FRIEND_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00135">CMSG_ADD_FRIEND</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00072">FRIEND_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
 
 </div>
 </div>
 <a id="a7cbf61a25dbdd204a0421f0e535b2c89" name="a7cbf61a25dbdd204a0421f0e535b2c89"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7cbf61a25dbdd204a0421f0e535b2c89">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cbf61a25dbdd204a0421f0e535b2c89">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -270,35 +429,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
-<div class="line"><span class="lineno">  214</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61">CMSG_ADD_IGNORE</a>, 32);</div>
-<div class="line"><span class="lineno">  215</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;Bad Name&quot;</span>);</div>
-<div class="line"><span class="lineno">  216</span> </div>
-<div class="line"><span class="lineno">  217</span>    Viewer-&gt;GetSession()-&gt;HandleAddIgnoreOpcode(recv);</div>
-<div class="line"><span class="lineno">  218</span> </div>
-<div class="line"><span class="lineno">  219</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  221</span> </div>
-<div class="line"><span class="lineno">  222</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(response.size(), 9u);</div>
-<div class="line"><span class="lineno">  224</span> </div>
-<div class="line"><span class="lineno">  225</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  226</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  227</span>    response &gt;&gt; status &gt;&gt; guid;</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a>));</div>
-<div class="line"><span class="lineno">  230</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  231</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  232</span>}</div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a></div><div class="ttdeci">@ FRIEND_IGNORE_NOT_FOUND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:79</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  297</span>{</div>
+<div class="line"><span class="lineno">  298</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61">CMSG_ADD_IGNORE</a>, 32);</div>
+<div class="line"><span class="lineno">  299</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;Bad Name&quot;</span>);</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    Viewer-&gt;GetSession()-&gt;HandleAddIgnoreOpcode(recv);</div>
+<div class="line"><span class="lineno">  302</span> </div>
+<div class="line"><span class="lineno">  303</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  304</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  305</span> </div>
+<div class="line"><span class="lineno">  306</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  307</span>    EXPECT_EQ(response.size(), 9u);</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  310</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  311</span>    response &gt;&gt; status &gt;&gt; guid;</div>
+<div class="line"><span class="lineno">  312</span> </div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a>));</div>
+<div class="line"><span class="lineno">  314</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  315</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  316</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a></div><div class="ttdeci">@ FRIEND_IGNORE_NOT_FOUND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:81</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61">CMSG_ADD_IGNORE</a></div><div class="ttdeci">@ CMSG_ADD_IGNORE</div><div class="ttdef"><b>Definition</b> Opcodes.h:138</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00138">CMSG_ADD_IGNORE</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00079">FRIEND_IGNORE_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00138">CMSG_ADD_IGNORE</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00081">FRIEND_IGNORE_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
 
 </div>
 </div>
 <a id="a15f15947537ee88ce83c9422ce705eda" name="a15f15947537ee88ce83c9422ce705eda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15f15947537ee88ce83c9422ce705eda">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a15f15947537ee88ce83c9422ce705eda">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -322,33 +481,201 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  190</span>{</div>
-<div class="line"><span class="lineno">  191</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61">CMSG_ADD_IGNORE</a>, 32);</div>
-<div class="line"><span class="lineno">  192</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;NoSuchIgnore&quot;</span>);</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>    Viewer-&gt;GetSession()-&gt;HandleAddIgnoreOpcode(recv);</div>
-<div class="line"><span class="lineno">  195</span> </div>
-<div class="line"><span class="lineno">  196</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(response.size(), 9u);</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  203</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  204</span>    response &gt;&gt; status &gt;&gt; guid;</div>
-<div class="line"><span class="lineno">  205</span> </div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a>));</div>
-<div class="line"><span class="lineno">  207</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  208</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  209</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  274</span>{</div>
+<div class="line"><span class="lineno">  275</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba90256770a130a18c86620ccd66593e61">CMSG_ADD_IGNORE</a>, 32);</div>
+<div class="line"><span class="lineno">  276</span>    recv &lt;&lt; std::string(<span class="stringliteral">&quot;NoSuchIgnore&quot;</span>);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    Viewer-&gt;GetSession()-&gt;HandleAddIgnoreOpcode(recv);</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  284</span>    EXPECT_EQ(response.size(), 9u);</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  287</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  288</span>    response &gt;&gt; status &gt;&gt; guid;</div>
+<div class="line"><span class="lineno">  289</span> </div>
+<div class="line"><span class="lineno">  290</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a8c786e16e2a63c34d961276b484b595e">FRIEND_IGNORE_NOT_FOUND</a>));</div>
+<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(guid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  293</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00138">CMSG_ADD_IGNORE</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00079">FRIEND_IGNORE_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00138">CMSG_ADD_IGNORE</a>, <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00081">FRIEND_IGNORE_NOT_FOUND</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a25e5ecb5a841907c2492817e1ad73713" name="a25e5ecb5a841907c2492817e1ad73713"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25e5ecb5a841907c2492817e1ad73713">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BroadcastFriendOnlineSetsRafPerRecipient&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  447</span>{</div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruiter = CreateSocialTestPlayer(9266, <span class="stringliteral">&quot;OnlRecruiter&quot;</span>, 1006, 0, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  449</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruit = CreateSocialTestPlayer(9267, <span class="stringliteral">&quot;OnlRecruit&quot;</span>, 1007, 1006, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  450</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* other = CreateSocialTestPlayer(9268, <span class="stringliteral">&quot;OnlOther&quot;</span>, 1008, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  453</span>    other-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  456</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;SendFriendStatus(recruit, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a>, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>    <span class="keyword">auto</span> <span class="keyword">const</span> recruiterPkts = FindPackets(recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  459</span>    <span class="keyword">auto</span> <span class="keyword">const</span> otherPkts = FindPackets(other-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  460</span>    ASSERT_EQ(recruiterPkts.size(), 1u);</div>
+<div class="line"><span class="lineno">  461</span>    ASSERT_EQ(otherPkts.size(), 1u);</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>    {</div>
+<div class="line"><span class="lineno">  464</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(recruiterPkts[0].Packet);</div>
+<div class="line"><span class="lineno">  465</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> result = 0;</div>
+<div class="line"><span class="lineno">  466</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  467</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  468</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> area = 0;</div>
+<div class="line"><span class="lineno">  469</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> level = 0;</div>
+<div class="line"><span class="lineno">  470</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cls = 0;</div>
+<div class="line"><span class="lineno">  471</span>        pkt &gt;&gt; result &gt;&gt; guid &gt;&gt; status &gt;&gt; area &gt;&gt; level &gt;&gt; cls;</div>
+<div class="line"><span class="lineno">  472</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a>));</div>
+<div class="line"><span class="lineno">  473</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  474</span>        EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  475</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  476</span>    }</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    {</div>
+<div class="line"><span class="lineno">  479</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(otherPkts[0].Packet);</div>
+<div class="line"><span class="lineno">  480</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> result = 0;</div>
+<div class="line"><span class="lineno">  481</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  482</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  483</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> area = 0;</div>
+<div class="line"><span class="lineno">  484</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> level = 0;</div>
+<div class="line"><span class="lineno">  485</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cls = 0;</div>
+<div class="line"><span class="lineno">  486</span>        pkt &gt;&gt; result &gt;&gt; guid &gt;&gt; status &gt;&gt; area &gt;&gt; level &gt;&gt; cls;</div>
+<div class="line"><span class="lineno">  487</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a>));</div>
+<div class="line"><span class="lineno">  488</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  489</span>        EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a>));</div>
+<div class="line"><span class="lineno">  490</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  491</span>    }</div>
+<div class="line"><span class="lineno">  492</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a></div><div class="ttdeci">@ FRIEND_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:70</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a></div><div class="ttdeci">@ FRIEND_STATUS_RAF</div><div class="ttdef"><b>Definition</b> SocialMgr.h:36</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:33</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_a92199f532dd1f167831e82075057404a"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">PlayerSocial::SetSocialEntryForTest</a></div><div class="ttdeci">void SetSocialEntryForTest(ObjectGuid const &amp;friendGuid, uint8 flags, std::string const &amp;note)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:211</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00070">FRIEND_ONLINE</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00036">FRIEND_STATUS_RAF</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00154">sSocialMgr</a>.</p>
+
+</div>
+</div>
+<a id="a8eed106fe0750b4f38d301f7fffdb383" name="a8eed106fe0750b4f38d301f7fffdb383"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8eed106fe0750b4f38d301f7fffdb383">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ContactListIncludesRafFlagWhenOnlineAndZeroWhenOffline&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  390</span>{</div>
+<div class="line"><span class="lineno">  391</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruiter = CreateSocialTestPlayer(9264, <span class="stringliteral">&quot;ListRecruiter&quot;</span>, 1004, 0, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  392</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruit = CreateSocialTestPlayer(9265, <span class="stringliteral">&quot;ListRecruit&quot;</span>, 1005, 1004, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  393</span>    recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;raf&quot;</span>);</div>
+<div class="line"><span class="lineno">  394</span> </div>
+<div class="line"><span class="lineno">  395</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  396</span>    recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#aa31ca078f363c5d5f6cfabcc4126fa9b">SendSocialList</a>(recruiter, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>);</div>
+<div class="line"><span class="lineno">  397</span> </div>
+<div class="line"><span class="lineno">  398</span>    <span class="keyword">auto</span> <span class="keyword">const</span> onlineLists = FindPackets(recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae7783eee2f9846fcf6fdceca15ef238c">SMSG_CONTACT_LIST</a>);</div>
+<div class="line"><span class="lineno">  399</span>    ASSERT_EQ(onlineLists.size(), 1u);</div>
+<div class="line"><span class="lineno">  400</span> </div>
+<div class="line"><span class="lineno">  401</span>    {</div>
+<div class="line"><span class="lineno">  402</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(onlineLists[0].Packet);</div>
+<div class="line"><span class="lineno">  403</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags = 0;</div>
+<div class="line"><span class="lineno">  404</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  405</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  406</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> contactFlags = 0;</div>
+<div class="line"><span class="lineno">  407</span>        std::string note;</div>
+<div class="line"><span class="lineno">  408</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  409</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> area = 0;</div>
+<div class="line"><span class="lineno">  410</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> level = 0;</div>
+<div class="line"><span class="lineno">  411</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cls = 0;</div>
+<div class="line"><span class="lineno">  412</span>        pkt &gt;&gt; flags &gt;&gt; count &gt;&gt; guid &gt;&gt; contactFlags &gt;&gt; note &gt;&gt; status &gt;&gt; area &gt;&gt; level &gt;&gt; cls;</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>        EXPECT_EQ(count, 1u);</div>
+<div class="line"><span class="lineno">  415</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  416</span>        EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  417</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  418</span>    }</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(recruit);</div>
+<div class="line"><span class="lineno">  421</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  422</span>    recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#aa31ca078f363c5d5f6cfabcc4126fa9b">SendSocialList</a>(recruiter, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>);</div>
+<div class="line"><span class="lineno">  423</span>    ObjectAccessor::AddObject&lt;Player&gt;(recruit);</div>
+<div class="line"><span class="lineno">  424</span> </div>
+<div class="line"><span class="lineno">  425</span>    <span class="keyword">auto</span> <span class="keyword">const</span> offlineLists = FindPackets(recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae7783eee2f9846fcf6fdceca15ef238c">SMSG_CONTACT_LIST</a>);</div>
+<div class="line"><span class="lineno">  426</span>    ASSERT_EQ(offlineLists.size(), 1u);</div>
+<div class="line"><span class="lineno">  427</span> </div>
+<div class="line"><span class="lineno">  428</span>    {</div>
+<div class="line"><span class="lineno">  429</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(offlineLists[0].Packet);</div>
+<div class="line"><span class="lineno">  430</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags = 0;</div>
+<div class="line"><span class="lineno">  431</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  432</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  433</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> contactFlags = 0;</div>
+<div class="line"><span class="lineno">  434</span>        std::string note;</div>
+<div class="line"><span class="lineno">  435</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  436</span>        pkt &gt;&gt; flags &gt;&gt; count &gt;&gt; guid &gt;&gt; contactFlags &gt;&gt; note &gt;&gt; status;</div>
+<div class="line"><span class="lineno">  437</span> </div>
+<div class="line"><span class="lineno">  438</span>        EXPECT_EQ(count, 1u);</div>
+<div class="line"><span class="lineno">  439</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  440</span>        EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>));</div>
+<div class="line"><span class="lineno">  441</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  442</span>    }</div>
+<div class="line"><span class="lineno">  443</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:32</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_aa31ca078f363c5d5f6cfabcc4126fa9b"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#aa31ca078f363c5d5f6cfabcc4126fa9b">PlayerSocial::SendSocialList</a></div><div class="ttdeci">void SendSocialList(Player *player, uint32 flags)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:220</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bae7783eee2f9846fcf6fdceca15ef238c"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae7783eee2f9846fcf6fdceca15ef238c">SMSG_CONTACT_LIST</a></div><div class="ttdeci">@ SMSG_CONTACT_LIST</div><div class="ttdef"><b>Definition</b> Opcodes.h:133</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00032">FRIEND_STATUS_OFFLINE</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00036">FRIEND_STATUS_RAF</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00220">PlayerSocial::SendSocialList()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00133">SMSG_CONTACT_LIST</a>, and <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>.</p>
 
 </div>
 </div>
 <a id="a27e3d548c5f0634a90065986666f6082" name="a27e3d548c5f0634a90065986666f6082"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27e3d548c5f0634a90065986666f6082">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a27e3d548c5f0634a90065986666f6082">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -372,36 +699,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   95</span>{</div>
-<div class="line"><span class="lineno">   96</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> offlineGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9252);</div>
-<div class="line"><span class="lineno">   97</span>    ViewerSocial-&gt;SetSocialEntryForTest(offlineGuid, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;Raid healer&quot;</span>);</div>
-<div class="line"><span class="lineno">   98</span> </div>
-<div class="line"><span class="lineno">   99</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;SendFriendStatus(Viewer, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>, offlineGuid, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  102</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  103</span> </div>
-<div class="line"><span class="lineno">  104</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  105</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  106</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  107</span>    std::string note;</div>
-<div class="line"><span class="lineno">  108</span>    response &gt;&gt; status &gt;&gt; guid &gt;&gt; note;</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>));</div>
-<div class="line"><span class="lineno">  111</span>    EXPECT_EQ(guid, offlineGuid);</div>
-<div class="line"><span class="lineno">  112</span>    EXPECT_EQ(note, <span class="stringliteral">&quot;Raid healer&quot;</span>);</div>
-<div class="line"><span class="lineno">  113</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  114</span>}</div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a></div><div class="ttdeci">@ FRIEND_ADDED_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:73</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a92fb5a2c05247f56e16516cd911d570c"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a></div><div class="ttdeci">#define sSocialMgr</div><div class="ttdef"><b>Definition</b> SocialMgr.h:148</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a></div><div class="ttdeci">@ SOCIAL_FLAG_FRIEND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:39</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  179</span>{</div>
+<div class="line"><span class="lineno">  180</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> offlineGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9252);</div>
+<div class="line"><span class="lineno">  181</span>    ViewerSocial-&gt;SetSocialEntryForTest(offlineGuid, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;Raid healer&quot;</span>);</div>
+<div class="line"><span class="lineno">  182</span> </div>
+<div class="line"><span class="lineno">  183</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;SendFriendStatus(Viewer, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>, offlineGuid, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  186</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  189</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  191</span>    std::string note;</div>
+<div class="line"><span class="lineno">  192</span>    response &gt;&gt; status &gt;&gt; guid &gt;&gt; note;</div>
+<div class="line"><span class="lineno">  193</span> </div>
+<div class="line"><span class="lineno">  194</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>));</div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_EQ(guid, offlineGuid);</div>
+<div class="line"><span class="lineno">  196</span>    EXPECT_EQ(note, <span class="stringliteral">&quot;Raid healer&quot;</span>);</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  198</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a></div><div class="ttdeci">@ FRIEND_ADDED_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:75</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00073">FRIEND_ADDED_OFFLINE</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00039">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00148">sSocialMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">FRIEND_ADDED_OFFLINE</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00154">sSocialMgr</a>.</p>
 
 </div>
 </div>
 <a id="a46329aee5bcb831f7bfe33312ef1ef38" name="a46329aee5bcb831f7bfe33312ef1ef38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46329aee5bcb831f7bfe33312ef1ef38">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a46329aee5bcb831f7bfe33312ef1ef38">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -425,34 +750,262 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  118</span>{</div>
-<div class="line"><span class="lineno">  119</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* gmFriend = CreateTestPlayer(9253, <span class="stringliteral">&quot;GmFriend&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1">SEC_GAMEMASTER</a>);</div>
-<div class="line"><span class="lineno">  120</span>    ObjectAccessor::AddObject&lt;Player&gt;(gmFriend);</div>
-<div class="line"><span class="lineno">  121</span>    ViewerSocial-&gt;SetSocialEntryForTest(gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;GM contact&quot;</span>);</div>
-<div class="line"><span class="lineno">  122</span> </div>
-<div class="line"><span class="lineno">  123</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;SendFriendStatus(Viewer, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>, gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  124</span> </div>
-<div class="line"><span class="lineno">  125</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(gmFriend);</div>
-<div class="line"><span class="lineno">  126</span> </div>
-<div class="line"><span class="lineno">  127</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  128</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  129</span> </div>
-<div class="line"><span class="lineno">  130</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
-<div class="line"><span class="lineno">  131</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
-<div class="line"><span class="lineno">  132</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  133</span>    std::string note;</div>
-<div class="line"><span class="lineno">  134</span>    response &gt;&gt; status &gt;&gt; guid &gt;&gt; note;</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>));</div>
-<div class="line"><span class="lineno">  137</span>    EXPECT_EQ(guid, gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  138</span>    EXPECT_EQ(note, <span class="stringliteral">&quot;GM contact&quot;</span>);</div>
-<div class="line"><span class="lineno">  139</span>    EXPECT_EQ(response.rpos(), response.size());</div>
-<div class="line"><span class="lineno">  140</span>}</div>
-<div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1">SEC_GAMEMASTER</a></div><div class="ttdeci">@ SEC_GAMEMASTER</div><div class="ttdef"><b>Definition</b> Common.h:59</div></div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>{</div>
+<div class="line"><span class="lineno">  203</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* gmFriend = CreateTestPlayer(9253, <span class="stringliteral">&quot;GmFriend&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a7f04060ed09e837220bc6c3f34d6fef1">SEC_GAMEMASTER</a>);</div>
+<div class="line"><span class="lineno">  204</span>    ObjectAccessor::AddObject&lt;Player&gt;(gmFriend);</div>
+<div class="line"><span class="lineno">  205</span>    ViewerSocial-&gt;SetSocialEntryForTest(gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;GM contact&quot;</span>);</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;SendFriendStatus(Viewer, <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>, gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(gmFriend);</div>
+<div class="line"><span class="lineno">  210</span> </div>
+<div class="line"><span class="lineno">  211</span>    ASSERT_EQ(FriendStatusCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(FriendStatusCapture::Sent[0].Session, Viewer-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(FriendStatusCapture::Sent[0].Packet);</div>
+<div class="line"><span class="lineno">  215</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> status = 0;</div>
+<div class="line"><span class="lineno">  216</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  217</span>    std::string note;</div>
+<div class="line"><span class="lineno">  218</span>    response &gt;&gt; status &gt;&gt; guid &gt;&gt; note;</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(status, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>));</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(guid, gmFriend-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(note, <span class="stringliteral">&quot;GM contact&quot;</span>);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(response.rpos(), response.size());</div>
+<div class="line"><span class="lineno">  224</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00073">FRIEND_ADDED_OFFLINE</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00059">SEC_GAMEMASTER</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00039">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00148">sSocialMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">FRIEND_ADDED_OFFLINE</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00059">SEC_GAMEMASTER</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00154">sSocialMgr</a>.</p>
+
+</div>
+</div>
+<a id="a91d9f3d211cddc07f26b4b09f1d3d9ae" name="a91d9f3d211cddc07f26b4b09f1d3d9ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91d9f3d211cddc07f26b4b09f1d3d9ae">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RafFlagSetForOnlineLinkedAccountsOnly&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  356</span>{</div>
+<div class="line"><span class="lineno">  357</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruiter = CreateSocialTestPlayer(9261, <span class="stringliteral">&quot;RafRecruiter&quot;</span>, 1001, 0, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  358</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruit = CreateSocialTestPlayer(9262, <span class="stringliteral">&quot;RafRecruit&quot;</span>, 1002, 1001, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  359</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* other = CreateSocialTestPlayer(9263, <span class="stringliteral">&quot;NonRafFriend&quot;</span>, 1003, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a> fi;</div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(recruiter, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  363</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(recruit, recruiter-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  366</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(other, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  369</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a>));</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    <span class="comment">// RAF bit stays set when the friend is AFK or DND</span></div>
+<div class="line"><span class="lineno">  372</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  373</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(recruiter, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  374</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  377</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ae084d38ca06379a97d2e5a279c24686f">ToggleDND</a>();</div>
+<div class="line"><span class="lineno">  378</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(recruiter, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  379</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  380</span> </div>
+<div class="line"><span class="lineno">  381</span>    <span class="comment">// Offline RAF friend must stay FRIEND_STATUS_OFFLINE (0), never 0x08</span></div>
+<div class="line"><span class="lineno">  382</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(recruit);</div>
+<div class="line"><span class="lineno">  383</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;GetFriendInfo(recruiter, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), fi);</div>
+<div class="line"><span class="lineno">  384</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>));</div>
+<div class="line"><span class="lineno">  385</span>    ObjectAccessor::AddObject&lt;Player&gt;(recruit);</div>
+<div class="line"><span class="lineno">  386</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a></div><div class="ttdeci">@ FRIEND_STATUS_AFK</div><div class="ttdef"><b>Definition</b> SocialMgr.h:34</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a></div><div class="ttdeci">@ FRIEND_STATUS_DND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:35</div></div>
+<div class="ttc" id="aclassPlayer_html_ae084d38ca06379a97d2e5a279c24686f"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ae084d38ca06379a97d2e5a279c24686f">Player::ToggleDND</a></div><div class="ttdeci">void ToggleDND()</div><div class="ttdef"><b>Definition</b> Player.cpp:1382</div></div>
+<div class="ttc" id="astructFriendInfo_html_a380f11d65b34e1e598b7861987cecfe6"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">FriendInfo::Status</a></div><div class="ttdeci">FriendStatus Status</div><div class="ttdef"><b>Definition</b> SocialMgr.h:51</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00034">FRIEND_STATUS_AFK</a>, <a class="el" href="../../#l00035">FRIEND_STATUS_DND</a>, <a class="el" href="../../#l00032">FRIEND_STATUS_OFFLINE</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00036">FRIEND_STATUS_RAF</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00154">sSocialMgr</a>, <a class="el" href="../../#l00051">FriendInfo::Status</a>, <a class="el" href="../../#l01372">Player::ToggleAFK()</a>, and <a class="el" href="../../#l01382">Player::ToggleDND()</a>.</p>
+
+</div>
+</div>
+<a id="a6f72e27209e5c4524c0151c62968b301" name="a6f72e27209e5c4524c0151c62968b301"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f72e27209e5c4524c0151c62968b301">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ToggleAfkAndDndBroadcastFlagsChangedWithPerRecipientRaf&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  496</span>{</div>
+<div class="line"><span class="lineno">  497</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruiter = CreateSocialTestPlayer(9269, <span class="stringliteral">&quot;FlagRecruiter&quot;</span>, 1009, 0, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  498</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* recruit = CreateSocialTestPlayer(9270, <span class="stringliteral">&quot;FlagRecruit&quot;</span>, 1010, 1009, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  499</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* other = CreateSocialTestPlayer(9271, <span class="stringliteral">&quot;FlagOther&quot;</span>, 1011, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  500</span> </div>
+<div class="line"><span class="lineno">  501</span>    recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  502</span>    other-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  503</span> </div>
+<div class="line"><span class="lineno">  504</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  505</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  506</span> </div>
+<div class="line"><span class="lineno">  507</span>    {</div>
+<div class="line"><span class="lineno">  508</span>        <span class="keyword">auto</span> <span class="keyword">const</span> recruiterPkts = FindPackets(recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  509</span>        <span class="keyword">auto</span> <span class="keyword">const</span> otherPkts = FindPackets(other-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  510</span>        ASSERT_EQ(recruiterPkts.size(), 1u);</div>
+<div class="line"><span class="lineno">  511</span>        ASSERT_EQ(otherPkts.size(), 1u);</div>
+<div class="line"><span class="lineno">  512</span> </div>
+<div class="line"><span class="lineno">  513</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktR(recruiterPkts[0].Packet);</div>
+<div class="line"><span class="lineno">  514</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> result = 0;</div>
+<div class="line"><span class="lineno">  515</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  516</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> flags = 0;</div>
+<div class="line"><span class="lineno">  517</span>        pktR &gt;&gt; result &gt;&gt; guid &gt;&gt; flags;</div>
+<div class="line"><span class="lineno">  518</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  519</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  520</span>        EXPECT_EQ(flags, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  521</span>        EXPECT_EQ(pktR.rpos(), pktR.size());</div>
+<div class="line"><span class="lineno">  522</span> </div>
+<div class="line"><span class="lineno">  523</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktO(otherPkts[0].Packet);</div>
+<div class="line"><span class="lineno">  524</span>        pktO &gt;&gt; result &gt;&gt; guid &gt;&gt; flags;</div>
+<div class="line"><span class="lineno">  525</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  526</span>        EXPECT_EQ(guid, recruit-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  527</span>        EXPECT_EQ(flags, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a>));</div>
+<div class="line"><span class="lineno">  528</span>        EXPECT_EQ(pktO.rpos(), pktO.size());</div>
+<div class="line"><span class="lineno">  529</span>    }</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  532</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab03454a30b79964240545cccaa2a685a">ToggleAFK</a>();</div>
+<div class="line"><span class="lineno">  533</span>    recruit-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ae084d38ca06379a97d2e5a279c24686f">ToggleDND</a>();</div>
+<div class="line"><span class="lineno">  534</span> </div>
+<div class="line"><span class="lineno">  535</span>    {</div>
+<div class="line"><span class="lineno">  536</span>        <span class="keyword">auto</span> <span class="keyword">const</span> recruiterPkts = FindPackets(recruiter-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  537</span>        <span class="keyword">auto</span> <span class="keyword">const</span> otherPkts = FindPackets(other-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  538</span>        ASSERT_EQ(recruiterPkts.size(), 2u);</div>
+<div class="line"><span class="lineno">  539</span>        ASSERT_EQ(otherPkts.size(), 2u);</div>
+<div class="line"><span class="lineno">  540</span> </div>
+<div class="line"><span class="lineno">  541</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktClear(recruiterPkts[0].Packet);</div>
+<div class="line"><span class="lineno">  542</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> result = 0;</div>
+<div class="line"><span class="lineno">  543</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  544</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> flags = 0;</div>
+<div class="line"><span class="lineno">  545</span>        pktClear &gt;&gt; result &gt;&gt; guid &gt;&gt; flags;</div>
+<div class="line"><span class="lineno">  546</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  547</span>        EXPECT_EQ(flags, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a> | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>));</div>
+<div class="line"><span class="lineno">  548</span> </div>
+<div class="line"><span class="lineno">  549</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktDnd(otherPkts[1].Packet);</div>
+<div class="line"><span class="lineno">  550</span>        pktDnd &gt;&gt; result &gt;&gt; guid &gt;&gt; flags;</div>
+<div class="line"><span class="lineno">  551</span>        EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  552</span>        EXPECT_EQ(flags, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a>));</div>
+<div class="line"><span class="lineno">  553</span>        EXPECT_EQ(pktDnd.rpos(), pktDnd.size());</div>
+<div class="line"><span class="lineno">  554</span>    }</div>
+<div class="line"><span class="lineno">  555</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a></div><div class="ttdeci">@ FRIEND_FLAGS_CHANGED</div><div class="ttdef"><b>Definition</b> SocialMgr.h:94</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00094">FRIEND_FLAGS_CHANGED</a>, <a class="el" href="../../#l00034">FRIEND_STATUS_AFK</a>, <a class="el" href="../../#l00035">FRIEND_STATUS_DND</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00036">FRIEND_STATUS_RAF</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, <a class="el" href="../../#l01372">Player::ToggleAFK()</a>, and <a class="el" href="../../#l01382">Player::ToggleDND()</a>.</p>
+
+</div>
+</div>
+<a id="a4d4a60cc79385feb001d2431e37c19e9" name="a4d4a60cc79385feb001d2431e37c19e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d4a60cc79385feb001d2431e37c19e9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">FriendStatusTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UpdateZoneBroadcastsAreaChangedOnlyOnZoneChange&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  559</span>{</div>
+<div class="line"><span class="lineno">  560</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* lister = CreateSocialTestPlayer(9272, <span class="stringliteral">&quot;ZoneLister&quot;</span>, 1012, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  561</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* mover = CreateSocialTestPlayer(9273, <span class="stringliteral">&quot;ZoneMover&quot;</span>, 1013, 0, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  562</span> </div>
+<div class="line"><span class="lineno">  563</span>    lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>()-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a92199f532dd1f167831e82075057404a">SetSocialEntryForTest</a>(mover-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    <span class="comment">// Initial login zone load (m_zoneUpdateId was uint32(-1)): must not broadcast AREA_CHANGED</span></div>
+<div class="line"><span class="lineno">  566</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  567</span>    mover-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(12, 12);</div>
+<div class="line"><span class="lineno">  568</span>    mover-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(12, 12);</div>
+<div class="line"><span class="lineno">  569</span>    EXPECT_TRUE(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).empty());</div>
+<div class="line"><span class="lineno">  570</span> </div>
+<div class="line"><span class="lineno">  571</span>    <span class="comment">// Sub-area change inside the same zone: must not broadcast AREA_CHANGED</span></div>
+<div class="line"><span class="lineno">  572</span>    mover-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(12, 87);</div>
+<div class="line"><span class="lineno">  573</span>    mover-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(12, 87);</div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_TRUE(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).empty());</div>
+<div class="line"><span class="lineno">  575</span> </div>
+<div class="line"><span class="lineno">  576</span>    <span class="comment">// Actual zone change: must broadcast FRIEND_AREA_CHANGED with the new zone id</span></div>
+<div class="line"><span class="lineno">  577</span>    mover-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(1519, 1519);</div>
+<div class="line"><span class="lineno">  578</span>    mover-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(1519, 1519);</div>
+<div class="line"><span class="lineno">  579</span> </div>
+<div class="line"><span class="lineno">  580</span>    <span class="keyword">auto</span> <span class="keyword">const</span> pkts = FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>);</div>
+<div class="line"><span class="lineno">  581</span>    ASSERT_EQ(pkts.size(), 1u);</div>
+<div class="line"><span class="lineno">  582</span> </div>
+<div class="line"><span class="lineno">  583</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(pkts[0].Packet);</div>
+<div class="line"><span class="lineno">  584</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> result = 0;</div>
+<div class="line"><span class="lineno">  585</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  586</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> area = 0;</div>
+<div class="line"><span class="lineno">  587</span>    pkt &gt;&gt; result &gt;&gt; guid &gt;&gt; area;</div>
+<div class="line"><span class="lineno">  588</span> </div>
+<div class="line"><span class="lineno">  589</span>    EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2">FRIEND_AREA_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  590</span>    EXPECT_EQ(guid, mover-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  591</span>    EXPECT_EQ(area, 1519u);</div>
+<div class="line"><span class="lineno">  592</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>    <span class="comment">// Removing the lister&#39;s social data stops further broadcasts</span></div>
+<div class="line"><span class="lineno">  595</span>    <a class="code hl_define" href="../../dc/da6/SocialMgr_8h.html#a92fb5a2c05247f56e16516cd911d570c">sSocialMgr</a>-&gt;RemovePlayerSocial(lister-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  596</span>    lister-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644">SetSocialForTest</a>(<span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  597</span>    FriendStatusCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  598</span>    mover-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a">SetZoneAndAreaForTest</a>(1537, 1537);</div>
+<div class="line"><span class="lineno">  599</span>    mover-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6fd5c54594f0f9addc0d0eda27aaa3e6">UpdateZone</a>(1537, 1537);</div>
+<div class="line"><span class="lineno">  600</span>    EXPECT_TRUE(FindPackets(lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>).empty());</div>
+<div class="line"><span class="lineno">  601</span>}</div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2">FRIEND_AREA_CHANGED</a></div><div class="ttdeci">@ FRIEND_AREA_CHANGED</div><div class="ttdef"><b>Definition</b> SocialMgr.h:95</div></div>
+<div class="ttc" id="aclassTestPlayer_html_a4e82cfab41f135b8a7dc4911add52644"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644">TestPlayer::SetSocialForTest</a></div><div class="ttdeci">void SetSocialForTest(PlayerSocial *social)</div><div class="ttdef"><b>Definition</b> TestPlayer.h:47</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00095">FRIEND_AREA_CHANGED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00047">TestPlayer::SetSocialForTest()</a>, <a class="el" href="../../#l00049">TestPlayer::SetZoneAndAreaForTest()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>, <a class="el" href="../../#l00154">sSocialMgr</a>, and <a class="el" href="../../#l01315">Player::UpdateZone()</a>.</p>
 
 </div>
 </div>
@@ -462,7 +1015,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../da/d45/FriendStatusTest_8cpp.html">FriendStatusTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 9 2026 19:52:38 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 10 2026 21:52:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

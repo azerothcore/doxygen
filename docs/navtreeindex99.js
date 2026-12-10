@@ -1,5 +1,12 @@
 var NAVTREEINDEX99 =
 {
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html":[7,0,0,4,0,6],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a0fac033c58bdd6385de489c2d7fafc18":[7,0,0,4,0,6,1],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a0fac033c58bdd6385de489c2d7fafc18":[5,0,0,7,0,6,1],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a695a2a7939d7c5812ddfa2148eeeb954":[7,0,0,4,0,6,0],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a695a2a7939d7c5812ddfa2148eeeb954":[5,0,0,7,0,6,0],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a7a25abd4fae2f7411db0dd7f278235fc":[7,0,0,4,0,6,2],
+"d3/d2b/structAcore_1_1Hyperlinks_1_1LinkTags_1_1quest.html#a7a25abd4fae2f7411db0dd7f278235fc":[5,0,0,7,0,6,2],
 "d3/d2b/structnpc__dragonflayer__forge__master.html":[7,0,1806],
 "d3/d2b/structnpc__dragonflayer__forge__master.html#a27b5988d777347832795581b0186c09f":[7,0,1806,5],
 "d3/d2b/structnpc__dragonflayer__forge__master.html#a35962dcbbef32dbc7f63dfa33cffd4b4":[7,0,1806,4],
@@ -242,12 +249,5 @@ var NAVTREEINDEX99 =
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530becadf1c4907c9fc97a6f5081838881e3690":[8,0,0,0,1,3,5,9,2,13,51,24],
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530becae19523c4d6891d635da02cad646bcdd0":[8,0,0,0,1,3,5,9,2,13,51,23],
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530becafb22afbd3942e643a3e3bac59f225f37":[8,0,0,0,1,3,5,9,2,13,51,16],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31":[8,0,0,0,1,3,5,9,2,13,50],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a01586ebaf80ec7cdd3e1572a843f8815":[8,0,0,0,1,3,5,9,2,13,50,25],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a085edc41c91ca209be06e652d139e18f":[8,0,0,0,1,3,5,9,2,13,50,28],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a10b4fae16b0a43eeaf55f84e63cfac59":[8,0,0,0,1,3,5,9,2,13,50,35],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a11897865fd78e8b19933dfde36a0bfc4":[8,0,0,0,1,3,5,9,2,13,50,10],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a17a9a825ef3bd972a68be6c424510ce0":[8,0,0,0,1,3,5,9,2,13,50,13],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a2933c667612f18abb246feac9e33ad3c":[8,0,0,0,1,3,5,9,2,13,50,16],
-"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a2a720760aca78e865e6a3468953ba5cd":[8,0,0,0,1,3,5,9,2,13,50,29]
+"d3/d32/boss__yoggsaron_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31":[8,0,0,0,1,3,5,9,2,13,50]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX73 =
 {
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a983a998f7dbb4497fc9d8bcabe201e19":[8,0,0,0,1,3,10,3,21,4],
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a9c1eb82ba397495012178faa3efce8f9":[8,0,0,0,1,3,10,3,21,10],
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aa7742ca702cf9ec39ab2df1691cb9028":[8,0,0,0,1,3,10,3,21,7],
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aefdf8c398ebf393607bff7d4995d2db4":[8,0,0,0,1,3,10,3,21,1],
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af357cec611c81e4d0165679829923f3a":[8,0,0,0,1,3,10,3,21,0],
+"d2/d8e/boss__emerald__dragons_8cpp.html#af60e00b78607064c5be6aa9397ea49c1afaea4f919e1ba859d8b534e192b3f254":[8,0,0,0,1,3,10,3,21,6],
+"d2/d8e/structEmotesTextSoundEntry.html":[7,0,1052],
 "d2/d8e/structEmotesTextSoundEntry.html#a17a267412c8a1527370b1e67ea5b6211":[7,0,1052,4],
 "d2/d8e/structEmotesTextSoundEntry.html#a60760a3e9768f1b189a4373ffe0b9bca":[7,0,1052,1],
 "d2/d8e/structEmotesTextSoundEntry.html#a818eae8ffc756fc359a822de63d21976":[7,0,1052,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX73 =
 "d2/d99/structboss__jormungarAI.html#adb7d8c493523dadcd0168899621cd246":[7,0,580,12],
 "d2/d99/structboss__jormungarAI.html#af262f0613d0ba62883411408d7c8f666":[7,0,580,8],
 "d2/d99/structboss__jormungarAI.html#af4ba4cb07dec00f147c5571f381a46ae":[7,0,580,4],
-"d2/d99/structboss__jormungarAI.html#af5a266b577c5bb8ef8f7bbd7fddc163e":[7,0,580,6],
-"d2/d99/structboss__jormungarAI.html#af8f47b7cbad0adb835c1bdcf40ca5288":[7,0,580,14],
-"d2/d99/structboss__jormungarAI.html#afc3042265ef2d7f3b1dd347ae4f4fcf2":[7,0,580,22],
-"d2/d99/structboss__jormungarAI.html#afd345729b079d2dacd8f37f4481968f1":[7,0,580,7],
-"d2/d9a/GameEventScript_8h.html":[8,0,0,0,1,2,38,0,50],
-"d2/d9a/GameEventScript_8h.html#a6f634b591917b5ff2ab57f9739afa44b":[8,0,0,0,1,2,38,0,50,1],
-"d2/d9a/GameEventScript_8h.html#a6f634b591917b5ff2ab57f9739afa44ba584cbf2008c774dd76adfd51e416663f":[8,0,0,0,1,2,38,0,50,1,2],
-"d2/d9a/GameEventScript_8h.html#a6f634b591917b5ff2ab57f9739afa44ba598d3e2c3c0ff442208e1df830a02e5d":[8,0,0,0,1,2,38,0,50,1,1]
+"d2/d99/structboss__jormungarAI.html#af5a266b577c5bb8ef8f7bbd7fddc163e":[7,0,580,6]
 };

@@ -395,9 +395,10 @@ var searchData=
   ['brann_5fbronzebeard_2ecpp_392',['brann_bronzebeard.cpp',['../d4/d3c/brann__bronzebeard_8cpp.html',1,'']]],
   ['breakableccproctest_2ecpp_393',['BreakableCCProcTest.cpp',['../dd/d9c/BreakableCCProcTest_8cpp.html',1,'']]],
   ['brewfest_2ecpp_394',['brewfest.cpp',['../dc/ddf/brewfest_8cpp.html',1,'']]],
-  ['builtinconfig_2ecpp_395',['BuiltInConfig.cpp',['../d9/d51/BuiltInConfig_8cpp.html',1,'']]],
-  ['builtinconfig_2eh_396',['BuiltInConfig.h',['../dc/d32/BuiltInConfig_8h.html',1,'']]],
-  ['bytebuffer_2ecpp_397',['ByteBuffer.cpp',['../d6/d60/ByteBuffer_8cpp.html',1,'']]],
-  ['bytebuffer_2eh_398',['ByteBuffer.h',['../d1/d17/ByteBuffer_8h.html',1,'']]],
-  ['byteconverter_2eh_399',['ByteConverter.h',['../d0/d7e/ByteConverter_8h.html',1,'']]]
+  ['builtinchanneltest_2ecpp_395',['BuiltInChannelTest.cpp',['../de/d36/BuiltInChannelTest_8cpp.html',1,'']]],
+  ['builtinconfig_2ecpp_396',['BuiltInConfig.cpp',['../d9/d51/BuiltInConfig_8cpp.html',1,'']]],
+  ['builtinconfig_2eh_397',['BuiltInConfig.h',['../dc/d32/BuiltInConfig_8h.html',1,'']]],
+  ['bytebuffer_2ecpp_398',['ByteBuffer.cpp',['../d6/d60/ByteBuffer_8cpp.html',1,'']]],
+  ['bytebuffer_2eh_399',['ByteBuffer.h',['../d1/d17/ByteBuffer_8h.html',1,'']]],
+  ['byteconverter_2eh_400',['ByteConverter.h',['../d0/d7e/ByteConverter_8h.html',1,'']]]
 ];

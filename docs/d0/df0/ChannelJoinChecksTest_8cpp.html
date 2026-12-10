@@ -236,22 +236,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  467</span>{</div>
-<div class="line"><span class="lineno">  468</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  469</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinGeneral = MakeJoinChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>);</div>
-<div class="line"><span class="lineno">  472</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinGeneral);</div>
-<div class="line"><span class="lineno">  473</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  471</span>{</div>
+<div class="line"><span class="lineno">  472</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  473</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  474</span> </div>
-<div class="line"><span class="lineno">  475</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveGeneral = MakeLeaveChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>);</div>
-<div class="line"><span class="lineno">  476</span>    PlayerB-&gt;GetSession()-&gt;HandleLeaveChannel(leaveGeneral);</div>
-<div class="line"><span class="lineno">  477</span> </div>
-<div class="line"><span class="lineno">  478</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* general = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  479</span>    ASSERT_NE(general, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  480</span>    EXPECT_EQ(general-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
-<div class="line"><span class="lineno">  481</span>    EXPECT_TRUE(general-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a0b4763580aadb148db8c9e0e8b5f76c3">IsConstant</a>());</div>
-<div class="line"><span class="lineno">  482</span>}</div>
+<div class="line"><span class="lineno">  475</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinGeneral = MakeJoinChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>);</div>
+<div class="line"><span class="lineno">  476</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinGeneral);</div>
+<div class="line"><span class="lineno">  477</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  478</span> </div>
+<div class="line"><span class="lineno">  479</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveGeneral = MakeLeaveChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>);</div>
+<div class="line"><span class="lineno">  480</span>    PlayerB-&gt;GetSession()-&gt;HandleLeaveChannel(leaveGeneral);</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* general = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  483</span>    ASSERT_NE(general, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  484</span>    EXPECT_EQ(general-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_TRUE(general-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a0b4763580aadb148db8c9e0e8b5f76c3">IsConstant</a>());</div>
+<div class="line"><span class="lineno">  486</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
 <div class="ttc" id="aclassChannelMgr_html"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html">ChannelMgr</a></div><div class="ttdef"><b>Definition</b> ChannelMgr.h:30</div></div>
 <div class="ttc" id="aclassChannelMgr_html_a62fd837572c3c88d8848115c98587401"><div class="ttname"><a href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a></div><div class="ttdeci">static ChannelMgr * forTeam(TeamId teamId)</div><div class="ttdef"><b>Definition</b> ChannelMgr.cpp:34</div></div>
@@ -290,30 +290,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  440</span>{</div>
-<div class="line"><span class="lineno">  441</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  442</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  443</span> </div>
-<div class="line"><span class="lineno">  444</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
-<div class="line"><span class="lineno">  445</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
-<div class="line"><span class="lineno">  446</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinB = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
-<div class="line"><span class="lineno">  447</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinB);</div>
-<div class="line"><span class="lineno">  448</span> </div>
-<div class="line"><span class="lineno">  449</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> passPkt = MakeChannelPasswordPacket(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, <span class="stringliteral">&quot;keeppass&quot;</span>);</div>
-<div class="line"><span class="lineno">  450</span>    PlayerA-&gt;GetSession()-&gt;HandleChannelPassword(passPkt);</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveA = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
-<div class="line"><span class="lineno">  453</span>    PlayerA-&gt;GetSession()-&gt;HandleLeaveChannel(leaveA);</div>
-<div class="line"><span class="lineno">  454</span> </div>
-<div class="line"><span class="lineno">  455</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* stillThere = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  456</span>    ASSERT_NE(stillThere, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  457</span>    EXPECT_EQ(stillThere-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
-<div class="line"><span class="lineno">  458</span>    EXPECT_EQ(stillThere-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>(), <span class="stringliteral">&quot;keeppass&quot;</span>);</div>
-<div class="line"><span class="lineno">  459</span> </div>
-<div class="line"><span class="lineno">  460</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveB = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
-<div class="line"><span class="lineno">  461</span>    PlayerB-&gt;GetSession()-&gt;HandleLeaveChannel(leaveB);</div>
-<div class="line"><span class="lineno">  462</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  463</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  444</span>{</div>
+<div class="line"><span class="lineno">  445</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  446</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  447</span> </div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
+<div class="line"><span class="lineno">  449</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
+<div class="line"><span class="lineno">  450</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinB = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
+<div class="line"><span class="lineno">  451</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinB);</div>
+<div class="line"><span class="lineno">  452</span> </div>
+<div class="line"><span class="lineno">  453</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> passPkt = MakeChannelPasswordPacket(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, <span class="stringliteral">&quot;keeppass&quot;</span>);</div>
+<div class="line"><span class="lineno">  454</span>    PlayerA-&gt;GetSession()-&gt;HandleChannelPassword(passPkt);</div>
+<div class="line"><span class="lineno">  455</span> </div>
+<div class="line"><span class="lineno">  456</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveA = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
+<div class="line"><span class="lineno">  457</span>    PlayerA-&gt;GetSession()-&gt;HandleLeaveChannel(leaveA);</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* stillThere = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  460</span>    ASSERT_NE(stillThere, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  461</span>    EXPECT_EQ(stillThere-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
+<div class="line"><span class="lineno">  462</span>    EXPECT_EQ(stillThere-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>(), <span class="stringliteral">&quot;keeppass&quot;</span>);</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveB = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitkeep&quot;</span>);</div>
+<div class="line"><span class="lineno">  465</span>    PlayerB-&gt;GetSession()-&gt;HandleLeaveChannel(leaveB);</div>
+<div class="line"><span class="lineno">  466</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitkeep&quot;</span>, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  467</span>}</div>
 <div class="ttc" id="aclassChannel_html_a9accfaa120410157006b1383a5926da8"><div class="ttname"><a href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">Channel::GetPassword</a></div><div class="ttdeci">std::string const &amp; GetPassword() const</div><div class="ttdef"><b>Definition</b> Channel.h:185</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00203">ChannelMgr::GetChannel()</a>, <a class="el" href="../../#l00187">Channel::GetNumPlayers()</a>, <a class="el" href="../../#l00185">Channel::GetPassword()</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
@@ -345,17 +345,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  426</span>{</div>
-<div class="line"><span class="lineno">  427</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  428</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  429</span> </div>
-<div class="line"><span class="lineno">  430</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree2&quot;</span>);</div>
-<div class="line"><span class="lineno">  431</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
-<div class="line"><span class="lineno">  432</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree2&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  430</span>{</div>
+<div class="line"><span class="lineno">  431</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  432</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  433</span> </div>
-<div class="line"><span class="lineno">  434</span>    PlayerA-&gt;CleanupChannels();</div>
-<div class="line"><span class="lineno">  435</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree2&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  436</span>}</div>
+<div class="line"><span class="lineno">  434</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree2&quot;</span>);</div>
+<div class="line"><span class="lineno">  435</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
+<div class="line"><span class="lineno">  436</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree2&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  437</span> </div>
+<div class="line"><span class="lineno">  438</span>    PlayerA-&gt;CleanupChannels();</div>
+<div class="line"><span class="lineno">  439</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree2&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  440</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00203">ChannelMgr::GetChannel()</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
 
@@ -386,34 +386,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  395</span>{</div>
-<div class="line"><span class="lineno">  396</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  397</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  398</span> </div>
-<div class="line"><span class="lineno">  399</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
-<div class="line"><span class="lineno">  400</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
-<div class="line"><span class="lineno">  401</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  399</span>{</div>
+<div class="line"><span class="lineno">  400</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  401</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  402</span> </div>
-<div class="line"><span class="lineno">  403</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> passPkt = MakeChannelPasswordPacket(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, <span class="stringliteral">&quot;secret&quot;</span>);</div>
-<div class="line"><span class="lineno">  404</span>    PlayerA-&gt;GetSession()-&gt;HandleChannelPassword(passPkt);</div>
-<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>)-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>(), <span class="stringliteral">&quot;secret&quot;</span>);</div>
+<div class="line"><span class="lineno">  403</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinA = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
+<div class="line"><span class="lineno">  404</span>    PlayerA-&gt;GetSession()-&gt;HandleJoinChannel(joinA);</div>
+<div class="line"><span class="lineno">  405</span>    ASSERT_NE(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  406</span> </div>
-<div class="line"><span class="lineno">  407</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveA = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
-<div class="line"><span class="lineno">  408</span>    PlayerA-&gt;GetSession()-&gt;HandleLeaveChannel(leaveA);</div>
-<div class="line"><span class="lineno">  409</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  407</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> passPkt = MakeChannelPasswordPacket(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, <span class="stringliteral">&quot;secret&quot;</span>);</div>
+<div class="line"><span class="lineno">  408</span>    PlayerA-&gt;GetSession()-&gt;HandleChannelPassword(passPkt);</div>
+<div class="line"><span class="lineno">  409</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>)-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>(), <span class="stringliteral">&quot;secret&quot;</span>);</div>
 <div class="line"><span class="lineno">  410</span> </div>
-<div class="line"><span class="lineno">  411</span>    ChannelNotifyCapture::Events.clear();</div>
-<div class="line"><span class="lineno">  412</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinB = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
-<div class="line"><span class="lineno">  413</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinB);</div>
+<div class="line"><span class="lineno">  411</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> leaveA = MakeLeaveChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
+<div class="line"><span class="lineno">  412</span>    PlayerA-&gt;GetSession()-&gt;HandleLeaveChannel(leaveA);</div>
+<div class="line"><span class="lineno">  413</span>    EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerA, <span class="keyword">false</span>), <span class="keyword">nullptr</span>);</div>
 <div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* recreated = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  416</span>    ASSERT_NE(recreated, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  417</span>    EXPECT_TRUE(recreated-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>().empty());</div>
-<div class="line"><span class="lineno">  418</span>    EXPECT_EQ(recreated-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>    ASSERT_FALSE(ChannelNotifyCapture::Events.empty());</div>
-<div class="line"><span class="lineno">  421</span>    EXPECT_EQ(ChannelNotifyCapture::Events.front().Type, <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048a08eb7d01b66e718aa04b280cff1dec5c">CHAT_YOU_JOINED_NOTICE</a>);</div>
-<div class="line"><span class="lineno">  422</span>}</div>
+<div class="line"><span class="lineno">  415</span>    ChannelNotifyCapture::Events.clear();</div>
+<div class="line"><span class="lineno">  416</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinB = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;dtunitfree1&quot;</span>);</div>
+<div class="line"><span class="lineno">  417</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinB);</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* recreated = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;dtunitfree1&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  420</span>    ASSERT_NE(recreated, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  421</span>    EXPECT_TRUE(recreated-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a9accfaa120410157006b1383a5926da8">GetPassword</a>().empty());</div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(recreated-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>    ASSERT_FALSE(ChannelNotifyCapture::Events.empty());</div>
+<div class="line"><span class="lineno">  425</span>    EXPECT_EQ(ChannelNotifyCapture::Events.front().Type, <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048a08eb7d01b66e718aa04b280cff1dec5c">CHAT_YOU_JOINED_NOTICE</a>);</div>
+<div class="line"><span class="lineno">  426</span>}</div>
 <div class="ttc" id="aChannel_8h_html_aef3616afd739965415bc2de73ae61048a08eb7d01b66e718aa04b280cff1dec5c"><div class="ttname"><a href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048a08eb7d01b66e718aa04b280cff1dec5c">CHAT_YOU_JOINED_NOTICE</a></div><div class="ttdeci">@ CHAT_YOU_JOINED_NOTICE</div><div class="ttdef"><b>Definition</b> Channel.h:35</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00035">CHAT_YOU_JOINED_NOTICE</a>, <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00203">ChannelMgr::GetChannel()</a>, <a class="el" href="../../#l00187">Channel::GetNumPlayers()</a>, <a class="el" href="../../#l00185">Channel::GetPassword()</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
@@ -496,47 +496,47 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  351</span>{</div>
-<div class="line"><span class="lineno">  352</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  353</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* trade = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a92540d37b38ccc032665fa220349a4ec">GetJoinChannel</a>(<span class="stringliteral">&quot;Trade - City&quot;</span>, TEST_CHANNEL_TRADE);</div>
-<div class="line"><span class="lineno">  356</span>    ASSERT_NE(trade, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  357</span> </div>
-<div class="line"><span class="lineno">  358</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinMismatch = MakeJoinChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
-<div class="line"><span class="lineno">  359</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinMismatch);</div>
-<div class="line"><span class="lineno">  360</span> </div>
-<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(trade-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
-<div class="line"><span class="lineno">  362</span> </div>
-<div class="line"><span class="lineno">  363</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* generalElwynn = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  364</span>    ASSERT_NE(generalElwynn, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  365</span>    EXPECT_EQ(generalElwynn-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a6e9135c6adc741e9a08a133e831039d5">GetChannelId</a>(), TEST_CHANNEL_GENERAL);</div>
-<div class="line"><span class="lineno">  366</span>    EXPECT_EQ(generalElwynn-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
-<div class="line"><span class="lineno">  367</span> </div>
-<div class="line"><span class="lineno">  368</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinTradeOutsideCity = MakeJoinChannelPacket(TEST_CHANNEL_TRADE, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
-<div class="line"><span class="lineno">  369</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinTradeOutsideCity);</div>
-<div class="line"><span class="lineno">  370</span>    EXPECT_EQ(trade-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
+<div class="fragment"><div class="line"><span class="lineno">  355</span>{</div>
+<div class="line"><span class="lineno">  356</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  357</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* trade = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a92540d37b38ccc032665fa220349a4ec">GetJoinChannel</a>(<span class="stringliteral">&quot;Trade - City&quot;</span>, TEST_CHANNEL_TRADE);</div>
+<div class="line"><span class="lineno">  360</span>    ASSERT_NE(trade, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  361</span> </div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinMismatch = MakeJoinChannelPacket(TEST_CHANNEL_GENERAL, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
+<div class="line"><span class="lineno">  363</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinMismatch);</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    EXPECT_EQ(trade-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
+<div class="line"><span class="lineno">  366</span> </div>
+<div class="line"><span class="lineno">  367</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* generalElwynn = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;General - Elwynn Forest&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  368</span>    ASSERT_NE(generalElwynn, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  369</span>    EXPECT_EQ(generalElwynn-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a6e9135c6adc741e9a08a133e831039d5">GetChannelId</a>(), TEST_CHANNEL_GENERAL);</div>
+<div class="line"><span class="lineno">  370</span>    EXPECT_EQ(generalElwynn-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
 <div class="line"><span class="lineno">  371</span> </div>
-<div class="line"><span class="lineno">  372</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinWorldDef = MakeJoinChannelPacket(TEST_CHANNEL_WORLD_DEFENSE, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
-<div class="line"><span class="lineno">  373</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinWorldDef);</div>
-<div class="line"><span class="lineno">  374</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* worldDef = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;WorldDefense&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  375</span>    ASSERT_NE(worldDef, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  376</span>    EXPECT_EQ(worldDef-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
-<div class="line"><span class="lineno">  377</span> </div>
-<div class="line"><span class="lineno">  378</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a39fa86848d489a0a39a059861718b3de">CONFIG_LFG_LOCATION_ALL</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  379</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinLfg = MakeJoinChannelPacket(TEST_CHANNEL_LFG, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
-<div class="line"><span class="lineno">  380</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinLfg);</div>
-<div class="line"><span class="lineno">  381</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* <a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a> = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;LookingForGroup&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  382</span>    ASSERT_NE(<a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  383</span>    EXPECT_EQ(<a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>-&gt;GetNumPlayers(), 1u);</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinCustomDash = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;my-guild-chat&quot;</span>);</div>
-<div class="line"><span class="lineno">  386</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinCustomDash);</div>
-<div class="line"><span class="lineno">  387</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* customDash = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;my-guild-chat&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  388</span>    ASSERT_NE(customDash, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  389</span>    EXPECT_EQ(customDash-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a6e9135c6adc741e9a08a133e831039d5">GetChannelId</a>(), 0u);</div>
-<div class="line"><span class="lineno">  390</span>    EXPECT_EQ(customDash-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
-<div class="line"><span class="lineno">  391</span>}</div>
+<div class="line"><span class="lineno">  372</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinTradeOutsideCity = MakeJoinChannelPacket(TEST_CHANNEL_TRADE, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
+<div class="line"><span class="lineno">  373</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinTradeOutsideCity);</div>
+<div class="line"><span class="lineno">  374</span>    EXPECT_EQ(trade-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinWorldDef = MakeJoinChannelPacket(TEST_CHANNEL_WORLD_DEFENSE, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
+<div class="line"><span class="lineno">  377</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinWorldDef);</div>
+<div class="line"><span class="lineno">  378</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* worldDef = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;WorldDefense&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  379</span>    ASSERT_NE(worldDef, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  380</span>    EXPECT_EQ(worldDef-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a39fa86848d489a0a39a059861718b3de">CONFIG_LFG_LOCATION_ALL</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  383</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinLfg = MakeJoinChannelPacket(TEST_CHANNEL_LFG, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
+<div class="line"><span class="lineno">  384</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinLfg);</div>
+<div class="line"><span class="lineno">  385</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* <a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a> = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;LookingForGroup&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  386</span>    ASSERT_NE(<a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  387</span>    EXPECT_EQ(<a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>-&gt;GetNumPlayers(), 1u);</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinCustomDash = MakeJoinChannelPacket(0, <span class="stringliteral">&quot;my-guild-chat&quot;</span>);</div>
+<div class="line"><span class="lineno">  390</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinCustomDash);</div>
+<div class="line"><span class="lineno">  391</span>    <a class="code hl_class" href="../../d2/d48/classChannel.html">Channel</a>* customDash = cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(<span class="stringliteral">&quot;my-guild-chat&quot;</span>, PlayerB, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  392</span>    ASSERT_NE(customDash, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  393</span>    EXPECT_EQ(customDash-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#a6e9135c6adc741e9a08a133e831039d5">GetChannelId</a>(), 0u);</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(customDash-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 1u);</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a39fa86848d489a0a39a059861718b3de"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a39fa86848d489a0a39a059861718b3de">CONFIG_LFG_LOCATION_ALL</a></div><div class="ttdeci">@ CONFIG_LFG_LOCATION_ALL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:119</div></div>
 <div class="ttc" id="anamespacelfg_html"><div class="ttname"><a href="../../de/d72/namespacelfg.html">lfg</a></div><div class="ttdef"><b>Definition</b> LFG.cpp:23</div></div>
 </div><!-- fragment -->
@@ -569,27 +569,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  330</span>{</div>
-<div class="line"><span class="lineno">  331</span>    PlayerB-&gt;setTeamId(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
-<div class="line"><span class="lineno">  332</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
-<div class="line"><span class="lineno">  333</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  334</span> </div>
-<div class="line"><span class="lineno">  335</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; reserved : {</div>
-<div class="line"><span class="lineno">  336</span>        std::string(<span class="stringliteral">&quot;General - Westfall&quot;</span>),</div>
-<div class="line"><span class="lineno">  337</span>        std::string(<span class="stringliteral">&quot;G\xC3\xA9n\xC3\xA9ral - Marche de l&#39;Ouest&quot;</span>),</div>
-<div class="line"><span class="lineno">  338</span>        std::string(<span class="stringliteral">&quot;LookingForGroup&quot;</span>),</div>
-<div class="line"><span class="lineno">  339</span>        std::string(<span class="stringliteral">&quot;WorldDefense&quot;</span>) })</div>
-<div class="line"><span class="lineno">  340</span>    {</div>
-<div class="line"><span class="lineno">  341</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinZero = MakeJoinChannelPacket(0, reserved);</div>
-<div class="line"><span class="lineno">  342</span>        PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinZero);</div>
-<div class="line"><span class="lineno">  343</span>        EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(reserved, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>) &lt;&lt; reserved;</div>
-<div class="line"><span class="lineno">  344</span>    }</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>    EXPECT_TRUE(ChannelNotifyCapture::Events.empty());</div>
-<div class="line"><span class="lineno">  347</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  332</span>{</div>
+<div class="line"><span class="lineno">  333</span>    PlayerB-&gt;setTeamId(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
+<div class="line"><span class="lineno">  334</span>    <a class="code hl_class" href="../../dd/dec/classChannelMgr.html">ChannelMgr</a>* cMgr = <a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a62fd837572c3c88d8848115c98587401">ChannelMgr::forTeam</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
+<div class="line"><span class="lineno">  335</span>    ASSERT_NE(cMgr, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; reserved : {</div>
+<div class="line"><span class="lineno">  338</span>        std::string(<span class="stringliteral">&quot;General - Westfall&quot;</span>),</div>
+<div class="line"><span class="lineno">  339</span>        std::string(<span class="stringliteral">&quot;G\xC3\xA9n\xC3\xA9ral - Marche de l&#39;Ouest&quot;</span>),</div>
+<div class="line"><span class="lineno">  340</span>        std::string(<span class="stringliteral">&quot;LookingForGroup&quot;</span>),</div>
+<div class="line"><span class="lineno">  341</span>        std::string(<span class="stringliteral">&quot;WorldDefense&quot;</span>) })</div>
+<div class="line"><span class="lineno">  342</span>    {</div>
+<div class="line"><span class="lineno">  343</span>        ChannelNotifyCapture::Events.clear();</div>
+<div class="line"><span class="lineno">  344</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> joinZero = MakeJoinChannelPacket(0, reserved);</div>
+<div class="line"><span class="lineno">  345</span>        PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinZero);</div>
+<div class="line"><span class="lineno">  346</span>        EXPECT_EQ(cMgr-&gt;<a class="code hl_function" href="../../dd/dec/classChannelMgr.html#a89dbd4095eeeb79ae59947beb2d2cd17">GetChannel</a>(reserved, PlayerB, <span class="keyword">false</span>), <span class="keyword">nullptr</span>) &lt;&lt; reserved;</div>
+<div class="line"><span class="lineno">  347</span>        ASSERT_EQ(ChannelNotifyCapture::Events.size(), 1u) &lt;&lt; reserved;</div>
+<div class="line"><span class="lineno">  348</span>        EXPECT_EQ(ChannelNotifyCapture::Events[0].Type, <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048ae1d4ca2da0297cb297d0a49e8181c7b8">CHAT_INVALID_NAME_NOTICE</a>) &lt;&lt; reserved;</div>
+<div class="line"><span class="lineno">  349</span>        EXPECT_EQ(ChannelNotifyCapture::Events[0].ChannelName, reserved);</div>
+<div class="line"><span class="lineno">  350</span>    }</div>
+<div class="line"><span class="lineno">  351</span>}</div>
+<div class="ttc" id="aChannel_8h_html_aef3616afd739965415bc2de73ae61048ae1d4ca2da0297cb297d0a49e8181c7b8"><div class="ttname"><a href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048ae1d4ca2da0297cb297d0a49e8181c7b8">CHAT_INVALID_NAME_NOTICE</a></div><div class="ttdeci">@ CHAT_INVALID_NAME_NOTICE</div><div class="ttdef"><b>Definition</b> Channel.h:61</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a></div><div class="ttdeci">@ TEAM_HORDE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:749</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00203">ChannelMgr::GetChannel()</a>, and <a class="el" href="../../#l00749">TEAM_HORDE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">CHAT_INVALID_NAME_NOTICE</a>, <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00203">ChannelMgr::GetChannel()</a>, and <a class="el" href="../../#l00749">TEAM_HORDE</a>.</p>
 
 </div>
 </div>
@@ -629,10 +632,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  322</span>    PlayerB-&gt;GetSession()-&gt;HandleJoinChannel(joinZero);</div>
 <div class="line"><span class="lineno">  323</span> </div>
 <div class="line"><span class="lineno">  324</span>    EXPECT_EQ(trade-&gt;<a class="code hl_function" href="../../d2/d48/classChannel.html#ad570d93768850b33f99ad8529460c42f">GetNumPlayers</a>(), 0u);</div>
-<div class="line"><span class="lineno">  325</span>    EXPECT_TRUE(ChannelNotifyCapture::Events.empty());</div>
-<div class="line"><span class="lineno">  326</span>}</div>
+<div class="line"><span class="lineno">  325</span>    ASSERT_EQ(ChannelNotifyCapture::Events.size(), 1u);</div>
+<div class="line"><span class="lineno">  326</span>    EXPECT_EQ(ChannelNotifyCapture::Events[0].Type, <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#aef3616afd739965415bc2de73ae61048ae1d4ca2da0297cb297d0a49e8181c7b8">CHAT_INVALID_NAME_NOTICE</a>);</div>
+<div class="line"><span class="lineno">  327</span>    EXPECT_EQ(ChannelNotifyCapture::Events[0].ChannelName, <span class="stringliteral">&quot;Trade - City&quot;</span>);</div>
+<div class="line"><span class="lineno">  328</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00180">ChannelMgr::GetJoinChannel()</a>, <a class="el" href="../../#l00187">Channel::GetNumPlayers()</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">CHAT_INVALID_NAME_NOTICE</a>, <a class="el" href="../../#l00034">ChannelMgr::forTeam()</a>, <a class="el" href="../../#l00180">ChannelMgr::GetJoinChannel()</a>, <a class="el" href="../../#l00187">Channel::GetNumPlayers()</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
 
 </div>
 </div>
@@ -687,7 +692,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d0/df0/ChannelJoinChecksTest_8cpp.html">ChannelJoinChecksTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 9 2026 19:52:38 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 10 2026 21:52:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

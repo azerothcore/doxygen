@@ -3,6 +3,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "Packets", "dir_958bb27ac81859502ebf5489c092dbc1.html", "dir_958bb27ac81859502ebf5489c092dbc1" ],
     [ "AddonsInfoTest.cpp", "df/d02/AddonsInfoTest_8cpp.html", "df/d02/AddonsInfoTest_8cpp" ],
     [ "AuctionCommandResultTest.cpp", "d6/d33/AuctionCommandResultTest_8cpp.html", "d6/d33/AuctionCommandResultTest_8cpp" ],
+    [ "BuiltInChannelTest.cpp", "de/d36/BuiltInChannelTest_8cpp.html", "de/d36/BuiltInChannelTest_8cpp" ],
     [ "CalendarPermissionsTest.cpp", "da/dbd/CalendarPermissionsTest_8cpp.html", "da/dbd/CalendarPermissionsTest_8cpp" ],
     [ "ChannelJoinChecksTest.cpp", "d0/df0/ChannelJoinChecksTest_8cpp.html", "d0/df0/ChannelJoinChecksTest_8cpp" ],
     [ "CharScreenGuardsTest.cpp", "d9/d98/CharScreenGuardsTest_8cpp.html", "d9/d98/CharScreenGuardsTest_8cpp" ],
@@ -11,7 +12,10 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "ClearChannelWatchTest.cpp", "d2/d09/ClearChannelWatchTest_8cpp.html", "d2/d09/ClearChannelWatchTest_8cpp" ],
     [ "ComplainPacketsTest.cpp", "d7/df9/ComplainPacketsTest_8cpp.html", "d7/df9/ComplainPacketsTest_8cpp" ],
     [ "EmbeddedMovementTest.cpp", "d2/d8a/EmbeddedMovementTest_8cpp.html", "d2/d8a/EmbeddedMovementTest_8cpp" ],
+    [ "EquipmentSetHandlersTest.cpp", "db/db0/EquipmentSetHandlersTest_8cpp.html", "db/db0/EquipmentSetHandlersTest_8cpp" ],
     [ "FriendStatusTest.cpp", "da/d45/FriendStatusTest_8cpp.html", "da/d45/FriendStatusTest_8cpp" ],
+    [ "GroupCancelTest.cpp", "d8/d47/GroupCancelTest_8cpp.html", "d8/d47/GroupCancelTest_8cpp" ],
+    [ "InvalidatePlayerTest.cpp", "d7/d3a/InvalidatePlayerTest_8cpp.html", "d7/d3a/InvalidatePlayerTest_8cpp" ],
     [ "ItemPacketsTest.cpp", "d7/d1f/ItemPacketsTest_8cpp.html", "d7/d1f/ItemPacketsTest_8cpp" ],
     [ "LFGPacketsTest.cpp", "d6/da7/LFGPacketsTest_8cpp.html", "d6/da7/LFGPacketsTest_8cpp" ],
     [ "MultiLineNotificationTest.cpp", "da/d13/MultiLineNotificationTest_8cpp.html", "da/d13/MultiLineNotificationTest_8cpp" ],
@@ -26,5 +30,6 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "SpellPacketValidationTest.cpp", "d1/dcb/SpellPacketValidationTest_8cpp.html", "d1/dcb/SpellPacketValidationTest_8cpp" ],
     [ "SpiritHealerChecksTest.cpp", "da/d0c/SpiritHealerChecksTest_8cpp.html", "da/d0c/SpiritHealerChecksTest_8cpp" ],
     [ "TradeAcceptChecksTest.cpp", "d8/d61/TradeAcceptChecksTest_8cpp.html", "d8/d61/TradeAcceptChecksTest_8cpp" ],
+    [ "WhoListMatchingTest.cpp", "d9/d66/WhoListMatchingTest_8cpp.html", "d9/d66/WhoListMatchingTest_8cpp" ],
     [ "WorldTeleportPacketsTest.cpp", "de/d91/WorldTeleportPacketsTest_8cpp.html", "de/d91/WorldTeleportPacketsTest_8cpp" ]
 ];

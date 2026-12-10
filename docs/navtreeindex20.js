@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"d0/dc7/classboss__sindragosa.html#a005a6da9f4f9690416a108872b3c2b36":[7,0,717,2],
+"d0/dc7/classboss__sindragosa.html#af5cdf4798b8b87467fa45dbda7fcbee1":[7,0,717,1],
+"d0/dc7/classwdt__MAIN.html":[7,0,4751],
+"d0/dc7/classwdt__MAIN.html#a0657c323732de8d83b9c360c1dd03b61":[7,0,4751,4],
 "d0/dc7/classwdt__MAIN.html#a6b755c9e341918d05105d993391429c6":[7,0,4751,1],
 "d0/dc7/classwdt__MAIN.html#a797c02773dd470a318474c7ef033ba7c":[7,0,4751,5],
 "d0/dc7/classwdt__MAIN.html#abe28c39e8856412c4fb182baab3218f0":[7,0,4751,2],
@@ -233,21 +237,17 @@ var NAVTREEINDEX20 =
 "d0/dd4/classspell__black__temple__bloodbolt.html#a2b46490b70bf93effb7379686e648618":[7,0,2739,0],
 "d0/dd4/classspell__black__temple__bloodbolt.html#a5030d071372ef12663f6a75be637476e":[7,0,2739,1],
 "d0/dd4/classspell__black__temple__bloodbolt.html#aa15afaa9990f29a9e71c1d6395d5de12":[7,0,2739,2],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html":[7,0,0,61],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html":[5,0,0,73],
+"d0/dd4/structAcore_1_1GameObjectSearcher.html":[7,0,0,61],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#a1105dd396e4fe8c366fc453b5a4bec02":[5,0,0,73,2],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#a1105dd396e4fe8c366fc453b5a4bec02":[7,0,0,61,2],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#a16685c62e1e69fdc5df55b2b3920a579":[7,0,0,61,1],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#a16685c62e1e69fdc5df55b2b3920a579":[5,0,0,73,1],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#a6625a6afd81bea2f9cdd10fad6d4a5a4":[7,0,0,61,0],
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#a16685c62e1e69fdc5df55b2b3920a579":[7,0,0,61,1],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#a6625a6afd81bea2f9cdd10fad6d4a5a4":[5,0,0,73,0],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#a71152e100ea7c72eceb5cda470d5a2f3":[7,0,0,61,3],
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#a6625a6afd81bea2f9cdd10fad6d4a5a4":[7,0,0,61,0],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#a71152e100ea7c72eceb5cda470d5a2f3":[5,0,0,73,3],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#ac11e036da088f6e62556c42965530040":[7,0,0,61,5],
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#a71152e100ea7c72eceb5cda470d5a2f3":[7,0,0,61,3],
 "d0/dd4/structAcore_1_1GameObjectSearcher.html#ac11e036da088f6e62556c42965530040":[5,0,0,73,5],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#ad1c14442e0f1b5d9ee43639077c75876":[5,0,0,73,4],
-"d0/dd4/structAcore_1_1GameObjectSearcher.html#ad1c14442e0f1b5d9ee43639077c75876":[7,0,0,61,4],
-"d0/dd5/boss__lady__vashj_8cpp.html":[8,0,0,0,1,3,7,2,0,2],
-"d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,7,2,0,2,9],
-"d0/dd5/boss__lady__vashj_8cpp.html#a16774215bba3b38580ea51987d64cff1a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,7,2,0,2,9,7]
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#ac11e036da088f6e62556c42965530040":[7,0,0,61,5],
+"d0/dd4/structAcore_1_1GameObjectSearcher.html#ad1c14442e0f1b5d9ee43639077c75876":[7,0,0,61,4]
 };

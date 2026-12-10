@@ -112,6 +112,7 @@ $(document).ready(function(){initNavTree('dc/d79/classSocialMgr.html','../../');
 <a href="#pri-types">Private Types</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="../../df/dd5/classSocialMgr-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">SocialMgr Class Reference</div></div>
 </div><!--header-->
@@ -150,11 +151,22 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:a3cff8262ce10d2e8c8c38dc834230545"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef859e6c923a6ba4bb7ac0049f17463d" id="r_aef859e6c923a6ba4bb7ac0049f17463d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#aef859e6c923a6ba4bb7ac0049f17463d">~SocialMgr</a> ()</td></tr>
 <tr class="separator:aef859e6c923a6ba4bb7ac0049f17463d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31f30d2325ce271cc3f170e1dec622b8" id="r_a31f30d2325ce271cc3f170e1dec622b8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#a31f30d2325ce271cc3f170e1dec622b8">AddFriendLister</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;listerGuid, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;friendGuid)</td></tr>
+<tr class="separator:a31f30d2325ce271cc3f170e1dec622b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae78f819eff9a92bf8316df3ca639518" id="r_aae78f819eff9a92bf8316df3ca639518"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#aae78f819eff9a92bf8316df3ca639518">RemoveFriendLister</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;listerGuid, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;friendGuid)</td></tr>
+<tr class="separator:aae78f819eff9a92bf8316df3ca639518"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a2f8a276598ad01d350aa245fcef82a7a" id="r_a2f8a276598ad01d350aa245fcef82a7a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d79/classSocialMgr.html#a2b80fa18a6f1ed54fda7719867f45ebd">SocialMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a></td></tr>
 <tr class="separator:a2f8a276598ad01d350aa245fcef82a7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a709aeed891d7e3e5cbac9d8f6c464503" id="r_a709aeed891d7e3e5cbac9d8f6c464503"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, std::unordered_set&lt; <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a></td></tr>
+<tr class="separator:a709aeed891d7e3e5cbac9d8f6c464503"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a4ec316bc6fd94363182130f797cf6ea1" id="r_a4ec316bc6fd94363182130f797cf6ea1"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d79/classSocialMgr.html#a4ec316bc6fd94363182130f797cf6ea1">PlayerSocial</a></td></tr>
+<tr class="separator:a4ec316bc6fd94363182130f797cf6ea1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Member Typedef Documentation</h2>
@@ -203,8 +215,8 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  205</span>{</div>
-<div class="line"><span class="lineno">  206</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  295</span>{</div>
+<div class="line"><span class="lineno">  296</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -230,12 +242,59 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  209</span>{</div>
-<div class="line"><span class="lineno">  210</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>{</div>
+<div class="line"><span class="lineno">  300</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a31f30d2325ce271cc3f170e1dec622b8" name="a31f30d2325ce271cc3f170e1dec622b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31f30d2325ce271cc3f170e1dec622b8">&#9670;&#160;</a></span>AddFriendLister()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SocialMgr::AddFriendLister </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;&#160;</td>
+          <td class="paramname"><em>listerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;&#160;</td>
+          <td class="paramname"><em>friendGuid</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  309</span>{</div>
+<div class="line"><span class="lineno">  310</span>    <span class="keywordflow">if</span> (!listerGuid || !friendGuid)</div>
+<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  312</span> </div>
+<div class="line"><span class="lineno">  313</span>    <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>[friendGuid].insert(listerGuid);</div>
+<div class="line"><span class="lineno">  314</span>}</div>
+<div class="ttc" id="aclassSocialMgr_html_a709aeed891d7e3e5cbac9d8f6c464503"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">SocialMgr::_friendListers</a></div><div class="ttdeci">std::unordered_map&lt; ObjectGuid, std::unordered_set&lt; ObjectGuid &gt; &gt; _friendListers</div><div class="ttdef"><b>Definition</b> SocialMgr.h:151</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00151">_friendListers</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00464">LoadFromDB()</a>.</p>
+
+</div>
+</div>
 <a id="a55b35ea17ebfea4ff31710186b87865f" name="a55b35ea17ebfea4ff31710186b87865f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a55b35ea17ebfea4ff31710186b87865f">&#9670;&#160;</a></span>BroadcastToFriendListers()</h2>
 
@@ -261,58 +320,25 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  309</span>{</div>
-<div class="line"><span class="lineno">  310</span>    <span class="keywordflow">if</span> (!player)</div>
-<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  312</span> </div>
-<div class="line"><span class="lineno">  313</span>    <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> teamId = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>();</div>
-<div class="line"><span class="lineno">  314</span>    <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a> gmLevelInWhoList = <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a>(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca">CONFIG_GM_LEVEL_IN_WHO_LIST</a>));</div>
-<div class="line"><span class="lineno">  315</span> </div>
-<div class="line"><span class="lineno">  316</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr : <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>)</div>
-<div class="line"><span class="lineno">  317</span>    {</div>
-<div class="line"><span class="lineno">  318</span>        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr2 = itr.second.m_playerSocialMap.find(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  319</span>        <span class="keywordflow">if</span> (itr2 != itr.second.m_playerSocialMap.end() &amp;&amp; (itr2-&gt;second.Flags &amp; <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>))</div>
-<div class="line"><span class="lineno">  320</span>        {</div>
-<div class="line"><span class="lineno">  321</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* pFriend = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a9ede56180a13f102ad195136eadb97ee">ObjectAccessor::FindPlayer</a>(itr.first);</div>
-<div class="line"><span class="lineno">  322</span>            <span class="keywordflow">if</span> (!pFriend)</div>
-<div class="line"><span class="lineno">  323</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  324</span> </div>
-<div class="line"><span class="lineno">  325</span>            <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>();</div>
-<div class="line"><span class="lineno">  326</span>            <span class="comment">// PLAYER see his team only and PLAYER can&#39;t see MODERATOR, GAME MASTER, ADMINISTRATOR characters</span></div>
-<div class="line"><span class="lineno">  327</span>            <span class="comment">// MODERATOR, GAME MASTER, ADMINISTRATOR can see all</span></div>
-<div class="line"><span class="lineno">  328</span>            <span class="keywordflow">if</span> (!session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>) &amp;&amp; player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">GetSecurity</a>() &gt; gmLevelInWhoList)</div>
-<div class="line"><span class="lineno">  329</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  330</span> </div>
-<div class="line"><span class="lineno">  331</span>            <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>() != teamId &amp;&amp; !session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>))</div>
-<div class="line"><span class="lineno">  332</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>            <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aa88ab08ee98b707c9db24ec8642379f7">IsVisibleGloballyFor</a>(pFriend))</div>
-<div class="line"><span class="lineno">  335</span>                pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(packet);</div>
-<div class="line"><span class="lineno">  336</span>        }</div>
-<div class="line"><span class="lineno">  337</span>    }</div>
-<div class="line"><span class="lineno">  338</span>}</div>
-<div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a></div><div class="ttdeci">AccountTypes</div><div class="ttdef"><b>Definition</b> Common.h:56</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a></div><div class="ttdeci">TeamId</div><div class="ttdef"><b>Definition</b> SharedDefines.h:747</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a></div><div class="ttdeci">@ SOCIAL_FLAG_FRIEND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:39</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca">CONFIG_GM_LEVEL_IN_WHO_LIST</a></div><div class="ttdeci">@ CONFIG_GM_LEVEL_IN_WHO_LIST</div><div class="ttdef"><b>Definition</b> WorldConfig.h:219</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  450</span>{</div>
+<div class="line"><span class="lineno">  451</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno">  452</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  453</span> </div>
+<div class="line"><span class="lineno">  454</span>    <span class="keyword">auto</span> <span class="keyword">const</span> listerItr = <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.find(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  455</span>    <span class="keywordflow">if</span> (listerItr == <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.end())</div>
+<div class="line"><span class="lineno">  456</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>    ForEachVisibleFriendLister(listerItr-&gt;second, player, [packet](<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* lister)</div>
+<div class="line"><span class="lineno">  459</span>    {</div>
+<div class="line"><span class="lineno">  460</span>        lister-&gt;SendDirectMessage(packet);</div>
+<div class="line"><span class="lineno">  461</span>    });</div>
+<div class="line"><span class="lineno">  462</span>}</div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 <div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1078</div></div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5836</div></div>
-<div class="ttc" id="aclassPlayer_html_a4874f5c152e187c381c2a349f16aa0d4"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">Player::GetTeamId</a></div><div class="ttdeci">TeamId GetTeamId(bool original=false) const</div><div class="ttdef"><b>Definition</b> Player.h:2129</div></div>
-<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2018</div></div>
-<div class="ttc" id="aclassPlayer_html_aa88ab08ee98b707c9db24ec8642379f7"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aa88ab08ee98b707c9db24ec8642379f7">Player::IsVisibleGloballyFor</a></div><div class="ttdeci">bool IsVisibleGloballyFor(Player const *player) const</div><div class="ttdef"><b>Definition</b> Player.cpp:11523</div></div>
-<div class="ttc" id="aclassSocialMgr_html_a2f8a276598ad01d350aa245fcef82a7a"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">SocialMgr::m_socialMap</a></div><div class="ttdeci">SocialMap m_socialMap</div><div class="ttdef"><b>Definition</b> SocialMgr.h:145</div></div>
-<div class="ttc" id="aclassWorldSession_html"><div class="ttname"><a href="../../d8/d74/classWorldSession.html">WorldSession</a></div><div class="ttdoc">Player session in the World.</div><div class="ttdef"><b>Definition</b> WorldSession.h:437</div></div>
-<div class="ttc" id="aclassWorldSession_html_a38f29ba7dc5216093dd812cf3e7861df"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">WorldSession::GetSecurity</a></div><div class="ttdeci">AccountTypes GetSecurity() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:499</div></div>
-<div class="ttc" id="aclassWorldSession_html_a9ab658193351b87ad3a277fafe2ef2e1"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">WorldSession::HasPermission</a></div><div class="ttdeci">bool HasPermission(uint32 permissionId)</div><div class="ttdef"><b>Definition</b> WorldSession.cpp:1824</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
-<div class="ttc" id="anamespaceObjectAccessor_html_a9ede56180a13f102ad195136eadb97ee"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a9ede56180a13f102ad195136eadb97ee">ObjectAccessor::FindPlayer</a></div><div class="ttdeci">Player * FindPlayer(ObjectGuid const guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:269</div></div>
-<div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a></div><div class="ttdeci">@ RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</div><div class="ttdef"><b>Definition</b> RBAC.h:86</div></div>
-<div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a></div><div class="ttdeci">@ RBAC_PERM_TWO_SIDE_WHO_LIST</div><div class="ttdef"><b>Definition</b> RBAC.h:79</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00219">CONFIG_GM_LEVEL_IN_WHO_LIST</a>, <a class="el" href="../../#l00269">ObjectAccessor::FindPlayer()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00499">WorldSession::GetSecurity()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l02129">Player::GetTeamId()</a>, <a class="el" href="../../#l01824">WorldSession::HasPermission()</a>, <a class="el" href="../../#l11523">Player::IsVisibleGloballyFor()</a>, <a class="el" href="../../#l00145">m_socialMap</a>, <a class="el" href="../../#l00079">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>, <a class="el" href="../../#l00086">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>, <a class="el" href="../../#l05836">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00039">SOCIAL_FLAG_FRIEND</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">_friendListers</a>, and <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00271">SendFriendStatus()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00397">SendFriendStatus()</a>.</p>
 
 </div>
 </div>
@@ -355,72 +381,90 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  219</span>{</div>
-<div class="line"><span class="lineno">  220</span>    <span class="keywordflow">if</span> (!player)</div>
-<div class="line"><span class="lineno">  221</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>;</div>
-<div class="line"><span class="lineno">  224</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">Area</a> = 0;</div>
-<div class="line"><span class="lineno">  225</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">Level</a> = 0;</div>
-<div class="line"><span class="lineno">  226</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">Class</a> = 0;</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a> <span class="keyword">const</span>* social = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>())</div>
-<div class="line"><span class="lineno">  229</span>    {</div>
-<div class="line"><span class="lineno">  230</span>        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr = social-&gt;m_playerSocialMap.find(friendGUID);</div>
-<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">if</span> (itr != social-&gt;m_playerSocialMap.end())</div>
-<div class="line"><span class="lineno">  232</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">Note</a> = itr-&gt;second.Note;</div>
-<div class="line"><span class="lineno">  233</span>    }</div>
-<div class="line"><span class="lineno">  234</span> </div>
-<div class="line"><span class="lineno">  235</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* pFriend = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(friendGUID);</div>
-<div class="line"><span class="lineno">  236</span>    <span class="keywordflow">if</span> (!pFriend || pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a5f0e0c87ce30591b6fc4e9c711fcedd4">IsGMAccount</a>())</div>
-<div class="line"><span class="lineno">  237</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  238</span> </div>
-<div class="line"><span class="lineno">  239</span>    <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> teamId = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>();</div>
-<div class="line"><span class="lineno">  240</span>    <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a> gmLevelInWhoList = <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a>(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca">CONFIG_GM_LEVEL_IN_WHO_LIST</a>));</div>
-<div class="line"><span class="lineno">  241</span> </div>
-<div class="line"><span class="lineno">  242</span>    <span class="comment">// PLAYER see his team only and PLAYER can&#39;t see MODERATOR, GAME MASTER, ADMINISTRATOR characters</span></div>
-<div class="line"><span class="lineno">  243</span>    <span class="comment">// MODERATOR, GAME MASTER, ADMINISTRATOR can see all</span></div>
-<div class="line"><span class="lineno">  244</span>    <span class="keywordflow">if</span> (!player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>) &amp;&amp;</div>
-<div class="line"><span class="lineno">  245</span>        pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">GetSecurity</a>() &gt; gmLevelInWhoList)</div>
-<div class="line"><span class="lineno">  246</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  247</span> </div>
-<div class="line"><span class="lineno">  248</span>    <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>() != teamId &amp;&amp; !player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>))</div>
-<div class="line"><span class="lineno">  249</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aa88ab08ee98b707c9db24ec8642379f7">IsVisibleGloballyFor</a>(player))</div>
-<div class="line"><span class="lineno">  252</span>    {</div>
-<div class="line"><span class="lineno">  253</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a>;</div>
-<div class="line"><span class="lineno">  254</span>        <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ad372accc95ab6fb468c784bad6acee86">isAFK</a>())</div>
-<div class="line"><span class="lineno">  255</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a>;</div>
-<div class="line"><span class="lineno">  256</span>        <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab30ba59ac679fdc6ef38e4c85e708b44">isDND</a>())</div>
-<div class="line"><span class="lineno">  257</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a>;</div>
-<div class="line"><span class="lineno">  258</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">Area</a> = pFriend-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ad498d690fbe69bb99a8a2ffdcb2f5169">GetZoneId</a>();</div>
-<div class="line"><span class="lineno">  259</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">Level</a> = pFriend-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>();</div>
-<div class="line"><span class="lineno">  260</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">Class</a> = pFriend-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>();</div>
-<div class="line"><span class="lineno">  261</span>    }</div>
-<div class="line"><span class="lineno">  262</span>}</div>
-<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a></div><div class="ttdeci">@ FRIEND_STATUS_AFK</div><div class="ttdef"><b>Definition</b> SocialMgr.h:32</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a></div><div class="ttdeci">@ FRIEND_STATUS_DND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:33</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:30</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:31</div></div>
-<div class="ttc" id="aclassPlayerSocial_html"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:101</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  341</span>{</div>
+<div class="line"><span class="lineno">  342</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno">  343</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>;</div>
+<div class="line"><span class="lineno">  346</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">Area</a> = 0;</div>
+<div class="line"><span class="lineno">  347</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">Level</a> = 0;</div>
+<div class="line"><span class="lineno">  348</span>    friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">Class</a> = 0;</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a> <span class="keyword">const</span>* social = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">GetSocial</a>())</div>
+<div class="line"><span class="lineno">  351</span>    {</div>
+<div class="line"><span class="lineno">  352</span>        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr = social-&gt;m_playerSocialMap.find(friendGUID);</div>
+<div class="line"><span class="lineno">  353</span>        <span class="keywordflow">if</span> (itr != social-&gt;m_playerSocialMap.end())</div>
+<div class="line"><span class="lineno">  354</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">Note</a> = itr-&gt;second.Note;</div>
+<div class="line"><span class="lineno">  355</span>    }</div>
+<div class="line"><span class="lineno">  356</span> </div>
+<div class="line"><span class="lineno">  357</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* pFriend = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(friendGUID);</div>
+<div class="line"><span class="lineno">  358</span>    <span class="keywordflow">if</span> (!pFriend || pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a5f0e0c87ce30591b6fc4e9c711fcedd4">IsGMAccount</a>())</div>
+<div class="line"><span class="lineno">  359</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a> teamId = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>();</div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a> gmLevelInWhoList = <a class="code hl_enumeration" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a>(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca">CONFIG_GM_LEVEL_IN_WHO_LIST</a>));</div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>    <span class="comment">// PLAYER see his team only and PLAYER can&#39;t see MODERATOR, GAME MASTER, ADMINISTRATOR characters</span></div>
+<div class="line"><span class="lineno">  365</span>    <span class="comment">// MODERATOR, GAME MASTER, ADMINISTRATOR can see all</span></div>
+<div class="line"><span class="lineno">  366</span>    <span class="keywordflow">if</span> (!player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>) &amp;&amp;</div>
+<div class="line"><span class="lineno">  367</span>        pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">GetSecurity</a>() &gt; gmLevelInWhoList)</div>
+<div class="line"><span class="lineno">  368</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  369</span> </div>
+<div class="line"><span class="lineno">  370</span>    <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">GetTeamId</a>() != teamId &amp;&amp; !player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">HasPermission</a>(<a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>))</div>
+<div class="line"><span class="lineno">  371</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  372</span> </div>
+<div class="line"><span class="lineno">  373</span>    <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aa88ab08ee98b707c9db24ec8642379f7">IsVisibleGloballyFor</a>(player))</div>
+<div class="line"><span class="lineno">  374</span>    {</div>
+<div class="line"><span class="lineno">  375</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a>;</div>
+<div class="line"><span class="lineno">  376</span>        <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ad372accc95ab6fb468c784bad6acee86">isAFK</a>())</div>
+<div class="line"><span class="lineno">  377</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a>;</div>
+<div class="line"><span class="lineno">  378</span>        <span class="keywordflow">if</span> (pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab30ba59ac679fdc6ef38e4c85e708b44">isDND</a>())</div>
+<div class="line"><span class="lineno">  379</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a>;</div>
+<div class="line"><span class="lineno">  380</span> </div>
+<div class="line"><span class="lineno">  381</span>        <span class="keywordflow">if</span> (AreAccountsRafLinked(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>(), pFriend-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()))</div>
+<div class="line"><span class="lineno">  382</span>            friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> = <a class="code hl_enumeration" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104">FriendStatus</a>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>) | <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a>);</div>
+<div class="line"><span class="lineno">  383</span> </div>
+<div class="line"><span class="lineno">  384</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">Area</a> = pFriend-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ad498d690fbe69bb99a8a2ffdcb2f5169">GetZoneId</a>();</div>
+<div class="line"><span class="lineno">  385</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">Level</a> = pFriend-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>();</div>
+<div class="line"><span class="lineno">  386</span>        friendInfo.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">Class</a> = pFriend-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>();</div>
+<div class="line"><span class="lineno">  387</span>    }</div>
+<div class="line"><span class="lineno">  388</span>}</div>
+<div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7">AccountTypes</a></div><div class="ttdeci">AccountTypes</div><div class="ttdef"><b>Definition</b> Common.h:56</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865">TeamId</a></div><div class="ttdeci">TeamId</div><div class="ttdef"><b>Definition</b> SharedDefines.h:747</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104">FriendStatus</a></div><div class="ttdeci">FriendStatus</div><div class="ttdef"><b>Definition</b> SocialMgr.h:31</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c42a146ed5ab2e2bcbd13d97c5758cb">FRIEND_STATUS_RAF</a></div><div class="ttdeci">@ FRIEND_STATUS_RAF</div><div class="ttdef"><b>Definition</b> SocialMgr.h:36</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a6c9b961dd0ede1a38e8c396c8bca4710">FRIEND_STATUS_AFK</a></div><div class="ttdeci">@ FRIEND_STATUS_AFK</div><div class="ttdef"><b>Definition</b> SocialMgr.h:34</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104a92eb4c542ce8c83e92fac0bc11257b10">FRIEND_STATUS_DND</a></div><div class="ttdeci">@ FRIEND_STATUS_DND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:35</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:32</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104af68a6671b04623c1cef7abcf00bbea31">FRIEND_STATUS_ONLINE</a></div><div class="ttdeci">@ FRIEND_STATUS_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:33</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acda928b24f31ffa5a03deaae20f0bbca">CONFIG_GM_LEVEL_IN_WHO_LIST</a></div><div class="ttdeci">@ CONFIG_GM_LEVEL_IN_WHO_LIST</div><div class="ttdef"><b>Definition</b> WorldConfig.h:219</div></div>
+<div class="ttc" id="aclassPlayerSocial_html"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:103</div></div>
+<div class="ttc" id="aclassPlayer_html_a4874f5c152e187c381c2a349f16aa0d4"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a4874f5c152e187c381c2a349f16aa0d4">Player::GetTeamId</a></div><div class="ttdeci">TeamId GetTeamId(bool original=false) const</div><div class="ttdef"><b>Definition</b> Player.h:2131</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2018</div></div>
+<div class="ttc" id="aclassPlayer_html_aa88ab08ee98b707c9db24ec8642379f7"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aa88ab08ee98b707c9db24ec8642379f7">Player::IsVisibleGloballyFor</a></div><div class="ttdeci">bool IsVisibleGloballyFor(Player const *player) const</div><div class="ttdef"><b>Definition</b> Player.cpp:11548</div></div>
 <div class="ttc" id="aclassPlayer_html_ab30ba59ac679fdc6ef38e4c85e708b44"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab30ba59ac679fdc6ef38e4c85e708b44">Player::isDND</a></div><div class="ttdeci">bool isDND() const</div><div class="ttdef"><b>Definition</b> Player.h:1145</div></div>
 <div class="ttc" id="aclassPlayer_html_ac0a2e3d06c31e2d9286edca3ffcaf74d"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac0a2e3d06c31e2d9286edca3ffcaf74d">Player::GetSocial</a></div><div class="ttdeci">PlayerSocial * GetSocial()</div><div class="ttdef"><b>Definition</b> Player.h:1151</div></div>
 <div class="ttc" id="aclassPlayer_html_ad372accc95ab6fb468c784bad6acee86"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ad372accc95ab6fb468c784bad6acee86">Player::isAFK</a></div><div class="ttdeci">bool isAFK() const</div><div class="ttdef"><b>Definition</b> Player.h:1144</div></div>
 <div class="ttc" id="aclassUnit_html_a58a507ebe628930b8a506144b364d84b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">Unit::getClass</a></div><div class="ttdeci">uint8 getClass() const</div><div class="ttdef"><b>Definition</b> Unit.h:849</div></div>
 <div class="ttc" id="aclassUnit_html_af4767dc4f1480f7c0527db4efe2643d9"><div class="ttname"><a href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">Unit::GetLevel</a></div><div class="ttdeci">uint8 GetLevel() const</div><div class="ttdef"><b>Definition</b> Unit.h:1117</div></div>
 <div class="ttc" id="aclassWorldObject_html_ad498d690fbe69bb99a8a2ffdcb2f5169"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ad498d690fbe69bb99a8a2ffdcb2f5169">WorldObject::GetZoneId</a></div><div class="ttdeci">uint32 GetZoneId() const</div><div class="ttdef"><b>Definition</b> Object.cpp:3185</div></div>
+<div class="ttc" id="aclassWorldSession_html_a38f29ba7dc5216093dd812cf3e7861df"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">WorldSession::GetSecurity</a></div><div class="ttdeci">AccountTypes GetSecurity() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:499</div></div>
 <div class="ttc" id="aclassWorldSession_html_a5f0e0c87ce30591b6fc4e9c711fcedd4"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a5f0e0c87ce30591b6fc4e9c711fcedd4">WorldSession::IsGMAccount</a></div><div class="ttdeci">bool IsGMAccount() const</div><div class="ttdef"><b>Definition</b> WorldSession.cpp:226</div></div>
+<div class="ttc" id="aclassWorldSession_html_a9ab658193351b87ad3a277fafe2ef2e1"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9ab658193351b87ad3a277fafe2ef2e1">WorldSession::HasPermission</a></div><div class="ttdeci">bool HasPermission(uint32 permissionId)</div><div class="ttdef"><b>Definition</b> WorldSession.cpp:1828</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a354f7e7aaf4b12d6ad8fe8ef6291eaa0"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a></div><div class="ttdeci">Player * FindConnectedPlayer(ObjectGuid const guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:281</div></div>
-<div class="ttc" id="astructFriendInfo_html_a380f11d65b34e1e598b7861987cecfe6"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">FriendInfo::Status</a></div><div class="ttdeci">FriendStatus Status</div><div class="ttdef"><b>Definition</b> SocialMgr.h:49</div></div>
-<div class="ttc" id="astructFriendInfo_html_a70d9a74f4587f648db5bf49b61091213"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">FriendInfo::Level</a></div><div class="ttdeci">uint8 Level</div><div class="ttdef"><b>Definition</b> SocialMgr.h:52</div></div>
-<div class="ttc" id="astructFriendInfo_html_a8b797fcfda05d52d4297f32e458be519"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">FriendInfo::Class</a></div><div class="ttdeci">uint8 Class</div><div class="ttdef"><b>Definition</b> SocialMgr.h:53</div></div>
-<div class="ttc" id="astructFriendInfo_html_aa9aea70eba08de460ff9cc5c622ca75f"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">FriendInfo::Note</a></div><div class="ttdeci">std::string Note</div><div class="ttdef"><b>Definition</b> SocialMgr.h:54</div></div>
-<div class="ttc" id="astructFriendInfo_html_adf16884b55545ed9302dbb54d653867b"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">FriendInfo::Area</a></div><div class="ttdeci">uint32 Area</div><div class="ttdef"><b>Definition</b> SocialMgr.h:51</div></div>
+<div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a7fd46771f73c39740ee899fd3f17df5d">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a></div><div class="ttdeci">@ RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</div><div class="ttdef"><b>Definition</b> RBAC.h:86</div></div>
+<div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ad954e4611d687fd5e5254c8187c8edee">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a></div><div class="ttdeci">@ RBAC_PERM_TWO_SIDE_WHO_LIST</div><div class="ttdef"><b>Definition</b> RBAC.h:79</div></div>
+<div class="ttc" id="astructFriendInfo_html_a380f11d65b34e1e598b7861987cecfe6"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">FriendInfo::Status</a></div><div class="ttdeci">FriendStatus Status</div><div class="ttdef"><b>Definition</b> SocialMgr.h:51</div></div>
+<div class="ttc" id="astructFriendInfo_html_a70d9a74f4587f648db5bf49b61091213"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">FriendInfo::Level</a></div><div class="ttdeci">uint8 Level</div><div class="ttdef"><b>Definition</b> SocialMgr.h:54</div></div>
+<div class="ttc" id="astructFriendInfo_html_a8b797fcfda05d52d4297f32e458be519"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">FriendInfo::Class</a></div><div class="ttdeci">uint8 Class</div><div class="ttdef"><b>Definition</b> SocialMgr.h:55</div></div>
+<div class="ttc" id="astructFriendInfo_html_aa9aea70eba08de460ff9cc5c622ca75f"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">FriendInfo::Note</a></div><div class="ttdeci">std::string Note</div><div class="ttdef"><b>Definition</b> SocialMgr.h:56</div></div>
+<div class="ttc" id="astructFriendInfo_html_adf16884b55545ed9302dbb54d653867b"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">FriendInfo::Area</a></div><div class="ttdeci">uint32 Area</div><div class="ttdef"><b>Definition</b> SocialMgr.h:53</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FriendInfo::Area</a>, <a class="el" href="../../#l00053">FriendInfo::Class</a>, <a class="el" href="../../#l00219">CONFIG_GM_LEVEL_IN_WHO_LIST</a>, <a class="el" href="../../#l00281">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00032">FRIEND_STATUS_AFK</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_DND</a>, <a class="el" href="../../#l00030">FRIEND_STATUS_OFFLINE</a>, <a class="el" href="../../#l00031">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00849">Unit::getClass()</a>, <a class="el" href="../../#l01117">Unit::GetLevel()</a>, <a class="el" href="../../#l00499">WorldSession::GetSecurity()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l02129">Player::GetTeamId()</a>, <a class="el" href="../../#l03185">WorldObject::GetZoneId()</a>, <a class="el" href="../../#l01824">WorldSession::HasPermission()</a>, <a class="el" href="../../#l01144">Player::isAFK()</a>, <a class="el" href="../../#l01145">Player::isDND()</a>, <a class="el" href="../../#l00226">WorldSession::IsGMAccount()</a>, <a class="el" href="../../#l11523">Player::IsVisibleGloballyFor()</a>, <a class="el" href="../../#l00052">FriendInfo::Level</a>, <a class="el" href="../../#l00054">FriendInfo::Note</a>, <a class="el" href="../../#l00079">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>, <a class="el" href="../../#l00086">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>, <a class="el" href="../../#l00049">FriendInfo::Status</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">FriendInfo::Area</a>, <a class="el" href="../../#l00055">FriendInfo::Class</a>, <a class="el" href="../../#l00219">CONFIG_GM_LEVEL_IN_WHO_LIST</a>, <a class="el" href="../../#l00281">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00034">FRIEND_STATUS_AFK</a>, <a class="el" href="../../#l00035">FRIEND_STATUS_DND</a>, <a class="el" href="../../#l00032">FRIEND_STATUS_OFFLINE</a>, <a class="el" href="../../#l00033">FRIEND_STATUS_ONLINE</a>, <a class="el" href="../../#l00036">FRIEND_STATUS_RAF</a>, <a class="el" href="../../#l00849">Unit::getClass()</a>, <a class="el" href="../../#l01117">Unit::GetLevel()</a>, <a class="el" href="../../#l00499">WorldSession::GetSecurity()</a>, <a class="el" href="../../#l02018">Player::GetSession()</a>, <a class="el" href="../../#l01151">Player::GetSocial()</a>, <a class="el" href="../../#l02131">Player::GetTeamId()</a>, <a class="el" href="../../#l03185">WorldObject::GetZoneId()</a>, <a class="el" href="../../#l01828">WorldSession::HasPermission()</a>, <a class="el" href="../../#l01144">Player::isAFK()</a>, <a class="el" href="../../#l01145">Player::isDND()</a>, <a class="el" href="../../#l00226">WorldSession::IsGMAccount()</a>, <a class="el" href="../../#l11548">Player::IsVisibleGloballyFor()</a>, <a class="el" href="../../#l00054">FriendInfo::Level</a>, <a class="el" href="../../#l00056">FriendInfo::Note</a>, <a class="el" href="../../#l00079">rbac::RBAC_PERM_TWO_SIDE_WHO_LIST</a>, <a class="el" href="../../#l00086">rbac::RBAC_PERM_WHO_SEE_ALL_SEC_LEVELS</a>, <a class="el" href="../../#l00051">FriendInfo::Status</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00271">SendFriendStatus()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00397">SendFriendStatus()</a>.</p>
 
 </div>
 </div>
@@ -446,16 +490,16 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
-<div class="line"><span class="lineno">  214</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dc/d79/classSocialMgr.html">SocialMgr</a> <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">instance</a>;</div>
-<div class="line"><span class="lineno">  215</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">instance</a>;</div>
-<div class="line"><span class="lineno">  216</span>}</div>
-<div class="ttc" id="aclassSocialMgr_html"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html">SocialMgr</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:127</div></div>
-<div class="ttc" id="aclassSocialMgr_html_a223f3d7811d8c360da7f467b70af808f"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">SocialMgr::instance</a></div><div class="ttdeci">static SocialMgr * instance()</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:212</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  303</span>{</div>
+<div class="line"><span class="lineno">  304</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../dc/d79/classSocialMgr.html">SocialMgr</a> <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">instance</a>;</div>
+<div class="line"><span class="lineno">  305</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">instance</a>;</div>
+<div class="line"><span class="lineno">  306</span>}</div>
+<div class="ttc" id="aclassSocialMgr_html"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html">SocialMgr</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:129</div></div>
+<div class="ttc" id="aclassSocialMgr_html_a223f3d7811d8c360da7f467b70af808f"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a223f3d7811d8c360da7f467b70af808f">SocialMgr::instance</a></div><div class="ttdeci">static SocialMgr * instance()</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:302</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00212">instance()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00302">instance()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00212">instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00302">instance()</a>.</p>
 
 </div>
 </div>
@@ -484,34 +528,42 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  341</span>{</div>
-<div class="line"><span class="lineno">  342</span>    <a class="code hl_class" href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a>* social = &amp;<a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>[guid];</div>
-<div class="line"><span class="lineno">  343</span>    social-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a1206fafb9f3ea29ee954e4f7684e0051">SetPlayerGUID</a>(guid);</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  346</span>        <span class="keywordflow">return</span> social;</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  349</span>    {</div>
-<div class="line"><span class="lineno">  350</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>        <span class="keyword">auto</span> friendGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[0].Get&lt;uint32&gt;());</div>
-<div class="line"><span class="lineno">  353</span>        <span class="keyword">auto</span> flags = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
-<div class="line"><span class="lineno">  354</span>        <span class="keyword">auto</span> note = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>        social-&gt;<a class="code hl_variable" href="../../d2/d56/classPlayerSocial.html#a608444605a276e67a868b7ceac94a954">m_playerSocialMap</a>[friendGuid] = <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a>(flags, note);</div>
-<div class="line"><span class="lineno">  357</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    <span class="keywordflow">return</span> social;</div>
-<div class="line"><span class="lineno">  360</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  465</span>{</div>
+<div class="line"><span class="lineno">  466</span>    <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#af537c83cc3d481dde68d0a60aa122289">RemovePlayerSocial</a>(guid);</div>
+<div class="line"><span class="lineno">  467</span> </div>
+<div class="line"><span class="lineno">  468</span>    <a class="code hl_class" href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a>* social = &amp;<a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>[guid];</div>
+<div class="line"><span class="lineno">  469</span>    social-&gt;<a class="code hl_function" href="../../d2/d56/classPlayerSocial.html#a1206fafb9f3ea29ee954e4f7684e0051">SetPlayerGUID</a>(guid);</div>
+<div class="line"><span class="lineno">  470</span> </div>
+<div class="line"><span class="lineno">  471</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  472</span>        <span class="keywordflow">return</span> social;</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  475</span>    {</div>
+<div class="line"><span class="lineno">  476</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>        <span class="keyword">auto</span> friendGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[0].Get&lt;uint32&gt;());</div>
+<div class="line"><span class="lineno">  479</span>        <span class="keyword">auto</span> flags = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
+<div class="line"><span class="lineno">  480</span>        <span class="keyword">auto</span> note = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>        social-&gt;<a class="code hl_variable" href="../../d2/d56/classPlayerSocial.html#a608444605a276e67a868b7ceac94a954">m_playerSocialMap</a>[friendGuid] = <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a>(flags, note);</div>
+<div class="line"><span class="lineno">  483</span>        <span class="keywordflow">if</span> ((flags &amp; <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>) != 0)</div>
+<div class="line"><span class="lineno">  484</span>            <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a31f30d2325ce271cc3f170e1dec622b8">AddFriendLister</a>(guid, friendGuid);</div>
+<div class="line"><span class="lineno">  485</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    <span class="keywordflow">return</span> social;</div>
+<div class="line"><span class="lineno">  488</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a></div><div class="ttdeci">@ SOCIAL_FLAG_FRIEND</div><div class="ttdef"><b>Definition</b> SocialMgr.h:41</div></div>
 <div class="ttc" id="aclassField_html"><div class="ttname"><a href="../../d7/d24/classField.html">Field</a></div><div class="ttdoc">Class used to access individual fields of database query result.</div><div class="ttdef"><b>Definition</b> Field.h:99</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
-<div class="ttc" id="aclassPlayerSocial_html_a1206fafb9f3ea29ee954e4f7684e0051"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a1206fafb9f3ea29ee954e4f7684e0051">PlayerSocial::SetPlayerGUID</a></div><div class="ttdeci">void SetPlayerGUID(ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> SocialMgr.h:116</div></div>
-<div class="ttc" id="aclassPlayerSocial_html_a608444605a276e67a868b7ceac94a954"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a608444605a276e67a868b7ceac94a954">PlayerSocial::m_playerSocialMap</a></div><div class="ttdeci">PlayerSocialMap m_playerSocialMap</div><div class="ttdef"><b>Definition</b> SocialMgr.h:122</div></div>
-<div class="ttc" id="astructFriendInfo_html"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html">FriendInfo</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:48</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_a1206fafb9f3ea29ee954e4f7684e0051"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a1206fafb9f3ea29ee954e4f7684e0051">PlayerSocial::SetPlayerGUID</a></div><div class="ttdeci">void SetPlayerGUID(ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> SocialMgr.h:118</div></div>
+<div class="ttc" id="aclassPlayerSocial_html_a608444605a276e67a868b7ceac94a954"><div class="ttname"><a href="../../d2/d56/classPlayerSocial.html#a608444605a276e67a868b7ceac94a954">PlayerSocial::m_playerSocialMap</a></div><div class="ttdeci">PlayerSocialMap m_playerSocialMap</div><div class="ttdef"><b>Definition</b> SocialMgr.h:124</div></div>
+<div class="ttc" id="aclassSocialMgr_html_a2f8a276598ad01d350aa245fcef82a7a"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">SocialMgr::m_socialMap</a></div><div class="ttdeci">SocialMap m_socialMap</div><div class="ttdef"><b>Definition</b> SocialMgr.h:150</div></div>
+<div class="ttc" id="aclassSocialMgr_html_a31f30d2325ce271cc3f170e1dec622b8"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a31f30d2325ce271cc3f170e1dec622b8">SocialMgr::AddFriendLister</a></div><div class="ttdeci">void AddFriendLister(ObjectGuid const &amp;listerGuid, ObjectGuid const &amp;friendGuid)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:308</div></div>
+<div class="ttc" id="aclassSocialMgr_html_af537c83cc3d481dde68d0a60aa122289"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#af537c83cc3d481dde68d0a60aa122289">SocialMgr::RemovePlayerSocial</a></div><div class="ttdeci">void RemovePlayerSocial(ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:327</div></div>
+<div class="ttc" id="astructFriendInfo_html"><div class="ttname"><a href="../../d7/d8c/structFriendInfo.html">FriendInfo</a></div><div class="ttdef"><b>Definition</b> SocialMgr.h:50</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00122">PlayerSocial::m_playerSocialMap</a>, <a class="el" href="../../#l00145">m_socialMap</a>, and <a class="el" href="../../#l00116">PlayerSocial::SetPlayerGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00308">AddFriendLister()</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00124">PlayerSocial::m_playerSocialMap</a>, <a class="el" href="../../#l00150">m_socialMap</a>, <a class="el" href="../../#l00327">RemovePlayerSocial()</a>, <a class="el" href="../../#l00118">PlayerSocial::SetPlayerGUID()</a>, and <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>.</p>
 
 </div>
 </div>
@@ -546,15 +598,64 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  265</span>{</div>
-<div class="line"><span class="lineno">  266</span>    data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">Initialize</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>, 9);</div>
-<div class="line"><span class="lineno">  267</span>    *data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(result);</div>
-<div class="line"><span class="lineno">  268</span>    *data &lt;&lt; guid;</div>
-<div class="line"><span class="lineno">  269</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  391</span>{</div>
+<div class="line"><span class="lineno">  392</span>    data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">Initialize</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>, 9);</div>
+<div class="line"><span class="lineno">  393</span>    *data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(result);</div>
+<div class="line"><span class="lineno">  394</span>    *data &lt;&lt; guid;</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html_a6b7d58fb0230383629fa888d3aa9dbd8"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">WorldPacket::Initialize</a></div><div class="ttdeci">void Initialize(uint16 opcode, std::size_t newres=200)</div><div class="ttdef"><b>Definition</b> WorldPacket.h:68</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a></div><div class="ttdeci">@ SMSG_FRIEND_STATUS</div><div class="ttdef"><b>Definition</b> Opcodes.h:134</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00068">WorldPacket::Initialize()</a>, and <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>.</p>
+
+</div>
+</div>
+<a id="aae78f819eff9a92bf8316df3ca639518" name="aae78f819eff9a92bf8316df3ca639518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae78f819eff9a92bf8316df3ca639518">&#9670;&#160;</a></span>RemoveFriendLister()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SocialMgr::RemoveFriendLister </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;&#160;</td>
+          <td class="paramname"><em>listerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> const &amp;&#160;</td>
+          <td class="paramname"><em>friendGuid</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  317</span>{</div>
+<div class="line"><span class="lineno">  318</span>    <span class="keyword">auto</span> <span class="keyword">const</span> itr = <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.find(friendGuid);</div>
+<div class="line"><span class="lineno">  319</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.end())</div>
+<div class="line"><span class="lineno">  320</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    itr-&gt;second.erase(listerGuid);</div>
+<div class="line"><span class="lineno">  323</span>    <span class="keywordflow">if</span> (itr-&gt;second.empty())</div>
+<div class="line"><span class="lineno">  324</span>        <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  325</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00151">_friendListers</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00327">RemovePlayerSocial()</a>.</p>
 
 </div>
 </div>
@@ -563,9 +664,6 @@ Private Attributes</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void SocialMgr::RemovePlayerSocial </td>
@@ -575,15 +673,23 @@ Private Attributes</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  135</span>{ <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>.erase(guid); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  328</span>{</div>
+<div class="line"><span class="lineno">  329</span>    <span class="keyword">auto</span> <span class="keyword">const</span> itr = <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>.find(guid);</div>
+<div class="line"><span class="lineno">  330</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>.end())</div>
+<div class="line"><span class="lineno">  331</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [friendGuid, info] : itr-&gt;second.m_playerSocialMap)</div>
+<div class="line"><span class="lineno">  334</span>        if ((info.Flags &amp; <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea88e902cf380604f7dde5102ae54cfb63">SOCIAL_FLAG_FRIEND</a>) != 0)</div>
+<div class="line"><span class="lineno">  335</span>            <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#aae78f819eff9a92bf8316df3ca639518">RemoveFriendLister</a>(guid, friendGuid);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a2f8a276598ad01d350aa245fcef82a7a">m_socialMap</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  338</span>}</div>
+<div class="ttc" id="aclassSocialMgr_html_aae78f819eff9a92bf8316df3ca639518"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#aae78f819eff9a92bf8316df3ca639518">SocialMgr::RemoveFriendLister</a></div><div class="ttdeci">void RemoveFriendLister(ObjectGuid const &amp;listerGuid, ObjectGuid const &amp;friendGuid)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:316</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">m_socialMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">m_socialMap</a>, <a class="el" href="../../#l00316">RemoveFriendLister()</a>, and <a class="el" href="../../#l00041">SOCIAL_FLAG_FRIEND</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00464">LoadFromDB()</a>.</p>
 
 </div>
 </div>
@@ -624,54 +730,117 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  272</span>{</div>
-<div class="line"><span class="lineno">  273</span>    <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a> fi;</div>
-<div class="line"><span class="lineno">  274</span>    <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a7d0c4638b6fde1bf614d90492160ee55">GetFriendInfo</a>(player, friendGuid, fi);</div>
-<div class="line"><span class="lineno">  275</span> </div>
-<div class="line"><span class="lineno">  276</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae9914a40c09c3c4e346e7d6e9a5bb5a5">SMSG_FRIEND_STATUS</a>, 9);</div>
-<div class="line"><span class="lineno">  277</span>    data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(result);</div>
-<div class="line"><span class="lineno">  278</span>    data &lt;&lt; friendGuid;</div>
-<div class="line"><span class="lineno">  279</span>    <span class="keywordflow">switch</span> (result)</div>
-<div class="line"><span class="lineno">  280</span>    {</div>
-<div class="line"><span class="lineno">  281</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a>:</div>
-<div class="line"><span class="lineno">  282</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a4b28b362520b714bca328eca6606a504">FRIEND_ADDED_ONLINE</a>:</div>
-<div class="line"><span class="lineno">  283</span>            data &lt;&lt; fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#aa9aea70eba08de460ff9cc5c622ca75f">Note</a>;</div>
-<div class="line"><span class="lineno">  284</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  285</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  286</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  287</span>    }</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>    <span class="keywordflow">switch</span> (result)</div>
-<div class="line"><span class="lineno">  290</span>    {</div>
-<div class="line"><span class="lineno">  291</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a4b28b362520b714bca328eca6606a504">FRIEND_ADDED_ONLINE</a>:</div>
-<div class="line"><span class="lineno">  292</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a>:</div>
-<div class="line"><span class="lineno">  293</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a>);</div>
-<div class="line"><span class="lineno">  294</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#adf16884b55545ed9302dbb54d653867b">Area</a>);</div>
-<div class="line"><span class="lineno">  295</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a70d9a74f4587f648db5bf49b61091213">Level</a>);</div>
-<div class="line"><span class="lineno">  296</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a8b797fcfda05d52d4297f32e458be519">Class</a>);</div>
-<div class="line"><span class="lineno">  297</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  298</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  299</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  300</span>    }</div>
-<div class="line"><span class="lineno">  301</span> </div>
-<div class="line"><span class="lineno">  302</span>    <span class="keywordflow">if</span> (broadcast)</div>
-<div class="line"><span class="lineno">  303</span>        <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a55b35ea17ebfea4ff31710186b87865f">BroadcastToFriendListers</a>(player, &amp;data);</div>
-<div class="line"><span class="lineno">  304</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  305</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
-<div class="line"><span class="lineno">  306</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a></div><div class="ttdeci">@ FRIEND_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:68</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a32b4a0f96afd3fb80c64a5cb8d9b0fbd">FRIEND_ADDED_OFFLINE</a></div><div class="ttdeci">@ FRIEND_ADDED_OFFLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:73</div></div>
-<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a4b28b362520b714bca328eca6606a504"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a4b28b362520b714bca328eca6606a504">FRIEND_ADDED_ONLINE</a></div><div class="ttdeci">@ FRIEND_ADDED_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:72</div></div>
-<div class="ttc" id="aclassSocialMgr_html_a55b35ea17ebfea4ff31710186b87865f"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a55b35ea17ebfea4ff31710186b87865f">SocialMgr::BroadcastToFriendListers</a></div><div class="ttdeci">void BroadcastToFriendListers(Player *player, WorldPacket *packet)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:308</div></div>
-<div class="ttc" id="aclassSocialMgr_html_a7d0c4638b6fde1bf614d90492160ee55"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a7d0c4638b6fde1bf614d90492160ee55">SocialMgr::GetFriendInfo</a></div><div class="ttdeci">static void GetFriendInfo(Player *player, ObjectGuid const &amp;friendGUID, FriendInfo &amp;friendInfo)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:218</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  398</span>{</div>
+<div class="line"><span class="lineno">  399</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno">  400</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  401</span> </div>
+<div class="line"><span class="lineno">  402</span>    <span class="keywordflow">if</span> (broadcast)</div>
+<div class="line"><span class="lineno">  403</span>    {</div>
+<div class="line"><span class="lineno">  404</span>        <span class="keyword">auto</span> <span class="keyword">const</span> listerItr = <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.find(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  405</span>        <span class="keywordflow">if</span> (listerItr == <a class="code hl_variable" href="../../dc/d79/classSocialMgr.html#a709aeed891d7e3e5cbac9d8f6c464503">_friendListers</a>.end() || listerItr-&gt;second.empty())</div>
+<div class="line"><span class="lineno">  406</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  407</span> </div>
+<div class="line"><span class="lineno">  408</span>        <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a> fi;</div>
+<div class="line"><span class="lineno">  409</span>        <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a7d0c4638b6fde1bf614d90492160ee55">GetFriendInfo</a>(player, friendGuid, fi);</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>        <span class="keywordflow">if</span> ((result == <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a> || result == <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2">FRIEND_AREA_CHANGED</a>) &amp;&amp; fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> == <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>)</div>
+<div class="line"><span class="lineno">  412</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> basePacket = BuildFriendStatusPacket(result, friendGuid, fi);</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>        <span class="keywordflow">if</span> ((result == <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a> || result == <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a>) &amp;&amp; fi.<a class="code hl_variable" href="../../d7/d8c/structFriendInfo.html#a380f11d65b34e1e598b7861987cecfe6">Status</a> != <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#a55ec778c8e53f4a36f26e03a8f130104ab799ab9b3c4a9ce9cac3a328d9d864da">FRIEND_STATUS_OFFLINE</a>)</div>
+<div class="line"><span class="lineno">  417</span>        {</div>
+<div class="line"><span class="lineno">  418</span>            <a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;WorldPacket&gt;</a> rafPacket;</div>
+<div class="line"><span class="lineno">  419</span>            ForEachVisibleFriendLister(listerItr-&gt;second, player, [&amp;](<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* lister)</div>
+<div class="line"><span class="lineno">  420</span>            {</div>
+<div class="line"><span class="lineno">  421</span>                if (AreAccountsRafLinked(lister-&gt;GetSession(), player-&gt;GetSession()))</div>
+<div class="line"><span class="lineno">  422</span>                {</div>
+<div class="line"><span class="lineno">  423</span>                    if (!rafPacket)</div>
+<div class="line"><span class="lineno">  424</span>                    {</div>
+<div class="line"><span class="lineno">  425</span>                        FriendInfo rafInfo = fi;</div>
+<div class="line"><span class="lineno">  426</span>                        rafInfo.Status = FriendStatus(uint32(rafInfo.Status) | FRIEND_STATUS_RAF);</div>
+<div class="line"><span class="lineno">  427</span>                        rafPacket = BuildFriendStatusPacket(result, friendGuid, rafInfo);</div>
+<div class="line"><span class="lineno">  428</span>                    }</div>
+<div class="line"><span class="lineno">  429</span> </div>
+<div class="line"><span class="lineno">  430</span>                    lister-&gt;SendDirectMessage(&amp;*rafPacket);</div>
+<div class="line"><span class="lineno">  431</span>                }</div>
+<div class="line"><span class="lineno">  432</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  433</span>                    lister-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;basePacket);</div>
+<div class="line"><span class="lineno">  434</span>            });</div>
+<div class="line"><span class="lineno">  435</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  436</span>        }</div>
+<div class="line"><span class="lineno">  437</span> </div>
+<div class="line"><span class="lineno">  438</span>        <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a55b35ea17ebfea4ff31710186b87865f">BroadcastToFriendListers</a>(player, &amp;basePacket);</div>
+<div class="line"><span class="lineno">  439</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  440</span>    }</div>
+<div class="line"><span class="lineno">  441</span> </div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_struct" href="../../d7/d8c/structFriendInfo.html">FriendInfo</a> fi;</div>
+<div class="line"><span class="lineno">  443</span>    <a class="code hl_function" href="../../dc/d79/classSocialMgr.html#a7d0c4638b6fde1bf614d90492160ee55">GetFriendInfo</a>(player, friendGuid, fi);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data = BuildFriendStatusPacket(result, friendGuid, fi);</div>
+<div class="line"><span class="lineno">  446</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
+<div class="line"><span class="lineno">  447</span>}</div>
+<div class="ttc" id="aOptional_8h_html_aaf8f4d77efd311ec7818ab421294ef82"><div class="ttname"><a href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a></div><div class="ttdeci">std::optional&lt; T &gt; Optional</div><div class="ttdoc">Optional helper class to wrap optional values within.</div><div class="ttdef"><b>Definition</b> Optional.h:24</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a203bccef891dbbf575e4c76373f0f19d">FRIEND_ONLINE</a></div><div class="ttdeci">@ FRIEND_ONLINE</div><div class="ttdef"><b>Definition</b> SocialMgr.h:70</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6a7094bae356ce57f9fd0d3fe9a3f4d776">FRIEND_FLAGS_CHANGED</a></div><div class="ttdeci">@ FRIEND_FLAGS_CHANGED</div><div class="ttdef"><b>Definition</b> SocialMgr.h:94</div></div>
+<div class="ttc" id="aSocialMgr_8h_html_a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#a0e8e0c842aa4e8be9a854c430b3af9b6ac37a7c2aac3464344364f34d4173f0e2">FRIEND_AREA_CHANGED</a></div><div class="ttdeci">@ FRIEND_AREA_CHANGED</div><div class="ttdef"><b>Definition</b> SocialMgr.h:95</div></div>
+<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5861</div></div>
+<div class="ttc" id="aclassSocialMgr_html_a55b35ea17ebfea4ff31710186b87865f"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a55b35ea17ebfea4ff31710186b87865f">SocialMgr::BroadcastToFriendListers</a></div><div class="ttdeci">void BroadcastToFriendListers(Player *player, WorldPacket *packet)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:449</div></div>
+<div class="ttc" id="aclassSocialMgr_html_a7d0c4638b6fde1bf614d90492160ee55"><div class="ttname"><a href="../../dc/d79/classSocialMgr.html#a7d0c4638b6fde1bf614d90492160ee55">SocialMgr::GetFriendInfo</a></div><div class="ttdeci">static void GetFriendInfo(Player *player, ObjectGuid const &amp;friendGUID, FriendInfo &amp;friendInfo)</div><div class="ttdef"><b>Definition</b> SocialMgr.cpp:340</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FriendInfo::Area</a>, <a class="el" href="../../#l00308">BroadcastToFriendListers()</a>, <a class="el" href="../../#l00053">FriendInfo::Class</a>, <a class="el" href="../../#l00073">FRIEND_ADDED_OFFLINE</a>, <a class="el" href="../../#l00072">FRIEND_ADDED_ONLINE</a>, <a class="el" href="../../#l00068">FRIEND_ONLINE</a>, <a class="el" href="../../#l00218">GetFriendInfo()</a>, <a class="el" href="../../#l00052">FriendInfo::Level</a>, <a class="el" href="../../#l00054">FriendInfo::Note</a>, <a class="el" href="../../#l05836">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00134">SMSG_FRIEND_STATUS</a>, and <a class="el" href="../../#l00049">FriendInfo::Status</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">_friendListers</a>, <a class="el" href="../../#l00449">BroadcastToFriendListers()</a>, <a class="el" href="../../#l00095">FRIEND_AREA_CHANGED</a>, <a class="el" href="../../#l00094">FRIEND_FLAGS_CHANGED</a>, <a class="el" href="../../#l00070">FRIEND_ONLINE</a>, <a class="el" href="../../#l00032">FRIEND_STATUS_OFFLINE</a>, <a class="el" href="../../#l00340">GetFriendInfo()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l05861">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00051">FriendInfo::Status</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Symbol Documentation</h2>
+<a id="a4ec316bc6fd94363182130f797cf6ea1" name="a4ec316bc6fd94363182130f797cf6ea1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ec316bc6fd94363182130f797cf6ea1">&#9670;&#160;</a></span>PlayerSocial</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="../../d2/d56/classPlayerSocial.html">PlayerSocial</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a709aeed891d7e3e5cbac9d8f6c464503" name="a709aeed891d7e3e5cbac9d8f6c464503"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a709aeed891d7e3e5cbac9d8f6c464503">&#9670;&#160;</a></span>_friendListers</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, std::unordered_set&lt;<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt; &gt; SocialMgr::_friendListers</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00308">AddFriendLister()</a>, <a class="el" href="../../#l00449">BroadcastToFriendListers()</a>, <a class="el" href="../../#l00316">RemoveFriendLister()</a>, and <a class="el" href="../../#l00397">SendFriendStatus()</a>.</p>
+
+</div>
+</div>
 <a id="a2f8a276598ad01d350aa245fcef82a7a" name="a2f8a276598ad01d350aa245fcef82a7a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f8a276598ad01d350aa245fcef82a7a">&#9670;&#160;</a></span>m_socialMap</h2>
 
@@ -692,7 +861,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00308">BroadcastToFriendListers()</a>, <a class="el" href="../../#l00340">LoadFromDB()</a>, and <a class="el" href="../../#l00135">RemovePlayerSocial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00464">LoadFromDB()</a>, and <a class="el" href="../../#l00327">RemovePlayerSocial()</a>.</p>
 
 </div>
 </div>
@@ -706,7 +875,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/d79/classSocialMgr.html">SocialMgr</a></li>
-    <li class="footer">Generated on Wed Dec 9 2026 19:53:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 10 2026 21:53:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

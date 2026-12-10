@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"d0/d50/structBGData.html#ac97f7cafb6ae69a12588e40328cdc0cb":[7,0,374,7],
+"d0/d50/structnpc__coldflame_1_1npc__coldflameAI.html":[7,0,1743,0],
 "d0/d50/structnpc__coldflame_1_1npc__coldflameAI.html#a1a330428ac8f17dc673fb1ae4d57035a":[7,0,1743,0,1],
 "d0/d50/structnpc__coldflame_1_1npc__coldflameAI.html#a2a8420b79357f7a2167dddbd68ec8bc0":[7,0,1743,0,0],
 "d0/d50/structnpc__coldflame_1_1npc__coldflameAI.html#a5a847ae7c15b309cb1393b6d16a6e220":[7,0,1743,0,2],
@@ -112,10 +114,10 @@ var NAVTREEINDEX6 =
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html":[5,0,35,10,6],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a23500c61c0653f39c8c8a96ab34d0bf0":[5,0,35,10,6,0],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a23500c61c0653f39c8c8a96ab34d0bf0":[7,0,13,10,6,0],
-"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a7ee57120fc5221ccf1e18d877d5bccff":[7,0,13,10,6,1],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a7ee57120fc5221ccf1e18d877d5bccff":[5,0,35,10,6,1],
-"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[7,0,13,10,6,3],
+"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#a7ee57120fc5221ccf1e18d877d5bccff":[7,0,13,10,6,1],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[5,0,35,10,6,3],
+"d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#abd8640cb98238f339218c3b945885c97":[7,0,13,10,6,3],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#ad4ff3977c260035145d6acd00429d81e":[5,0,35,10,6,2],
 "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html#ad4ff3977c260035145d6acd00429d81e":[7,0,13,10,6,2],
 "d0/d59/classspell__item__dementia.html":[7,0,3439],
@@ -247,7 +249,5 @@ var NAVTREEINDEX6 =
 "d0/d5b/classPlayerScript.html#a816bced318f7c0b55b9a0a0a2a0e9dd8":[7,0,2475,190],
 "d0/d5b/classPlayerScript.html#a818eb5bdfe5fc7972359399662f81e07":[7,0,2475,31],
 "d0/d5b/classPlayerScript.html#a822b10b6aa750f2a449c80dccf27998e":[7,0,2475,49],
-"d0/d5b/classPlayerScript.html#a84bbcb205014817c3658b32864b9d0c5":[7,0,2475,101],
-"d0/d5b/classPlayerScript.html#a84f0c306bd7b1e721fe43db519b2cbb6":[7,0,2475,147],
-"d0/d5b/classPlayerScript.html#a855d0b447c23e6ac412bc6932c762e60":[7,0,2475,142]
+"d0/d5b/classPlayerScript.html#a84bbcb205014817c3658b32864b9d0c5":[7,0,2475,101]
 };

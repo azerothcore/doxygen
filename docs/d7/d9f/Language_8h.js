@@ -1322,7 +1322,9 @@ var Language_8h =
       [ "LANG_BG_TEMPLATE_UPDATED", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa7c493b5f862dccc4b824a33bca4f2b55", null ],
       [ "LANG_BG_TEMPLATE_LIST_HEADER", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa7db432a03e3e983eff0f4ad7ff70fad3", null ],
       [ "LANG_BG_TEMPLATE_LIST_ARENA_ENTRY", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa407a6bf38f168723db8144fdd53c7739", null ],
-      [ "LANG_BG_TEMPLATE_SHOW_SCRIPT", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9da6766690c84b6efb5d65b4fc214939", null ]
+      [ "LANG_BG_TEMPLATE_SHOW_SCRIPT", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9da6766690c84b6efb5d65b4fc214939", null ],
+      [ "LANG_CHANNEL_OWNER_NOBODY", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa741b6853f3cbc1a4084300b9ff938f46", null ],
+      [ "LANG_CHANNEL_OWNER_NOT_FOUND", "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8555c49f63d71d577178a36fb4187961", null ]
     ] ],
     [ "BroadcastTextIds", "d7/d9f/Language_8h.html#a5f8319e7341931a4c397a6917ca820f6", [
       [ "BROADCAST_TEXT_ACHIEVEMENT_EARNED", "d7/d9f/Language_8h.html#a5f8319e7341931a4c397a6917ca820f6a92e90d9d24b6459082d3d5bd86a2ac83", null ],

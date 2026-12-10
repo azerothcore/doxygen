@@ -1,5 +1,14 @@
 var NAVTREEINDEX113 =
 {
+"d3/da9/classWorldState.html#aa0cf4fec23a9aa71346996c46d38c58b":[7,0,4799,32],
+"d3/da9/classWorldState.html#aa45877b4064df238a02c64f33990fba4":[7,0,4799,33],
+"d3/da9/classWorldState.html#aa69e44277bc638ba017ee7fda781d03a":[7,0,4799,3],
+"d3/da9/classWorldState.html#aaccc044b7005ac0a58304310ee549fbc":[7,0,4799,30],
+"d3/da9/classWorldState.html#aafb3f551a1002c2b5fb0dfd85e03b2a1":[7,0,4799,44],
+"d3/da9/classWorldState.html#ab6e287b6be058d7260edbbf86d112305":[7,0,4799,47],
+"d3/da9/classWorldState.html#ab72df8ce99ca52de6ca74c532eef2836":[7,0,4799,54],
+"d3/da9/classWorldState.html#ab82b11875771d0efc209c452e4bc0ffd":[7,0,4799,34],
+"d3/da9/classWorldState.html#ab9226767ddacaf1bbdbfc911e5f63956":[7,0,4799,6],
 "d3/da9/classWorldState.html#abb278d6f403d01de4cf40a19fd85e0df":[7,0,4799,51],
 "d3/da9/classWorldState.html#abfad77c7558a708b61ee9999766dbd43":[7,0,4799,7],
 "d3/da9/classWorldState.html#ac1fd33de5296c57eaa4beea933fb55fc":[7,0,4799,40],
@@ -106,8 +115,8 @@ var NAVTREEINDEX113 =
 "d3/dae/structnpc__apothecary__frye.html#ab1dc310e90c591b44ce4d5bcf1bac930":[7,0,1664,1],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html":[5,0,35,10,17],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html":[7,0,13,10,17],
-"d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a0abe1fcb36d21ac246174cdc98c0e261":[7,0,13,10,17,3],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a0abe1fcb36d21ac246174cdc98c0e261":[5,0,35,10,17,3],
+"d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a0abe1fcb36d21ac246174cdc98c0e261":[7,0,13,10,17,3],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a28f45d81441d2dde6917380978dfb4d0":[7,0,13,10,17,1],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a28f45d81441d2dde6917380978dfb4d0":[5,0,35,10,17,1],
 "d3/daf/classWorldPackets_1_1Misc_1_1Weather.html#a32e56458b1e562c124cfc0288a578134":[7,0,13,10,17,5],
@@ -240,14 +249,5 @@ var NAVTREEINDEX113 =
 "d3/db2/structboss__heigan.html#a5210d37ca829ff81ca25478a0c27a8ea":[7,0,548,4],
 "d3/db2/structboss__heigan.html#a53ed837f6a898551bc7daa4be8b05ee6":[7,0,548,10],
 "d3/db2/structboss__heigan.html#a55f1fd72fefe1a47cbc9390ad7c2831d":[7,0,548,3],
-"d3/db2/structboss__heigan.html#ab1ae2d814f7258aed760a1644d2de69a":[7,0,548,6],
-"d3/db2/structboss__heigan.html#adcf2448a0868ea3e900609c8e7e34154":[7,0,548,9],
-"d3/db3/DynamicTree_8h.html":[8,0,0,0,0,1,7],
-"d3/db3/classVMAP_1_1TriBoundFunc.html":[7,0,11,19],
-"d3/db3/classVMAP_1_1TriBoundFunc.html":[5,0,32,19],
-"d3/db3/classVMAP_1_1TriBoundFunc.html#a29cfc8652bb5dbba5260e4faea0af2d7":[7,0,11,19,1],
-"d3/db3/classVMAP_1_1TriBoundFunc.html#a29cfc8652bb5dbba5260e4faea0af2d7":[5,0,32,19,1],
-"d3/db3/classVMAP_1_1TriBoundFunc.html#a3c5d3e61f9a963eacf4aff4e90d8e1bb":[7,0,11,19,2],
-"d3/db3/classVMAP_1_1TriBoundFunc.html#a3c5d3e61f9a963eacf4aff4e90d8e1bb":[5,0,32,19,2],
-"d3/db3/classVMAP_1_1TriBoundFunc.html#a42711c10595c048420a09e35e3345229":[5,0,32,19,0]
+"d3/db2/structboss__heigan.html#ab1ae2d814f7258aed760a1644d2de69a":[7,0,548,6]
 };
