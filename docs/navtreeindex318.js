@@ -1,5 +1,7 @@
 var NAVTREEINDEX318 =
 {
+"db/dce/classAura.html#ad8811634ba5d82b9581e94e8a0fd6097":[7,0,292,137],
+"db/dce/classAura.html#adac81f948f034942046b45a94fea365f":[7,0,292,41],
 "db/dce/classAura.html#adbd7f397bbd36e4273d430032ddcd073":[7,0,292,103],
 "db/dce/classAura.html#ae24c050668e78ef9d8728e6b5bd77c12":[7,0,292,91],
 "db/dce/classAura.html#ae2a6c05d26b1254d93038b666d1e46cd":[7,0,292,105],
@@ -44,8 +46,8 @@ var NAVTREEINDEX318 =
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[7,0,13,7,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[7,0,13,7,1,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[5,0,35,7,1,1],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[7,0,13,7,1,2],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[5,0,35,7,1,2],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[7,0,13,7,1,2],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#ab1ff5009dc40f18c30941e327e5c3863":[5,0,35,7,1,0],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#ab1ff5009dc40f18c30941e327e5c3863":[7,0,13,7,1,0],
 "db/dd3/icecrown__citadel_8cpp.html":[8,0,0,0,1,3,5,6,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX318 =
 "db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a83d8ff631b83cf7438514e61d8a9c5a6":[8,0,0,0,1,3,5,6,12,106,8],
 "db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8702249ec127ec886895de1daffd13f8":[8,0,0,0,1,3,5,6,12,106,30],
 "db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8918b68a7838763d335ccb68d3b64fa0":[8,0,0,0,1,3,5,6,12,106,2],
-"db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8b82e794d664d3c83fbc70b00683c64c":[8,0,0,0,1,3,5,6,12,106,31],
-"db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a92ee5d7db7fc0985f2a7d4e403dbdce7":[8,0,0,0,1,3,5,6,12,106,24],
-"db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a99f6ad998b0a309d17ca14207fa2a0d2":[8,0,0,0,1,3,5,6,12,106,22]
+"db/dd3/icecrown__citadel_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a8b82e794d664d3c83fbc70b00683c64c":[8,0,0,0,1,3,5,6,12,106,31]
 };

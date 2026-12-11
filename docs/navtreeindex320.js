@@ -1,5 +1,7 @@
 var NAVTREEINDEX320 =
 {
+"db/dd5/classCreature.html#a8e7b54fd59b12f4f10c19b24627a5dd3":[7,0,949,106],
+"db/dd5/classCreature.html#a8eba0314d6c9f5918c9fcdcb28955a67":[7,0,949,50],
 "db/dd5/classCreature.html#a8ecaf02862224e9d25423760afd45d12":[7,0,949,135],
 "db/dd5/classCreature.html#a8edf87f35516c88006bb0bd99ca1154b":[7,0,949,21],
 "db/dd5/classCreature.html#a92bc1473eba49e683a47329d9e7a3404":[7,0,949,54],
@@ -247,7 +249,5 @@ var NAVTREEINDEX320 =
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a1bc86dbfff22f727275be4eee9b57b1d":[7,0,1355,0,14],
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a1e1715aca5ca1dc5a456c167171a4a4c":[7,0,1355,0,16],
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a20ca94eee81f5740662debb5f000bba1":[7,0,1355,0,18],
-"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a33ada47858ba37d47b29e219b5386766":[7,0,1355,0,0],
-"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a47397ada13cdf026a9a37348126b000f":[7,0,1355,0,28],
-"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a559b5187559daf4b17a9fabc8eb9b91e":[7,0,1355,0,8]
+"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a33ada47858ba37d47b29e219b5386766":[7,0,1355,0,0]
 };

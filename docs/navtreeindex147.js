@@ -241,13 +241,13 @@ var NAVTREEINDEX147 =
 "d4/de1/classspell__ignis__brittle__aura.html#a930130b75796d42866e0459832e7841b":[7,0,3375,4],
 "d4/de1/classspell__ignis__brittle__aura.html#aa3fae300f8738edeb5d68de2608462ab":[7,0,3375,1],
 "d4/de1/classspell__ignis__brittle__aura.html#ad609f81da8229b5f8c219b3dce4e7602":[7,0,3375,0],
-"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html":[5,0,35,6,35],
 "d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html":[7,0,13,6,35],
-"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a4ed1c240a53fa6268eb07b3c77d68757":[7,0,13,6,35,1],
+"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html":[5,0,35,6,35],
 "d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a4ed1c240a53fa6268eb07b3c77d68757":[5,0,35,6,35,1],
-"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a7b5ef96e9a9d4c6665b280bb844b6d54":[7,0,13,6,35,0],
+"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a4ed1c240a53fa6268eb07b3c77d68757":[7,0,13,6,35,1],
 "d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a7b5ef96e9a9d4c6665b280bb844b6d54":[5,0,35,6,35,0],
-"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a8a91b3f9a94776da4b23c38220c6fc3d":[7,0,13,6,35,3],
+"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a7b5ef96e9a9d4c6665b280bb844b6d54":[7,0,13,6,35,0],
 "d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a8a91b3f9a94776da4b23c38220c6fc3d":[5,0,35,6,35,3],
+"d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#a8a91b3f9a94776da4b23c38220c6fc3d":[7,0,13,6,35,3],
 "d4/de2/classWorldPackets_1_1Guild_1_1GuildInvite.html#ac3ae572bb65d5ea156151e5fc7abf5b8":[7,0,13,6,35,2]
 };

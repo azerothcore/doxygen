@@ -1,5 +1,7 @@
 var NAVTREEINDEX212 =
 {
+"d7/d95/classPoolMgr.html#ac63a382b06e83ee818813ea633050b69":[7,0,2489,56],
+"d7/d95/classPoolMgr.html#aca373dd5154697cafd3cdcf6c658253f":[7,0,2489,53],
 "d7/d95/classPoolMgr.html#ad43a80a1432e7cc6dab2ee0631a39a6a":[7,0,2489,13],
 "d7/d95/classPoolMgr.html#ada8afb3a232962106731c668182c2b21":[7,0,2489,60],
 "d7/d95/classPoolMgr.html#adddabe46683819f7fbb230d3b1e17288":[7,0,2489,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX212 =
 "d7/d9c/pet__dk_8cpp.html#a70990262974db7bc1730b177eb17a499afb4b5b1050c699fae6efb3098cca3718":[8,0,0,0,1,3,8,0,6,2],
 "d7/d9c/pet__dk_8cpp.html#ac6a5b089240cd6b996928b3e7f9137b3":[8,0,0,0,1,3,8,0,7],
 "d7/d9d/MasterLootGiveTest_8cpp.html":[8,0,0,0,2,2,0,10,6],
-"d7/d9d/MasterLootGiveTest_8cpp.html#a1f4c75b5fe20086f2f9a907ebd3b0ebf":[8,0,0,0,2,2,0,10,6,1],
-"d7/d9d/MasterLootGiveTest_8cpp.html#a318a21cc02de5443a15dfdaea3476c43":[8,0,0,0,2,2,0,10,6,2],
-"d7/d9d/MasterLootGiveTest_8cpp.html#a3960f2b94df4e549ccdad3ced9d837f9":[8,0,0,0,2,2,0,10,6,7]
+"d7/d9d/MasterLootGiveTest_8cpp.html#a1f4c75b5fe20086f2f9a907ebd3b0ebf":[8,0,0,0,2,2,0,10,6,1]
 };

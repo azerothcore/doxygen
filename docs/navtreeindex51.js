@@ -248,6 +248,6 @@ var NAVTREEINDEX51 =
 "d1/df9/classspell__kelthuzad__void__blast.html#a4f9ee2b8830fc812a78154f8b54a0a47":[7,0,3610,0],
 "d1/df9/classspell__kelthuzad__void__blast.html#a5e33a371d519c2fdc8561f2ac8d9dd82":[7,0,3610,2],
 "d1/df9/classspell__kelthuzad__void__blast.html#a75d2e4bc16170348893654d53c1bb6d7":[7,0,3610,1],
-"d1/df9/structAcore_1_1GameObjectWorker.html":[7,0,0,62],
-"d1/df9/structAcore_1_1GameObjectWorker.html":[5,0,0,74]
+"d1/df9/structAcore_1_1GameObjectWorker.html":[5,0,0,74],
+"d1/df9/structAcore_1_1GameObjectWorker.html":[7,0,0,62]
 };

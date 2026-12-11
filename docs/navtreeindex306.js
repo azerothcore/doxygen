@@ -1,5 +1,7 @@
 var NAVTREEINDEX306 =
 {
+"db/d6e/spell__item_8cpp.html#aa43d8aafb2a8a06a81e7837aac909d75adcff5bd4613ee7a9a6b500645028aecc":[8,0,0,0,1,3,9,4,178,9],
+"db/d6e/spell__item_8cpp.html#aa43d8aafb2a8a06a81e7837aac909d75ae501f7f1ef052292ae656542f698ba62":[8,0,0,0,1,3,9,4,178,7],
 "db/d6e/spell__item_8cpp.html#aa43d8aafb2a8a06a81e7837aac909d75af23823f48620da2089859eb7ac017a42":[8,0,0,0,1,3,9,4,178,8],
 "db/d6e/spell__item_8cpp.html#aa51330a286ad45476626353c294da84c":[8,0,0,0,1,3,9,4,187],
 "db/d6e/spell__item_8cpp.html#aa51330a286ad45476626353c294da84ca010fd08b98269e22dc82854066338b81":[8,0,0,0,1,3,9,4,187,2],
@@ -177,8 +179,8 @@ var NAVTREEINDEX306 =
 "db/d70/structScourgeInvasionData_1_1CityAttack.html#ae78b3d7448e8f43a993f46208039f0b1":[7,0,2598,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[7,0,0,109,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[5,0,0,121,0],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[5,0,0,121,0,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[7,0,0,109,0,0],
+"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[5,0,0,121,0,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a695004403b0a3c61481948a95c30bbba":[5,0,0,121,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a695004403b0a3c61481948a95c30bbba":[7,0,0,109,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#ac75099d31a74b697073a85278d3399ab":[5,0,0,121,0,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX306 =
 "db/d77/structnpc__darkfallen__blood__knight.html#ad275e8b9562587a61b8db4440eaf43b3":[7,0,1788,1],
 "db/d77/structnpc__darkfallen__blood__knight.html#ad5b43cff525dc18855a0b51a23fa6fd0":[7,0,1788,0],
 "db/d77/structnpc__love__in__air__snivel.html":[7,0,1999],
-"db/d77/structnpc__love__in__air__snivel.html#a2385ea44d9f44735b193add4a0d0485b":[7,0,1999,3],
-"db/d77/structnpc__love__in__air__snivel.html#a548db6245ef875ec47279246e437934c":[7,0,1999,5],
-"db/d77/structnpc__love__in__air__snivel.html#a9e712994663e3442359d2f574ebc812c":[7,0,1999,4]
+"db/d77/structnpc__love__in__air__snivel.html#a2385ea44d9f44735b193add4a0d0485b":[7,0,1999,3]
 };

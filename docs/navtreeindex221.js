@@ -1,5 +1,7 @@
 var NAVTREEINDEX221 =
 {
+"d7/db4/firework__show_8h.html#ad6101dc8b1197f1113132f0abce2b1efa202f3aa19fe8e05412d5530d9901e1aa":[8,0,0,0,1,3,3,0,1,3,2],
+"d7/db4/firework__show_8h.html#ad6101dc8b1197f1113132f0abce2b1efa20ad345d5f090a50593ad75453c86921":[8,0,0,0,1,3,3,0,1,3,12],
 "d7/db4/firework__show_8h.html#ad6101dc8b1197f1113132f0abce2b1efa2886fea4a859cc1302b89fb5bd4894bb":[8,0,0,0,1,3,3,0,1,3,15],
 "d7/db4/firework__show_8h.html#ad6101dc8b1197f1113132f0abce2b1efa31fdcda6fb9f3dc253b3afc77eacbe2b":[8,0,0,0,1,3,3,0,1,3,35],
 "d7/db4/firework__show_8h.html#ad6101dc8b1197f1113132f0abce2b1efa4f1d578423c04b16414575365bbc4e00":[8,0,0,0,1,3,3,0,1,3,24],
@@ -147,10 +149,10 @@ var NAVTREEINDEX221 =
 "d7/dba/classspell__deathbringer__blood__link.html#a957e29d2458fd90228ef9c53e997c642":[7,0,2828,1],
 "d7/dbb/DynamicObjectScript_8cpp.html":[8,0,0,0,1,2,38,0,45],
 "d7/dbb/DynamicObjectScript_8cpp.html#a81c3616d496bf8bc2392d79508d2e446":[8,0,0,0,1,2,38,0,45,0],
-"d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html":[5,0,35,15,16],
 "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html":[7,0,13,15,16],
-"d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#a35a0b6609205c7eaa1ea6c3e4e1486ac":[7,0,13,15,16,1],
+"d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html":[5,0,35,15,16],
 "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#a35a0b6609205c7eaa1ea6c3e4e1486ac":[5,0,35,15,16,1],
+"d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#a35a0b6609205c7eaa1ea6c3e4e1486ac":[7,0,13,15,16,1],
 "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#ae31656f1e3b3d145809113a8b7ce4400":[5,0,35,15,16,0],
 "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#ae31656f1e3b3d145809113a8b7ce4400":[7,0,13,15,16,0],
 "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html#afce18ee4eea44b6c223ff2efc782d31d":[5,0,35,15,16,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX221 =
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a6665a58d41d93133f18462b5a000b939":[8,0,0,0,1,3,5,2,1,4,19,35],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a66ad76a230f66729d16e71806e18c7c9":[8,0,0,0,1,3,5,2,1,4,19,43],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a6adac6166a915c51f84d605033f5d5cb":[8,0,0,0,1,3,5,2,1,4,19,5],
-"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a720ad8b5873dfb6465c57a15057bd01b":[8,0,0,0,1,3,5,2,1,4,19,28],
-"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7697c6af6cd1340362a17c5ad7fcc27f":[8,0,0,0,1,3,5,2,1,4,19,34],
-"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7c4ca883d858f2ff113df6c55e273b8b":[8,0,0,0,1,3,5,2,1,4,19,3]
+"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a720ad8b5873dfb6465c57a15057bd01b":[8,0,0,0,1,3,5,2,1,4,19,28]
 };

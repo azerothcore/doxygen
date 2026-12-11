@@ -1,5 +1,7 @@
 var NAVTREEINDEX232 =
 {
+"d8/d3a/utgarde__pinnacle_8h.html#a6095c54a56c4e904d4f4c3c8bb1456fdac4b9bf1a8d8677460809619a40989d2b":[8,0,0,0,1,3,5,10,1,6,4,1],
+"d8/d3a/utgarde__pinnacle_8h.html#a6095c54a56c4e904d4f4c3c8bb1456fdaca585740c72caaf99da4153a098aee95":[8,0,0,0,1,3,5,10,1,6,4,14],
 "d8/d3a/utgarde__pinnacle_8h.html#a6095c54a56c4e904d4f4c3c8bb1456fdaf7a445ae2c533f53b385fd5552b19d20":[8,0,0,0,1,3,5,10,1,6,4,17],
 "d8/d3a/utgarde__pinnacle_8h.html#a6095c54a56c4e904d4f4c3c8bb1456fdafa55eeb7ed59860eb27262c92b511b95":[8,0,0,0,1,3,5,10,1,6,4,13],
 "d8/d3a/utgarde__pinnacle_8h.html#a6095c54a56c4e904d4f4c3c8bb1456fdafcf1e456541a7ba8bfa808845d710131":[8,0,0,0,1,3,5,10,1,6,4,0],
@@ -49,16 +51,16 @@ var NAVTREEINDEX232 =
 "d8/d3e/classEscortMovementGenerator.html#ac4934d70ab62e08488cfc29c13355a7f":[7,0,1064,3],
 "d8/d3e/classEscortMovementGenerator.html#ad068798c6e186c1eb1a79f3872955e97":[7,0,1064,2],
 "d8/d3e/classEscortMovementGenerator.html#af6286fa4ed6afcc8a6c5f03575c774e6":[7,0,1064,9],
-"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html":[5,0,35,8,14],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html":[7,0,13,8,14],
+"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html":[5,0,35,8,14],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a06919302b23f4d606edfe0316930697a":[5,0,35,8,14,2],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a06919302b23f4d606edfe0316930697a":[7,0,13,8,14,2],
-"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a3fe44becdb42bbf480400fba6e622b99":[7,0,13,8,14,1],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a3fe44becdb42bbf480400fba6e622b99":[5,0,35,8,14,1],
+"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a3fe44becdb42bbf480400fba6e622b99":[7,0,13,8,14,1],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a7b3dd60f93f550587381ee1669011463":[5,0,35,8,14,0],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#a7b3dd60f93f550587381ee1669011463":[7,0,13,8,14,0],
-"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#ab318c0cee4c50493c391ef48a1093dff":[5,0,35,8,14,3],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#ab318c0cee4c50493c391ef48a1093dff":[7,0,13,8,14,3],
+"d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#ab318c0cee4c50493c391ef48a1093dff":[5,0,35,8,14,3],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#adb097960c883364188d415f6d54632c9":[5,0,35,8,14,4],
 "d8/d3e/classWorldPackets_1_1Item_1_1ReadItemResultFailed.html#adb097960c883364188d415f6d54632c9":[7,0,13,8,14,4],
 "d8/d3e/classspell__dru__glyph__of__rejuvenation.html":[7,0,2946],
@@ -177,8 +179,8 @@ var NAVTREEINDEX232 =
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#a4623875e38909d8b7300e7d9c703b216":[7,0,13,8,9,4],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49":[5,0,35,8,9,2],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad576ce6011716519a70c6e00e0753a49":[7,0,13,8,9,2],
-"d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5":[7,0,13,8,9,5],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5":[5,0,35,8,9,5],
+"d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ad8ddb0dfbe2c07385cc2c95a456086b5":[7,0,13,8,9,5],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ade148bd152f0708ed90d549d8f9feb0a":[5,0,35,8,9,1],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ade148bd152f0708ed90d549d8f9feb0a":[7,0,13,8,9,1],
 "d8/d47/classWorldPackets_1_1Item_1_1ItemEnchantTimeUpdate.html#ade76f6fcc5a2f4032ba1f6a10022de53":[5,0,35,8,9,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX232 =
 "d8/d4b/classObject.html#a621a345fc34deed6d3a4e1e498a652da":[7,0,2368,42],
 "d8/d4b/classObject.html#a653cc6291a81ce05fcfe0c7c3dea8c3d":[7,0,2368,118],
 "d8/d4b/classObject.html#a6a9e358f263d27c3c81af06e20a579b6":[7,0,2368,9],
-"d8/d4b/classObject.html#a6e166f85639b15a8b8f9b783a6de3b45":[7,0,2368,2],
-"d8/d4b/classObject.html#a703c77e6737b2812472c2618fd5e4f52":[7,0,2368,60],
-"d8/d4b/classObject.html#a7253dbcbed15f5f1190c5cc56d141610":[7,0,2368,62]
+"d8/d4b/classObject.html#a6e166f85639b15a8b8f9b783a6de3b45":[7,0,2368,2]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX356 =
 {
+"dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a59ad07c12e587c5a7efa08577244fd66":[8,0,0,0,1,3,2,7,1,2,1],
+"dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a5d6948faa9eb40a77d37c2b305c667f3":[8,0,0,0,1,3,2,7,1,2,4],
+"dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a6daf3dc698e5172aa4bb5c267303632f":[8,0,0,0,1,3,2,7,1,2,5],
+"dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a79044362034d8e0a24b4e3f624e82eb3":[8,0,0,0,1,3,2,7,1,2,6],
+"dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a8e97a1e6d10ac54fc3666c205086a2e6":[8,0,0,0,1,3,2,7,1,2,0],
 "dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a992cc2df1edfd47b909c83d9d7067c43":[8,0,0,0,1,3,2,7,1,2,8],
 "dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aa0cff2e24288981df143b890a0188259":[8,0,0,0,1,3,2,7,1,2,13],
 "dd/d33/boss__kirtonos__the__herald_8cpp.html#af60e00b78607064c5be6aa9397ea49c1acc3524cfa31f1a97fd4359b0e48e341f":[8,0,0,0,1,3,2,7,1,2,2],
@@ -80,10 +85,10 @@ var NAVTREEINDEX356 =
 "dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html":[5,0,0,8,0,31],
 "dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a02878c282dfcfd2b9f4eddf99a805fa3":[5,0,0,8,0,31,0],
 "dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a02878c282dfcfd2b9f4eddf99a805fa3":[7,0,0,5,0,31,0],
-"dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a0bd839d0c7a8b7ce84612c80f3ca84e7":[5,0,0,8,0,31,1],
 "dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a0bd839d0c7a8b7ce84612c80f3ca84e7":[7,0,0,5,0,31,1],
-"dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a55e214db8a01ac3c427874d03f1bda54":[5,0,0,8,0,31,2],
+"dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a0bd839d0c7a8b7ce84612c80f3ca84e7":[5,0,0,8,0,31,1],
 "dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a55e214db8a01ac3c427874d03f1bda54":[7,0,0,5,0,31,2],
+"dd/d37/structAcore_1_1Impl_1_1ChatCommands_1_1TokenizeResult.html#a55e214db8a01ac3c427874d03f1bda54":[5,0,0,8,0,31,2],
 "dd/d39/classspell__hodir__shatter__chest__timer__aura.html":[7,0,3281],
 "dd/d39/classspell__hodir__shatter__chest__timer__aura.html#acacf8df2d00899bed640c1be0d4287f2":[7,0,3281,3],
 "dd/d39/classspell__hodir__shatter__chest__timer__aura.html#acc96d2a38e4da19e6cd6c72037a24202":[7,0,3281,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX356 =
 "dd/d3b/structGameObjectTemplate.html#a99b39edec9bdda9f707ffa6948ce27c5":[7,0,1132,10],
 "dd/d3b/structGameObjectTemplate.html#a99db129c1c00ecad80dea1b8ae6a181b":[7,0,1132,28],
 "dd/d3b/structGameObjectTemplate.html#a9c7ece26cdd22d9714f0f3d97e1da19a":[7,0,1132,156],
-"dd/d3b/structGameObjectTemplate.html#a9ee2620eea47ee13160d17a0823068ce":[7,0,1132,6],
-"dd/d3b/structGameObjectTemplate.html#aa0405d758ae60a81a0deb26ecccbb80b":[7,0,1132,88],
-"dd/d3b/structGameObjectTemplate.html#aa22947ff294b046c7aa94083d4a16008":[7,0,1132,181],
-"dd/d3b/structGameObjectTemplate.html#aa6cfc8ea2b5392fa28e6eb20ad3dbd75":[7,0,1132,152],
-"dd/d3b/structGameObjectTemplate.html#aaa32d231ec15ccb0cacf31dab81565a0":[7,0,1132,90],
-"dd/d3b/structGameObjectTemplate.html#aabc9b4e8adfb5d66de78e321232110b8":[7,0,1132,32]
+"dd/d3b/structGameObjectTemplate.html#a9ee2620eea47ee13160d17a0823068ce":[7,0,1132,6]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX370 =
 {
+"dd/dcb/zulfarrak_8h.html#aae85f453002d044ab30b7c023c6d959fade6cba55fbd0e266956c59961cfcba59":[8,0,0,0,1,3,4,11,2,7,0],
+"dd/dcb/zulfarrak_8h.html#aae85f453002d044ab30b7c023c6d959faf1e2bd921d916b1ecffb03a967fb8fd3":[8,0,0,0,1,3,4,11,2,7,2],
+"dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81":[8,0,0,0,1,3,4,11,2,4],
+"dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81a3a660c0cbddbbd8650c9632e52d7b178":[8,0,0,0,1,3,4,11,2,4,10],
+"dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81a3b6291c9a6afbd297befe20651cce18a":[8,0,0,0,1,3,4,11,2,4,3],
 "dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81a6c5f3121c15864497a7fd4445e508d9b":[8,0,0,0,1,3,4,11,2,4,1],
 "dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81a6e6e1f1c3cccf7fad5f37b40eb4d72c7":[8,0,0,0,1,3,4,11,2,4,5],
 "dd/dcb/zulfarrak_8h.html#ab6a75cae3d5218b7c02408d5c4fb4b81abc17ce4a19f84d1f43027e038ce1b376":[8,0,0,0,1,3,4,11,2,4,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX370 =
 "dd/dd4/structboss__midnight.html#afbb95384e6c747e73c87c5a5eb40843e":[7,0,639,5],
 "dd/dd5/classspell__dk__scent__of__blood.html":[7,0,2900],
 "dd/dd5/classspell__dk__scent__of__blood.html#a6a70833aaae84cbb512d3ebaa79fe301":[7,0,2900,3],
-"dd/dd5/classspell__dk__scent__of__blood.html#a6bfa44b7adfff5aebbfe96bd7b983744":[7,0,2900,0],
-"dd/dd5/classspell__dk__scent__of__blood.html#a7e63aa6af08411ad8e75fc69bdb84de5":[7,0,2900,2],
-"dd/dd5/classspell__dk__scent__of__blood.html#adf8a9d15a105bb639ae240d6062a7041":[7,0,2900,1],
-"dd/dd6/boss__halion_8cpp.html":[8,0,0,0,1,3,5,1,1,2],
-"dd/dd6/boss__halion_8cpp.html#a0004bbfffd80985ce972796735ff3ecb":[8,0,0,0,1,3,5,1,1,2,37],
-"dd/dd6/boss__halion_8cpp.html#a250372292659bed7ae290d8621f88ccf":[8,0,0,0,1,3,5,1,1,2,28]
+"dd/dd5/classspell__dk__scent__of__blood.html#a6bfa44b7adfff5aebbfe96bd7b983744":[7,0,2900,0]
 };

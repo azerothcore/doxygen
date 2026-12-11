@@ -1,5 +1,7 @@
 var NAVTREEINDEX272 =
 {
+"da/d02/namespaceAcore_1_1Time.html#a644d31badd91d21f970b5369c64a8f56":[5,0,0,14,3],
+"da/d02/namespaceAcore_1_1Time.html#a7a7a22a2c3d65e66ce24c63b7d5877c1":[5,0,0,14,14],
 "da/d02/namespaceAcore_1_1Time.html#a7af06cf6576e2fff65b7552227589549":[5,0,0,14,2],
 "da/d02/namespaceAcore_1_1Time.html#a878fcd6ea240276da886e917b2a187cb":[5,0,0,14,1],
 "da/d02/namespaceAcore_1_1Time.html#ab62428e79e66b0b1217643f702022113":[5,0,0,14,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX272 =
 "da/d0f/structnpc__brew__bubble.html#a25018deaa206620f6e98ba722f689b8d":[7,0,1718,4],
 "da/d0f/structnpc__brew__bubble.html#a4bee73add756ba4b3137818b2dacd27f":[7,0,1718,5],
 "da/d0f/structnpc__brew__bubble.html#a7223d3397b32cf2969ea628c06ac2f19":[7,0,1718,1],
-"da/d0f/structnpc__brew__bubble.html#aa3ab8e07323b47751f72c5ebab24a1bb":[7,0,1718,3],
-"da/d0f/structnpc__brew__bubble.html#aea01d2c0f9ac883a8a8668164f16f932":[7,0,1718,2],
-"da/d10/classSpellProcTest.html":[7,0,4575]
+"da/d0f/structnpc__brew__bubble.html#aa3ab8e07323b47751f72c5ebab24a1bb":[7,0,1718,3]
 };

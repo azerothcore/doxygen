@@ -1,5 +1,10 @@
 var NAVTREEINDEX354 =
 {
+"dd/d27/structSmartAction.html#a3f42f2d1b59b3167632e17bad1f49db1":[7,0,2647,261],
+"dd/d27/structSmartAction.html#a3fb37b223722eb1a63edfbd8140b3804":[7,0,2647,52],
+"dd/d27/structSmartAction.html#a40c869c4a1d943b43048a232a9a97d32":[7,0,2647,0],
+"dd/d27/structSmartAction.html#a410d2acd26fa3235938826d95ae8d4fb":[7,0,2647,209],
+"dd/d27/structSmartAction.html#a4266b65cda766e539c175613f9da86e3":[7,0,2647,222],
 "dd/d27/structSmartAction.html#a42d460c85387880967b92e11db1ddd1e":[7,0,2647,179],
 "dd/d27/structSmartAction.html#a4302e4c906faed45367b648225960cc5":[7,0,2647,217],
 "dd/d27/structSmartAction.html#a435c6226fea0340c9cb99c28edb071d1":[7,0,2647,286],
@@ -244,10 +249,5 @@ var NAVTREEINDEX354 =
 "dd/d28/structDarkFallenAI.html#a458d3c30754219de8a4a0e9acd661d11":[7,0,986,10],
 "dd/d28/structDarkFallenAI.html#a4cb8e0efdc9e5b96fd6a43f3488cf41e":[7,0,986,7],
 "dd/d28/structDarkFallenAI.html#a59df972ab6f5a00df0217a984f5904de":[7,0,986,3],
-"dd/d28/structDarkFallenAI.html#a5c1ba5dde31aa4d1f2f1e5fc45eb4b48":[7,0,986,1],
-"dd/d28/structDarkFallenAI.html#a7ac28f3199786f5e75f11f19c8353cbc":[7,0,986,12],
-"dd/d28/structDarkFallenAI.html#a9bca7b1181e8227009d6b6403cc319e5":[7,0,986,9],
-"dd/d28/structDarkFallenAI.html#acaf883142e1620a84f8bf29801dd860c":[7,0,986,5],
-"dd/d28/structDarkFallenAI.html#adafce856498f47b13a8ed9438b2a00c7":[7,0,986,6],
-"dd/d29/classspell__jaws__of__death__claw__swipe__pct__damage.html":[7,0,3582]
+"dd/d28/structDarkFallenAI.html#a5c1ba5dde31aa4d1f2f1e5fc45eb4b48":[7,0,986,1]
 };

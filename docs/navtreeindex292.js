@@ -1,5 +1,7 @@
 var NAVTREEINDEX292 =
 {
+"da/dca/structCharacterCustomizeInfo.html#ade5b2dff213547ab4d707070f8979085":[4,1,17,6],
+"da/dca/structCharacterCustomizeInfo.html#aeaa7ce4ecea7f42def63049424a2dd6b":[4,1,17,5],
 "da/dcb/classspell__skeram__arcane__explosion.html":[7,0,4235],
 "da/dcb/classspell__skeram__arcane__explosion.html#a1ceb8f97a19b7c0434c430b388d0f76b":[7,0,4235,0],
 "da/dcb/classspell__skeram__arcane__explosion.html#a4a376e2a30c79ee2819c695e72535c0a":[7,0,4235,1],
@@ -78,10 +80,10 @@ var NAVTREEINDEX292 =
 "da/dd1/classAcore_1_1BattlegroundChatBuilder.html#aaed8a84ac72a01824d7d7fc2ea17c9af":[5,0,0,50,5],
 "da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ab84296c320b09a387de6e6e6a2326b83":[5,0,0,50,2],
 "da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ab84296c320b09a387de6e6e6a2326b83":[7,0,0,38,2],
-"da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ad5ae3b91e81f816ca49f9358222c8b06":[7,0,0,38,0],
 "da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ad5ae3b91e81f816ca49f9358222c8b06":[5,0,0,50,0],
-"da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ae73b69d72ddee4e05bb8b634a91e13b7":[7,0,0,38,4],
+"da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ad5ae3b91e81f816ca49f9358222c8b06":[7,0,0,38,0],
 "da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ae73b69d72ddee4e05bb8b634a91e13b7":[5,0,0,50,4],
+"da/dd1/classAcore_1_1BattlegroundChatBuilder.html#ae73b69d72ddee4e05bb8b634a91e13b7":[7,0,0,38,4],
 "da/dd3/RaceMgr_8cpp.html":[8,0,0,0,1,2,16,7,15],
 "da/dd3/structMovementGeneratorFactory.html":[7,0,1589],
 "da/dd3/structMovementGeneratorFactory.html#a8b473ae9fa2af60a7fa92727ce163305":[7,0,1589,0],
@@ -111,14 +113,14 @@ var NAVTREEINDEX292 =
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html":[7,0,5,8],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#a87623ce14ef1d123d226e37e227a566d":[7,0,5,8,3],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#a87623ce14ef1d123d226e37e227a566d":[5,0,18,8,3],
-"da/dd7/structlfg_1_1LfgPlayerRewardData.html#a91ba12acf66d631af2de45513f20b702":[7,0,5,8,1],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#a91ba12acf66d631af2de45513f20b702":[5,0,18,8,1],
-"da/dd7/structlfg_1_1LfgPlayerRewardData.html#abd051091fec6835f63bafa98a045142b":[7,0,5,8,2],
+"da/dd7/structlfg_1_1LfgPlayerRewardData.html#a91ba12acf66d631af2de45513f20b702":[7,0,5,8,1],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#abd051091fec6835f63bafa98a045142b":[5,0,18,8,2],
-"da/dd7/structlfg_1_1LfgPlayerRewardData.html#abe9c93ab7f3a421dd3c44414a0987277":[7,0,5,8,4],
+"da/dd7/structlfg_1_1LfgPlayerRewardData.html#abd051091fec6835f63bafa98a045142b":[7,0,5,8,2],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#abe9c93ab7f3a421dd3c44414a0987277":[5,0,18,8,4],
-"da/dd7/structlfg_1_1LfgPlayerRewardData.html#afe99288f8d7028a5a54317e73e3f2c01":[7,0,5,8,0],
+"da/dd7/structlfg_1_1LfgPlayerRewardData.html#abe9c93ab7f3a421dd3c44414a0987277":[7,0,5,8,4],
 "da/dd7/structlfg_1_1LfgPlayerRewardData.html#afe99288f8d7028a5a54317e73e3f2c01":[5,0,18,8,0],
+"da/dd7/structlfg_1_1LfgPlayerRewardData.html#afe99288f8d7028a5a54317e73e3f2c01":[7,0,5,8,0],
 "da/dd8/classHashMapHolder.html":[7,0,1296],
 "da/dd8/classHashMapHolder.html#a314b4ce3265136fe326b909fe6ef6716":[7,0,1296,2],
 "da/dd8/classHashMapHolder.html#a52cc052c8d73d5b700c7f9253138942f":[7,0,1296,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX292 =
 "da/ddc/classSmartAI.html#a9fcc2ba804b1ad3b0cc020a1f26e39a9":[7,0,2648,86],
 "da/ddc/classSmartAI.html#aa248a96c24bb321148aacdaa90e533cb":[7,0,2648,125],
 "da/ddc/classSmartAI.html#aa27a1fcf15c822ab136273f177549195":[7,0,2648,129],
-"da/ddc/classSmartAI.html#aa2d754e1c31fdf8970f1f75c2420899f":[7,0,2648,87],
-"da/ddc/classSmartAI.html#aa528cbce08edc27497eedd7f4956a7fc":[7,0,2648,91],
-"da/ddc/classSmartAI.html#aa62906fce6099f9faec66dc56c003500":[7,0,2648,25]
+"da/ddc/classSmartAI.html#aa2d754e1c31fdf8970f1f75c2420899f":[7,0,2648,87]
 };

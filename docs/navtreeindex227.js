@@ -1,5 +1,7 @@
 var NAVTREEINDEX227 =
 {
+"d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3":[8,0,0,0,1,2,16,10,6,13,23],
+"d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a88d4148840a6a1106f35646a4580d6fe":[8,0,0,0,1,2,16,10,6,13,3],
 "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a8ad2e62c7207250ee894d9a30d6bf130":[8,0,0,0,1,2,16,10,6,13,24],
 "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a8b7b8fe906282847f5f337728d4a534f":[8,0,0,0,1,2,16,10,6,13,26],
 "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a9d7b684ff2b06e94dffa670b96f295cb":[8,0,0,0,1,2,16,10,6,13,5],
@@ -90,18 +92,18 @@ var NAVTREEINDEX227 =
 "d7/df9/classspell__the__lich__king__play__movie.html#a598baad08c685bba54ad5306e0d521b4":[7,0,4307,1],
 "d7/df9/structAcore_1_1CreatureSearcher.html":[5,0,0,59],
 "d7/df9/structAcore_1_1CreatureSearcher.html":[7,0,0,47],
-"d7/df9/structAcore_1_1CreatureSearcher.html#a503aab809be6f5d60c020e89c64dce7b":[5,0,0,59,2],
 "d7/df9/structAcore_1_1CreatureSearcher.html#a503aab809be6f5d60c020e89c64dce7b":[7,0,0,47,2],
-"d7/df9/structAcore_1_1CreatureSearcher.html#a50630891bfb459c6c526b3e4e7e29136":[5,0,0,59,1],
+"d7/df9/structAcore_1_1CreatureSearcher.html#a503aab809be6f5d60c020e89c64dce7b":[5,0,0,59,2],
 "d7/df9/structAcore_1_1CreatureSearcher.html#a50630891bfb459c6c526b3e4e7e29136":[7,0,0,47,1],
-"d7/df9/structAcore_1_1CreatureSearcher.html#a5fa5777da405c57700a7e1ea7d5f94cf":[5,0,0,59,5],
+"d7/df9/structAcore_1_1CreatureSearcher.html#a50630891bfb459c6c526b3e4e7e29136":[5,0,0,59,1],
 "d7/df9/structAcore_1_1CreatureSearcher.html#a5fa5777da405c57700a7e1ea7d5f94cf":[7,0,0,47,5],
+"d7/df9/structAcore_1_1CreatureSearcher.html#a5fa5777da405c57700a7e1ea7d5f94cf":[5,0,0,59,5],
 "d7/df9/structAcore_1_1CreatureSearcher.html#abc72e56d9453d798fcb457aff023d3ac":[5,0,0,59,3],
 "d7/df9/structAcore_1_1CreatureSearcher.html#abc72e56d9453d798fcb457aff023d3ac":[7,0,0,47,3],
-"d7/df9/structAcore_1_1CreatureSearcher.html#ac6fc899c41c2a93f530fa53c693f0df8":[7,0,0,47,0],
 "d7/df9/structAcore_1_1CreatureSearcher.html#ac6fc899c41c2a93f530fa53c693f0df8":[5,0,0,59,0],
-"d7/df9/structAcore_1_1CreatureSearcher.html#af31c7a1cf3f03a42d7fe66836e306b85":[7,0,0,47,4],
+"d7/df9/structAcore_1_1CreatureSearcher.html#ac6fc899c41c2a93f530fa53c693f0df8":[7,0,0,47,0],
 "d7/df9/structAcore_1_1CreatureSearcher.html#af31c7a1cf3f03a42d7fe66836e306b85":[5,0,0,59,4],
+"d7/df9/structAcore_1_1CreatureSearcher.html#af31c7a1cf3f03a42d7fe66836e306b85":[7,0,0,47,4],
 "d7/dfa/boss__morogrim__tidewalker_8cpp.html":[8,0,0,0,1,3,7,2,0,5],
 "d7/dfa/boss__morogrim__tidewalker_8cpp.html#a3450ff3a63b060754f2b4768b4815c18":[8,0,0,0,1,3,7,2,0,5,7],
 "d7/dfa/boss__morogrim__tidewalker_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3":[8,0,0,0,1,3,7,2,0,5,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX227 =
 "d8/d03/LootMgr_8cpp.html#a867a728f0e7d52d0c546457d9199bbe0":[8,0,0,0,1,2,24,2,20],
 "d8/d03/LootMgr_8cpp.html#a87bdff8f6fa2a9f948153a770b0512ae":[8,0,0,0,1,2,24,2,12],
 "d8/d03/LootMgr_8cpp.html#a8b48443b654790245763da952ba6c751":[8,0,0,0,1,2,24,2,18],
-"d8/d03/LootMgr_8cpp.html#a94fe5d87a40ef83d99db6ccfde0a719f":[8,0,0,0,1,2,24,2,27],
-"d8/d03/LootMgr_8cpp.html#a9b802fc33b09fc4fced1a39a7bb8583d":[8,0,0,0,1,2,24,2,8],
-"d8/d03/LootMgr_8cpp.html#aa6e191c54a43255f4cc43af79b20c817":[8,0,0,0,1,2,24,2,4]
+"d8/d03/LootMgr_8cpp.html#a94fe5d87a40ef83d99db6ccfde0a719f":[8,0,0,0,1,2,24,2,27]
 };

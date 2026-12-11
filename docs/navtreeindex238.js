@@ -1,5 +1,7 @@
 var NAVTREEINDEX238 =
 {
+"d8/d74/classWorldSession.html#ad4e868baecdad6382b09e6bae18bc21d":[4,1,20,258],
+"d8/d74/classWorldSession.html#ad56282739321f3725c64b761316a9b03":[4,1,20,300],
 "d8/d74/classWorldSession.html#ad571aa5be41d47b89e84f3a7d12b923c":[4,1,20,438],
 "d8/d74/classWorldSession.html#ad5b723c9992445c7e94a7a5d37b34542":[4,1,20,578],
 "d8/d74/classWorldSession.html#ad688c054bde91d1acfa594cd5594ad8d":[4,1,20,87],
@@ -168,12 +170,12 @@ var NAVTREEINDEX238 =
 "d8/d78/classDeathEvent.html#a099d0d5ae50126f00220b3ed90907617":[7,0,1004,2],
 "d8/d78/classDeathEvent.html#a2fb9a98c077d715c4648aede6597276e":[7,0,1004,0],
 "d8/d78/classDeathEvent.html#a497ac46ab1acf95816020fc6be8ce03a":[7,0,1004,1],
-"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html":[5,0,35,6,31],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html":[7,0,13,6,31],
-"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[5,0,35,6,31,0],
+"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html":[5,0,35,6,31],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[7,0,13,6,31,0],
-"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[7,0,13,6,31,1],
+"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[5,0,35,6,31,0],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[5,0,35,6,31,1],
+"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[7,0,13,6,31,1],
 "d8/d78/structnpc__akilzon__eagle.html":[7,0,1638],
 "d8/d78/structnpc__akilzon__eagle.html#a14d4f82f932569d24f6014ad39640619":[7,0,1638,8],
 "d8/d78/structnpc__akilzon__eagle.html#a37a5861ef690729e2a8bfafddce168be":[7,0,1638,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX238 =
 "d8/d7d/structinstance__trial__of__the__crusader.html":[7,0,1393],
 "d8/d7d/structinstance__trial__of__the__crusader.html#a00d5a1485c50bc4aa5afbd80b8f26859":[7,0,1393,41],
 "d8/d7d/structinstance__trial__of__the__crusader.html#a08aed5aab688fc9ba01d3a651dff93d3":[7,0,1393,25],
-"d8/d7d/structinstance__trial__of__the__crusader.html#a1732ae055f67930b47bac699e77a7a05":[7,0,1393,15],
-"d8/d7d/structinstance__trial__of__the__crusader.html#a202f024628f55fe7c1501a1713893234":[7,0,1393,28],
-"d8/d7d/structinstance__trial__of__the__crusader.html#a2f7d47406376cc62dea35974ba3d07b8":[7,0,1393,35]
+"d8/d7d/structinstance__trial__of__the__crusader.html#a1732ae055f67930b47bac699e77a7a05":[7,0,1393,15]
 };

@@ -163,6 +163,7 @@ var boss__mimiron_8cpp =
       [ "SPELL_RAPID_BURST_TARGET_ME", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36a9b9cdb6ff60c482035c115c419d074dc", null ],
       [ "NPC_BURST_TARGET", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36a18833a1ac1c87d732d1257cf23c6cbdb", null ],
       [ "SPELL_SPINNING_UP", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36adc736b0d73dd062a61c4ac518eb8833b", null ],
+      [ "SPELL_LASER_BARRAGE_ROOT", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36aab2dc60f8bc0c70c3fa022ee90d25ceb", null ],
       [ "SPELL_PLASMA_BALL_P1", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36a18b534cd2b176ebd8867e4825a7c0c7f", null ],
       [ "SPELL_PLASMA_BALL_P2", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36a0c693c93150256fa9b384d04b0fd13e0", null ],
       [ "SPELL_MAGNETIC_CORE", "dc/d29/boss__mimiron_8cpp.html#a8aad05826c6de945fac0de45623cdf36a91fa946a31de2e120c040553e40e9a34", null ],

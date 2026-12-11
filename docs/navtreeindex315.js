@@ -1,5 +1,7 @@
 var NAVTREEINDEX315 =
 {
+"db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2aab388512e2634d47f9ddd4cc262c7607":[8,0,0,0,1,3,10,14,59,7],
+"db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2ab38f62e7d4dda1a4c3cff53cc04fa93e":[8,0,0,0,1,3,10,14,59,25],
 "db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2acb36ef30fb2660e3a38bdc43fb67de4e":[8,0,0,0,1,3,10,14,59,18],
 "db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2ad6acef6e598ef2511a83202afda0fd3a":[8,0,0,0,1,3,10,14,59,6],
 "db/dae/npcs__special_8cpp.html#a777b4c83dc24884b435af5e618927ef2ae4e06784497132240ed052a97a9b4977":[8,0,0,0,1,3,10,14,59,3],
@@ -231,8 +233,8 @@ var NAVTREEINDEX315 =
 "db/db7/namespaceMovement.html#aff10e913762216c0735a8a3530ee25d2":[5,0,22,27],
 "db/db7/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01std_1_1array_3_01T_00_01N_01_4_00_01void_01_4.html":[7,0,0,5,0,9],
 "db/db7/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01std_1_1array_3_01T_00_01N_01_4_00_01void_01_4.html":[5,0,0,8,0,9],
-"db/db7/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01std_1_1array_3_01T_00_01N_01_4_00_01void_01_4.html#a295b0e3d45942de473b4f4872b594ebe":[7,0,0,5,0,9,0],
 "db/db7/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01std_1_1array_3_01T_00_01N_01_4_00_01void_01_4.html#a295b0e3d45942de473b4f4872b594ebe":[5,0,0,8,0,9,0],
+"db/db7/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01std_1_1array_3_01T_00_01N_01_4_00_01void_01_4.html#a295b0e3d45942de473b4f4872b594ebe":[7,0,0,5,0,9,0],
 "db/db8/classProcChanceTestHelper.html":[7,0,2510],
 "db/db8/classProcChanceTestHelper.html#a0030bcefe26a228bb36f5b3913fa1e48":[7,0,2510,27],
 "db/db8/classProcChanceTestHelper.html#a050a7405275f53b24207e5a94f0f2dcd":[7,0,2510,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX315 =
 "db/db8/classProcChanceTestHelper.html#a57d351c38a433d00432bbb97a40b6a27":[7,0,2510,9],
 "db/db8/classProcChanceTestHelper.html#a5fe1998243d3c2d6ebf5969a8a8fe971":[7,0,2510,38],
 "db/db8/classProcChanceTestHelper.html#a60e65cf6041a78aef313c020578c83ac":[7,0,2510,37],
-"db/db8/classProcChanceTestHelper.html#a6f7564c8a12d1531afe97c4f61fb23ac":[7,0,2510,17],
-"db/db8/classProcChanceTestHelper.html#a7439889744f4ef6e5c8e38d0c29760a4":[7,0,2510,33],
-"db/db8/classProcChanceTestHelper.html#a7e6ac7a1826cb4120992404ba8f1a277":[7,0,2510,39]
+"db/db8/classProcChanceTestHelper.html#a6f7564c8a12d1531afe97c4f61fb23ac":[7,0,2510,17]
 };

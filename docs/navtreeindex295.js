@@ -1,5 +1,7 @@
 var NAVTREEINDEX295 =
 {
+"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a50039b777364c63e9ed7aa2d59bde5e0":[8,0,0,0,1,3,5,2,1,6,5,4],
+"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a518bd5eb0d32adbff6da21d82071f2fa":[8,0,0,0,1,3,5,2,1,6,5,29],
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a618f48798929cb137d5a22ff73defc40":[8,0,0,0,1,3,5,2,1,6,5,33],
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a629c73887e129e9e4a810f38f55a3aad":[8,0,0,0,1,3,5,2,1,6,5,6],
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a668084cc1f8c66aad210107b4ab94bdb":[8,0,0,0,1,3,5,2,1,6,5,56],
@@ -247,7 +249,5 @@ var NAVTREEINDEX295 =
 "da/df3/classmmaps__commandscript.html#a1dbdfd26bdb685315a3012453080a56f":[7,0,1566,0],
 "da/df3/classmmaps__commandscript.html#a2c876439ad6d9ff7523f140d97743dea":[7,0,1566,4],
 "da/df3/classmmaps__commandscript.html#a40d5b7e733298210c686fe89490b6f61":[7,0,1566,2],
-"da/df3/classmmaps__commandscript.html#a823b56cdbb0c97176990bb01af9af9fc":[7,0,1566,5],
-"da/df3/classmmaps__commandscript.html#aa3dc699456256d8b2ab9fdd97891bd96":[7,0,1566,3],
-"da/df3/classmmaps__commandscript.html#aaae2e5548a6bd9c670db0721ea7508bd":[7,0,1566,6]
+"da/df3/classmmaps__commandscript.html#a823b56cdbb0c97176990bb01af9af9fc":[7,0,1566,5]
 };

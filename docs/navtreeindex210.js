@@ -1,5 +1,7 @@
 var NAVTREEINDEX210 =
 {
+"d7/d7a/structnpc__ravenous__worg_1_1npc__ravenous__worgAI.html#a5404516869e171c84b774f2a7b8be15d":[7,0,2142,0,0],
+"d7/d7a/structnpc__ravenous__worg_1_1npc__ravenous__worgAI.html#a593d218d8cb083a7e37f81d3952c6d4c":[7,0,2142,0,1],
 "d7/d7a/structnpc__ravenous__worg_1_1npc__ravenous__worgAI.html#aeb64d5bde5ef9d8c2a62662bb72d3049":[7,0,2142,0,2],
 "d7/d7d/classnpc__darnavan.html":[7,0,1791],
 "d7/d7d/classnpc__darnavan.html#a9eeb6e5fba1e6d671af1f23f443c509a":[7,0,1791,2],
@@ -9,10 +11,10 @@ var NAVTREEINDEX210 =
 "d7/d7d/classnpc__pet__trainer.html#ac2279bce52e911b1c339da5e68aa2501":[7,0,2094,1],
 "d7/d7e/CreatureScript_8cpp.html":[8,0,0,0,1,2,38,0,41],
 "d7/d7e/CreatureScript_8cpp.html#adb066a45d02e899835d90ecde5d40ccd":[8,0,0,0,1,2,38,0,41,0],
-"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[7,0,13,3,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[5,0,35,3,1],
-"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[5,0,35,3,1,1],
+"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[7,0,13,3,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[7,0,13,3,1,1],
+"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[5,0,35,3,1,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a7f4d3ee4353b408f8c795e6fdc552e76":[7,0,13,3,1,2],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a7f4d3ee4353b408f8c795e6fdc552e76":[5,0,35,3,1,2],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#ab96a1c0933e90872f54eb0995098274a":[5,0,35,3,1,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX210 =
 "d7/d8d/structnpc__life__spark.html#a3c5b0ee2fac3bc444cc3c58e70284b72":[7,0,1984,2],
 "d7/d8d/structnpc__life__spark.html#a3dffda7a220e41302b928f55995d4dce":[7,0,1984,3],
 "d7/d8d/structnpc__life__spark.html#a76bbbdc610dbc433007930c7a45d03be":[7,0,1984,0],
-"d7/d8d/structnpc__life__spark.html#a7e77d71508031a75655db8aaa34d0f9d":[7,0,1984,4],
-"d7/d8d/structnpc__life__spark.html#af4111bf747f0d5c510f72f32d42f90e3":[7,0,1984,1],
-"d7/d8f/PlayerMisc_8cpp.html":[8,0,0,0,1,2,16,7,7]
+"d7/d8d/structnpc__life__spark.html#a7e77d71508031a75655db8aaa34d0f9d":[7,0,1984,4]
 };

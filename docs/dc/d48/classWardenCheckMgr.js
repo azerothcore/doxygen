@@ -4,6 +4,8 @@ var classWardenCheckMgr =
     [ "CheckResultContainer", "dc/d48/classWardenCheckMgr.html#a6ce6feb03f6e0250bc03fea4612098df", null ],
     [ "WardenCheckMgr", "dc/d48/classWardenCheckMgr.html#a2de08c0613dd688f4bbbb4cc572f3d72", null ],
     [ "~WardenCheckMgr", "dc/d48/classWardenCheckMgr.html#a0d89190f580435337c328da4bf2497b8", null ],
+    [ "AddCheckForTest", "dc/d48/classWardenCheckMgr.html#a1a8fda0a59cb28e349adeed42410fe67", null ],
+    [ "ClearChecksForTest", "dc/d48/classWardenCheckMgr.html#ae8efdc87fea0b57f8e1b8bff0bea3be1", null ],
     [ "GetMaxValidCheckId", "dc/d48/classWardenCheckMgr.html#a79926d8228c3252fc0eabe295f6e78a8", null ],
     [ "GetWardenDataById", "dc/d48/classWardenCheckMgr.html#a290e74857c1b1a50ced0a46b7477fa4c", null ],
     [ "GetWardenResultById", "dc/d48/classWardenCheckMgr.html#a8c06b4f57a84a8229ad1674a5048ced9", null ],

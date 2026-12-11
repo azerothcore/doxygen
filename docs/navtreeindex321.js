@@ -1,5 +1,7 @@
 var NAVTREEINDEX321 =
 {
+"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a47397ada13cdf026a9a37348126b000f":[7,0,1355,0,28],
+"db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a559b5187559daf4b17a9fabc8eb9b91e":[7,0,1355,0,8],
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a5e582ae2d466a5e80298a0e53068a736":[7,0,1355,0,2],
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a73baaec19f1f33eaf9f75191be50d53b":[7,0,1355,0,30],
 "db/dd6/structinstance__karazhan_1_1instance__karazhan__InstanceMapScript.html#a75e34a3422150ce7b604360b27ce9aaf":[7,0,1355,0,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX321 =
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada95cf56d02437c366896083ef9bbc67c3":[8,0,0,0,1,3,2,30,27,57],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada95f47d9a7c9369c8397172e7a8833f4e":[8,0,0,0,1,3,2,30,27,25],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada9af29f04ed7a35bddb1612f7c4d399d2":[8,0,0,0,1,3,2,30,27,84],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada9d2b64af81a563cbebe38acd37003717":[8,0,0,0,1,3,2,30,27,26],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada9e17cdf78f70060c46935477035fddd5":[8,0,0,0,1,3,2,30,27,72],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada9fc210b899f2c2d6538666de40b86322":[8,0,0,0,1,3,2,30,27,12]
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada9d2b64af81a563cbebe38acd37003717":[8,0,0,0,1,3,2,30,27,26]
 };

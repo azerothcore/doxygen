@@ -5,5 +5,7 @@ var WardenWin_8cpp =
     [ "GetMaxWardenChecksForType", "de/d1e/WardenWin_8cpp.html#aedb0d8dcf11f0df50080f361dcd78fed", null ],
     [ "_luaEvalMidfix", "de/d1e/WardenWin_8cpp.html#a5506a4e4233b2c380f79ad1225c4dc93", null ],
     [ "_luaEvalPostfix", "de/d1e/WardenWin_8cpp.html#ad14853510c2482e64bd81633e5074206", null ],
-    [ "_luaEvalPrefix", "de/d1e/WardenWin_8cpp.html#a259abc7d98e16cefc14404b5886cbc09", null ]
+    [ "_luaEvalPrefix", "de/d1e/WardenWin_8cpp.html#a259abc7d98e16cefc14404b5886cbc09", null ],
+    [ "CheckRequestBaseSize", "de/d1e/WardenWin_8cpp.html#a30102012f7b21ed423405065edc66d55", null ],
+    [ "MaxCheckRequestSize", "de/d1e/WardenWin_8cpp.html#a8bdfa83572ea5969ea47bd36aec9df13", null ]
 ];

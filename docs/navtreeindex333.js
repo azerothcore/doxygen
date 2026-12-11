@@ -1,5 +1,8 @@
 var NAVTREEINDEX333 =
 {
+"dc/d33/structPendingSpellCastRequest.html#a726b6e423b23f8c12c65e07809462ad1":[7,0,2436,1],
+"dc/d33/structPendingSpellCastRequest.html#a9e50a954b3da1f3b39894f1d3d7a932f":[7,0,2436,3],
+"dc/d33/structTaxiNodesEntry.html":[7,0,4623],
 "dc/d33/structTaxiNodesEntry.html#a090069d13cbbcc5762ecca600c506492":[7,0,4623,0],
 "dc/d33/structTaxiNodesEntry.html#a2e6ce98f7c96ba1469fca8ff3946404a":[7,0,4623,6],
 "dc/d33/structTaxiNodesEntry.html#a685931e2a361f9e0fc81c004c7467d19":[7,0,4623,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX333 =
 "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a41feb721c5869d5fba13e6248f513ca6":[5,0,29,6,222],
 "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a428bbc674c6c5aaf434e0278c783b0b2":[5,0,29,6,293],
 "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a42d3d871c203dbbd184c0715e0437e82":[5,0,29,6,194],
-"dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a42ec12fa712bf10573102e94f725d5b9":[5,0,29,6,650],
-"dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a42fcb6a92d4ebf078209af2acaa005e9":[5,0,29,6,612],
-"dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a43c67396e4a2e770c1502aeb71d4384d":[5,0,29,6,449],
-"dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a445d5b251c537fe9404c029b03694e5d":[5,0,29,6,494]
+"dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a42ec12fa712bf10573102e94f725d5b9":[5,0,29,6,650]
 };

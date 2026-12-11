@@ -1,5 +1,10 @@
 var NAVTREEINDEX346 =
 {
+"dc/dbf/classspell__brewfest__relay__race__force__cast.html":[7,0,2781],
+"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a0fa160f1218cf838444f894716cb8aed":[7,0,2781,1],
+"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a2a6816d9ab97abddfa20cd6413a94178":[7,0,2781,2],
+"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a71f8c9bad4a102914a1047ef61d20f92":[7,0,2781,0],
+"dc/dbf/structboss__priestess__lackey__commonAI.html":[7,0,677],
 "dc/dbf/structboss__priestess__lackey__commonAI.html#a23aaa0a619470898dd617a18130ca17b":[7,0,677,7],
 "dc/dbf/structboss__priestess__lackey__commonAI.html#a2b7ccbf195658e402ba6f276b18e3551":[7,0,677,11],
 "dc/dbf/structboss__priestess__lackey__commonAI.html#a2e0e387ae4645c9bbd4625d1469403a8":[7,0,677,3],
@@ -243,11 +248,6 @@ var NAVTREEINDEX346 =
 "dc/dcc/structnpc__shattrath__daily__quest.html":[7,0,2181],
 "dc/dcc/structnpc__shattrath__daily__quest.html#ab6aa71e4738fdce1b59d379249a868d5":[7,0,2181,0],
 "dc/dcc/structnpc__shattrath__daily__quest.html#ac3e8c6de30ad7567fe5e52cd1ddfeb2c":[7,0,2181,1],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html":[7,0,0,4,0,3],
 "dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html":[5,0,0,7,0,3],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html#a3939942eb76690646ee204e87af12205":[7,0,0,4,0,3,2],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html#a3939942eb76690646ee204e87af12205":[5,0,0,7,0,3,2],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html#a76992ebab6be3e3745a751e01fd323be":[7,0,0,4,0,3,0],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html#a76992ebab6be3e3745a751e01fd323be":[5,0,0,7,0,3,0],
-"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html#a8a35f087389146989768ad157471fd71":[7,0,0,4,0,3,1]
+"dc/dce/structAcore_1_1Hyperlinks_1_1LinkTags_1_1found.html":[7,0,0,4,0,3]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX235 =
 {
+"d8/d65/classspell__pri__divine__hymn.html#a4db02c58be57a797c26b07656d1b5409":[7,0,3886,2],
+"d8/d65/classspell__pri__divine__hymn.html#a81212064e51b7dfd148a1b18b69aafe0":[7,0,3886,0],
 "d8/d68/classIdleMovementGenerator.html":[7,0,1324],
 "d8/d68/classIdleMovementGenerator.html#a124e4f9506ef6f31e991e905ce38dc43":[7,0,1324,3],
 "d8/d68/classIdleMovementGenerator.html#a4d96b744fa55fa11764873a2c4a891c5":[7,0,1324,4],
@@ -35,8 +37,8 @@ var NAVTREEINDEX235 =
 "d8/d6b/classspell__alar__dive__bomb.html#aa8530071a4053e6c6f8b194a9cc723e2":[7,0,2675,2],
 "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html":[5,0,35,16,0],
 "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html":[7,0,13,16,0],
-"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[7,0,13,16,0,0],
 "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[5,0,35,16,0,0],
+"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[7,0,13,16,0,0],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html":[7,0,3613],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html#a4484cf33e423f23cad9559a6a16ed9b4":[7,0,3613,0],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html#a6fa407996b59d98d0eeef877ee89784d":[7,0,3613,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX235 =
 "d8/d74/classWorldSession.html#a172f7820108bbc13333fdd4f7ed49e84":[4,1,20,601],
 "d8/d74/classWorldSession.html#a17d5723b8a67e35c6f21425d173e006c":[4,1,20,459],
 "d8/d74/classWorldSession.html#a18cf6d9d877660f65fe82220d0ed8762":[4,1,20,304],
-"d8/d74/classWorldSession.html#a1967a424baaf26edc15d78fe1fbda5c4":[4,1,20,649],
-"d8/d74/classWorldSession.html#a197540733cdf2cdb422ab15306962559":[4,1,20,482],
-"d8/d74/classWorldSession.html#a1ae7f4cb2cfd4a4daabb7cc2eb508a90":[4,1,20,57]
+"d8/d74/classWorldSession.html#a1967a424baaf26edc15d78fe1fbda5c4":[4,1,20,649]
 };

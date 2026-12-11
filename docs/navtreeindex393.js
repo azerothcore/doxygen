@@ -1,5 +1,12 @@
 var NAVTREEINDEX393 =
 {
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a970bdf3e5f6192a44f1047c0a9c01310":[8,0,0,0,1,2,41,11,68,2],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46aa0c2a4e7377d6217e94cc8fc7c77b5b2":[8,0,0,0,1,2,41,11,68,1],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab68139e4e6c4de1ec554ce13cc339d6d":[8,0,0,0,1,2,41,11,68,9],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab6bcbd6b1f2b6e6f5ad36b83930db9d8":[8,0,0,0,1,2,41,11,68,3],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab92a05b298c10d1c2b9c3a2af4fe819b":[8,0,0,0,1,2,41,11,68,25],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46abaa632530ec78fe5964cb1591b91e3b9":[8,0,0,0,1,2,41,11,68,19],
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46abe491f8f623ecee03ca01610fa2b16cf":[8,0,0,0,1,2,41,11,68,4],
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ac0f0575131b658e1143778206283552a":[8,0,0,0,1,2,41,11,68,12],
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ac197ffb2b4f21667b0e62369ec02f0d9":[8,0,0,0,1,2,41,11,68,14],
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46acff4812164f58422db79307db4bbe715":[8,0,0,0,1,2,41,11,68,18],
@@ -242,12 +249,5 @@ var NAVTREEINDEX393 =
 "de/d34/structSpellDurationEntry.html":[7,0,4535],
 "de/d34/structSpellDurationEntry.html#a04f9304093a15b4b7f6596993f2e86d9":[7,0,4535,1],
 "de/d34/structSpellDurationEntry.html#a20417b0f394c08c779fd3851c2cde87d":[7,0,4535,0],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html":[8,0,0,0,2,2,0,13,2],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html#a9226bb2bcb1b8ce4c95ff05fdcb9e1e5":[8,0,0,0,2,2,0,13,2,2],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html#ad21a4e8d43b54254e039de75555dab95":[8,0,0,0,2,2,0,13,2,1],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html#ad605a6bf092befba01d70727e00e890b":[8,0,0,0,2,2,0,13,2,0],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html#ae0a4b32b52ddcf35f92b59fb27283e4b":[8,0,0,0,2,2,0,13,2,4],
-"de/d35/MonsterMoveCyclicPathTest_8cpp.html#aeebf0c3c4c894dd522b04807566fbc74":[8,0,0,0,2,2,0,13,2,3],
-"de/d36/BuiltInChannelTest_8cpp.html":[8,0,0,0,2,2,0,17,3],
-"de/d36/BuiltInChannelTest_8cpp.html#a0bfb23683f8757bdd784b6e5eac5530e":[8,0,0,0,2,2,0,17,3,3]
+"de/d35/MonsterMoveCyclicPathTest_8cpp.html":[8,0,0,0,2,2,0,13,2]
 };

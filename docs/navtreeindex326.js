@@ -1,5 +1,7 @@
 var NAVTREEINDEX326 =
 {
+"db/dfb/spell__quest_8cpp.html#a4777649aa316adb06a6e6266d42f5421":[8,0,0,0,1,3,9,8,91],
+"db/dfb/spell__quest_8cpp.html#a4777649aa316adb06a6e6266d42f5421a0afc759d23a72367a8995303f97b19f2":[8,0,0,0,1,3,9,8,91,0],
 "db/dfb/spell__quest_8cpp.html#a4eb0f632f4c478b8360da49cf5adce9b":[8,0,0,0,1,3,9,8,83],
 "db/dfb/spell__quest_8cpp.html#a4eb0f632f4c478b8360da49cf5adce9ba137aabdca55efcd6250ae056f4dc5b97":[8,0,0,0,1,3,9,8,83,0],
 "db/dfb/spell__quest_8cpp.html#a5a32f06ab6dd2807c1af31a7f977934e":[8,0,0,0,1,3,9,8,103],
@@ -183,12 +185,12 @@ var NAVTREEINDEX326 =
 "db/dfb/structnpc__wounded__skirmisher.html#ae5fab920fcb16b57e0ed53a1177d319b":[7,0,2348,1],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html":[5,0,35,13,1],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html":[7,0,13,13,1],
-"db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#a58ebb244de4bd65a85f75dcc24250883":[5,0,35,13,1,1],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#a58ebb244de4bd65a85f75dcc24250883":[7,0,13,13,1,1],
+"db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#a58ebb244de4bd65a85f75dcc24250883":[5,0,35,13,1,1],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#a7175c081b7cb691ceb4729c1abc5028e":[5,0,35,13,1,2],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#a7175c081b7cb691ceb4729c1abc5028e":[7,0,13,13,1,2],
-"db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#aeac05969ce6bdb41a02f7ffe56126dfd":[7,0,13,13,1,0],
 "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#aeac05969ce6bdb41a02f7ffe56126dfd":[5,0,35,13,1,0],
+"db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html#aeac05969ce6bdb41a02f7ffe56126dfd":[7,0,13,13,1,0],
 "db/dfd/structinstance__mana__tombs_1_1instance__mana__tombs__InstanceMapScript.html":[7,0,1358,0],
 "db/dfd/structinstance__mana__tombs_1_1instance__mana__tombs__InstanceMapScript.html#a1523ad04993ce4ddf5b503355f7c856a":[7,0,1358,0,0],
 "db/dfe/ALEScript_8h.html":[8,0,0,0,1,2,38,0,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX326 =
 "dc/d01/classdisable__commandscript.html#a60e20d885194bbff5da3e824e05a35b2":[7,0,1019,14],
 "dc/d01/classdisable__commandscript.html#a8a03b1d32ebf568222d28723c48f8f78":[7,0,1019,3],
 "dc/d01/classdisable__commandscript.html#a94537f796e64c68df4600041e2cc0da4":[7,0,1019,6],
-"dc/d01/classdisable__commandscript.html#a9b67a979abb6cde08b4926606a35bf93":[7,0,1019,11],
-"dc/d01/classdisable__commandscript.html#aa1df5e4cbc89182eb9e31b4fa9a5325f":[7,0,1019,9],
-"dc/d01/classdisable__commandscript.html#aaa2d58ba9e21e868ecbdbdfac0b6ebdf":[7,0,1019,7]
+"dc/d01/classdisable__commandscript.html#a9b67a979abb6cde08b4926606a35bf93":[7,0,1019,11]
 };

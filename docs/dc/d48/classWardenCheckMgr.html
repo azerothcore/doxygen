@@ -139,6 +139,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ad02847547a06d98c582d09992dce9d11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a82e118a8f8236fecf1b00de0e2071c" id="r_a0a82e118a8f8236fecf1b00de0e2071c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d48/classWardenCheckMgr.html#a0a82e118a8f8236fecf1b00de0e2071c">LoadWardenOverrides</a> ()</td></tr>
 <tr class="separator:a0a82e118a8f8236fecf1b00de0e2071c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a8fda0a59cb28e349adeed42410fe67" id="r_a1a8fda0a59cb28e349adeed42410fe67"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d48/classWardenCheckMgr.html#a1a8fda0a59cb28e349adeed42410fe67">AddCheckForTest</a> (<a class="el" href="../../db/d29/structWardenCheck.html">WardenCheck</a> const &amp;check, <a class="el" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0">WardenCheckTypes</a> pool)</td></tr>
+<tr class="separator:a1a8fda0a59cb28e349adeed42410fe67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8efdc87fea0b57f8e1b8bff0bea3be1" id="r_ae8efdc87fea0b57f8e1b8bff0bea3be1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d48/classWardenCheckMgr.html#ae8efdc87fea0b57f8e1b8bff0bea3be1">ClearChecksForTest</a> ()</td></tr>
+<tr class="separator:ae8efdc87fea0b57f8e1b8bff0bea3be1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -250,6 +254,72 @@ Private Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a1a8fda0a59cb28e349adeed42410fe67" name="a1a8fda0a59cb28e349adeed42410fe67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a8fda0a59cb28e349adeed42410fe67">&#9670;&#160;</a></span>AddCheckForTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void WardenCheckMgr::AddCheckForTest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d29/structWardenCheck.html">WardenCheck</a> const &amp;&#160;</td>
+          <td class="paramname"><em>check</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0">WardenCheckTypes</a>&#160;</td>
+          <td class="paramname"><em>pool</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  212</span>{</div>
+<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size() &lt;= check.CheckId)</div>
+<div class="line"><span class="lineno">  214</span>        <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.resize(check.CheckId + 1);</div>
+<div class="line"><span class="lineno">  215</span> </div>
+<div class="line"><span class="lineno">  216</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>[check.CheckId] = check;</div>
+<div class="line"><span class="lineno">  217</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[pool].push_back(check.CheckId);</div>
+<div class="line"><span class="lineno">  218</span>}</div>
+<div class="ttc" id="aclassWardenCheckMgr_html_aac59e154d81b838f27c577af87b86bd1"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">WardenCheckMgr::CheckStore</a></div><div class="ttdeci">std::vector&lt; WardenCheck &gt; CheckStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:88</div></div>
+<div class="ttc" id="aclassWardenCheckMgr_html_ac1d20dec3028cdff0f475c4aff8af928"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">WardenCheckMgr::CheckIdPool</a></div><div class="ttdeci">std::vector&lt; uint16 &gt; CheckIdPool[MAX_WARDEN_CHECK_TYPES]</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:79</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00051">WardenCheck::CheckId</a>, <a class="el" href="../../#l00079">CheckIdPool</a>, and <a class="el" href="../../#l00088">CheckStore</a>.</p>
+
+</div>
+</div>
+<a id="ae8efdc87fea0b57f8e1b8bff0bea3be1" name="ae8efdc87fea0b57f8e1b8bff0bea3be1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8efdc87fea0b57f8e1b8bff0bea3be1">&#9670;&#160;</a></span>ClearChecksForTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void WardenCheckMgr::ClearChecksForTest </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  221</span>{</div>
+<div class="line"><span class="lineno">  222</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.clear();</div>
+<div class="line"><span class="lineno">  223</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.clear();</div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>    <span class="keywordflow">for</span> (std::vector&lt;uint16&gt;&amp; pool : <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>)</div>
+<div class="line"><span class="lineno">  226</span>        pool.clear();</div>
+<div class="line"><span class="lineno">  227</span>}</div>
+<div class="ttc" id="aclassWardenCheckMgr_html_a4f0224b8377827aced304b28fdefbda7"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">WardenCheckMgr::CheckResultStore</a></div><div class="ttdeci">std::map&lt; uint32, WardenCheckResult &gt; CheckResultStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:89</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00089">CheckResultStore</a>, and <a class="el" href="../../#l00088">CheckStore</a>.</p>
+
+</div>
+</div>
 <a id="a79926d8228c3252fc0eabe295f6e78a8" name="a79926d8228c3252fc0eabe295f6e78a8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a79926d8228c3252fc0eabe295f6e78a8">&#9670;&#160;</a></span>GetMaxValidCheckId()</h2>
 
@@ -274,9 +344,8 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   75</span>{ <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a><span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size()); }</div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
-<div class="ttc" id="aclassWardenCheckMgr_html_aac59e154d81b838f27c577af87b86bd1"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">WardenCheckMgr::CheckStore</a></div><div class="ttdeci">std::vector&lt; WardenCheck &gt; CheckStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:85</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00085">CheckStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00088">CheckStore</a>.</p>
 
 </div>
 </div>
@@ -295,14 +364,14 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  212</span>{</div>
-<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (Id &lt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
-<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(Id);</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  217</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
+<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">if</span> (Id &lt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
+<div class="line"><span class="lineno">  232</span>        <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(Id);</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  235</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00085">CheckStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00088">CheckStore</a>.</p>
 
 </div>
 </div>
@@ -321,18 +390,17 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  220</span>{</div>
-<div class="line"><span class="lineno">  221</span>    CheckResultContainer::const_iterator itr = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.find(Id);</div>
-<div class="line"><span class="lineno">  222</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.end())</div>
-<div class="line"><span class="lineno">  223</span>    {</div>
-<div class="line"><span class="lineno">  224</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
-<div class="line"><span class="lineno">  225</span>    }</div>
-<div class="line"><span class="lineno">  226</span> </div>
-<div class="line"><span class="lineno">  227</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  228</span>}</div>
-<div class="ttc" id="aclassWardenCheckMgr_html_a4f0224b8377827aced304b28fdefbda7"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">WardenCheckMgr::CheckResultStore</a></div><div class="ttdeci">std::map&lt; uint32, WardenCheckResult &gt; CheckResultStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:86</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  238</span>{</div>
+<div class="line"><span class="lineno">  239</span>    CheckResultContainer::const_iterator itr = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.find(Id);</div>
+<div class="line"><span class="lineno">  240</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.end())</div>
+<div class="line"><span class="lineno">  241</span>    {</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
+<div class="line"><span class="lineno">  243</span>    }</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  246</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00086">CheckResultStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00089">CheckResultStore</a>.</p>
 
 </div>
 </div>
@@ -535,7 +603,6 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassBigNumber_html_afeefbcfb38816531e8b4879be770f730"><div class="ttname"><a href="../../d4/d8a/classBigNumber.html#afeefbcfb38816531e8b4879be770f730">BigNumber::SetHexStr</a></div><div class="ttdeci">bool SetHexStr(char const *str)</div><div class="ttdef"><b>Definition</b> BigNumber.cpp:65</div></div>
 <div class="ttc" id="aclassField_html"><div class="ttname"><a href="../../d7/d24/classField.html">Field</a></div><div class="ttdoc">Class used to access individual fields of database query result.</div><div class="ttdef"><b>Definition</b> Field.h:99</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
-<div class="ttc" id="aclassWardenCheckMgr_html_ac1d20dec3028cdff0f475c4aff8af928"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">WardenCheckMgr::CheckIdPool</a></div><div class="ttdeci">std::vector&lt; uint16 &gt; CheckIdPool[MAX_WARDEN_CHECK_TYPES]</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:79</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
 <div class="ttc" id="astructWardenCheckResult_html"><div class="ttname"><a href="../../d4/d5d/structWardenCheckResult.html">WardenCheckResult</a></div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:59</div></div>
@@ -543,7 +610,7 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="astructWardenCheck_html"><div class="ttname"><a href="../../db/d29/structWardenCheck.html">WardenCheck</a></div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:44</div></div>
 <div class="ttc" id="astructWardenCheck_html_aca31cdb700dca4801dfa514812639c70"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">WardenCheck::Type</a></div><div class="ttdeci">uint8 Type</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00086">CheckResultStore</a>, <a class="el" href="../../#l00085">CheckStore</a>, <a class="el" href="../../#l00350">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00110">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00054">DRIVER_CHECK</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00032">MAX_WARDEN_ACTION</a>, <a class="el" href="../../#l00049">MEM_CHECK</a>, <a class="el" href="../../#l00057">MODULE_CHECK</a>, <a class="el" href="../../#l00052">MPQ_CHECK</a>, <a class="el" href="../../#l00050">PAGE_CHECK_A</a>, <a class="el" href="../../#l00051">PAGE_CHECK_B</a>, <a class="el" href="../../#l00056">PROC_CHECK</a>, <a class="el" href="../../#l00060">WardenCheckResult::Result</a>, <a class="el" href="../../#l00065">BigNumber::SetHexStr()</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00045">WardenCheck::Type</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00037">WARDEN_CHECK_LUA_TYPE</a>, <a class="el" href="../../#l00036">WARDEN_CHECK_MEM_TYPE</a>, <a class="el" href="../../#l00038">WARDEN_CHECK_OTHER_TYPE</a>, <a class="el" href="../../#l00056">WARDEN_MAX_LUA_CHECK_LENGTH</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00089">CheckResultStore</a>, <a class="el" href="../../#l00088">CheckStore</a>, <a class="el" href="../../#l00350">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00110">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00054">DRIVER_CHECK</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00032">MAX_WARDEN_ACTION</a>, <a class="el" href="../../#l00049">MEM_CHECK</a>, <a class="el" href="../../#l00057">MODULE_CHECK</a>, <a class="el" href="../../#l00052">MPQ_CHECK</a>, <a class="el" href="../../#l00050">PAGE_CHECK_A</a>, <a class="el" href="../../#l00051">PAGE_CHECK_B</a>, <a class="el" href="../../#l00056">PROC_CHECK</a>, <a class="el" href="../../#l00060">WardenCheckResult::Result</a>, <a class="el" href="../../#l00065">BigNumber::SetHexStr()</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00045">WardenCheck::Type</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00037">WARDEN_CHECK_LUA_TYPE</a>, <a class="el" href="../../#l00036">WARDEN_CHECK_MEM_TYPE</a>, <a class="el" href="../../#l00038">WARDEN_CHECK_OTHER_TYPE</a>, <a class="el" href="../../#l00056">WARDEN_MAX_LUA_CHECK_LENGTH</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 </div>
 </div>
@@ -608,7 +675,7 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a></div><div class="ttdeci">WardenActions</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00085">CheckStore</a>, <a class="el" href="../../#l00110">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00088">CheckStore</a>, <a class="el" href="../../#l00110">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>.</p>
 
 </div>
 </div>
@@ -625,7 +692,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00211">AddCheckForTest()</a>, <a class="el" href="../../#l00220">ClearChecksForTest()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
 
 </div>
 </div>
@@ -649,7 +716,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00219">GetWardenResultById()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00220">ClearChecksForTest()</a>, <a class="el" href="../../#l00237">GetWardenResultById()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
 
 </div>
 </div>
@@ -673,7 +740,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00075">GetMaxValidCheckId()</a>, <a class="el" href="../../#l00211">GetWardenDataById()</a>, <a class="el" href="../../#l00040">LoadWardenChecks()</a>, and <a class="el" href="../../#l00165">LoadWardenOverrides()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00211">AddCheckForTest()</a>, <a class="el" href="../../#l00220">ClearChecksForTest()</a>, <a class="el" href="../../#l00075">GetMaxValidCheckId()</a>, <a class="el" href="../../#l00229">GetWardenDataById()</a>, <a class="el" href="../../#l00040">LoadWardenChecks()</a>, and <a class="el" href="../../#l00165">LoadWardenOverrides()</a>.</p>
 
 </div>
 </div>
@@ -687,7 +754,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/d48/classWardenCheckMgr.html">WardenCheckMgr</a></li>
-    <li class="footer">Generated on Thu Dec 10 2026 21:53:35 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 11 2026 22:47:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

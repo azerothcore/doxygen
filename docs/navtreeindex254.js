@@ -1,5 +1,7 @@
 var NAVTREEINDEX254 =
 {
+"d9/d4d/classmisc__commandscript.html#a84d8e28f6d75e913e9cca02785997967":[7,0,1562,33],
+"d9/d4d/classmisc__commandscript.html#a85a9c32bf77c68bb63952acacabc4003":[7,0,1562,34],
 "d9/d4d/classmisc__commandscript.html#a868fb733d2531f127d31b6ba88d4b446":[7,0,1562,30],
 "d9/d4d/classmisc__commandscript.html#a893eed58f98ae465302ffb0ba5bd2aeb":[7,0,1562,23],
 "d9/d4d/classmisc__commandscript.html#a8b495b0bcda9759e6ef2541dcd8389fc":[7,0,1562,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX254 =
 "d9/d59/boss__vaelastrasz_8cpp.html#adfa10abf5147b705424851c637956f84af1faeb7f45a958be04b8e98454512450":[8,0,0,0,1,3,2,1,2,8,3,0],
 "d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1":[8,0,0,0,1,3,2,1,2,8,2],
 "d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a033adfdd04f0cc0ca208f72ca9097839":[8,0,0,0,1,3,2,1,2,8,2,1],
-"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a150e396f9798bfba68078c51afc82d40":[8,0,0,0,1,3,2,1,2,8,2,7],
-"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a17bfc27de87051c2b38ca746bfb1b732":[8,0,0,0,1,3,2,1,2,8,2,9],
-"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a2f3e24462a6506c22913dfd88d878016":[8,0,0,0,1,3,2,1,2,8,2,4]
+"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a150e396f9798bfba68078c51afc82d40":[8,0,0,0,1,3,2,1,2,8,2,7]
 };

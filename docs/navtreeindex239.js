@@ -1,5 +1,7 @@
 var NAVTREEINDEX239 =
 {
+"d8/d7d/structinstance__trial__of__the__crusader.html#a202f024628f55fe7c1501a1713893234":[7,0,1393,28],
+"d8/d7d/structinstance__trial__of__the__crusader.html#a2f7d47406376cc62dea35974ba3d07b8":[7,0,1393,35],
 "d8/d7d/structinstance__trial__of__the__crusader.html#a30e261d339b5af63af2c22a28813233f":[7,0,1393,23],
 "d8/d7d/structinstance__trial__of__the__crusader.html#a35fb1175ffadabc810e2d4907d567e44":[7,0,1393,34],
 "d8/d7d/structinstance__trial__of__the__crusader.html#a3799cf1c7a21945ac8d7fb4639419cb7":[7,0,1393,43],
@@ -247,7 +249,5 @@ var NAVTREEINDEX239 =
 "d8/d84/structRealSpellTestCase.html#aec6e687803471c9e36fb371be3994db9":[7,0,2565,0],
 "d8/d86/map__extractor_2dbcfile_8cpp.html":[8,0,0,0,3,1,3],
 "d8/d86/map__extractor_2dbcfile_8cpp.html#a411c46599e926f8cdf49c63957255359":[8,0,0,0,3,1,3,0],
-"d8/d86/structServerMail.html":[7,0,2615],
-"d8/d86/structServerMail.html#a0992466672427c1d24c686bd8fa39378":[7,0,2615,5],
-"d8/d86/structServerMail.html#a0e899ce54283bc000cc6afb96e6a3244":[7,0,2615,8]
+"d8/d86/structServerMail.html":[7,0,2615]
 };

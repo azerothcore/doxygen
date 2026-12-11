@@ -1,5 +1,7 @@
 var NAVTREEINDEX325 =
 {
+"db/def/classspell__igb__teleport__players__on__victory.html#a7526a6df4c25136f4be78e753c6abf62":[7,0,3373,2],
+"db/def/classspell__pal__seal__of__command.html":[7,0,3847],
 "db/def/classspell__pal__seal__of__command.html#a22c313409438f94d29ab3e236a56c115":[7,0,3847,2],
 "db/def/classspell__pal__seal__of__command.html#a68ba19142ae6eb04a2547495233700df":[7,0,3847,1],
 "db/def/classspell__pal__seal__of__command.html#aad5d183d0d7ea229cbfc11f751536624":[7,0,3847,0],
@@ -153,14 +155,14 @@ var NAVTREEINDEX325 =
 "db/df8/classAuraRemoveEvent.html#a14ac906a0fcff86f61983c570b0bd6ad":[7,0,300,1],
 "db/df8/classAuraRemoveEvent.html#a6fad41839e07e9545859be7c3afcfc36":[7,0,300,2],
 "db/df8/classAuraRemoveEvent.html#aad8c27befc102dae6823d5d74fed50b4":[7,0,300,3],
-"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html":[7,0,13,7,6],
 "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html":[5,0,35,7,6],
+"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html":[7,0,13,7,6],
 "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#a3cb1f62fba1849dfb59c9b8f46fe4c27":[5,0,35,7,6,2],
 "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#a3cb1f62fba1849dfb59c9b8f46fe4c27":[7,0,13,7,6,2],
-"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#a6f92ee86dc73b1a51a9c4683997e6c4f":[5,0,35,7,6,1],
 "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#a6f92ee86dc73b1a51a9c4683997e6c4f":[7,0,13,7,6,1],
-"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#ae3bb2ac16b8712a3eb731913af26961c":[5,0,35,7,6,0],
+"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#a6f92ee86dc73b1a51a9c4683997e6c4f":[5,0,35,7,6,1],
 "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#ae3bb2ac16b8712a3eb731913af26961c":[7,0,13,7,6,0],
+"db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html#ae3bb2ac16b8712a3eb731913af26961c":[5,0,35,7,6,0],
 "db/df8/classpool__commandscript.html":[7,0,2487],
 "db/df8/classpool__commandscript.html#a377a405a1dae394c6f17579c0f2751eb":[7,0,2487,4],
 "db/df8/classpool__commandscript.html#a41308abbe25e1e50325923f62f2fa3af":[7,0,2487,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX325 =
 "db/dfb/spell__quest_8cpp.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1fa62206309e5e96a80ecde664266359867":[8,0,0,0,1,3,9,8,110,1],
 "db/dfb/spell__quest_8cpp.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1fa867499a061ccf0010b111a84aa7fa5d7":[8,0,0,0,1,3,9,8,110,0],
 "db/dfb/spell__quest_8cpp.html#a3b72ba924b96495c99f54a2b93047839":[8,0,0,0,1,3,9,8,118],
-"db/dfb/spell__quest_8cpp.html#a3b72ba924b96495c99f54a2b93047839a203aaa2cfbd01c61d9ccf8d1a782e0e8":[8,0,0,0,1,3,9,8,118,0],
-"db/dfb/spell__quest_8cpp.html#a4777649aa316adb06a6e6266d42f5421":[8,0,0,0,1,3,9,8,91],
-"db/dfb/spell__quest_8cpp.html#a4777649aa316adb06a6e6266d42f5421a0afc759d23a72367a8995303f97b19f2":[8,0,0,0,1,3,9,8,91,0]
+"db/dfb/spell__quest_8cpp.html#a3b72ba924b96495c99f54a2b93047839a203aaa2cfbd01c61d9ccf8d1a782e0e8":[8,0,0,0,1,3,9,8,118,0]
 };

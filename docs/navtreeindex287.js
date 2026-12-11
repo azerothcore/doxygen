@@ -1,5 +1,7 @@
 var NAVTREEINDEX287 =
 {
+"da/da1/classspell__karazhan__wrath__titans__stacker.html#a5738144c85424e11f33aada38273e24e":[7,0,3606,1],
+"da/da1/classspell__karazhan__wrath__titans__stacker.html#ac2889b1744117f8c0bffcce04952d7c2":[7,0,3606,0],
 "da/da1/classspell__mage__pet__scaling.html":[7,0,3696],
 "da/da1/classspell__mage__pet__scaling.html#a3860e12ea334cb61a437941b6f9b81e0":[7,0,3696,2],
 "da/da1/classspell__mage__pet__scaling.html#a5180cc8beb5244bd0b957dfc89dc9cf4":[7,0,3696,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX287 =
 "da/dab/classspell__gen__proc__from__direct__damage.html":[7,0,3165],
 "da/dab/classspell__gen__proc__from__direct__damage.html#a255a58ad99059ba28ab09a94e7cc683a":[7,0,3165,1],
 "da/dab/classspell__gen__proc__from__direct__damage.html#a4ec4dd2342a5b75c975dc6ffe0b02b79":[7,0,3165,2],
-"da/dab/classspell__gen__proc__from__direct__damage.html#af742bdfd97c9202d50ed7aa1cf8e7d49":[7,0,3165,0],
-"da/dab/instance__razorfen__downs_8cpp.html":[8,0,0,0,1,3,4,6,0],
-"da/dab/instance__razorfen__downs_8cpp.html#a0db4d34b8ea594cf2808b93c362a49c4":[8,0,0,0,1,3,4,6,0,2]
+"da/dab/classspell__gen__proc__from__direct__damage.html#af742bdfd97c9202d50ed7aa1cf8e7d49":[7,0,3165,0]
 };

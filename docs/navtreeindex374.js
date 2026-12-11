@@ -1,5 +1,10 @@
 var NAVTREEINDEX374 =
 {
+"dd/dfe/GameObjectSummonGroupTest_8cpp.html#ab7d11f87ee9e631646024c59d17e4476":[8,0,0,0,2,2,0,8,0,3],
+"dd/dfe/GameObjectSummonGroupTest_8cpp.html#acfeec4740011bc0a61ca33d9e41a00d6":[8,0,0,0,2,2,0,8,0,5],
+"dd/dfe/classspell__dred__grievious__bite__aura.html":[7,0,2931],
+"dd/dfe/classspell__dred__grievious__bite__aura.html#a571ee1c735b6095408973bfe5f91bcf7":[7,0,2931,1],
+"dd/dfe/classspell__dred__grievious__bite__aura.html#a6094dc303c034e49fb4e543874db080b":[7,0,2931,2],
 "dd/dfe/classspell__dred__grievious__bite__aura.html#a6f2e191d76f894517aed395866b7e508":[7,0,2931,0],
 "dd/dfe/classspell__item__nigh__invulnerability.html":[7,0,3509],
 "dd/dfe/classspell__item__nigh__invulnerability.html#a08838d940e413d83f4c48854260c3e1b":[7,0,3509,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX374 =
 "de/d07/blood__furnace_8h.html#ae8bfbe71365d644cb4c1b500e73ec521ab4ee9b3fa6f2378216eaad263527118d":[8,0,0,0,1,3,7,4,0,0,3,1],
 "de/d07/blood__furnace_8h.html#ae8bfbe71365d644cb4c1b500e73ec521ace1340baa905bd7fe4ac0274481197c3":[8,0,0,0,1,3,7,4,0,0,3,2],
 "de/d07/blood__furnace_8h.html#ae8bfbe71365d644cb4c1b500e73ec521add420385ff32f4362b994bc24207cde2":[8,0,0,0,1,3,7,4,0,0,3,9],
-"de/d07/classHealInfoStub.html":[7,0,1300],
-"de/d07/classHealInfoStub.html#a05ce52ae6ea15c8043dfeae236466017":[7,0,1300,8],
-"de/d07/classHealInfoStub.html#a1b6726177d88f4da4b4fa36e96136711":[7,0,1300,14],
-"de/d07/classHealInfoStub.html#a2228ffd4334cc5adff51e67394d19de9":[7,0,1300,17],
-"de/d07/classHealInfoStub.html#a2e5ac0bb798710d33e0ff4c29c8507a0":[7,0,1300,13],
-"de/d07/classHealInfoStub.html#a44c86cf0c0d87d9ceb9574ced0990845":[7,0,1300,16]
+"de/d07/classHealInfoStub.html":[7,0,1300]
 };

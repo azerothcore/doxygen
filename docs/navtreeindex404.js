@@ -1,5 +1,12 @@
 var NAVTREEINDEX404 =
 {
+"de/d9d/FormulaScript_8cpp.html":[8,0,0,0,1,2,38,0,47],
+"de/d9d/FormulaScript_8cpp.html#a774b8f7659d09535a55ac9bbdcf46025":[8,0,0,0,1,2,38,0,47,0],
+"de/d9d/classinstance__pit__of__saron.html":[7,0,1368],
+"de/d9d/classinstance__pit__of__saron.html#a2a1bc125bfe653a1da8b8c36b86aae67":[7,0,1368,2],
+"de/d9d/classinstance__pit__of__saron.html#a84526dbb5ac7eb6ff5ebe24ed339826b":[7,0,1368,1],
+"de/d9d/classnpc__prof__alchemy.html":[7,0,2119],
+"de/d9d/classnpc__prof__alchemy.html#a2377df97a293fb3fcbe7f70d4d815b75":[7,0,2119,3],
 "de/d9d/classnpc__prof__alchemy.html#a2d4c7337b40be323a384a9e755fc3145":[7,0,2119,4],
 "de/d9d/classnpc__prof__alchemy.html#a43ea842214fc507c34586d12df8f7fea":[7,0,2119,0],
 "de/d9d/classnpc__prof__alchemy.html#a548224b30494636b9ee292a533fc7b39":[7,0,2119,5],
@@ -242,12 +249,5 @@ var NAVTREEINDEX404 =
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4647f8f44eb887083f8b0ace2dae05e5":[8,0,0,0,1,1,0,0,1,1,69],
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a46c6a0cef3ca2e6e9756a80eade6ae1e":[8,0,0,0,1,1,0,0,1,1,459],
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4742e06c654503a37ece991d6b04f759":[8,0,0,0,1,1,0,0,1,1,16],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a47aa65fcb0be12846beb1d53f31e0afb":[8,0,0,0,1,1,0,0,1,1,448],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a494e95a33cf6fd5a044ae914d78eba5f":[8,0,0,0,1,1,0,0,1,1,0],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4c80798544de3c08a54a8b3262fa1f92":[8,0,0,0,1,1,0,0,1,1,452],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4cf872a07776f267c8ccf99d70064df6":[8,0,0,0,1,1,0,0,1,1,173],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4dcfa493a586b17a803ce013c1a278a5":[8,0,0,0,1,1,0,0,1,1,7],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4de0ed9177d3b3e4d9e9b1854088b34d":[8,0,0,0,1,1,0,0,1,1,105],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ded6d49476998e15f0521890b906013":[8,0,0,0,1,1,0,0,1,1,245],
-"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4e56fc58d4d0ece6df9b8c8fe38eef5a":[8,0,0,0,1,1,0,0,1,1,231]
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a47aa65fcb0be12846beb1d53f31e0afb":[8,0,0,0,1,1,0,0,1,1,448]
 };

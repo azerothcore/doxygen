@@ -1,5 +1,7 @@
 var NAVTREEINDEX299 =
 {
+"db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2aeefc6c533ac1224f1fdbb3b902089d19":[8,0,0,0,1,3,9,6,54,13],
+"db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2af793e48b9bd07e94f6d67f7adc544871":[8,0,0,0,1,3,9,6,54,5],
 "db/d16/spell__paladin_8cpp.html#af4d2640cce45290deb97e0b4d1ede46d":[8,0,0,0,1,3,9,6,59],
 "db/d16/spell__paladin_8cpp.html#afcd3af8358f8e093e96dc37cd9caba75":[8,0,0,0,1,3,9,6,55],
 "db/d16/spell__paladin_8cpp.html#afcd3af8358f8e093e96dc37cd9caba75a191694723c55d979d73034d21f0c73ce":[8,0,0,0,1,3,9,6,55,1],
@@ -213,8 +215,8 @@ var NAVTREEINDEX299 =
 "db/d20/instance__scarlet__monastery_8cpp.html#afb6eb4f28419b652027fad41104a6d22ad9a2909a4cd4c59bd1d47c84ead1be8c":[8,0,0,0,1,3,2,6,0,7,0],
 "db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html":[5,0,0,7,7],
 "db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html":[7,0,0,4,7],
-"db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html#aca1cbcd3319031b549c0ec6441b2c821":[5,0,0,7,7,0],
 "db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html#aca1cbcd3319031b549c0ec6441b2c821":[7,0,0,4,7,0],
+"db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html#aca1cbcd3319031b549c0ec6441b2c821":[5,0,0,7,7,0],
 "db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html#ad162701af62caac909ef9f57f68bf848":[7,0,0,4,7,1],
 "db/d20/structAcore_1_1Hyperlinks_1_1QuestLinkData.html#ad162701af62caac909ef9f57f68bf848":[5,0,0,7,7,1],
 "db/d20/structnpc__image__of__medivh_1_1npc__image__of__medivhAI.html":[7,0,1943,0],
@@ -234,8 +236,8 @@ var NAVTREEINDEX299 =
 "db/d21/BattlefieldMgr_8h.html#a4545b2a440043037e8dad52c0f644f48":[8,0,0,0,1,2,7,5,1],
 "db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html":[7,0,13,6,40,0],
 "db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html":[5,0,35,6,40,0],
-"db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html#aa7bb5355ee174f3b9dd32c659e0f7806":[5,0,35,6,40,0,1],
 "db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html#aa7bb5355ee174f3b9dd32c659e0f7806":[7,0,13,6,40,0,1],
+"db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html#aa7bb5355ee174f3b9dd32c659e0f7806":[5,0,35,6,40,0,1],
 "db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html#af1d25fa760cdbfa907a1b6e0002f0e70":[7,0,13,6,40,0,0],
 "db/d21/structWorldPackets_1_1Guild_1_1GuildPermissionsQueryResults_1_1GuildRankTabPermissions.html#af1d25fa760cdbfa907a1b6e0002f0e70":[5,0,35,6,40,0,0],
 "db/d21/structboss__runemaster__molgeim.html":[7,0,699],
@@ -247,7 +249,5 @@ var NAVTREEINDEX299 =
 "db/d21/structboss__runemaster__molgeim.html#a40d0466bfbe6fae8435fb4921bca6c1a":[7,0,699,8],
 "db/d21/structboss__runemaster__molgeim.html#a8d05dd3f38eb24cf5be700328a874ff1":[7,0,699,6],
 "db/d21/structboss__runemaster__molgeim.html#a9f8cca601307af0475141d6b8370199a":[7,0,699,5],
-"db/d21/structboss__runemaster__molgeim.html#ad8f1b523299c7a2c3dd9013fa211a090":[7,0,699,7],
-"db/d21/structboss__runemaster__molgeim.html#adfbc84f0922e69b38723ecbc7eeead62":[7,0,699,11],
-"db/d21/structboss__runemaster__molgeim.html#ae465b567aeba025d2fde3baa94e55e1e":[7,0,699,0]
+"db/d21/structboss__runemaster__molgeim.html#ad8f1b523299c7a2c3dd9013fa211a090":[7,0,699,7]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX411 =
 {
+"de/dd8/classInstanceMap.html#a068035508b2effba43d8799cdc476299":[7,0,1404,2],
+"de/dd8/classInstanceMap.html#a0ef50638887402136d92fc045de2dfd6":[7,0,1404,22],
+"de/dd8/classInstanceMap.html#a190a114cdde8646edb34980afbe5920a":[7,0,1404,8],
+"de/dd8/classInstanceMap.html#a2711922eb268822f832ccf89740ff6cf":[7,0,1404,5],
+"de/dd8/classInstanceMap.html#a2c97ba74253c4bc5612c6290597e8bf7":[7,0,1404,23],
+"de/dd8/classInstanceMap.html#a5d2ade5164c7886491d29fb527864df9":[7,0,1404,17],
+"de/dd8/classInstanceMap.html#a5e72502fd1dc9361180a46928ab7f33d":[7,0,1404,21],
 "de/dd8/classInstanceMap.html#a67c441657f33f6567f6b398d824cc269":[7,0,1404,9],
 "de/dd8/classInstanceMap.html#a6d912f1d70072b29d1d8b20a8fe2d088":[7,0,1404,13],
 "de/dd8/classInstanceMap.html#a6f3eccbe5d67aec9aeab45a11432b9da":[7,0,1404,11],
@@ -242,12 +249,5 @@ var NAVTREEINDEX411 =
 "de/de9/SpellProcEquipmentTest_8cpp.html#a25e1efe050d37679915c74c34d832fad":[8,0,0,0,2,2,0,18,23,25],
 "de/de9/SpellProcEquipmentTest_8cpp.html#a2749d0569090c64db21f620036c70c0c":[8,0,0,0,2,2,0,18,23,24],
 "de/de9/SpellProcEquipmentTest_8cpp.html#a2f54777bb68422618b3d7d5b0ff645e5":[8,0,0,0,2,2,0,18,23,11],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a38f6adc593e63ffbe81a955a145252b5":[8,0,0,0,2,2,0,18,23,4],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a3ac72f13b7b7e3dd06a4a2233e0aeba0":[8,0,0,0,2,2,0,18,23,2],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a3b75afb0407abe3b5beac5a91e7052aa":[8,0,0,0,2,2,0,18,23,18],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a4ca0ffbde2d44686616ebf1bb9a7b59e":[8,0,0,0,2,2,0,18,23,3],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a54a1f7f841d77484dea2bb6220b78752":[8,0,0,0,2,2,0,18,23,14],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a56006585b0a2ca26e4138423161a620a":[8,0,0,0,2,2,0,18,23,22],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a5a02ad41e8c2496c404229ab9fabe30a":[8,0,0,0,2,2,0,18,23,7],
-"de/de9/SpellProcEquipmentTest_8cpp.html#a5a79ba391a641fd95efc3b6af237e3f1":[8,0,0,0,2,2,0,18,23,15]
+"de/de9/SpellProcEquipmentTest_8cpp.html#a38f6adc593e63ffbe81a955a145252b5":[8,0,0,0,2,2,0,18,23,4]
 };

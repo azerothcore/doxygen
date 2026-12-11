@@ -1,5 +1,12 @@
 var NAVTREEINDEX433 =
 {
+"df/dc8/structgo__midsummer__music_1_1go__midsummer__musicAI.html":[7,0,1202,0],
+"df/dc8/structgo__midsummer__music_1_1go__midsummer__musicAI.html#a31e45a754930cdc3206fe2b7f754d234":[7,0,1202,0,2],
+"df/dc8/structgo__midsummer__music_1_1go__midsummer__musicAI.html#a8cbadc16a9588c469ff48dbaf51ac71c":[7,0,1202,0,0],
+"df/dc8/structgo__midsummer__music_1_1go__midsummer__musicAI.html#adf185ee702e9e74f65204b90786f9eb4":[7,0,1202,0,1],
+"df/dc8/structnpc__onyxian__lair__guard.html":[7,0,2061],
+"df/dc8/structnpc__onyxian__lair__guard.html#a7b1d3bc68684202f9b4b95f6dc078be0":[7,0,2061,1],
+"df/dc8/structnpc__onyxian__lair__guard.html#ac8649636d5847813e49d2ada05f78645":[7,0,2061,2],
 "df/dc8/structnpc__onyxian__lair__guard.html#ae72d86cddafd8829fc9edd479a01ab1d":[7,0,2061,0],
 "df/dc9/classCreatureScript.html":[7,0,966],
 "df/dc9/classCreatureScript.html#a1e054fb61dd560aa7718d59127ad4b51":[7,0,966,11],
@@ -242,12 +249,5 @@ var NAVTREEINDEX433 =
 "df/dd9/classUnit.html#a01fdf823f9dc03df6c13c77b37d2708d":[7,0,4690,316],
 "df/dd9/classUnit.html#a022c8f42084e444ddc9647a97a45bb82":[7,0,4690,333],
 "df/dd9/classUnit.html#a022e7db5320778a8a0c78cb43af1a23b":[7,0,4690,994],
-"df/dd9/classUnit.html#a0234fee1df2999bda3ca22449164f7b5":[7,0,4690,139],
-"df/dd9/classUnit.html#a02b722d160039f678fbf62f0763a9c8b":[7,0,4690,649],
-"df/dd9/classUnit.html#a02ddd87e1f7a4af2f28fc1680c66e715":[7,0,4690,449],
-"df/dd9/classUnit.html#a031582ad2d50f632973338644504e4e8":[7,0,4690,334],
-"df/dd9/classUnit.html#a033b0aeec1d1e85ca8836020cb75cb1b":[7,0,4690,736],
-"df/dd9/classUnit.html#a035c71f6b73cfcccf15e66888206e282":[7,0,4690,126],
-"df/dd9/classUnit.html#a038c33d98f2e26e760ad1849ac6b0195":[7,0,4690,722],
-"df/dd9/classUnit.html#a03b7d419687e45a3dd0a1fc4f94398b3":[7,0,4690,610]
+"df/dd9/classUnit.html#a0234fee1df2999bda3ca22449164f7b5":[7,0,4690,139]
 };

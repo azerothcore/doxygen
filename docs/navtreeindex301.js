@@ -1,5 +1,7 @@
 var NAVTREEINDEX301 =
 {
+"db/d33/structboss__svala_1_1boss__svalaAI.html#a86f376743055f99c066ad1a7c960b6c7":[7,0,735,0,7],
+"db/d33/structboss__svala_1_1boss__svalaAI.html#a934b1049b0a26574213379b994c9f42d":[7,0,735,0,13],
 "db/d33/structboss__svala_1_1boss__svalaAI.html#a9c6fca6d70c7c53048b137b7d8cc0861":[7,0,735,0,6],
 "db/d33/structboss__svala_1_1boss__svalaAI.html#aa85b0d305074d0df887fbb7ba42a3b20":[7,0,735,0,2],
 "db/d33/structboss__svala_1_1boss__svalaAI.html#abe87bb56b844c75dd9b24a4d45c94e7f":[7,0,735,0,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX301 =
 "db/d48/classspell__shazzrah__gate__dummy.html":[7,0,4212],
 "db/d48/classspell__shazzrah__gate__dummy.html#a2319460465cefa69b1b81ce50b1d7b85":[7,0,4212,2],
 "db/d48/classspell__shazzrah__gate__dummy.html#a47dcb727b8e467044602b2a3d54ec1de":[7,0,4212,1],
-"db/d48/classspell__shazzrah__gate__dummy.html#a66d0a1ab1a3dae5242a7396a750e73ad":[7,0,4212,4],
-"db/d48/classspell__shazzrah__gate__dummy.html#a72b3bbddf931fee1a12700c867b47f3d":[7,0,4212,3],
-"db/d48/classspell__shazzrah__gate__dummy.html#ac47cfe2bf2782202ac69ea7a91290c2f":[7,0,4212,0]
+"db/d48/classspell__shazzrah__gate__dummy.html#a66d0a1ab1a3dae5242a7396a750e73ad":[7,0,4212,4]
 };

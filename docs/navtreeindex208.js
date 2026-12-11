@@ -1,5 +1,7 @@
 var NAVTREEINDEX208 =
 {
+"d7/d58/classMailReceiver.html#a9f69a0951c2b9d9152685632c744cf4e":[7,0,1521,2],
+"d7/d58/classMailReceiver.html#af0b094a704463ed76b1c08bc3cab0380":[7,0,1521,1],
 "d7/d58/classboss__sjonnir.html":[7,0,719],
 "d7/d58/classboss__sjonnir.html#a0bb79667d9d80f0c49e30fa0547c6062":[7,0,719,2],
 "d7/d58/classboss__sjonnir.html#a8bb9b10778a2dedcde3d4ced44bc13f1":[7,0,719,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX208 =
 "d7/d65/structboss__attumen.html#ae63d0a3c7ae4ad755f091f2d31342a57":[7,0,408,9],
 "d7/d65/structboss__attumen.html#af00f91294c04d0fe932c922fd270c5dc":[7,0,408,2],
 "d7/d65/structboss__attumen.html#af91018e54244864ca4cd1b9d40c569df":[7,0,408,6],
-"d7/d66/structboss__shade__of__aran.html":[7,0,714],
-"d7/d66/structboss__shade__of__aran.html#a03def93f3e3f33d4f760e9f7c7c85d86":[7,0,714,8],
-"d7/d66/structboss__shade__of__aran.html#a140ec9e0f968c42f9f003d9a52693884":[7,0,714,1]
+"d7/d66/structboss__shade__of__aran.html":[7,0,714]
 };

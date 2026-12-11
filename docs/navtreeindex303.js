@@ -1,5 +1,7 @@
 var NAVTREEINDEX303 =
 {
+"db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa169585e7af75c7f2db089d80ace1aabc":[8,0,0,0,1,3,9,1,59,9],
+"db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa16b4870dab6a2db9c385e81846da44ce":[8,0,0,0,1,3,9,1,59,15],
 "db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa1db18bd6795466fb6b70f57a9145050b":[8,0,0,0,1,3,9,1,59,48],
 "db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa2478ec697dec526984fdaeb7bbaaa654":[8,0,0,0,1,3,9,1,59,42],
 "db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa24b90b2d8dde3e8d8914f01d97c64112":[8,0,0,0,1,3,9,1,59,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX303 =
 "db/d5f/IPLocation_8cpp.html":[8,0,0,0,0,8,0],
 "db/d60/classboss__palehoof.html":[7,0,670],
 "db/d60/classboss__palehoof.html#ac0e541befaad7e1e6e318d64ca4a1d94":[7,0,670,1],
-"db/d60/classboss__palehoof.html#ae33ca6e71b251214be50168a5940d058":[7,0,670,2],
-"db/d61/structAcore_1_1MessageDistDelivererToHostile.html":[5,0,0,86],
-"db/d61/structAcore_1_1MessageDistDelivererToHostile.html":[7,0,0,74]
+"db/d60/classboss__palehoof.html#ae33ca6e71b251214be50168a5940d058":[7,0,670,2]
 };

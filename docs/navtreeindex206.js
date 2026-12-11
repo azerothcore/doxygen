@@ -1,5 +1,7 @@
 var NAVTREEINDEX206 =
 {
+"d7/d46/classAuraEffect.html#a280de8cb7a520bb9b216b9735a2dca32":[7,0,297,82],
+"d7/d46/classAuraEffect.html#a2a7bd5fd001ae6fb2ac680b1d25ef378":[7,0,297,3],
 "d7/d46/classAuraEffect.html#a2d4f436ab67e728f66577e043143f32d":[7,0,297,172],
 "d7/d46/classAuraEffect.html#a2d687bfbacc779c97d18c866a5544bfe":[7,0,297,105],
 "d7/d46/classAuraEffect.html#a2d9b475cbf04d8597953802e1accc938":[7,0,297,237],
@@ -247,7 +249,5 @@ var NAVTREEINDEX206 =
 "d7/d48/structboss__vexallus.html#a395d2186d70d1b7e29dbada7750da354":[7,0,787,7],
 "d7/d48/structboss__vexallus.html#a48d44cc3ed6f0e7f97f76cd325e5c48e":[7,0,787,4],
 "d7/d48/structboss__vexallus.html#a4afa4a245b8863c7b0898773932642c8":[7,0,787,8],
-"d7/d48/structboss__vexallus.html#a4bd88222143d8db098312cff8a2fc969":[7,0,787,6],
-"d7/d48/structboss__vexallus.html#a5e67671becf3c1ac4ca9f04c79d82cf1":[7,0,787,1],
-"d7/d48/structboss__vexallus.html#a68c32ed70274e9f135b7a9107f888c91":[7,0,787,0]
+"d7/d48/structboss__vexallus.html#a4bd88222143d8db098312cff8a2fc969":[7,0,787,6]
 };

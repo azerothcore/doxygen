@@ -1,5 +1,7 @@
 var NAVTREEINDEX241 =
 {
+"d8/d94/classTradeData.html#ab3eff66bb411bd22a11d8e29f7961507":[7,0,4656,23],
+"d8/d94/classTradeData.html#abbae0b720c0b44a05f0625ebafd09cc8":[7,0,4656,17],
 "d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965":[7,0,4656,40],
 "d8/d94/classTradeData.html#ac469493c15d90c534735700cc484d027":[7,0,4656,7],
 "d8/d94/classTradeData.html#ad57449e7a74aa09a3fa6131ff5cd69b3":[7,0,4656,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX241 =
 "d8/da6/structboss__eregos_1_1boss__eregosAI.html#a7a4b4443aed576f080a56a27e15edfd4":[7,0,468,0,1],
 "d8/da6/structboss__eregos_1_1boss__eregosAI.html#abf0b366d7b0931ccc30711a33736dda8":[7,0,468,0,10],
 "d8/da6/structboss__eregos_1_1boss__eregosAI.html#ac622481abb0190bdc7654b383766a9ed":[7,0,468,0,6],
-"d8/da6/structboss__eregos_1_1boss__eregosAI.html#ade16be2804b857fc8e93a62d4be42380":[7,0,468,0,2],
-"d8/da6/structboss__eregos_1_1boss__eregosAI.html#ae6f1f2e3146525596c3dbb646283b744":[7,0,468,0,9],
-"d8/da6/structboss__eregos_1_1boss__eregosAI.html#aeec469c2c9d0ad27461478ee57c30c56":[7,0,468,0,7]
+"d8/da6/structboss__eregos_1_1boss__eregosAI.html#ade16be2804b857fc8e93a62d4be42380":[7,0,468,0,2]
 };

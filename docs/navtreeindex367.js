@@ -1,5 +1,10 @@
 var NAVTREEINDEX367 =
 {
+"dd/db2/zone__storm__peaks_8cpp.html#aa0f23fadd5737491d84ef69769e71e80":[8,0,0,0,1,3,5,23,38],
+"dd/db2/zone__storm__peaks_8cpp.html#aa0f23fadd5737491d84ef69769e71e80aa5ea587c46b5026856102005619319f9":[8,0,0,0,1,3,5,23,38,0],
+"dd/db2/zone__storm__peaks_8cpp.html#ab134668066163a650d4e57adb42db8c6":[8,0,0,0,1,3,5,23,47],
+"dd/db2/zone__storm__peaks_8cpp.html#abe5acaa40f94ddf6dd0a5aa1ac9a4d71":[8,0,0,0,1,3,5,23,42],
+"dd/db2/zone__storm__peaks_8cpp.html#abe5acaa40f94ddf6dd0a5aa1ac9a4d71a58a9b81c2cdf68439c2e3a4ae08ab651":[8,0,0,0,1,3,5,23,42,0],
 "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36ed":[8,0,0,0,1,3,5,23,35],
 "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda00a0a8ef2aba8f152a405323ad70e582":[8,0,0,0,1,3,5,23,35,8],
 "dd/db2/zone__storm__peaks_8cpp.html#ac0dfdb79063698c8140e5423b6ec36eda0ab0f58505a9df3f497f065b7b82c995":[8,0,0,0,1,3,5,23,35,2],
@@ -169,12 +174,12 @@ var NAVTREEINDEX367 =
 "dd/dba/structboss__moroes.html#ad34daa424532003e8da616aed3df6c82":[7,0,646,1],
 "dd/dba/structboss__moroes.html#ae1c0474e0a940a803d82d3fe6d3ff37f":[7,0,646,10],
 "dd/dba/structboss__moroes.html#ae477dcfd679dd7943ddd133bb0dd89df":[7,0,646,0],
-"dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html":[7,0,0,5,2,1],
 "dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html":[5,0,0,8,2,1],
+"dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html":[7,0,0,5,2,1],
 "dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html#a3a97bead5d1614412948b41fe499d50c":[7,0,0,5,2,1,1],
 "dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html#a3a97bead5d1614412948b41fe499d50c":[5,0,0,8,2,1,1],
-"dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html#acfabf7e368302aa32ae96367f836edd2":[7,0,0,5,2,1,0],
 "dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html#acfabf7e368302aa32ae96367f836edd2":[5,0,0,8,2,1,0],
+"dd/dbb/structAcore_1_1Impl_1_1StringConvertImpl_1_1For_3_01bool_00_01void_01_4.html#acfabf7e368302aa32ae96367f836edd2":[7,0,0,5,2,1,0],
 "dd/dbc/classspell__warr__vigilance__trigger.html":[7,0,4466],
 "dd/dbc/classspell__warr__vigilance__trigger.html#a1b9a4c78a43cf406f1db75c518a343ea":[7,0,4466,3],
 "dd/dbc/classspell__warr__vigilance__trigger.html#ab363d596d2d1e030f0cc07126b40e921":[7,0,4466,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX367 =
 "dd/dc6/advstd_8h.html":[8,0,0,0,0,15,0],
 "dd/dc6/classspell__q10929__fumping__aura.html":[7,0,3960],
 "dd/dc6/classspell__q10929__fumping__aura.html#a13fdde1557249328306a57e159d821a7":[7,0,3960,2],
-"dd/dc6/classspell__q10929__fumping__aura.html#a317c238b165ad331beb447ea5d0de7e1":[7,0,3960,0],
-"dd/dc6/classspell__q10929__fumping__aura.html#a58a383bd4e3062a5c5b1df97192b4b7e":[7,0,3960,3],
-"dd/dc6/classspell__q10929__fumping__aura.html#a7481f017a1382eb75e0101cb49fb4fcf":[7,0,3960,1],
-"dd/dc6/steam__vault_8h.html":[8,0,0,0,1,3,7,2,2,4],
-"dd/dc6/steam__vault_8h.html#a082e6f5a53791ec96ecefdf86d59dc00":[8,0,0,0,1,3,7,2,2,4,2],
-"dd/dc6/steam__vault_8h.html#a25a619e6b66096a4f05d048e4a96df08":[8,0,0,0,1,3,7,2,2,4,3]
+"dd/dc6/classspell__q10929__fumping__aura.html#a317c238b165ad331beb447ea5d0de7e1":[7,0,3960,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX255 =
 {
+"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a17bfc27de87051c2b38ca746bfb1b732":[8,0,0,0,1,3,2,1,2,8,2,9],
+"d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a2f3e24462a6506c22913dfd88d878016":[8,0,0,0,1,3,2,1,2,8,2,4],
 "d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a4355c3aa004e57c054ccc66431f8ac9e":[8,0,0,0,1,3,2,1,2,8,2,2],
 "d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a46be99f9e94ba6f4864ec961c9d86e6b":[8,0,0,0,1,3,2,1,2,8,2,5],
 "d9/d59/boss__vaelastrasz_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a8ae0ed0e08e247b5a6e95eddaa6229f4":[8,0,0,0,1,3,2,1,2,8,2,0],
@@ -27,12 +29,12 @@ var NAVTREEINDEX255 =
 "d9/d59/namespaceAcore_1_1ChatCommands.html#a9a1f396a96afbd90b5c426315c8ba37d":[5,0,0,2,12],
 "d9/d59/namespaceAcore_1_1ChatCommands.html#aca39508e7753f6ca5d9aa21a854c0a77":[5,0,0,2,16],
 "d9/d59/namespaceAcore_1_1ChatCommands.html#ade19080af583292883b932d83992c6fe":[5,0,0,2,13],
-"d9/d5a/structAcore_1_1UnitSearcher.html":[5,0,0,128],
 "d9/d5a/structAcore_1_1UnitSearcher.html":[7,0,0,116],
-"d9/d5a/structAcore_1_1UnitSearcher.html#a3029760131a6f50883246afe2533c062":[5,0,0,128,5],
+"d9/d5a/structAcore_1_1UnitSearcher.html":[5,0,0,128],
 "d9/d5a/structAcore_1_1UnitSearcher.html#a3029760131a6f50883246afe2533c062":[7,0,0,116,5],
-"d9/d5a/structAcore_1_1UnitSearcher.html#a3618df5a6ae33e76b802eae9cac1e1bd":[7,0,0,116,4],
+"d9/d5a/structAcore_1_1UnitSearcher.html#a3029760131a6f50883246afe2533c062":[5,0,0,128,5],
 "d9/d5a/structAcore_1_1UnitSearcher.html#a3618df5a6ae33e76b802eae9cac1e1bd":[5,0,0,128,4],
+"d9/d5a/structAcore_1_1UnitSearcher.html#a3618df5a6ae33e76b802eae9cac1e1bd":[7,0,0,116,4],
 "d9/d5a/structAcore_1_1UnitSearcher.html#a4bf8a315ab9464bbc5b0c8cae5c27fed":[7,0,0,116,2],
 "d9/d5a/structAcore_1_1UnitSearcher.html#a4bf8a315ab9464bbc5b0c8cae5c27fed":[5,0,0,128,2],
 "d9/d5a/structAcore_1_1UnitSearcher.html#a4c50b4594650d9f3f83a40ac02f1a954":[5,0,0,128,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX255 =
 "d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989faaa80ed24dc21154e02ed2f5f553cd836":[8,0,0,0,1,3,7,9,19,7],
 "d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989fab059be6442b1fe7263888d587540b206":[8,0,0,0,1,3,7,9,19,11],
 "d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989fab38e2609d404bc5f85080ddfbe546ce8":[8,0,0,0,1,3,7,9,19,5],
-"d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989fad3c653719fe5c965f746e89aa682ae35":[8,0,0,0,1,3,7,9,19,15],
-"d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989faf2b7ce9fa1fc2c21d89c541fae996f0e":[8,0,0,0,1,3,7,9,19,13],
-"d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989faf5de1b8cbbcb90902662db63611c4590":[8,0,0,0,1,3,7,9,19,9]
+"d9/d60/zone__blades__edge__mountains_8cpp.html#ad2cbcccde158bb594439b8fbc724989fad3c653719fe5c965f746e89aa682ae35":[8,0,0,0,1,3,7,9,19,15]
 };

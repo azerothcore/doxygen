@@ -1,5 +1,12 @@
 var NAVTREEINDEX392 =
 {
+"de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244":[5,0,24,13],
+"de/d2d/namespaceObjectAccessor.html#a868ecab21b3e6e3ac68beed32f4ea793":[5,0,24,15],
+"de/d2d/namespaceObjectAccessor.html#a8a088e6967b9972662d788beffba14d4":[5,0,24,24],
+"de/d2d/namespaceObjectAccessor.html#a8d1cda6b98832b29fcb437c654fd8ae9":[5,0,24,7],
+"de/d2d/namespaceObjectAccessor.html#a970c7277a8e1bb7b65f78fdee825b2cc":[5,0,24,20],
+"de/d2d/namespaceObjectAccessor.html#a9ede56180a13f102ad195136eadb97ee":[5,0,24,3],
+"de/d2d/namespaceObjectAccessor.html#aad91cd58924cc8a34170b5a5c34ebe77":[5,0,24,9],
 "de/d2d/namespaceObjectAccessor.html#ace68e06f8fc640d94eca642f91b4598e":[5,0,24,12],
 "de/d2d/namespaceObjectAccessor.html#ad72db398e2ff25a82a93e89fb67c56ff":[5,0,24,22],
 "de/d2d/namespaceObjectAccessor.html#ad7a6a08850b890d65a5e38a77ef92502":[5,0,24,6],
@@ -242,12 +249,5 @@ var NAVTREEINDEX392 =
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a4392934e10d89ec0b192e675ac6c081b":[8,0,0,0,1,2,41,11,68,21],
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a65e067ba38cebd257f27cee9ea8af6d4":[8,0,0,0,1,2,41,11,68,23],
 "de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a6dac91ba03d68eaf8fadc25648d3546a":[8,0,0,0,1,2,41,11,68,15],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a94a1aa9ac3cd331d95f2d0c421f35f59":[8,0,0,0,1,2,41,11,68,24],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a970bdf3e5f6192a44f1047c0a9c01310":[8,0,0,0,1,2,41,11,68,2],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46aa0c2a4e7377d6217e94cc8fc7c77b5b2":[8,0,0,0,1,2,41,11,68,1],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab68139e4e6c4de1ec554ce13cc339d6d":[8,0,0,0,1,2,41,11,68,9],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab6bcbd6b1f2b6e6f5ad36b83930db9d8":[8,0,0,0,1,2,41,11,68,3],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46ab92a05b298c10d1c2b9c3a2af4fe819b":[8,0,0,0,1,2,41,11,68,25],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46abaa632530ec78fe5964cb1591b91e3b9":[8,0,0,0,1,2,41,11,68,19],
-"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46abe491f8f623ecee03ca01610fa2b16cf":[8,0,0,0,1,2,41,11,68,4]
+"de/d30/SpellMgr_8h.html#ac9aaef596a1061b6b944e1dc0e679b46a94a1aa9ac3cd331d95f2d0c421f35f59":[8,0,0,0,1,2,41,11,68,24]
 };

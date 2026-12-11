@@ -1,5 +1,10 @@
 var NAVTREEINDEX368 =
 {
+"dd/dc6/classspell__q10929__fumping__aura.html#a58a383bd4e3062a5c5b1df97192b4b7e":[7,0,3960,3],
+"dd/dc6/classspell__q10929__fumping__aura.html#a7481f017a1382eb75e0101cb49fb4fcf":[7,0,3960,1],
+"dd/dc6/steam__vault_8h.html":[8,0,0,0,1,3,7,2,2,4],
+"dd/dc6/steam__vault_8h.html#a082e6f5a53791ec96ecefdf86d59dc00":[8,0,0,0,1,3,7,2,2,4,2],
+"dd/dc6/steam__vault_8h.html#a25a619e6b66096a4f05d048e4a96df08":[8,0,0,0,1,3,7,2,2,4,3],
 "dd/dc6/steam__vault_8h.html#a25a619e6b66096a4f05d048e4a96df08a0cb8f43195a3711e8de7b95d6977f602":[8,0,0,0,1,3,7,2,2,4,3,1],
 "dd/dc6/steam__vault_8h.html#a25a619e6b66096a4f05d048e4a96df08a23fe7bbcacd48b943c5bb78627a13a38":[8,0,0,0,1,3,7,2,2,4,3,0],
 "dd/dc6/steam__vault_8h.html#a31d630c40753c29f94ceac2db5e451a8":[8,0,0,0,1,3,7,2,2,4,7],
@@ -244,10 +249,5 @@ var NAVTREEINDEX368 =
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1184eb92844d9bddbb254f0b3ce02db2":[8,0,0,0,1,2,38,0,77,1,183],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a11aebc4f224e4251071f135009e25b97":[8,0,0,0,1,2,38,0,77,1,182],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a120d939113cec3067e54f4ecbe3d08cf":[8,0,0,0,1,2,38,0,77,1,98],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a142c0f1770623585749dc2ba07abf8be":[8,0,0,0,1,2,38,0,77,1,88],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a19818dd9e1299a10f4ed734610583ceb":[8,0,0,0,1,2,38,0,77,1,146],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1988cb6fc0c09e87df42baca6d4da84a":[8,0,0,0,1,2,38,0,77,1,196],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a19afa7b760fabff04425d40c21f03cb9":[8,0,0,0,1,2,38,0,77,1,180],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1cd44b42c86b09f221025742a6262c1c":[8,0,0,0,1,2,38,0,77,1,185],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1d40ccbc41cb1494f9c370f38157fd75":[8,0,0,0,1,2,38,0,77,1,153]
+"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a142c0f1770623585749dc2ba07abf8be":[8,0,0,0,1,2,38,0,77,1,88]
 };

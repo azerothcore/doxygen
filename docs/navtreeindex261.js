@@ -1,5 +1,7 @@
 var NAVTREEINDEX261 =
 {
+"d9/d88/boss__assembly__of__iron_8cpp.html#a0ec08fe05ebfdddfa34c747c9c62a165afc08b54924472faa1ccc8d57dee7cc0a":[8,0,0,0,1,3,5,9,2,1,12,10],
+"d9/d88/boss__assembly__of__iron_8cpp.html#a0ec08fe05ebfdddfa34c747c9c62a165afe7f2eb3573c34df20b69de24ea2c9fc":[8,0,0,0,1,3,5,9,2,1,12,2],
 "d9/d88/boss__assembly__of__iron_8cpp.html#a17a6a60c682f5ce1ebc97521a02b1f22":[8,0,0,0,1,3,5,9,2,1,18],
 "d9/d88/boss__assembly__of__iron_8cpp.html#a2afb8a2c08b65be84a9ffeca28a7044a":[8,0,0,0,1,3,5,9,2,1,19],
 "d9/d88/boss__assembly__of__iron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6":[8,0,0,0,1,3,5,9,2,1,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX261 =
 "d9/d92/VehicleScript_8cpp.html#af505a519aaa0d7e6070eb203075ff98d":[8,0,0,0,1,2,38,0,90,0],
 "d9/d93/classspell__shadow__sickle__periodic__damage.html":[7,0,4207],
 "d9/d93/classspell__shadow__sickle__periodic__damage.html#a3711004edaef7242d9cae1f23f9b7467":[7,0,4207,1],
-"d9/d93/classspell__shadow__sickle__periodic__damage.html#ad22b433005b2678bde3516a01eaaaa60":[7,0,4207,0],
-"d9/d93/classspell__shadow__sickle__periodic__damage.html#ad570e51a3d2dd5d3cc4b91aebeefd9ef":[7,0,4207,2],
-"d9/d93/structSpellRangeEntry.html":[7,0,4579]
+"d9/d93/classspell__shadow__sickle__periodic__damage.html#ad22b433005b2678bde3516a01eaaaa60":[7,0,4207,0]
 };

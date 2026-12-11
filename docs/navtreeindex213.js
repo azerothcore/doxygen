@@ -1,5 +1,7 @@
 var NAVTREEINDEX213 =
 {
+"d7/d9d/MasterLootGiveTest_8cpp.html#a318a21cc02de5443a15dfdaea3476c43":[8,0,0,0,2,2,0,10,6,2],
+"d7/d9d/MasterLootGiveTest_8cpp.html#a3960f2b94df4e549ccdad3ced9d837f9":[8,0,0,0,2,2,0,10,6,7],
 "d7/d9d/MasterLootGiveTest_8cpp.html#a5491b6905dfc1b5c2efc78d6935d6bab":[8,0,0,0,2,2,0,10,6,6],
 "d7/d9d/MasterLootGiveTest_8cpp.html#a56482e4d7fccf7d359c298105954decb":[8,0,0,0,2,2,0,10,6,10],
 "d7/d9d/MasterLootGiveTest_8cpp.html#a7fd063a949687c491b046f2b8c6fae8e":[8,0,0,0,2,2,0,10,6,11],
@@ -13,10 +15,10 @@ var NAVTREEINDEX213 =
 "d7/d9d/classAuraScript_1_1AuraProcHandler.html#a1c0ad4a28c98d89a0afc2f8eeda9a421":[7,0,301,1,0],
 "d7/d9d/classAuraScript_1_1AuraProcHandler.html#abc0c3be9dee08e995c282f20900f3c46":[7,0,301,1,1],
 "d7/d9d/classAuraScript_1_1AuraProcHandler.html#ada8d7a5659598b0092739a91ba2653bd":[7,0,301,1,2],
-"d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html":[7,0,13,15,8],
 "d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html":[5,0,35,15,8],
-"d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#a22e2ff4a700f9db48518cf5a9aec18f6":[7,0,13,15,8,1],
+"d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html":[7,0,13,15,8],
 "d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#a22e2ff4a700f9db48518cf5a9aec18f6":[5,0,35,15,8,1],
+"d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#a22e2ff4a700f9db48518cf5a9aec18f6":[7,0,13,15,8,1],
 "d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#ae1d6a81d589533b15c0358b4896afd91":[5,0,35,15,8,2],
 "d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#ae1d6a81d589533b15c0358b4896afd91":[7,0,13,15,8,2],
 "d7/d9e/classWorldPackets_1_1Quest_1_1QuestLogRemoveQuest.html#afeb3eec9774e69822f3b5f9bf7b5f905":[5,0,35,15,8,0],
@@ -26,12 +28,12 @@ var NAVTREEINDEX213 =
 "d7/d9e/classboss__drakkari__colossus.html#abe1bf28b9147b72c81e5c5efcdeeaf84":[7,0,449,1],
 "d7/d9e/structWMO_1_1MODS.html":[5,0,34,1],
 "d7/d9e/structWMO_1_1MODS.html":[7,0,12,1],
-"d7/d9e/structWMO_1_1MODS.html#a2ab3e4bac4c3b7e6b4ed7a72042d05fa":[5,0,34,1,3],
 "d7/d9e/structWMO_1_1MODS.html#a2ab3e4bac4c3b7e6b4ed7a72042d05fa":[7,0,12,1,3],
+"d7/d9e/structWMO_1_1MODS.html#a2ab3e4bac4c3b7e6b4ed7a72042d05fa":[5,0,34,1,3],
 "d7/d9e/structWMO_1_1MODS.html#ac90dd584efc679554d4cee31c988c7c8":[7,0,12,1,1],
 "d7/d9e/structWMO_1_1MODS.html#ac90dd584efc679554d4cee31c988c7c8":[5,0,34,1,1],
-"d7/d9e/structWMO_1_1MODS.html#ad6e8aff776dfb6fa95c30d0318b3af25":[5,0,34,1,0],
 "d7/d9e/structWMO_1_1MODS.html#ad6e8aff776dfb6fa95c30d0318b3af25":[7,0,12,1,0],
+"d7/d9e/structWMO_1_1MODS.html#ad6e8aff776dfb6fa95c30d0318b3af25":[5,0,34,1,0],
 "d7/d9e/structWMO_1_1MODS.html#ae93b772cbbe91b9ed55c78e22317c8dd":[5,0,34,1,2],
 "d7/d9e/structWMO_1_1MODS.html#ae93b772cbbe91b9ed55c78e22317c8dd":[7,0,12,1,2],
 "d7/d9e/structboss__blight__worm_1_1boss__blight__wormAI.html":[7,0,421,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX213 =
 "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24338b738e27c7f615094d9f8a210247":[8,0,0,0,1,2,28,2,0,1074],
 "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24da973aee656cd0841fc374dd82dc88":[8,0,0,0,1,2,28,2,0,506],
 "d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24f9ddd2d92ad96c208ea8edac38c69f":[8,0,0,0,1,2,28,2,0,1066],
-"d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2581c3a0c93592ee35fb1592d37a2561":[8,0,0,0,1,2,28,2,0,141],
-"d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa25c1a72d0447c99869cc8629543e3e6b":[8,0,0,0,1,2,28,2,0,563],
-"d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa25f62cf6bfffb824a3e4ce014b14ce64":[8,0,0,0,1,2,28,2,0,560]
+"d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2581c3a0c93592ee35fb1592d37a2561":[8,0,0,0,1,2,28,2,0,141]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX251 =
 {
+"d9/d17/classspell__gen__weapon__coating__enchant.html#acad1e829a317d15e73549047ece67eda":[7,0,3214,2],
+"d9/d17/classspell__gen__weapon__coating__enchant.html#af6d00234388ceb5d1c9acd8775c66788":[7,0,3214,0],
 "d9/d17/structBattlegroundObjectInfo.html":[7,0,353],
 "d9/d17/structBattlegroundObjectInfo.html#a6722b83d6969c1a34b4846f19865075a":[7,0,353,1],
 "d9/d17/structBattlegroundObjectInfo.html#a7eaf1fbe40f3a7918965da8d5ac81a50":[7,0,353,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX251 =
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4":[8,0,0,0,1,2,46,3,4,9],
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d":[8,0,0,0,1,2,46,3,4,4],
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b":[8,0,0,0,1,2,46,3,4,5],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8":[8,0,0,0,1,2,46,3,4,8],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d":[8,0,0,0,1,2,46,3,4,6],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847":[8,0,0,0,1,2,46,3,4,7]
+"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8":[8,0,0,0,1,2,46,3,4,8]
 };

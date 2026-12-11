@@ -1,5 +1,7 @@
 var NAVTREEINDEX294 =
 {
+"da/de8/boss__broggok_8cpp.html#a5bd342133be8c2137b831460acc9298ca9c5d1f42537cacfa5399c0fad0c3e9e4":[8,0,0,0,1,3,7,4,0,1,4,0],
+"da/de8/boss__broggok_8cpp.html#a5bd342133be8c2137b831460acc9298cad985868160cfc9033e029c6112712009":[8,0,0,0,1,3,7,4,0,1,4,1],
 "da/de8/boss__broggok_8cpp.html#a662bbd04ed2e2a16bfda7904ccb2fa9e":[8,0,0,0,1,3,7,4,0,1,5],
 "da/de8/boss__broggok_8cpp.html#aa58e311eb19c72984d1fb3bcf9ae2a68":[8,0,0,0,1,3,7,4,0,1,3],
 "da/de8/boss__broggok_8cpp.html#aa58e311eb19c72984d1fb3bcf9ae2a68a47c752fff069f3e55065795eef2a9bfe":[8,0,0,0,1,3,7,4,0,1,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX294 =
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a338fc762306c483ef967381135095289":[8,0,0,0,1,3,5,2,1,6,5,36],
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a3e583253707d71d78ec38469344d8d98":[8,0,0,0,1,3,5,2,1,6,5,43],
 "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a44abc30a51a8f26d46d9face60a54aa3":[8,0,0,0,1,3,5,2,1,6,5,8],
-"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a4c2d17bd45e71eaab3ddbf60c378754b":[8,0,0,0,1,3,5,2,1,6,5,44],
-"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a50039b777364c63e9ed7aa2d59bde5e0":[8,0,0,0,1,3,5,2,1,6,5,4],
-"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a518bd5eb0d32adbff6da21d82071f2fa":[8,0,0,0,1,3,5,2,1,6,5,29]
+"da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a4c2d17bd45e71eaab3ddbf60c378754b":[8,0,0,0,1,3,5,2,1,6,5,44]
 };

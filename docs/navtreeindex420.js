@@ -1,5 +1,12 @@
 var NAVTREEINDEX420 =
 {
+"df/d30/classThreatReference.html#a4c574bfbfad1b0ca260d294240c1085f":[7,0,4639,9],
+"df/d30/classThreatReference.html#a4daf2582acdc8cfccd18f6a1e96e3091":[7,0,4639,32],
+"df/d30/classThreatReference.html#a6737f529b5ea18201cef1983665eecb0":[7,0,4639,16],
+"df/d30/classThreatReference.html#a702426d7ada863b2f26b909ff12b72c1":[7,0,4639,8],
+"df/d30/classThreatReference.html#a7d9f03e6953250ea6d6999a41c59e24c":[7,0,4639,34],
+"df/d30/classThreatReference.html#a8552434b31a71bef1730a266da3bd8b6":[7,0,4639,18],
+"df/d30/classThreatReference.html#a9185d24ff9cd735a5e504d0bf2a51f26":[7,0,4639,24],
 "df/d30/classThreatReference.html#a94122da9c97d4c8745c0a7450c8932d2":[7,0,4639,37],
 "df/d30/classThreatReference.html#a984afbb4c0fedc24038cb87bd28b75ed":[7,0,4639,35],
 "df/d30/classThreatReference.html#a988ec221e1b0f5df54679bcdf9763907":[7,0,4639,17],
@@ -229,12 +236,12 @@ var NAVTREEINDEX420 =
 "df/d3d/classBfCapturePoint.html#abd194abc04e9f60d5980a15d121cb13d":[7,0,366,17],
 "df/d3d/classBfCapturePoint.html#adc770791f08285d7bc5a4c59a0b8c542":[7,0,366,19],
 "df/d3d/classBfCapturePoint.html#afd5cbd6dd52834c59e119389b7e8a416":[7,0,366,24],
-"df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html":[5,0,35,10,15],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html":[7,0,13,10,15],
+"df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html":[5,0,35,10,15],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#a25f930852c7124cdfbf73687e62a26d1":[5,0,35,10,15,1],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#a25f930852c7124cdfbf73687e62a26d1":[7,0,13,10,15,1],
-"df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#a5e5cf56b83aca514cff34c1a17f2d3b1":[7,0,13,10,15,3],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#a5e5cf56b83aca514cff34c1a17f2d3b1":[5,0,35,10,15,3],
+"df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#a5e5cf56b83aca514cff34c1a17f2d3b1":[7,0,13,10,15,3],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#aabd646c82f3dcdff2eef2158c6724dff":[5,0,35,10,15,0],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#aabd646c82f3dcdff2eef2158c6724dff":[7,0,13,10,15,0],
 "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html#ae99dab4406316eac99a6e0e0146d879e":[5,0,35,10,15,2],
@@ -242,12 +249,5 @@ var NAVTREEINDEX420 =
 "df/d3d/classspell__pal__item__t6__trinket.html":[7,0,3833],
 "df/d3d/classspell__pal__item__t6__trinket.html#a1ea48d77c2bb5b26c12384e4e11411ff":[7,0,3833,0],
 "df/d3d/classspell__pal__item__t6__trinket.html#a560ade778e046213f60f48364ea3800c":[7,0,3833,5],
-"df/d3d/classspell__pal__item__t6__trinket.html#a65e88419d625dc6e8033b573ce7f18ee":[7,0,3833,4],
-"df/d3d/classspell__pal__item__t6__trinket.html#a9585ecde57ccfa26f59174732e3132fc":[7,0,3833,2],
-"df/d3d/classspell__pal__item__t6__trinket.html#afe1282b6df7593066469f3ddf7ff8a33":[7,0,3833,1],
-"df/d3d/classspell__pal__item__t6__trinket.html#aff856108cd0b92c3a4eaeb4c354ee56f":[7,0,3833,3],
-"df/d3e/classlfg_1_1LfgGroupData.html":[5,0,18,2],
-"df/d3e/classlfg_1_1LfgGroupData.html":[7,0,5,2],
-"df/d3e/classlfg_1_1LfgGroupData.html#a0354922226bb3916310f7276e2191fb6":[7,0,5,2,14],
-"df/d3e/classlfg_1_1LfgGroupData.html#a0354922226bb3916310f7276e2191fb6":[5,0,18,2,14]
+"df/d3d/classspell__pal__item__t6__trinket.html#a65e88419d625dc6e8033b573ce7f18ee":[7,0,3833,4]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX291 =
 {
+"da/dbf/Player_8h.html#ab0ddd46c046b84b12f547fc652ddbcd0a54280d64be122db9921a84e13dcc0d0c":[8,0,0,0,1,2,16,7,5,136,6],
+"da/dbf/Player_8h.html#ab0ddd46c046b84b12f547fc652ddbcd0a5778598285eab24b521afbe19c8cfb48":[8,0,0,0,1,2,16,7,5,136,28],
 "da/dbf/Player_8h.html#ab0ddd46c046b84b12f547fc652ddbcd0a5b177695fe9f9c8f4a14993dbc21e6d5":[8,0,0,0,1,2,16,7,5,136,25],
 "da/dbf/Player_8h.html#ab0ddd46c046b84b12f547fc652ddbcd0a657cdb25a5d62dfe027214f2103552df":[8,0,0,0,1,2,16,7,5,136,1],
 "da/dbf/Player_8h.html#ab0ddd46c046b84b12f547fc652ddbcd0a66be9bd20987f151648d805b283589f0":[8,0,0,0,1,2,16,7,5,136,26],
@@ -247,7 +249,5 @@ var NAVTREEINDEX291 =
 "da/dca/structCharacterCustomizeInfo.html#a44643270b211d275eb94283842791407":[4,1,17,3],
 "da/dca/structCharacterCustomizeInfo.html#a6334464eea38be514f3faa7538b39a5a":[4,1,17,2],
 "da/dca/structCharacterCustomizeInfo.html#a65b5c30bf4f5f118a199e378d903aaf6":[4,1,17,1],
-"da/dca/structCharacterCustomizeInfo.html#a7f4241aa9ecc051c75f779af132a52ed":[4,1,17,0],
-"da/dca/structCharacterCustomizeInfo.html#ade5b2dff213547ab4d707070f8979085":[4,1,17,6],
-"da/dca/structCharacterCustomizeInfo.html#aeaa7ce4ecea7f42def63049424a2dd6b":[4,1,17,5]
+"da/dca/structCharacterCustomizeInfo.html#a7f4241aa9ecc051c75f779af132a52ed":[4,1,17,0]
 };

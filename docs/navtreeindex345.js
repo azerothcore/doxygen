@@ -1,5 +1,10 @@
 var NAVTREEINDEX345 =
 {
+"dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a242be75620bd0bd0e60cdbab63783504":[8,0,0,0,1,3,4,1,0,1,5,5],
+"dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a32b1c43a79a1e26ed0dda3c22bc5f78a":[8,0,0,0,1,3,4,1,0,1,5,18],
+"dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a45dc6fe8794afc630c1b1f81e7c85553":[8,0,0,0,1,3,4,1,0,1,5,11],
+"dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a5321ee0d2eb3d3822d1922c6cc50757e":[8,0,0,0,1,3,4,1,0,1,5,15],
+"dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a5a0d904d66dec096d1d013333b118f88":[8,0,0,0,1,3,4,1,0,1,5,20],
 "dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a6fc4fc75fadb1cd5c1d893c239cd271f":[8,0,0,0,1,3,4,1,0,1,5,19],
 "dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a727ced848cbabecb2db6c226d24b60a9":[8,0,0,0,1,3,4,1,0,1,5,1],
 "dc/db3/boss__archimonde_8cpp.html#a53d8e09d2b56c10f7952ddbff6d587b0a7d0eeee63d4725180e8ce6f7e93e20f0":[8,0,0,0,1,3,4,1,0,1,5,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX345 =
 "dc/dbd/instance__onyxias__lair_8cpp.html":[8,0,0,0,1,3,4,4,1],
 "dc/dbd/instance__onyxias__lair_8cpp.html#a05fe21b6a553baae55b3b2523efaa9c3":[8,0,0,0,1,3,4,4,1,2],
 "dc/dbd/instance__onyxias__lair_8cpp.html#a412286b689bd324fedd65ddd8dde8afb":[8,0,0,0,1,3,4,4,1,4],
-"dc/dbd/instance__onyxias__lair_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1":[8,0,0,0,1,3,4,4,1,3],
-"dc/dbf/classspell__brewfest__relay__race__force__cast.html":[7,0,2781],
-"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a0fa160f1218cf838444f894716cb8aed":[7,0,2781,1],
-"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a2a6816d9ab97abddfa20cd6413a94178":[7,0,2781,2],
-"dc/dbf/classspell__brewfest__relay__race__force__cast.html#a71f8c9bad4a102914a1047ef61d20f92":[7,0,2781,0],
-"dc/dbf/structboss__priestess__lackey__commonAI.html":[7,0,677]
+"dc/dbd/instance__onyxias__lair_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1":[8,0,0,0,1,3,4,4,1,3]
 };

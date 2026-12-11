@@ -1,5 +1,7 @@
 var NAVTREEINDEX224 =
 {
+"d7/dcf/structnpc__qiraj__war__spawn_1_1npc__qiraj__war__spawnAI.html#a617104afe4d5cca5cd0d98fe12cb1608":[7,0,2133,0,3],
+"d7/dcf/structnpc__qiraj__war__spawn_1_1npc__qiraj__war__spawnAI.html#a628da97f8b8bda848880c53a509ad1f5":[7,0,2133,0,2],
 "d7/dcf/structnpc__qiraj__war__spawn_1_1npc__qiraj__war__spawnAI.html#a8979a90473c62aad604857d92574e5f1":[7,0,2133,0,8],
 "d7/dcf/structnpc__qiraj__war__spawn_1_1npc__qiraj__war__spawnAI.html#a91cb2356a92ef987bd1ba6d31b560ec1":[7,0,2133,0,9],
 "d7/dcf/structnpc__qiraj__war__spawn_1_1npc__qiraj__war__spawnAI.html#a9e4294e9b7ce773263e0bd16512602ce":[7,0,2133,0,7],
@@ -244,10 +246,8 @@ var NAVTREEINDEX224 =
 "d7/de7/classspell__warr__last__stand.html#a24634405a8d0ccdd22f4832815262446":[7,0,4452,1],
 "d7/de7/classspell__warr__last__stand.html#a3394b9b9e5899550251d553ac9f77f8a":[7,0,4452,2],
 "d7/de7/classspell__warr__last__stand.html#ae56a900b3484fd6397d38c4ad8efe5c2":[7,0,4452,3],
-"d7/de8/classAcore_1_1BroadcastTextBuilder.html":[5,0,0,51],
 "d7/de8/classAcore_1_1BroadcastTextBuilder.html":[7,0,0,39],
-"d7/de8/classAcore_1_1BroadcastTextBuilder.html#a0bbe45b38a92967f145fb1d608d647b1":[5,0,0,51,8],
+"d7/de8/classAcore_1_1BroadcastTextBuilder.html":[5,0,0,51],
 "d7/de8/classAcore_1_1BroadcastTextBuilder.html#a0bbe45b38a92967f145fb1d608d647b1":[7,0,0,39,8],
-"d7/de8/classAcore_1_1BroadcastTextBuilder.html#a16f9719278e00013c25902846fa1be5b":[7,0,0,39,1],
-"d7/de8/classAcore_1_1BroadcastTextBuilder.html#a16f9719278e00013c25902846fa1be5b":[5,0,0,51,1]
+"d7/de8/classAcore_1_1BroadcastTextBuilder.html#a0bbe45b38a92967f145fb1d608d647b1":[5,0,0,51,8]
 };

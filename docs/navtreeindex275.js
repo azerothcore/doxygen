@@ -1,5 +1,7 @@
 var NAVTREEINDEX275 =
 {
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a79269de8dea27ac7f7622e49e14a687a":[8,0,0,0,1,2,41,0,0,6,118],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a79405eecbad1b57e309d03b99afc8be1":[8,0,0,0,1,2,41,0,0,6,134],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a79fed7b57d432e3ad0df6492f387c8b4":[8,0,0,0,1,2,41,0,0,6,79],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a7b0f1bb00bc1bcf04f26b3d4154146e4":[8,0,0,0,1,2,41,0,0,6,265],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a7b48a8e2e90779303af620c79bf8bfec":[8,0,0,0,1,2,41,0,0,6,95],
@@ -247,7 +249,5 @@ var NAVTREEINDEX275 =
 "da/d32/classspell__sindragosa__instability__aura.html#aa096174465120bde1994c85f72682be1":[7,0,4226,0],
 "da/d32/structboss__watchkeeper__gargolmar.html":[7,0,800],
 "da/d32/structboss__watchkeeper__gargolmar.html#a1453d26ccbd3e78f46cb33f054d57759":[7,0,800,6],
-"da/d32/structboss__watchkeeper__gargolmar.html#a22736c2680f41cfd3443a76cd4de9352":[7,0,800,3],
-"da/d32/structboss__watchkeeper__gargolmar.html#a356b7fe9071b073b74b21913e35e7408":[7,0,800,5],
-"da/d32/structboss__watchkeeper__gargolmar.html#a39be5796b39bea913105fc48dda0d186":[7,0,800,1]
+"da/d32/structboss__watchkeeper__gargolmar.html#a22736c2680f41cfd3443a76cd4de9352":[7,0,800,3]
 };

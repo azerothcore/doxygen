@@ -1,5 +1,7 @@
 var NAVTREEINDEX274 =
 {
+"da/d21/structnpc__giant__claw__tentacle.html#ad4dceaafa3bb12b2e5cb7d9530c59d31":[7,0,1865,3],
+"da/d21/structnpc__giant__claw__tentacle.html#ad5fd7a9246c9c7aba0fa71d331e1f512":[7,0,1865,1],
 "da/d21/structnpc__giant__claw__tentacle.html#af62d155ec2cf4f56c956869aed8fa1f9":[7,0,1865,5],
 "da/d22/IpAddress_8h.html":[8,0,0,0,0,0,2],
 "da/d22/IpAddress_8h.html#abb8b9761e1df323f5c258c0a12da7bd4":[8,0,0,0,0,0,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX274 =
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a756fd8181ac2e57898857f88d6626c65":[8,0,0,0,1,2,41,0,0,6,124],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a75f3201ba5d36530f37a58c34d89d604":[8,0,0,0,1,2,41,0,0,6,283],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a7758d81a4b1d1914bbc46b904e67c1f6":[8,0,0,0,1,2,41,0,0,6,286],
-"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a779f080d1d23d2cbf0ea5fea6ce157b5":[8,0,0,0,1,2,41,0,0,6,245],
-"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a79269de8dea27ac7f7622e49e14a687a":[8,0,0,0,1,2,41,0,0,6,118],
-"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a79405eecbad1b57e309d03b99afc8be1":[8,0,0,0,1,2,41,0,0,6,134]
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a779f080d1d23d2cbf0ea5fea6ce157b5":[8,0,0,0,1,2,41,0,0,6,245]
 };

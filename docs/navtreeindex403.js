@@ -1,5 +1,12 @@
 var NAVTREEINDEX403 =
 {
+"de/d91/structnpc__cork__gizelton_1_1npc__cork__gizeltonAI.html#aee85ef406a6bc0644ec2e35a4a7f22d5":[7,0,1754,0,4],
+"de/d92/LootOpenValidationTest_8cpp.html":[8,0,0,0,2,2,0,10,3],
+"de/d92/LootOpenValidationTest_8cpp.html#a57f5964f91e462f66ea37746f0fe0488":[8,0,0,0,2,2,0,10,3,0],
+"de/d92/LootOpenValidationTest_8cpp.html#a93d3da8f577d428110297efb9458ba44":[8,0,0,0,2,2,0,10,3,4],
+"de/d92/LootOpenValidationTest_8cpp.html#ab48b5e16766de4b6f72334cc46b47ba4":[8,0,0,0,2,2,0,10,3,8],
+"de/d92/LootOpenValidationTest_8cpp.html#abe4f352af87c03ca1baf487b669986f9":[8,0,0,0,2,2,0,10,3,6],
+"de/d92/LootOpenValidationTest_8cpp.html#ac6a29dba302db015a0d0991a634ba6c6":[8,0,0,0,2,2,0,10,3,2],
 "de/d92/LootOpenValidationTest_8cpp.html#ad14dc1c219a62f0b8e4639f6789f47d3":[8,0,0,0,2,2,0,10,3,1],
 "de/d92/LootOpenValidationTest_8cpp.html#adc2d830ca27aa0b2afe51f40e87639cd":[8,0,0,0,2,2,0,10,3,3],
 "de/d92/LootOpenValidationTest_8cpp.html#adc7cce830a3c0ad8f450c124b580319a":[8,0,0,0,2,2,0,10,3,5],
@@ -229,10 +236,10 @@ var NAVTREEINDEX403 =
 "de/d99/structnpc__expedition__commander.html#a83604e0626881b572011ecbc6a848bfc":[7,0,1826,0],
 "de/d99/structnpc__expedition__commander.html#aaf0bde74c1c92cff26e6c7340bcee177":[7,0,1826,5],
 "de/d99/structnpc__expedition__commander.html#afa66b8ce3286684a11f5b411baf30108":[7,0,1826,3],
-"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html":[5,0,35,6,43],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html":[7,0,13,6,43],
-"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a2161128d6fb6fa53a5129a95ded2b5fc":[7,0,13,6,43,0],
+"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html":[5,0,35,6,43],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a2161128d6fb6fa53a5129a95ded2b5fc":[5,0,35,6,43,0],
+"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a2161128d6fb6fa53a5129a95ded2b5fc":[7,0,13,6,43,0],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a544a539999827d4eb8923cbbcdf42bac":[5,0,35,6,43,1],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a544a539999827d4eb8923cbbcdf42bac":[7,0,13,6,43,1],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a5ec2c209558d2c34feee4bfd8cda201c":[5,0,35,6,43,5],
@@ -241,13 +248,6 @@ var NAVTREEINDEX403 =
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a67b0a12fae93c5807030c1062f328abb":[7,0,13,6,43,4],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a964fc72bf3ada77c171fd1f691449241":[5,0,35,6,43,3],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a964fc72bf3ada77c171fd1f691449241":[7,0,13,6,43,3],
-"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a9d457ee8feb6c173d960b360aca90fc6":[5,0,35,6,43,2],
 "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a9d457ee8feb6c173d960b360aca90fc6":[7,0,13,6,43,2],
-"de/d9d/FormulaScript_8cpp.html":[8,0,0,0,1,2,38,0,47],
-"de/d9d/FormulaScript_8cpp.html#a774b8f7659d09535a55ac9bbdcf46025":[8,0,0,0,1,2,38,0,47,0],
-"de/d9d/classinstance__pit__of__saron.html":[7,0,1368],
-"de/d9d/classinstance__pit__of__saron.html#a2a1bc125bfe653a1da8b8c36b86aae67":[7,0,1368,2],
-"de/d9d/classinstance__pit__of__saron.html#a84526dbb5ac7eb6ff5ebe24ed339826b":[7,0,1368,1],
-"de/d9d/classnpc__prof__alchemy.html":[7,0,2119],
-"de/d9d/classnpc__prof__alchemy.html#a2377df97a293fb3fcbe7f70d4d815b75":[7,0,2119,3]
+"de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html#a9d457ee8feb6c173d960b360aca90fc6":[5,0,35,6,43,2]
 };

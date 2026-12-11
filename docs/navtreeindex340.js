@@ -1,7 +1,12 @@
 var NAVTREEINDEX340 =
 {
-"dc/d6d/classWorldPackets_1_1ClientPacket.html#a16e5b9fa05e35fa1e32e33bef2688487":[7,0,13,20,3],
+"dc/d6c/classspell__dreamwalker__mana__void__aura.html#a0767ac60151517b803e871a0fcb25967":[7,0,2924,1],
+"dc/d6c/classspell__dreamwalker__mana__void__aura.html#ac0b2cf06027c2f658745d6a90dfc76a1":[7,0,2924,0],
+"dc/d6c/classspell__dreamwalker__mana__void__aura.html#afd1e28b224035aef5ac109f38d7e118d":[7,0,2924,2],
+"dc/d6d/classWorldPackets_1_1ClientPacket.html":[5,0,35,20],
+"dc/d6d/classWorldPackets_1_1ClientPacket.html":[7,0,13,20],
 "dc/d6d/classWorldPackets_1_1ClientPacket.html#a16e5b9fa05e35fa1e32e33bef2688487":[5,0,35,20,3],
+"dc/d6d/classWorldPackets_1_1ClientPacket.html#a16e5b9fa05e35fa1e32e33bef2688487":[7,0,13,20,3],
 "dc/d6d/classWorldPackets_1_1ClientPacket.html#a1cdaaacca2695c4366647c7611073ff0":[7,0,13,20,1],
 "dc/d6d/classWorldPackets_1_1ClientPacket.html#a1cdaaacca2695c4366647c7611073ff0":[5,0,35,20,1],
 "dc/d6d/classWorldPackets_1_1ClientPacket.html#aa1d1946c07e248bae5927e83fdad9500":[7,0,13,20,0],
@@ -41,14 +46,14 @@ var NAVTREEINDEX340 =
 "dc/d6f/action__ip__logger_8cpp.html#a530be5efb251d5ca58e97804e48ad953":[8,0,0,0,1,3,10,1,4],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html":[7,0,0,19],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html":[5,0,0,31],
-"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a2cf23c24df93b5f7f29163b32e965a94":[5,0,0,31,1],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a2cf23c24df93b5f7f29163b32e965a94":[7,0,0,19,1],
-"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a63f46d510df0fa3153d4b3325676a468":[5,0,0,31,0],
+"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a2cf23c24df93b5f7f29163b32e965a94":[5,0,0,31,1],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a63f46d510df0fa3153d4b3325676a468":[7,0,0,19,0],
+"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a63f46d510df0fa3153d4b3325676a468":[5,0,0,31,0],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a6afe3ef05369dce8ee205db219f97846":[5,0,0,31,2],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#a6afe3ef05369dce8ee205db219f97846":[7,0,0,19,2],
-"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#ae7dde7b946d8affb79cb2d4c58eedbed":[7,0,0,19,3],
 "dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#ae7dde7b946d8affb79cb2d4c58eedbed":[5,0,0,31,3],
+"dc/d6f/classAcore_1_1AllWorldObjectsInRange.html#ae7dde7b946d8affb79cb2d4c58eedbed":[7,0,0,19,3],
 "dc/d70/boss__grobbulus_8cpp.html":[8,0,0,0,1,3,5,7,5],
 "dc/d70/boss__grobbulus_8cpp.html#a2d0a63150f7988db8ff39124dc1cb21a":[8,0,0,0,1,3,5,7,5,7],
 "dc/d70/boss__grobbulus_8cpp.html#a2d0a63150f7988db8ff39124dc1cb21aae05689015180c76c861c384e412b23f5":[8,0,0,0,1,3,5,7,5,7,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX340 =
 "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a97a06a1511151278b647a6535acea291":[8,0,0,0,2,2,0,7,0,19],
 "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a9de8f83ce7e484dba94add12d7e84119":[8,0,0,0,2,2,0,7,0,30],
 "dc/d7b/HolidayDateCalculatorTest_8cpp.html#aa01faceb505557016d21677b1f1c6927":[8,0,0,0,2,2,0,7,0,25],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#aa1c334e1844b7c9e4a8ec22dbd9ff178":[8,0,0,0,2,2,0,7,0,27],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#ab0ab5777e483ea1c7cf64c789d42f7d4":[8,0,0,0,2,2,0,7,0,42],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#ab2ad73b53a474b0f3a5e5e78f6f675eb":[8,0,0,0,2,2,0,7,0,57],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#abbeb6626e8514ddaefc48ae4b34a73d6":[8,0,0,0,2,2,0,7,0,7],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#abce9231ee4a795757c465b4a4c87a806":[8,0,0,0,2,2,0,7,0,53],
-"dc/d7b/HolidayDateCalculatorTest_8cpp.html#ac5af99b8b81e3da3fe851f4831ff9ed8":[8,0,0,0,2,2,0,7,0,44]
+"dc/d7b/HolidayDateCalculatorTest_8cpp.html#aa1c334e1844b7c9e4a8ec22dbd9ff178":[8,0,0,0,2,2,0,7,0,27]
 };

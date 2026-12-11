@@ -1,5 +1,7 @@
 var NAVTREEINDEX265 =
 {
+"d9/dc7/boss__tomb__of__seven_8cpp.html#adfa10abf5147b705424851c637956f84":[8,0,0,0,1,3,2,1,0,14,4],
+"d9/dc7/boss__tomb__of__seven_8cpp.html#adfa10abf5147b705424851c637956f84a475f1dbc77ce1f36d8de90816ac55b25":[8,0,0,0,1,3,2,1,0,14,4,0],
 "d9/dc7/boss__tomb__of__seven_8cpp.html#adfa10abf5147b705424851c637956f84a6c9563271414c3c12336a92737d467f9":[8,0,0,0,1,3,2,1,0,14,4,1],
 "d9/dc7/boss__tomb__of__seven_8cpp.html#adfa10abf5147b705424851c637956f84a775b0723e75abd1ec74d73cdc36c4a30":[8,0,0,0,1,3,2,1,0,14,4,2],
 "d9/dc7/classWorldPackets_1_1Character_1_1PlayerLogout.html":[7,0,13,2,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX265 =
 "d9/dd9/ArenaTeamMgr_8h.html#a94afc7262fb2f00293dc80de8ba547df":[8,0,0,0,1,2,8,8,1],
 "d9/dd9/ArenaTeamMgr_8h.html#aa472ba6cfd587021965aece0e77797b7":[8,0,0,0,1,2,8,8,2],
 "d9/dd9/ArenaTeamMgr_8h.html#ade4bc52db611f6481d3c8f5e6f346b4c":[8,0,0,0,1,2,8,8,3],
-"d9/dd9/structgo__transport__the__purple__princess.html":[7,0,1235],
-"d9/dd9/structgo__transport__the__purple__princess.html#ab0c79197964857d578036693a2c18e8a":[7,0,1235,0],
-"d9/dd9/structgo__transport__the__purple__princess.html#ac5b73f1bea180797169138f8e9228783":[7,0,1235,1]
+"d9/dd9/structgo__transport__the__purple__princess.html":[7,0,1235]
 };

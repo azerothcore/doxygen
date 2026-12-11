@@ -1,5 +1,7 @@
 var NAVTREEINDEX273 =
 {
+"da/d0f/structnpc__brew__bubble.html#aea01d2c0f9ac883a8a8668164f16f932":[7,0,1718,2],
+"da/d10/classSpellProcTest.html":[7,0,4575],
 "da/d10/classSpellProcTest.html#a83fe2676ce2ae1374600de46967aeae5":[7,0,4575,0],
 "da/d10/classSpellProcTest.html#a98d5f98dfc4d63705920b7b164530022":[7,0,4575,5],
 "da/d10/classSpellProcTest.html#abd89fcaf8f8c38b5d992a21430f9ecdb":[7,0,4575,1],
@@ -88,12 +90,12 @@ var NAVTREEINDEX273 =
 "da/d17/classAcore_1_1ContainerInserter.html#a003318d4ec066ca45d79ec5b669cdb8c":[5,0,0,55,3],
 "da/d17/classAcore_1_1ContainerInserter.html#a44cd545e2965b309c48d40f4617bc38e":[7,0,0,43,1],
 "da/d17/classAcore_1_1ContainerInserter.html#a44cd545e2965b309c48d40f4617bc38e":[5,0,0,55,1],
-"da/d17/classAcore_1_1ContainerInserter.html#a60d4a9120523c28d8c408c981305535e":[7,0,0,43,5],
 "da/d17/classAcore_1_1ContainerInserter.html#a60d4a9120523c28d8c408c981305535e":[5,0,0,55,5],
-"da/d17/classAcore_1_1ContainerInserter.html#a8ea29aedfb1eaf2b3eac29bc61849319":[7,0,0,43,0],
+"da/d17/classAcore_1_1ContainerInserter.html#a60d4a9120523c28d8c408c981305535e":[7,0,0,43,5],
 "da/d17/classAcore_1_1ContainerInserter.html#a8ea29aedfb1eaf2b3eac29bc61849319":[5,0,0,55,0],
-"da/d17/classAcore_1_1ContainerInserter.html#ac10b2769f02687260efd531af666fbb3":[7,0,0,43,4],
+"da/d17/classAcore_1_1ContainerInserter.html#a8ea29aedfb1eaf2b3eac29bc61849319":[7,0,0,43,0],
 "da/d17/classAcore_1_1ContainerInserter.html#ac10b2769f02687260efd531af666fbb3":[5,0,0,55,4],
+"da/d17/classAcore_1_1ContainerInserter.html#ac10b2769f02687260efd531af666fbb3":[7,0,0,43,4],
 "da/d17/classAcore_1_1ContainerInserter.html#af482d9f7940d548193fc56839bc2cb87":[7,0,0,43,2],
 "da/d17/classAcore_1_1ContainerInserter.html#af482d9f7940d548193fc56839bc2cb87":[5,0,0,55,2],
 "da/d17/classat__naxxramas__hub__portal.html":[7,0,246],
@@ -247,7 +249,5 @@ var NAVTREEINDEX273 =
 "da/d21/structnpc__giant__claw__tentacle.html#aa3cc1eac6fe92e4325ec0b5a4f7a2604":[7,0,1865,7],
 "da/d21/structnpc__giant__claw__tentacle.html#aa50511886122a337fc59585fba03b590":[7,0,1865,0],
 "da/d21/structnpc__giant__claw__tentacle.html#aaaed0a9fb39d30f5c9c7381e923a3d1e":[7,0,1865,2],
-"da/d21/structnpc__giant__claw__tentacle.html#ac4fedda976b2de295350363e9fef86ec":[7,0,1865,6],
-"da/d21/structnpc__giant__claw__tentacle.html#ad4dceaafa3bb12b2e5cb7d9530c59d31":[7,0,1865,3],
-"da/d21/structnpc__giant__claw__tentacle.html#ad5fd7a9246c9c7aba0fa71d331e1f512":[7,0,1865,1]
+"da/d21/structnpc__giant__claw__tentacle.html#ac4fedda976b2de295350363e9fef86ec":[7,0,1865,6]
 };

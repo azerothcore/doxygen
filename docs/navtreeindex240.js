@@ -1,5 +1,7 @@
 var NAVTREEINDEX240 =
 {
+"d8/d86/structServerMail.html#a0992466672427c1d24c686bd8fa39378":[7,0,2615,5],
+"d8/d86/structServerMail.html#a0e899ce54283bc000cc6afb96e6a3244":[7,0,2615,8],
 "d8/d86/structServerMail.html#a246e499c69c57a436aac4c039ea37d31":[7,0,2615,10],
 "d8/d86/structServerMail.html#a24a12fcafd0b0f4a7c0558737d8fd71f":[7,0,2615,1],
 "d8/d86/structServerMail.html#a3b0fe5cf5fadb5f50434836dd7026f41":[7,0,2615,9],
@@ -17,8 +19,8 @@ var NAVTREEINDEX240 =
 "d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html":[5,0,35,6,39],
 "d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html#a6ab30e173d26362db0065f4f9f8fa5f8":[5,0,35,6,39,0],
 "d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html#a6ab30e173d26362db0065f4f9f8fa5f8":[7,0,13,6,39,0],
-"d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html#aec20af8c3c8236627353287fe2eaa0a7":[5,0,35,6,39,1],
 "d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html#aec20af8c3c8236627353287fe2eaa0a7":[7,0,13,6,39,1],
+"d8/d87/classWorldPackets_1_1Guild_1_1GuildPermissionsQuery.html#aec20af8c3c8236627353287fe2eaa0a7":[5,0,35,6,39,1],
 "d8/d87/classboss__kelthuzad__minion.html":[7,0,590],
 "d8/d87/classboss__kelthuzad__minion.html#a4c6d430035c964b4063139c0cda6bfff":[7,0,590,1],
 "d8/d87/classboss__kelthuzad__minion.html#ab951068fedced148653ebf9124ba5e3d":[7,0,590,2],
@@ -94,12 +96,12 @@ var NAVTREEINDEX240 =
 "d8/d91/namespaceAcore_1_1XP.html#ada8e56c81ab672d85f2ff274d109e477":[5,0,0,18,0],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html":[5,0,0,8,0,22],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html":[7,0,0,5,0,22],
-"d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a0c64270cd18f8988997882ceb3e10184":[5,0,0,8,0,22,8],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a0c64270cd18f8988997882ceb3e10184":[7,0,0,5,0,22,8],
+"d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a0c64270cd18f8988997882ceb3e10184":[5,0,0,8,0,22,8],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a294c3b743ac4b1a1b878d02a6580d3ca":[5,0,0,8,0,22,7],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a294c3b743ac4b1a1b878d02a6580d3ca":[7,0,0,5,0,22,7],
-"d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a6d4a54adde98e638428a8d314a6e4356":[7,0,0,5,0,22,5],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a6d4a54adde98e638428a8d314a6e4356":[5,0,0,8,0,22,5],
+"d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a6d4a54adde98e638428a8d314a6e4356":[7,0,0,5,0,22,5],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a7b1008103a94f6dc068d3e839c924ea6":[7,0,0,5,0,22,4],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a7b1008103a94f6dc068d3e839c924ea6":[5,0,0,8,0,22,4],
 "d8/d91/structAcore_1_1Impl_1_1ChatCommands_1_1FilteredCommandListIterator.html#a864e81c56946ca97bf24b392ff8f0b8f":[5,0,0,8,0,22,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX240 =
 "d8/d94/classTradeData.html#a99272f794179b17c50c722ae90ea78bf":[7,0,4656,8],
 "d8/d94/classTradeData.html#a99a53b7156e1ee6f38cf189569eaa0db":[7,0,4656,18],
 "d8/d94/classTradeData.html#aade15c8c3f6b2a72349026a9acc85168":[7,0,4656,33],
-"d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b":[7,0,4656,35],
-"d8/d94/classTradeData.html#ab3eff66bb411bd22a11d8e29f7961507":[7,0,4656,23],
-"d8/d94/classTradeData.html#abbae0b720c0b44a05f0625ebafd09cc8":[7,0,4656,17]
+"d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b":[7,0,4656,35]
 };

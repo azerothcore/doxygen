@@ -1,5 +1,7 @@
 var NAVTREEINDEX297 =
 {
+"da/dfe/ItemTemplateTest_8cpp.html#a51900b89a0d5b4943ad163e3c3471f09":[8,0,0,0,2,2,0,6,5,3],
+"da/dfe/ItemTemplateTest_8cpp.html#a8f8e201d29943ed9bc02381267548cdc":[8,0,0,0,2,2,0,6,5,0],
 "da/dfe/ItemTemplateTest_8cpp.html#ad81be1ecb067552f8cf1ae7dae2390a2":[8,0,0,0,2,2,0,6,5,1],
 "da/dfe/structCreatureTextId.html":[7,0,971],
 "da/dfe/structCreatureTextId.html#a5d45808a0b84ca11c8d05c25d26341a2":[7,0,971,4],
@@ -82,12 +84,12 @@ var NAVTREEINDEX297 =
 "db/d02/zone__felwood_8cpp.html#adaffe09a7c2b9f9bfdc48d5068c18068acc6ef71bcba7f2d82bc3164636733e04":[8,0,0,0,1,3,4,21,2,3],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html":[7,0,0,94],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html":[5,0,0,106],
-"db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a0c58929de429694f24877525287f15a6":[7,0,0,94,2],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a0c58929de429694f24877525287f15a6":[5,0,0,106,2],
+"db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a0c58929de429694f24877525287f15a6":[7,0,0,94,2],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a12eb5ff486232f88c7303741ebd8e65e":[5,0,0,106,0],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a12eb5ff486232f88c7303741ebd8e65e":[7,0,0,94,0],
-"db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a1cfda97a0590e033f9b6043c8de2d0a0":[7,0,0,94,1],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a1cfda97a0590e033f9b6043c8de2d0a0":[5,0,0,106,1],
+"db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a1cfda97a0590e033f9b6043c8de2d0a0":[7,0,0,94,1],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a4ea0f83c3287079cff40fac15272fa94":[7,0,0,94,3],
 "db/d03/classAcore_1_1PlayerAtMinimumRangeAway.html#a4ea0f83c3287079cff40fac15272fa94":[5,0,0,106,3],
 "db/d03/classspell__gen__model__visible.html":[7,0,3145],
@@ -247,7 +249,5 @@ var NAVTREEINDEX297 =
 "db/d0d/classProcTestContext.html#aab8d47fcad592c5269991e85b3ad2cf0":[7,0,2515,22],
 "db/d0d/classProcTestContext.html#aaf70bafc7d7fa0fc030ac2a3988c2bfe":[7,0,2515,15],
 "db/d0d/classProcTestContext.html#ab9821a9a36ab9c54c44726b00bde5c1c":[7,0,2515,6],
-"db/d0d/classProcTestContext.html#ac62553cbe1667cbfd695ca3bd9834184":[7,0,2515,19],
-"db/d0d/classProcTestContext.html#acf3d0ab18a726decfb635fd0aa83d5db":[7,0,2515,7],
-"db/d0d/classProcTestContext.html#ae05f6f826284e174d8bcba0902758bd0":[7,0,2515,4]
+"db/d0d/classProcTestContext.html#ac62553cbe1667cbfd695ca3bd9834184":[7,0,2515,19]
 };

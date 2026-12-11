@@ -122,6 +122,7 @@ $(document).ready(function(){initNavTree('d7/d43/WardenHandshakeTest_8cpp.html',
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/SessionScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SessionKeyGenerator.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">StringFormat.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Warden.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WardenCheckMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
@@ -130,6 +131,7 @@ $(document).ready(function(){initNavTree('d7/d43/WardenHandshakeTest_8cpp.html',
 <code>#include &quot;<a class="el" href="../../">WorldSocket.h</a>&quot;</code><br />
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;boost/asio/ip/address_v4.hpp&gt;</code><br />
 <code>#include &lt;boost/asio/ip/tcp.hpp&gt;</code><br />
@@ -166,10 +168,14 @@ Functions</h2></td></tr>
 <tr class="separator:a7be8f2abc088aca3cbd13112fc9181f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f8548ffcbc7655de89d0a17ce74d53c" id="r_a6f8548ffcbc7655de89d0a17ce74d53c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d43/WardenHandshakeTest_8cpp.html#a6f8548ffcbc7655de89d0a17ce74d53c">TEST_F</a> (WardenHandshakeTest, InterruptedForceChecksReplyKeepsDataSentAndClearsAfterSecondReply)</td></tr>
 <tr class="separator:a6f8548ffcbc7655de89d0a17ce74d53c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ba047275bd6b99c70284833785fd440" id="r_a8ba047275bd6b99c70284833785fd440"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d43/WardenHandshakeTest_8cpp.html#a8ba047275bd6b99c70284833785fd440">TEST_F</a> (WardenHandshakeTest, CheatChecksRequestStaysWithinClientReadLimit)</td></tr>
+<tr class="separator:a8ba047275bd6b99c70284833785fd440"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1feccf5b800acb3a49e49c2f5dd2eb8c" id="r_a1feccf5b800acb3a49e49c2f5dd2eb8c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d43/WardenHandshakeTest_8cpp.html#a1feccf5b800acb3a49e49c2f5dd2eb8c">TEST_F</a> (WardenHandshakeTest, PendingCheckIsNotDeferredAgainByNewLuaChecks)</td></tr>
+<tr class="separator:a1feccf5b800acb3a49e49c2f5dd2eb8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a216e23357ffa8fc1a99f12c946363581" name="a216e23357ffa8fc1a99f12c946363581"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a216e23357ffa8fc1a99f12c946363581">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a216e23357ffa8fc1a99f12c946363581">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -193,32 +199,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  429</span>{</div>
-<div class="line"><span class="lineno">  430</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  431</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
-<div class="line"><span class="lineno">  432</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  433</span>    (void)Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
-<div class="line"><span class="lineno">  434</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  435</span> </div>
-<div class="line"><span class="lineno">  436</span>    std::vector&lt;uint8&gt; badHash(1 + <a class="code hl_variable" href="../../d7/d4d/structAcore_1_1Crypto_1_1Constants.html#acc400beaab2819b6e9799b3fbd9c3dde">Acore::Crypto::Constants::SHA1_DIGEST_LENGTH_BYTES</a>, 0x00);</div>
-<div class="line"><span class="lineno">  437</span>    badHash[0] = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a>;</div>
-<div class="line"><span class="lineno">  438</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = Crypto-&gt;MakeClientPacket(badHash);</div>
-<div class="line"><span class="lineno">  439</span>    Session-&gt;HandleWardenDataOpcode(hashReply);</div>
-<div class="line"><span class="lineno">  440</span> </div>
-<div class="line"><span class="lineno">  441</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  442</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  443</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  444</span> </div>
-<div class="line"><span class="lineno">  445</span>    <span class="comment">// A second HASH_RESULT (even with the valid hash) must be ignored.</span></div>
-<div class="line"><span class="lineno">  446</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> validRetry = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  447</span>    Session-&gt;HandleWardenDataOpcode(validRetry);</div>
-<div class="line"><span class="lineno">  448</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  449</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  450</span> </div>
-<div class="line"><span class="lineno">  451</span>    <span class="comment">// With default log-only fail action, the handshake timeout still disconnects the session.</span></div>
-<div class="line"><span class="lineno">  452</span>    Session-&gt;GetWarden()-&gt;Update(60001);</div>
-<div class="line"><span class="lineno">  453</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  454</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  431</span>{</div>
+<div class="line"><span class="lineno">  432</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  433</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
+<div class="line"><span class="lineno">  434</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  435</span>    (void)Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
+<div class="line"><span class="lineno">  436</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  437</span> </div>
+<div class="line"><span class="lineno">  438</span>    std::vector&lt;uint8&gt; badHash(1 + <a class="code hl_variable" href="../../d7/d4d/structAcore_1_1Crypto_1_1Constants.html#acc400beaab2819b6e9799b3fbd9c3dde">Acore::Crypto::Constants::SHA1_DIGEST_LENGTH_BYTES</a>, 0x00);</div>
+<div class="line"><span class="lineno">  439</span>    badHash[0] = <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a>;</div>
+<div class="line"><span class="lineno">  440</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = Crypto-&gt;MakeClientPacket(badHash);</div>
+<div class="line"><span class="lineno">  441</span>    Session-&gt;HandleWardenDataOpcode(hashReply);</div>
+<div class="line"><span class="lineno">  442</span> </div>
+<div class="line"><span class="lineno">  443</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  444</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  445</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  446</span> </div>
+<div class="line"><span class="lineno">  447</span>    <span class="comment">// A second HASH_RESULT (even with the valid hash) must be ignored.</span></div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> validRetry = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  449</span>    Session-&gt;HandleWardenDataOpcode(validRetry);</div>
+<div class="line"><span class="lineno">  450</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  451</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  452</span> </div>
+<div class="line"><span class="lineno">  453</span>    <span class="comment">// With default log-only fail action, the handshake timeout still disconnects the session.</span></div>
+<div class="line"><span class="lineno">  454</span>    Session-&gt;GetWarden()-&gt;Update(60001);</div>
+<div class="line"><span class="lineno">  455</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  456</span>}</div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a></div><div class="ttdeci">@ WARDEN_CMSG_HASH_RESULT</div><div class="ttdef"><b>Definition</b> Warden.h:34</div></div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a></div><div class="ttdeci">@ WARDEN_CMSG_MODULE_OK</div><div class="ttdef"><b>Definition</b> Warden.h:31</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
@@ -228,8 +234,78 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a8ba047275bd6b99c70284833785fd440" name="a8ba047275bd6b99c70284833785fd440"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ba047275bd6b99c70284833785fd440">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">WardenHandshakeTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CheatChecksRequestStaysWithinClientReadLimit&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  705</span>{</div>
+<div class="line"><span class="lineno">  706</span>    <span class="comment">// One cycle of 18 page checks (30 bytes each) and 6 driver checks (26 bytes plus an 11-byte name) is 766 bytes;</span></div>
+<div class="line"><span class="lineno">  707</span>    <span class="comment">// the client&#39;s module reads at most 512.</span></div>
+<div class="line"><span class="lineno">  708</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa28215fb699969bb584015e26849308a">CONFIG_WARDEN_NUM_OTHER_CHECKS</a>)).WillByDefault(Return(24));</div>
+<div class="line"><span class="lineno">  709</span>    WardenTestChecks checks;</div>
+<div class="line"><span class="lineno">  710</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> <span class="keywordtype">id</span> = 1; <span class="keywordtype">id</span> &lt;= 24; ++id)</div>
+<div class="line"><span class="lineno">  711</span>    {</div>
+<div class="line"><span class="lineno">  712</span>        <span class="keywordflow">if</span> (<span class="keywordtype">id</span> &lt;= 9)</div>
+<div class="line"><span class="lineno">  713</span>            checks.Add(<span class="keywordtype">id</span>, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  714</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<span class="keywordtype">id</span> &lt;= 18)</div>
+<div class="line"><span class="lineno">  715</span>            checks.Add(<span class="keywordtype">id</span>, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  716</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  717</span>            checks.Add(<span class="keywordtype">id</span>, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a>, <span class="stringliteral">&quot;WPESPY.DLL&quot;</span>);</div>
+<div class="line"><span class="lineno">  718</span>    }</div>
+<div class="line"><span class="lineno">  719</span> </div>
+<div class="line"><span class="lineno">  720</span>    CompleteWarmCacheHandshake();</div>
+<div class="line"><span class="lineno">  721</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  722</span> </div>
+<div class="line"><span class="lineno">  723</span>    <span class="comment">// The checks that don&#39;t fit are sent with the next request.</span></div>
+<div class="line"><span class="lineno">  724</span>    std::size_t sentChecks = 0;</div>
+<div class="line"><span class="lineno">  725</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 2; ++i)</div>
+<div class="line"><span class="lineno">  726</span>    {</div>
+<div class="line"><span class="lineno">  727</span>        std::vector&lt;uint8&gt; <span class="keyword">const</span> request = RequestChecksAndDecrypt(warden, *Crypto);</div>
+<div class="line"><span class="lineno">  728</span>        EXPECT_LE(request.size(), 512u);</div>
+<div class="line"><span class="lineno">  729</span> </div>
+<div class="line"><span class="lineno">  730</span>        std::vector&lt;uint8&gt; types;</div>
+<div class="line"><span class="lineno">  731</span>        ASSERT_TRUE(ReadCheckTypes(request, types));</div>
+<div class="line"><span class="lineno">  732</span>        sentChecks += types.size();</div>
+<div class="line"><span class="lineno">  733</span>    }</div>
+<div class="line"><span class="lineno">  734</span> </div>
+<div class="line"><span class="lineno">  735</span>    EXPECT_EQ(sentChecks, 24u);</div>
+<div class="line"><span class="lineno">  736</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
+<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a></div><div class="ttdeci">@ DRIVER_CHECK</div><div class="ttdef"><b>Definition</b> Warden.h:54</div></div>
+<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a></div><div class="ttdeci">@ PAGE_CHECK_A</div><div class="ttdef"><b>Definition</b> Warden.h:50</div></div>
+<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a></div><div class="ttdeci">@ PAGE_CHECK_B</div><div class="ttdef"><b>Definition</b> Warden.h:51</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aa28215fb699969bb584015e26849308a"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa28215fb699969bb584015e26849308a">CONFIG_WARDEN_NUM_OTHER_CHECKS</a></div><div class="ttdeci">@ CONFIG_WARDEN_NUM_OTHER_CHECKS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:354</div></div>
+<div class="ttc" id="aclassWarden_html"><div class="ttname"><a href="../../db/d5c/classWarden.html">Warden</a></div><div class="ttdef"><b>Definition</b> Warden.h:104</div></div>
+<div class="ttc" id="aclassWorld_html"><div class="ttname"><a href="../../d6/d39/classWorld.html">World</a></div><div class="ttdoc">The World.</div><div class="ttdef"><b>Definition</b> World.h:142</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00354">CONFIG_WARDEN_NUM_OTHER_CHECKS</a>, <a class="el" href="../../#l00054">DRIVER_CHECK</a>, <a class="el" href="../../#l00050">PAGE_CHECK_A</a>, and <a class="el" href="../../#l00051">PAGE_CHECK_B</a>.</p>
+
+</div>
+</div>
 <a id="a7be8f2abc088aca3cbd13112fc9181f2" name="a7be8f2abc088aca3cbd13112fc9181f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7be8f2abc088aca3cbd13112fc9181f2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7be8f2abc088aca3cbd13112fc9181f2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253,34 +329,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  568</span>{</div>
-<div class="line"><span class="lineno">  569</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>)).WillByDefault(Return(<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>));</div>
-<div class="line"><span class="lineno">  570</span> </div>
-<div class="line"><span class="lineno">  571</span>    <span class="comment">// Malformed check result (length=1, checksum=0, 0 trailing bytes -&gt; would trigger penalty if handled).</span></div>
-<div class="line"><span class="lineno">  572</span>    std::vector&lt;uint8&gt; malformedResult = { <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00 };</div>
-<div class="line"><span class="lineno">  573</span> </div>
-<div class="line"><span class="lineno">  574</span>    <span class="comment">// Before handshake completes: must be dropped, no kick.</span></div>
-<div class="line"><span class="lineno">  575</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> preReady = Crypto-&gt;MakeClientPacket(malformedResult);</div>
-<div class="line"><span class="lineno">  576</span>    Session-&gt;HandleWardenDataOpcode(preReady);</div>
-<div class="line"><span class="lineno">  577</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  578</span> </div>
-<div class="line"><span class="lineno">  579</span>    <span class="comment">// Complete handshake, but no check request has been sent yet (_dataSent == false): must be dropped.</span></div>
-<div class="line"><span class="lineno">  580</span>    CompleteWarmCacheHandshake();</div>
-<div class="line"><span class="lineno">  581</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unsolicited = Crypto-&gt;MakeClientPacket(malformedResult);</div>
-<div class="line"><span class="lineno">  582</span>    Session-&gt;HandleWardenDataOpcode(unsolicited);</div>
-<div class="line"><span class="lineno">  583</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  584</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  570</span>{</div>
+<div class="line"><span class="lineno">  571</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>)).WillByDefault(Return(<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>));</div>
+<div class="line"><span class="lineno">  572</span> </div>
+<div class="line"><span class="lineno">  573</span>    <span class="comment">// Malformed check result (length=1, checksum=0, 0 trailing bytes -&gt; would trigger penalty if handled).</span></div>
+<div class="line"><span class="lineno">  574</span>    std::vector&lt;uint8&gt; malformedResult = { <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00 };</div>
+<div class="line"><span class="lineno">  575</span> </div>
+<div class="line"><span class="lineno">  576</span>    <span class="comment">// Before handshake completes: must be dropped, no kick.</span></div>
+<div class="line"><span class="lineno">  577</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> preReady = Crypto-&gt;MakeClientPacket(malformedResult);</div>
+<div class="line"><span class="lineno">  578</span>    Session-&gt;HandleWardenDataOpcode(preReady);</div>
+<div class="line"><span class="lineno">  579</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>    <span class="comment">// Complete handshake, but no check request has been sent yet (_dataSent == false): must be dropped.</span></div>
+<div class="line"><span class="lineno">  582</span>    CompleteWarmCacheHandshake();</div>
+<div class="line"><span class="lineno">  583</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unsolicited = Crypto-&gt;MakeClientPacket(malformedResult);</div>
+<div class="line"><span class="lineno">  584</span>    Session-&gt;HandleWardenDataOpcode(unsolicited);</div>
+<div class="line"><span class="lineno">  585</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  586</span>}</div>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a></div><div class="ttdeci">@ WARDEN_ACTION_KICK</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:28</div></div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a></div><div class="ttdeci">@ WARDEN_CMSG_CHEAT_CHECKS_RESULT</div><div class="ttdef"><b>Definition</b> Warden.h:32</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a></div><div class="ttdeci">@ CONFIG_WARDEN_CLIENT_FAIL_ACTION</div><div class="ttdef"><b>Definition</b> WorldConfig.h:350</div></div>
-<div class="ttc" id="aclassWorld_html"><div class="ttname"><a href="../../d6/d39/classWorld.html">World</a></div><div class="ttdoc">The World.</div><div class="ttdef"><b>Definition</b> World.h:142</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00350">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00028">WARDEN_ACTION_KICK</a>, and <a class="el" href="../../#l00032">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>.</p>
 
 </div>
 </div>
 <a id="aa1ab297eafee91901a326e1f2e552b10" name="aa1ab297eafee91901a326e1f2e552b10"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa1ab297eafee91901a326e1f2e552b10">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1ab297eafee91901a326e1f2e552b10">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -304,67 +379,67 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  457</span>{</div>
-<div class="line"><span class="lineno">  458</span>    <span class="comment">// Cold cache: first MODULE_MISSING transfers the module once.</span></div>
-<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missing1 = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
-<div class="line"><span class="lineno">  460</span>    Session-&gt;HandleWardenDataOpcode(missing1);</div>
-<div class="line"><span class="lineno">  461</span>    ASSERT_GT(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  462</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [opcode, payload] : WardenPacketCapture::Sent)</div>
-<div class="line"><span class="lineno">  463</span>    {</div>
-<div class="line"><span class="lineno">  464</span>        EXPECT_EQ(opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
-<div class="line"><span class="lineno">  465</span>        std::vector&lt;uint8&gt; dec = Crypto-&gt;DecryptServerPayload(payload);</div>
-<div class="line"><span class="lineno">  466</span>        ASSERT_FALSE(dec.empty());</div>
-<div class="line"><span class="lineno">  467</span>        EXPECT_EQ(dec[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a>);</div>
-<div class="line"><span class="lineno">  468</span>    }</div>
-<div class="line"><span class="lineno">  469</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>    <span class="comment">// Repeated MODULE_MISSING while transferring must not resend the module.</span></div>
-<div class="line"><span class="lineno">  472</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missing2 = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
-<div class="line"><span class="lineno">  473</span>    Session-&gt;HandleWardenDataOpcode(missing2);</div>
-<div class="line"><span class="lineno">  474</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  475</span> </div>
-<div class="line"><span class="lineno">  476</span>    <span class="comment">// HASH_RESULT before MODULE_OK must be ignored.</span></div>
-<div class="line"><span class="lineno">  477</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> earlyHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  478</span>    Session-&gt;HandleWardenDataOpcode(earlyHash);</div>
-<div class="line"><span class="lineno">  479</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  480</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  481</span> </div>
-<div class="line"><span class="lineno">  482</span>    <span class="comment">// MODULE_OK advances to hash request.</span></div>
-<div class="line"><span class="lineno">  483</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  484</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
-<div class="line"><span class="lineno">  485</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  486</span>    std::vector&lt;uint8&gt; hashReq = Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
-<div class="line"><span class="lineno">  487</span>    ASSERT_FALSE(hashReq.empty());</div>
-<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(hashReq[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451">WARDEN_SMSG_HASH_REQUEST</a>);</div>
-<div class="line"><span class="lineno">  489</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  490</span> </div>
-<div class="line"><span class="lineno">  491</span>    <span class="comment">// MODULE_MISSING and duplicate MODULE_OK while waiting for hash must be ignored.</span></div>
-<div class="line"><span class="lineno">  492</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missingWaitHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
-<div class="line"><span class="lineno">  493</span>    Session-&gt;HandleWardenDataOpcode(missingWaitHash);</div>
-<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> okWaitHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  495</span>    Session-&gt;HandleWardenDataOpcode(okWaitHash);</div>
-<div class="line"><span class="lineno">  496</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  497</span> </div>
-<div class="line"><span class="lineno">  498</span>    <span class="comment">// Valid HASH_RESULT completes handshake and sends MODULE_INITIALIZE.</span></div>
-<div class="line"><span class="lineno">  499</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  500</span>    Session-&gt;HandleWardenDataOpcode(hashReply);</div>
-<div class="line"><span class="lineno">  501</span>    EXPECT_TRUE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  502</span>    Crypto-&gt;SwitchToModuleKeys();</div>
-<div class="line"><span class="lineno">  503</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  504</span>    std::vector&lt;uint8&gt; initMod = Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
-<div class="line"><span class="lineno">  505</span>    ASSERT_FALSE(initMod.empty());</div>
-<div class="line"><span class="lineno">  506</span>    EXPECT_EQ(initMod[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aafdff6ee4abd8ad4511d527f09154da8">WARDEN_SMSG_MODULE_INITIALIZE</a>);</div>
-<div class="line"><span class="lineno">  507</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  508</span> </div>
-<div class="line"><span class="lineno">  509</span>    <span class="comment">// After Ready, handshake opcodes must trigger no resends.</span></div>
-<div class="line"><span class="lineno">  510</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateMissing = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
-<div class="line"><span class="lineno">  511</span>    Session-&gt;HandleWardenDataOpcode(lateMissing);</div>
-<div class="line"><span class="lineno">  512</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  513</span>    Session-&gt;HandleWardenDataOpcode(lateOk);</div>
-<div class="line"><span class="lineno">  514</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  515</span>    Session-&gt;HandleWardenDataOpcode(lateHash);</div>
-<div class="line"><span class="lineno">  516</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  517</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
+<div class="line"><span class="lineno">  460</span>    <span class="comment">// Cold cache: first MODULE_MISSING transfers the module once.</span></div>
+<div class="line"><span class="lineno">  461</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missing1 = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
+<div class="line"><span class="lineno">  462</span>    Session-&gt;HandleWardenDataOpcode(missing1);</div>
+<div class="line"><span class="lineno">  463</span>    ASSERT_GT(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  464</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [opcode, payload] : WardenPacketCapture::Sent)</div>
+<div class="line"><span class="lineno">  465</span>    {</div>
+<div class="line"><span class="lineno">  466</span>        EXPECT_EQ(opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
+<div class="line"><span class="lineno">  467</span>        std::vector&lt;uint8&gt; dec = Crypto-&gt;DecryptServerPayload(payload);</div>
+<div class="line"><span class="lineno">  468</span>        ASSERT_FALSE(dec.empty());</div>
+<div class="line"><span class="lineno">  469</span>        EXPECT_EQ(dec[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a>);</div>
+<div class="line"><span class="lineno">  470</span>    }</div>
+<div class="line"><span class="lineno">  471</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>    <span class="comment">// Repeated MODULE_MISSING while transferring must not resend the module.</span></div>
+<div class="line"><span class="lineno">  474</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missing2 = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
+<div class="line"><span class="lineno">  475</span>    Session-&gt;HandleWardenDataOpcode(missing2);</div>
+<div class="line"><span class="lineno">  476</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    <span class="comment">// HASH_RESULT before MODULE_OK must be ignored.</span></div>
+<div class="line"><span class="lineno">  479</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> earlyHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  480</span>    Session-&gt;HandleWardenDataOpcode(earlyHash);</div>
+<div class="line"><span class="lineno">  481</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  482</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  483</span> </div>
+<div class="line"><span class="lineno">  484</span>    <span class="comment">// MODULE_OK advances to hash request.</span></div>
+<div class="line"><span class="lineno">  485</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  486</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  488</span>    std::vector&lt;uint8&gt; hashReq = Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
+<div class="line"><span class="lineno">  489</span>    ASSERT_FALSE(hashReq.empty());</div>
+<div class="line"><span class="lineno">  490</span>    EXPECT_EQ(hashReq[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451">WARDEN_SMSG_HASH_REQUEST</a>);</div>
+<div class="line"><span class="lineno">  491</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  492</span> </div>
+<div class="line"><span class="lineno">  493</span>    <span class="comment">// MODULE_MISSING and duplicate MODULE_OK while waiting for hash must be ignored.</span></div>
+<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missingWaitHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
+<div class="line"><span class="lineno">  495</span>    Session-&gt;HandleWardenDataOpcode(missingWaitHash);</div>
+<div class="line"><span class="lineno">  496</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> okWaitHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  497</span>    Session-&gt;HandleWardenDataOpcode(okWaitHash);</div>
+<div class="line"><span class="lineno">  498</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    <span class="comment">// Valid HASH_RESULT completes handshake and sends MODULE_INITIALIZE.</span></div>
+<div class="line"><span class="lineno">  501</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  502</span>    Session-&gt;HandleWardenDataOpcode(hashReply);</div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_TRUE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  504</span>    Crypto-&gt;SwitchToModuleKeys();</div>
+<div class="line"><span class="lineno">  505</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  506</span>    std::vector&lt;uint8&gt; initMod = Crypto-&gt;DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
+<div class="line"><span class="lineno">  507</span>    ASSERT_FALSE(initMod.empty());</div>
+<div class="line"><span class="lineno">  508</span>    EXPECT_EQ(initMod[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aafdff6ee4abd8ad4511d527f09154da8">WARDEN_SMSG_MODULE_INITIALIZE</a>);</div>
+<div class="line"><span class="lineno">  509</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  510</span> </div>
+<div class="line"><span class="lineno">  511</span>    <span class="comment">// After Ready, handshake opcodes must trigger no resends.</span></div>
+<div class="line"><span class="lineno">  512</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateMissing = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a> });</div>
+<div class="line"><span class="lineno">  513</span>    Session-&gt;HandleWardenDataOpcode(lateMissing);</div>
+<div class="line"><span class="lineno">  514</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  515</span>    Session-&gt;HandleWardenDataOpcode(lateOk);</div>
+<div class="line"><span class="lineno">  516</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> lateHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  517</span>    Session-&gt;HandleWardenDataOpcode(lateHash);</div>
+<div class="line"><span class="lineno">  518</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  519</span>}</div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a334622303a3ea504196a3807f5da22f4">WARDEN_CMSG_MODULE_MISSING</a></div><div class="ttdeci">@ WARDEN_CMSG_MODULE_MISSING</div><div class="ttdef"><b>Definition</b> Warden.h:30</div></div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451">WARDEN_SMSG_HASH_REQUEST</a></div><div class="ttdeci">@ WARDEN_SMSG_HASH_REQUEST</div><div class="ttdef"><b>Definition</b> Warden.h:44</div></div>
 <div class="ttc" id="aWarden_8h_html_a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51aa12b4718a7515d81608ba46205625a11">WARDEN_SMSG_MODULE_CACHE</a></div><div class="ttdeci">@ WARDEN_SMSG_MODULE_CACHE</div><div class="ttdef"><b>Definition</b> Warden.h:40</div></div>
@@ -376,7 +451,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a8552129ac720e4306341abca6532b0fb" name="a8552129ac720e4306341abca6532b0fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8552129ac720e4306341abca6532b0fb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8552129ac720e4306341abca6532b0fb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -400,24 +475,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  410</span>{</div>
-<div class="line"><span class="lineno">  411</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
-<div class="line"><span class="lineno">  412</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(55000);</div>
-<div class="line"><span class="lineno">  413</span>    ASSERT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    CompleteWarmCacheHandshake();</div>
+<div class="fragment"><div class="line"><span class="lineno">  412</span>{</div>
+<div class="line"><span class="lineno">  413</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  414</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(55000);</div>
+<div class="line"><span class="lineno">  415</span>    ASSERT_FALSE(Session-&gt;IsKicked());</div>
 <div class="line"><span class="lineno">  416</span> </div>
-<div class="line"><span class="lineno">  417</span>    <span class="comment">// Advance past the initial 10s check timer so RequestChecks() runs, then wait 50s + 1ms (&lt; 60s).</span></div>
-<div class="line"><span class="lineno">  418</span>    <span class="comment">// The follow-up tick checks _clientResponseTimer &gt; 60000, which would kick if the 55s handshake</span></div>
-<div class="line"><span class="lineno">  419</span>    <span class="comment">// elapsed time had not been cleared on completion.</span></div>
-<div class="line"><span class="lineno">  420</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(10000);</div>
-<div class="line"><span class="lineno">  421</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  422</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(50000);</div>
+<div class="line"><span class="lineno">  417</span>    CompleteWarmCacheHandshake();</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>    <span class="comment">// Advance past the initial 10s check timer so RequestChecks() runs, then wait 50s + 1ms (&lt; 60s).</span></div>
+<div class="line"><span class="lineno">  420</span>    <span class="comment">// The follow-up tick checks _clientResponseTimer &gt; 60000, which would kick if the 55s handshake</span></div>
+<div class="line"><span class="lineno">  421</span>    <span class="comment">// elapsed time had not been cleared on completion.</span></div>
+<div class="line"><span class="lineno">  422</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(10000);</div>
 <div class="line"><span class="lineno">  423</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  424</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
+<div class="line"><span class="lineno">  424</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(50000);</div>
 <div class="line"><span class="lineno">  425</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  426</span>}</div>
-<div class="ttc" id="aclassWarden_html"><div class="ttname"><a href="../../db/d5c/classWarden.html">Warden</a></div><div class="ttdef"><b>Definition</b> Warden.h:104</div></div>
+<div class="line"><span class="lineno">  426</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
+<div class="line"><span class="lineno">  427</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  428</span>}</div>
 <div class="ttc" id="aclassWarden_html_a05eb38fbef6832e25febbb9816ad58fc"><div class="ttname"><a href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Warden::Update</a></div><div class="ttdeci">void Update(uint32 const diff)</div><div class="ttdef"><b>Definition</b> Warden.cpp:103</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00103">Warden::Update()</a>.</p>
@@ -425,7 +499,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a48c8bacf5d2b6ccc030441337ec18b9e" name="a48c8bacf5d2b6ccc030441337ec18b9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a48c8bacf5d2b6ccc030441337ec18b9e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a48c8bacf5d2b6ccc030441337ec18b9e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -449,12 +523,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  386</span>{</div>
-<div class="line"><span class="lineno">  387</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>)).WillByDefault(Return(0));</div>
-<div class="line"><span class="lineno">  388</span> </div>
-<div class="line"><span class="lineno">  389</span>    Session-&gt;GetWarden()-&gt;Update(1200000);</div>
-<div class="line"><span class="lineno">  390</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  391</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  388</span>{</div>
+<div class="line"><span class="lineno">  389</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>)).WillByDefault(Return(0));</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>    Session-&gt;GetWarden()-&gt;Update(1200000);</div>
+<div class="line"><span class="lineno">  392</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  393</span>}</div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0adcf526d0e348ba99123772b8f38ffa6f">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a></div><div class="ttdeci">@ CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:348</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00348">CONFIG_WARDEN_CLIENT_RESPONSE_DELAY</a>.</p>
@@ -462,7 +536,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="af76b9935e33209438e27f8ca19a3bfb9" name="af76b9935e33209438e27f8ca19a3bfb9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af76b9935e33209438e27f8ca19a3bfb9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af76b9935e33209438e27f8ca19a3bfb9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -486,27 +560,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  394</span>{</div>
-<div class="line"><span class="lineno">  395</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
-<div class="line"><span class="lineno">  396</span>    Session-&gt;SetInQueue(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  397</span> </div>
-<div class="line"><span class="lineno">  398</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(120000);</div>
-<div class="line"><span class="lineno">  399</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  400</span> </div>
-<div class="line"><span class="lineno">  401</span>    Session-&gt;SetInQueue(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  402</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(60000);</div>
-<div class="line"><span class="lineno">  403</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  404</span> </div>
-<div class="line"><span class="lineno">  405</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
-<div class="line"><span class="lineno">  406</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  407</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  396</span>{</div>
+<div class="line"><span class="lineno">  397</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  398</span>    Session-&gt;SetInQueue(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(120000);</div>
+<div class="line"><span class="lineno">  401</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  402</span> </div>
+<div class="line"><span class="lineno">  403</span>    Session-&gt;SetInQueue(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  404</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(60000);</div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
+<div class="line"><span class="lineno">  408</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  409</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00103">Warden::Update()</a>.</p>
 
 </div>
 </div>
 <a id="af9f5b1e3cb6de602af2eaeff41ebe0f4" name="af9f5b1e3cb6de602af2eaeff41ebe0f4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af9f5b1e3cb6de602af2eaeff41ebe0f4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af9f5b1e3cb6de602af2eaeff41ebe0f4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -530,20 +604,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  370</span>{</div>
-<div class="line"><span class="lineno">  371</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
-<div class="line"><span class="lineno">  372</span>    ASSERT_FALSE(warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a7e47e29322d0e8a1f723da51830a8a6e">IsInitialized</a>());</div>
-<div class="line"><span class="lineno">  373</span>    ASSERT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  374</span> </div>
-<div class="line"><span class="lineno">  375</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
-<div class="line"><span class="lineno">  376</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  377</span> </div>
-<div class="line"><span class="lineno">  378</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
-<div class="line"><span class="lineno">  379</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  380</span> </div>
-<div class="line"><span class="lineno">  381</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
-<div class="line"><span class="lineno">  382</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  383</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  372</span>{</div>
+<div class="line"><span class="lineno">  373</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  374</span>    ASSERT_FALSE(warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a7e47e29322d0e8a1f723da51830a8a6e">IsInitialized</a>());</div>
+<div class="line"><span class="lineno">  375</span>    ASSERT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
+<div class="line"><span class="lineno">  378</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  379</span> </div>
+<div class="line"><span class="lineno">  380</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
+<div class="line"><span class="lineno">  381</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  382</span> </div>
+<div class="line"><span class="lineno">  383</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(1);</div>
+<div class="line"><span class="lineno">  384</span>    EXPECT_TRUE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  385</span>}</div>
 <div class="ttc" id="aclassWarden_html_a7e47e29322d0e8a1f723da51830a8a6e"><div class="ttname"><a href="../../db/d5c/classWarden.html#a7e47e29322d0e8a1f723da51830a8a6e">Warden::IsInitialized</a></div><div class="ttdeci">virtual bool IsInitialized()</div><div class="ttdef"><b>Definition</b> Warden.cpp:177</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00177">Warden::IsInitialized()</a>, and <a class="el" href="../../#l00103">Warden::Update()</a>.</p>
@@ -551,7 +625,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="af7d3798cc540ef7a4dcf0eaa872032d5" name="af7d3798cc540ef7a4dcf0eaa872032d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af7d3798cc540ef7a4dcf0eaa872032d5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af7d3798cc540ef7a4dcf0eaa872032d5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -575,18 +649,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  559</span>{</div>
-<div class="line"><span class="lineno">  560</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> earlyHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  561</span>    Session-&gt;HandleWardenDataOpcode(earlyHash);</div>
-<div class="line"><span class="lineno">  562</span> </div>
-<div class="line"><span class="lineno">  563</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  564</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  565</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  561</span>{</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> earlyHash = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  563</span>    Session-&gt;HandleWardenDataOpcode(earlyHash);</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  566</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  567</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a6f8548ffcbc7655de89d0a17ce74d53c" name="a6f8548ffcbc7655de89d0a17ce74d53c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f8548ffcbc7655de89d0a17ce74d53c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f8548ffcbc7655de89d0a17ce74d53c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -610,37 +684,37 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  587</span>{</div>
-<div class="line"><span class="lineno">  588</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>)).WillByDefault(Return(<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>));</div>
-<div class="line"><span class="lineno">  589</span>    CompleteWarmCacheHandshake();</div>
-<div class="line"><span class="lineno">  590</span> </div>
-<div class="line"><span class="lineno">  591</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
-<div class="line"><span class="lineno">  592</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks</a>();</div>
-<div class="line"><span class="lineno">  593</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a3e786c9bb08fcd9a1349f2ec47cc3eeb">ForceChecks</a>();</div>
-<div class="line"><span class="lineno">  594</span> </div>
-<div class="line"><span class="lineno">  595</span>    <span class="comment">// Reply 1 (interrupted) fails size check and returns early: must not penalize, must decrement</span></div>
-<div class="line"><span class="lineno">  596</span>    <span class="comment">// _interruptCounter, and must leave _dataSent true for Reply 2.</span></div>
-<div class="line"><span class="lineno">  597</span>    std::vector&lt;uint8&gt; malformedResult = { <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00 };</div>
-<div class="line"><span class="lineno">  598</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> interruptedReply = Crypto-&gt;MakeClientPacket(malformedResult);</div>
-<div class="line"><span class="lineno">  599</span>    Session-&gt;HandleWardenDataOpcode(interruptedReply);</div>
-<div class="line"><span class="lineno">  600</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  601</span> </div>
-<div class="line"><span class="lineno">  602</span>    <span class="comment">// Reply 2 (valid timing-only response for the forced request) must be accepted and clear _dataSent.</span></div>
-<div class="line"><span class="lineno">  603</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> forcedReply = Crypto-&gt;MakeClientPacket(MakeValidTimingOnlyCheckReply());</div>
-<div class="line"><span class="lineno">  604</span>    Session-&gt;HandleWardenDataOpcode(forcedReply);</div>
-<div class="line"><span class="lineno">  605</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  606</span> </div>
-<div class="line"><span class="lineno">  607</span>    <span class="comment">// An unsolicited Reply 3 after _dataSent cleared must be dropped (not penalized).</span></div>
-<div class="line"><span class="lineno">  608</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unsolicited = Crypto-&gt;MakeClientPacket(malformedResult);</div>
-<div class="line"><span class="lineno">  609</span>    Session-&gt;HandleWardenDataOpcode(unsolicited);</div>
-<div class="line"><span class="lineno">  610</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  611</span> </div>
-<div class="line"><span class="lineno">  612</span>    <span class="comment">// _dataSent is false, so advancing past the 30s hold-off sends the next check request rather than timing out.</span></div>
-<div class="line"><span class="lineno">  613</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  614</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
-<div class="line"><span class="lineno">  615</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
-<div class="line"><span class="lineno">  616</span>    EXPECT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  617</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  589</span>{</div>
+<div class="line"><span class="lineno">  590</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>)).WillByDefault(Return(<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13">WARDEN_ACTION_KICK</a>));</div>
+<div class="line"><span class="lineno">  591</span>    CompleteWarmCacheHandshake();</div>
+<div class="line"><span class="lineno">  592</span> </div>
+<div class="line"><span class="lineno">  593</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  594</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">RequestChecks</a>();</div>
+<div class="line"><span class="lineno">  595</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a3e786c9bb08fcd9a1349f2ec47cc3eeb">ForceChecks</a>();</div>
+<div class="line"><span class="lineno">  596</span> </div>
+<div class="line"><span class="lineno">  597</span>    <span class="comment">// Reply 1 (interrupted) fails size check and returns early: must not penalize, must decrement</span></div>
+<div class="line"><span class="lineno">  598</span>    <span class="comment">// _interruptCounter, and must leave _dataSent true for Reply 2.</span></div>
+<div class="line"><span class="lineno">  599</span>    std::vector&lt;uint8&gt; malformedResult = { <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a713a20be2d2cf1fa7d46ee2b788bc6f5">WARDEN_CMSG_CHEAT_CHECKS_RESULT</a>, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00 };</div>
+<div class="line"><span class="lineno">  600</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> interruptedReply = Crypto-&gt;MakeClientPacket(malformedResult);</div>
+<div class="line"><span class="lineno">  601</span>    Session-&gt;HandleWardenDataOpcode(interruptedReply);</div>
+<div class="line"><span class="lineno">  602</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  603</span> </div>
+<div class="line"><span class="lineno">  604</span>    <span class="comment">// Reply 2 (valid timing-only response for the forced request) must be accepted and clear _dataSent.</span></div>
+<div class="line"><span class="lineno">  605</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> forcedReply = Crypto-&gt;MakeClientPacket(MakeValidTimingOnlyCheckReply());</div>
+<div class="line"><span class="lineno">  606</span>    Session-&gt;HandleWardenDataOpcode(forcedReply);</div>
+<div class="line"><span class="lineno">  607</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  608</span> </div>
+<div class="line"><span class="lineno">  609</span>    <span class="comment">// An unsolicited Reply 3 after _dataSent cleared must be dropped (not penalized).</span></div>
+<div class="line"><span class="lineno">  610</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unsolicited = Crypto-&gt;MakeClientPacket(malformedResult);</div>
+<div class="line"><span class="lineno">  611</span>    Session-&gt;HandleWardenDataOpcode(unsolicited);</div>
+<div class="line"><span class="lineno">  612</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  613</span> </div>
+<div class="line"><span class="lineno">  614</span>    <span class="comment">// _dataSent is false, so advancing past the 30s hold-off sends the next check request rather than timing out.</span></div>
+<div class="line"><span class="lineno">  615</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  616</span>    warden-&gt;<a class="code hl_function" href="../../db/d5c/classWarden.html#a05eb38fbef6832e25febbb9816ad58fc">Update</a>(30000);</div>
+<div class="line"><span class="lineno">  617</span>    EXPECT_FALSE(Session-&gt;IsKicked());</div>
+<div class="line"><span class="lineno">  618</span>    EXPECT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  619</span>}</div>
 <div class="ttc" id="aclassWarden_html_a3e786c9bb08fcd9a1349f2ec47cc3eeb"><div class="ttname"><a href="../../db/d5c/classWarden.html#a3e786c9bb08fcd9a1349f2ec47cc3eeb">Warden::ForceChecks</a></div><div class="ttdeci">virtual void ForceChecks()=0</div></div>
 <div class="ttc" id="aclassWarden_html_ae4d9116061d9e4544e5f4291fd2f7428"><div class="ttname"><a href="../../db/d5c/classWarden.html#ae4d9116061d9e4544e5f4291fd2f7428">Warden::RequestChecks</a></div><div class="ttdeci">virtual void RequestChecks()=0</div></div>
 </div><!-- fragment -->
@@ -648,8 +722,65 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a1feccf5b800acb3a49e49c2f5dd2eb8c" name="a1feccf5b800acb3a49e49c2f5dd2eb8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1feccf5b800acb3a49e49c2f5dd2eb8c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">WardenHandshakeTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PendingCheckIsNotDeferredAgainByNewLuaChecks&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  739</span>{</div>
+<div class="line"><span class="lineno">  740</span>    <span class="comment">// Two 150-character Lua checks take 484 bytes, so a page check (30 bytes) never fits next to both of them.</span></div>
+<div class="line"><span class="lineno">  741</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0ea99535fffce86366b9af4ca71d1e40">CONFIG_WARDEN_NUM_LUA_CHECKS</a>)).WillByDefault(Return(2));</div>
+<div class="line"><span class="lineno">  742</span>    ON_CALL(*<a class="code hl_class" href="../../d6/d39/classWorld.html">World</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa28215fb699969bb584015e26849308a">CONFIG_WARDEN_NUM_OTHER_CHECKS</a>)).WillByDefault(Return(1));</div>
+<div class="line"><span class="lineno">  743</span>    WardenTestChecks checks;</div>
+<div class="line"><span class="lineno">  744</span>    checks.Add(1, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>, std::string(150, <span class="charliteral">&#39;a&#39;</span>));</div>
+<div class="line"><span class="lineno">  745</span>    checks.Add(2, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>, std::string(150, <span class="charliteral">&#39;b&#39;</span>));</div>
+<div class="line"><span class="lineno">  746</span>    checks.Add(3, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  747</span> </div>
+<div class="line"><span class="lineno">  748</span>    CompleteWarmCacheHandshake();</div>
+<div class="line"><span class="lineno">  749</span>    <a class="code hl_class" href="../../db/d5c/classWarden.html">Warden</a>* warden = Session-&gt;GetWarden();</div>
+<div class="line"><span class="lineno">  750</span> </div>
+<div class="line"><span class="lineno">  751</span>    <span class="comment">// The first request has both Lua checks and leaves the page check for the next one.</span></div>
+<div class="line"><span class="lineno">  752</span>    std::vector&lt;uint8&gt; types;</div>
+<div class="line"><span class="lineno">  753</span>    std::vector&lt;uint8&gt; request = RequestChecksAndDecrypt(warden, *Crypto);</div>
+<div class="line"><span class="lineno">  754</span>    EXPECT_LE(request.size(), 512u);</div>
+<div class="line"><span class="lineno">  755</span>    ASSERT_TRUE(ReadCheckTypes(request, types));</div>
+<div class="line"><span class="lineno">  756</span>    EXPECT_EQ(types, std::vector&lt;uint8&gt;({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a> }));</div>
+<div class="line"><span class="lineno">  757</span> </div>
+<div class="line"><span class="lineno">  758</span>    <span class="comment">// The next request sends the page check, with only the Lua check that still fits.</span></div>
+<div class="line"><span class="lineno">  759</span>    request = RequestChecksAndDecrypt(warden, *Crypto);</div>
+<div class="line"><span class="lineno">  760</span>    EXPECT_LE(request.size(), 512u);</div>
+<div class="line"><span class="lineno">  761</span>    ASSERT_TRUE(ReadCheckTypes(request, types));</div>
+<div class="line"><span class="lineno">  762</span>    EXPECT_EQ(types, std::vector&lt;uint8&gt;({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>, <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a> }));</div>
+<div class="line"><span class="lineno">  763</span>}</div>
+<div class="ttc" id="aWarden_8h_html_a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada"><div class="ttname"><a href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a></div><div class="ttdeci">@ LUA_EVAL_CHECK</div><div class="ttdef"><b>Definition</b> Warden.h:53</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a0ea99535fffce86366b9af4ca71d1e40"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0ea99535fffce86366b9af4ca71d1e40">CONFIG_WARDEN_NUM_LUA_CHECKS</a></div><div class="ttdeci">@ CONFIG_WARDEN_NUM_LUA_CHECKS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:353</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00353">CONFIG_WARDEN_NUM_LUA_CHECKS</a>, <a class="el" href="../../#l00354">CONFIG_WARDEN_NUM_OTHER_CHECKS</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, and <a class="el" href="../../#l00050">PAGE_CHECK_A</a>.</p>
+
+</div>
+</div>
 <a id="a67e511135ecbf73c5711c8a67a7b58c7" name="a67e511135ecbf73c5711c8a67a7b58c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a67e511135ecbf73c5711c8a67a7b58c7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a67e511135ecbf73c5711c8a67a7b58c7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -673,56 +804,56 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
-<div class="line"><span class="lineno">  319</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  320</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  321</span>    <span class="keyword">auto</span> queuedSession = std::make_unique&lt;WorldSession&gt;(2, <span class="stringliteral">&quot;queuedwarden&quot;</span>, 0, sock, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>,</div>
-<div class="line"><span class="lineno">  322</span>        <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ae11f8b7bbf107fc1f6bc24cd61f22404aeaca05b151241723cc1d4c218b8e347f">EXPANSION_WRATH_OF_THE_LICH_KING</a>, 0, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, 0);</div>
-<div class="line"><span class="lineno">  323</span> </div>
-<div class="line"><span class="lineno">  324</span>    WardenClientCrypto queuedCrypto(SessionKeyBytes);</div>
-<div class="line"><span class="lineno">  325</span>    WardenPacketCapture::Session = queuedSession.get();</div>
-<div class="line"><span class="lineno">  326</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  327</span> </div>
-<div class="line"><span class="lineno">  328</span>    queuedSession-&gt;InitWarden(SessionKeyBytes, <span class="stringliteral">&quot;Win&quot;</span>);</div>
-<div class="line"><span class="lineno">  329</span>    ASSERT_NE(queuedSession-&gt;GetWarden(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  330</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  331</span>    (void)queuedCrypto.DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
-<div class="line"><span class="lineno">  332</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    queuedSession-&gt;SetInQueue(<span class="keyword">true</span>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  320</span>{</div>
+<div class="line"><span class="lineno">  321</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  322</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  323</span>    <span class="keyword">auto</span> queuedSession = std::make_unique&lt;WorldSession&gt;(2, <span class="stringliteral">&quot;queuedwarden&quot;</span>, 0, sock, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>,</div>
+<div class="line"><span class="lineno">  324</span>        <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ae11f8b7bbf107fc1f6bc24cd61f22404aeaca05b151241723cc1d4c218b8e347f">EXPANSION_WRATH_OF_THE_LICH_KING</a>, 0, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, 0);</div>
+<div class="line"><span class="lineno">  325</span> </div>
+<div class="line"><span class="lineno">  326</span>    WardenClientCrypto queuedCrypto(SessionKeyBytes);</div>
+<div class="line"><span class="lineno">  327</span>    WardenPacketCapture::Session = queuedSession.get();</div>
+<div class="line"><span class="lineno">  328</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    queuedSession-&gt;InitWarden(SessionKeyBytes, <span class="stringliteral">&quot;Win&quot;</span>);</div>
+<div class="line"><span class="lineno">  331</span>    ASSERT_NE(queuedSession-&gt;GetWarden(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  332</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  333</span>    (void)queuedCrypto.DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
+<div class="line"><span class="lineno">  334</span>    WardenPacketCapture::Sent.clear();</div>
 <div class="line"><span class="lineno">  335</span> </div>
-<div class="line"><span class="lineno">  336</span>    <span class="comment">// Enqueue both a Warden handshake packet and another STATUS_AUTHED opcode while queued.</span></div>
-<div class="line"><span class="lineno">  337</span>    <span class="keyword">auto</span>* realmSplit = <span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae846a49ca4975bc5023961ae0c0e3339">CMSG_REALM_SPLIT</a>, 4);</div>
-<div class="line"><span class="lineno">  338</span>    *realmSplit &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0xFFFFFFFF);</div>
-<div class="line"><span class="lineno">  339</span>    queuedSession-&gt;QueuePacket(realmSplit);</div>
-<div class="line"><span class="lineno">  340</span> </div>
-<div class="line"><span class="lineno">  341</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = queuedCrypto.MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  342</span>    queuedSession-&gt;QueuePacket(<span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(std::move(moduleOk)));</div>
-<div class="line"><span class="lineno">  343</span> </div>
-<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="../../d9/d36/classWorldSessionFilter.html">WorldSessionFilter</a> updater(queuedSession.get());</div>
-<div class="line"><span class="lineno">  345</span>    ASSERT_TRUE(queuedSession-&gt;Update(100, updater));</div>
-<div class="line"><span class="lineno">  346</span> </div>
-<div class="line"><span class="lineno">  347</span>    <span class="comment">// Only Warden data should have been processed while queued; CMSG_REALM_SPLIT must stay blocked.</span></div>
-<div class="line"><span class="lineno">  348</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  349</span>    EXPECT_EQ(WardenPacketCapture::Sent[0].first, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
-<div class="line"><span class="lineno">  350</span>    std::vector&lt;uint8&gt; hashReq = queuedCrypto.DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
-<div class="line"><span class="lineno">  351</span>    ASSERT_FALSE(hashReq.empty());</div>
-<div class="line"><span class="lineno">  352</span>    EXPECT_EQ(hashReq[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451">WARDEN_SMSG_HASH_REQUEST</a>);</div>
-<div class="line"><span class="lineno">  353</span>    WardenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    <span class="comment">// Finish the handshake while still queued.</span></div>
-<div class="line"><span class="lineno">  356</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = queuedCrypto.MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  357</span>    queuedSession-&gt;QueuePacket(<span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(std::move(hashReply)));</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    ASSERT_TRUE(queuedSession-&gt;Update(100, updater));</div>
-<div class="line"><span class="lineno">  360</span>    EXPECT_TRUE(queuedSession-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  361</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  362</span>    EXPECT_EQ(WardenPacketCapture::Sent[0].first, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
-<div class="line"><span class="lineno">  363</span> </div>
-<div class="line"><span class="lineno">  364</span>    WardenPacketCapture::Session = Session.get();</div>
-<div class="line"><span class="lineno">  365</span>    queuedSession.reset();</div>
-<div class="line"><span class="lineno">  366</span>    DrainQueuedLoginOperations();</div>
-<div class="line"><span class="lineno">  367</span>}</div>
+<div class="line"><span class="lineno">  336</span>    queuedSession-&gt;SetInQueue(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>    <span class="comment">// Enqueue both a Warden handshake packet and another STATUS_AUTHED opcode while queued.</span></div>
+<div class="line"><span class="lineno">  339</span>    <span class="keyword">auto</span>* realmSplit = <span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae846a49ca4975bc5023961ae0c0e3339">CMSG_REALM_SPLIT</a>, 4);</div>
+<div class="line"><span class="lineno">  340</span>    *realmSplit &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0xFFFFFFFF);</div>
+<div class="line"><span class="lineno">  341</span>    queuedSession-&gt;QueuePacket(realmSplit);</div>
+<div class="line"><span class="lineno">  342</span> </div>
+<div class="line"><span class="lineno">  343</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = queuedCrypto.MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  344</span>    queuedSession-&gt;QueuePacket(<span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(std::move(moduleOk)));</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    <a class="code hl_class" href="../../d9/d36/classWorldSessionFilter.html">WorldSessionFilter</a> updater(queuedSession.get());</div>
+<div class="line"><span class="lineno">  347</span>    ASSERT_TRUE(queuedSession-&gt;Update(100, updater));</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>    <span class="comment">// Only Warden data should have been processed while queued; CMSG_REALM_SPLIT must stay blocked.</span></div>
+<div class="line"><span class="lineno">  350</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  351</span>    EXPECT_EQ(WardenPacketCapture::Sent[0].first, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
+<div class="line"><span class="lineno">  352</span>    std::vector&lt;uint8&gt; hashReq = queuedCrypto.DecryptServerPayload(WardenPacketCapture::Sent[0].second);</div>
+<div class="line"><span class="lineno">  353</span>    ASSERT_FALSE(hashReq.empty());</div>
+<div class="line"><span class="lineno">  354</span>    EXPECT_EQ(hashReq[0], <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a69c3028f1b435c282c384008e49eb451">WARDEN_SMSG_HASH_REQUEST</a>);</div>
+<div class="line"><span class="lineno">  355</span>    WardenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  356</span> </div>
+<div class="line"><span class="lineno">  357</span>    <span class="comment">// Finish the handshake while still queued.</span></div>
+<div class="line"><span class="lineno">  358</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> hashReply = queuedCrypto.MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  359</span>    queuedSession-&gt;QueuePacket(<span class="keyword">new</span> <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a>(std::move(hashReply)));</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    ASSERT_TRUE(queuedSession-&gt;Update(100, updater));</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_TRUE(queuedSession-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  363</span>    ASSERT_EQ(WardenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  364</span>    EXPECT_EQ(WardenPacketCapture::Sent[0].first, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeee0f388f48c1735d91912e4be941f88">SMSG_WARDEN_DATA</a>);</div>
+<div class="line"><span class="lineno">  365</span> </div>
+<div class="line"><span class="lineno">  366</span>    WardenPacketCapture::Session = Session.get();</div>
+<div class="line"><span class="lineno">  367</span>    queuedSession.reset();</div>
+<div class="line"><span class="lineno">  368</span>    DrainQueuedLoginOperations();</div>
+<div class="line"><span class="lineno">  369</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a></div><div class="ttdeci">@ LOCALE_enUS</div><div class="ttdef"><b>Definition</b> Common.h:126</div></div>
 <div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a></div><div class="ttdeci">@ SEC_PLAYER</div><div class="ttdef"><b>Definition</b> Common.h:57</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
@@ -735,7 +866,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ab714ac6e90d9ba9d109f06780cc4733b" name="ab714ac6e90d9ba9d109f06780cc4733b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab714ac6e90d9ba9d109f06780cc4733b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab714ac6e90d9ba9d109f06780cc4733b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -759,25 +890,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  520</span>{</div>
-<div class="line"><span class="lineno">  521</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  522</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
-<div class="line"><span class="lineno">  523</span>    WardenPacketCapture::Sent.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e">clear</a>();</div>
-<div class="line"><span class="lineno">  524</span> </div>
-<div class="line"><span class="lineno">  525</span>    <span class="comment">// 1-byte HASH_RESULT (opcode only, no 20-byte digest).</span></div>
-<div class="line"><span class="lineno">  526</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> shortHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a> });</div>
-<div class="line"><span class="lineno">  527</span>    Session-&gt;HandleWardenDataOpcode(shortHash);</div>
-<div class="line"><span class="lineno">  528</span> </div>
-<div class="line"><span class="lineno">  529</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  530</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  531</span> </div>
-<div class="line"><span class="lineno">  532</span>    <span class="comment">// A subsequent valid HASH_RESULT must also be rejected (HASH_RESULT accepted at most once).</span></div>
-<div class="line"><span class="lineno">  533</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> validRetry = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
-<div class="line"><span class="lineno">  534</span>    Session-&gt;HandleWardenDataOpcode(validRetry);</div>
-<div class="line"><span class="lineno">  535</span> </div>
-<div class="line"><span class="lineno">  536</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  537</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  538</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  522</span>{</div>
+<div class="line"><span class="lineno">  523</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  524</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
+<div class="line"><span class="lineno">  525</span>    WardenPacketCapture::Sent.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e">clear</a>();</div>
+<div class="line"><span class="lineno">  526</span> </div>
+<div class="line"><span class="lineno">  527</span>    <span class="comment">// 1-byte HASH_RESULT (opcode only, no 20-byte digest).</span></div>
+<div class="line"><span class="lineno">  528</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> shortHash = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a51c0070c4347129060a6714ae0f483ed">WARDEN_CMSG_HASH_RESULT</a> });</div>
+<div class="line"><span class="lineno">  529</span>    Session-&gt;HandleWardenDataOpcode(shortHash);</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  533</span> </div>
+<div class="line"><span class="lineno">  534</span>    <span class="comment">// A subsequent valid HASH_RESULT must also be rejected (HASH_RESULT accepted at most once).</span></div>
+<div class="line"><span class="lineno">  535</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> validRetry = Crypto-&gt;MakeClientPacket(MakeValidHashReply());</div>
+<div class="line"><span class="lineno">  536</span>    Session-&gt;HandleWardenDataOpcode(validRetry);</div>
+<div class="line"><span class="lineno">  537</span> </div>
+<div class="line"><span class="lineno">  538</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  539</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  540</span>}</div>
 <div class="ttc" id="aclassByteBuffer_html_ab9fbbcf0abe4049e2016c1262795c97e"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e">ByteBuffer::clear</a></div><div class="ttdeci">void clear()</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:122</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00122">ByteBuffer::clear()</a>, <a class="el" href="../../#l00034">WARDEN_CMSG_HASH_RESULT</a>, and <a class="el" href="../../#l00031">WARDEN_CMSG_MODULE_OK</a>.</p>
@@ -785,7 +916,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a767f1505b2065726e3dbb65ef1ce0d76" name="a767f1505b2065726e3dbb65ef1ce0d76"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a767f1505b2065726e3dbb65ef1ce0d76">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a767f1505b2065726e3dbb65ef1ce0d76">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -809,22 +940,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  541</span>{</div>
-<div class="line"><span class="lineno">  542</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
-<div class="line"><span class="lineno">  543</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
-<div class="line"><span class="lineno">  544</span>    WardenPacketCapture::Sent.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e">clear</a>();</div>
-<div class="line"><span class="lineno">  545</span> </div>
-<div class="line"><span class="lineno">  546</span>    <span class="comment">// 20-byte packet (opcode + 19 hash bytes, 1 byte short of the required 1 + 20 bytes).</span></div>
-<div class="line"><span class="lineno">  547</span>    std::vector&lt;uint8&gt; truncated = MakeValidHashReply();</div>
-<div class="line"><span class="lineno">  548</span>    truncated.pop_back();</div>
-<div class="line"><span class="lineno">  549</span>    ASSERT_EQ(truncated.size(), <a class="code hl_variable" href="../../d7/d4d/structAcore_1_1Crypto_1_1Constants.html#acc400beaab2819b6e9799b3fbd9c3dde">Acore::Crypto::Constants::SHA1_DIGEST_LENGTH_BYTES</a>);</div>
-<div class="line"><span class="lineno">  550</span> </div>
-<div class="line"><span class="lineno">  551</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> truncatedHash = Crypto-&gt;MakeClientPacket(truncated);</div>
-<div class="line"><span class="lineno">  552</span>    Session-&gt;HandleWardenDataOpcode(truncatedHash);</div>
-<div class="line"><span class="lineno">  553</span> </div>
-<div class="line"><span class="lineno">  554</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
-<div class="line"><span class="lineno">  555</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  556</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  543</span>{</div>
+<div class="line"><span class="lineno">  544</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> moduleOk = Crypto-&gt;MakeClientPacket({ <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a8d0de714c4a4cf7a125c6187a7d19e51a7636fd5a47dd45d2bf69a4625d77939c">WARDEN_CMSG_MODULE_OK</a> });</div>
+<div class="line"><span class="lineno">  545</span>    Session-&gt;HandleWardenDataOpcode(moduleOk);</div>
+<div class="line"><span class="lineno">  546</span>    WardenPacketCapture::Sent.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e">clear</a>();</div>
+<div class="line"><span class="lineno">  547</span> </div>
+<div class="line"><span class="lineno">  548</span>    <span class="comment">// 20-byte packet (opcode + 19 hash bytes, 1 byte short of the required 1 + 20 bytes).</span></div>
+<div class="line"><span class="lineno">  549</span>    std::vector&lt;uint8&gt; truncated = MakeValidHashReply();</div>
+<div class="line"><span class="lineno">  550</span>    truncated.pop_back();</div>
+<div class="line"><span class="lineno">  551</span>    ASSERT_EQ(truncated.size(), <a class="code hl_variable" href="../../d7/d4d/structAcore_1_1Crypto_1_1Constants.html#acc400beaab2819b6e9799b3fbd9c3dde">Acore::Crypto::Constants::SHA1_DIGEST_LENGTH_BYTES</a>);</div>
+<div class="line"><span class="lineno">  552</span> </div>
+<div class="line"><span class="lineno">  553</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> truncatedHash = Crypto-&gt;MakeClientPacket(truncated);</div>
+<div class="line"><span class="lineno">  554</span>    Session-&gt;HandleWardenDataOpcode(truncatedHash);</div>
+<div class="line"><span class="lineno">  555</span> </div>
+<div class="line"><span class="lineno">  556</span>    EXPECT_FALSE(Session-&gt;GetWarden()-&gt;IsInitialized());</div>
+<div class="line"><span class="lineno">  557</span>    EXPECT_TRUE(WardenPacketCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  558</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00122">ByteBuffer::clear()</a>, <a class="el" href="../../#l00026">Acore::Crypto::Constants::SHA1_DIGEST_LENGTH_BYTES</a>, and <a class="el" href="../../#l00031">WARDEN_CMSG_MODULE_OK</a>.</p>
 
@@ -836,7 +967,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_55f702fb3cd7d7f2fac0dbd4c0275863.html">Warden</a></li><li class="navelem"><a class="el" href="../../d7/d43/WardenHandshakeTest_8cpp.html">WardenHandshakeTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 10 2026 21:52:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 11 2026 22:46:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

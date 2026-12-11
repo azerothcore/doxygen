@@ -1,5 +1,7 @@
 var NAVTREEINDEX222 =
 {
+"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7697c6af6cd1340362a17c5ad7fcc27f":[8,0,0,0,1,3,5,2,1,4,19,34],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7c4ca883d858f2ff113df6c55e273b8b":[8,0,0,0,1,3,5,2,1,4,19,3],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7d800e43197a504ce805a9d883a83d71":[8,0,0,0,1,3,5,2,1,4,19,12],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7e012640ecc314eee96ed8ad481fe712":[8,0,0,0,1,3,5,2,1,4,19,26],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a7e30a5043c59d6fd6cc39e301f7d1cc2":[8,0,0,0,1,3,5,2,1,4,19,21],
@@ -235,19 +237,17 @@ var NAVTREEINDEX222 =
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a0bd4e76ef5ceee7cca33cda4cc3ddbb5":[7,0,5,7,16],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177":[7,0,5,7,29],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a1bd7c3b7ca93815a019ae9281d375177":[5,0,18,7,29],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315":[5,0,18,7,30],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315":[7,0,5,7,30],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a30f2af0f974f5c5d6ece2950c32bddc1":[7,0,5,7,11],
+"d7/dc6/classlfg_1_1LfgPlayerData.html#a260d81d65194b4d9ff962e535f9c2315":[5,0,18,7,30],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a30f2af0f974f5c5d6ece2950c32bddc1":[5,0,18,7,11],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a3499b49fcb473dbeee324cbaf4bce7c4":[7,0,5,7,6],
+"d7/dc6/classlfg_1_1LfgPlayerData.html#a30f2af0f974f5c5d6ece2950c32bddc1":[7,0,5,7,11],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a3499b49fcb473dbeee324cbaf4bce7c4":[5,0,18,7,6],
+"d7/dc6/classlfg_1_1LfgPlayerData.html#a3499b49fcb473dbeee324cbaf4bce7c4":[7,0,5,7,6],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc":[7,0,5,7,31],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a44134cf95a6a3dd4e313c95eb327cdbc":[5,0,18,7,31],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a4570985d3990f9d85ecb030a1f2a4f82":[5,0,18,7,2],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a4570985d3990f9d85ecb030a1f2a4f82":[7,0,5,7,2],
+"d7/dc6/classlfg_1_1LfgPlayerData.html#a4570985d3990f9d85ecb030a1f2a4f82":[5,0,18,7,2],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a460906251286d0472525b851196f0c9b":[7,0,5,7,4],
 "d7/dc6/classlfg_1_1LfgPlayerData.html#a460906251286d0472525b851196f0c9b":[5,0,18,7,4],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a508876889f3009c6fc5122d7f0e41337":[7,0,5,7,21],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a508876889f3009c6fc5122d7f0e41337":[5,0,18,7,21],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a5754695f67df76aaa0940ff125b2f397":[5,0,18,7,14]
+"d7/dc6/classlfg_1_1LfgPlayerData.html#a508876889f3009c6fc5122d7f0e41337":[5,0,18,7,21]
 };

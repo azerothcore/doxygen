@@ -1,5 +1,7 @@
 var NAVTREEINDEX300 =
 {
+"db/d21/structboss__runemaster__molgeim.html#adfbc84f0922e69b38723ecbc7eeead62":[7,0,699,11],
+"db/d21/structboss__runemaster__molgeim.html#ae465b567aeba025d2fde3baa94e55e1e":[7,0,699,0],
 "db/d21/structboss__runemaster__molgeim.html#af1a8f1bf6dbf24890686c8acbf83dc2d":[7,0,699,9],
 "db/d21/structboss__runemaster__molgeim.html#af278ce3237940684aa9909915e6d6962":[7,0,699,1],
 "db/d22/classSpellScript_1_1BeforeHitHandler.html":[7,0,4582,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX300 =
 "db/d33/structboss__svala_1_1boss__svalaAI.html#a568466d621043157958bea38595d42a8":[7,0,735,0,0],
 "db/d33/structboss__svala_1_1boss__svalaAI.html#a58f451d373d8336d5b8b38e33a1eeea8":[7,0,735,0,12],
 "db/d33/structboss__svala_1_1boss__svalaAI.html#a5d4b4c94062db7601fdc918f9727e03b":[7,0,735,0,14],
-"db/d33/structboss__svala_1_1boss__svalaAI.html#a7808767e79ebe4c5ac784ff7a32874f6":[7,0,735,0,1],
-"db/d33/structboss__svala_1_1boss__svalaAI.html#a86f376743055f99c066ad1a7c960b6c7":[7,0,735,0,7],
-"db/d33/structboss__svala_1_1boss__svalaAI.html#a934b1049b0a26574213379b994c9f42d":[7,0,735,0,13]
+"db/d33/structboss__svala_1_1boss__svalaAI.html#a7808767e79ebe4c5ac784ff7a32874f6":[7,0,735,0,1]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX337 =
 {
+"dc/d48/classspell__deathbringer__blood__link__aura.html#a1b72c10256365de71b8f9fadf5886338":[7,0,2829,4],
+"dc/d48/classspell__deathbringer__blood__link__aura.html#a5836fb240ae612d36a9e80c88bebdc48":[7,0,2829,3],
+"dc/d48/classspell__deathbringer__blood__link__aura.html#a6380b4d03e4c48cd1a1f89227a1ebae8":[7,0,2829,1],
+"dc/d48/classspell__deathbringer__blood__link__aura.html#abf744d64dae5835bff3877eeaa919af3":[7,0,2829,2],
+"dc/d48/classspell__deathbringer__blood__link__aura.html#acc3a0e0ae60291646514c1ae6f41f421":[7,0,2829,5],
 "dc/d48/structRangeSelector.html":[7,0,2556],
 "dc/d48/structRangeSelector.html#a4a87b90485180ede638e2c9bd2a7e9ed":[7,0,2556,0],
 "dc/d48/structRangeSelector.html#a72ad35c7de0b5d540be27d9a9d46a1d4":[7,0,2556,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX337 =
 "dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a6b1e2629a7195230d0e4aaa8a447ef27":[8,0,0,0,1,2,26,2,0,33],
 "dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a6d6a91ed1a5bcb5c280ffb406261e164":[8,0,0,0,1,2,26,2,0,129],
 "dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a6f2edbc9d8563f5cf010c5931efdfcde":[8,0,0,0,1,2,26,2,0,152],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a7081e9fbce528474f7530670818b8d4b":[8,0,0,0,1,2,26,2,0,153],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a709f6c4a2cd059fc6e7da390a36546b9":[8,0,0,0,1,2,26,2,0,41],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a7422346ecc61579538888933732cc307":[8,0,0,0,1,2,26,2,0,74],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a745da4a1cdcfe0ce3b430bc111f05d09":[8,0,0,0,1,2,26,2,0,15],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a7ca48239efdce604a8bc420f69b18ebd":[8,0,0,0,1,2,26,2,0,113],
-"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a7cdbc3a04015dc22deec8e4939c9ea88":[8,0,0,0,1,2,26,2,0,155]
+"dc/d4b/AreaDefines_8h.html#ad26fccabf338d55f9fdcce090c8a0aa3a7081e9fbce528474f7530670818b8d4b":[8,0,0,0,1,2,26,2,0,153]
 };
