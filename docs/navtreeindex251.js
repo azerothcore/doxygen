@@ -1,7 +1,10 @@
 var NAVTREEINDEX251 =
 {
-"d9/d17/classspell__gen__weapon__coating__enchant.html#acad1e829a317d15e73549047ece67eda":[7,0,3214,2],
-"d9/d17/classspell__gen__weapon__coating__enchant.html#af6d00234388ceb5d1c9acd8775c66788":[7,0,3214,0],
+"d9/d17/classnpc__firework.html#a9efb6ed098e4eb3e24c30393cb5cb45d":[7,0,1835,1],
+"d9/d17/classspell__gen__weapon__coating__enchant.html":[7,0,3213],
+"d9/d17/classspell__gen__weapon__coating__enchant.html#abdbb7406693a59372fe6783fbe4fb0f1":[7,0,3213,1],
+"d9/d17/classspell__gen__weapon__coating__enchant.html#acad1e829a317d15e73549047ece67eda":[7,0,3213,2],
+"d9/d17/classspell__gen__weapon__coating__enchant.html#af6d00234388ceb5d1c9acd8775c66788":[7,0,3213,0],
 "d9/d17/structBattlegroundObjectInfo.html":[7,0,353],
 "d9/d17/structBattlegroundObjectInfo.html#a6722b83d6969c1a34b4846f19865075a":[7,0,353,1],
 "d9/d17/structBattlegroundObjectInfo.html#a7eaf1fbe40f3a7918965da8d5ac81a50":[7,0,353,3],
@@ -165,13 +168,13 @@ var NAVTREEINDEX251 =
 "d9/d22/structmap__areaHeader.html#a14d0e9cf761aae3ef914f3bff86ef216":[7,0,1529,1],
 "d9/d22/structmap__areaHeader.html#a4ee571320d5d346bbf74709677bbee05":[7,0,1529,2],
 "d9/d22/structmap__areaHeader.html#a953acfd67349f028a839390ebe7fc398":[7,0,1529,0],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html":[7,0,2333,0],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a14b221265cc38b4061c52b687274a398":[7,0,2333,0,4],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a23a8999e34142201c6ceadc64a3df6c2":[7,0,2333,0,2],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a338ad26d40d395dfc6ed7e8fedcc6d60":[7,0,2333,0,5],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a41277824ae3f6bd9a099894b6dfc7537":[7,0,2333,0,1],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a9a8c2afff61ad8457aab8a9c23a4b755":[7,0,2333,0,0],
-"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#adf5094ba2bee34ec793124e798d5af8f":[7,0,2333,0,3],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html":[7,0,2332,0],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a14b221265cc38b4061c52b687274a398":[7,0,2332,0,4],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a23a8999e34142201c6ceadc64a3df6c2":[7,0,2332,0,2],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a338ad26d40d395dfc6ed7e8fedcc6d60":[7,0,2332,0,5],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a41277824ae3f6bd9a099894b6dfc7537":[7,0,2332,0,1],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#a9a8c2afff61ad8457aab8a9c23a4b755":[7,0,2332,0,0],
+"d9/d22/structnpc__warmage__coldarra_1_1npc__warmage__coldarraAI.html#adf5094ba2bee34ec793124e798d5af8f":[7,0,2332,0,3],
 "d9/d24/MovementHandler_8cpp.html":[8,0,0,0,1,2,22,20],
 "d9/d24/MovementHandler_8cpp.html#a69e254ae3a119a96053add6b9732296c":[8,0,0,0,1,2,22,20,0],
 "d9/d25/pet__priest_8cpp.html":[8,0,0,0,1,3,8,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX251 =
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de":[8,0,0,0,1,2,46,3,4,2],
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f":[8,0,0,0,1,2,46,3,4,3],
 "d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94":[8,0,0,0,1,2,46,3,4,1],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4":[8,0,0,0,1,2,46,3,4,9],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d":[8,0,0,0,1,2,46,3,4,4],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b":[8,0,0,0,1,2,46,3,4,5],
-"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8":[8,0,0,0,1,2,46,3,4,8]
+"d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4":[8,0,0,0,1,2,46,3,4,9]
 };

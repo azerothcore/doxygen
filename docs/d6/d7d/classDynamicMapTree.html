@@ -304,28 +304,28 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  293</span>{</div>
-<div class="line"><span class="lineno">  294</span>    G3D::Vector3 v(x, y, z + 0.5f);</div>
-<div class="line"><span class="lineno">  295</span>    <a class="code hl_struct" href="../../d3/d98/structDynamicTreeLocationInfoCallback.html">DynamicTreeLocationInfoCallback</a> intersectionCallBack(phasemask);</div>
-<div class="line"><span class="lineno">  296</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#aa7d8b32137df4b33dfc92e5eeadbb3e2">intersectPoint</a>(v, intersectionCallBack);</div>
-<div class="line"><span class="lineno">  297</span>    <span class="keywordflow">if</span> (intersectionCallBack.GetLocationInfo().hitModel)</div>
-<div class="line"><span class="lineno">  298</span>    {</div>
-<div class="line"><span class="lineno">  299</span>        data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#af7c8710b5d296c1d792b4fc34302278f">floorZ</a> = intersectionCallBack.GetLocationInfo().ground_Z;</div>
-<div class="line"><span class="lineno">  300</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> liquidType = intersectionCallBack.GetLocationInfo().hitModel-&gt;GetLiquidType();</div>
-<div class="line"><span class="lineno">  301</span>        <span class="keywordtype">float</span> liquidLevel;</div>
-<div class="line"><span class="lineno">  302</span>        <span class="keywordflow">if</span> (!reqLiquidType || (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="../../df/d56/classVMAP_1_1VMapMgr2.html">VMAP::VMapMgr2</a>*<span class="keyword">&gt;</span>(<a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>())-&gt;GetLiquidFlagsPtr(liquidType) &amp; *reqLiquidType))</div>
-<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">if</span> (intersectionCallBack.GetHitModel()-&gt;GetLiquidLevel(v, intersectionCallBack.GetLocationInfo(), liquidLevel))</div>
-<div class="line"><span class="lineno">  304</span>                data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#ae59e1e7fdf4913c48a0d82e1d19366a7">liquidInfo</a>.emplace(liquidType, liquidLevel);</div>
-<div class="line"><span class="lineno">  305</span> </div>
-<div class="line"><span class="lineno">  306</span>        data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#a0d30ac3fa0cefd6eafc1690c75f46f0f">areaInfo</a>.emplace(intersectionCallBack.GetLocationInfo().hitModel-&gt;GetWmoID(),</div>
-<div class="line"><span class="lineno">  307</span>            0,</div>
-<div class="line"><span class="lineno">  308</span>            intersectionCallBack.GetLocationInfo().rootId,</div>
-<div class="line"><span class="lineno">  309</span>            intersectionCallBack.GetLocationInfo().hitModel-&gt;GetMogpFlags(),</div>
-<div class="line"><span class="lineno">  310</span>            0);</div>
-<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  312</span>    }</div>
-<div class="line"><span class="lineno">  313</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  314</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  302</span>{</div>
+<div class="line"><span class="lineno">  303</span>    G3D::Vector3 v(x, y, z + 0.5f);</div>
+<div class="line"><span class="lineno">  304</span>    <a class="code hl_struct" href="../../d3/d98/structDynamicTreeLocationInfoCallback.html">DynamicTreeLocationInfoCallback</a> intersectionCallBack(phasemask);</div>
+<div class="line"><span class="lineno">  305</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#aa7d8b32137df4b33dfc92e5eeadbb3e2">intersectPoint</a>(v, intersectionCallBack);</div>
+<div class="line"><span class="lineno">  306</span>    <span class="keywordflow">if</span> (intersectionCallBack.GetLocationInfo().hitModel)</div>
+<div class="line"><span class="lineno">  307</span>    {</div>
+<div class="line"><span class="lineno">  308</span>        data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#af7c8710b5d296c1d792b4fc34302278f">floorZ</a> = intersectionCallBack.GetLocationInfo().ground_Z;</div>
+<div class="line"><span class="lineno">  309</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> liquidType = intersectionCallBack.GetLocationInfo().hitModel-&gt;GetLiquidType();</div>
+<div class="line"><span class="lineno">  310</span>        <span class="keywordtype">float</span> liquidLevel;</div>
+<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">if</span> (!reqLiquidType || (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="../../df/d56/classVMAP_1_1VMapMgr2.html">VMAP::VMapMgr2</a>*<span class="keyword">&gt;</span>(<a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>())-&gt;GetLiquidFlagsPtr(liquidType) &amp; *reqLiquidType))</div>
+<div class="line"><span class="lineno">  312</span>            <span class="keywordflow">if</span> (intersectionCallBack.GetHitModel()-&gt;GetLiquidLevel(v, intersectionCallBack.GetLocationInfo(), liquidLevel))</div>
+<div class="line"><span class="lineno">  313</span>                data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#ae59e1e7fdf4913c48a0d82e1d19366a7">liquidInfo</a>.emplace(liquidType, liquidLevel);</div>
+<div class="line"><span class="lineno">  314</span> </div>
+<div class="line"><span class="lineno">  315</span>        data.<a class="code hl_variable" href="../../d7/dcc/structVMAP_1_1AreaAndLiquidData.html#a0d30ac3fa0cefd6eafc1690c75f46f0f">areaInfo</a>.emplace(intersectionCallBack.GetLocationInfo().hitModel-&gt;GetWmoID(),</div>
+<div class="line"><span class="lineno">  316</span>            0,</div>
+<div class="line"><span class="lineno">  317</span>            intersectionCallBack.GetLocationInfo().rootId,</div>
+<div class="line"><span class="lineno">  318</span>            intersectionCallBack.GetLocationInfo().hitModel-&gt;GetMogpFlags(),</div>
+<div class="line"><span class="lineno">  319</span>            0);</div>
+<div class="line"><span class="lineno">  320</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  321</span>    }</div>
+<div class="line"><span class="lineno">  322</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  323</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassRegularGrid2D_html_aa7d8b32137df4b33dfc92e5eeadbb3e2"><div class="ttname"><a href="../../db/d62/classRegularGrid2D.html#aa7d8b32137df4b33dfc92e5eeadbb3e2">RegularGrid2D::intersectPoint</a></div><div class="ttdeci">void intersectPoint(G3D::Vector3 const &amp;point, IsectCallback &amp;intersectCallback)</div><div class="ttdef"><b>Definition</b> RegularGrid.h:264</div></div>
 <div class="ttc" id="aclassVMAP_1_1VMapFactory_html_a80f01f24b27dd7a5a795c193d0816624"><div class="ttname"><a href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a></div><div class="ttdeci">static VMapMgr2 * createOrGetVMapMgr()</div><div class="ttdef"><b>Definition</b> VMapFactory.cpp:27</div></div>
@@ -337,7 +337,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00077">VMAP::AreaAndLiquidData::areaInfo</a>, <a class="el" href="../../#l00027">VMAP::VMapFactory::createOrGetVMapMgr()</a>, <a class="el" href="../../#l00076">VMAP::AreaAndLiquidData::floorZ</a>, <a class="el" href="../../#l00188">DynamicTreeLocationInfoCallback::GetHitModel()</a>, <a class="el" href="../../#l00230">GameObjectModel::GetLiquidLevel()</a>, <a class="el" href="../../#l00505">VMAP::GroupModel::GetLiquidType()</a>, <a class="el" href="../../#l00184">DynamicTreeLocationInfoCallback::GetLocationInfo()</a>, <a class="el" href="../../#l00093">VMAP::GroupModel::GetMogpFlags()</a>, <a class="el" href="../../#l00094">VMAP::GroupModel::GetWmoID()</a>, <a class="el" href="../../#l00044">VMAP::LocationInfo::ground_Z</a>, <a class="el" href="../../#l00043">VMAP::LocationInfo::hitModel</a>, <a class="el" href="../../#l00041">impl</a>, <a class="el" href="../../#l00264">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00078">VMAP::AreaAndLiquidData::liquidInfo</a>, and <a class="el" href="../../#l00045">VMAP::LocationInfo::rootId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01247">Map::GetAreaInfo()</a>, and <a class="el" href="../../#l01423">Map::GetFullTerrainStatusForPosition()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01257">Map::GetAreaInfo()</a>, and <a class="el" href="../../#l01433">Map::GetFullTerrainStatusForPosition()</a>.</p>
 
 </div>
 </div>
@@ -384,28 +384,31 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  276</span>{</div>
-<div class="line"><span class="lineno">  277</span>    G3D::Vector3 v(x, y, z);</div>
-<div class="line"><span class="lineno">  278</span>    G3D::Ray r(v, G3D::Vector3(0, 0, -1));</div>
-<div class="line"><span class="lineno">  279</span>    <a class="code hl_struct" href="../../d7/dff/structDynamicTreeIntersectionCallback.html">DynamicTreeIntersectionCallback</a> callback(phasemask, <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5">VMAP::ModelIgnoreFlags::Nothing</a>);</div>
-<div class="line"><span class="lineno">  280</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#a348dd95fa4e5e96e0a6f07b625b5b9de">intersectZAllignedRay</a>(r, callback, maxSearchDist);</div>
-<div class="line"><span class="lineno">  281</span> </div>
-<div class="line"><span class="lineno">  282</span>    <span class="keywordflow">if</span> (callback.didHit())</div>
-<div class="line"><span class="lineno">  283</span>    {</div>
-<div class="line"><span class="lineno">  284</span>        <span class="keywordflow">return</span> v.z - maxSearchDist;</div>
-<div class="line"><span class="lineno">  285</span>    }</div>
-<div class="line"><span class="lineno">  286</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  287</span>    {</div>
-<div class="line"><span class="lineno">  288</span>        <span class="keywordflow">return</span> -G3D::finf();</div>
-<div class="line"><span class="lineno">  289</span>    }</div>
-<div class="line"><span class="lineno">  290</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  282</span>{</div>
+<div class="line"><span class="lineno">  283</span>    G3D::Vector3 v(x, y, z);</div>
+<div class="line"><span class="lineno">  284</span>    <span class="keywordflow">if</span> (!v.isFinite())</div>
+<div class="line"><span class="lineno">  285</span>        <span class="keywordflow">return</span> -G3D::finf();</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>    G3D::Ray r(v, G3D::Vector3(0, 0, -1));</div>
+<div class="line"><span class="lineno">  288</span>    <a class="code hl_struct" href="../../d7/dff/structDynamicTreeIntersectionCallback.html">DynamicTreeIntersectionCallback</a> callback(phasemask, <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5">VMAP::ModelIgnoreFlags::Nothing</a>);</div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#a348dd95fa4e5e96e0a6f07b625b5b9de">intersectZAllignedRay</a>(r, callback, maxSearchDist);</div>
+<div class="line"><span class="lineno">  290</span> </div>
+<div class="line"><span class="lineno">  291</span>    <span class="keywordflow">if</span> (callback.didHit())</div>
+<div class="line"><span class="lineno">  292</span>    {</div>
+<div class="line"><span class="lineno">  293</span>        <span class="keywordflow">return</span> v.z - maxSearchDist;</div>
+<div class="line"><span class="lineno">  294</span>    }</div>
+<div class="line"><span class="lineno">  295</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  296</span>    {</div>
+<div class="line"><span class="lineno">  297</span>        <span class="keywordflow">return</span> -G3D::finf();</div>
+<div class="line"><span class="lineno">  298</span>    }</div>
+<div class="line"><span class="lineno">  299</span>}</div>
 <div class="ttc" id="aclassRegularGrid2D_html_a348dd95fa4e5e96e0a6f07b625b5b9de"><div class="ttname"><a href="../../db/d62/classRegularGrid2D.html#a348dd95fa4e5e96e0a6f07b625b5b9de">RegularGrid2D::intersectZAllignedRay</a></div><div class="ttdeci">void intersectZAllignedRay(G3D::Ray const &amp;ray, RayCallback &amp;intersectCallback, float &amp;max_dist)</div><div class="ttdef"><b>Definition</b> RegularGrid.h:279</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5">VMAP::ModelIgnoreFlags::Nothing</a></div><div class="ttdeci">@ Nothing</div></div>
 <div class="ttc" id="astructDynamicTreeIntersectionCallback_html"><div class="ttname"><a href="../../d7/dff/structDynamicTreeIntersectionCallback.html">DynamicTreeIntersectionCallback</a></div><div class="ttdef"><b>Definition</b> DynamicTree.cpp:148</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00162">DynamicTreeIntersectionCallback::didHit()</a>, <a class="el" href="../../#l00041">impl</a>, <a class="el" href="../../#l00279">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>, and <a class="el" href="../../dd/d34/namespaceVMAP.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5">VMAP::Nothing</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00050">BattlegroundRV::CheckPositionForUnit()</a>, <a class="el" href="../../#l00410">Map::GetGameObjectFloor()</a>, and <a class="el" href="../../#l01611">Map::GetHeight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00050">BattlegroundRV::CheckPositionForUnit()</a>, <a class="el" href="../../#l00410">Map::GetGameObjectFloor()</a>, and <a class="el" href="../../#l01621">Map::GetHeight()</a>.</p>
 
 </div>
 </div>
@@ -510,49 +513,52 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
 <div class="line"><span class="lineno">  215</span>    <span class="keywordtype">bool</span> result = <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  216</span>    <span class="keywordtype">float</span> maxDist = (endPos - startPos).magnitude();</div>
-<div class="line"><span class="lineno">  217</span>    <span class="comment">// valid map coords should *never ever* produce float overflow, but this would produce NaNs too</span></div>
-<div class="line"><span class="lineno">  218</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(maxDist &lt; std::numeric_limits&lt;float&gt;::max());</div>
-<div class="line"><span class="lineno">  219</span>    <span class="comment">// prevent NaN values which can cause BIH intersection to enter infinite loop</span></div>
-<div class="line"><span class="lineno">  220</span>    <span class="keywordflow">if</span> (maxDist &lt; 1e-10f)</div>
-<div class="line"><span class="lineno">  221</span>    {</div>
-<div class="line"><span class="lineno">  222</span>        resultHit = endPos;</div>
-<div class="line"><span class="lineno">  223</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  224</span>    }</div>
-<div class="line"><span class="lineno">  225</span>    G3D::Vector3 dir = (endPos - startPos) / maxDist;            <span class="comment">// direction with length of 1</span></div>
-<div class="line"><span class="lineno">  226</span>    G3D::Ray ray(startPos, dir);</div>
-<div class="line"><span class="lineno">  227</span>    <span class="keywordtype">float</span> dist = maxDist;</div>
-<div class="line"><span class="lineno">  228</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d6/d7d/classDynamicMapTree.html#af5d4469071212771367ddd1421b7ca63">GetIntersectionTime</a>(phasemask, ray, endPos, dist))</div>
-<div class="line"><span class="lineno">  229</span>    {</div>
-<div class="line"><span class="lineno">  230</span>        resultHit = startPos + dir * dist;</div>
-<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">if</span> (modifyDist &lt; 0)</div>
-<div class="line"><span class="lineno">  232</span>        {</div>
-<div class="line"><span class="lineno">  233</span>            <span class="keywordflow">if</span> ((resultHit - startPos).magnitude() &gt; -modifyDist)</div>
-<div class="line"><span class="lineno">  234</span>            {</div>
-<div class="line"><span class="lineno">  235</span>                resultHit = resultHit + dir * modifyDist;</div>
-<div class="line"><span class="lineno">  236</span>            }</div>
-<div class="line"><span class="lineno">  237</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  217</span>    <span class="keywordflow">if</span> (maxDist == std::numeric_limits&lt;float&gt;::max() || !std::isfinite(maxDist))</div>
+<div class="line"><span class="lineno">  218</span>    {</div>
+<div class="line"><span class="lineno">  219</span>        resultHit = endPos;</div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  221</span>    }</div>
+<div class="line"><span class="lineno">  222</span> </div>
+<div class="line"><span class="lineno">  223</span>    <span class="comment">// prevent NaN values which can cause BIH intersection to enter infinite loop</span></div>
+<div class="line"><span class="lineno">  224</span>    <span class="keywordflow">if</span> (maxDist &lt; 1e-10f)</div>
+<div class="line"><span class="lineno">  225</span>    {</div>
+<div class="line"><span class="lineno">  226</span>        resultHit = endPos;</div>
+<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  228</span>    }</div>
+<div class="line"><span class="lineno">  229</span>    G3D::Vector3 dir = (endPos - startPos) / maxDist;            <span class="comment">// direction with length of 1</span></div>
+<div class="line"><span class="lineno">  230</span>    G3D::Ray ray(startPos, dir);</div>
+<div class="line"><span class="lineno">  231</span>    <span class="keywordtype">float</span> dist = maxDist;</div>
+<div class="line"><span class="lineno">  232</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d6/d7d/classDynamicMapTree.html#af5d4469071212771367ddd1421b7ca63">GetIntersectionTime</a>(phasemask, ray, endPos, dist))</div>
+<div class="line"><span class="lineno">  233</span>    {</div>
+<div class="line"><span class="lineno">  234</span>        resultHit = startPos + dir * dist;</div>
+<div class="line"><span class="lineno">  235</span>        <span class="keywordflow">if</span> (modifyDist &lt; 0)</div>
+<div class="line"><span class="lineno">  236</span>        {</div>
+<div class="line"><span class="lineno">  237</span>            <span class="keywordflow">if</span> ((resultHit - startPos).magnitude() &gt; -modifyDist)</div>
 <div class="line"><span class="lineno">  238</span>            {</div>
-<div class="line"><span class="lineno">  239</span>                resultHit = startPos;</div>
+<div class="line"><span class="lineno">  239</span>                resultHit = resultHit + dir * modifyDist;</div>
 <div class="line"><span class="lineno">  240</span>            }</div>
-<div class="line"><span class="lineno">  241</span>        }</div>
-<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  243</span>        {</div>
-<div class="line"><span class="lineno">  244</span>            resultHit = resultHit + dir * modifyDist;</div>
+<div class="line"><span class="lineno">  241</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  242</span>            {</div>
+<div class="line"><span class="lineno">  243</span>                resultHit = startPos;</div>
+<div class="line"><span class="lineno">  244</span>            }</div>
 <div class="line"><span class="lineno">  245</span>        }</div>
-<div class="line"><span class="lineno">  246</span> </div>
-<div class="line"><span class="lineno">  247</span>        result = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  248</span>    }</div>
-<div class="line"><span class="lineno">  249</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  250</span>    {</div>
-<div class="line"><span class="lineno">  251</span>        resultHit = endPos;</div>
-<div class="line"><span class="lineno">  252</span>        result = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  253</span>    }</div>
-<div class="line"><span class="lineno">  254</span>    <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  255</span>}</div>
-<div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
+<div class="line"><span class="lineno">  246</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  247</span>        {</div>
+<div class="line"><span class="lineno">  248</span>            resultHit = resultHit + dir * modifyDist;</div>
+<div class="line"><span class="lineno">  249</span>        }</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>        result = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  252</span>    }</div>
+<div class="line"><span class="lineno">  253</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  254</span>    {</div>
+<div class="line"><span class="lineno">  255</span>        resultHit = endPos;</div>
+<div class="line"><span class="lineno">  256</span>        result = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  257</span>    }</div>
+<div class="line"><span class="lineno">  258</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  259</span>}</div>
 <div class="ttc" id="aclassDynamicMapTree_html_af5d4469071212771367ddd1421b7ca63"><div class="ttname"><a href="../../d6/d7d/classDynamicMapTree.html#af5d4469071212771367ddd1421b7ca63">DynamicMapTree::GetIntersectionTime</a></div><div class="ttdeci">bool GetIntersectionTime(uint32 phasemask, G3D::Ray const &amp;ray, G3D::Vector3 const &amp;endPos, float &amp;maxDist) const</div><div class="ttdef"><b>Definition</b> DynamicTree.cpp:199</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, and <a class="el" href="../../#l00199">GetIntersectionTime()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">GetIntersectionTime()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00163">DynamicVMapCollisionData::GetObjectHitPos()</a>.</p>
 
@@ -645,26 +651,28 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  258</span>{</div>
-<div class="line"><span class="lineno">  259</span>    G3D::Vector3 v1(x1, y1, z1), v2(x2, y2, z2);</div>
-<div class="line"><span class="lineno">  260</span> </div>
-<div class="line"><span class="lineno">  261</span>    <span class="keywordtype">float</span> maxDist = (v2 - v1).magnitude();</div>
-<div class="line"><span class="lineno">  262</span> </div>
-<div class="line"><span class="lineno">  263</span>    <span class="keywordflow">if</span> (!G3D::fuzzyGt(maxDist, 0))</div>
-<div class="line"><span class="lineno">  264</span>    {</div>
-<div class="line"><span class="lineno">  265</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  266</span>    }</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>    G3D::Ray r(v1, (v2 - v1) / maxDist);</div>
-<div class="line"><span class="lineno">  269</span>    <a class="code hl_struct" href="../../d7/dff/structDynamicTreeIntersectionCallback.html">DynamicTreeIntersectionCallback</a> callback(phasemask, ignoreFlags);</div>
-<div class="line"><span class="lineno">  270</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#acafb43785e676c80176c5623e5710f2c">intersectRay</a>(r, callback, maxDist, v2, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>    <span class="keywordflow">return</span> !callback.didHit();</div>
-<div class="line"><span class="lineno">  273</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  262</span>{</div>
+<div class="line"><span class="lineno">  263</span>    G3D::Vector3 v1(x1, y1, z1), v2(x2, y2, z2);</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>    <span class="keywordtype">float</span> maxDist = (v2 - v1).magnitude();</div>
+<div class="line"><span class="lineno">  266</span>    <span class="keywordflow">if</span> (!std::isfinite(maxDist))</div>
+<div class="line"><span class="lineno">  267</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  268</span> </div>
+<div class="line"><span class="lineno">  269</span>    <span class="keywordflow">if</span> (!G3D::fuzzyGt(maxDist, 0))</div>
+<div class="line"><span class="lineno">  270</span>    {</div>
+<div class="line"><span class="lineno">  271</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  272</span>    }</div>
+<div class="line"><span class="lineno">  273</span> </div>
+<div class="line"><span class="lineno">  274</span>    G3D::Ray r(v1, (v2 - v1) / maxDist);</div>
+<div class="line"><span class="lineno">  275</span>    <a class="code hl_struct" href="../../d7/dff/structDynamicTreeIntersectionCallback.html">DynamicTreeIntersectionCallback</a> callback(phasemask, ignoreFlags);</div>
+<div class="line"><span class="lineno">  276</span>    <a class="code hl_variable" href="../../d6/d7d/classDynamicMapTree.html#a7d3a6c5c88df501d6d89e917fb44b1d0">impl</a>-&gt;<a class="code hl_function" href="../../db/d62/classRegularGrid2D.html#acafb43785e676c80176c5623e5710f2c">intersectRay</a>(r, callback, maxDist, v2, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    <span class="keywordflow">return</span> !callback.didHit();</div>
+<div class="line"><span class="lineno">  279</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00162">DynamicTreeIntersectionCallback::didHit()</a>, <a class="el" href="../../#l00041">impl</a>, and <a class="el" href="../../#l00176">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01571">Map::isInLineOfSight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01581">Map::isInLineOfSight()</a>.</p>
 
 </div>
 </div>
@@ -764,7 +772,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00132">balance()</a>, <a class="el" href="../../#l00127">contains()</a>, <a class="el" href="../../#l00292">GetAreaAndLiquidData()</a>, <a class="el" href="../../#l00275">getHeight()</a>, <a class="el" href="../../#l00199">GetIntersectionTime()</a>, <a class="el" href="../../#l00117">insert()</a>, <a class="el" href="../../#l00257">isInLineOfSight()</a>, <a class="el" href="../../#l00122">remove()</a>, <a class="el" href="../../#l00137">size()</a>, <a class="el" href="../../#l00142">update()</a>, and <a class="el" href="../../#l00112">~DynamicMapTree()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00132">balance()</a>, <a class="el" href="../../#l00127">contains()</a>, <a class="el" href="../../#l00301">GetAreaAndLiquidData()</a>, <a class="el" href="../../#l00281">getHeight()</a>, <a class="el" href="../../#l00199">GetIntersectionTime()</a>, <a class="el" href="../../#l00117">insert()</a>, <a class="el" href="../../#l00261">isInLineOfSight()</a>, <a class="el" href="../../#l00122">remove()</a>, <a class="el" href="../../#l00137">size()</a>, <a class="el" href="../../#l00142">update()</a>, and <a class="el" href="../../#l00112">~DynamicMapTree()</a>.</p>
 
 </div>
 </div>
@@ -778,7 +786,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/d7d/classDynamicMapTree.html">DynamicMapTree</a></li>
-    <li class="footer">Generated on Fri Dec 11 2026 22:47:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 12 2026 21:28:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

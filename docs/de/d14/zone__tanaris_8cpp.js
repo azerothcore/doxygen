@@ -1,17 +1,10 @@
 var zone__tanaris_8cpp =
 [
-    [ "npc_aquementas", "d3/d14/classnpc__aquementas.html", "d3/d14/classnpc__aquementas" ],
-    [ "npc_aquementas::npc_aquementasAI", "d5/dc5/structnpc__aquementas_1_1npc__aquementasAI.html", "d5/dc5/structnpc__aquementas_1_1npc__aquementasAI" ],
     [ "npc_custodian_of_time", "de/d25/classnpc__custodian__of__time.html", "de/d25/classnpc__custodian__of__time" ],
     [ "npc_custodian_of_time::npc_custodian_of_timeAI", "d0/d1d/structnpc__custodian__of__time_1_1npc__custodian__of__timeAI.html", "d0/d1d/structnpc__custodian__of__time_1_1npc__custodian__of__timeAI" ],
     [ "npc_steward_of_time", "d5/d57/classnpc__steward__of__time.html", "d5/d57/classnpc__steward__of__time" ],
     [ "npc_tooga", "da/d53/classnpc__tooga.html", "da/d53/classnpc__tooga" ],
     [ "npc_tooga::npc_toogaAI", "df/d93/structnpc__tooga_1_1npc__toogaAI.html", "df/d93/structnpc__tooga_1_1npc__toogaAI" ],
-    [ "Aquementas", "de/d14/zone__tanaris_8cpp.html#a664764efa00aaadfd6e4510fe26486d8", [
-      [ "AGGRO_YELL_AQUE", "de/d14/zone__tanaris_8cpp.html#a664764efa00aaadfd6e4510fe26486d8a704ce77b08e582a06d3e38b4714ff5e3", null ],
-      [ "SPELL_AQUA_JET", "de/d14/zone__tanaris_8cpp.html#a664764efa00aaadfd6e4510fe26486d8a4ee489332c793185c566210d9bf91269", null ],
-      [ "SPELL_FROST_SHOCK", "de/d14/zone__tanaris_8cpp.html#a664764efa00aaadfd6e4510fe26486d8a73b0724093ccf1b7960c55c236c1502c", null ]
-    ] ],
     [ "CustodianOfTime", "de/d14/zone__tanaris_8cpp.html#a37701b2c74106cf0388b7bb342de1bf6", [
       [ "WHISPER_CUSTODIAN_1", "de/d14/zone__tanaris_8cpp.html#a37701b2c74106cf0388b7bb342de1bf6a25d9b01e13803e0edc1678a64d7b2b0a", null ],
       [ "WHISPER_CUSTODIAN_2", "de/d14/zone__tanaris_8cpp.html#a37701b2c74106cf0388b7bb342de1bf6a94972f2086da11a89348b01001f0f78b", null ],

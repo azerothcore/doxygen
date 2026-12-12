@@ -28,6 +28,7 @@ var spell__quest_8cpp =
     [ "spell_q1846_bending_shinbone", "d9/d36/classspell__q1846__bending__shinbone.html", "d9/d36/classspell__q1846__bending__shinbone" ],
     [ "spell_q2203_thaumaturgy_channel", "da/dff/classspell__q2203__thaumaturgy__channel.html", "da/dff/classspell__q2203__thaumaturgy__channel" ],
     [ "spell_q5206_test_fetid_skull", "d0/d48/classspell__q5206__test__fetid__skull.html", "d0/d48/classspell__q5206__test__fetid__skull" ],
+    [ "spell_q4005_force_create_elemental_totem", "dc/daf/classspell__q4005__force__create__elemental__totem.html", "dc/daf/classspell__q4005__force__create__elemental__totem" ],
     [ "spell_q6124_6129_apply_salve", "d4/d1f/classspell__q6124__6129__apply__salve.html", "d4/d1f/classspell__q6124__6129__apply__salve" ],
     [ "spell_q11396_11399_force_shield_arcane_purple_x3", "df/d8c/classspell__q11396__11399__force__shield__arcane__purple__x3.html", "df/d8c/classspell__q11396__11399__force__shield__arcane__purple__x3" ],
     [ "spell_q11396_11399_scourging_crystal_controller", "dd/d94/classspell__q11396__11399__scourging__crystal__controller.html", "dd/d94/classspell__q11396__11399__scourging__crystal__controller" ],
@@ -269,6 +270,13 @@ var spell__quest_8cpp =
       [ "NPC_SKYTALON", "db/dfb/spell__quest_8cpp.html#a1314755181866e8b8701c74f1ecfe3a3ae6a8a067b9253e5914dd0db42cdf39b8", null ],
       [ "NPC_DECOY", "db/dfb/spell__quest_8cpp.html#a1314755181866e8b8701c74f1ecfe3a3a89292b579c84c7bc6ef5d3dab53d27fe", null ],
       [ "SPELL_RIDE", "db/dfb/spell__quest_8cpp.html#a1314755181866e8b8701c74f1ecfe3a3acb8f040f79b312883fa2a0f4d5e4b79b", null ]
+    ] ],
+    [ "Quest4005Data", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbac", [
+      [ "QUEST_AQUEMENTAS", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbacad77e727f47ad98e9c3a7e77582f3a167", null ],
+      [ "SPELL_CREATE_ELEMENTAL_TOTEM", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbaca2b7d0078b6c9ef0550b333ea2cf86cc9", null ],
+      [ "ITEM_SILVERY_CLAWS", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbaca2e1d2e6c3807bc2aea95bbb608dbf804", null ],
+      [ "ITEM_IRONTREE_HEART", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbaca18a5f9cf4c8491fbc42859a951820b70", null ],
+      [ "ITEM_SILVER_TOTEM", "db/dfb/spell__quest_8cpp.html#aa86f1fa1c4f67db3c01c6bc5792cfbaca9e4d49590b4b7de45ec4a7ae12ccd50a", null ]
     ] ],
     [ "Quest5206Data", "db/dfb/spell__quest_8cpp.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1f", [
       [ "SPELL_CREATE_RESONATING_SKULL", "db/dfb/spell__quest_8cpp.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1fa867499a061ccf0010b111a84aa7fa5d7", null ],

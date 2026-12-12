@@ -656,6 +656,7 @@ var hierarchy =
         [ "spell_q12987_read_pronouncement", "d8/d81/classspell__q12987__read__pronouncement.html", null ],
         [ "spell_q13413_wyrmrest_skytalon_ride_periodic", "d9/d2c/classspell__q13413__wyrmrest__skytalon__ride__periodic.html", null ],
         [ "spell_q2203_thaumaturgy_channel", "da/dff/classspell__q2203__thaumaturgy__channel.html", null ],
+        [ "spell_q4005_force_create_elemental_totem", "dc/daf/classspell__q4005__force__create__elemental__totem.html", null ],
         [ "spell_q9718_crow_transform", "d4/dba/classspell__q9718__crow__transform.html", null ],
         [ "spell_quest_test_flight_charging", "dd/d99/classspell__quest__test__flight__charging.html", null ],
         [ "spell_ragin_flames_inferno", "d1/dba/classspell__ragin__flames__inferno.html", null ],
@@ -4069,7 +4070,6 @@ var hierarchy =
         [ "npc_ancestral_wolf", "d1/d5c/classnpc__ancestral__wolf.html", null ],
         [ "npc_andorhal_tower", "de/d58/classnpc__andorhal__tower.html", null ],
         [ "npc_anubisath_sentinel", "d9/dfa/classnpc__anubisath__sentinel.html", null ],
-        [ "npc_aquementas", "d3/d14/classnpc__aquementas.html", null ],
         [ "npc_archmage_landalock", "d2/d3e/classnpc__archmage__landalock.html", null ],
         [ "npc_arthas", "d7/d89/classnpc__arthas.html", null ],
         [ "npc_arthas_teleport_visual", "d9/d74/classnpc__arthas__teleport__visual.html", null ],
@@ -5642,7 +5642,6 @@ var hierarchy =
             [ "npc_apothecary_baxter", "d5/d35/structnpc__apothecary__baxter.html", null ],
             [ "npc_apothecary_frye", "d3/dae/structnpc__apothecary__frye.html", null ]
           ] ],
-          [ "npc_aquementas::npc_aquementasAI", "d5/dc5/structnpc__aquementas_1_1npc__aquementasAI.html", null ],
           [ "npc_arcanite_dragonling", "dd/d1f/structnpc__arcanite__dragonling.html", null ],
           [ "npc_archmage_landalock::npc_archmage_landalockAI", "d2/df1/structnpc__archmage__landalock_1_1npc__archmage__landalockAI.html", null ],
           [ "npc_argent_captainAI", "dd/d9f/structnpc__argent__captainAI.html", [

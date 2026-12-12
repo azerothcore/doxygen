@@ -12,6 +12,7 @@ var dir_aeb07b430c02e2e2c16696076a308f05 =
     [ "PlayerCharmAITest.cpp", "de/dbe/PlayerCharmAITest_8cpp.html", null ],
     [ "PlayerChatFloodTest.cpp", "d4/d84/PlayerChatFloodTest_8cpp.html", "d4/d84/PlayerChatFloodTest_8cpp" ],
     [ "PlayerChatTagTest.cpp", "d9/da6/PlayerChatTagTest_8cpp.html", "d9/da6/PlayerChatTagTest_8cpp" ],
+    [ "PlayerDurabilityRepairTest.cpp", "da/d21/PlayerDurabilityRepairTest_8cpp.html", "da/d21/PlayerDurabilityRepairTest_8cpp" ],
     [ "PlayerSpecActivationTest.cpp", "d2/dc6/PlayerSpecActivationTest_8cpp.html", "d2/dc6/PlayerSpecActivationTest_8cpp" ],
     [ "PlayerTalentResetTest.cpp", "dd/dc7/PlayerTalentResetTest_8cpp.html", "dd/dc7/PlayerTalentResetTest_8cpp" ],
     [ "RageWeaponSpeedHitFactorTest.cpp", "d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html", "d0/d81/RageWeaponSpeedHitFactorTest_8cpp" ],

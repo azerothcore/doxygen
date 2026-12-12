@@ -16,5 +16,6 @@ var searchData=
   ['questpackets_2ecpp_13',['QuestPackets.cpp',['../dc/d59/QuestPackets_8cpp.html',1,'']]],
   ['questpackets_2eh_14',['QuestPackets.h',['../dc/dde/QuestPackets_8h.html',1,'']]],
   ['questqueryresponsetest_2ecpp_15',['QuestQueryResponseTest.cpp',['../d6/da4/QuestQueryResponseTest_8cpp.html',1,'']]],
-  ['questrequiredskillpointstest_2ecpp_16',['QuestRequiredSkillPointsTest.cpp',['../de/d10/QuestRequiredSkillPointsTest_8cpp.html',1,'']]]
+  ['questrequiredskillpointstest_2ecpp_16',['QuestRequiredSkillPointsTest.cpp',['../de/d10/QuestRequiredSkillPointsTest_8cpp.html',1,'']]],
+  ['queststatusresultstest_2ecpp_17',['QuestStatusResultsTest.cpp',['../da/da6/QuestStatusResultsTest_8cpp.html',1,'']]]
 ];

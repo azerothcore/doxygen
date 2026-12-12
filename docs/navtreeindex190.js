@@ -1,7 +1,5 @@
 var NAVTREEINDEX190 =
 {
-"d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832ad6eb7d94ce9b24435d17ebeb00ef8a62":[8,0,0,0,1,3,5,21,38,30],
-"d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832adac5755f530959473c492c4bbda18477":[8,0,0,0,1,3,5,21,38,9],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832adc0787e8afeaad526c32c8b5c8829634":[8,0,0,0,1,3,5,21,38,10],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832adc575c2f1be18b38b235e7b532f8c0e3":[8,0,0,0,1,3,5,21,38,21],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832ae28522320e3ffa3289d2bc4843548130":[8,0,0,0,1,3,5,21,38,16],
@@ -48,10 +46,10 @@ var NAVTREEINDEX190 =
 "d6/d81/zone__icecrown_8cpp.html#ae40705bb69c38bbfb24daddb83e5a82b":[8,0,0,0,1,3,5,21,60],
 "d6/d81/zone__icecrown_8cpp.html#ae897423ac82564dc77695f14627d09f4":[8,0,0,0,1,3,5,21,55],
 "d6/d81/zone__icecrown_8cpp.html#af42a2987092516b5b9065dc72477075d":[8,0,0,0,1,3,5,21,52],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html":[7,0,3743],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#a09d6fccb19df088780c5baa0ef656da7":[7,0,3743,1],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#ab3f6a58bcea3fc75ccbac99cd911e7f8":[7,0,3743,0],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#abbf60dac3d36d0833e6509aac83f2b49":[7,0,3743,2],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html":[7,0,3742],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#a09d6fccb19df088780c5baa0ef656da7":[7,0,3742,1],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#ab3f6a58bcea3fc75ccbac99cd911e7f8":[7,0,3742,0],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#abbf60dac3d36d0833e6509aac83f2b49":[7,0,3742,2],
 "d6/d82/classspell__valanar__kinetic__bomb__aura.html":[7,0,4360],
 "d6/d82/classspell__valanar__kinetic__bomb__aura.html#a577523701b5a4ea2def4999e634c8862":[7,0,4360,1],
 "d6/d82/classspell__valanar__kinetic__bomb__aura.html#a9aa9a7a6c2e09c840cfca3253c2ac7c0":[7,0,4360,0],
@@ -249,5 +247,7 @@ var NAVTREEINDEX190 =
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba9bfc89878fd4eadaf77fe3355ff8b8c6":[8,0,0,0,1,3,5,7,16,3,17],
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876baa6137f14ffb1790d7ca6ab6fd6e4872a":[8,0,0,0,1,3,5,7,16,3,8],
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876baa93ed50b9118a48c1349e294cba51e9e":[8,0,0,0,1,3,5,7,16,3,1],
-"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876baad52e47c0ecfd88fdb2cef2f2348cf15":[8,0,0,0,1,3,5,7,16,3,22]
+"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876baad52e47c0ecfd88fdb2cef2f2348cf15":[8,0,0,0,1,3,5,7,16,3,22],
+"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876baaf65dd61ce3ad2fe53fdebdc884e82cb":[8,0,0,0,1,3,5,7,16,3,5],
+"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876bab439af8572dd1e99aa058b8685be81da":[8,0,0,0,1,3,5,7,16,3,37]
 };

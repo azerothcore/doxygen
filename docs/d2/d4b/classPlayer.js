@@ -20,6 +20,7 @@ var classPlayer =
     [ "_ApplyItemBonuses", "d2/d4b/classPlayer.html#a638e81826aded9081b9c8665bd9400d6", null ],
     [ "_ApplyItemMods", "d2/d4b/classPlayer.html#a871de0b2e07b8b2ddae488729c23e0f7", null ],
     [ "_ApplyWeaponDamage", "d2/d4b/classPlayer.html#a6d26b6e2d8c1f5d9532a739010594c68", null ],
+    [ "_DurabilityRepair", "d2/d4b/classPlayer.html#ad78f46cde5cd7d881c442543a343ade5", null ],
     [ "_LoadActions", "d2/d4b/classPlayer.html#abd1d56e725b04f938c743cf476a8c2f7", null ],
     [ "_LoadArenaTeamInfo", "d2/d4b/classPlayer.html#a80887f26a2a83ea802df98b768fc7b25", null ],
     [ "_LoadAuras", "d2/d4b/classPlayer.html#a3409c881e6557ef0a8a11cee73dac5c2", null ],

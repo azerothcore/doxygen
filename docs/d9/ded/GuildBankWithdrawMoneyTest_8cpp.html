@@ -114,7 +114,11 @@ $(document).ready(function(){initNavTree('d9/ded/GuildBankWithdrawMoneyTest_8cpp
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Guild.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/GuildScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &lt;string&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -132,10 +136,20 @@ Functions</h2></td></tr>
 <tr class="separator:a8ddceb3b92d079444469f09505c27b15"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a495888cf9ed94ec7121295dbc5a36dd7" id="r_a495888cf9ed94ec7121295dbc5a36dd7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a495888cf9ed94ec7121295dbc5a36dd7">TEST_F</a> (GuildBankWithdrawMoneyTest, ZeroAmountWithoutWithdrawGoldRightIsRefused)</td></tr>
 <tr class="separator:a495888cf9ed94ec7121295dbc5a36dd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd43c1be9a02abbf1550dca60423717d" id="r_acd43c1be9a02abbf1550dca60423717d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#acd43c1be9a02abbf1550dca60423717d">TEST_F</a> (GuildBankWithdrawMoneyTest, WithdrawMoreThanBankSendsNotEnoughMoney)</td></tr>
+<tr class="separator:acd43c1be9a02abbf1550dca60423717d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa77a925f2e5f18ad87700283909914ad" id="r_aa77a925f2e5f18ad87700283909914ad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#aa77a925f2e5f18ad87700283909914ad">TEST_F</a> (GuildBankWithdrawMoneyTest, WithdrawOverDailyAllowanceSendsWithdrawLimit)</td></tr>
+<tr class="separator:aa77a925f2e5f18ad87700283909914ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34c99bc2728dcb821f73f2105689b803" id="r_a34c99bc2728dcb821f73f2105689b803"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a34c99bc2728dcb821f73f2105689b803">TEST_F</a> (GuildBankWithdrawMoneyTest, RepairOverDailyAllowanceSendsWithdrawLimit)</td></tr>
+<tr class="separator:a34c99bc2728dcb821f73f2105689b803"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec69ec02c47b75b4942f2becbda812cd" id="r_aec69ec02c47b75b4942f2becbda812cd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#aec69ec02c47b75b4942f2becbda812cd">TEST_F</a> (GuildBankWithdrawMoneyTest, RankWithoutRightGetsNoMoneyReply)</td></tr>
+<tr class="separator:aec69ec02c47b75b4942f2becbda812cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1712d4cdbd48af073ef84e842ba5c4fb" id="r_a1712d4cdbd48af073ef84e842ba5c4fb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a1712d4cdbd48af073ef84e842ba5c4fb">TEST_F</a> (GuildBankWithdrawMoneyTest, SuccessfulWithdrawSendsNoCommandResult)</td></tr>
+<tr class="separator:a1712d4cdbd48af073ef84e842ba5c4fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a8ddceb3b92d079444469f09505c27b15" name="a8ddceb3b92d079444469f09505c27b15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ddceb3b92d079444469f09505c27b15">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ddceb3b92d079444469f09505c27b15">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -159,27 +173,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  190</span>{</div>
-<div class="line"><span class="lineno">  191</span>    TestGuild guild(1, 50000);</div>
-<div class="line"><span class="lineno">  192</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a>, 0);</div>
-<div class="line"><span class="lineno">  193</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>);</div>
-<div class="line"><span class="lineno">  194</span> </div>
-<div class="line"><span class="lineno">  195</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 6000u);</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 45000u);</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
-<div class="line"><span class="lineno">  199</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 5000u);</div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_FALSE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
-<div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 2000, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 6000u);</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 43000u);</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 2u);</div>
-<div class="line"><span class="lineno">  207</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 2u);</div>
-<div class="line"><span class="lineno">  208</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[1].Amount, 2000u);</div>
-<div class="line"><span class="lineno">  209</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls[1].IsRepair);</div>
-<div class="line"><span class="lineno">  210</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  236</span>{</div>
+<div class="line"><span class="lineno">  237</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  238</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a>, 0);</div>
+<div class="line"><span class="lineno">  239</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>);</div>
+<div class="line"><span class="lineno">  240</span> </div>
+<div class="line"><span class="lineno">  241</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 6000u);</div>
+<div class="line"><span class="lineno">  243</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 45000u);</div>
+<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
+<div class="line"><span class="lineno">  245</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 5000u);</div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_FALSE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
+<div class="line"><span class="lineno">  248</span> </div>
+<div class="line"><span class="lineno">  249</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 2000, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  250</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 6000u);</div>
+<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 43000u);</div>
+<div class="line"><span class="lineno">  252</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 2u);</div>
+<div class="line"><span class="lineno">  253</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 2u);</div>
+<div class="line"><span class="lineno">  254</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[1].Amount, 2000u);</div>
+<div class="line"><span class="lineno">  255</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls[1].IsRepair);</div>
+<div class="line"><span class="lineno">  256</span>}</div>
 <div class="ttc" id="aGuild_8h_html_a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a></div><div class="ttdeci">@ GR_GUILDMASTER</div><div class="ttdef"><b>Definition</b> Guild.h:65</div></div>
 <div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a></div><div class="ttdeci">@ GR_RIGHT_EMPTY</div><div class="ttdef"><b>Definition</b> Guild.h:76</div></div>
 </div><!-- fragment -->
@@ -187,8 +201,51 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aec69ec02c47b75b4942f2becbda812cd" name="aec69ec02c47b75b4942f2becbda812cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec69ec02c47b75b4942f2becbda812cd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GuildBankWithdrawMoneyTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RankWithoutRightGetsNoMoneyReply&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
+<div class="line"><span class="lineno">  319</span>    TestGuild guild(1, 100);</div>
+<div class="line"><span class="lineno">  320</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  321</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
+<div class="line"><span class="lineno">  322</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  325</span>    EXPECT_TRUE(GuildCommandResultCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  326</span>}</div>
+<div class="ttc" id="aGuild_8h_html_a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a></div><div class="ttdeci">@ GUILD_WITHDRAW_MONEY_UNLIMITED</div><div class="ttdef"><b>Definition</b> Guild.h:48</div></div>
+<div class="ttc" id="aGuild_8h_html_a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a></div><div class="ttdeci">@ GR_OFFICER</div><div class="ttdef"><b>Definition</b> Guild.h:66</div></div>
+<div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a></div><div class="ttdeci">@ GR_RIGHT_ALL</div><div class="ttdef"><b>Definition</b> Guild.h:94</div></div>
+<div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a></div><div class="ttdeci">@ GR_RIGHT_WITHDRAW_REPAIR</div><div class="ttdef"><b>Definition</b> Guild.h:91</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00091">GR_RIGHT_WITHDRAW_REPAIR</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
+
+</div>
+</div>
 <a id="a5189d28d1472560e6b1ea3145f33a902" name="a5189d28d1472560e6b1ea3145f33a902"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5189d28d1472560e6b1ea3145f33a902">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5189d28d1472560e6b1ea3145f33a902">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -212,32 +269,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  135</span>{</div>
-<div class="line"><span class="lineno">  136</span>    TestGuild guild(1, 50000);</div>
-<div class="line"><span class="lineno">  137</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
-<div class="line"><span class="lineno">  138</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
-<div class="line"><span class="lineno">  139</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
-<div class="line"><span class="lineno">  140</span> </div>
-<div class="line"><span class="lineno">  141</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  142</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
-<div class="line"><span class="lineno">  143</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 50000u);</div>
-<div class="line"><span class="lineno">  144</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 0);</div>
-<div class="line"><span class="lineno">  145</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 0u);</div>
-<div class="line"><span class="lineno">  146</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls.empty());</div>
-<div class="line"><span class="lineno">  147</span>    EXPECT_EQ(DrainQueuedCharacterOperations(), 0u);</div>
-<div class="line"><span class="lineno">  148</span>}</div>
-<div class="ttc" id="aGuild_8h_html_a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a></div><div class="ttdeci">@ GUILD_WITHDRAW_MONEY_UNLIMITED</div><div class="ttdef"><b>Definition</b> Guild.h:48</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{</div>
+<div class="line"><span class="lineno">  182</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  183</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  184</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
+<div class="line"><span class="lineno">  185</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
+<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 50000u);</div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 0);</div>
+<div class="line"><span class="lineno">  191</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 0u);</div>
+<div class="line"><span class="lineno">  192</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls.empty());</div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_EQ(DrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  194</span>}</div>
 <div class="ttc" id="aGuild_8h_html_a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a></div><div class="ttdeci">@ GUILD_BANK_MAX_TABS</div><div class="ttdef"><b>Definition</b> Guild.h:42</div></div>
-<div class="ttc" id="aGuild_8h_html_a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a></div><div class="ttdeci">@ GR_OFFICER</div><div class="ttdef"><b>Definition</b> Guild.h:66</div></div>
-<div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a></div><div class="ttdeci">@ GR_RIGHT_ALL</div><div class="ttdef"><b>Definition</b> Guild.h:94</div></div>
-<div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a></div><div class="ttdeci">@ GR_RIGHT_WITHDRAW_REPAIR</div><div class="ttdef"><b>Definition</b> Guild.h:91</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00091">GR_RIGHT_WITHDRAW_REPAIR</a>, <a class="el" href="../../#l00042">GUILD_BANK_MAX_TABS</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
 
 </div>
 </div>
 <a id="a06dde8614d8fa7f37dbe8cd846bdc0b6" name="a06dde8614d8fa7f37dbe8cd846bdc0b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a06dde8614d8fa7f37dbe8cd846bdc0b6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a06dde8614d8fa7f37dbe8cd846bdc0b6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -261,28 +314,112 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  151</span>{</div>
-<div class="line"><span class="lineno">  152</span>    TestGuild guild(1, 50000);</div>
-<div class="line"><span class="lineno">  153</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
-<div class="line"><span class="lineno">  154</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
-<div class="line"><span class="lineno">  155</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 3000, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  158</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
-<div class="line"><span class="lineno">  159</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 47000u);</div>
-<div class="line"><span class="lineno">  160</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 3000);</div>
-<div class="line"><span class="lineno">  161</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
-<div class="line"><span class="lineno">  162</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
-<div class="line"><span class="lineno">  163</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 3000u);</div>
-<div class="line"><span class="lineno">  164</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
-<div class="line"><span class="lineno">  165</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
+<div class="line"><span class="lineno">  198</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  199</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  200</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
+<div class="line"><span class="lineno">  201</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 3000, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 47000u);</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 3000);</div>
+<div class="line"><span class="lineno">  207</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
+<div class="line"><span class="lineno">  208</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
+<div class="line"><span class="lineno">  209</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 3000u);</div>
+<div class="line"><span class="lineno">  210</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
+<div class="line"><span class="lineno">  211</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00091">GR_RIGHT_WITHDRAW_REPAIR</a>, <a class="el" href="../../#l00042">GUILD_BANK_MAX_TABS</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
 
 </div>
 </div>
+<a id="a34c99bc2728dcb821f73f2105689b803" name="a34c99bc2728dcb821f73f2105689b803"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34c99bc2728dcb821f73f2105689b803">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GuildBankWithdrawMoneyTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RepairOverDailyAllowanceSendsWithdrawLimit&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  303</span>{</div>
+<div class="line"><span class="lineno">  304</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  305</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  306</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 1000);</div>
+<div class="line"><span class="lineno">  307</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 2000, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  310</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 50000u);</div>
+<div class="line"><span class="lineno">  311</span>    ASSERT_EQ(GuildCommandResultCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  312</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].Command, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a30d73a1238457bffb5d55ce50c5d1a61a3f568f2daa274d35fc97bae0ee487fd7">GUILD_COMMAND_REPAIR</a>));</div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a49f5242ada5394c5a9c6142fec1beb0ba1eecf95ff2e3eab1f1068681a54ea68f">ERR_GUILD_WITHDRAW_LIMIT</a>));</div>
+<div class="line"><span class="lineno">  314</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
+<div class="ttc" id="aGuild_8h_html_a30d73a1238457bffb5d55ce50c5d1a61a3f568f2daa274d35fc97bae0ee487fd7"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a30d73a1238457bffb5d55ce50c5d1a61a3f568f2daa274d35fc97bae0ee487fd7">GUILD_COMMAND_REPAIR</a></div><div class="ttdeci">@ GUILD_COMMAND_REPAIR</div><div class="ttdef"><b>Definition</b> Guild.h:114</div></div>
+<div class="ttc" id="aGuild_8h_html_a49f5242ada5394c5a9c6142fec1beb0ba1eecf95ff2e3eab1f1068681a54ea68f"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a49f5242ada5394c5a9c6142fec1beb0ba1eecf95ff2e3eab1f1068681a54ea68f">ERR_GUILD_WITHDRAW_LIMIT</a></div><div class="ttdeci">@ ERR_GUILD_WITHDRAW_LIMIT</div><div class="ttdef"><b>Definition</b> Guild.h:139</div></div>
+<div class="ttc" id="acommon_2Configuration_2Config_8h_html_a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">ConfigSeverity::Error</a></div><div class="ttdeci">@ Error</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00139">ERR_GUILD_WITHDRAW_LIMIT</a>, <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00091">GR_RIGHT_WITHDRAW_REPAIR</a>, <a class="el" href="../../#l00114">GUILD_COMMAND_REPAIR</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
+
+</div>
+</div>
+<a id="a1712d4cdbd48af073ef84e842ba5c4fb" name="a1712d4cdbd48af073ef84e842ba5c4fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1712d4cdbd48af073ef84e842ba5c4fb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GuildBankWithdrawMoneyTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SuccessfulWithdrawSendsNoCommandResult&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  329</span>{</div>
+<div class="line"><span class="lineno">  330</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  331</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  332</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>);</div>
+<div class="line"><span class="lineno">  333</span> </div>
+<div class="line"><span class="lineno">  334</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 5000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_TRUE(GuildCommandResultCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  336</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
+
+</div>
+</div>
 <a id="af4de5b79f2d8aae219d14ba62d427f38" name="af4de5b79f2d8aae219d14ba62d427f38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af4de5b79f2d8aae219d14ba62d427f38">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af4de5b79f2d8aae219d14ba62d427f38">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -306,34 +443,121 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  168</span>{</div>
-<div class="line"><span class="lineno">  169</span>    TestGuild guild(1, 50000);</div>
-<div class="line"><span class="lineno">  170</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
-<div class="line"><span class="lineno">  171</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Gold Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aca613b727c5d49d66286ca7ef13d8486">GR_RIGHT_WITHDRAW_GOLD</a>, 10000);</div>
-<div class="line"><span class="lineno">  172</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
-<div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 4000, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  175</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 5000u);</div>
-<div class="line"><span class="lineno">  176</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 46000u);</div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 4000);</div>
-<div class="line"><span class="lineno">  178</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
-<div class="line"><span class="lineno">  179</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 4000u);</div>
-<div class="line"><span class="lineno">  181</span>    EXPECT_FALSE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 1000, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 5000u);</div>
-<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 46000u);</div>
-<div class="line"><span class="lineno">  186</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
-<div class="line"><span class="lineno">  187</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
+<div class="line"><span class="lineno">  215</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  216</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  217</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Gold Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aca613b727c5d49d66286ca7ef13d8486">GR_RIGHT_WITHDRAW_GOLD</a>, 10000);</div>
+<div class="line"><span class="lineno">  218</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_TRUE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 4000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 5000u);</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 46000u);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(guild.GetMember(PlayerObj-&gt;GetGUID())-&gt;GetBankWithdrawValue(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaadf100aec6c7a6f10b7af8629930feff7">GUILD_BANK_MAX_TABS</a>), 4000);</div>
+<div class="line"><span class="lineno">  224</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 1u);</div>
+<div class="line"><span class="lineno">  225</span>    ASSERT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
+<div class="line"><span class="lineno">  226</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls[0].Amount, 4000u);</div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_FALSE(WithdrawMoneyHookCapture::Calls[0].IsRepair);</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 1000, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  230</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 5000u);</div>
+<div class="line"><span class="lineno">  231</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 46000u);</div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(WithdrawMoneyHookCapture::Calls.size(), 1u);</div>
+<div class="line"><span class="lineno">  233</span>}</div>
 <div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7aca613b727c5d49d66286ca7ef13d8486"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aca613b727c5d49d66286ca7ef13d8486">GR_RIGHT_WITHDRAW_GOLD</a></div><div class="ttdeci">@ GR_RIGHT_WITHDRAW_GOLD</div><div class="ttdef"><b>Definition</b> Guild.h:92</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00092">GR_RIGHT_WITHDRAW_GOLD</a>, <a class="el" href="../../#l00042">GUILD_BANK_MAX_TABS</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
 
 </div>
 </div>
+<a id="acd43c1be9a02abbf1550dca60423717d" name="acd43c1be9a02abbf1550dca60423717d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd43c1be9a02abbf1550dca60423717d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GuildBankWithdrawMoneyTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WithdrawMoreThanBankSendsNotEnoughMoney&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  273</span>{</div>
+<div class="line"><span class="lineno">  274</span>    TestGuild guild(1, 10000);</div>
+<div class="line"><span class="lineno">  275</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  276</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 20000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  279</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 10000u);</div>
+<div class="line"><span class="lineno">  281</span>    ASSERT_EQ(GuildCommandResultCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  282</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].Command, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a30d73a1238457bffb5d55ce50c5d1a61a74173aa0ec19b68c0f531dcbc3cc360a">GUILD_COMMAND_MOVE_ITEM</a>));</div>
+<div class="line"><span class="lineno">  283</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a49f5242ada5394c5a9c6142fec1beb0ba83c3bc0d5c024bd57882a6cd74537225">ERR_GUILD_NOT_ENOUGH_MONEY</a>));</div>
+<div class="line"><span class="lineno">  284</span>}</div>
+<div class="ttc" id="aGuild_8h_html_a30d73a1238457bffb5d55ce50c5d1a61a74173aa0ec19b68c0f531dcbc3cc360a"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a30d73a1238457bffb5d55ce50c5d1a61a74173aa0ec19b68c0f531dcbc3cc360a">GUILD_COMMAND_MOVE_ITEM</a></div><div class="ttdeci">@ GUILD_COMMAND_MOVE_ITEM</div><div class="ttdef"><b>Definition</b> Guild.h:113</div></div>
+<div class="ttc" id="aGuild_8h_html_a49f5242ada5394c5a9c6142fec1beb0ba83c3bc0d5c024bd57882a6cd74537225"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a49f5242ada5394c5a9c6142fec1beb0ba83c3bc0d5c024bd57882a6cd74537225">ERR_GUILD_NOT_ENOUGH_MONEY</a></div><div class="ttdeci">@ ERR_GUILD_NOT_ENOUGH_MONEY</div><div class="ttdef"><b>Definition</b> Guild.h:140</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00140">ERR_GUILD_NOT_ENOUGH_MONEY</a>, <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00113">GUILD_COMMAND_MOVE_ITEM</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
+
+</div>
+</div>
+<a id="aa77a925f2e5f18ad87700283909914ad" name="aa77a925f2e5f18ad87700283909914ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa77a925f2e5f18ad87700283909914ad">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GuildBankWithdrawMoneyTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WithdrawOverDailyAllowanceSendsWithdrawLimit&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  288</span>{</div>
+<div class="line"><span class="lineno">  289</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  290</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  291</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Gold&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aca613b727c5d49d66286ca7ef13d8486">GR_RIGHT_WITHDRAW_GOLD</a>, 10000);</div>
+<div class="line"><span class="lineno">  292</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  293</span> </div>
+<div class="line"><span class="lineno">  294</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 20000, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  295</span>    EXPECT_EQ(PlayerObj-&gt;GetMoney(), 1000u);</div>
+<div class="line"><span class="lineno">  296</span>    EXPECT_EQ(guild.GetTotalBankMoney(), 50000u);</div>
+<div class="line"><span class="lineno">  297</span>    ASSERT_EQ(GuildCommandResultCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  298</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].Command, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a30d73a1238457bffb5d55ce50c5d1a61a74173aa0ec19b68c0f531dcbc3cc360a">GUILD_COMMAND_MOVE_ITEM</a>));</div>
+<div class="line"><span class="lineno">  299</span>    EXPECT_EQ(GuildCommandResultCapture::Sent[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a49f5242ada5394c5a9c6142fec1beb0ba1eecf95ff2e3eab1f1068681a54ea68f">ERR_GUILD_WITHDRAW_LIMIT</a>));</div>
+<div class="line"><span class="lineno">  300</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00139">ERR_GUILD_WITHDRAW_LIMIT</a>, <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00092">GR_RIGHT_WITHDRAW_GOLD</a>, <a class="el" href="../../#l00113">GUILD_COMMAND_MOVE_ITEM</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
+
+</div>
+</div>
 <a id="a495888cf9ed94ec7121295dbc5a36dd7" name="a495888cf9ed94ec7121295dbc5a36dd7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a495888cf9ed94ec7121295dbc5a36dd7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a495888cf9ed94ec7121295dbc5a36dd7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -357,17 +581,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
-<div class="line"><span class="lineno">  214</span>    TestGuild guild(1, 50000);</div>
-<div class="line"><span class="lineno">  215</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
-<div class="line"><span class="lineno">  216</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
-<div class="line"><span class="lineno">  217</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
-<div class="line"><span class="lineno">  218</span> </div>
-<div class="line"><span class="lineno">  219</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 0, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 0u);</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls.empty());</div>
-<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(DrainQueuedCharacterOperations(), 0u);</div>
-<div class="line"><span class="lineno">  223</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  259</span>{</div>
+<div class="line"><span class="lineno">  260</span>    TestGuild guild(1, 50000);</div>
+<div class="line"><span class="lineno">  261</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a349203b98139f80965ab3d7e3379c36d">GR_GUILDMASTER</a>, <span class="stringliteral">&quot;Guild Master&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a4848a44a3683ba2200a6e6844dfcadee">GR_RIGHT_ALL</a>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a06a462b77a279ae7e2e901b2a8b42fbaa970809f1c7ca4e40033d20bd598adaa1">GUILD_WITHDRAW_MONEY_UNLIMITED</a>);</div>
+<div class="line"><span class="lineno">  262</span>    guild.AddRankForTest(<a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>, <span class="stringliteral">&quot;Repair Only&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a0aaa2fbc124920eccb1f1495dc966aab">GR_RIGHT_EMPTY</a> | <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7aaa6488e65239f554a6b825bceed19a48">GR_RIGHT_WITHDRAW_REPAIR</a>, 10000);</div>
+<div class="line"><span class="lineno">  263</span>    guild.AddMemberForTest(PlayerObj-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4ab167d6658cd49c0909c6f435a7222b70">GR_OFFICER</a>);</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>    EXPECT_FALSE(guild.HandleMemberWithdrawMoney(PlayerObj-&gt;GetSession(), 0, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  266</span>    EXPECT_EQ(guild.GetMoneyLogCountForTest(), 0u);</div>
+<div class="line"><span class="lineno">  267</span>    EXPECT_TRUE(WithdrawMoneyHookCapture::Calls.empty());</div>
+<div class="line"><span class="lineno">  268</span>    EXPECT_EQ(DrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  269</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">GR_GUILDMASTER</a>, <a class="el" href="../../#l00066">GR_OFFICER</a>, <a class="el" href="../../#l00094">GR_RIGHT_ALL</a>, <a class="el" href="../../#l00076">GR_RIGHT_EMPTY</a>, <a class="el" href="../../#l00091">GR_RIGHT_WITHDRAW_REPAIR</a>, and <a class="el" href="../../#l00048">GUILD_WITHDRAW_MONEY_UNLIMITED</a>.</p>
 
@@ -379,7 +603,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_4e0edd39d86813d38b524dab686fc22d.html">Guilds</a></li><li class="navelem"><a class="el" href="../../d9/ded/GuildBankWithdrawMoneyTest_8cpp.html">GuildBankWithdrawMoneyTest.cpp</a></li>
-    <li class="footer">Generated on Fri Dec 11 2026 22:46:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 12 2026 21:28:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -15,6 +15,7 @@ var classGroupMgr =
     [ "QueueEndRoll", "d4/df8/classGroupMgr.html#a6632f68068cfbef33ab636dd3f5988ae", null ],
     [ "RegisterGroupId", "d4/df8/classGroupMgr.html#a8bface2b6600801ebcd1cbb9070ec3ef", null ],
     [ "RemoveGroup", "d4/df8/classGroupMgr.html#a654b7c795c9c3d77a7a39bce58dec2c7", null ],
+    [ "Update", "d4/df8/classGroupMgr.html#a76bc003578023bb3e11b721839592342", null ],
     [ "_groupIds", "d4/df8/classGroupMgr.html#af260c73ba61242f741103bdfe6d6fb9e", null ],
     [ "_nextGroupId", "d4/df8/classGroupMgr.html#a4e41d7444f8b7d3dbb54569be80b65f9", null ],
     [ "_pendingEndRolls", "d4/df8/classGroupMgr.html#a14f60b851347eedb2b9855856cde0c26", null ],
