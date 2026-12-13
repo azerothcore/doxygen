@@ -1498,6 +1498,7 @@ var hierarchy =
         [ "spell_pet_gen_argent_pony_pennant_helper", "d3/d62/classspell__pet__gen__argent__pony__pennant__helper.html", null ],
         [ "spell_pet_gen_argent_pony_select_own_pony", "d2/db7/classspell__pet__gen__argent__pony__select__own__pony.html", null ],
         [ "spell_pet_gen_valkyr_guardian_smite", "d0/dca/classspell__pet__gen__valkyr__guardian__smite.html", null ],
+        [ "spell_pet_snake_trap_random_aggro", "d6/d9c/classspell__pet__snake__trap__random__aggro.html", null ],
         [ "spell_pilgrims_bounty_feast_on_generic", "db/d22/classspell__pilgrims__bounty__feast__on__generic.html", null ],
         [ "spell_pilgrims_bounty_food", "dc/dd9/classspell__pilgrims__bounty__food.html", null ],
         [ "spell_pilgrims_bounty_pass_generic", "d1/dc8/classspell__pilgrims__bounty__pass__generic.html", null ],
@@ -4105,7 +4106,6 @@ var hierarchy =
         [ "npc_captain_rupert", "d4/d6a/classnpc__captain__rupert.html", null ],
         [ "npc_captain_saeed", "d1/de9/classnpc__captain__saeed.html", null ],
         [ "npc_centrifuge_construct", "de/d11/classnpc__centrifuge__construct.html", null ],
-        [ "npc_chicken_cluck", "dd/d64/classnpc__chicken__cluck.html", null ],
         [ "npc_clintar_spirit", "d6/dbe/classnpc__clintar__spirit.html", null ],
         [ "npc_coldflame", "d8/daa/classnpc__coldflame.html", null ],
         [ "npc_commander_dawnforge", "df/d20/classnpc__commander__dawnforge.html", null ],
@@ -4961,9 +4961,7 @@ var hierarchy =
     [ "UnitActionBarEntry", "dd/d00/structUnitActionBarEntry.html", null ],
     [ "UnitAI", "d0/ddd/classUnitAI.html", [
       [ "CreatureAI", "d5/d79/classCreatureAI.html", [
-        [ "AggressorAI", "d4/d4f/classAggressorAI.html", [
-          [ "npc_pet_dk_army_of_the_dead", "d5/d61/structnpc__pet__dk__army__of__the__dead.html", null ]
-        ] ],
+        [ "AggressorAI", "d4/d4f/classAggressorAI.html", null ],
         [ "ArcherAI", "dd/d24/structArcherAI.html", null ],
         [ "CombatAI", "d3/dfa/classCombatAI.html", [
           [ "CasterAI", "de/d3a/classCasterAI.html", [
@@ -4972,6 +4970,7 @@ var hierarchy =
           [ "npc_boss_gothik_minion::npc_boss_gothik_minionAI", "d8/d9a/structnpc__boss__gothik__minion_1_1npc__boss__gothik__minionAI.html", null ],
           [ "npc_flameshocker", "d6/d68/structnpc__flameshocker.html", null ],
           [ "npc_llod_generic::npc_llod_genericAI", "dd/d41/structnpc__llod__generic_1_1npc__llod__genericAI.html", null ],
+          [ "npc_pet_dk_army_of_the_dead", "d5/d61/structnpc__pet__dk__army__of__the__dead.html", null ],
           [ "npc_pet_dk_ghoul", "de/d02/structnpc__pet__dk__ghoul.html", null ],
           [ "npc_ravenous_worg::npc_ravenous_worgAI", "d7/d7a/structnpc__ravenous__worg_1_1npc__ravenous__worgAI.html", null ]
         ] ],
@@ -5685,7 +5684,6 @@ var hierarchy =
           [ "npc_chained_spirit", "dc/d5e/structnpc__chained__spirit.html", null ],
           [ "npc_chess_move_trigger", "df/da9/structnpc__chess__move__trigger.html", null ],
           [ "npc_chesspiece", "d3/de0/structnpc__chesspiece.html", null ],
-          [ "npc_chicken_cluck::npc_chicken_cluckAI", "de/d16/structnpc__chicken__cluck_1_1npc__chicken__cluckAI.html", null ],
           [ "npc_claw_tentacle", "df/db2/structnpc__claw__tentacle.html", null ],
           [ "npc_commander_dawnforge::npc_commander_dawnforgeAI", "dc/dc2/structnpc__commander__dawnforge_1_1npc__commander__dawnforgeAI.html", null ],
           [ "npc_commander_eligor_dawnbringer::npc_commander_eligor_dawnbringerAI", "d0/d8d/structnpc__commander__eligor__dawnbringer_1_1npc__commander__eligor__dawnbringerAI.html", null ],

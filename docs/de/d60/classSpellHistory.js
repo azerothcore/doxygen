@@ -11,7 +11,7 @@ var classSpellHistory =
     [ "SpellHistory", "de/d60/classSpellHistory.html#a77b7fd78663f7a2a2c5e5858d5095786", null ],
     [ "AddCooldown", "de/d60/classSpellHistory.html#aec87589fbf89759af2ca1d3e49c38ba5", null ],
     [ "AddCooldown", "de/d60/classSpellHistory.html#a6a738e878948141ab25d4c1288545564", null ],
-    [ "AddGlobalCooldown", "de/d60/classSpellHistory.html#a923a9e424e2b29504ea2a65273243750", null ],
+    [ "AddGlobalCooldown", "de/d60/classSpellHistory.html#aa84d3c0f13db0202de478c338d482384", null ],
     [ "AnnounceToSpectators", "de/d60/classSpellHistory.html#aefca044e4881e6a12ff36f32d7738e3c", null ],
     [ "CancelGlobalCooldown", "de/d60/classSpellHistory.html#aaff48a540f758effe74623bca4d5e37b", null ],
     [ "CategoryKey", "de/d60/classSpellHistory.html#a403ad26390e7c9c34e6cb677241b7e62", null ],

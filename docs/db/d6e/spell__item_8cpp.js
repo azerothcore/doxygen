@@ -481,7 +481,8 @@ var spell__item_8cpp =
       [ "SPELL_MARK_OF_CONQUEST_ENERGIZE", "db/d6e/spell__item_8cpp.html#ad4b44fc075c9a0d181f0579513e24981a439afcdbc4e728c77aa9261441d65243", null ]
     ] ],
     [ "MassiveSeaforiumCharge", "db/d6e/spell__item_8cpp.html#a4f3c7eb6fdaa771575041c9cd7070b61", [
-      [ "ITEM_MASSIVE_SEAFORIUM_CHARGE", "db/d6e/spell__item_8cpp.html#a4f3c7eb6fdaa771575041c9cd7070b61ae4b4c415ddace18110d7dc9899d92884", null ]
+      [ "ITEM_MASSIVE_SEAFORIUM_CHARGE", "db/d6e/spell__item_8cpp.html#a4f3c7eb6fdaa771575041c9cd7070b61ae4b4c415ddace18110d7dc9899d92884", null ],
+      [ "GO_SEAFORIUM_BOMB", "db/d6e/spell__item_8cpp.html#a4f3c7eb6fdaa771575041c9cd7070b61aed88f1c761ead86a662862cd51cd2d91", null ]
     ] ],
     [ "MercurialShield", "db/d6e/spell__item_8cpp.html#a8813a65967ea52c62eac03888ede93ea", [
       [ "SPELL_MERCURIAL_SHIELD", "db/d6e/spell__item_8cpp.html#a8813a65967ea52c62eac03888ede93eaace3f0b910cb7e9fe1967bcba0150bd38", null ]

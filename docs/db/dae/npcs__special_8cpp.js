@@ -9,8 +9,6 @@ var npcs__special_8cpp =
     [ "SpawnAssociation", "de/d87/structSpawnAssociation.html", "de/d87/structSpawnAssociation" ],
     [ "npc_air_force_bots", "dd/de4/classnpc__air__force__bots.html", "dd/de4/classnpc__air__force__bots" ],
     [ "npc_air_force_bots::npc_air_force_botsAI", "dc/d0b/structnpc__air__force__bots_1_1npc__air__force__botsAI.html", "dc/d0b/structnpc__air__force__bots_1_1npc__air__force__botsAI" ],
-    [ "npc_chicken_cluck", "dd/d64/classnpc__chicken__cluck.html", "dd/d64/classnpc__chicken__cluck" ],
-    [ "npc_chicken_cluck::npc_chicken_cluckAI", "de/d16/structnpc__chicken__cluck_1_1npc__chicken__cluckAI.html", "de/d16/structnpc__chicken__cluck_1_1npc__chicken__cluckAI" ],
     [ "npc_dancing_flames", "d5/daf/classnpc__dancing__flames.html", "d5/daf/classnpc__dancing__flames" ],
     [ "npc_dancing_flames::npc_dancing_flamesAI", "d2/df7/structnpc__dancing__flames_1_1npc__dancing__flamesAI.html", "d2/df7/structnpc__dancing__flames_1_1npc__dancing__flamesAI" ],
     [ "Location", "d3/d98/structLocation.html", "d3/d98/structLocation" ],
@@ -58,11 +56,6 @@ var npcs__special_8cpp =
       [ "SPELL_FLAME_BREATH", "db/dae/npcs__special_8cpp.html#aa718fc628a9c75492bfdee6547407b75a4ee087423aeceb0f7c0aa5108e9b443b", null ],
       [ "EVENT_FLAME_BUFFET", "db/dae/npcs__special_8cpp.html#aa718fc628a9c75492bfdee6547407b75ad8334b879aff40e5e30d16ac9c67b0af", null ],
       [ "EVENT_FLAME_BREATH", "db/dae/npcs__special_8cpp.html#aa718fc628a9c75492bfdee6547407b75a150e396f9798bfba68078c51afc82d40", null ]
-    ] ],
-    [ "ChickenCluck", "db/dae/npcs__special_8cpp.html#a9b6994183c01efc82b0e2454268e0d12", [
-      [ "EMOTE_HELLO", "db/dae/npcs__special_8cpp.html#a9b6994183c01efc82b0e2454268e0d12ab7a3d0305247219a01578de9b55430fd", null ],
-      [ "EMOTE_CLUCK_TEXT", "db/dae/npcs__special_8cpp.html#a9b6994183c01efc82b0e2454268e0d12a775688ed88bff206532d5e2ebbd57d2a", null ],
-      [ "QUEST_CLUCK", "db/dae/npcs__special_8cpp.html#a9b6994183c01efc82b0e2454268e0d12a1863f50571416414bf0d95d331b71670", null ]
     ] ],
     [ "DancingFlames", "db/dae/npcs__special_8cpp.html#a8e99c8254eb575e38d947df27d2efe1c", [
       [ "SPELL_BRAZIER", "db/dae/npcs__special_8cpp.html#a8e99c8254eb575e38d947df27d2efe1cad1bfa665e761561e4bad34757fd1189a", null ],

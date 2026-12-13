@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"d1/dac/structboss__lord__marrowgar.html#a019816e930781889f39c561577eaecc0":[7,0,617,1],
 "d1/dac/structboss__lord__marrowgar.html#a0f3d27442ce651574ab66c2f94d27c88":[7,0,617,3],
 "d1/dac/structboss__lord__marrowgar.html#a23754be5d13619097f491ad2464d79d0":[7,0,617,11],
 "d1/dac/structboss__lord__marrowgar.html#a2692d00185ef27f50af01d125e39d549":[7,0,617,10],
@@ -20,9 +21,9 @@ var NAVTREEINDEX42 =
 "d1/dad/classspell__q11010__q11102__q11023__choose__loc.html#a86ec9b4606ae92b070edd4ca863fe93e":[7,0,3967,0],
 "d1/dad/classspell__q11010__q11102__q11023__choose__loc.html#a9eea8631e0723555a9c328bdfc1e30b7":[7,0,3967,2],
 "d1/dae/ModuleDatabasePool_8h.html":[8,0,0,0,1,1,0,17],
-"d1/dae/classPlayerCanFlyControlLossTest.html":[7,0,2461],
-"d1/dae/classPlayerCanFlyControlLossTest.html#a0dd9e598bdfd8f7254253bbc755d65be":[7,0,2461,0],
-"d1/dae/classPlayerCanFlyControlLossTest.html#a0dfdedc2608f04e0bbddbb8f682f76f1":[7,0,2461,1],
+"d1/dae/classPlayerCanFlyControlLossTest.html":[7,0,2460],
+"d1/dae/classPlayerCanFlyControlLossTest.html#a0dd9e598bdfd8f7254253bbc755d65be":[7,0,2460,0],
+"d1/dae/classPlayerCanFlyControlLossTest.html#a0dfdedc2608f04e0bbddbb8f682f76f1":[7,0,2460,1],
 "d1/dae/classdebug__commandscript.html":[7,0,1005],
 "d1/dae/classdebug__commandscript.html#a0268526fe2a2c91e36311d08eb0469c8":[7,0,1005,45],
 "d1/dae/classdebug__commandscript.html#a0404f4e0bb89ed1d22d92cfea1671db2":[7,0,1005,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a9308d3cdd6446af40814a12302809f54":[8,0,0,0,1,2,16,10,5,38,1],
 "d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1abb9fb5962c8d829b60b6d124bb4fca50":[8,0,0,0,1,2,16,10,5,38,3],
 "d1/daf/Unit_8h.html#ab29c54715d6bd3adbe462b0a9773530c":[8,0,0,0,1,2,16,10,5,17],
-"d1/daf/Unit_8h.html#ab52bc855c0c581574dfd53d868dc587f":[8,0,0,0,1,2,16,10,5,31],
-"d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1f":[8,0,0,0,1,2,16,10,5,37]
+"d1/daf/Unit_8h.html#ab52bc855c0c581574dfd53d868dc587f":[8,0,0,0,1,2,16,10,5,31]
 };

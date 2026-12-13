@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca926eb5c85b23ec66c3acb92f0a5f1edc":[8,0,0,0,1,2,3,2,5,16,164],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca92c2afd3317f5674b912234197e3bb54":[8,0,0,0,1,2,3,2,5,16,65],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca9540e2a4e545552a9d08ee8e04e61116":[8,0,0,0,1,2,3,2,5,16,1],
 "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca97b732775c8c2019bc2a3c4765e502b5":[8,0,0,0,1,2,3,2,5,16,78],
@@ -240,14 +241,13 @@ var NAVTREEINDEX46 =
 "d1/dc3/SmartScriptMgr_8h.html#acd26a1a0a2488cd1cfa946dab6ed4b8cafab51dde761ac461b9ca8db0ec48b6ad":[8,0,0,0,1,2,3,2,5,18,13],
 "d1/dc3/SmartScriptMgr_8h.html#ad4f4d9e70444f2b543bd9f53118150eb":[8,0,0,0,1,2,3,2,5,13],
 "d1/dc3/SmartScriptMgr_8h.html#add3ebeb0fb87dda9a06c8135846c6b81":[8,0,0,0,1,2,3,2,5,32],
-"d1/dc3/classspell__gluth__decimate.html":[7,0,3219],
-"d1/dc3/classspell__gluth__decimate.html#a21a3175346c9b12c02205f2d33da3b86":[7,0,3219,1],
-"d1/dc3/classspell__gluth__decimate.html#a635ff34619767f657778016e1eb901aa":[7,0,3219,3],
-"d1/dc3/classspell__gluth__decimate.html#af5f279ad20e9153f201262eaa7615978":[7,0,3219,2],
-"d1/dc3/classspell__gluth__decimate.html#afa9d5c6fd0666a7fa1a6f4d5acabe782":[7,0,3219,0],
-"d1/dc3/structAcore_1_1dependant__false.html":[5,0,0,62],
+"d1/dc3/classspell__gluth__decimate.html":[7,0,3218],
+"d1/dc3/classspell__gluth__decimate.html#a21a3175346c9b12c02205f2d33da3b86":[7,0,3218,1],
+"d1/dc3/classspell__gluth__decimate.html#a635ff34619767f657778016e1eb901aa":[7,0,3218,3],
+"d1/dc3/classspell__gluth__decimate.html#af5f279ad20e9153f201262eaa7615978":[7,0,3218,2],
+"d1/dc3/classspell__gluth__decimate.html#afa9d5c6fd0666a7fa1a6f4d5acabe782":[7,0,3218,0],
 "d1/dc3/structAcore_1_1dependant__false.html":[7,0,0,50],
-"d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[7,0,0,50,0],
+"d1/dc3/structAcore_1_1dependant__false.html":[5,0,0,62],
 "d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[5,0,0,62,0],
-"d1/dc3/struct__Spell.html":[7,0,17]
+"d1/dc3/structAcore_1_1dependant__false.html#aed17402a7e412ef30d1d813a4df18c69":[7,0,0,50,0]
 };

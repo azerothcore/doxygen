@@ -1,5 +1,11 @@
 var NAVTREEINDEX118 =
 {
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca47038837645f62e7d38c74548b6949a9":[8,0,0,0,1,3,7,2,1,0,23,30],
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca4f0c45a70bb9216020ff8319d143c4a3":[8,0,0,0,1,3,7,2,1,0,23,41],
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca5b37a073b9d6852d11f5bdd64aeb6cff":[8,0,0,0,1,3,7,2,1,0,23,26],
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca5c11f0f406dbc03c0e6a9468c096a66f":[8,0,0,0,1,3,7,2,1,0,23,2],
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca5eb287b8d9e9cdfc472d8d2baef3723a":[8,0,0,0,1,3,7,2,1,0,23,14],
+"d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca5f01dda5ed925b6a0e551eaf500ff8e3":[8,0,0,0,1,3,7,2,1,0,23,29],
 "d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca5f1c5e6e57319487795f3730476435db":[8,0,0,0,1,3,7,2,1,0,23,35],
 "d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca603a1787e2bcf1659c57b1eb87076a89":[8,0,0,0,1,3,7,2,1,0,23,9],
 "d3/dd1/boss__ahune_8cpp.html#a5bd342133be8c2137b831460acc9298ca6ad8a67e10ef330a44e473bbaa8a929f":[8,0,0,0,1,3,7,2,1,0,23,28],
@@ -42,11 +48,11 @@ var NAVTREEINDEX118 =
 "d3/dd1/boss__ahune_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ab17c4e1874bca95f978c09c5e1738401":[8,0,0,0,1,3,7,2,1,0,18,12],
 "d3/dd1/boss__ahune_8cpp.html#af60e00b78607064c5be6aa9397ea49c1aea3347fe4ff1798ed0ad0d43d9714d0c":[8,0,0,0,1,3,7,2,1,0,18,2],
 "d3/dd1/boss__ahune_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af1e29545df5a4c41263dd3778431c989":[8,0,0,0,1,3,7,2,1,0,18,13],
-"d3/dd1/classspell__dk__raise__ally.html":[7,0,2893],
-"d3/dd1/classspell__dk__raise__ally.html#a0e4e62a9b1763619170b6da8487e7ee1":[7,0,2893,0],
-"d3/dd1/classspell__dk__raise__ally.html#a465da282630352a289d5daae7ccb1d01":[7,0,2893,2],
-"d3/dd1/classspell__dk__raise__ally.html#ac7084a563e98760d58dfbcafdd7cde11":[7,0,2893,1],
-"d3/dd1/classspell__dk__raise__ally.html#ae668f0c45a74d56d1be5be29309c9f6d":[7,0,2893,3],
+"d3/dd1/classspell__dk__raise__ally.html":[7,0,2892],
+"d3/dd1/classspell__dk__raise__ally.html#a0e4e62a9b1763619170b6da8487e7ee1":[7,0,2892,0],
+"d3/dd1/classspell__dk__raise__ally.html#a465da282630352a289d5daae7ccb1d01":[7,0,2892,2],
+"d3/dd1/classspell__dk__raise__ally.html#ac7084a563e98760d58dfbcafdd7cde11":[7,0,2892,1],
+"d3/dd1/classspell__dk__raise__ally.html#ae668f0c45a74d56d1be5be29309c9f6d":[7,0,2892,3],
 "d3/dd1/classspell__q13086__last__line__of__defence.html":[7,0,4036],
 "d3/dd1/classspell__q13086__last__line__of__defence.html#a177525c755b036a79263c0fa6fa4082e":[7,0,4036,2],
 "d3/dd1/classspell__q13086__last__line__of__defence.html#a6697a22b684784853cb1999d41fcaaa7":[7,0,4036,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX118 =
 "d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa56a54f80109ab29e46bdab639237d1e6":[8,0,0,0,1,2,8,1,3,26,31],
 "d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5812e75f3c2f1a232dbb2e68f243ef5d":[8,0,0,0,1,2,8,1,3,26,98],
 "d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5c655812eca85a2641db0847aea79518":[8,0,0,0,1,2,8,1,3,26,108],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5ca76e4e902e84dcc35661b7e10fa21b":[8,0,0,0,1,2,8,1,3,26,14],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5ed9c451548ca56ebbbf56d3ded76218":[8,0,0,0,1,2,8,1,3,26,1],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5f6fa4b23ad5a4fe3c08621c00cc4809":[8,0,0,0,1,2,8,1,3,26,99],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa63653ea73afde8beaeeff30efe9b4aeb":[8,0,0,0,1,2,8,1,3,26,104],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa646deaedada96360da3d96efbc6ba789":[8,0,0,0,1,2,8,1,3,26,87],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa661b0030c388abc184de8aade063ca54":[8,0,0,0,1,2,8,1,3,26,67],
-"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa6ab596b6884bf84fc6c66ce1d1628bd4":[8,0,0,0,1,2,8,1,3,26,15]
+"d3/dd4/BattlegroundAV_8h.html#a6cf2a7c956cc3ec52c991928408dcbffa5ca76e4e902e84dcc35661b7e10fa21b":[8,0,0,0,1,2,8,1,3,26,14]
 };

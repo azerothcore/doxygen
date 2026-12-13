@@ -5,6 +5,7 @@ var Unit_8cpp =
     [ "ApplyMoveSpeedRates", "d1/deb/Unit_8cpp.html#af36a8812ababc4c432a430785293c5cf", null ],
     [ "ApplyPercentModFloatVar", "d1/deb/Unit_8cpp.html#adcb1f2b25980bd4c71cb160030213f96", null ],
     [ "createProcFlags", "d1/deb/Unit_8cpp.html#a7d920511c20f084098c0f68a75006159", null ],
+    [ "IsDuelingWith", "d1/deb/Unit_8cpp.html#aa3a07870f9ff063cbdf0bedcb2222537", null ],
     [ "baseMoveSpeed", "d1/deb/Unit_8cpp.html#a8dfa2f38da75227699c2156368f188c7", null ],
     [ "DefaultMoveSpeed", "d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22", null ],
     [ "playerBaseMoveSpeed", "d1/deb/Unit_8cpp.html#a1df63baeb3d35dc44a3e9c429317087e", null ]

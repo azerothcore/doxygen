@@ -1,6 +1,7 @@
 var dir_43e7897c178d93c6d8680fe95b52aac8 =
 [
     [ "CombatManagerTest.cpp", "d4/dad/CombatManagerTest_8cpp.html", null ],
+    [ "CreatureLeashSwingTest.cpp", "d0/de4/CreatureLeashSwingTest_8cpp.html", null ],
     [ "DamageCombatTest.cpp", "d5/d5a/DamageCombatTest_8cpp.html", null ],
     [ "DuelEndCombatTest.cpp", "d6/dc1/DuelEndCombatTest_8cpp.html", "d6/dc1/DuelEndCombatTest_8cpp" ],
     [ "SnakeTrapEvadeTest.cpp", "d2/dd9/SnakeTrapEvadeTest_8cpp.html", null ],

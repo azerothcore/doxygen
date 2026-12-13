@@ -1,5 +1,9 @@
 var NAVTREEINDEX67 =
 {
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a1b7df83035074a17bc41fceb77a981e3":[8,0,0,0,1,3,4,1,1,5,15,11],
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a1ed4c8a8080d51dabebcebd6cf774102":[8,0,0,0,1,3,4,1,1,5,15,53],
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a1fe2fcec687535f69e636985532ffca7":[8,0,0,0,1,3,4,1,1,5,15,35],
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a21b9495bfda1998188770140d960c428":[8,0,0,0,1,3,4,1,1,5,15,34],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a2f472bb6885159976b91ed37ff83115f":[8,0,0,0,1,3,4,1,1,5,15,23],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a324e85e45da9d1e32b5206c17ba150bc":[8,0,0,0,1,3,4,1,1,5,15,43],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a33e53229d7596193a042971f626d548b":[8,0,0,0,1,3,4,1,1,5,15,8],
@@ -200,12 +204,12 @@ var NAVTREEINDEX67 =
 "d2/d5b/zone__silverpine__forest_8cpp.html#ac7d12f884ef22dca36021fe54df83416acb7d83e4f63d87d9e07acd3fe790cf3f":[8,0,0,0,1,3,2,28,5,0],
 "d2/d5b/zone__silverpine__forest_8cpp.html#ac7d12f884ef22dca36021fe54df83416aef4150f2e8b273cda80a22afb309dcbd":[8,0,0,0,1,3,2,28,5,2],
 "d2/d5b/zone__silverpine__forest_8cpp.html#ac7d12f884ef22dca36021fe54df83416aef8c0d8bbd31ac1280da5e1d047b090c":[8,0,0,0,1,3,2,28,5,4],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html":[7,0,3604],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a001de2ce29c768b328b93c66c6aca2f9":[7,0,3604,2],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a085f6affd2bf76fe66f9023e67725848":[7,0,3604,0],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a42ae1d2f846815480dc02e7e5f92527e":[7,0,3604,4],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html#ad4db3b85cab89e4922ac4935b0cdcbd5":[7,0,3604,3],
-"d2/d5c/classspell__karazhan__wrath__titans__aura.html#ae5c0f54c072fa5f4bb69af0acd74053c":[7,0,3604,1],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html":[7,0,3603],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a001de2ce29c768b328b93c66c6aca2f9":[7,0,3603,2],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a085f6affd2bf76fe66f9023e67725848":[7,0,3603,0],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html#a42ae1d2f846815480dc02e7e5f92527e":[7,0,3603,4],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html#ad4db3b85cab89e4922ac4935b0cdcbd5":[7,0,3603,3],
+"d2/d5c/classspell__karazhan__wrath__titans__aura.html#ae5c0f54c072fa5f4bb69af0acd74053c":[7,0,3603,1],
 "d2/d5c/structSpellTargetSelector.html":[7,0,4586],
 "d2/d5c/structSpellTargetSelector.html#a309ed04630cfb92810b7f51376b3917c":[7,0,4586,3],
 "d2/d5c/structSpellTargetSelector.html#a53c27c23f2d9846903e1ff9b479a36b1":[7,0,4586,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX67 =
 "d2/d5e/structbrann__bronzebeard.html#ab55438352bed31c6040e72b31c337e24":[7,0,841,17],
 "d2/d5e/structbrann__bronzebeard.html#ab5959701eadb68430fc0aafe0301461e":[7,0,841,26],
 "d2/d5e/structbrann__bronzebeard.html#ac1318ab39bf23a7f8f588e699b8ca9d4":[7,0,841,4],
-"d2/d5e/structbrann__bronzebeard.html#ac1c59eb9ee1a49cb8baec121bf396f15":[7,0,841,2],
-"d2/d5e/structbrann__bronzebeard.html#ac282f4a830bdcd6594fd365893114099":[7,0,841,30],
-"d2/d5e/structbrann__bronzebeard.html#ac59dbfd234c76df846edd298ec7b614c":[7,0,841,31],
-"d2/d5e/structbrann__bronzebeard.html#ac9f0298a323ea4bd124367e8371e453b":[7,0,841,1],
-"d2/d5e/structbrann__bronzebeard.html#ace1d9bf62f4f06fc251a5e72eb89fb35":[7,0,841,34]
+"d2/d5e/structbrann__bronzebeard.html#ac1c59eb9ee1a49cb8baec121bf396f15":[7,0,841,2]
 };

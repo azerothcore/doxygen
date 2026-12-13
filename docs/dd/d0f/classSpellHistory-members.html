@@ -120,7 +120,7 @@ $(document).ready(function(){initNavTree('de/d60/classSpellHistory.html','../../
   <tr class="odd"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a></td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#a6a738e878948141ab25d4c1288545564">AddCooldown</a>(uint32 spellId, uint32 itemId, std::chrono::duration&lt; Type, Period &gt; cooldownDuration)</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#aec87589fbf89759af2ca1d3e49c38ba5">AddCooldown</a>(uint32 spellId, uint32 itemId, Clock::time_point cooldownEnd, uint32 categoryId, Clock::time_point categoryEnd, bool onHold=false)</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#a923a9e424e2b29504ea2a65273243750">AddGlobalCooldown</a>(SpellInfo const *spellInfo, uint32 duration)</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#aa84d3c0f13db0202de478c338d482384">AddGlobalCooldown</a>(SpellInfo const *spellInfo, uint32 duration, Optional&lt; Clock::time_point &gt; earliestStart={})</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#aefca044e4881e6a12ff36f32d7738e3c">AnnounceToSpectators</a>(uint32 spellId, uint32 durationMs)</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#aaff48a540f758effe74623bca4d5e37b">CancelGlobalCooldown</a>(SpellInfo const *spellInfo)</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html#ab18364bc14a0b88c671bba79c23e6cfd">CategoryCooldownStorageType</a> typedef</td><td class="entry"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></td><td class="entry"></td></tr>
@@ -175,7 +175,7 @@ $(document).ready(function(){initNavTree('de/d60/classSpellHistory.html','../../
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sat Dec 12 2026 21:29:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 20:48:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

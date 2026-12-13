@@ -55,12 +55,13 @@ var searchData=
   ['hourglasssand_52',['HourglassSand',['../db/d6e/spell__item_8cpp.html#acbb5f2c9a480c01fe1fc8db02923d9bd',1,'spell_item.cpp']]],
   ['hourglasstext_53',['hourglassText',['../de/da6/zone__dragonblight_8cpp.html#affa0ad7ba176996ebf90c8c0d347e809',1,'zone_dragonblight.cpp']]],
   ['hunterenum_54',['HunterEnum',['../d4/d5b/boss__priestess__delrissa_8cpp.html#a52cfad0a0dda1619b764cb7060c3673b',1,'boss_priestess_delrissa.cpp']]],
-  ['hunterspellicons_55',['HunterSpellIcons',['../db/dee/spell__hunter_8cpp.html#aa03e659157155f974790d5937ff68238',1,'spell_hunter.cpp']]],
-  ['hunterspells_56',['hunterspells',['../dd/d17/pet__hunter_8cpp.html#a87efb4c7cf60464c813daf57f8006a7e',1,'HunterSpells:&#160;pet_hunter.cpp'],['../db/dee/spell__hunter_8cpp.html#a87efb4c7cf60464c813daf57f8006a7e',1,'HunterSpells:&#160;spell_hunter.cpp']]],
-  ['hydromancerthespia_57',['HydromancerThespia',['../dc/d16/boss__hydromancer__thespia_8cpp.html#a3f4b673ff8add0ad1c96080f6252130d',1,'boss_hydromancer_thespia.cpp']]],
-  ['hyells_58',['hYells',['../d4/d1e/halls__of__reflection_8h.html#aa1238bc23100f9e9f532209a59184b99',1,'halls_of_reflection.h']]],
-  ['hyjalcreaturesids_59',['HyjalCreaturesIds',['../d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1',1,'hyjal.h']]],
-  ['hyjalgameobjectids_60',['HyjalGameobjectIds',['../d0/dff/hyjal_8h.html#aa7f1863c00e2eb24065eb303b9eca35e',1,'hyjal.h']]],
-  ['hyjalmisc_61',['HyjalMisc',['../d0/dff/hyjal_8h.html#abd6cce1437900ab106eccd088558498e',1,'hyjal.h']]],
-  ['hyjalpaths_62',['HyjalPaths',['../d0/dff/hyjal_8h.html#a687472286140e8a3957e0864d7a0d1aa',1,'hyjal.h']]]
+  ['hunterpetpoints_55',['HunterPetPoints',['../dd/d17/pet__hunter_8cpp.html#a0d8d533f0145306fb1f1bd4ac459efd3',1,'pet_hunter.cpp']]],
+  ['hunterspellicons_56',['HunterSpellIcons',['../db/dee/spell__hunter_8cpp.html#aa03e659157155f974790d5937ff68238',1,'spell_hunter.cpp']]],
+  ['hunterspells_57',['hunterspells',['../dd/d17/pet__hunter_8cpp.html#a87efb4c7cf60464c813daf57f8006a7e',1,'HunterSpells:&#160;pet_hunter.cpp'],['../db/dee/spell__hunter_8cpp.html#a87efb4c7cf60464c813daf57f8006a7e',1,'HunterSpells:&#160;spell_hunter.cpp']]],
+  ['hydromancerthespia_58',['HydromancerThespia',['../dc/d16/boss__hydromancer__thespia_8cpp.html#a3f4b673ff8add0ad1c96080f6252130d',1,'boss_hydromancer_thespia.cpp']]],
+  ['hyells_59',['hYells',['../d4/d1e/halls__of__reflection_8h.html#aa1238bc23100f9e9f532209a59184b99',1,'halls_of_reflection.h']]],
+  ['hyjalcreaturesids_60',['HyjalCreaturesIds',['../d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1',1,'hyjal.h']]],
+  ['hyjalgameobjectids_61',['HyjalGameobjectIds',['../d0/dff/hyjal_8h.html#aa7f1863c00e2eb24065eb303b9eca35e',1,'hyjal.h']]],
+  ['hyjalmisc_62',['HyjalMisc',['../d0/dff/hyjal_8h.html#abd6cce1437900ab106eccd088558498e',1,'hyjal.h']]],
+  ['hyjalpaths_63',['HyjalPaths',['../d0/dff/hyjal_8h.html#a687472286140e8a3957e0864d7a0d1aa',1,'hyjal.h']]]
 ];

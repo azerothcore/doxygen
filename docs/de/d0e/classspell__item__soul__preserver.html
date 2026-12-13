@@ -328,14 +328,14 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 4732</span>    {</div>
-<div class="line"><span class="lineno"> 4733</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb">IsDamageHealOrHoTCast</a>(eventInfo);</div>
-<div class="line"><span class="lineno"> 4734</span>    }</div>
-<div class="ttc" id="aspell__item_8cpp_html_a73293ff4aff7e7ad76fe02954e45f4cb"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb">IsDamageHealOrHoTCast</a></div><div class="ttdeci">static bool IsDamageHealOrHoTCast(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4687</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 4755</span>    {</div>
+<div class="line"><span class="lineno"> 4756</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb">IsDamageHealOrHoTCast</a>(eventInfo);</div>
+<div class="line"><span class="lineno"> 4757</span>    }</div>
+<div class="ttc" id="aspell__item_8cpp_html_a73293ff4aff7e7ad76fe02954e45f4cb"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb">IsDamageHealOrHoTCast</a></div><div class="ttdeci">static bool IsDamageHealOrHoTCast(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4710</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l04687">IsDamageHealOrHoTCast()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l04710">IsDamageHealOrHoTCast()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l04761">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04784">Register()</a>.</p>
 
 </div>
 </div>
@@ -372,29 +372,29 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 4737</span>    {</div>
-<div class="line"><span class="lineno"> 4738</span>        <a class="code hl_function" href="../../d5/d0f/classAuraScript.html#a19e0ed231d33245849ef31acb0f2bca3">PreventDefaultAction</a>();</div>
-<div class="line"><span class="lineno"> 4739</span> </div>
-<div class="line"><span class="lineno"> 4740</span>        <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* caster = eventInfo.<a class="code hl_function" href="../../d0/dde/classProcEventInfo.html#a89d8ab0bf0b01e3e1ca4ae10a3cbde10">GetActor</a>();</div>
-<div class="line"><span class="lineno"> 4741</span> </div>
-<div class="line"><span class="lineno"> 4742</span>        <span class="keywordflow">switch</span> (caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>())</div>
-<div class="line"><span class="lineno"> 4743</span>        {</div>
-<div class="line"><span class="lineno"> 4744</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636">CLASS_DRUID</a>:</div>
-<div class="line"><span class="lineno"> 4745</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
-<div class="line"><span class="lineno"> 4746</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 4747</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128">CLASS_PALADIN</a>:</div>
-<div class="line"><span class="lineno"> 4748</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
-<div class="line"><span class="lineno"> 4749</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 4750</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>:</div>
-<div class="line"><span class="lineno"> 4751</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
-<div class="line"><span class="lineno"> 4752</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 4753</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa3e5a6df9e9af2516746e51a4a03062a1">CLASS_SHAMAN</a>:</div>
-<div class="line"><span class="lineno"> 4754</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
-<div class="line"><span class="lineno"> 4755</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 4756</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno"> 4757</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 4758</span>        }</div>
-<div class="line"><span class="lineno"> 4759</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 4760</span>    {</div>
+<div class="line"><span class="lineno"> 4761</span>        <a class="code hl_function" href="../../d5/d0f/classAuraScript.html#a19e0ed231d33245849ef31acb0f2bca3">PreventDefaultAction</a>();</div>
+<div class="line"><span class="lineno"> 4762</span> </div>
+<div class="line"><span class="lineno"> 4763</span>        <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* caster = eventInfo.<a class="code hl_function" href="../../d0/dde/classProcEventInfo.html#a89d8ab0bf0b01e3e1ca4ae10a3cbde10">GetActor</a>();</div>
+<div class="line"><span class="lineno"> 4764</span> </div>
+<div class="line"><span class="lineno"> 4765</span>        <span class="keywordflow">switch</span> (caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>())</div>
+<div class="line"><span class="lineno"> 4766</span>        {</div>
+<div class="line"><span class="lineno"> 4767</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636">CLASS_DRUID</a>:</div>
+<div class="line"><span class="lineno"> 4768</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
+<div class="line"><span class="lineno"> 4769</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 4770</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128">CLASS_PALADIN</a>:</div>
+<div class="line"><span class="lineno"> 4771</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
+<div class="line"><span class="lineno"> 4772</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 4773</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>:</div>
+<div class="line"><span class="lineno"> 4774</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
+<div class="line"><span class="lineno"> 4775</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 4776</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa3e5a6df9e9af2516746e51a4a03062a1">CLASS_SHAMAN</a>:</div>
+<div class="line"><span class="lineno"> 4777</span>                caster-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(caster, <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a>, <span class="keyword">true</span>, <span class="keyword">nullptr</span>, aurEff);</div>
+<div class="line"><span class="lineno"> 4778</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 4779</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno"> 4780</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 4781</span>        }</div>
+<div class="line"><span class="lineno"> 4782</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636">CLASS_DRUID</a></div><div class="ttdeci">@ CLASS_DRUID</div><div class="ttdef"><b>Definition</b> SharedDefines.h:136</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa3e5a6df9e9af2516746e51a4a03062a1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa3e5a6df9e9af2516746e51a4a03062a1">CLASS_SHAMAN</a></div><div class="ttdeci">@ CLASS_SHAMAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:132</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a></div><div class="ttdeci">@ CLASS_PRIEST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:130</div></div>
@@ -404,14 +404,14 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
 <div class="ttc" id="aclassUnit_html_a58a507ebe628930b8a506144b364d84b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">Unit::getClass</a></div><div class="ttdeci">uint8 getClass() const</div><div class="ttdef"><b>Definition</b> Unit.h:849</div></div>
 <div class="ttc" id="aclassUnit_html_aa3ca95f7a14041f562ed69c3994afdfc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">Unit::CastSpell</a></div><div class="ttdeci">SpellCastResult CastSpell(SpellCastTargets const &amp;targets, SpellInfo const *spellInfo, CustomSpellValues const *value, TriggerCastFlags triggerFlags=TRIGGERED_NONE, Item *castItem=nullptr, AuraEffect const *triggeredByAura=nullptr, ObjectGuid originalCaster=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> Unit.cpp:1435</div></div>
-<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_PALADIN</div><div class="ttdef"><b>Definition</b> spell_item.cpp:82</div></div>
-<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_SHAMAN</div><div class="ttdef"><b>Definition</b> spell_item.cpp:84</div></div>
-<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_DRUID</div><div class="ttdef"><b>Definition</b> spell_item.cpp:81</div></div>
-<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_PRIEST</div><div class="ttdef"><b>Definition</b> spell_item.cpp:83</div></div>
+<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_PALADIN</div><div class="ttdef"><b>Definition</b> spell_item.cpp:84</div></div>
+<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_SHAMAN</div><div class="ttdef"><b>Definition</b> spell_item.cpp:86</div></div>
+<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_DRUID</div><div class="ttdef"><b>Definition</b> spell_item.cpp:83</div></div>
+<div class="ttc" id="aspell__item_8cpp_html_a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd"><div class="ttname"><a href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a></div><div class="ttdeci">@ SPELL_SOUL_PRESERVER_PRIEST</div><div class="ttdef"><b>Definition</b> spell_item.cpp:85</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01435">Unit::CastSpell()</a>, <a class="el" href="../../#l00136">CLASS_DRUID</a>, <a class="el" href="../../#l00127">CLASS_PALADIN</a>, <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00132">CLASS_SHAMAN</a>, <a class="el" href="../../#l00467">ProcEventInfo::GetActor()</a>, <a class="el" href="../../#l00849">Unit::getClass()</a>, <a class="el" href="../../#l01020">AuraScript::PreventDefaultAction()</a>, <a class="el" href="../../#l00081">SPELL_SOUL_PRESERVER_DRUID</a>, <a class="el" href="../../#l00082">SPELL_SOUL_PRESERVER_PALADIN</a>, <a class="el" href="../../#l00083">SPELL_SOUL_PRESERVER_PRIEST</a>, and <a class="el" href="../../#l00084">SPELL_SOUL_PRESERVER_SHAMAN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01435">Unit::CastSpell()</a>, <a class="el" href="../../#l00136">CLASS_DRUID</a>, <a class="el" href="../../#l00127">CLASS_PALADIN</a>, <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00132">CLASS_SHAMAN</a>, <a class="el" href="../../#l00467">ProcEventInfo::GetActor()</a>, <a class="el" href="../../#l00849">Unit::getClass()</a>, <a class="el" href="../../#l01020">AuraScript::PreventDefaultAction()</a>, <a class="el" href="../../#l00083">SPELL_SOUL_PRESERVER_DRUID</a>, <a class="el" href="../../#l00084">SPELL_SOUL_PRESERVER_PALADIN</a>, <a class="el" href="../../#l00085">SPELL_SOUL_PRESERVER_PRIEST</a>, and <a class="el" href="../../#l00086">SPELL_SOUL_PRESERVER_SHAMAN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l04761">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04784">Register()</a>.</p>
 
 </div>
 </div>
@@ -465,20 +465,20 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../dd/ddb/class__SpellScript.html#ab6fed9e44aa0c11342abffd74ee5bfe1">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 4762</span>    {</div>
-<div class="line"><span class="lineno"> 4763</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">DoCheckProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a>(<a class="code hl_function" href="../../de/d0e/classspell__item__soul__preserver.html#abf11d56d60689fd581b398563359ab26">spell_item_soul_preserver::CheckProc</a>);</div>
-<div class="line"><span class="lineno"> 4764</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ae01a6d3f559913b72bd67a145c668457">OnEffectProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a477ed5ca0e8da0b293428f4596802c0b">AuraEffectProcFn</a>(<a class="code hl_function" href="../../de/d0e/classspell__item__soul__preserver.html#a0a0dad1c639499963a61d18fe78af1c1">spell_item_soul_preserver::HandleProc</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a3c6e04ab343a9f5ef767f8e8dd71af5b">SPELL_AURA_PROC_TRIGGER_SPELL</a>);</div>
-<div class="line"><span class="lineno"> 4765</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 4785</span>    {</div>
+<div class="line"><span class="lineno"> 4786</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">DoCheckProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a>(<a class="code hl_function" href="../../de/d0e/classspell__item__soul__preserver.html#abf11d56d60689fd581b398563359ab26">spell_item_soul_preserver::CheckProc</a>);</div>
+<div class="line"><span class="lineno"> 4787</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ae01a6d3f559913b72bd67a145c668457">OnEffectProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a477ed5ca0e8da0b293428f4596802c0b">AuraEffectProcFn</a>(<a class="code hl_function" href="../../de/d0e/classspell__item__soul__preserver.html#a0a0dad1c639499963a61d18fe78af1c1">spell_item_soul_preserver::HandleProc</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a3c6e04ab343a9f5ef767f8e8dd71af5b">SPELL_AURA_PROC_TRIGGER_SPELL</a>);</div>
+<div class="line"><span class="lineno"> 4788</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a></div><div class="ttdeci">@ EFFECT_0</div><div class="ttdef"><b>Definition</b> SharedDefines.h:31</div></div>
 <div class="ttc" id="aSpellAuraDefines_8h_html_a538cdc259460b365f406fe0b3a981799a3c6e04ab343a9f5ef767f8e8dd71af5b"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a3c6e04ab343a9f5ef767f8e8dd71af5b">SPELL_AURA_PROC_TRIGGER_SPELL</a></div><div class="ttdeci">@ SPELL_AURA_PROC_TRIGGER_SPELL</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:105</div></div>
 <div class="ttc" id="aSpellScript_8h_html_a477ed5ca0e8da0b293428f4596802c0b"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a477ed5ca0e8da0b293428f4596802c0b">AuraEffectProcFn</a></div><div class="ttdeci">#define AuraEffectProcFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:858</div></div>
 <div class="ttc" id="aSpellScript_8h_html_ad25bcd0c3aa73ba267fa87ea50bc1780"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a></div><div class="ttdeci">#define AuraCheckProcFn(F)</div><div class="ttdef"><b>Definition</b> SpellScript.h:827</div></div>
 <div class="ttc" id="aclassAuraScript_html_ab771dd972497502e5202fd48a1d6c17d"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">AuraScript::DoCheckProc</a></div><div class="ttdeci">HookList&lt; CheckProcHandler &gt; DoCheckProc</div><div class="ttdef"><b>Definition</b> SpellScript.h:826</div></div>
 <div class="ttc" id="aclassAuraScript_html_ae01a6d3f559913b72bd67a145c668457"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#ae01a6d3f559913b72bd67a145c668457">AuraScript::OnEffectProc</a></div><div class="ttdeci">HookList&lt; EffectProcHandler &gt; OnEffectProc</div><div class="ttdef"><b>Definition</b> SpellScript.h:853</div></div>
-<div class="ttc" id="aclassspell__item__soul__preserver_html_a0a0dad1c639499963a61d18fe78af1c1"><div class="ttname"><a href="../../de/d0e/classspell__item__soul__preserver.html#a0a0dad1c639499963a61d18fe78af1c1">spell_item_soul_preserver::HandleProc</a></div><div class="ttdeci">void HandleProc(AuraEffect const *aurEff, ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4736</div></div>
-<div class="ttc" id="aclassspell__item__soul__preserver_html_abf11d56d60689fd581b398563359ab26"><div class="ttname"><a href="../../de/d0e/classspell__item__soul__preserver.html#abf11d56d60689fd581b398563359ab26">spell_item_soul_preserver::CheckProc</a></div><div class="ttdeci">bool CheckProc(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4731</div></div>
+<div class="ttc" id="aclassspell__item__soul__preserver_html_a0a0dad1c639499963a61d18fe78af1c1"><div class="ttname"><a href="../../de/d0e/classspell__item__soul__preserver.html#a0a0dad1c639499963a61d18fe78af1c1">spell_item_soul_preserver::HandleProc</a></div><div class="ttdeci">void HandleProc(AuraEffect const *aurEff, ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4759</div></div>
+<div class="ttc" id="aclassspell__item__soul__preserver_html_abf11d56d60689fd581b398563359ab26"><div class="ttname"><a href="../../de/d0e/classspell__item__soul__preserver.html#abf11d56d60689fd581b398563359ab26">spell_item_soul_preserver::CheckProc</a></div><div class="ttdeci">bool CheckProc(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_item.cpp:4754</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00827">AuraCheckProcFn</a>, <a class="el" href="../../#l00858">AuraEffectProcFn</a>, <a class="el" href="../../#l04731">CheckProc()</a>, <a class="el" href="../../#l00826">AuraScript::DoCheckProc</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l04736">HandleProc()</a>, <a class="el" href="../../#l00853">AuraScript::OnEffectProc</a>, and <a class="el" href="../../#l00105">SPELL_AURA_PROC_TRIGGER_SPELL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00827">AuraCheckProcFn</a>, <a class="el" href="../../#l00858">AuraEffectProcFn</a>, <a class="el" href="../../#l04754">CheckProc()</a>, <a class="el" href="../../#l00826">AuraScript::DoCheckProc</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l04759">HandleProc()</a>, <a class="el" href="../../#l00853">AuraScript::OnEffectProc</a>, and <a class="el" href="../../#l00105">SPELL_AURA_PROC_TRIGGER_SPELL</a>.</p>
 
 </div>
 </div>
@@ -507,17 +507,17 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../dd/ddb/class__SpellScript.html#a95e7862a5807bff409f13aea8306077e">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 4722</span>    {</div>
-<div class="line"><span class="lineno"> 4723</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">ValidateSpellInfo</a>({</div>
-<div class="line"><span class="lineno"> 4724</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a>,</div>
-<div class="line"><span class="lineno"> 4725</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a>,</div>
-<div class="line"><span class="lineno"> 4726</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a>,</div>
-<div class="line"><span class="lineno"> 4727</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a></div>
-<div class="line"><span class="lineno"> 4728</span>        });</div>
-<div class="line"><span class="lineno"> 4729</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 4745</span>    {</div>
+<div class="line"><span class="lineno"> 4746</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">ValidateSpellInfo</a>({</div>
+<div class="line"><span class="lineno"> 4747</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a9b29c6adc599fce7f686640bc94c2974">SPELL_SOUL_PRESERVER_DRUID</a>,</div>
+<div class="line"><span class="lineno"> 4748</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a5570c7ea9badfab720d1709af0c3942e">SPELL_SOUL_PRESERVER_PALADIN</a>,</div>
+<div class="line"><span class="lineno"> 4749</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874afbc725830c11ce96213ea8d83ec6b3dd">SPELL_SOUL_PRESERVER_PRIEST</a>,</div>
+<div class="line"><span class="lineno"> 4750</span>            <a class="code hl_enumvalue" href="../../db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561">SPELL_SOUL_PRESERVER_SHAMAN</a></div>
+<div class="line"><span class="lineno"> 4751</span>        });</div>
+<div class="line"><span class="lineno"> 4752</span>    }</div>
 <div class="ttc" id="aclass__SpellScript_html_a9f7c76ac56838fbe61bf67d534979159"><div class="ttname"><a href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">_SpellScript::ValidateSpellInfo</a></div><div class="ttdeci">static bool ValidateSpellInfo(std::initializer_list&lt; uint32 &gt; spellIds)</div><div class="ttdef"><b>Definition</b> SpellScript.h:125</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00081">SPELL_SOUL_PRESERVER_DRUID</a>, <a class="el" href="../../#l00082">SPELL_SOUL_PRESERVER_PALADIN</a>, <a class="el" href="../../#l00083">SPELL_SOUL_PRESERVER_PRIEST</a>, <a class="el" href="../../#l00084">SPELL_SOUL_PRESERVER_SHAMAN</a>, and <a class="el" href="../../#l00125">_SpellScript::ValidateSpellInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00083">SPELL_SOUL_PRESERVER_DRUID</a>, <a class="el" href="../../#l00084">SPELL_SOUL_PRESERVER_PALADIN</a>, <a class="el" href="../../#l00085">SPELL_SOUL_PRESERVER_PRIEST</a>, <a class="el" href="../../#l00086">SPELL_SOUL_PRESERVER_SHAMAN</a>, and <a class="el" href="../../#l00125">_SpellScript::ValidateSpellInfo()</a>.</p>
 
 </div>
 </div>
@@ -530,7 +530,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d0e/classspell__item__soul__preserver.html">spell_item_soul_preserver</a></li>
-    <li class="footer">Generated on Sat Dec 12 2026 21:29:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 20:48:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
