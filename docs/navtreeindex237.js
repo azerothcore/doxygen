@@ -1,5 +1,7 @@
 var NAVTREEINDEX237 =
 {
+"d8/d74/classWorldSession.html#a6bd0537dfed8316bed57171eacf5682e":[4,1,20,197],
+"d8/d74/classWorldSession.html#a6bff0742fb3218c7036bbc47eb8112ab":[4,1,20,294],
 "d8/d74/classWorldSession.html#a6c1230816bd0779f0c0c618f685a19b8":[4,1,20,51],
 "d8/d74/classWorldSession.html#a6c285b4266be51831bf155939fd750f3":[4,1,20,212],
 "d8/d74/classWorldSession.html#a6c311aa740d9e586e3fb8304e69b1f49":[4,1,20,227],
@@ -247,7 +249,5 @@ var NAVTREEINDEX237 =
 "d8/d74/classWorldSession.html#aca65f12c6d03bdd9cc8d62ffdc58b062":[4,1,20,403],
 "d8/d74/classWorldSession.html#acaf67e0a0e2ddc35192d551a813edd52":[4,1,20,12],
 "d8/d74/classWorldSession.html#acb15f4d0018c56cf8acbb0cb306998e1":[4,1,20,632],
-"d8/d74/classWorldSession.html#acb1cd7d51d9d03865d2830ac692ca8ff":[4,1,20,67],
-"d8/d74/classWorldSession.html#acb576dd2473352d7288f3e5638f6d5ce":[4,1,20,659],
-"d8/d74/classWorldSession.html#acb811418a2b20c1819e63def8a944b5d":[4,1,20,240]
+"d8/d74/classWorldSession.html#acb1cd7d51d9d03865d2830ac692ca8ff":[4,1,20,67]
 };

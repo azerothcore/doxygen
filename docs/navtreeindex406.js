@@ -1,5 +1,12 @@
 var NAVTREEINDEX406 =
 {
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa6127825f1f704e54eb2291471826d01":[8,0,0,0,1,1,0,0,1,1,360],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa670c3c502735848d34b3393f24a7766":[8,0,0,0,1,1,0,0,1,1,336],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa6788c6b6f7080becb3a80190fa40274":[8,0,0,0,1,1,0,0,1,1,36],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa74b9d4701f39d2f032796aa03ad41b8":[8,0,0,0,1,1,0,0,1,1,113],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa7cb5b739ef458963c46828539574972":[8,0,0,0,1,1,0,0,1,1,27],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa83f5fb4fa8d0c9635a8bfdd4d0afb39":[8,0,0,0,1,1,0,0,1,1,104],
+"de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa9e0dd507a25989626ffb4418202bf8a":[8,0,0,0,1,1,0,0,1,1,476],
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aaa0df4c6813b69274736012db00752c1":[8,0,0,0,1,1,0,0,1,1,193],
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aaa17a3538b9e36e0e629e24b789f0112":[8,0,0,0,1,1,0,0,1,1,77],
 "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aaacb734f1498a6d155a6ddaa864c8d23":[8,0,0,0,1,1,0,0,1,1,297],
@@ -194,10 +201,10 @@ var NAVTREEINDEX406 =
 "de/da5/classinstance__ragefire__chasm.html":[7,0,1369],
 "de/da5/classinstance__ragefire__chasm.html#a0568996a61ef91688b9f223cb3782e5a":[7,0,1369,2],
 "de/da5/classinstance__ragefire__chasm.html#ab7f27d3e73b24d16dcf9b114f7dd4b36":[7,0,1369,1],
-"de/da5/classspell__valkyr__bullet__summon__trigger.html":[7,0,4366],
-"de/da5/classspell__valkyr__bullet__summon__trigger.html#a40c3408d5266af93cf56c012297b5ee4":[7,0,4366,2],
-"de/da5/classspell__valkyr__bullet__summon__trigger.html#a52270c535c5c14777f5b024c5058b4d8":[7,0,4366,1],
-"de/da5/classspell__valkyr__bullet__summon__trigger.html#aa929181f28cc0d7ea222460896663d6d":[7,0,4366,0],
+"de/da5/classspell__valkyr__bullet__summon__trigger.html":[7,0,4367],
+"de/da5/classspell__valkyr__bullet__summon__trigger.html#a40c3408d5266af93cf56c012297b5ee4":[7,0,4367,2],
+"de/da5/classspell__valkyr__bullet__summon__trigger.html#a52270c535c5c14777f5b024c5058b4d8":[7,0,4367,1],
+"de/da5/classspell__valkyr__bullet__summon__trigger.html#aa929181f28cc0d7ea222460896663d6d":[7,0,4367,0],
 "de/da5/vmapexport_8cpp.html":[8,0,0,0,3,4,12],
 "de/da5/vmapexport_8cpp.html#a12b965536bcabf2e2edd7db2196630cd":[8,0,0,0,3,4,12,17],
 "de/da5/vmapexport_8cpp.html#a17b22c7645963c9e5c277b72605a4966":[8,0,0,0,3,4,12,22],
@@ -242,12 +249,5 @@ var NAVTREEINDEX406 =
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca6d3fa2c8553893a548ccb9dada8f5192":[8,0,0,0,1,3,2,4,7,8,3],
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca99eaf912c120c7fa6d85748ebf96aebb":[8,0,0,0,1,3,2,4,7,8,5],
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298caa60beee2954c068997ccca4b9448bc18":[8,0,0,0,1,3,2,4,7,8,0],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298caae3ae5eec7edb02fb69b04f5388c99b6":[8,0,0,0,1,3,2,4,7,8,8],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298cab2339cc4e1c6a8911d1102349bda0765":[8,0,0,0,1,3,2,4,7,8,9],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298cabe5ab019f6a8b87d7a35cb114765da43":[8,0,0,0,1,3,2,4,7,8,7],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298cadb72665839c4e1a455c082fd2ab65b43":[8,0,0,0,1,3,2,4,7,8,2],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219":[8,0,0,0,1,3,2,4,7,6],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05":[8,0,0,0,1,3,2,4,7,6,0],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219ab240c367c5e45c91ba387ac010e238bf":[8,0,0,0,1,3,2,4,7,6,2],
-"de/da6/boss__prince__malchezaar_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219ad306b605b01d26aee45d81b8a241cb65":[8,0,0,0,1,3,2,4,7,6,1]
+"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298caae3ae5eec7edb02fb69b04f5388c99b6":[8,0,0,0,1,3,2,4,7,8,8]
 };

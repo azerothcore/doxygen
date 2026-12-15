@@ -14,6 +14,7 @@ var AccountMgr_8h =
       [ "AOR_EMAIL_TOO_LONG", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703eaaf639a81cbf8cf6bd685e34d73e895a1", null ],
       [ "AOR_NAME_ALREADY_EXIST", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703eae0b6297de7a7e8b516f5fc98a4d8750c", null ],
       [ "AOR_NAME_NOT_EXIST", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703ea05e659ba76ce9dd582551a24f2923b24", null ],
-      [ "AOR_DB_INTERNAL_ERROR", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703ea368516df3522ada12ce8a39c789a687d", null ]
+      [ "AOR_DB_INTERNAL_ERROR", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703ea368516df3522ada12ce8a39c789a687d", null ],
+      [ "AOR_INVALID_UTF8", "de/dd9/AccountMgr_8h.html#a0161874ada0cecbbd1fd5d31da73703ea14c914c9d2d182d5714df96d4314445e", null ]
     ] ]
 ];

@@ -1,13 +1,16 @@
 var NAVTREEINDEX270 =
 {
-"da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a5df7be995a177706fa364e31a6f8df1e":[5,0,35,6,3,3],
+"da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a46f3b910aa6d69f4a82c7a603f9f0fb3":[5,0,35,6,3,2],
+"da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a502153232a314d099ed43e1101bdfc1f":[7,0,13,6,3,1],
+"da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a502153232a314d099ed43e1101bdfc1f":[5,0,35,6,3,1],
 "da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a5df7be995a177706fa364e31a6f8df1e":[7,0,13,6,3,3],
+"da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#a5df7be995a177706fa364e31a6f8df1e":[5,0,35,6,3,3],
 "da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#af2195db72eeaefea13c958e5ef62c411":[5,0,35,6,3,0],
 "da/d00/classWorldPackets_1_1Guild_1_1GuildBankBuyTab.html#af2195db72eeaefea13c958e5ef62c411":[7,0,13,6,3,0],
 "da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html":[7,0,13,15,7],
 "da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html":[5,0,35,15,7],
-"da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html#aab5d1b5ceb0e9fffd588d95d92640897":[7,0,13,15,7,1],
 "da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html#aab5d1b5ceb0e9fffd588d95d92640897":[5,0,35,15,7,1],
+"da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html#aab5d1b5ceb0e9fffd588d95d92640897":[7,0,13,15,7,1],
 "da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html#ac268090c33720d1975c3538acfe0ce7f":[7,0,13,15,7,0],
 "da/d01/classWorldPackets_1_1Quest_1_1QuestLogFull.html#ac268090c33720d1975c3538acfe0ce7f":[5,0,35,15,7,0],
 "da/d01/structNodeGroup.html":[7,0,1623],
@@ -246,8 +249,5 @@ var NAVTREEINDEX270 =
 "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb":[8,0,0,0,1,2,49,4,1,414],
 "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731246f9c2687e6c190f44120120709a":[8,0,0,0,1,2,49,4,1,466],
 "da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c":[8,0,0,0,1,2,49,4,1,408],
-"da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7373710402632e70c63d4a1d79804070":[8,0,0,0,1,2,49,4,1,197],
-"da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a73b205051af5dfbc8685b5e9462dcf26":[8,0,0,0,1,2,49,4,1,314],
-"da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a74abcc9ada3a153d89e96ca0646932cd":[8,0,0,0,1,2,49,4,1,471],
-"da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7534226fbfcbdec7118df355bb9fc5bd":[8,0,0,0,1,2,49,4,1,118]
+"da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7373710402632e70c63d4a1d79804070":[8,0,0,0,1,2,49,4,1,197]
 };

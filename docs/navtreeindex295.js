@@ -1,5 +1,8 @@
 var NAVTREEINDEX295 =
 {
+"da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a2e19681299a3ee1e1ba042a3e37f38e5":[8,0,0,0,1,3,5,2,1,6,11,8],
+"da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a43285e21c1e8fa7d6f9bf3a19a37b7dd":[8,0,0,0,1,3,5,2,1,6,11,3],
+"da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a492576730ff58c5874908a8efc79df1d":[8,0,0,0,1,3,5,2,1,6,11,12],
 "da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a75c0594060acedebd048c2dccd81a9b4":[8,0,0,0,1,3,5,2,1,6,11,13],
 "da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a9570140c182eb522e993108afec08fca":[8,0,0,0,1,3,5,2,1,6,11,16],
 "da/de8/trial__of__the__crusader_8h.html#a907166c4236421dcb4fd522251f52255a9b3152f4dcac247aeb7a8f2d34b3d572":[8,0,0,0,1,3,5,2,1,6,11,15],
@@ -246,8 +249,5 @@ var NAVTREEINDEX295 =
 "da/df1/classMetric.html#a66247a532448986aee8f1f59696f34b8":[7,0,1555,37],
 "da/df1/classMetric.html#a7212053ff45ef4091c3e2eebff3538ac":[7,0,1555,20],
 "da/df1/classMetric.html#a733fad863e25309ae91b241c7847eb0d":[7,0,1555,25],
-"da/df1/classMetric.html#a75fa6f12f59a26d52d01bad17b6ae97b":[7,0,1555,23],
-"da/df1/classMetric.html#a78b6bab30c34900ed4ba71521cd099e1":[7,0,1555,11],
-"da/df1/classMetric.html#a7cedc55a1862c055a0a78e2230890920":[7,0,1555,31],
-"da/df1/classMetric.html#a9009801fac483699b59e2682568ef859":[7,0,1555,22]
+"da/df1/classMetric.html#a75fa6f12f59a26d52d01bad17b6ae97b":[7,0,1555,23]
 };

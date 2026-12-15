@@ -1,9 +1,11 @@
 var NAVTREEINDEX212 =
 {
-"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,37],
-"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,38],
-"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,39],
+"d7/d95/classPoolMgr.html#a7752a7ad027b40e22f6facc0aff5ae47":[7,0,2487,57],
+"d7/d95/classPoolMgr.html#a8500f26e6908110bb69e3220153701a8":[7,0,2487,32],
 "d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,40],
+"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,37],
+"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,39],
+"d7/d95/classPoolMgr.html#a8d3da48f82b2fea1b49cd1551027be79":[7,0,2487,38],
 "d7/d95/classPoolMgr.html#a93f81365bcc4907561ea3a82eb9fce4e":[7,0,2487,41],
 "d7/d95/classPoolMgr.html#a9782e1f69c2035d92a05251b3d05f4ae":[7,0,2487,15],
 "d7/d95/classPoolMgr.html#a98c10e9c28b1f186e4cf268ab9a5a8a0":[7,0,2487,42],
@@ -32,10 +34,10 @@ var NAVTREEINDEX212 =
 "d7/d96/classboss__ysondre.html":[7,0,826],
 "d7/d96/classboss__ysondre.html#a0da215d7bc8ee86216887e682b9335c3":[7,0,826,2],
 "d7/d96/classboss__ysondre.html#ad12dbb728f4f0cdf2f4c0ba9cd2a167d":[7,0,826,1],
-"d7/d96/classspell__venture__pilot__summon.html":[7,0,4379],
-"d7/d96/classspell__venture__pilot__summon.html#a0bffbc57932a2efe33a9912d608eb79d":[7,0,4379,2],
-"d7/d96/classspell__venture__pilot__summon.html#a306252bb3bc9af689400981b198f66e8":[7,0,4379,1],
-"d7/d96/classspell__venture__pilot__summon.html#a87014fc73af805b7ad052d1f4f45d7cd":[7,0,4379,0],
+"d7/d96/classspell__venture__pilot__summon.html":[7,0,4380],
+"d7/d96/classspell__venture__pilot__summon.html#a0bffbc57932a2efe33a9912d608eb79d":[7,0,4380,2],
+"d7/d96/classspell__venture__pilot__summon.html#a306252bb3bc9af689400981b198f66e8":[7,0,4380,1],
+"d7/d96/classspell__venture__pilot__summon.html#a87014fc73af805b7ad052d1f4f45d7cd":[7,0,4380,0],
 "d7/d96/structnpc__frozen__core.html":[7,0,1854],
 "d7/d96/structnpc__frozen__core.html#a3a5efec3279644ef713722e1556a3c84":[7,0,1854,5],
 "d7/d96/structnpc__frozen__core.html#a476e086b0379e0cef3a44d250b020d6a":[7,0,1854,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX212 =
 "d7/d9a/structboss__romulo.html#ac42df238a2ad354a2fb21ebb558734c6":[7,0,697,10],
 "d7/d9a/structboss__romulo.html#acc23f4f4f5856b9956a764c1f69bbc92":[7,0,697,2],
 "d7/d9a/structboss__romulo.html#ae4ca6736913cc8df4d016876a8fd8576":[7,0,697,7],
-"d7/d9a/structboss__romulo.html#af8bff3f1c107dc7d8beae7956a25fbcc":[7,0,697,6],
-"d7/d9b/SignalHandler_8h.html":[8,0,0,0,0,15,24],
-"d7/d9c/pet__dk_8cpp.html":[8,0,0,0,1,3,8,0]
+"d7/d9a/structboss__romulo.html#af8bff3f1c107dc7d8beae7956a25fbcc":[7,0,697,6]
 };

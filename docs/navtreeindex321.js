@@ -1,5 +1,12 @@
 var NAVTREEINDEX321 =
 {
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a3bf89aacf9f32abc52213ab18c8e83d2":[8,0,0,0,1,3,5,1,1,5,2,6],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a3ed06f8c551908a811606c6584b82ec4":[8,0,0,0,1,3,5,1,1,5,2,0],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a485409193a65a66ef0818cd585c2b18a":[8,0,0,0,1,3,5,1,1,5,2,16],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a545c14596f3dba10cc4ae21009e2a6ad":[8,0,0,0,1,3,5,1,1,5,2,15],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a5abca5ff39238c2fb62ca771c66ca981":[8,0,0,0,1,3,5,1,1,5,2,7],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a624e1b903c1a495fe84cc09e8df0c052":[8,0,0,0,1,3,5,1,1,5,2,9],
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a78c2cd526a8d02b85f9b7455dbc6d05e":[8,0,0,0,1,3,5,1,1,5,2,19],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a8d3fef09af22aa21c8caff464c22fff4":[8,0,0,0,1,3,5,1,1,5,2,3],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a94e91c225cd5c537c8683e0000f050d0":[8,0,0,0,1,3,5,1,1,5,2,17],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2ac45a218d766deae2e0c0721c26038758":[8,0,0,0,1,3,5,1,1,5,2,1],
@@ -110,10 +117,10 @@ var NAVTREEINDEX321 =
 "db/dd7/classinstance__halls__of__reflection.html#aef5ef1029497072edddb75bef9f57dad":[7,0,1350,20],
 "db/dd7/classinstance__halls__of__reflection.html#af8dd9fd8a8ab76ae4f3c8c10b9186962":[7,0,1350,29],
 "db/dd7/classinstance__halls__of__reflection.html#aff25146fb4e9d3dacc20a44ceabf187a":[7,0,1350,13],
-"db/dd7/classspell__q12058__the__runic__prophecies.html":[7,0,3989],
-"db/dd7/classspell__q12058__the__runic__prophecies.html#a0d6a2eda99d95b1ee3403d8c63415800":[7,0,3989,0],
-"db/dd7/classspell__q12058__the__runic__prophecies.html#a68920ab07d955763e8a627e6cb35638c":[7,0,3989,1],
-"db/dd7/classspell__q12058__the__runic__prophecies.html#a918cf6968f6eec5a4025324bd7f78747":[7,0,3989,2],
+"db/dd7/classspell__q12058__the__runic__prophecies.html":[7,0,3990],
+"db/dd7/classspell__q12058__the__runic__prophecies.html#a0d6a2eda99d95b1ee3403d8c63415800":[7,0,3990,0],
+"db/dd7/classspell__q12058__the__runic__prophecies.html#a68920ab07d955763e8a627e6cb35638c":[7,0,3990,1],
+"db/dd7/classspell__q12058__the__runic__prophecies.html#a918cf6968f6eec5a4025324bd7f78747":[7,0,3990,2],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html":[8,0,0,0,1,3,2,30],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a1d294b096caaa09ee5a83116661addf0":[8,0,0,0,1,3,2,30,50],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a1e8eb132ddeee98b584395e0a134c9e4":[8,0,0,0,1,3,2,30,38],
@@ -242,12 +249,5 @@ var NAVTREEINDEX321 =
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a939874a8e865d9ecd79986078524cf68":[8,0,0,0,1,3,2,30,47],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a97df4b07a8686c29a9700c8d11af35e3":[8,0,0,0,1,3,2,30,40],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a97df4b07a8686c29a9700c8d11af35e3a3d8bf8576afa397124a60457a9fdfc38":[8,0,0,0,1,3,2,30,40,0],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cad":[8,0,0,0,1,3,2,30,27],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada00cc5284ba1107951f133a90541f15c8":[8,0,0,0,1,3,2,30,27,96],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada01153c6750e2b4481b0b2b8cb6d21400":[8,0,0,0,1,3,2,30,27,64],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada04121d882bd32a4c0ae82fa0c9d29f7e":[8,0,0,0,1,3,2,30,27,45],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada0cb5cbaf228185bfc622ca9914898442":[8,0,0,0,1,3,2,30,27,97],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada100b5b33ced0625ec952c726a6285046":[8,0,0,0,1,3,2,30,27,31],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada1396483706e5f44655f5674bc16e2ff3":[8,0,0,0,1,3,2,30,27,33],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cada17b4eb1ebe880e8f85eb2fc22d7bdf1e":[8,0,0,0,1,3,2,30,27,49]
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#a9d3fb23b03c75ccf48d0a02856878cad":[8,0,0,0,1,3,2,30,27]
 };

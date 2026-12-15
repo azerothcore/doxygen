@@ -519,6 +519,7 @@ var hierarchy =
         [ "spell_mark_of_malice", "d9/dba/classspell__mark__of__malice.html", null ],
         [ "spell_mark_of_the_faceless_periodic_aura", "d1/dac/classspell__mark__of__the__faceless__periodic__aura.html", null ],
         [ "spell_marli_transform", "d5/dc0/classspell__marli__transform.html", null ],
+        [ "spell_marrowgar_coldflame_damage", "db/d34/classspell__marrowgar__coldflame__damage.html", null ],
         [ "spell_mc_play_dead_aura", "db/d88/classspell__mc__play__dead__aura.html", null ],
         [ "spell_midnight_fixate", "d2/dce/classspell__midnight__fixate.html", null ],
         [ "spell_midsummer_ribbon_pole", "da/d80/classspell__midsummer__ribbon__pole.html", null ],

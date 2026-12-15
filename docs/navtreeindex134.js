@@ -1,5 +1,7 @@
 var NAVTREEINDEX134 =
 {
+"d4/d64/karazhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6":[8,0,0,0,1,3,2,4,14,17],
+"d4/d64/karazhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a108257120a0d7a2accbbc3dc461d1325":[8,0,0,0,1,3,2,4,14,17,2],
 "d4/d64/karazhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a60a2641984770151c1ddd3b8ed361942":[8,0,0,0,1,3,2,4,14,17,1],
 "d4/d64/karazhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a7aed30c4caf6cd4d376c6b4669c951a3":[8,0,0,0,1,3,2,4,14,17,3],
 "d4/d64/karazhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a942ab35c89649cf29746c3d52c37203d":[8,0,0,0,1,3,2,4,14,17,0],
@@ -65,12 +67,12 @@ var NAVTREEINDEX134 =
 "d4/d66/classspell__auriaya__sentinel__blast.html#a38c693dd3d8fb7e04fc1e26359f12399":[7,0,2714,0],
 "d4/d66/classspell__auriaya__sentinel__blast.html#a4e803984a3eded2736825f631786c204":[7,0,2714,2],
 "d4/d66/classspell__auriaya__sentinel__blast.html#a86c4bb91547d8ea7eebb8e4d7bfd592e":[7,0,2714,1],
-"d4/d66/classspell__warr__bloodthirst.html":[7,0,4434],
-"d4/d66/classspell__warr__bloodthirst.html#a051f68946f3c246b410bbaa2ac14e4b1":[7,0,4434,1],
-"d4/d66/classspell__warr__bloodthirst.html#a180ab99bc257b841e0bbbfc0ddb83814":[7,0,4434,4],
-"d4/d66/classspell__warr__bloodthirst.html#a371d3112e619453b7c92933a145bf4d2":[7,0,4434,0],
-"d4/d66/classspell__warr__bloodthirst.html#a41d69ed3f8372c4e157aefbec6ad525c":[7,0,4434,2],
-"d4/d66/classspell__warr__bloodthirst.html#aaa1e53f38a2ba835c12fa726c030ab08":[7,0,4434,3],
+"d4/d66/classspell__warr__bloodthirst.html":[7,0,4435],
+"d4/d66/classspell__warr__bloodthirst.html#a051f68946f3c246b410bbaa2ac14e4b1":[7,0,4435,1],
+"d4/d66/classspell__warr__bloodthirst.html#a180ab99bc257b841e0bbbfc0ddb83814":[7,0,4435,4],
+"d4/d66/classspell__warr__bloodthirst.html#a371d3112e619453b7c92933a145bf4d2":[7,0,4435,0],
+"d4/d66/classspell__warr__bloodthirst.html#a41d69ed3f8372c4e157aefbec6ad525c":[7,0,4435,2],
+"d4/d66/classspell__warr__bloodthirst.html#aaa1e53f38a2ba835c12fa726c030ab08":[7,0,4435,3],
 "d4/d66/structboss__yoggsaron__immortal__guardian.html":[7,0,818],
 "d4/d66/structboss__yoggsaron__immortal__guardian.html#a0db02bb21ba048c236a432421c009250":[7,0,818,12],
 "d4/d66/structboss__yoggsaron__immortal__guardian.html#a1173d401233670a45b31040b8e5d98cb":[7,0,818,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX134 =
 "d4/d67/boss__kaelthas_8cpp.html#ac35189f8de9e3f9283fb2e533af89637":[8,0,0,0,1,3,7,5,2,2,27],
 "d4/d67/classMovement_1_1counter.html":[7,0,7,1],
 "d4/d67/classMovement_1_1counter.html":[5,0,22,1],
-"d4/d67/classMovement_1_1counter.html#a0369662be009b781174021a2eb6b3202":[5,0,22,1,3],
-"d4/d67/classMovement_1_1counter.html#a0369662be009b781174021a2eb6b3202":[7,0,7,1,3],
-"d4/d67/classMovement_1_1counter.html#a06d5bc4ea248173316ed4d1ce96d6281":[5,0,22,1,4]
+"d4/d67/classMovement_1_1counter.html#a0369662be009b781174021a2eb6b3202":[5,0,22,1,3]
 };

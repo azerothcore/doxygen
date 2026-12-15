@@ -1,5 +1,8 @@
 var NAVTREEINDEX275 =
 {
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5bab152ed590ff92beb4b2424605e51a":[8,0,0,0,1,2,41,0,0,6,121],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5c0332bede12de9c3d9f85274376a7c1":[8,0,0,0,1,2,41,0,0,6,35],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5c3f71de1a6a2f4ee76468303a123e2b":[8,0,0,0,1,2,41,0,0,6,171],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5d113c39c499d21187268b3f0200371c":[8,0,0,0,1,2,41,0,0,6,143],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5e6639ac0ff61c39893a68ee3e750e5b":[8,0,0,0,1,2,41,0,0,6,68],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5ea9211c39ddc18059dd17b3e675c0ee":[8,0,0,0,1,2,41,0,0,6,301],
@@ -230,10 +233,10 @@ var NAVTREEINDEX275 =
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2":[8,0,0,0,1,2,41,0,0,4],
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2a51cd79314936d46d8bc738a8c1207ab4":[8,0,0,0,1,2,41,0,0,4,1],
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2a9db32fb1dd13d77afd835d5bb6f5d379":[8,0,0,0,1,2,41,0,0,4,0],
-"da/d2d/structTSPosition.html":[7,0,4678],
-"da/d2d/structTSPosition.html#a00c709b4a178ca4f3b6281283e87ff22":[7,0,4678,2],
-"da/d2d/structTSPosition.html#a4ae849df301b612a0d7e8649f0a229e3":[7,0,4678,0],
-"da/d2d/structTSPosition.html#a81590ecc6fa53744ce33882417a980a8":[7,0,4678,1],
+"da/d2d/structTSPosition.html":[7,0,4679],
+"da/d2d/structTSPosition.html#a00c709b4a178ca4f3b6281283e87ff22":[7,0,4679,2],
+"da/d2d/structTSPosition.html#a4ae849df301b612a0d7e8649f0a229e3":[7,0,4679,0],
+"da/d2d/structTSPosition.html#a81590ecc6fa53744ce33882417a980a8":[7,0,4679,1],
 "da/d2e/classnpc__varian__wrynn.html":[7,0,2312],
 "da/d2e/classnpc__varian__wrynn.html#a1dd8e4664da693f3e4ecdd4581b96c87":[7,0,2312,1],
 "da/d2e/classnpc__varian__wrynn.html#a65d02bafebe9c5a45d707f8990d680a3":[7,0,2312,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX275 =
 "da/d2e/classspell__eredar__twins__handle__touch__periodic.html#aa41bba6ce2889eb2a58409b611f53e49":[7,0,3007,0],
 "da/d2e/classspell__eredar__twins__handle__touch__periodic.html#aa873d0475c70db5c5ba9cea802dc3569":[7,0,3007,6],
 "da/d2e/classspell__eredar__twins__handle__touch__periodic.html#ae60a5c2918105785805dc45b3942ee4a":[7,0,3007,7],
-"da/d2e/classspell__eredar__twins__handle__touch__periodic.html#aebeee23df951737b99e7a4ab026cbb1b":[7,0,3007,4],
-"da/d2e/classspell__eredar__twins__handle__touch__periodic.html#af04b38478379a10c5d94a7e4216ad9fa":[7,0,3007,2],
-"da/d2e/structnpc__lady__sylvanas__windrunner_1_1npc__lady__sylvanas__windrunnerAI.html":[7,0,1977,0],
-"da/d2e/structnpc__lady__sylvanas__windrunner_1_1npc__lady__sylvanas__windrunnerAI.html#a10ecf7bf7551be186e1c00390eaad203":[7,0,1977,0,5]
+"da/d2e/classspell__eredar__twins__handle__touch__periodic.html#aebeee23df951737b99e7a4ab026cbb1b":[7,0,3007,4]
 };

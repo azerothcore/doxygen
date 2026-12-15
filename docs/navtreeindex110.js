@@ -1,5 +1,7 @@
 var NAVTREEINDEX110 =
 {
+"d3/d92/classGameEventMgr.html#a9286a5c6c3b1e2c22ae0f4253267220b":[7,0,1114,62],
+"d3/d92/classGameEventMgr.html#a93650ba8971fd82f0ac189e6b897017a":[7,0,1114,83],
 "d3/d92/classGameEventMgr.html#a95b7a4e78f4da9bf58cac7bba5554dcc":[7,0,1114,69],
 "d3/d92/classGameEventMgr.html#a9abafc85c9a336f4946410ab86790636":[7,0,1114,84],
 "d3/d92/classGameEventMgr.html#a9d1e67f8edbe01fedd10c5fb0aeac2cf":[7,0,1114,0],
@@ -99,14 +101,14 @@ var NAVTREEINDEX110 =
 "d3/d93/classPathGenerator.html#afc0a10ab4af035f3cfc0467db1c914ca":[7,0,2431,13],
 "d3/d93/classPathGenerator.html#afc9209b94640352866c5602863000618":[7,0,2431,45],
 "d3/d93/classPathGenerator.html#afe543b19501d90d837f99829a5cd7cfe":[7,0,2431,8],
-"d3/d96/classspell__rotface__mutated__infection.html":[7,0,4123],
-"d3/d96/classspell__rotface__mutated__infection.html#a0cd63fa27a1ee853c5d73c766d1c4de6":[7,0,4123,3],
-"d3/d96/classspell__rotface__mutated__infection.html#a10c85fd3909e56f457d73add8021c0b7":[7,0,4123,6],
-"d3/d96/classspell__rotface__mutated__infection.html#a5d3df9715d04ea4b663b061c7c02ae03":[7,0,4123,5],
-"d3/d96/classspell__rotface__mutated__infection.html#a618e98fbd5c6ae21047cc4f911099730":[7,0,4123,2],
-"d3/d96/classspell__rotface__mutated__infection.html#ae72a470c87f7d90e4bd635e239d09f9b":[7,0,4123,4],
-"d3/d96/classspell__rotface__mutated__infection.html#aefba5226671b6217549bd34059519179":[7,0,4123,0],
-"d3/d96/classspell__rotface__mutated__infection.html#af8a2b651782783dc29ac7266ed02c028":[7,0,4123,1],
+"d3/d96/classspell__rotface__mutated__infection.html":[7,0,4124],
+"d3/d96/classspell__rotface__mutated__infection.html#a0cd63fa27a1ee853c5d73c766d1c4de6":[7,0,4124,3],
+"d3/d96/classspell__rotface__mutated__infection.html#a10c85fd3909e56f457d73add8021c0b7":[7,0,4124,6],
+"d3/d96/classspell__rotface__mutated__infection.html#a5d3df9715d04ea4b663b061c7c02ae03":[7,0,4124,5],
+"d3/d96/classspell__rotface__mutated__infection.html#a618e98fbd5c6ae21047cc4f911099730":[7,0,4124,2],
+"d3/d96/classspell__rotface__mutated__infection.html#ae72a470c87f7d90e4bd635e239d09f9b":[7,0,4124,4],
+"d3/d96/classspell__rotface__mutated__infection.html#aefba5226671b6217549bd34059519179":[7,0,4124,0],
+"d3/d96/classspell__rotface__mutated__infection.html#af8a2b651782783dc29ac7266ed02c028":[7,0,4124,1],
 "d3/d96/structnpc__eye__tentacle.html":[7,0,1829],
 "d3/d96/structnpc__eye__tentacle.html#a106deeb95d74597377d32e81695dc3c9":[7,0,1829,0],
 "d3/d96/structnpc__eye__tentacle.html#a48f9067f27d61e609a014669c1daedb9":[7,0,1829,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX110 =
 "d3/d9d/classBoundaryIntersectBoundary.html#a09c8440d1ddb8264bff4065910b7e0a5":[7,0,835,2],
 "d3/d9d/classBoundaryIntersectBoundary.html#a41e100c17db99990981293399660824c":[7,0,835,4],
 "d3/d9d/classBoundaryIntersectBoundary.html#ab0239437fa92e39d144bf3856eb347c7":[7,0,835,3],
-"d3/d9d/classBoundaryIntersectBoundary.html#ad8bbf96e48d18ef87ac31dea8bcb023b":[7,0,835,1],
-"d3/d9d/classBoundaryIntersectBoundary.html#ad92d938418434a1cb6a0eb68c88d281c":[7,0,835,0],
-"d3/d9d/classspell__item__goblin__weather__machine.html":[7,0,3470]
+"d3/d9d/classBoundaryIntersectBoundary.html#ad8bbf96e48d18ef87ac31dea8bcb023b":[7,0,835,1]
 };

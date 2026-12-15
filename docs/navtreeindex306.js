@@ -1,5 +1,12 @@
 var NAVTREEINDEX306 =
 {
+"db/d6e/spell__item_8cpp.html#a7ee394c89b2611ede0bab4c2ad3206e0":[8,0,0,0,1,3,9,4,243],
+"db/d6e/spell__item_8cpp.html#a7ee394c89b2611ede0bab4c2ad3206e0a146220df735866b687c2701f0d87767c":[8,0,0,0,1,3,9,4,243,1],
+"db/d6e/spell__item_8cpp.html#a7ee394c89b2611ede0bab4c2ad3206e0afbd8851fcad8d8918f7719cbdf16f923":[8,0,0,0,1,3,9,4,243,0],
+"db/d6e/spell__item_8cpp.html#a831fec3d98e7e10389443578a66b7532":[8,0,0,0,1,3,9,4,211],
+"db/d6e/spell__item_8cpp.html#a831fec3d98e7e10389443578a66b7532adda98ed024901d3349d18f8249af04b8":[8,0,0,0,1,3,9,4,211,0],
+"db/d6e/spell__item_8cpp.html#a84043aa1e52cded1eb8c330267c2f575":[8,0,0,0,1,3,9,4,183],
+"db/d6e/spell__item_8cpp.html#a84043aa1e52cded1eb8c330267c2f575a2e11e8760f909fae3d7f22db6743e5d2":[8,0,0,0,1,3,9,4,183,1],
 "db/d6e/spell__item_8cpp.html#a84043aa1e52cded1eb8c330267c2f575ab0ab0a7df25d64eb9d621eed865a94d1":[8,0,0,0,1,3,9,4,183,0],
 "db/d6e/spell__item_8cpp.html#a852e1657705a20c00b4cb7c8a450c0c1":[8,0,0,0,1,3,9,4,218],
 "db/d6e/spell__item_8cpp.html#a852e1657705a20c00b4cb7c8a450c0c1a176931f334aa33d0f1f13f9443eb3212":[8,0,0,0,1,3,9,4,218,1],
@@ -234,20 +241,13 @@ var NAVTREEINDEX306 =
 "db/d70/structScourgeInvasionData_1_1CityAttack.html#ae78b3d7448e8f43a993f46208039f0b1":[7,0,2596,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[5,0,0,121,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[7,0,0,109,0],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[7,0,0,109,0,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[5,0,0,121,0,0],
+"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[7,0,0,109,0,0],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a695004403b0a3c61481948a95c30bbba":[5,0,0,121,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a695004403b0a3c61481948a95c30bbba":[7,0,0,109,0,2],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#ac75099d31a74b697073a85278d3399ab":[7,0,0,109,0,1],
 "db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#ac75099d31a74b697073a85278d3399ab":[5,0,0,121,0,1],
 "db/d72/structLootItem.html":[7,0,1498],
 "db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c":[7,0,1498,15],
-"db/d72/structLootItem.html#a04c38e7bde56fff42ed3fdd59fa2ec3c":[7,0,1498,5],
-"db/d72/structLootItem.html#a0e1dbe84cef1c5f3111b08f25dbb859d":[7,0,1498,11],
-"db/d72/structLootItem.html#a1229224cb41005dbd8d8fa8407ced2ef":[7,0,1498,4],
-"db/d72/structLootItem.html#a1912ff0623715b0e5266379fcf8d7170":[7,0,1498,2],
-"db/d72/structLootItem.html#a25903e281fe742404fd8ddef6c3c53bd":[7,0,1498,10],
-"db/d72/structLootItem.html#a2d10d36b949b8adc0c463912b3f04768":[7,0,1498,20],
-"db/d72/structLootItem.html#a35e11d01d30ca234c533f6bb0bdb6748":[7,0,1498,0],
-"db/d72/structLootItem.html#a37ee3823a2144ed57f754d826fcbc093":[7,0,1498,17]
+"db/d72/structLootItem.html#a04c38e7bde56fff42ed3fdd59fa2ec3c":[7,0,1498,5]
 };

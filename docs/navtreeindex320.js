@@ -1,5 +1,12 @@
 var NAVTREEINDEX320 =
 {
+"db/dd5/classCreature.html#a619f4bf131f2245bde6865f07482901d":[7,0,949,250],
+"db/dd5/classCreature.html#a61a37a0a382345c7f35e49488149e5c0":[7,0,949,150],
+"db/dd5/classCreature.html#a6282e1a2c2eab600879d24b8cf8dba30":[7,0,949,251],
+"db/dd5/classCreature.html#a62cefec8b6fea046008b8ee72cce60a2":[7,0,949,33],
+"db/dd5/classCreature.html#a639a1cdc8ce6647634a0a9c841f896a0":[7,0,949,105],
+"db/dd5/classCreature.html#a65c19d734307deca122adc33e5b64b7d":[7,0,949,36],
+"db/dd5/classCreature.html#a6832333313c5c6e8e4c67ed232ca6071":[7,0,949,169],
 "db/dd5/classCreature.html#a68fd600d950af77fe22ab6055aa8a26e":[7,0,949,196],
 "db/dd5/classCreature.html#a69f907d08a41e37ff2c0519f1b030a19":[7,0,949,262],
 "db/dd5/classCreature.html#a6bed1db49df4f8ff11b5f4526f3abb5d":[7,0,949,32],
@@ -242,12 +249,5 @@ var NAVTREEINDEX320 =
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a094a404ca5d2635d588bcb118dc646a4":[8,0,0,0,1,3,5,1,1,5,2,14],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a0ffdc299480f640e47d0a991127234c8":[8,0,0,0,1,3,5,1,1,5,2,5],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a3160b0ba2a9affe2182e5d8a6503695f":[8,0,0,0,1,3,5,1,1,5,2,13],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a322c0e4c652ad3d63654016c7b45daa6":[8,0,0,0,1,3,5,1,1,5,2,11],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a3bf89aacf9f32abc52213ab18c8e83d2":[8,0,0,0,1,3,5,1,1,5,2,6],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a3ed06f8c551908a811606c6584b82ec4":[8,0,0,0,1,3,5,1,1,5,2,0],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a485409193a65a66ef0818cd585c2b18a":[8,0,0,0,1,3,5,1,1,5,2,16],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a545c14596f3dba10cc4ae21009e2a6ad":[8,0,0,0,1,3,5,1,1,5,2,15],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a5abca5ff39238c2fb62ca771c66ca981":[8,0,0,0,1,3,5,1,1,5,2,7],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a624e1b903c1a495fe84cc09e8df0c052":[8,0,0,0,1,3,5,1,1,5,2,9],
-"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a78c2cd526a8d02b85f9b7455dbc6d05e":[8,0,0,0,1,3,5,1,1,5,2,19]
+"db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a322c0e4c652ad3d63654016c7b45daa6":[8,0,0,0,1,3,5,1,1,5,2,11]
 };

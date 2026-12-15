@@ -1,5 +1,8 @@
 var NAVTREEINDEX278 =
 {
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdaa75252b46a683eccfaaad37f1a843781":[8,0,0,0,1,3,5,12,9,6,20],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdaae2978e3479a298d86d8c5c57b0c734c":[8,0,0,0,1,3,5,12,9,6,29],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdacdf52ce130a3859a52c6aab654d7290f":[8,0,0,0,1,3,5,12,9,6,28],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdacf739e85d59c06eec4902f13bc565fe1":[8,0,0,0,1,3,5,12,9,6,26],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdae092e4fa982331f6b3c2feda0fa11cff":[8,0,0,0,1,3,5,12,9,6,15],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fdae3a118d7269afc21b3398e745a6eaad2":[8,0,0,0,1,3,5,12,9,6,0],
@@ -220,10 +223,10 @@ var NAVTREEINDEX278 =
 "da/d53/classnpc__tooga.html#a45ae4f9be8d69553d557b33df9fbde3b":[7,0,2263,3],
 "da/d53/classnpc__tooga.html#a6ea6a9e4dea1ab98475dae13680ceeaf":[7,0,2263,1],
 "da/d53/classnpc__tooga.html#a7847577589f3bdc1c3ea5ee0f1f9232f":[7,0,2263,2],
-"da/d53/classspell__q12237__drop__off__villager.html":[7,0,3995],
-"da/d53/classspell__q12237__drop__off__villager.html#a1034967a4bf633f160cc40ae6e0fc567":[7,0,3995,2],
-"da/d53/classspell__q12237__drop__off__villager.html#a9c7e08a8a9b1c1b44ae290818826d43a":[7,0,3995,0],
-"da/d53/classspell__q12237__drop__off__villager.html#abff433d61c798d17882292b6b0956a58":[7,0,3995,1],
+"da/d53/classspell__q12237__drop__off__villager.html":[7,0,3996],
+"da/d53/classspell__q12237__drop__off__villager.html#a1034967a4bf633f160cc40ae6e0fc567":[7,0,3996,2],
+"da/d53/classspell__q12237__drop__off__villager.html#a9c7e08a8a9b1c1b44ae290818826d43a":[7,0,3996,0],
+"da/d53/classspell__q12237__drop__off__villager.html#abff433d61c798d17882292b6b0956a58":[7,0,3996,1],
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html":[7,0,518,0],
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#a22f6ff041e61c94df73a938162fa26f5":[7,0,518,0,1],
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#a3093369d5f3c7e2a1a5828671ac0af0a":[7,0,518,0,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX278 =
 "da/d56/BattlegroundRL_8h.html#a5b40294f7ef8f041d61eaa6911993b24a7b6737d574968476c6ecb6d1bbf03813":[8,0,0,0,1,2,8,1,15,2,4],
 "da/d56/BattlegroundRL_8h.html#a5b40294f7ef8f041d61eaa6911993b24a9dfe9b550ad26c408445bfe72f064058":[8,0,0,0,1,2,8,1,15,2,1],
 "da/d56/BattlegroundRL_8h.html#a5b40294f7ef8f041d61eaa6911993b24ab647ed9553d4e532699cd1b551014636":[8,0,0,0,1,2,8,1,15,2,0],
-"da/d56/classspell__q12308__escape__from__silverbrook.html":[7,0,4000],
-"da/d56/classspell__q12308__escape__from__silverbrook.html#a16a5ca3ec9a8c463c9a2975fa29eb1e9":[7,0,4000,2],
-"da/d56/classspell__q12308__escape__from__silverbrook.html#a4c837e7342603519d1f23ab8702c3160":[7,0,4000,0],
-"da/d56/classspell__q12308__escape__from__silverbrook.html#ad742f4ce0d0db70427f7ba849a4526df":[7,0,4000,3]
+"da/d56/classspell__q12308__escape__from__silverbrook.html":[7,0,4001]
 };

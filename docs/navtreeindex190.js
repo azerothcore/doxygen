@@ -1,5 +1,7 @@
 var NAVTREEINDEX190 =
 {
+"d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832a92418c415758bf1c74b811a9140921aa":[8,0,0,0,1,3,5,21,38,7],
+"d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832a975074f293d29171f8a92a1200f4f0a9":[8,0,0,0,1,3,5,21,38,28],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832a9daa7bdbb10b43de0472d4f95c95d80e":[8,0,0,0,1,3,5,21,38,18],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832aa73961d18c1921ae998afc109ecd8310":[8,0,0,0,1,3,5,21,38,26],
 "d6/d81/zone__icecrown_8cpp.html#adc6d71d7da6e47d9baa23eeca72ce832ab0a6b9d5072ab9fa63e4b4fc4b67a38b":[8,0,0,0,1,3,5,21,38,3],
@@ -55,15 +57,15 @@ var NAVTREEINDEX190 =
 "d6/d81/zone__icecrown_8cpp.html#ae40705bb69c38bbfb24daddb83e5a82b":[8,0,0,0,1,3,5,21,60],
 "d6/d81/zone__icecrown_8cpp.html#ae897423ac82564dc77695f14627d09f4":[8,0,0,0,1,3,5,21,55],
 "d6/d81/zone__icecrown_8cpp.html#af42a2987092516b5b9065dc72477075d":[8,0,0,0,1,3,5,21,52],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html":[7,0,3741],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#a09d6fccb19df088780c5baa0ef656da7":[7,0,3741,1],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#ab3f6a58bcea3fc75ccbac99cd911e7f8":[7,0,3741,0],
-"d6/d82/classspell__mimiron__rocket__strike__aura.html#abbf60dac3d36d0833e6509aac83f2b49":[7,0,3741,2],
-"d6/d82/classspell__valanar__kinetic__bomb__aura.html":[7,0,4360],
-"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a577523701b5a4ea2def4999e634c8862":[7,0,4360,1],
-"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a9aa9a7a6c2e09c840cfca3253c2ac7c0":[7,0,4360,0],
-"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a9cfabcbbb9805a902fdd2d1b327dc4c7":[7,0,4360,3],
-"d6/d82/classspell__valanar__kinetic__bomb__aura.html#aaad9185c62333de4d6704b22780edd28":[7,0,4360,2],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html":[7,0,3742],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#a09d6fccb19df088780c5baa0ef656da7":[7,0,3742,1],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#ab3f6a58bcea3fc75ccbac99cd911e7f8":[7,0,3742,0],
+"d6/d82/classspell__mimiron__rocket__strike__aura.html#abbf60dac3d36d0833e6509aac83f2b49":[7,0,3742,2],
+"d6/d82/classspell__valanar__kinetic__bomb__aura.html":[7,0,4361],
+"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a577523701b5a4ea2def4999e634c8862":[7,0,4361,1],
+"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a9aa9a7a6c2e09c840cfca3253c2ac7c0":[7,0,4361,0],
+"d6/d82/classspell__valanar__kinetic__bomb__aura.html#a9cfabcbbb9805a902fdd2d1b327dc4c7":[7,0,4361,3],
+"d6/d82/classspell__valanar__kinetic__bomb__aura.html#aaad9185c62333de4d6704b22780edd28":[7,0,4361,2],
 "d6/d83/LootItemStorage_8cpp.html":[8,0,0,0,1,2,24,0],
 "d6/d83/structboss__acidmaw_1_1boss__acidmawAI.html":[7,0,385,0],
 "d6/d83/structboss__acidmaw_1_1boss__acidmawAI.html#a185e04be9d28b9ac6755ade2cd552293":[7,0,385,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX190 =
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba68309c44964eb71412655820c016018a":[8,0,0,0,1,3,5,7,16,3,2],
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba6cb77949249220426e8d8afcf6953052":[8,0,0,0,1,3,5,7,16,3,46],
 "d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba6de53c7729e26e1f55bbe03e1fb20cf2":[8,0,0,0,1,3,5,7,16,3,38],
-"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba6f3db3a42165b02762b586c0a0294898":[8,0,0,0,1,3,5,7,16,3,50],
-"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba7a52ec8d438b4382d013e4d9ffbf2941":[8,0,0,0,1,3,5,7,16,3,12],
-"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba7c1932bcf801d950b3b24ccf52997906":[8,0,0,0,1,3,5,7,16,3,23]
+"d6/d84/naxxramas_8h.html#a9b76de243bba5ad05560c532ddb9876ba6f3db3a42165b02762b586c0a0294898":[8,0,0,0,1,3,5,7,16,3,50]
 };

@@ -33,6 +33,7 @@ var classMovement_1_1MoveSpline =
     [ "isBoarding", "d3/d68/classMovement_1_1MoveSpline.html#a4d2e1acb8c212d36db0e62f294b7af4c", null ],
     [ "isCyclic", "d3/d68/classMovement_1_1MoveSpline.html#a0ae53158f6b2d3ed43d66d6b5ee21643", null ],
     [ "isFalling", "d3/d68/classMovement_1_1MoveSpline.html#a3a545d6194fd1684261a75545ec6a171", null ],
+    [ "isParabolic", "d3/d68/classMovement_1_1MoveSpline.html#a7b4f9ed43cb5b5b490c69351625514ca", null ],
     [ "MaxPathIdx", "d3/d68/classMovement_1_1MoveSpline.html#a9edde541f6952f5eb247dd413b3df2ce", null ],
     [ "next_timestamp", "d3/d68/classMovement_1_1MoveSpline.html#a0ab31e82d23db1da66296cafc1a356a8", null ],
     [ "segment_time_elapsed", "d3/d68/classMovement_1_1MoveSpline.html#aca091ebfe9952bb677cb3adb18ee5c9b", null ],

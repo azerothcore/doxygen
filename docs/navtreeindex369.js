@@ -1,5 +1,12 @@
 var NAVTREEINDEX369 =
 {
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a14f6ada1d37b61c8ea68d7912479e2ab":[8,0,0,0,1,3,5,9,2,10,24,15],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a15fd7b600d339247a2ea7dab78c486ed":[8,0,0,0,1,3,5,9,2,10,24,9],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a1cf42794c2d51247c1ddeabb9ff41f93":[8,0,0,0,1,3,5,9,2,10,24,10],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a31b28cbd105aa5e5c6c8fef561ec7b40":[8,0,0,0,1,3,5,9,2,10,24,13],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a3acf810c5d0cbddb612eb2c5567d26fa":[8,0,0,0,1,3,5,9,2,10,24,14],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a4ae0c59bbafede8fc0617f3dbc1c8b29":[8,0,0,0,1,3,5,9,2,10,24,18],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a4f5a377c770cfb8046bf454acbaf00e8":[8,0,0,0,1,3,5,9,2,10,24,7],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a596691d7b994e62c6f542043af3804ce":[8,0,0,0,1,3,5,9,2,10,24,0],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a7037d7dfa94528bbc13aedee58ad0f64":[8,0,0,0,1,3,5,9,2,10,24,17],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a814b6083880224047258f88a8cee65fb":[8,0,0,0,1,3,5,9,2,10,24,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX369 =
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aed64ae0a6792070a352dbdcf5782b7d0":[8,0,0,0,1,2,38,0,77,1,172],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aedc5e7ab1568e27c0725eebf5376d451":[8,0,0,0,1,2,38,0,77,1,141],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357af6b1f556c93039f69df4d7ee8396ea3b":[8,0,0,0,1,2,38,0,77,1,190],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357af7e3ef246f7ba465f6c8b859252198d4":[8,0,0,0,1,2,38,0,77,1,175],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357afbcb68272cac4d449ddf9cc227de1e7f":[8,0,0,0,1,2,38,0,77,1,10],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357afbd9701605e22153c142fa8f2f9808f4":[8,0,0,0,1,2,38,0,77,1,187],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357afbe2e6ea23061a8bc765c1c75cd17ae4":[8,0,0,0,1,2,38,0,77,1,6],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357afe7a533dee07e957c76bc6dde9ed44c9":[8,0,0,0,1,2,38,0,77,1,89],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aff039f45bb556c0812237f31d398672f":[8,0,0,0,1,2,38,0,77,1,1],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aff744efd312592f289d8950287bcd6d2":[8,0,0,0,1,2,38,0,77,1,142],
-"dd/dcb/classChaseMovementGenerator.html":[7,0,894]
+"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357af7e3ef246f7ba465f6c8b859252198d4":[8,0,0,0,1,2,38,0,77,1,175]
 };

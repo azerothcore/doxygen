@@ -1,5 +1,7 @@
 var NAVTREEINDEX111 =
 {
+"d3/d9d/classBoundaryIntersectBoundary.html#ad92d938418434a1cb6a0eb68c88d281c":[7,0,835,0],
+"d3/d9d/classspell__item__goblin__weather__machine.html":[7,0,3470],
 "d3/d9d/classspell__item__goblin__weather__machine.html#a479832175a4c77ce0c0a2f3d3f98f08c":[7,0,3470,1],
 "d3/d9d/classspell__item__goblin__weather__machine.html#a94bbfc928beab8c8f27d84d1c9ab1558":[7,0,3470,0],
 "d3/d9d/classspell__item__goblin__weather__machine.html#aff9efad03d94958c29c84ea3c0d19fdb":[7,0,3470,2],
@@ -131,12 +133,12 @@ var NAVTREEINDEX111 =
 "d3/d9e/boss__high__king__maulgar_8cpp.html#a834deb3700299f1a26f70d1db3e7c804":[8,0,0,0,1,3,7,3,1,6],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html":[7,0,0,31],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html":[5,0,0,43],
-"d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a038f512c564e4ae18571ac1836897edb":[7,0,0,31,0],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a038f512c564e4ae18571ac1836897edb":[5,0,0,43,0],
+"d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a038f512c564e4ae18571ac1836897edb":[7,0,0,31,0],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a3a0742f36f0a0a22c4ae6a2c8b8269b6":[7,0,0,31,2],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a3a0742f36f0a0a22c4ae6a2c8b8269b6":[5,0,0,43,2],
-"d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a3bc09bf6fc4481c67190f57dc4198f6e":[7,0,0,31,1],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a3bc09bf6fc4481c67190f57dc4198f6e":[5,0,0,43,1],
+"d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a3bc09bf6fc4481c67190f57dc4198f6e":[7,0,0,31,1],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a953943e53e25b6887bfab8cc1c19620a":[7,0,0,31,3],
 "d3/d9e/classAcore_1_1AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck.html#a953943e53e25b6887bfab8cc1c19620a":[5,0,0,43,3],
 "d3/d9e/classspell__boss__magus__telestra__gravity__well.html":[7,0,2768],
@@ -247,7 +249,5 @@ var NAVTREEINDEX111 =
 "d3/da1/npc__professions_8cpp.html#a3c6725cfafc91c379f0cb5c4e524a1bd":[8,0,0,0,1,3,10,10,6],
 "d3/da1/npc__professions_8cpp.html#a428ec531a2dc4e479b5c73e0d0694091":[8,0,0,0,1,3,10,10,52],
 "d3/da1/npc__professions_8cpp.html#a436d9d8427d95cc5d84bcc3e674ac5cb":[8,0,0,0,1,3,10,10,33],
-"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019d":[8,0,0,0,1,3,10,10,48],
-"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019da080668d699a94ebf540f6b9a5cfc321d":[8,0,0,0,1,3,10,10,48,0],
-"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019da1a3f6c67248bb203986bc5dddb70a6fe":[8,0,0,0,1,3,10,10,48,7]
+"d3/da1/npc__professions_8cpp.html#a482f31893e512222b2812fb2e025019d":[8,0,0,0,1,3,10,10,48]
 };

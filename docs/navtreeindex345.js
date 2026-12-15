@@ -1,5 +1,12 @@
 var NAVTREEINDEX345 =
 {
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420":[8,0,0,0,1,2,41,13,70,17],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352":[8,0,0,0,1,2,41,13,70,5],
+"dc/db2/SpellScript_8h.html#a05a51498d234bccc0ab35a047edc3417":[8,0,0,0,1,2,41,13,47],
+"dc/db2/SpellScript_8h.html#a1c689e0b0dba326dd700a7ad62303d26":[8,0,0,0,1,2,41,13,50],
+"dc/db2/SpellScript_8h.html#a1e2662636123cae835d18e21b9c24db2":[8,0,0,0,1,2,41,13,67],
+"dc/db2/SpellScript_8h.html#a29d8ce7ca907de8163969c300a1f2db0":[8,0,0,0,1,2,41,13,41],
+"dc/db2/SpellScript_8h.html#a3101f4f4902188b1fc7c024f151b638b":[8,0,0,0,1,2,41,13,49],
 "dc/db2/SpellScript_8h.html#a34719dcb751e4fcbcd8071ff6daa720a":[8,0,0,0,1,2,41,13,57],
 "dc/db2/SpellScript_8h.html#a34a30288cb2dc9cf4c558b61eef526ff":[8,0,0,0,1,2,41,13,72],
 "dc/db2/SpellScript_8h.html#a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c":[8,0,0,0,1,2,41,13,72,0],
@@ -161,10 +168,10 @@ var NAVTREEINDEX345 =
 "dc/db5/classspell__item__persistent__shield.html#ad1a13141720e0e605966c2304b0f8eb9":[7,0,3514,1],
 "dc/db5/classspell__item__persistent__shield.html#af3ff786badfbb56f90bc3c8865c839bb":[7,0,3514,2],
 "dc/db5/classspell__item__persistent__shield.html#af82895c2ed07f43c28923b61427f4ddf":[7,0,3514,0],
-"dc/db5/classspell__putricide__tear__gas__effect.html":[7,0,3937],
-"dc/db5/classspell__putricide__tear__gas__effect.html#a32e04a1110d651701b8eab1648c69a57":[7,0,3937,2],
-"dc/db5/classspell__putricide__tear__gas__effect.html#abcdfe528430e299c2eb64b24f7ff8eb0":[7,0,3937,1],
-"dc/db5/classspell__putricide__tear__gas__effect.html#ac2396cbd000a8d58ff22dbb08c81dfb4":[7,0,3937,0],
+"dc/db5/classspell__putricide__tear__gas__effect.html":[7,0,3938],
+"dc/db5/classspell__putricide__tear__gas__effect.html#a32e04a1110d651701b8eab1648c69a57":[7,0,3938,2],
+"dc/db5/classspell__putricide__tear__gas__effect.html#abcdfe528430e299c2eb64b24f7ff8eb0":[7,0,3938,1],
+"dc/db5/classspell__putricide__tear__gas__effect.html#ac2396cbd000a8d58ff22dbb08c81dfb4":[7,0,3938,0],
 "dc/db5/structCreatureTextLocale.html":[7,0,972],
 "dc/db5/structCreatureTextLocale.html#ab4b16957cc9e845b0f763b4241ba5c89":[7,0,972,0],
 "dc/db6/PointMovementGenerator_8cpp.html":[8,0,0,0,1,2,31,0,14],
@@ -242,12 +249,5 @@ var NAVTREEINDEX345 =
 "dc/dbc/GameObjectUseValidationTest_8cpp.html#a1adfff3fb28e91ef5822c6dce4fa6282":[8,0,0,0,2,2,0,6,3,0],
 "dc/dbc/GameObjectUseValidationTest_8cpp.html#a1d3a33122fd2f57b36231504f3123ab8":[8,0,0,0,2,2,0,6,3,8],
 "dc/dbc/GameObjectUseValidationTest_8cpp.html#a2123d47345b916f9da963b6dea6f9087":[8,0,0,0,2,2,0,6,3,14],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a308243b4dc571f8231160729d7c6055d":[8,0,0,0,2,2,0,6,3,1],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a33c11419b5609eecad57b64d520621a2":[8,0,0,0,2,2,0,6,3,12],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a3ada34dc78d291990b3938c164637361":[8,0,0,0,2,2,0,6,3,15],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a4a1b59e28a2376021061bb61674f25fd":[8,0,0,0,2,2,0,6,3,16],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a56a7699bbc196219bdbed329629d0ee5":[8,0,0,0,2,2,0,6,3,11],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#a8db96d1730df6b9cc31153bd6e2fb72f":[8,0,0,0,2,2,0,6,3,10],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#aa1578491b14c3853027f3f5a8487db68":[8,0,0,0,2,2,0,6,3,17],
-"dc/dbc/GameObjectUseValidationTest_8cpp.html#aa6a7fcac2e43e969fc9025777c4f70a8":[8,0,0,0,2,2,0,6,3,4]
+"dc/dbc/GameObjectUseValidationTest_8cpp.html#a308243b4dc571f8231160729d7c6055d":[8,0,0,0,2,2,0,6,3,1]
 };

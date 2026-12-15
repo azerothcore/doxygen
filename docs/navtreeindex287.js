@@ -1,5 +1,8 @@
 var NAVTREEINDEX287 =
 {
+"da/d9e/classSmartAIMgr.html#aa81e548346b1192c7db1d5ebf8a91ce3":[7,0,2647,9],
+"da/d9e/classSmartAIMgr.html#ab17b5915ed93c9238e1db244af053313":[7,0,2647,22],
+"da/d9e/classSmartAIMgr.html#abfe39315c88150e426ce1e421a739a14":[7,0,2647,1],
 "da/d9e/classSmartAIMgr.html#ac8bd37889f7c8cd41359f0d81110a42f":[7,0,2647,4],
 "da/d9e/classSmartAIMgr.html#acc1e1ad2f94741f64ec2f1e01326a528":[7,0,2647,8],
 "da/d9e/classSmartAIMgr.html#ad24d5454bfab13924494a83889b16577":[7,0,2647,17],
@@ -16,11 +19,11 @@ var NAVTREEINDEX287 =
 "da/d9f/GroundingTotemTest_8cpp.html#a928eecf9f26ee31408df253f9c3a24f2":[8,0,0,0,2,2,0,18,7,4],
 "da/d9f/GroundingTotemTest_8cpp.html#ac42a03fce8265bf78bd0d0a7f9ff8382":[8,0,0,0,2,2,0,18,7,2],
 "da/d9f/GroundingTotemTest_8cpp.html#adf1ceea2f633c1b60074439ff4934077":[8,0,0,0,2,2,0,18,7,1],
-"da/d9f/classspell__the__black__stalker__levitation__pulse.html":[7,0,4286],
-"da/d9f/classspell__the__black__stalker__levitation__pulse.html#a797ae84dcb0fc13b0799934bde71809c":[7,0,4286,2],
-"da/d9f/classspell__the__black__stalker__levitation__pulse.html#a8933535f9507b90b54032c17985cc3c6":[7,0,4286,0],
-"da/d9f/classspell__the__black__stalker__levitation__pulse.html#acadb563eaeffac47b3f883f9d8c37994":[7,0,4286,1],
-"da/d9f/classspell__the__black__stalker__levitation__pulse.html#afba2983f5be230dd3b77b3b49fee8a38":[7,0,4286,3],
+"da/d9f/classspell__the__black__stalker__levitation__pulse.html":[7,0,4287],
+"da/d9f/classspell__the__black__stalker__levitation__pulse.html#a797ae84dcb0fc13b0799934bde71809c":[7,0,4287,2],
+"da/d9f/classspell__the__black__stalker__levitation__pulse.html#a8933535f9507b90b54032c17985cc3c6":[7,0,4287,0],
+"da/d9f/classspell__the__black__stalker__levitation__pulse.html#acadb563eaeffac47b3f883f9d8c37994":[7,0,4287,1],
+"da/d9f/classspell__the__black__stalker__levitation__pulse.html#afba2983f5be230dd3b77b3b49fee8a38":[7,0,4287,3],
 "da/da0/SpellProcTestData_8h.html":[8,0,0,0,2,2,0,18,33],
 "da/da0/SpellProcTestData_8h.html#a39025d5b336e745566f739e9d1f68e78":[8,0,0,0,2,2,0,18,33,1],
 "da/da0/SpellProcTestData_8h.html#a8a30ea152f1ec07a3e93549376c04b74":[8,0,0,0,2,2,0,18,33,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX287 =
 "da/da4/zone__shadowmoon__valley_8cpp.html#afc71d3d9676b2a12bfa07cf43efa1981ad8a8f951d8f106aa11eed28742d7a6c8":[8,0,0,0,1,3,7,13,40,5],
 "da/da4/zone__shadowmoon__valley_8cpp.html#afc71d3d9676b2a12bfa07cf43efa1981ade42ab46d5d7f906d8fb7bd16cdcc241":[8,0,0,0,1,3,7,13,40,4],
 "da/da4/zone__shadowmoon__valley_8cpp.html#afc71d3d9676b2a12bfa07cf43efa1981afbefec58dbc4796010d20c4461668228":[8,0,0,0,1,3,7,13,40,1],
-"da/da6/QuestStatusResultsTest_8cpp.html":[8,0,0,0,2,2,0,15,2],
-"da/da6/QuestStatusResultsTest_8cpp.html#a2a0be67767bbbebc7dd1f06073ee7aee":[8,0,0,0,2,2,0,15,2,4],
-"da/da6/QuestStatusResultsTest_8cpp.html#a921aacadefa34d8f6918a012b5c08ac2":[8,0,0,0,2,2,0,15,2,2],
-"da/da6/QuestStatusResultsTest_8cpp.html#aa0eeb9cf09bca631f997a2a4ad47d574":[8,0,0,0,2,2,0,15,2,0]
+"da/da6/QuestStatusResultsTest_8cpp.html":[8,0,0,0,2,2,0,15,2]
 };

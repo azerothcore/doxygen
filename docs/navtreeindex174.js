@@ -1,5 +1,7 @@
 var NAVTREEINDEX174 =
 {
+"d5/dfb/classObjectMgr.html#a7548d3d9e36a22bac9ab72c83ab9c3ae":[7,0,2373,378],
+"d5/dfb/classObjectMgr.html#a7558af0fcdde335bfd4833b3aa20c455":[7,0,2373,16],
 "d5/dfb/classObjectMgr.html#a7690963bf2e40cf60a38b4d56cec5802":[7,0,2373,55],
 "d5/dfb/classObjectMgr.html#a76ba40693b859dc5796e688043aa59e1":[7,0,2373,281],
 "d5/dfb/classObjectMgr.html#a77aadd829723a35586970674f49653c2":[7,0,2373,367],
@@ -240,14 +242,12 @@ var NAVTREEINDEX174 =
 "d5/dfb/classspell__brewfest__apple__trap.html#a3498c9eb96bf1a6a85ded114e995850c":[7,0,2775,0],
 "d5/dfb/classspell__brewfest__apple__trap.html#a3985ca8b79a234e44d9f46ffe6d5b232":[7,0,2775,1],
 "d5/dfb/classspell__brewfest__apple__trap.html#a9af46e5f2fdb4719d65bb96f2b68a7f8":[7,0,2775,3],
-"d5/dfb/classspell__uk__second__wind.html":[7,0,4344],
-"d5/dfb/classspell__uk__second__wind.html#a04df3b39b6a80592b6b2afe76e85a1e0":[7,0,4344,3],
-"d5/dfb/classspell__uk__second__wind.html#a55ce8f27fa326da9b68db7f4cd4bc334":[7,0,4344,2],
-"d5/dfb/classspell__uk__second__wind.html#a8641ddd1b6722a30b167d170adb47fd8":[7,0,4344,1],
-"d5/dfb/classspell__uk__second__wind.html#a93a45a442c2527468a5bfd4136bb53a0":[7,0,4344,0],
-"d5/dfb/classspell__uk__second__wind.html#ad4176f188412053b9205820fb6183d38":[7,0,4344,4],
+"d5/dfb/classspell__uk__second__wind.html":[7,0,4345],
+"d5/dfb/classspell__uk__second__wind.html#a04df3b39b6a80592b6b2afe76e85a1e0":[7,0,4345,3],
+"d5/dfb/classspell__uk__second__wind.html#a55ce8f27fa326da9b68db7f4cd4bc334":[7,0,4345,2],
+"d5/dfb/classspell__uk__second__wind.html#a8641ddd1b6722a30b167d170adb47fd8":[7,0,4345,1],
+"d5/dfb/classspell__uk__second__wind.html#a93a45a442c2527468a5bfd4136bb53a0":[7,0,4345,0],
+"d5/dfb/classspell__uk__second__wind.html#ad4176f188412053b9205820fb6183d38":[7,0,4345,4],
 "d5/dfb/structnpc__daphne__stilwell_1_1npc__daphne__stilwellAI.html":[7,0,1777,0],
-"d5/dfb/structnpc__daphne__stilwell_1_1npc__daphne__stilwellAI.html#a0cbf5aaf1cb2f234e725074de0acc7e6":[7,0,1777,0,8],
-"d5/dfb/structnpc__daphne__stilwell_1_1npc__daphne__stilwellAI.html#a0d1122895c25211ca4c71cb651f13cef":[7,0,1777,0,7],
-"d5/dfb/structnpc__daphne__stilwell_1_1npc__daphne__stilwellAI.html#a1035eb0a1696730d8304593b5fb079e4":[7,0,1777,0,6]
+"d5/dfb/structnpc__daphne__stilwell_1_1npc__daphne__stilwellAI.html#a0cbf5aaf1cb2f234e725074de0acc7e6":[7,0,1777,0,8]
 };

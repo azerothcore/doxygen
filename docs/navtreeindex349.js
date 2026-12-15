@@ -1,5 +1,12 @@
 var NAVTREEINDEX349 =
 {
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a2f3e155a7c252d8c8ecbda4b25da7914":[8,0,0,0,1,3,3,1,31,20],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a41c019acf116d746bd18ecaa05a63bfb":[8,0,0,0,1,3,3,1,31,21],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a44e4038a93ffbb5d0f0c2d0bd9c54900":[8,0,0,0,1,3,3,1,31,9],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a45325eacecaa4fdb4c25e9e356338c73":[8,0,0,0,1,3,3,1,31,34],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a4b7406bd8a96f5d467ea06e30b4da07b":[8,0,0,0,1,3,3,1,31,10],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a4ddc3fa72814249abe1d196db50a95d8":[8,0,0,0,1,3,3,1,31,7],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a4fa17be920e46d2869e7b934d7a4ef0c":[8,0,0,0,1,3,3,1,31,30],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a54950a2839c3b98117d387711b67e6ca":[8,0,0,0,1,3,3,1,31,19],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a54a22d48143854a145e2d4f33971dcc3":[8,0,0,0,1,3,3,1,31,32],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a583db8b9d8d3c80e48f3287a2202f29f":[8,0,0,0,1,3,3,1,31,27],
@@ -145,11 +152,11 @@ var NAVTREEINDEX349 =
 "dc/de2/classspell__dru__bear__form__passive.html#a44c3c1c97f0b87b261614e7eb0ce7d4d":[7,0,2932,0],
 "dc/de2/classspell__dru__bear__form__passive.html#aaf070525419cc8af56cd0002bbef2391":[7,0,2932,1],
 "dc/de2/classspell__dru__bear__form__passive.html#ad37c82f88ebfb8c68aef2e574c0c4dcf":[7,0,2932,2],
-"dc/de3/classspell__pal__beacon__of__light.html":[7,0,3805],
-"dc/de3/classspell__pal__beacon__of__light.html#a426b39c9733464c5d69d707d4e931f64":[7,0,3805,3],
-"dc/de3/classspell__pal__beacon__of__light.html#a4fcdb073b4140311f31c5965ea7d1316":[7,0,3805,0],
-"dc/de3/classspell__pal__beacon__of__light.html#ad332660b3b30ecb7b5c949c702574879":[7,0,3805,1],
-"dc/de3/classspell__pal__beacon__of__light.html#ad752eaecf8b0b3efcc7f61d88fb447d9":[7,0,3805,2],
+"dc/de3/classspell__pal__beacon__of__light.html":[7,0,3806],
+"dc/de3/classspell__pal__beacon__of__light.html#a426b39c9733464c5d69d707d4e931f64":[7,0,3806,3],
+"dc/de3/classspell__pal__beacon__of__light.html#a4fcdb073b4140311f31c5965ea7d1316":[7,0,3806,0],
+"dc/de3/classspell__pal__beacon__of__light.html#ad332660b3b30ecb7b5c949c702574879":[7,0,3806,1],
+"dc/de3/classspell__pal__beacon__of__light.html#ad752eaecf8b0b3efcc7f61d88fb447d9":[7,0,3806,2],
 "dc/de3/structboss__isalien.html":[7,0,572],
 "dc/de3/structboss__isalien.html#a4995c18e2baa62d05717617d0b1e3529":[7,0,572,5],
 "dc/de3/structboss__isalien.html#a6544b5eb398eb2fc9cae05709e4a5cc1":[7,0,572,2],
@@ -242,12 +249,5 @@ var NAVTREEINDEX349 =
 "dc/de8/classBattlegroundIC.html#abfa82175f6e7b461ffccdf4cd300f296":[7,0,346,22],
 "dc/de8/classBattlegroundIC.html#ac0682d6c6402a7aed48f84f9e06a711b":[7,0,346,0],
 "dc/de8/classBattlegroundIC.html#ac162b3728f73db66fbb4d65386a89c01":[7,0,346,11],
-"dc/de8/classBattlegroundIC.html#ac3c83db80c206b44b90d89fb564fba5b":[7,0,346,3],
-"dc/de8/classBattlegroundIC.html#ac3d7672be3cc735fe5fa945319a0898d":[7,0,346,9],
-"dc/de8/classBattlegroundIC.html#ad203c33c38957ade34c92e9cd5cd82b7":[7,0,346,14],
-"dc/de8/classBattlegroundIC.html#adfd90a35c05adc8e90d2b0436f20cf1e":[7,0,346,27],
-"dc/de8/classBattlegroundIC.html#ae204028276abbb1bb5078f8b6a7cd4c2":[7,0,346,33],
-"dc/de8/classBattlegroundIC.html#aeeb3658296da924c44c18894345a2677":[7,0,346,20],
-"dc/de8/classBattlegroundIC.html#aef6e20f484cd944aa2a6e4d64859fae3":[7,0,346,24],
-"dc/de8/classBattlegroundIC.html#afb1666fc8e9675f8807000fd66c25bb2":[7,0,346,1]
+"dc/de8/classBattlegroundIC.html#ac3c83db80c206b44b90d89fb564fba5b":[7,0,346,3]
 };

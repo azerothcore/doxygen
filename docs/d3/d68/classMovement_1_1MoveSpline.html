@@ -177,6 +177,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a0ae53158f6b2d3ed43d66d6b5ee21643"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3a545d6194fd1684261a75545ec6a171" id="r_a3a545d6194fd1684261a75545ec6a171"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html#a3a545d6194fd1684261a75545ec6a171">isFalling</a> () const</td></tr>
 <tr class="separator:a3a545d6194fd1684261a75545ec6a171"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b4f9ed43cb5b5b490c69351625514ca" id="r_a7b4f9ed43cb5b5b490c69351625514ca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html#a7b4f9ed43cb5b5b490c69351625514ca">isParabolic</a> () const</td></tr>
+<tr class="separator:a7b4f9ed43cb5b5b490c69351625514ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d2e1acb8c212d36db0e62f294b7af4c" id="r_a4d2e1acb8c212d36db0e62f294b7af4c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4d2e1acb8c212d36db0e62f294b7af4c">isBoarding</a> () const</td></tr>
 <tr class="separator:a4d2e1acb8c212d36db0e62f294b7af4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a75c3c093ade5d45a92f7d777e572c5" id="r_a5a75c3c093ade5d45a92f7d777e572c5"><td class="memItemLeft" align="right" valign="top">Vector3&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html#a5a75c3c093ade5d45a92f7d777e572c5">FinalDestination</a> () const</td></tr>
@@ -331,7 +333,7 @@ Friends</h2></td></tr>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_aac49274b3aaae247ad398b0159e7033c"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#aac49274b3aaae247ad398b0159e7033c">Movement::MoveSpline::point_Idx</a></div><div class="ttdeci">int32 point_Idx</div><div class="ttdef"><b>Definition</b> MoveSpline.h:69</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_abab76396311d0e6f1057ccb88739b865"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#abab76396311d0e6f1057ccb88739b865">Movement::MoveSpline::m_Id</a></div><div class="ttdeci">uint32 m_Id</div><div class="ttdef"><b>Definition</b> MoveSpline.h:57</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_ae4f7636760ddc72da3daeaeff76f34de"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">Movement::MoveSpline::splineflags</a></div><div class="ttdeci">MoveSplineFlag splineflags</div><div class="ttdef"><b>Definition</b> MoveSpline.h:59</div></div>
-<div class="ttc" id="aclassMovement_1_1MoveSpline_html_ae68059cf60cd9e73e124d0fd7066c385"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#ae68059cf60cd9e73e124d0fd7066c385">Movement::MoveSpline::onTransport</a></div><div class="ttdeci">bool onTransport</div><div class="ttdef"><b>Definition</b> MoveSpline.h:132</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_ae68059cf60cd9e73e124d0fd7066c385"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#ae68059cf60cd9e73e124d0fd7066c385">Movement::MoveSpline::onTransport</a></div><div class="ttdeci">bool onTransport</div><div class="ttdef"><b>Definition</b> MoveSpline.h:133</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_af5cf0a38c59f295bbf89e68e139ce687"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#af5cf0a38c59f295bbf89e68e139ce687">Movement::MoveSpline::initialOrientation</a></div><div class="ttdeci">float initialOrientation</div><div class="ttdef"><b>Definition</b> MoveSpline.h:66</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_af80a7f21ed339e75e55d83670d058ef1"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#af80a7f21ed339e75e55d83670d058ef1">Movement::MoveSpline::point_Idx_offset</a></div><div class="ttdeci">int32 point_Idx_offset</div><div class="ttdef"><b>Definition</b> MoveSpline.h:70</div></div>
 </div><!-- fragment -->
@@ -575,7 +577,7 @@ Friends</h2></td></tr>
 <div class="ttc" id="aclassMovement_1_1SplineBase_html_aec270291a46b401ba59f367a94eaf565"><div class="ttname"><a href="../../d4/d2d/classMovement_1_1SplineBase.html#aec270291a46b401ba59f367a94eaf565">Movement::SplineBase::getPointCount</a></div><div class="ttdeci">index_type getPointCount() const</div><div class="ttdef"><b>Definition</b> Spline.h:116</div></div>
 <div class="ttc" id="astructUpdateResult_html"><div class="ttname"><a href="../../d0/d0e/structUpdateResult.html">UpdateResult</a></div><div class="ttdef"><b>Definition</b> UpdateFetcher.h:30</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00088">Duration()</a>, <a class="el" href="../../#l00128">Movement::MoveSplineFlag::enter_cycle</a>, <a class="el" href="../../#l00055">facing</a>, <a class="el" href="../../#l00120">Finalized()</a>, <a class="el" href="../../#l00107">Movement::SplineBase::first()</a>, <a class="el" href="../../#l00116">Movement::SplineBase::getPointCount()</a>, <a class="el" href="../../#l00115">Movement::SplineBase::getPoints()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00066">initialOrientation</a>, <a class="el" href="../../#l00112">Movement::SplineBase::isCyclic()</a>, <a class="el" href="../../#l00108">Movement::SplineBase::last()</a>, <a class="el" href="../../#l00057">m_Id</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, <a class="el" href="../../#l00132">onTransport</a>, <a class="el" href="../../#l00069">point_Idx</a>, <a class="el" href="../../#l00070">point_Idx_offset</a>, <a class="el" href="../../#l00046">Result_Arrived</a>, <a class="el" href="../../#l00049">Result_JustArrived</a>, <a class="el" href="../../#l00047">Result_NextCycle</a>, <a class="el" href="../../#l00048">Result_NextSegment</a>, <a class="el" href="../../#l00045">Result_None</a>, <a class="el" href="../../#l00083">segment_time_elapsed()</a>, <a class="el" href="../../#l00053">spline</a>, <a class="el" href="../../#l00059">splineflags</a>, and <a class="el" href="../../#l00061">time_passed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00088">Duration()</a>, <a class="el" href="../../#l00128">Movement::MoveSplineFlag::enter_cycle</a>, <a class="el" href="../../#l00055">facing</a>, <a class="el" href="../../#l00120">Finalized()</a>, <a class="el" href="../../#l00107">Movement::SplineBase::first()</a>, <a class="el" href="../../#l00116">Movement::SplineBase::getPointCount()</a>, <a class="el" href="../../#l00115">Movement::SplineBase::getPoints()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00066">initialOrientation</a>, <a class="el" href="../../#l00112">Movement::SplineBase::isCyclic()</a>, <a class="el" href="../../#l00108">Movement::SplineBase::last()</a>, <a class="el" href="../../#l00057">m_Id</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, <a class="el" href="../../#l00133">onTransport</a>, <a class="el" href="../../#l00069">point_Idx</a>, <a class="el" href="../../#l00070">point_Idx_offset</a>, <a class="el" href="../../#l00046">Result_Arrived</a>, <a class="el" href="../../#l00049">Result_JustArrived</a>, <a class="el" href="../../#l00047">Result_NextCycle</a>, <a class="el" href="../../#l00048">Result_NextSegment</a>, <a class="el" href="../../#l00045">Result_None</a>, <a class="el" href="../../#l00083">segment_time_elapsed()</a>, <a class="el" href="../../#l00053">spline</a>, <a class="el" href="../../#l00059">splineflags</a>, and <a class="el" href="../../#l00061">time_passed</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00110">updateState()</a>, and <a class="el" href="../../#l00102">updateState()</a>.</p>
 
@@ -609,12 +611,12 @@ Friends</h2></td></tr>
 <div class="line"><span class="lineno">   84</span>        <span class="keywordtype">float</span> final_z = <a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a5a75c3c093ade5d45a92f7d777e572c5">FinalDestination</a>().z;</div>
 <div class="line"><span class="lineno">   85</span>        el = std::max(z_now, final_z);</div>
 <div class="line"><span class="lineno">   86</span>    }</div>
-<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a5a75c3c093ade5d45a92f7d777e572c5"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a5a75c3c093ade5d45a92f7d777e572c5">Movement::MoveSpline::FinalDestination</a></div><div class="ttdeci">Vector3 FinalDestination() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:124</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a5a75c3c093ade5d45a92f7d777e572c5"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a5a75c3c093ade5d45a92f7d777e572c5">Movement::MoveSpline::FinalDestination</a></div><div class="ttdeci">Vector3 FinalDestination() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:125</div></div>
 <div class="ttc" id="aclassMovement_1_1SplineBase_html_a9bc79d2c5d81db22c95d51b449343b41"><div class="ttname"><a href="../../d4/d2d/classMovement_1_1SplineBase.html#a9bc79d2c5d81db22c95d51b449343b41">Movement::SplineBase::getPoint</a></div><div class="ttdeci">Vector3 const &amp; getPoint(index_type i) const</div><div class="ttdef"><b>Definition</b> Spline.h:117</div></div>
 <div class="ttc" id="anamespaceMovement_html_a87260372150c8322b45e75bfaa445f14"><div class="ttname"><a href="../../db/db7/namespaceMovement.html#a87260372150c8322b45e75bfaa445f14">Movement::computeFallElevation</a></div><div class="ttdeci">float computeFallElevation(float t_passed, bool isSafeFall, float start_velocity=0.0f)</div><div class="ttdef"><b>Definition</b> MovementUtil.cpp:60</div></div>
 <div class="ttc" id="anamespaceMovement_html_aefc83834e7badc5f8450322da9567bd6"><div class="ttname"><a href="../../db/db7/namespaceMovement.html#aefc83834e7badc5f8450322da9567bd6">Movement::MSToSec</a></div><div class="ttdeci">float MSToSec(uint32 ms)</div><div class="ttdef"><b>Definition</b> MovementTypedefs.h:41</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00060">Movement::computeFallElevation()</a>, <a class="el" href="../../#l00124">FinalDestination()</a>, <a class="el" href="../../#l00107">Movement::SplineBase::first()</a>, <a class="el" href="../../#l00117">Movement::SplineBase::getPoint()</a>, <a class="el" href="../../#l00041">Movement::MSToSec()</a>, <a class="el" href="../../#l00053">spline</a>, and <a class="el" href="../../#l00061">time_passed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">Movement::computeFallElevation()</a>, <a class="el" href="../../#l00125">FinalDestination()</a>, <a class="el" href="../../#l00107">Movement::SplineBase::first()</a>, <a class="el" href="../../#l00117">Movement::SplineBase::getPoint()</a>, <a class="el" href="../../#l00041">Movement::MSToSec()</a>, <a class="el" href="../../#l00053">spline</a>, and <a class="el" href="../../#l00061">time_passed</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00026">ComputePosition()</a>.</p>
 
@@ -769,7 +771,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  125</span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#ab5f5e3287587a37b25f1cab033e5ff6b">Initialized</a>() ? <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#a9bc79d2c5d81db22c95d51b449343b41">getPoint</a>(<a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#aac49274b3aaae247ad398b0159e7033c">point_Idx</a> + 1) : Vector3(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#ab5f5e3287587a37b25f1cab033e5ff6b">Initialized</a>() ? <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#a9bc79d2c5d81db22c95d51b449343b41">getPoint</a>(<a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#aac49274b3aaae247ad398b0159e7033c">point_Idx</a> + 1) : Vector3(); }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00117">Movement::SplineBase::getPoint()</a>, <a class="el" href="../../#l00097">Initialized()</a>, <a class="el" href="../../#l00069">point_Idx</a>, and <a class="el" href="../../#l00053">spline</a>.</p>
 
@@ -857,7 +859,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  124</span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#ab5f5e3287587a37b25f1cab033e5ff6b">Initialized</a>() ? <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#a9bc79d2c5d81db22c95d51b449343b41">getPoint</a>(<a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#ac9b6a775702923a14230b1818843be7e">last</a>()) : Vector3(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  125</span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#ab5f5e3287587a37b25f1cab033e5ff6b">Initialized</a>() ? <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#a9bc79d2c5d81db22c95d51b449343b41">getPoint</a>(<a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#ac9b6a775702923a14230b1818843be7e">last</a>()) : Vector3(); }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00117">Movement::SplineBase::getPoint()</a>, <a class="el" href="../../#l00097">Initialized()</a>, <a class="el" href="../../#l00108">Movement::SplineBase::last()</a>, and <a class="el" href="../../#l00053">spline</a>.</p>
 
@@ -891,7 +893,7 @@ Friends</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00116">Movement::MoveSplineFlag::done</a>, and <a class="el" href="../../#l00059">splineflags</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00076">HomeMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00370">WaypointMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00052">FormationMovementGenerator::DoUpdate()</a>, <a class="el" href="../../#l00292">RandomMovementGenerator&lt; T &gt;::DoUpdate()</a>, <a class="el" href="../../#l03518">Creature::FocusTarget()</a>, <a class="el" href="../../#l01159">MotionMaster::GetDestination()</a>, <a class="el" href="../../#l00480">GetTargetSpeedInMotion()</a>, <a class="el" href="../../#l01360">WorldSession::HandleSetRaidDifficultyOpcode()</a>, <a class="el" href="../../#l15827">Unit::IsFalling()</a>, <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00121">FormationMovementGenerator::LaunchMovement()</a>, <a class="el" href="../../#l00103">boss_captain_skarloc::MovementInform()</a>, <a class="el" href="../../#l00305">boss_alar::MovementInform()</a>, <a class="el" href="../../#l01546">npc_hor_lich_king::MovementInform()</a>, <a class="el" href="../../#l01830">npc_hor_leader_second::npc_hor_leader_secondAI::MovementInform()</a>, <a class="el" href="../../#l00415">boss_skadi_grauf::boss_skadi_graufAI::MovementInform()</a>, <a class="el" href="../../#l00489">npc_freed_protodrake::npc_freed_protodrakeAI::MovementInform()</a>, <a class="el" href="../../#l00667">SmartAI::MovepointReached()</a>, <a class="el" href="../../#l00737">Unit::SendFlightSplineSyncUpdate()</a>, <a class="el" href="../../#l00211">WaypointMovementGenerator&lt; Creature &gt;::StartMove()</a>, <a class="el" href="../../#l00130">Movement::MoveSplineInit::Stop()</a>, <a class="el" href="../../#l12873">Unit::StopMoving()</a>, <a class="el" href="../../#l00361">EffectMovementGenerator::Update()</a>, <a class="el" href="../../#l00240">npc_escortAI::UpdateAI()</a>, <a class="el" href="../../#l00457">SmartAI::UpdatePath()</a>, <a class="el" href="../../#l00748">Unit::UpdateSplineMovement()</a>, <a class="el" href="../../#l00557">WaypointMovementGenerator&lt; Creature &gt;::UpdateWaypointState()</a>, and <a class="el" href="../../#l00608">WorldSession::VerifyMovementInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00076">HomeMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00370">WaypointMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00052">FormationMovementGenerator::DoUpdate()</a>, <a class="el" href="../../#l00292">RandomMovementGenerator&lt; T &gt;::DoUpdate()</a>, <a class="el" href="../../#l03518">Creature::FocusTarget()</a>, <a class="el" href="../../#l01159">MotionMaster::GetDestination()</a>, <a class="el" href="../../#l00480">GetTargetSpeedInMotion()</a>, <a class="el" href="../../#l01360">WorldSession::HandleSetRaidDifficultyOpcode()</a>, <a class="el" href="../../#l15829">Unit::IsFalling()</a>, <a class="el" href="../../#l15835">Unit::IsOnParabolicSpline()</a>, <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00121">FormationMovementGenerator::LaunchMovement()</a>, <a class="el" href="../../#l00103">boss_captain_skarloc::MovementInform()</a>, <a class="el" href="../../#l00305">boss_alar::MovementInform()</a>, <a class="el" href="../../#l01546">npc_hor_lich_king::MovementInform()</a>, <a class="el" href="../../#l01830">npc_hor_leader_second::npc_hor_leader_secondAI::MovementInform()</a>, <a class="el" href="../../#l00415">boss_skadi_grauf::boss_skadi_graufAI::MovementInform()</a>, <a class="el" href="../../#l00489">npc_freed_protodrake::npc_freed_protodrakeAI::MovementInform()</a>, <a class="el" href="../../#l00667">SmartAI::MovepointReached()</a>, <a class="el" href="../../#l00737">Unit::SendFlightSplineSyncUpdate()</a>, <a class="el" href="../../#l00211">WaypointMovementGenerator&lt; Creature &gt;::StartMove()</a>, <a class="el" href="../../#l00130">Movement::MoveSplineInit::Stop()</a>, <a class="el" href="../../#l12875">Unit::StopMoving()</a>, <a class="el" href="../../#l00361">EffectMovementGenerator::Update()</a>, <a class="el" href="../../#l00240">npc_escortAI::UpdateAI()</a>, <a class="el" href="../../#l00457">SmartAI::UpdatePath()</a>, <a class="el" href="../../#l00748">Unit::UpdateSplineMovement()</a>, <a class="el" href="../../#l00557">WaypointMovementGenerator&lt; Creature &gt;::UpdateWaypointState()</a>, and <a class="el" href="../../#l00608">WorldSession::VerifyMovementInfo()</a>.</p>
 
 </div>
 </div>
@@ -917,7 +919,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  130</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ae13bafb8520acdabcb3537bac59a22bf">animId</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  131</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ae13bafb8520acdabcb3537bac59a22bf">animId</a>; }</div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineFlag_html_ae13bafb8520acdabcb3537bac59a22bf"><div class="ttname"><a href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ae13bafb8520acdabcb3537bac59a22bf">Movement::MoveSplineFlag::animId</a></div><div class="ttdeci">uint8 animId</div><div class="ttdef"><b>Definition</b> MoveSplineFlag.h:115</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00115">Movement::MoveSplineFlag::animId</a>, and <a class="el" href="../../#l00059">splineflags</a>.</p>
@@ -1008,7 +1010,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  129</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a61a40ce0b6ea77a9af8604e6ee99bbf6">animation</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a61a40ce0b6ea77a9af8604e6ee99bbf6">animation</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">Movement::MoveSplineFlag::animation</a>, and <a class="el" href="../../#l00059">splineflags</a>.</p>
 
@@ -1038,13 +1040,13 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  135</span>        {</div>
-<div class="line"><span class="lineno">  136</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a43b26a2cb5d7047054b6bdbd35e170e1">time_passed</a> &gt; 0;</div>
-<div class="line"><span class="lineno">  137</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  136</span>        {</div>
+<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a43b26a2cb5d7047054b6bdbd35e170e1">time_passed</a> &gt; 0;</div>
+<div class="line"><span class="lineno">  138</span>        }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00061">time_passed</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l12873">Unit::StopMoving()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l12875">Unit::StopMoving()</a>.</p>
 
 </div>
 </div>
@@ -1206,7 +1208,7 @@ Friends</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00110">Movement::SplineBase::empty()</a>, and <a class="el" href="../../#l00053">spline</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00125">CurrentDestination()</a>, <a class="el" href="../../#l00124">FinalDestination()</a>, <a class="el" href="../../#l15827">Unit::IsFalling()</a>, <a class="el" href="../../#l16663">Unit::SendMovementFeatherFall()</a>, <a class="el" href="../../#l16672">Unit::SendMovementHover()</a>, <a class="el" href="../../#l16654">Unit::SendMovementWaterWalking()</a>, <a class="el" href="../../#l00748">Unit::UpdateSplineMovement()</a>, <a class="el" href="../../#l00110">updateState()</a>, and <a class="el" href="../../#l00102">updateState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00126">CurrentDestination()</a>, <a class="el" href="../../#l00125">FinalDestination()</a>, <a class="el" href="../../#l15829">Unit::IsFalling()</a>, <a class="el" href="../../#l15835">Unit::IsOnParabolicSpline()</a>, <a class="el" href="../../#l16674">Unit::SendMovementFeatherFall()</a>, <a class="el" href="../../#l16683">Unit::SendMovementHover()</a>, <a class="el" href="../../#l16665">Unit::SendMovementWaterWalking()</a>, <a class="el" href="../../#l00748">Unit::UpdateSplineMovement()</a>, <a class="el" href="../../#l00110">updateState()</a>, and <a class="el" href="../../#l00102">updateState()</a>.</p>
 
 </div>
 </div>
@@ -1232,7 +1234,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  123</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ac97b23b384f19ad3bc1c2c1d19ed00b9">transportEnter</a> || <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a97620545940bb4eebec41d3fd5085340">transportExit</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  124</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ac97b23b384f19ad3bc1c2c1d19ed00b9">transportEnter</a> || <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a97620545940bb4eebec41d3fd5085340">transportExit</a>; }</div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineFlag_html_a97620545940bb4eebec41d3fd5085340"><div class="ttname"><a href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a97620545940bb4eebec41d3fd5085340">Movement::MoveSplineFlag::transportExit</a></div><div class="ttdeci">bool transportExit</div><div class="ttdef"><b>Definition</b> MoveSplineFlag.h:132</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineFlag_html_ac97b23b384f19ad3bc1c2c1d19ed00b9"><div class="ttname"><a href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#ac97b23b384f19ad3bc1c2c1d19ed00b9">Movement::MoveSplineFlag::transportEnter</a></div><div class="ttdeci">bool transportEnter</div><div class="ttdef"><b>Definition</b> MoveSplineFlag.h:131</div></div>
 </div><!-- fragment -->
@@ -1299,7 +1301,37 @@ Friends</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00117">Movement::MoveSplineFlag::falling</a>, and <a class="el" href="../../#l00059">splineflags</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00371">EffectMovementGenerator::Finalize()</a>, and <a class="el" href="../../#l15827">Unit::IsFalling()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00371">EffectMovementGenerator::Finalize()</a>, and <a class="el" href="../../#l15829">Unit::IsFalling()</a>.</p>
+
+</div>
+</div>
+<a id="a7b4f9ed43cb5b5b490c69351625514ca" name="a7b4f9ed43cb5b5b490c69351625514ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b4f9ed43cb5b5b490c69351625514ca">&#9670;&#160;</a></span>isParabolic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Movement::MoveSpline::isParabolic </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  123</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae4f7636760ddc72da3daeaeff76f34de">splineflags</a>.<a class="code hl_variable" href="../../db/d9d/classMovement_1_1MoveSplineFlag.html#a002f305e30b1ab1b8737396204faf06d">parabolic</a>; }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00119">Movement::MoveSplineFlag::parabolic</a>, and <a class="el" href="../../#l00059">splineflags</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l15835">Unit::IsOnParabolicSpline()</a>.</p>
 
 </div>
 </div>
@@ -1325,7 +1357,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  127</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#ac9b6a775702923a14230b1818843be7e">last</a>() - 1; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  128</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#a94a0255f355fadbaee5314a548a90882">spline</a>.<a class="code hl_function" href="../../d4/d2d/classMovement_1_1SplineBase.html#ac9b6a775702923a14230b1818843be7e">last</a>() - 1; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00108">Movement::SplineBase::last()</a>, and <a class="el" href="../../#l00053">spline</a>.</p>
 
@@ -1762,7 +1794,7 @@ template&lt;class UpdateHandler &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00090">_currentSplineIdx()</a>, <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00125">CurrentDestination()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, and <a class="el" href="../../#l00325">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00090">_currentSplineIdx()</a>, <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00126">CurrentDestination()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, and <a class="el" href="../../#l00325">ToString()</a>.</p>
 
 </div>
 </div>
@@ -1810,7 +1842,7 @@ template&lt;class UpdateHandler &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00089">_Spline()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00081">computeFallElevation()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00125">CurrentDestination()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00088">Duration()</a>, <a class="el" href="../../#l00124">FinalDestination()</a>, <a class="el" href="../../#l00077">getPath()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00097">Initialized()</a>, <a class="el" href="../../#l00127">MaxPathIdx()</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, <a class="el" href="../../#l00325">ToString()</a>, <a class="el" href="../../#l00043">Movement::PacketBuilder::WriteCommonMonsterMovePart()</a>, <a class="el" href="../../#l00150">Movement::PacketBuilder::WriteCreate()</a>, and <a class="el" href="../../#l00133">Movement::PacketBuilder::WriteMonsterMove()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00089">_Spline()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00081">computeFallElevation()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00126">CurrentDestination()</a>, <a class="el" href="../../#l00353">currentPathIdx()</a>, <a class="el" href="../../#l00088">Duration()</a>, <a class="el" href="../../#l00125">FinalDestination()</a>, <a class="el" href="../../#l00077">getPath()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00097">Initialized()</a>, <a class="el" href="../../#l00128">MaxPathIdx()</a>, <a class="el" href="../../#l00082">next_timestamp()</a>, <a class="el" href="../../#l00325">ToString()</a>, <a class="el" href="../../#l00043">Movement::PacketBuilder::WriteCommonMonsterMovePart()</a>, <a class="el" href="../../#l00150">Movement::PacketBuilder::WriteCreate()</a>, and <a class="el" href="../../#l00133">Movement::PacketBuilder::WriteMonsterMove()</a>.</p>
 
 </div>
 </div>
@@ -1834,7 +1866,7 @@ template&lt;class UpdateHandler &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00093">_Interrupt()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00120">Finalized()</a>, <a class="el" href="../../#l00130">GetAnimationType()</a>, <a class="el" href="../../#l00129">HasAnimation()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00123">isBoarding()</a>, <a class="el" href="../../#l00121">isCyclic()</a>, <a class="el" href="../../#l00122">isFalling()</a>, <a class="el" href="../../#l00193">MoveSpline()</a>, <a class="el" href="../../#l00325">ToString()</a>, <a class="el" href="../../#l00043">Movement::PacketBuilder::WriteCommonMonsterMovePart()</a>, <a class="el" href="../../#l00150">Movement::PacketBuilder::WriteCreate()</a>, and <a class="el" href="../../#l00133">Movement::PacketBuilder::WriteMonsterMove()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00093">_Interrupt()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00120">Finalized()</a>, <a class="el" href="../../#l00131">GetAnimationType()</a>, <a class="el" href="../../#l00130">HasAnimation()</a>, <a class="el" href="../../#l00122">init_spline()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00124">isBoarding()</a>, <a class="el" href="../../#l00121">isCyclic()</a>, <a class="el" href="../../#l00122">isFalling()</a>, <a class="el" href="../../#l00123">isParabolic()</a>, <a class="el" href="../../#l00193">MoveSpline()</a>, <a class="el" href="../../#l00325">ToString()</a>, <a class="el" href="../../#l00043">Movement::PacketBuilder::WriteCommonMonsterMovePart()</a>, <a class="el" href="../../#l00150">Movement::PacketBuilder::WriteCreate()</a>, and <a class="el" href="../../#l00133">Movement::PacketBuilder::WriteMonsterMove()</a>.</p>
 
 </div>
 </div>
@@ -1858,7 +1890,7 @@ template&lt;class UpdateHandler &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00081">computeFallElevation()</a>, <a class="el" href="../../#l00068">computeParabolicElevation()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00134">HasStarted()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00083">segment_time_elapsed()</a>, <a class="el" href="../../#l00086">timeElapsed()</a>, <a class="el" href="../../#l00087">timePassed()</a>, and <a class="el" href="../../#l00325">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00346">_Finalize()</a>, <a class="el" href="../../#l00245">_updateState()</a>, <a class="el" href="../../#l00081">computeFallElevation()</a>, <a class="el" href="../../#l00068">computeParabolicElevation()</a>, <a class="el" href="../../#l00026">ComputePosition()</a>, <a class="el" href="../../#l00135">HasStarted()</a>, <a class="el" href="../../#l00157">Initialize()</a>, <a class="el" href="../../#l00083">segment_time_elapsed()</a>, <a class="el" href="../../#l00086">timeElapsed()</a>, <a class="el" href="../../#l00087">timePassed()</a>, and <a class="el" href="../../#l00325">ToString()</a>.</p>
 
 </div>
 </div>
@@ -1944,7 +1976,7 @@ template&lt;class UpdateHandler &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/db7/namespaceMovement.html">Movement</a></li><li class="navelem"><a class="el" href="../../d3/d68/classMovement_1_1MoveSpline.html">MoveSpline</a></li>
-    <li class="footer">Generated on Sun Dec 13 2026 20:48:38 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 15 2026 00:16:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

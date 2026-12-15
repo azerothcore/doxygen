@@ -1,5 +1,7 @@
 var NAVTREEINDEX138 =
 {
+"d4/d81/boss__faction__champions_8cpp.html#a56c1214827bef61a3d4eaf1af46578deaac1aad92f2be5a57f8c50e5d4b830523":[8,0,0,0,1,3,5,2,1,1,42,3],
+"d4/d81/boss__faction__champions_8cpp.html#a58979fa31408352fd96d63a25a25606d":[8,0,0,0,1,3,5,2,1,1,62],
 "d4/d81/boss__faction__champions_8cpp.html#a58979fa31408352fd96d63a25a25606da9e275d90f20b9a52cc5cc9dff6b1619a":[8,0,0,0,1,3,5,2,1,1,62,0],
 "d4/d81/boss__faction__champions_8cpp.html#a58979fa31408352fd96d63a25a25606dab957d7e6b9a51a2dfbae606e9ae5b9a5":[8,0,0,0,1,3,5,2,1,1,62,1],
 "d4/d81/boss__faction__champions_8cpp.html#a614bd92e0d3264094b14ef3b496c4b32":[8,0,0,0,1,3,5,2,1,1,44],
@@ -127,16 +129,16 @@ var NAVTREEINDEX138 =
 "d4/d81/boss__faction__champions_8cpp.html#ae6505c16cfad7b2cf2585553de27ae1aad680497fcd797bb333d73b772a1255c8":[8,0,0,0,1,3,5,2,1,1,43,3],
 "d4/d81/boss__faction__champions_8cpp.html#ae6505c16cfad7b2cf2585553de27ae1aaf7620485f601407e9d37d1924c7dc473":[8,0,0,0,1,3,5,2,1,1,43,0],
 "d4/d81/boss__faction__champions_8cpp.html#ae6505c16cfad7b2cf2585553de27ae1aaffdfb7a077825dc6792fbc0da351e871":[8,0,0,0,1,3,5,2,1,1,43,4],
-"d4/d81/classspell__yogg__saron__insane__aura.html":[7,0,4506],
-"d4/d81/classspell__yogg__saron__insane__aura.html#a0e2113cd165f9f6ce88ba6eea9034806":[7,0,4506,0],
-"d4/d81/classspell__yogg__saron__insane__aura.html#a5fb0837417b915676549370cc76c477d":[7,0,4506,1],
-"d4/d81/classspell__yogg__saron__insane__aura.html#a7f1844fded6ad112cc99d33f52e0799c":[7,0,4506,2],
-"d4/d81/structTransportAnimationEntry.html":[7,0,4666],
-"d4/d81/structTransportAnimationEntry.html#a67c279b26cebd8e5c81c36576b145af6":[7,0,4666,3],
-"d4/d81/structTransportAnimationEntry.html#a680689c57479a2cc1ec72ab97204d3e7":[7,0,4666,4],
-"d4/d81/structTransportAnimationEntry.html#a859d25b3c11839ad7e37facd40dc79df":[7,0,4666,1],
-"d4/d81/structTransportAnimationEntry.html#a8fbd166503396e33a4ad77448bf307ea":[7,0,4666,2],
-"d4/d81/structTransportAnimationEntry.html#ab94639ba8e26b215ebd31163967574d3":[7,0,4666,0],
+"d4/d81/classspell__yogg__saron__insane__aura.html":[7,0,4507],
+"d4/d81/classspell__yogg__saron__insane__aura.html#a0e2113cd165f9f6ce88ba6eea9034806":[7,0,4507,0],
+"d4/d81/classspell__yogg__saron__insane__aura.html#a5fb0837417b915676549370cc76c477d":[7,0,4507,1],
+"d4/d81/classspell__yogg__saron__insane__aura.html#a7f1844fded6ad112cc99d33f52e0799c":[7,0,4507,2],
+"d4/d81/structTransportAnimationEntry.html":[7,0,4667],
+"d4/d81/structTransportAnimationEntry.html#a67c279b26cebd8e5c81c36576b145af6":[7,0,4667,3],
+"d4/d81/structTransportAnimationEntry.html#a680689c57479a2cc1ec72ab97204d3e7":[7,0,4667,4],
+"d4/d81/structTransportAnimationEntry.html#a859d25b3c11839ad7e37facd40dc79df":[7,0,4667,1],
+"d4/d81/structTransportAnimationEntry.html#a8fbd166503396e33a4ad77448bf307ea":[7,0,4667,2],
+"d4/d81/structTransportAnimationEntry.html#ab94639ba8e26b215ebd31163967574d3":[7,0,4667,0],
 "d4/d82/classspell__blight__worm__ingest.html":[7,0,2751],
 "d4/d82/classspell__blight__worm__ingest.html#a113216b272d0386f248a75bfcf30c6a3":[7,0,2751,1],
 "d4/d82/classspell__blight__worm__ingest.html#a5746fd6257dd10be58a61e0e8a2403be":[7,0,2751,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX138 =
 "d4/d8a/classBigNumber.html#a403fa21099799b07445aff3ba8d1fd7f":[7,0,378,28],
 "d4/d8a/classBigNumber.html#a42fb2a297879384c536282ff3a51ccb1":[7,0,378,2],
 "d4/d8a/classBigNumber.html#a434f19ba1bf3d2be577cef8f18f9624a":[7,0,378,44],
-"d4/d8a/classBigNumber.html#a4c73ea11d02eb8261dcbffafdf20a0dd":[7,0,378,39],
-"d4/d8a/classBigNumber.html#a4d51f906638c88c3a0ba30078b4b30e8":[7,0,378,3],
-"d4/d8a/classBigNumber.html#a51925260d8134756994a638e8b8d0ccd":[7,0,378,21]
+"d4/d8a/classBigNumber.html#a4c73ea11d02eb8261dcbffafdf20a0dd":[7,0,378,39]
 };

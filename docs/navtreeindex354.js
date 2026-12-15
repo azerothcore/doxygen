@@ -1,5 +1,12 @@
 var NAVTREEINDEX354 =
 {
+"dd/d27/classspell__mage__dragon__breath.html#a0158185a5c1c3b3d1d79f93bbb9c6fa7":[7,0,3667,0],
+"dd/d27/classspell__mage__dragon__breath.html#a50084bc759ee453a3f5552ca2e039de2":[7,0,3667,1],
+"dd/d27/classspell__mage__dragon__breath.html#ab79fcdd56767e0199b96d24d71bea452":[7,0,3667,2],
+"dd/d27/structSmartAction.html":[7,0,2645],
+"dd/d27/structSmartAction.html#a033767c66047cb24b21bbb97221d78aa":[7,0,2645,193],
+"dd/d27/structSmartAction.html#a04ef38fdb43231aa69107411cb76bb97":[7,0,2645,30],
+"dd/d27/structSmartAction.html#a04f69ae75cadfb519d09088bceac6f06":[7,0,2645,82],
 "dd/d27/structSmartAction.html#a05101b0d3040a7b36ef28c39fde8a296":[7,0,2645,300],
 "dd/d27/structSmartAction.html#a05bcbfe7e0c6e614d402b43684b014ed":[7,0,2645,271],
 "dd/d27/structSmartAction.html#a05f11cd190b23160cbfc77a9e9129d85":[7,0,2645,106],
@@ -242,12 +249,5 @@ var NAVTREEINDEX354 =
 "dd/d27/structSmartAction.html#acfdb8dbe79dee0d8558fe9e9f2070640":[7,0,2645,43],
 "dd/d27/structSmartAction.html#acfecd88a57f366350452dba7ccc11455":[7,0,2645,14],
 "dd/d27/structSmartAction.html#acff32c26bdfa92b6b99526b93624c376":[7,0,2645,73],
-"dd/d27/structSmartAction.html#ad03d88052bcb0053febb348db5f9df37":[7,0,2645,310],
-"dd/d27/structSmartAction.html#ad1e4934937d7cb1f10d8d9a2a35b276f":[7,0,2645,53],
-"dd/d27/structSmartAction.html#ad2c39246960bbd9d972982e82a983726":[7,0,2645,66],
-"dd/d27/structSmartAction.html#ad40d05e8ec57edbf7b2593074985d6e1":[7,0,2645,18],
-"dd/d27/structSmartAction.html#ad40dadf305cb9d81ed30747b63e7f7d0":[7,0,2645,57],
-"dd/d27/structSmartAction.html#ad464ffa89c3b0b601e87b7be11e29096":[7,0,2645,236],
-"dd/d27/structSmartAction.html#ad4d49b59eeb705afee52cf57fe05be9e":[7,0,2645,283],
-"dd/d27/structSmartAction.html#ad566b89053aa056e155f1805bcecf138":[7,0,2645,231]
+"dd/d27/structSmartAction.html#ad03d88052bcb0053febb348db5f9df37":[7,0,2645,310]
 };

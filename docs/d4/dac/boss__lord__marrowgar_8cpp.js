@@ -7,6 +7,7 @@ var boss__lord__marrowgar_8cpp =
     [ "npc_bone_spike", "d1/d95/classnpc__bone__spike.html", "d1/d95/classnpc__bone__spike" ],
     [ "npc_bone_spike::npc_bone_spikeAI", "de/d84/structnpc__bone__spike_1_1npc__bone__spikeAI.html", "de/d84/structnpc__bone__spike_1_1npc__bone__spikeAI" ],
     [ "spell_marrowgar_coldflame", "d8/df3/classspell__marrowgar__coldflame.html", "d8/df3/classspell__marrowgar__coldflame" ],
+    [ "spell_marrowgar_coldflame_damage", "db/d34/classspell__marrowgar__coldflame__damage.html", "db/d34/classspell__marrowgar__coldflame__damage" ],
     [ "spell_marrowgar_bone_spike_graveyard", "d8/d5a/classspell__marrowgar__bone__spike__graveyard.html", "d8/d5a/classspell__marrowgar__bone__spike__graveyard" ],
     [ "spell_marrowgar_coldflame_bonestorm", "d8/ddd/classspell__marrowgar__coldflame__bonestorm.html", "d8/ddd/classspell__marrowgar__coldflame__bonestorm" ],
     [ "spell_marrowgar_bone_storm", "d8/dd0/classspell__marrowgar__bone__storm.html", "d8/dd0/classspell__marrowgar__bone__storm" ],

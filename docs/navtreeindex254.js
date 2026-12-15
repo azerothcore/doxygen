@@ -1,5 +1,7 @@
 var NAVTREEINDEX254 =
 {
+"d9/d4d/classmisc__commandscript.html#a2a089b189d1dbc9b61da2a1fe1512a6d":[7,0,1562,5],
+"d9/d4d/classmisc__commandscript.html#a2a7c311cf73af55543e7cab409acdb09":[7,0,1562,60],
 "d9/d4d/classmisc__commandscript.html#a2ef3d2c57dc4d1d9c43b6c99ef535214":[7,0,1562,41],
 "d9/d4d/classmisc__commandscript.html#a2efa08fa367c12e1ab4dad7c3cd12c4c":[7,0,1562,52],
 "d9/d4d/classmisc__commandscript.html#a30f3357c756005a431b2c14cac504d85":[7,0,1562,56],
@@ -180,14 +182,15 @@ var NAVTREEINDEX254 =
 "d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da64663f4646781c9c0110838b905daa23":[8,0,0,0,1,2,3,0,15,10,0],
 "d9/d55/UnitAI_8h.html#a482ee472018cb5f0e11addaabad35c3da8a65bf968cbf5bef0f097c4f6cc842c0":[8,0,0,0,1,2,3,0,15,10,1],
 "d9/d55/UnitAI_8h.html#afbd9552e4d9ae2fb45fe846c8e9775cf":[8,0,0,0,1,2,3,0,15,9],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html":[7,0,4114],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a1e53dfab9d98846d404ea7f57555c941":[7,0,4114,3],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a2280ebe1a928d0962c7f67e22405db18":[7,0,4114,2],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a6ed3efbadf6936d9c2f81ab1b97595ab":[7,0,4114,4],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a7dbe609ad8ced19cfa2b5625ed2a3923":[7,0,4114,1],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a9baf177530d3096f06e8f37220cfb0fa":[7,0,4114,6],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#ad371bd41e4653c0a8b729321dbc830a1":[7,0,4114,5],
-"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#af7ed59bccd5a9db04e37753e813377b6":[7,0,4114,0],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html":[7,0,4115],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a164ec18807a192adcf203b045b63c02e":[7,0,4115,0],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a1e53dfab9d98846d404ea7f57555c941":[7,0,4115,4],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a2280ebe1a928d0962c7f67e22405db18":[7,0,4115,3],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a6ed3efbadf6936d9c2f81ab1b97595ab":[7,0,4115,5],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a7dbe609ad8ced19cfa2b5625ed2a3923":[7,0,4115,2],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#a9baf177530d3096f06e8f37220cfb0fa":[7,0,4115,7],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#ad371bd41e4653c0a8b729321dbc830a1":[7,0,4115,6],
+"d9/d55/classspell__rog__tricks__of__the__trade__aura.html#af7ed59bccd5a9db04e37753e813377b6":[7,0,4115,1],
 "d9/d55/structCreatureAIFactory.html":[7,0,953],
 "d9/d55/structCreatureAIFactory.html#a978af64c2793b92ee2fe57763500f8d9":[7,0,953,0],
 "d9/d55/structCreatureAIFactory.html#ab5f691811cc23c5079a7a0a7f3503638":[7,0,953,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX254 =
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#ae17340753f10e9baf05d5c98f65ba3c4":[7,0,1392,0,8],
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#aee6f1d6fa646db6416096ed999d1311b":[7,0,1392,0,10],
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#af1c71f0d0536ad464e6dafade0d02130":[7,0,1392,0,25],
-"d9/d59/boss__vaelastrasz_8cpp.html":[8,0,0,0,1,3,2,1,2,8],
-"d9/d59/boss__vaelastrasz_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,2,1,2,8,4],
-"d9/d59/boss__vaelastrasz_8cpp.html#a16774215bba3b38580ea51987d64cff1a0679c966acb6fbb2bcc4507b1b95368a":[8,0,0,0,1,3,2,1,2,8,4,1],
-"d9/d59/boss__vaelastrasz_8cpp.html#a16774215bba3b38580ea51987d64cff1a11df6e5fae69ca5212a2fe4b803bae82":[8,0,0,0,1,3,2,1,2,8,4,2]
+"d9/d59/boss__vaelastrasz_8cpp.html":[8,0,0,0,1,3,2,1,2,8]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX202 =
 {
+"d7/d1b/gundrak_8h.html#af5baa506e65b4caa6be6d1c6661dfe63a4d6384c29b6e14d0308fc0240c2afabe":[8,0,0,0,1,3,5,5,5,4,1],
+"d7/d1b/gundrak_8h.html#af5baa506e65b4caa6be6d1c6661dfe63a6c2628ab4e3a8aa192d2ff8685f8066d":[8,0,0,0,1,3,5,5,5,4,3],
 "d7/d1b/gundrak_8h.html#af5baa506e65b4caa6be6d1c6661dfe63a9cfa5bdc17e1d5a590d300b530b36a25":[8,0,0,0,1,3,5,5,5,4,5],
 "d7/d1b/gundrak_8h.html#af5baa506e65b4caa6be6d1c6661dfe63ac039a49a9b97fc453a4e5f873d5e1288":[8,0,0,0,1,3,5,5,5,4,4],
 "d7/d1d/classAuraScript_1_1EffectApplyHandler.html":[7,0,301,6],
@@ -21,8 +23,8 @@ var NAVTREEINDEX202 =
 "d7/d1f/ItemPacketsTest_8cpp.html#adb319c6ce38c995bf844265969be8a80":[8,0,0,0,2,2,0,17,17,0],
 "d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html":[7,0,0,1,5],
 "d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html":[5,0,0,2,5],
-"d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html#a4916376e89113eea20071f4f584c6a75":[7,0,0,1,5,1],
 "d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html#a4916376e89113eea20071f4f584c6a75":[5,0,0,2,5,1],
+"d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html#a4916376e89113eea20071f4f584c6a75":[7,0,0,1,5,1],
 "d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html#ab102122dc913801a43be2fc6e4d5b2b4":[7,0,0,1,5,0],
 "d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html#ab102122dc913801a43be2fc6e4d5b2b4":[5,0,0,2,5,0],
 "d7/d1f/zone__zuldrak_8cpp.html":[8,0,0,0,1,3,5,25],
@@ -247,7 +249,5 @@ var NAVTREEINDEX202 =
 "d7/d25/classspell__illidan__draw__soul.html#a9ce122d497e72e3a46b1857d722af48d":[7,0,3382,3],
 "d7/d25/classspell__illidan__draw__soul.html#adb676b9d6f36c30efbb8286b1e5edf6d":[7,0,3382,2],
 "d7/d25/structnpc__pet__darting__hatchling.html":[7,0,2070],
-"d7/d25/structnpc__pet__darting__hatchling.html#a23196d05aebe5fa4a65455c55368820a":[7,0,2070,2],
-"d7/d25/structnpc__pet__darting__hatchling.html#a29ea5438bab7e606175c02165a607f9b":[7,0,2070,1],
-"d7/d25/structnpc__pet__darting__hatchling.html#a3539276158abb5fd183ed1aa03a8ead8":[7,0,2070,3]
+"d7/d25/structnpc__pet__darting__hatchling.html#a23196d05aebe5fa4a65455c55368820a":[7,0,2070,2]
 };

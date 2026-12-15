@@ -1,5 +1,7 @@
 var NAVTREEINDEX222 =
 {
+"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a022db670275b77fabc4f8a3c43553c7e":[8,0,0,0,1,3,5,2,1,4,19,31],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a1628fb0c56457783cf8b51260c089a77":[8,0,0,0,1,3,5,2,1,4,19,7],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a193348b3273527e6365624c1dea600e8":[8,0,0,0,1,3,5,2,1,4,19,8],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a26f1eaa976bf1028e1ffdb9c81604e43":[8,0,0,0,1,3,5,2,1,4,19,17],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a9bda0503dd65e2db0a293e5155db6844a2a1e33bb6e2d4cc373be8855ffe9a399":[8,0,0,0,1,3,5,2,1,4,19,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX222 =
 "d7/dc6/boss__galvangar_8cpp.html#a5bd342133be8c2137b831460acc9298ca99346d181da7e06bc6c08427a2b39880":[8,0,0,0,1,3,2,0,3,2,1],
 "d7/dc6/boss__galvangar_8cpp.html#a5bd342133be8c2137b831460acc9298ca9ab9bde135f246a5737742ca1feb30f6":[8,0,0,0,1,3,2,0,3,2,3],
 "d7/dc6/boss__galvangar_8cpp.html#a5bd342133be8c2137b831460acc9298cabda9eea4872acb462aa80a0002731e96":[8,0,0,0,1,3,2,0,3,2,2],
-"d7/dc6/classlfg_1_1LfgPlayerData.html":[5,0,18,7],
-"d7/dc6/classlfg_1_1LfgPlayerData.html":[7,0,5,7],
-"d7/dc6/classlfg_1_1LfgPlayerData.html#a0bd4e76ef5ceee7cca33cda4cc3ddbb5":[5,0,18,7,16]
+"d7/dc6/classlfg_1_1LfgPlayerData.html":[7,0,5,7]
 };

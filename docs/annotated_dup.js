@@ -4300,6 +4300,7 @@ var annotated_dup =
     [ "spell_marrowgar_bone_storm", "d8/dd0/classspell__marrowgar__bone__storm.html", "d8/dd0/classspell__marrowgar__bone__storm" ],
     [ "spell_marrowgar_coldflame", "d8/df3/classspell__marrowgar__coldflame.html", "d8/df3/classspell__marrowgar__coldflame" ],
     [ "spell_marrowgar_coldflame_bonestorm", "d8/ddd/classspell__marrowgar__coldflame__bonestorm.html", "d8/ddd/classspell__marrowgar__coldflame__bonestorm" ],
+    [ "spell_marrowgar_coldflame_damage", "db/d34/classspell__marrowgar__coldflame__damage.html", "db/d34/classspell__marrowgar__coldflame__damage" ],
     [ "spell_mc_play_dead_aura", "db/d88/classspell__mc__play__dead__aura.html", "db/d88/classspell__mc__play__dead__aura" ],
     [ "spell_midnight_fixate", "d2/dce/classspell__midnight__fixate.html", "d2/dce/classspell__midnight__fixate" ],
     [ "spell_midsummer_fling_torch", "d5/ded/classspell__midsummer__fling__torch.html", "d5/ded/classspell__midsummer__fling__torch" ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX147 =
 {
+"d4/dd9/structAchievementCriteriaEntry.html#a15cf195d4efd80be9d50793f756273f8":[7,0,119,18],
+"d4/dd9/structAchievementCriteriaEntry.html#a17673870afa0f6bb85d10d5910e1d43e":[7,0,119,72],
 "d4/dd9/structAchievementCriteriaEntry.html#a1b288c18b6f17a1ef23eef1c19c719c4":[7,0,119,23],
 "d4/dd9/structAchievementCriteriaEntry.html#a20ba10f6cf8874f94e18f931f97a03af":[7,0,119,106],
 "d4/dd9/structAchievementCriteriaEntry.html#a2418d07d7a252f9266873ebf4a668152":[7,0,119,49],
@@ -123,8 +125,8 @@ var NAVTREEINDEX147 =
 "d4/dda/classFixOrientation.html#a5f12db3774bdeef25a300780c00db1fb":[7,0,1088,2],
 "d4/dda/classFixOrientation.html#a7af72679731c9b86b9ae36d19d1621e5":[7,0,1088,1],
 "d4/dda/classFixOrientation.html#ac4a9654d37a73f9d5ddc73ff90ce145b":[7,0,1088,0],
-"d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html":[5,0,35,22],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html":[7,0,13,22],
+"d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html":[5,0,35,22],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html#a4bcd96d907fb882d147b0e29495f5c1d":[5,0,35,22,0],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html#a4bcd96d907fb882d147b0e29495f5c1d":[7,0,13,22,0],
 "d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html":[7,0,1947,0],
@@ -187,11 +189,11 @@ var NAVTREEINDEX147 =
 "d4/dde/classspell__dk__rune__tap__party.html#a4ce2790448bd39c19daf8caae7ef5a9d":[7,0,2897,1],
 "d4/dde/classspell__dk__rune__tap__party.html#abb6ffb41731b05b868f82498b373d8b9":[7,0,2897,0],
 "d4/dde/classspell__dk__rune__tap__party.html#aeefc7910c2960dbf3a49da6ed3c15523":[7,0,2897,2],
-"d4/dde/classspell__sha__t10__restoration__4p__bonus.html":[7,0,4194],
-"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#a91ee1b654a3a26e027407635a45b80b3":[7,0,4194,1],
-"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#aa03bd8b92debda29f0b236fdbef73f16":[7,0,4194,0],
-"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#ab06a732203303d5533bdc4b217640d2d":[7,0,4194,3],
-"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#ad2796a924fbe36dc9cd1c9de60eb9b16":[7,0,4194,2],
+"d4/dde/classspell__sha__t10__restoration__4p__bonus.html":[7,0,4195],
+"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#a91ee1b654a3a26e027407635a45b80b3":[7,0,4195,1],
+"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#aa03bd8b92debda29f0b236fdbef73f16":[7,0,4195,0],
+"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#ab06a732203303d5533bdc4b217640d2d":[7,0,4195,3],
+"d4/dde/classspell__sha__t10__restoration__4p__bonus.html#ad2796a924fbe36dc9cd1c9de60eb9b16":[7,0,4195,2],
 "d4/dde/structLinkValidator.html":[7,0,1464],
 "d4/dde/structLinkValidator.html#a1c9a027ff1f355b16fe629b7c4af7b98":[7,0,1464,1],
 "d4/dde/structLinkValidator.html#a5b13574c40a78f28d15e6b11bc7bd5bc":[7,0,1464,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX147 =
 "d4/ddf/structnpc__ulduar__bot__summon__trigger.html#a4ec8487028b188347cf0c9a080076fe6":[7,0,2280,2],
 "d4/ddf/structnpc__ulduar__bot__summon__trigger.html#a776782a85892d2d674773573be25bfa0":[7,0,2280,1],
 "d4/ddf/structnpc__ulduar__bot__summon__trigger.html#a788d3eaba382e3af897678f6709a0242":[7,0,2280,3],
-"d4/de1/classspell__ignis__brittle__aura.html":[7,0,3373],
-"d4/de1/classspell__ignis__brittle__aura.html#a21c070876fa64fa8d65db71c90c73747":[7,0,3373,2],
-"d4/de1/classspell__ignis__brittle__aura.html#a3aa412142b1809933cc9c2616f9b4ce5":[7,0,3373,3]
+"d4/de1/classspell__ignis__brittle__aura.html":[7,0,3373]
 };

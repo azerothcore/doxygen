@@ -589,6 +589,7 @@ var classUnit =
     [ "isMoving", "df/dd9/classUnit.html#a9e2fb8e42363a9f0ae2ede9f2c0b7760", null ],
     [ "IsNeutralToAll", "df/dd9/classUnit.html#a733cafe5e44214d7d33698bc878ab858", null ],
     [ "IsNonMeleeSpellCast", "df/dd9/classUnit.html#a4f932514c30f50c8eb35101c1a89fa5b", null ],
+    [ "IsOnParabolicSpline", "df/dd9/classUnit.html#a9c301a120df8e22959f193a035a50029", null ],
     [ "IsOnVehicle", "df/dd9/classUnit.html#a773623f107da14e5fc928c80145a4071", null ],
     [ "IsPet", "df/dd9/classUnit.html#a4ad2fdcc45e2c3c85ad59ff49268b58c", null ],
     [ "IsPetAura", "df/dd9/classUnit.html#a241cc09ac15182e02551cc727b8e1a9e", null ],

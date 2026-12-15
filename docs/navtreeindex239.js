@@ -1,5 +1,7 @@
 var NAVTREEINDEX239 =
 {
+"d8/d7d/classMMapTargetData.html#a23c52d1c7b528867bfe1a43e042eea3c":[7,0,1567,6],
+"d8/d7d/classMMapTargetData.html#a2b5741029d07e216c6632e250e934e0a":[7,0,1567,1],
 "d8/d7d/classMMapTargetData.html#a33cc430ea3c4b5dd4012a16914dc8aeb":[7,0,1567,0],
 "d8/d7d/classMMapTargetData.html#a3547f93af46826a051f1164ac1fc9ccc":[7,0,1567,3],
 "d8/d7d/classMMapTargetData.html#a5506c303d668bbead180fe2a8c2ed48e":[7,0,1567,7],
@@ -105,10 +107,10 @@ var NAVTREEINDEX239 =
 "d8/d80/classspell__item__piccolo__of__the__flaming__fire.html#a4f0f4d29231ef1976d726b66f6277ca8":[7,0,3516,1],
 "d8/d80/classspell__item__piccolo__of__the__flaming__fire.html#ad75843039e582b64da28b4818f48aeb3":[7,0,3516,2],
 "d8/d81/VMapMgr2_8cpp.html":[8,0,0,0,0,1,0,5],
-"d8/d81/classspell__q12987__read__pronouncement.html":[7,0,4031],
-"d8/d81/classspell__q12987__read__pronouncement.html#a50ced6d5a475ccad9429dfbb05130394":[7,0,4031,0],
-"d8/d81/classspell__q12987__read__pronouncement.html#a8c09775f642335252c6e548900dc9d3a":[7,0,4031,2],
-"d8/d81/classspell__q12987__read__pronouncement.html#abd02e129b1201449d473a66aea77d569":[7,0,4031,1],
+"d8/d81/classspell__q12987__read__pronouncement.html":[7,0,4032],
+"d8/d81/classspell__q12987__read__pronouncement.html#a50ced6d5a475ccad9429dfbb05130394":[7,0,4032,0],
+"d8/d81/classspell__q12987__read__pronouncement.html#a8c09775f642335252c6e548900dc9d3a":[7,0,4032,2],
+"d8/d81/classspell__q12987__read__pronouncement.html#abd02e129b1201449d473a66aea77d569":[7,0,4032,1],
 "d8/d81/structnpc__isla__starmane_1_1npc__isla__starmaneAI.html":[7,0,1955,0],
 "d8/d81/structnpc__isla__starmane_1_1npc__isla__starmaneAI.html#a0cb655d324ddde173dcfdee069c0f694":[7,0,1955,0,0],
 "d8/d81/structnpc__isla__starmane_1_1npc__isla__starmaneAI.html#a0d1122895c25211ca4c71cb651f13cef":[7,0,1955,0,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX239 =
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4facad205bfdb0fd369b2d7a9f52c2f798e":[8,0,0,0,1,3,2,1,2,0,4,7],
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4facc468babd2acaa327041d46766e9dec4":[8,0,0,0,1,3,2,1,2,0,4,9],
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fadb647171558f3c58dccef9bcd0108d6f":[8,0,0,0,1,3,2,1,2,0,4,13],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4faded1574d362c780f846690d7306ab987":[8,0,0,0,1,3,2,1,2,0,4,21],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fae8830226aeb4002944c0375d61a14e3b":[8,0,0,0,1,3,2,1,2,0,4,16],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fae96931ed395b2a388948c7d9e5df6527":[8,0,0,0,1,3,2,1,2,0,4,19]
+"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4faded1574d362c780f846690d7306ab987":[8,0,0,0,1,3,2,1,2,0,4,21]
 };
