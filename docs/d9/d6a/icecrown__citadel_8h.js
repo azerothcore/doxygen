@@ -412,7 +412,8 @@ var icecrown__citadel_8h =
       [ "ACTION_VRYKUL_DEATH", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a3a77a972081800734994cb036be41e40", null ],
       [ "ACTION_START_FROSTWYRM", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a569485612d3567ff98c9ba96dee509d9", null ],
       [ "ACTION_RESTORE_LIGHT", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a63bd5e79a006fc748b7c9a7370af7d32", null ],
-      [ "ACTION_FROSTMOURNE_INTRO", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a13503b3fc78cf4cc3591988e1ba8930a", null ]
+      [ "ACTION_FROSTMOURNE_INTRO", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a13503b3fc78cf4cc3591988e1ba8930a", null ],
+      [ "ACTION_START_DEATHWHISPER_ELEVATOR", "d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a8b91cef8ca616c001fe94d0025f53347", null ]
     ] ],
     [ "SharedSpells", "d9/d6a/icecrown__citadel_8h.html#ae4513ae49ac93cd63ad275f12e160d09", [
       [ "SPELL_BERSERK", "d9/d6a/icecrown__citadel_8h.html#ae4513ae49ac93cd63ad275f12e160d09ad7b3e50b45f9949cd0e4030ca19a6b4f", null ],

@@ -1,5 +1,12 @@
 var NAVTREEINDEX268 =
 {
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#aebebb858f2ae41f2260d6843b3da8052":[7,0,2924,4],
+"d9/df7/classConditionMgr.html":[7,0,923],
+"d9/df7/classConditionMgr.html#a05cc8e9cca500281f74000c030099c4e":[7,0,923,16],
+"d9/df7/classConditionMgr.html#a17315b068442b1f0b0a39064932fd43c":[7,0,923,19],
+"d9/df7/classConditionMgr.html#a1c6c410e7cbde3b8ca4ab5dcdf95677c":[7,0,923,18],
+"d9/df7/classConditionMgr.html#a211b7abd42fadc98fecabf9535a44503":[7,0,923,6],
+"d9/df7/classConditionMgr.html#a29cb4c27dc6d7ee0c1c2bc6476322144":[7,0,923,5],
 "d9/df7/classConditionMgr.html#a38b84732f57e94a52643332744b1e29b":[7,0,923,22],
 "d9/df7/classConditionMgr.html#a45c35988ebac603c3832989ae9ab430e":[7,0,923,17],
 "d9/df7/classConditionMgr.html#a4ab5a6492af8ab2f49df6af18064e565":[7,0,923,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX268 =
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab35085045257a93e308ceed24c01d5e8":[8,0,0,0,1,3,5,9,2,16,9,26],
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab60f2911b901448b1b94742a0292157c":[8,0,0,0,1,3,5,9,2,16,9,59],
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab64193e4a72a9fd20af829f73827503a":[8,0,0,0,1,3,5,9,2,16,9,22],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab797864a99cd779503479e52bc38dba1":[8,0,0,0,1,3,5,9,2,16,9,65],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab9f9f0ac990c094863a326c05e3cd020":[8,0,0,0,1,3,5,9,2,16,9,81],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904aba28150c48de86f2adba2c93f56adb43":[8,0,0,0,1,3,5,9,2,16,9,46],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ac46bec01df7ed96fefefde199e640c22":[8,0,0,0,1,3,5,9,2,16,9,31],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ac69d05e951d58cc1de479929ec759ed5":[8,0,0,0,1,3,5,9,2,16,9,39],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ac90aacb19a8981d4785a3593fb3a597c":[8,0,0,0,1,3,5,9,2,16,9,14],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ac9a49cbc00d9e5509adeaf2d1246f54c":[8,0,0,0,1,3,5,9,2,16,9,27],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904acbb8e4524c1d6dcce0d408045505e999":[8,0,0,0,1,3,5,9,2,16,9,58]
+"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab797864a99cd779503479e52bc38dba1":[8,0,0,0,1,3,5,9,2,16,9,65]
 };

@@ -103,7 +103,6 @@ var instance__icecrown__citadel_8cpp =
     [ "RunTimeTo", "d3/d79/instance__icecrown__citadel_8cpp.html#ac1c87c6183da99718ca0957638d748f9", null ],
     [ "Boundaries", "d3/d79/instance__icecrown__citadel_8cpp.html#a0ac125829326de2c92fc406c26b5525d", null ],
     [ "CreatureObjectData", "d3/d79/instance__icecrown__citadel_8cpp.html#a22c8af92fa35d4da46641036fc7428f2", null ],
-    [ "DeathwhisperElevatorDwellTime", "d3/d79/instance__icecrown__citadel_8cpp.html#ab80724d4a032dde8af154435c21042ec", null ],
     [ "Doors", "d3/d79/instance__icecrown__citadel_8cpp.html#aee3a193803cb1b115ce280bc8383060c", null ],
     [ "GameObjectObjectData", "d3/d79/instance__icecrown__citadel_8cpp.html#aaa5c685da24089d22d7c0f90d22c32a5", null ],
     [ "JainaSpawnPos", "d3/d79/instance__icecrown__citadel_8cpp.html#aff26eada4fd391d31073d6376a089160", null ],

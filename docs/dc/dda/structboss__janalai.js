@@ -8,7 +8,6 @@ var structboss__janalai =
     [ "HatchAllEggs", "dc/dda/structboss__janalai.html#a7caee2554fe4f6211589e3346d1865fd", null ],
     [ "JustDied", "dc/dda/structboss__janalai.html#a1dd381dbf7bdc25e6a5fc519b132c5e4", null ],
     [ "JustEngagedWith", "dc/dda/structboss__janalai.html#af16f7db848ff2ddcf060ba770d0df836", null ],
-    [ "JustSummoned", "dc/dda/structboss__janalai.html#a37aacd788ee8206a8ffbaad7ba702736", null ],
     [ "Reset", "dc/dda/structboss__janalai.html#a8f42138403eb2ef6d1737539dd352e80", null ],
     [ "SetData", "dc/dda/structboss__janalai.html#a48636a0186d7a09e4e98d960bab5530e", null ],
     [ "SpawnBombs", "dc/dda/structboss__janalai.html#ab352cc1bb7f2fc04505de30fe041c9bd", null ],

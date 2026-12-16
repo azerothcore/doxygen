@@ -11,6 +11,7 @@ var classConfusedMovementGenerator =
     [ "DoReset", "d2/d2b/classConfusedMovementGenerator.html#a734a73ffa4008898a170b913aafce899", null ],
     [ "DoUpdate", "d2/d2b/classConfusedMovementGenerator.html#a8703ba139d90194a481388a543a14de6", null ],
     [ "GetMovementGeneratorType", "d2/d2b/classConfusedMovementGenerator.html#a3f0760b38745b9e065e069d6ad984d51", null ],
+    [ "_transportGUID", "d2/d2b/classConfusedMovementGenerator.html#a052fe1367c5b3ac53f79a6111ff2e17e", null ],
     [ "i_nextMove", "d2/d2b/classConfusedMovementGenerator.html#ad36fe1fd2d07af01691a319c425dc92c", null ],
     [ "i_nextMoveTime", "d2/d2b/classConfusedMovementGenerator.html#ad7b5bb65d55f6149e8df8cb4e2cdda50", null ],
     [ "i_waypoints", "d2/d2b/classConfusedMovementGenerator.html#a02b83b879cc31fb1a0e2f90e97556ba1", null ]

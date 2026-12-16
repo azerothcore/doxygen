@@ -1770,6 +1770,7 @@ var annotated_dup =
     [ "go_jotunheim_cage", "d8/d79/classgo__jotunheim__cage.html", "d8/d79/classgo__jotunheim__cage" ],
     [ "go_jump_a_tron", "d2/d01/classgo__jump__a__tron.html", "d2/d01/classgo__jump__a__tron" ],
     [ "go_l70_etc_music", "d5/d09/classgo__l70__etc__music.html", "d5/d09/classgo__l70__etc__music" ],
+    [ "go_lady_deathwhisper_elevator", "d4/d23/structgo__lady__deathwhisper__elevator.html", "d4/d23/structgo__lady__deathwhisper__elevator" ],
     [ "go_loosely_turned_soil", "dd/db6/classgo__loosely__turned__soil.html", "dd/db6/classgo__loosely__turned__soil" ],
     [ "go_magtheridons_head", "db/d1e/structgo__magtheridons__head.html", "db/d1e/structgo__magtheridons__head" ],
     [ "go_main_chambers_access_panel", "d8/d4c/classgo__main__chambers__access__panel.html", "d8/d4c/classgo__main__chambers__access__panel" ],

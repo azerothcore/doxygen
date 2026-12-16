@@ -1,5 +1,11 @@
 var NAVTREEINDEX369 =
 {
+"dd/dca/boss__razorscale_8cpp.html#a6c7be375aa54e7ac02e614beb143ed92a2303554806651ada7e0c826ce34d7e10":[8,0,0,0,1,3,5,9,2,10,21,1],
+"dd/dca/boss__razorscale_8cpp.html#a6c7be375aa54e7ac02e614beb143ed92a699d3ee3e2f11ff6bd90904bdeb665e4":[8,0,0,0,1,3,5,9,2,10,21,4],
+"dd/dca/boss__razorscale_8cpp.html#a6c7be375aa54e7ac02e614beb143ed92a7afe88469973c4fab2dd494d988e8739":[8,0,0,0,1,3,5,9,2,10,21,3],
+"dd/dca/boss__razorscale_8cpp.html#a6c7be375aa54e7ac02e614beb143ed92aad4cb4740d5bca47ebd06c6a11b633cb":[8,0,0,0,1,3,5,9,2,10,21,5],
+"dd/dca/boss__razorscale_8cpp.html#a6c7be375aa54e7ac02e614beb143ed92ad4e2a2237c699c048aed272ed67283e3":[8,0,0,0,1,3,5,9,2,10,21,2],
+"dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815":[8,0,0,0,1,3,5,9,2,10,24],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a14f6ada1d37b61c8ea68d7912479e2ab":[8,0,0,0,1,3,5,9,2,10,24,15],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a15fd7b600d339247a2ea7dab78c486ed":[8,0,0,0,1,3,5,9,2,10,24,9],
 "dd/dca/boss__razorscale_8cpp.html#a887e134a57a640b4473105b6d4481815a1cf42794c2d51247c1ddeabb9ff41f93":[8,0,0,0,1,3,5,9,2,10,24,10],
@@ -50,9 +56,9 @@ var NAVTREEINDEX369 =
 "dd/dca/boss__razorscale_8cpp.html#ac6b389b2aa85676209b50e2536c72aaf":[8,0,0,0,1,3,5,9,2,10,36],
 "dd/dca/boss__razorscale_8cpp.html#af1defcd92027ab57974dd059316fdc90":[8,0,0,0,1,3,5,9,2,10,29],
 "dd/dca/boss__razorscale_8cpp.html#af53e92667f401fa6a714e7673631ad10":[8,0,0,0,1,3,5,9,2,10,39],
-"dd/dca/classnpc__spiritual__insight.html":[7,0,2197],
-"dd/dca/classnpc__spiritual__insight.html#ab2884e1160ccad9adb8e3ae69db55bc4":[7,0,2197,2],
-"dd/dca/classnpc__spiritual__insight.html#afe7b9d5953462719407f03b33b8de564":[7,0,2197,1],
+"dd/dca/classnpc__spiritual__insight.html":[7,0,2198],
+"dd/dca/classnpc__spiritual__insight.html#ab2884e1160ccad9adb8e3ae69db55bc4":[7,0,2198,2],
+"dd/dca/classnpc__spiritual__insight.html#afe7b9d5953462719407f03b33b8de564":[7,0,2198,1],
 "dd/dcb/BattlegroundMapScript_8cpp.html":[8,0,0,0,1,2,38,0,33],
 "dd/dcb/BattlegroundMapScript_8cpp.html#a79e6d39d74f9bbf97afe75113cd4db80":[8,0,0,0,1,2,38,0,33,0],
 "dd/dcb/PlayerScript_8h.html":[8,0,0,0,1,2,38,0,77],
@@ -243,11 +249,5 @@ var NAVTREEINDEX369 =
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357addef7eef5e7012be4ee3705f3a0e3754":[8,0,0,0,1,2,38,0,77,1,131],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357adeadbddee15eb53169b9ca52b4268a58":[8,0,0,0,1,2,38,0,77,1,168],
 "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ae2359918eb9ab39cd78c4c05d7d6d8f8":[8,0,0,0,1,2,38,0,77,1,54],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ae611ffebd20ce08d4628d815978bfc16":[8,0,0,0,1,2,38,0,77,1,130],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ae8e57183542d9986858bca713a6ae041":[8,0,0,0,1,2,38,0,77,1,69],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ae96251dc190cc08724a7466bcff8238e":[8,0,0,0,1,2,38,0,77,1,160],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aed64ae0a6792070a352dbdcf5782b7d0":[8,0,0,0,1,2,38,0,77,1,172],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357aedc5e7ab1568e27c0725eebf5376d451":[8,0,0,0,1,2,38,0,77,1,141],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357af6b1f556c93039f69df4d7ee8396ea3b":[8,0,0,0,1,2,38,0,77,1,190],
-"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357af7e3ef246f7ba465f6c8b859252198d4":[8,0,0,0,1,2,38,0,77,1,175]
+"dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ae611ffebd20ce08d4628d815978bfc16":[8,0,0,0,1,2,38,0,77,1,130]
 };

@@ -1677,7 +1677,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00047">Transport::_passengers</a>, <a class="el" href="../../#l00741">Unit::AddUnitState()</a>, <a class="el" href="../../#l00034">Transport::CalculatePassengerOffset()</a>, <a class="el" href="../../#l00298">MovementInfo::flags</a>, <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00126">Position::GetPosition()</a>, <a class="el" href="../../#l00701">WorldObject::GetTransport()</a>, <a class="el" href="../../#l00315">MovementInfo::TransportInfo::guid</a>, <a class="el" href="../../#l00111">Lock</a>, <a class="el" href="../../#l00711">WorldObject::m_movementInfo</a>, <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>, <a class="el" href="../../#l00316">MovementInfo::TransportInfo::pos</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00709">WorldObject::SetTransport()</a>, <a class="el" href="../../#l00770">sScriptMgr</a>, <a class="el" href="../../#l00208">Object::ToPlayer()</a>, <a class="el" href="../../#l00343">GameObject::ToTransport()</a>, <a class="el" href="../../#l00216">Object::ToUnit()</a>, <a class="el" href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">MovementInfo::transport</a>, and <a class="el" href="../../#l00200">UNIT_STATE_IGNORE_PATHFINDING</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01626">Battleground::AddCreature()</a>, <a class="el" href="../../#l00643">DelayedTeleportTransport()</a>, <a class="el" href="../../#l00095">go_commandscript::DoTeleportToTransport()</a>, <a class="el" href="../../#l01540">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::SetData()</a>, and <a class="el" href="../../#l00430">PassengerController::SummonCreatures()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01624">Battleground::AddCreature()</a>, <a class="el" href="../../#l00643">DelayedTeleportTransport()</a>, <a class="el" href="../../#l00065">BattlegroundIC::DoAction()</a>, <a class="el" href="../../#l00095">go_commandscript::DoTeleportToTransport()</a>, <a class="el" href="../../#l01547">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::SetData()</a>, and <a class="el" href="../../#l00430">PassengerController::SummonCreatures()</a>.</p>
 
 </div>
 </div>
@@ -2462,7 +2462,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00104">_pendingStop</a>, <a class="el" href="../../#l00225">GameObjectTemplate::canBeStopped</a>, and <a class="el" href="../../#l00141">GameObject::GetGOInfo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00584">npc_gunship::npc_gunshipAI::JustDied()</a>, <a class="el" href="../../#l00409">BattlegroundIC::SetupBattleground()</a>, <a class="el" href="../../#l00791">npc_high_overlord_saurfang_igb::npc_high_overlord_saurfang_igbAI::sGossipSelect()</a>, <a class="el" href="../../#l01126">npc_muradin_bronzebeard_igb::npc_muradin_bronzebeard_igbAI::sGossipSelect()</a>, and <a class="el" href="../../#l02061">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00584">npc_gunship::npc_gunshipAI::JustDied()</a>, <a class="el" href="../../#l00426">BattlegroundIC::SetupBattleground()</a>, <a class="el" href="../../#l00791">npc_high_overlord_saurfang_igb::npc_high_overlord_saurfang_igbAI::sGossipSelect()</a>, <a class="el" href="../../#l01126">npc_muradin_bronzebeard_igb::npc_muradin_bronzebeard_igbAI::sGossipSelect()</a>, and <a class="el" href="../../#l02040">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::Update()</a>.</p>
 
 </div>
 </div>
@@ -2490,11 +2490,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../de/d1c/classGameObject.html#a1e5c1c1ca698387b5a24f400888d9b62">GameObject</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1169</span>{</div>
-<div class="line"><span class="lineno"> 1170</span>    std::stringstream sstr;</div>
-<div class="line"><span class="lineno"> 1171</span>    sstr &lt;&lt; <a class="code hl_function" href="../../de/d1c/classGameObject.html#a1e5c1c1ca698387b5a24f400888d9b62">GameObject::GetDebugInfo</a>();</div>
-<div class="line"><span class="lineno"> 1172</span>    <span class="keywordflow">return</span> sstr.str();</div>
-<div class="line"><span class="lineno"> 1173</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1173</span>{</div>
+<div class="line"><span class="lineno"> 1174</span>    std::stringstream sstr;</div>
+<div class="line"><span class="lineno"> 1175</span>    sstr &lt;&lt; <a class="code hl_function" href="../../de/d1c/classGameObject.html#a1e5c1c1ca698387b5a24f400888d9b62">GameObject::GetDebugInfo</a>();</div>
+<div class="line"><span class="lineno"> 1176</span>    <span class="keywordflow">return</span> sstr.str();</div>
+<div class="line"><span class="lineno"> 1177</span>}</div>
 <div class="ttc" id="aclassGameObject_html_a1e5c1c1ca698387b5a24f400888d9b62"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a1e5c1c1ca698387b5a24f400888d9b62">GameObject::GetDebugInfo</a></div><div class="ttdeci">std::string GetDebugInfo() const override</div><div class="ttdef"><b>Definition</b> GameObject.cpp:3438</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03438">GameObject::GetDebugInfo()</a>.</p>
@@ -3873,7 +3873,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/da9/classMotionTransport.html">MotionTransport</a></li>
-    <li class="footer">Generated on Tue Dec 15 2026 00:15:34 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 16 2026 01:51:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

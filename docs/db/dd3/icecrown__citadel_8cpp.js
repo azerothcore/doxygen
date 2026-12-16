@@ -39,6 +39,7 @@ var icecrown__citadel_8cpp =
     [ "npc_darkfallen_advisor", "df/d04/structnpc__darkfallen__advisor.html", "df/d04/structnpc__darkfallen__advisor" ],
     [ "npc_darkfallen_tactician", "d6/d3c/structnpc__darkfallen__tactician.html", "d6/d3c/structnpc__darkfallen__tactician" ],
     [ "go_empowering_blood_orb", "d9/d56/structgo__empowering__blood__orb.html", "d9/d56/structgo__empowering__blood__orb" ],
+    [ "go_lady_deathwhisper_elevator", "d4/d23/structgo__lady__deathwhisper__elevator.html", "d4/d23/structgo__lady__deathwhisper__elevator" ],
     [ "spell_icc_empowered_blood", "d6/df8/classspell__icc__empowered__blood.html", "d6/df8/classspell__icc__empowered__blood" ],
     [ "spell_icc_empowered_blood_3", "d4/d78/classspell__icc__empowered__blood__3.html", "d4/d78/classspell__icc__empowered__blood__3" ],
     [ "spell_icc_siphon_essence", "d1/dc0/classspell__icc__siphon__essence.html", "d1/dc0/classspell__icc__siphon__essence" ],

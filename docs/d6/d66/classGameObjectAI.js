@@ -13,6 +13,7 @@ var classGameObjectAI =
     [ "GossipSelect", "d6/d66/classGameObjectAI.html#ad8b835bdd79598da6683c40501df5903", null ],
     [ "GossipSelectCode", "d6/d66/classGameObjectAI.html#ad1f196822d40d0fb7325d8945a3e30dc", null ],
     [ "InitializeAI", "d6/d66/classGameObjectAI.html#a88040926f54167d6682b6d9bf5c230a0", null ],
+    [ "JustReachedStopPoint", "d6/d66/classGameObjectAI.html#a3462086d0ea0be93c2d6fad62be379ed", null ],
     [ "JustSummoned", "d6/d66/classGameObjectAI.html#a8d3c7c153a241a7fcd61f164c645bdd1", null ],
     [ "OnGameEvent", "d6/d66/classGameObjectAI.html#a17d3fa0b7adc67f7d5967b15bd585b93", null ],
     [ "OnStateChanged", "d6/d66/classGameObjectAI.html#ae6a065b7a8b73583c2a3afdd6c143e94", null ],

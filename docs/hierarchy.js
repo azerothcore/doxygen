@@ -2658,6 +2658,7 @@ var hierarchy =
       [ "go_flames::go_flamesAI", "d9/d25/structgo__flames_1_1go__flamesAI.html", null ],
       [ "go_heat::go_heatAI", "dd/d0d/structgo__heat_1_1go__heatAI.html", null ],
       [ "go_l70_etc_music::go_l70_etc_musicAI", "d8/db8/structgo__l70__etc__music_1_1go__l70__etc__musicAI.html", null ],
+      [ "go_lady_deathwhisper_elevator", "d4/d23/structgo__lady__deathwhisper__elevator.html", null ],
       [ "go_loosely_turned_soil::go_loosely_turned_soilAI", "d7/df4/structgo__loosely__turned__soil_1_1go__loosely__turned__soilAI.html", null ],
       [ "go_magtheridons_head", "db/d1e/structgo__magtheridons__head.html", null ],
       [ "go_midsummer_music::go_midsummer_musicAI", "df/dc8/structgo__midsummer__music_1_1go__midsummer__musicAI.html", null ],
