@@ -1,5 +1,10 @@
 var NAVTREEINDEX268 =
 {
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html":[7,0,2924],
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a029820fbfc34af4d0ccb825a9f9d2b0d":[7,0,2924,2],
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a3a5fa4814a7724db0ba7be5c5158798b":[7,0,2924,0],
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a4ff0ab22db0bbd4483ddb379de069c48":[7,0,2924,1],
+"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a909819dde9d5154f3d2cf04b04fa33f7":[7,0,2924,3],
 "d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#aebebb858f2ae41f2260d6843b3da8052":[7,0,2924,4],
 "d9/df7/classConditionMgr.html":[7,0,923],
 "d9/df7/classConditionMgr.html#a05cc8e9cca500281f74000c030099c4e":[7,0,923,16],
@@ -244,10 +249,5 @@ var NAVTREEINDEX268 =
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904a9ae4e709a461aa78b7e9b43102c739de":[8,0,0,0,1,3,5,9,2,16,9,16],
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904a9b4f6f89ac0c568027d93a7940e78c48":[8,0,0,0,1,3,5,9,2,16,9,68],
 "d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904aa746a3f46cd9b225bfba9abfda4b50c1":[8,0,0,0,1,3,5,9,2,16,9,20],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab064247cc16f4080b6f0f37549d73a58":[8,0,0,0,1,3,5,9,2,16,9,66],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab1e76c496d94f8b90320a3760f3f78c2":[8,0,0,0,1,3,5,9,2,16,9,7],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab35085045257a93e308ceed24c01d5e8":[8,0,0,0,1,3,5,9,2,16,9,26],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab60f2911b901448b1b94742a0292157c":[8,0,0,0,1,3,5,9,2,16,9,59],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab64193e4a72a9fd20af829f73827503a":[8,0,0,0,1,3,5,9,2,16,9,22],
-"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab797864a99cd779503479e52bc38dba1":[8,0,0,0,1,3,5,9,2,16,9,65]
+"d9/df7/ulduar_8h.html#a73f5d28752ceaaa887c1a1a2c7006904ab064247cc16f4080b6f0f37549d73a58":[8,0,0,0,1,3,5,9,2,16,9,66]
 };

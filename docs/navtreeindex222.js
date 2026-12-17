@@ -1,5 +1,10 @@
 var NAVTREEINDEX222 =
 {
+"d7/dc0/boss__twin__valkyr_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ad8ce3f4de5ecaa5762ee8b55570503a4":[8,0,0,0,1,3,5,2,1,4,20,6],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ada55f761193c5ce51964480004c8462b":[8,0,0,0,1,3,5,2,1,4,20,7],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ae1af0b90925faa94026f02e3322dff5d":[8,0,0,0,1,3,5,2,1,4,20,5],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3af30a7c83908023513ec50a5bd4da3833":[8,0,0,0,1,3,5,2,1,4,20,3],
+"d7/dc0/boss__twin__valkyr_8cpp.html#a763eb69f74089e3630428bfd5aef4b50":[8,0,0,0,1,3,5,2,1,4,16],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a763eb69f74089e3630428bfd5aef4b50a47393a0b100c05936d60a4c34576c457":[8,0,0,0,1,3,5,2,1,4,16,1],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a763eb69f74089e3630428bfd5aef4b50afc644ba2c5a857d4aa67087ceab5b2da":[8,0,0,0,1,3,5,2,1,4,16,0],
 "d7/dc0/boss__twin__valkyr_8cpp.html#a7a360dd354628abc61bc07b42f70dbc4":[8,0,0,0,1,3,5,2,1,4,15],
@@ -244,10 +249,5 @@ var NAVTREEINDEX222 =
 "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#aec2bd58c5eaacf8522caa95224cbb5cb":[7,0,1396,0,49],
 "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#aed6f74115655b1c9a9adf600bcfed9c1":[7,0,1396,0,26],
 "d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#af0d84285c9e84605f8b0a90c9a22fb38":[7,0,1396,0,20],
-"d7/dc6/boss__galvangar_8cpp.html":[8,0,0,0,1,3,2,0,3],
-"d7/dc6/boss__galvangar_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3":[8,0,0,0,1,3,2,0,3,3],
-"d7/dc6/boss__galvangar_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a594cb38c36faa6308a7042f141879d2f":[8,0,0,0,1,3,2,0,3,3,1],
-"d7/dc6/boss__galvangar_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a7e923c7c2a4e3e70d9642e27e1ea7d2d":[8,0,0,0,1,3,2,0,3,3,0],
-"d7/dc6/boss__galvangar_8cpp.html#a55d2bf8ae4fe74810e301e7acb7ad676":[8,0,0,0,1,3,2,0,3,4],
-"d7/dc6/boss__galvangar_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,2,0,3,2]
+"d7/dc6/boss__galvangar_8cpp.html":[8,0,0,0,1,3,2,0,3]
 };

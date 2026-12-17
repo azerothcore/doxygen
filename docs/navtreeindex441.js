@@ -1,5 +1,16 @@
 var NAVTREEINDEX441 =
 {
+"df/df3/boss__blood__queen__lana__thel_8cpp.html":[8,0,0,0,1,3,5,6,1],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a2993b3b195b6880d2cbc3cdf7215a56a":[8,0,0,0,1,3,5,6,1,24],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a50ba2acfd483f395e71abb80f687463e":[8,0,0,0,1,3,5,6,1,17],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a50ba2acfd483f395e71abb80f687463ea0985e2f2e85eb91a8a9618b54c44de71":[8,0,0,0,1,3,5,6,1,17,2],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a50ba2acfd483f395e71abb80f687463ea35c48d5f51bc05447105b2cfb112e69f":[8,0,0,0,1,3,5,6,1,17,0],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a50ba2acfd483f395e71abb80f687463ea562f9786bd3b2978337babac1240a22b":[8,0,0,0,1,3,5,6,1,17,1],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a50ba2acfd483f395e71abb80f687463eac6cabd19d685d8d2601495f5b03ed1bc":[8,0,0,0,1,3,5,6,1,17,3],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,5,6,1,19],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca03d6def31f88803cf8b2ac4fef64f2dd":[8,0,0,0,1,3,5,6,1,19,19],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca09cc11608c1abbe2287b59409bd31222":[8,0,0,0,1,3,5,6,1,19,2],
+"df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca0a9600051a1cc2e643a2446c96a43bda":[8,0,0,0,1,3,5,6,1,19,1],
 "df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca1f35c9cbcc909dec3322effe7571e5b7":[8,0,0,0,1,3,5,6,1,19,0],
 "df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca267041234aea7e8f0799ab5668472079":[8,0,0,0,1,3,5,6,1,19,22],
 "df/df3/boss__blood__queen__lana__thel_8cpp.html#a5bd342133be8c2137b831460acc9298ca3c16645b78c3764edea238c20ad3d3e3":[8,0,0,0,1,3,5,6,1,19,8],
@@ -238,16 +249,5 @@ var NAVTREEINDEX441 =
 "df/dfc/classspell__the__lich__king__jump__remove__aura.html#a6f9b2c00cdc050ff25ec37f5b7610c71":[7,0,4303,0],
 "df/dff/classinstance__old__hillsbrad.html":[7,0,1367],
 "df/dff/classinstance__old__hillsbrad.html#a1929c38b1c745b2df1ccaf462113e220":[7,0,1367,2],
-"df/dff/classinstance__old__hillsbrad.html#a1ba2d39ae8f9209055de4b944cc535d8":[7,0,1367,1],
-"dir_0357f93aab1892c02aa89cc280efb408.html":[8,0,0,0,1,3,7,2,3],
-"dir_035874e76bcc0de7e09cf1c5f0f17641.html":[8,0,0,0,1,3,7,4],
-"dir_061ff0d10708e1c5472606e1cd5f9de4.html":[8,0,0,0,1,3,7,5,3],
-"dir_0787b0a4fdc11b0654465feaa92c32a3.html":[8,0,0,0,1,2,31],
-"dir_07a0a020c2e239bb7d6fc2a24a5b9a43.html":[8,0,0,0,1,3,7,0,0],
-"dir_07fbe19a361de996bef604f9408f4a7b.html":[8,0,0,0,1,2,39,0],
-"dir_0a0414616ece51a8570c4e36029d4e29.html":[8,0,0,0,1,3,10],
-"dir_0a6176fbf4a4e2963f993c806916a71c.html":[8,0,0,0,1,1,1],
-"dir_0a95014d09215914835c277ca75ca7c3.html":[8,0,0,0,1,3,4,1,3],
-"dir_0b75308b148efd21a65d1041b5f64421.html":[8,0,0,0,1,3,5,0,1],
-"dir_0c622659d06034757145c6bf3f556631.html":[8,0,0,0,3,1,0]
+"df/dff/classinstance__old__hillsbrad.html#a1ba2d39ae8f9209055de4b944cc535d8":[7,0,1367,1]
 };

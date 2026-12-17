@@ -1,5 +1,16 @@
 var NAVTREEINDEX415 =
 {
+"df/d13/blackrock__spire_8h.html":[8,0,0,0,1,3,2,1,1,0],
+"df/d13/blackrock__spire_8h.html#a042491ef36459046f3866e90f15aae0d":[8,0,0,0,1,3,2,1,1,0,1],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2":[8,0,0,0,1,3,2,1,1,0,5],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a0477ddb0df97f813956938d86a78c3f5":[8,0,0,0,1,3,2,1,1,0,5,23],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a10302de001720983555d321e5322feb9":[8,0,0,0,1,3,2,1,1,0,5,3],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a196741112c751c7b967fd97e18b80d4b":[8,0,0,0,1,3,2,1,1,0,5,25],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a1a0c0432924d86090fbda4628e8a1fa7":[8,0,0,0,1,3,2,1,1,0,5,27],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a1c7da222e3cbd70261d8fde5b4567ebe":[8,0,0,0,1,3,2,1,1,0,5,22],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a32cc23c6da3d110c70631aa99f4fc336":[8,0,0,0,1,3,2,1,1,0,5,17],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a38a7f7ad51f4ec2e91337883781e0227":[8,0,0,0,1,3,2,1,1,0,5,28],
+"df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a3ddb578e0a5da45528672cf30814abb9":[8,0,0,0,1,3,2,1,1,0,5,13],
 "df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a429e55a9de628624ca3406538c5b72f3":[8,0,0,0,1,3,2,1,1,0,5,19],
 "df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a461abb41884a3ef6688ddedb03b29f07":[8,0,0,0,1,3,2,1,1,0,5,15],
 "df/d13/blackrock__spire_8h.html#a23860b8d9499fb400f8921261b19efd2a46caa76e421265b40e4fbe06bcc49e45":[8,0,0,0,1,3,2,1,1,0,5,7],
@@ -236,18 +247,7 @@ var NAVTREEINDEX415 =
 "df/d14/classPet.html#af641ae2d7d873000862ac953f850d068":[7,0,2440,47],
 "df/d14/classPet.html#af98d9932f6260f70dee8e43526790ec2":[7,0,2440,81],
 "df/d14/classPet.html#afeb6b4e172c202a327ae853c132a1247":[7,0,2440,39],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html":[7,0,13,2,4],
 "df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html":[5,0,35,2,4],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a0b08225b6ac303afd20ec213aafe4bcb":[7,0,13,2,4,1],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a0b08225b6ac303afd20ec213aafe4bcb":[5,0,35,2,4,1],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a434ee19fbc4d3e336444b1c62ac2be84":[5,0,35,2,4,0],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a434ee19fbc4d3e336444b1c62ac2be84":[7,0,13,2,4,0],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a5543bf1a6342e9a217cd906e4a185b2e":[7,0,13,2,4,3],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a5543bf1a6342e9a217cd906e4a185b2e":[5,0,35,2,4,3],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#aad6819dc426b91b6ad43f180a53e12ef":[7,0,13,2,4,2],
-"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#aad6819dc426b91b6ad43f180a53e12ef":[5,0,35,2,4,2],
-"df/d14/classspell__item__heartpierce.html":[7,0,3479],
-"df/d14/classspell__item__heartpierce.html#a0843ac6c6171f1f22712175d96fbafba":[7,0,3479,3],
-"df/d14/classspell__item__heartpierce.html#a16098a3b719adcf3c63a09deb5ca7c80":[7,0,3479,1],
-"df/d14/classspell__item__heartpierce.html#a56a8e3400c89867951305494964077a4":[7,0,3479,2]
+"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html":[7,0,13,2,4],
+"df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html#a0b08225b6ac303afd20ec213aafe4bcb":[5,0,35,2,4,1]
 };

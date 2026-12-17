@@ -1,5 +1,8 @@
 var NAVTREEINDEX147 =
 {
+"d4/dd9/structAchievementCriteriaEntry.html#a0452734f5f0849ae41e0812924416c4c":[7,0,119,122],
+"d4/dd9/structAchievementCriteriaEntry.html#a0820cc4b0dbdc19adea627058b58a04a":[7,0,119,64],
+"d4/dd9/structAchievementCriteriaEntry.html#a083268faa95a36a1d89bf2421791a650":[7,0,119,114],
 "d4/dd9/structAchievementCriteriaEntry.html#a0876e459ce1725f37f5d5f5b8844c9c9":[7,0,119,28],
 "d4/dd9/structAchievementCriteriaEntry.html#a09f27f54be5c36337e46cf149ebe32e3":[7,0,119,47],
 "d4/dd9/structAchievementCriteriaEntry.html#a0ff52e81058cd4811989aec28dda422d":[7,0,119,125],
@@ -132,8 +135,8 @@ var NAVTREEINDEX147 =
 "d4/dda/classFixOrientation.html#ac4a9654d37a73f9d5ddc73ff90ce145b":[7,0,1088,0],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html":[5,0,35,22],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html":[7,0,13,22],
-"d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html#a4bcd96d907fb882d147b0e29495f5c1d":[7,0,13,22,0],
 "d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html#a4bcd96d907fb882d147b0e29495f5c1d":[5,0,35,22,0],
+"d4/dda/classWorldPackets_1_1IllegalHyperlinkException.html#a4bcd96d907fb882d147b0e29495f5c1d":[7,0,13,22,0],
 "d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html":[7,0,1948,0],
 "d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html#a514556f4a81c6f1f8b7caaa526c08662":[7,0,1948,0,2],
 "d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html#a6832ec8b005e75ff66b0fd04e5ff3daa":[7,0,1948,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX147 =
 "d4/ddf/structnpc__big__ooze_1_1npc__big__oozeAI.html#a788141bf9be03161741d01d0aa4fe227":[7,0,1699,0,8],
 "d4/ddf/structnpc__big__ooze_1_1npc__big__oozeAI.html#a85d27ac9fb0b9dbb92b2b17a99eaa612":[7,0,1699,0,3],
 "d4/ddf/structnpc__big__ooze_1_1npc__big__oozeAI.html#ad7251cda20f3e2821077d2327528fd2d":[7,0,1699,0,2],
-"d4/ddf/structnpc__big__ooze_1_1npc__big__oozeAI.html#af5c34c976137e456d1779ca944f88639":[7,0,1699,0,7],
-"d4/ddf/structnpc__ulduar__bot__summon__trigger.html":[7,0,2281],
-"d4/ddf/structnpc__ulduar__bot__summon__trigger.html#a16d36c154b6851c0081cc05f838b0fed":[7,0,2281,0],
-"d4/ddf/structnpc__ulduar__bot__summon__trigger.html#a2530742a19275efe92eeded4dce67567":[7,0,2281,5]
+"d4/ddf/structnpc__big__ooze_1_1npc__big__oozeAI.html#af5c34c976137e456d1779ca944f88639":[7,0,1699,0,7]
 };

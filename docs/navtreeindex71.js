@@ -1,5 +1,8 @@
 var NAVTREEINDEX71 =
 {
+"d2/d73/classScriptMgr.html#abd54589fb95727af60fe76aa11dfb87c":[7,0,2601,362],
+"d2/d73/classScriptMgr.html#abd978af26abf47f58f5374278754e6dd":[7,0,2601,247],
+"d2/d73/classScriptMgr.html#abe2d98c9efde480ec3050efaa6b45c37":[7,0,2601,493],
 "d2/d73/classScriptMgr.html#abe4426b3f9b5c6ec6b185b0ad6d2dc0d":[7,0,2601,18],
 "d2/d73/classScriptMgr.html#abebcea4709eea3ccdf04052c53f3b84e":[7,0,2601,172],
 "d2/d73/classScriptMgr.html#abf917d2a762acac5d82aabf590240b0b":[7,0,2601,433],
@@ -132,11 +135,11 @@ var NAVTREEINDEX71 =
 "d2/d73/classScriptMgr.html#afebd2c8dbe07c66a60a59484e65361ce":[7,0,2601,492],
 "d2/d73/classScriptMgr.html#aff9a8ed02bf9ee5d4af463232ea4e1d5":[7,0,2601,30],
 "d2/d73/classScriptMgr.html#affb1862a353fbc0e9b89eb664fe5f797":[7,0,2601,60],
-"d2/d73/classStartMovementEvent.html":[7,0,4603],
-"d2/d73/classStartMovementEvent.html#a4f0fd5e835f742c876f37f31bf03c56f":[7,0,4603,0],
-"d2/d73/classStartMovementEvent.html#ac2f4166af128a161c471b243144856ba":[7,0,4603,2],
-"d2/d73/classStartMovementEvent.html#af1a043d953bcffe9341292e85cae2f55":[7,0,4603,1],
-"d2/d73/classStartMovementEvent.html#afe1f7bcb3569758bc075380a24527067":[7,0,4603,3],
+"d2/d73/classStartMovementEvent.html":[7,0,4604],
+"d2/d73/classStartMovementEvent.html#a4f0fd5e835f742c876f37f31bf03c56f":[7,0,4604,0],
+"d2/d73/classStartMovementEvent.html#ac2f4166af128a161c471b243144856ba":[7,0,4604,2],
+"d2/d73/classStartMovementEvent.html#af1a043d953bcffe9341292e85cae2f55":[7,0,4604,1],
+"d2/d73/classStartMovementEvent.html#afe1f7bcb3569758bc075380a24527067":[7,0,4604,3],
 "d2/d73/classitem__incendiary__explosives.html":[7,0,1424],
 "d2/d73/classitem__incendiary__explosives.html#a1e566a6a5b6cfb8b7e331a6ea94f77b4":[7,0,1424,1],
 "d2/d73/classitem__incendiary__explosives.html#a3a10f4e40374cae75a5ed320385a67f9":[7,0,1424,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX71 =
 "d2/d7b/classspell__dk__hungering__cold.html#a048f59b6b0d52232e3a953f173324fc2":[7,0,2879,2],
 "d2/d7b/classspell__dk__hungering__cold.html#a2f42e70482f71a4c275f70897b90ed72":[7,0,2879,1],
 "d2/d7b/classspell__dk__hungering__cold.html#afec3e119cb5ef12632b603225ccb5b8d":[7,0,2879,0],
-"d2/d7b/structnpc__razorscale__devouring__flame.html":[7,0,2145],
-"d2/d7b/structnpc__razorscale__devouring__flame.html#a7d32fe90b53b3d681627d84bf3825bc2":[7,0,2145,1],
-"d2/d7b/structnpc__razorscale__devouring__flame.html#a86c3d4cdf0d9757612264f62fd9e283e":[7,0,2145,0],
-"d2/d7b/structnpc__razorscale__devouring__flame.html#adb6acc83d528f71a69e854e46b2405c3":[7,0,2145,2]
+"d2/d7b/structnpc__razorscale__devouring__flame.html":[7,0,2145]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX67 =
 {
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a10b54974764dc01384478a87ed6d35c7":[8,0,0,0,1,3,4,1,1,5,15,32],
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a149071414c32085ec27d9e8decbe8e3d":[8,0,0,0,1,3,4,1,1,5,15,25],
+"d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a15fa1610ce9e5c2ffe3f2905b87585ce":[8,0,0,0,1,3,4,1,1,5,15,33],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a184d4803e367ebfc0ac5f754d618975f":[8,0,0,0,1,3,4,1,1,5,15,15],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a1b7df83035074a17bc41fceb77a981e3":[8,0,0,0,1,3,4,1,1,5,15,11],
 "d2/d5b/culling__of__stratholme_8cpp.html#a16774215bba3b38580ea51987d64cff1a1ed4c8a8080d51dabebcebd6cf774102":[8,0,0,0,1,3,4,1,1,5,15,53],
@@ -211,11 +214,11 @@ var NAVTREEINDEX67 =
 "d2/d5c/classspell__karazhan__wrath__titans__aura.html#a42ae1d2f846815480dc02e7e5f92527e":[7,0,3604,4],
 "d2/d5c/classspell__karazhan__wrath__titans__aura.html#ad4db3b85cab89e4922ac4935b0cdcbd5":[7,0,3604,3],
 "d2/d5c/classspell__karazhan__wrath__titans__aura.html#ae5c0f54c072fa5f4bb69af0acd74053c":[7,0,3604,1],
-"d2/d5c/structSpellTargetSelector.html":[7,0,4588],
-"d2/d5c/structSpellTargetSelector.html#a309ed04630cfb92810b7f51376b3917c":[7,0,4588,3],
-"d2/d5c/structSpellTargetSelector.html#a53c27c23f2d9846903e1ff9b479a36b1":[7,0,4588,1],
-"d2/d5c/structSpellTargetSelector.html#a9f1f441e542500dc43c58b97729f7f51":[7,0,4588,0],
-"d2/d5c/structSpellTargetSelector.html#ac5b0844c975a6b3ff3c14a843fd28fba":[7,0,4588,2],
+"d2/d5c/structSpellTargetSelector.html":[7,0,4589],
+"d2/d5c/structSpellTargetSelector.html#a309ed04630cfb92810b7f51376b3917c":[7,0,4589,3],
+"d2/d5c/structSpellTargetSelector.html#a53c27c23f2d9846903e1ff9b479a36b1":[7,0,4589,1],
+"d2/d5c/structSpellTargetSelector.html#a9f1f441e542500dc43c58b97729f7f51":[7,0,4589,0],
+"d2/d5c/structSpellTargetSelector.html#ac5b0844c975a6b3ff3c14a843fd28fba":[7,0,4589,2],
 "d2/d5d/structEnchStoreItem.html":[7,0,1054],
 "d2/d5d/structEnchStoreItem.html#a2d3d0cd28c79402b3625694d4676ed8b":[7,0,1054,2],
 "d2/d5d/structEnchStoreItem.html#a89019e156774c5b978251479264e5463":[7,0,1054,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX67 =
 "d2/d5e/structbrann__bronzebeard.html#a972fc27c6ab06186d3bdbc5e1f7e8796":[7,0,841,24],
 "d2/d5e/structbrann__bronzebeard.html#aa1a402c128edee6b331155932e341636":[7,0,841,6],
 "d2/d5e/structbrann__bronzebeard.html#aaacbf661f9b5413eb8151f5e04aab53a":[7,0,841,36],
-"d2/d5e/structbrann__bronzebeard.html#ab51ca977ac727f9da12161d5ba1b40bc":[7,0,841,7],
-"d2/d5e/structbrann__bronzebeard.html#ab55438352bed31c6040e72b31c337e24":[7,0,841,17],
-"d2/d5e/structbrann__bronzebeard.html#ab5959701eadb68430fc0aafe0301461e":[7,0,841,26],
-"d2/d5e/structbrann__bronzebeard.html#ac1318ab39bf23a7f8f588e699b8ca9d4":[7,0,841,4]
+"d2/d5e/structbrann__bronzebeard.html#ab51ca977ac727f9da12161d5ba1b40bc":[7,0,841,7]
 };

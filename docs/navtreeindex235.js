@@ -1,5 +1,10 @@
 var NAVTREEINDEX235 =
 {
+"d8/d64/firework__show__Stormwind_8h.html#a378278257abadcd4369abd66f412d8e6":[8,0,0,0,1,3,3,0,8,2],
+"d8/d64/firework__show__Stormwind_8h.html#ae843a13f6116ce380e3890397d825ae6":[8,0,0,0,1,3,3,0,8,0],
+"d8/d64/firework__show__Stormwind_8h.html#af98c86c5b3725a8753fc620996c94b7f":[8,0,0,0,1,3,3,0,8,1],
+"d8/d65/boss__emalon_8cpp.html":[8,0,0,0,1,3,5,11,1],
+"d8/d65/boss__emalon_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6":[8,0,0,0,1,3,5,11,1,5],
 "d8/d65/boss__emalon_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a1128a207de696b3c61cab01e1c0d16f7":[8,0,0,0,1,3,5,11,1,5,4],
 "d8/d65/boss__emalon_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a70163e5d5242366a849943476ef93185":[8,0,0,0,1,3,5,11,1,5,0],
 "d8/d65/boss__emalon_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ac5e7a815729e9472a42b1dc1153816fb":[8,0,0,0,1,3,5,11,1,5,1],
@@ -59,10 +64,10 @@ var NAVTREEINDEX235 =
 "d8/d6b/classspell__alar__dive__bomb.html#a12dba24d5aa3d41671980d8dd509d6f2":[7,0,2674,1],
 "d8/d6b/classspell__alar__dive__bomb.html#a472220f22165c6d21eab5f4b5f75921e":[7,0,2674,0],
 "d8/d6b/classspell__alar__dive__bomb.html#aa8530071a4053e6c6f8b194a9cc723e2":[7,0,2674,2],
-"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html":[7,0,13,16,0],
 "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html":[5,0,35,16,0],
-"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[5,0,35,16,0,0],
+"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html":[7,0,13,16,0],
 "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[7,0,13,16,0,0],
+"d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html#a4512047d5f150789a00428a8431fd55f":[5,0,35,16,0,0],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html":[7,0,3612],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html#a4484cf33e423f23cad9559a6a16ed9b4":[7,0,3612,0],
 "d8/d6c/classspell__kiljaeden__darkness__aura.html#a6fa407996b59d98d0eeef877ee89784d":[7,0,3612,1],
@@ -72,8 +77,8 @@ var NAVTREEINDEX235 =
 "d8/d6d/classboss__faerlina.html#a86543ac855287e3de2e3ffcde66fb1cb":[7,0,478,1],
 "d8/d6d/classboss__faerlina.html#aed8214323ff5b792d9bd6aae478e7848":[7,0,478,2],
 "d8/d6e/PetHandler_8cpp.html":[8,0,0,0,1,2,22,23],
-"d8/d6e/structAcore_1_1Impl_1_1StringConvertImpl_1_1For.html":[7,0,0,5,2,0],
 "d8/d6e/structAcore_1_1Impl_1_1StringConvertImpl_1_1For.html":[5,0,0,8,2,0],
+"d8/d6e/structAcore_1_1Impl_1_1StringConvertImpl_1_1For.html":[7,0,0,5,2,0],
 "d8/d6e/structboss__erekem.html":[7,0,469],
 "d8/d6e/structboss__erekem.html#a23ce09bbe023ebab5dbe1bf26cd84c7a":[7,0,469,4],
 "d8/d6e/structboss__erekem.html#a24100918d900f974144f94f399e429b3":[7,0,469,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX235 =
 "d8/d74/classWorldSession.html#a0d7afa6ee63d3b7216287fc817da61fb":[4,1,20,186],
 "d8/d74/classWorldSession.html#a0d9bf4b668613321362e7228eae03504":[4,1,20,649],
 "d8/d74/classWorldSession.html#a0da185578daf661b4c1f986f7d89caf5":[4,1,20,22],
-"d8/d74/classWorldSession.html#a0db1aebe0674e458799ca993b896745b":[4,1,20,289],
-"d8/d74/classWorldSession.html#a0fa06565358c96d8f68e0f71617d07b2":[4,1,20,543],
-"d8/d74/classWorldSession.html#a0fb624285b8586c08119413dba3c5178":[4,1,20,102],
-"d8/d74/classWorldSession.html#a1040c4718bd9659a1320ab72841ffe04":[4,1,20,481],
-"d8/d74/classWorldSession.html#a116f3e73eacf4e6723edf40a527d3513":[4,1,20,651],
-"d8/d74/classWorldSession.html#a118217e3cd5b6408858db5f61dacda10":[4,1,20,305]
+"d8/d74/classWorldSession.html#a0db1aebe0674e458799ca993b896745b":[4,1,20,289]
 };

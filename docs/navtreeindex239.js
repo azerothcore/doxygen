@@ -1,5 +1,10 @@
 var NAVTREEINDEX239 =
 {
+"d8/d7b/structnpc__twilight__summon.html#a998e2efd9e25915d32b953d684352511":[7,0,2274,4],
+"d8/d7b/structnpc__twilight__summon.html#aa909fac05e93a78d3f70222fb82a6841":[7,0,2274,2],
+"d8/d7b/structnpc__twilight__summon.html#afe47f7af23aa7ef5b59473579c649859":[7,0,2274,3],
+"d8/d7c/classspell__kiljaeden__sinister__reflection.html":[7,0,3618],
+"d8/d7c/classspell__kiljaeden__sinister__reflection.html#a3282eb4c27b4256705bba47f4934c9b8":[7,0,3618,0],
 "d8/d7c/classspell__kiljaeden__sinister__reflection.html#a5493864b068de82015bc157f3d0899b3":[7,0,3618,4],
 "d8/d7c/classspell__kiljaeden__sinister__reflection.html#a57b42bf7b94ef5b23092ed097ce016e8":[7,0,3618,3],
 "d8/d7c/classspell__kiljaeden__sinister__reflection.html#a6083e35b4289b8a960dd6b223e1d02b5":[7,0,3618,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX239 =
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa6a2f981fda00d3ae44d9448256a9ea19":[8,0,0,0,1,3,2,1,2,0,4,12],
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa6e5aae47400e9ba8451f000db4ad10dc":[8,0,0,0,1,3,2,1,2,0,4,20],
 "d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa761d9f901fdba1da139c2899d2335051":[8,0,0,0,1,3,2,1,2,0,4,2],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa8724da46a6ef5ac2a0b6c939b3cd2bd0":[8,0,0,0,1,3,2,1,2,0,4,25],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa93d50c7a6130ae6a6152c7a0c12de49f":[8,0,0,0,1,3,2,1,2,0,4,17],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa9686d523c9807c85adb81b24e9ae663f":[8,0,0,0,1,3,2,1,2,0,4,5],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4faa241015f224d2db99e55326b4dded69f":[8,0,0,0,1,3,2,1,2,0,4,11],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4faacb1238073f579d267219b3bf0cd61df":[8,0,0,0,1,3,2,1,2,0,4,22],
-"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fab81fa55501d6dbc25ed1adf0330787ef":[8,0,0,0,1,3,2,1,2,0,4,26]
+"d8/d83/blackwing__lair_8h.html#ac02f9e34b4a5d720bc51fa7198d9ef4fa8724da46a6ef5ac2a0b6c939b3cd2bd0":[8,0,0,0,1,3,2,1,2,0,4,25]
 };

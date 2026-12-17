@@ -1,5 +1,11 @@
 var NAVTREEINDEX319 =
 {
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a57d58744e249758dd29076e406dd346b":[8,0,0,0,1,3,5,6,12,101,19],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a5984aecc11ae6c2ab4eba20c6e97d949":[8,0,0,0,1,3,5,6,12,101,18],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a5b4ffe1eb6ed05b57d662d0bbc51cbea":[8,0,0,0,1,3,5,6,12,101,49],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a630e77c43bec530425462f044725ee5a":[8,0,0,0,1,3,5,6,12,101,31],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a63e376bdcad2909e8b8efbd11dcb81d9":[8,0,0,0,1,3,5,6,12,101,23],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a65e738ea9b9a1b05b681868646fe9d98":[8,0,0,0,1,3,5,6,12,101,33],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a6f6530c6d61ad36a769a35684f167e81":[8,0,0,0,1,3,5,6,12,101,9],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a779157979ca076cd4c26ade4be297bfa":[8,0,0,0,1,3,5,6,12,101,17],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a84cea58480c2593ce3d1ee4559eccec3":[8,0,0,0,1,3,5,6,12,101,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX319 =
 "db/dd5/classCreature.html#a52ad9185174d0709f5dd2052d770f642":[7,0,949,59],
 "db/dd5/classCreature.html#a533da58134d6187e3f8d05744b9c75bf":[7,0,949,233],
 "db/dd5/classCreature.html#a537dd43c8ccadd55bca1d22d05ec8ef9":[7,0,949,200],
-"db/dd5/classCreature.html#a538bc394c59303da77e9a154d835eee6":[7,0,949,125],
-"db/dd5/classCreature.html#a544a436edc7edf92c0aa269eb4adf04e":[7,0,949,289],
-"db/dd5/classCreature.html#a551005c6ed340bd315986504a75a59c3":[7,0,949,290],
-"db/dd5/classCreature.html#a58f65a0093d74afb248ac9fb5b8ce755":[7,0,949,165],
-"db/dd5/classCreature.html#a597cc3b08ee17de46c3e7ec3cf0d9b58":[7,0,949,0],
-"db/dd5/classCreature.html#a5a66fd80e221d27b29be01d2c20a2c0e":[7,0,949,216],
-"db/dd5/classCreature.html#a5a9647db81a56085f4540249d203ecc2":[7,0,949,249]
+"db/dd5/classCreature.html#a538bc394c59303da77e9a154d835eee6":[7,0,949,125]
 };

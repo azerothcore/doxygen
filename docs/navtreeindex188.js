@@ -1,5 +1,8 @@
 var NAVTREEINDEX188 =
 {
+"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a234fb0f6749072f9cc6310f80b3b9583":[7,0,301,11,0],
+"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a30ac72ee0a22ac3e71bcb2eeda903dbc":[7,0,301,11,1],
+"d6/d75/structnpc__ame_1_1npc__ameAI.html":[7,0,1647,0],
 "d6/d75/structnpc__ame_1_1npc__ameAI.html#a0a073e4c216985607aa51099044ff6c5":[7,0,1647,0,4],
 "d6/d75/structnpc__ame_1_1npc__ameAI.html#a0bda0f95bd97b9e755a745a8ea41ba49":[7,0,1647,0,3],
 "d6/d75/structnpc__ame_1_1npc__ameAI.html#a0d1122895c25211ca4c71cb651f13cef":[7,0,1647,0,6],
@@ -193,18 +196,18 @@ var NAVTREEINDEX188 =
 "d6/d7a/SpellProcChanceTest_8cpp.html#aeef06ffd03eb849db7c9ea03090d7089":[8,0,0,0,2,2,0,18,17,16],
 "d6/d7a/SpellProcChanceTest_8cpp.html#af95c1f926cfd5f0172818790e5a8dad0":[8,0,0,0,2,2,0,18,17,9],
 "d6/d7c/WardenMac_8h.html":[8,0,0,0,1,2,47,7],
-"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html":[5,0,0,33],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html":[7,0,0,21],
+"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html":[5,0,0,33],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a2e9cbff4e627fe8ccf67997123afe0a6":[5,0,0,33,0],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a2e9cbff4e627fe8ccf67997123afe0a6":[7,0,0,21,0],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a314a4800047f7e661cd011010b3f148e":[5,0,0,33,1],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a314a4800047f7e661cd011010b3f148e":[7,0,0,21,1],
-"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a37318ae783e6cf4a658063aab149e8a3":[5,0,0,33,2],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a37318ae783e6cf4a658063aab149e8a3":[7,0,0,21,2],
-"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a4bcf67be5bae4649d82586349d30be04":[7,0,0,21,4],
+"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a37318ae783e6cf4a658063aab149e8a3":[5,0,0,33,2],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a4bcf67be5bae4649d82586349d30be04":[5,0,0,33,4],
-"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#add1071091d1696c3f537483810dcb6f1":[7,0,0,21,3],
+"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#a4bcf67be5bae4649d82586349d30be04":[7,0,0,21,4],
 "d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#add1071091d1696c3f537483810dcb6f1":[5,0,0,33,3],
+"d6/d7c/classAcore_1_1AnyAssistCreatureInRangeCheck.html#add1071091d1696c3f537483810dcb6f1":[7,0,0,21,3],
 "d6/d7d/classDynamicMapTree.html":[7,0,1036],
 "d6/d7d/classDynamicMapTree.html#a0e585c88cf1f457ad7018ad9c6a4c542":[7,0,1036,9],
 "d6/d7d/classDynamicMapTree.html#a12091e2b1cf1b5a8cfa4e3942ba750a4":[7,0,1036,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX188 =
 "d6/d7e/boss__kazrogal_8cpp.html#a5bd342133be8c2137b831460acc9298cab79970da263d22f87e8c192d563ac9e5":[8,0,0,0,1,3,4,1,0,3,4,1],
 "d6/d7e/boss__kazrogal_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31":[8,0,0,0,1,3,4,1,0,3,5],
 "d6/d7e/boss__kazrogal_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31a4f2ad1912aa8f59bc3350661bd601a8d":[8,0,0,0,1,3,4,1,0,3,5,2],
-"d6/d7e/boss__kazrogal_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31abe3ec15f85f2e2aac71b780624653fcc":[8,0,0,0,1,3,4,1,0,3,5,0],
-"d6/d7e/boss__kazrogal_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31ac0cfa7807ddb019c2598d7966aebeb8d":[8,0,0,0,1,3,4,1,0,3,5,1],
-"d6/d7f/MapRefMgr_8h.html":[8,0,0,0,1,2,26,12],
-"d6/d7f/classUpdateFetcher.html":[7,0,4702]
+"d6/d7e/boss__kazrogal_8cpp.html#aa80bce1d0ea05213c0d6c327126caf31abe3ec15f85f2e2aac71b780624653fcc":[8,0,0,0,1,3,4,1,0,3,5,0]
 };

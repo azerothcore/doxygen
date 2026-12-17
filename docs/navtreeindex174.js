@@ -1,5 +1,8 @@
 var NAVTREEINDEX174 =
 {
+"d5/dfb/classObjectMgr.html#a6fac8c63928296d5e7a6eb699db1a61a":[7,0,2374,212],
+"d5/dfb/classObjectMgr.html#a7022f3e16c4bf1d8211747bd6f15c1db":[7,0,2374,52],
+"d5/dfb/classObjectMgr.html#a705268248e287f74b77915b9fed87e21":[7,0,2374,194],
 "d5/dfb/classObjectMgr.html#a713ee4d9c729b0425d8ef75ef36684f2":[7,0,2374,179],
 "d5/dfb/classObjectMgr.html#a724a6c6b1e1a4006dd51d7b38d7232b5":[7,0,2374,355],
 "d5/dfb/classObjectMgr.html#a73d91cf299d39a85191f6a2a38edc718":[7,0,2374,248],
@@ -246,8 +249,5 @@ var NAVTREEINDEX174 =
 "d5/dfb/classspell__brewfest__apple__trap.html#a03f752d4d4762698e5777a4ae0e395cf":[7,0,2776,2],
 "d5/dfb/classspell__brewfest__apple__trap.html#a3498c9eb96bf1a6a85ded114e995850c":[7,0,2776,0],
 "d5/dfb/classspell__brewfest__apple__trap.html#a3985ca8b79a234e44d9f46ffe6d5b232":[7,0,2776,1],
-"d5/dfb/classspell__brewfest__apple__trap.html#a9af46e5f2fdb4719d65bb96f2b68a7f8":[7,0,2776,3],
-"d5/dfb/classspell__uk__second__wind.html":[7,0,4346],
-"d5/dfb/classspell__uk__second__wind.html#a04df3b39b6a80592b6b2afe76e85a1e0":[7,0,4346,3],
-"d5/dfb/classspell__uk__second__wind.html#a55ce8f27fa326da9b68db7f4cd4bc334":[7,0,4346,2]
+"d5/dfb/classspell__brewfest__apple__trap.html#a9af46e5f2fdb4719d65bb96f2b68a7f8":[7,0,2776,3]
 };

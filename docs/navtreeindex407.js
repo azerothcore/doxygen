@@ -1,5 +1,16 @@
 var NAVTREEINDEX407 =
 {
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643":[8,0,0,0,1,3,2,4,7,7],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643a0114c34f4426c63da6e50b39b7350f16":[8,0,0,0,1,3,2,4,7,7,2],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,2,4,7,7,5],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643a47c752fff069f3e55065795eef2a9bfe":[8,0,0,0,1,3,2,4,7,7,0],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643a9e64f6e600dd42567d18006912811f75":[8,0,0,0,1,3,2,4,7,7,3],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643ac74b3463adde05b1cf5790c1ea942827":[8,0,0,0,1,3,2,4,7,7,1],
+"de/da6/boss__prince__malchezaar_8cpp.html#a52abfb56ee1bcf1db5f14b5868e75643acebbfa1f13b8de4f039f5d550063c7bf":[8,0,0,0,1,3,2,4,7,7,4],
+"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,2,4,7,8],
+"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca0de0a536dbf18ec5c2e76cfee1d751eb":[8,0,0,0,1,3,2,4,7,8,10],
+"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca522ea2571642ed9da1f663dbe11cdc6e":[8,0,0,0,1,3,2,4,7,8,1],
+"de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca58cfbeac8bafa0afc45aa425c2d83fb8":[8,0,0,0,1,3,2,4,7,8,4],
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca5e89b71161222e725b57fce4f50e0ef4":[8,0,0,0,1,3,2,4,7,8,11],
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca641f1429ee148285fea783d5cc5824ad":[8,0,0,0,1,3,2,4,7,8,6],
 "de/da6/boss__prince__malchezaar_8cpp.html#a5bd342133be8c2137b831460acc9298ca6d3fa2c8553893a548ccb9dada8f5192":[8,0,0,0,1,3,2,4,7,8,3],
@@ -238,16 +249,5 @@ var NAVTREEINDEX407 =
 "de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8d":[8,0,0,0,1,3,5,18,54],
 "de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8da56cde8a35b2d6e588fa92903f3c64c3a":[8,0,0,0,1,3,5,18,54,0],
 "de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8da6362742c318fe0f70e6be8ebd18084ae":[8,0,0,0,1,3,5,18,54,3],
-"de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8daaa630a1eca00bf9b730bb30e831874e8":[8,0,0,0,1,3,5,18,54,1],
-"de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8daba7eab2d916635095b9b3087912cb1ec":[8,0,0,0,1,3,5,18,54,4],
-"de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8dae7264eeab940eca27553226546521f7d":[8,0,0,0,1,3,5,18,54,2],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7":[8,0,0,0,1,3,5,18,53],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a00fb6561d080dd95447dee7cc31af3ae":[8,0,0,0,1,3,5,18,53,4],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a06516d8acac42f9635bcabca9885b4de":[8,0,0,0,1,3,5,18,53,26],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a12b3ad955ab13fdd3aa52c96bcd70b58":[8,0,0,0,1,3,5,18,53,33],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a202971ea23fa079e19418d08fb0e96c9":[8,0,0,0,1,3,5,18,53,7],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a2f68edbc1e38872baadd78ea56f7cde2":[8,0,0,0,1,3,5,18,53,16],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a34dde365d2e77c893549436104e9042e":[8,0,0,0,1,3,5,18,53,0],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a35a71bb9820f5dfc53fb19b40e777714":[8,0,0,0,1,3,5,18,53,8],
-"de/da6/zone__dragonblight_8cpp.html#acbab1c82942a4975632e2b708f802bd7a465ed6831f5cbb7a46acc646867a4418":[8,0,0,0,1,3,5,18,53,17]
+"de/da6/zone__dragonblight_8cpp.html#acb073151483f1db9d6dc475d28827f8daaa630a1eca00bf9b730bb30e831874e8":[8,0,0,0,1,3,5,18,54,1]
 };

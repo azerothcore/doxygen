@@ -1,13 +1,18 @@
 var NAVTREEINDEX197 =
 {
+"d6/dd7/classspell__hallows__end__trick__or__treat.html#aad66e4079ea9404b9057546d8959a395":[7,0,3266,2],
+"d6/dd7/classspell__mount__check__aura.html":[7,0,3762],
+"d6/dd7/classspell__mount__check__aura.html#a26b117dc8a3b104dec9de27597fbe55d":[7,0,3762,3],
+"d6/dd7/classspell__mount__check__aura.html#ac3c158fdddd007d1d7986470032bfc25":[7,0,3762,2],
+"d6/dd7/classspell__mount__check__aura.html#ac47c157dbd193bc131d281666ae2097f":[7,0,3762,0],
 "d6/dd7/classspell__mount__check__aura.html#ac650ece6e2d9e9e7ff9b863d77f84975":[7,0,3762,1],
 "d6/dd7/classspell__q11587__arcane__prisoner__rescue.html":[7,0,3982],
 "d6/dd7/classspell__q11587__arcane__prisoner__rescue.html#a256c152beadbfce6bf245779295b8758":[7,0,3982,2],
 "d6/dd7/classspell__q11587__arcane__prisoner__rescue.html#aa9b579a8a7a23b94d9a2c8c7f932ff78":[7,0,3982,0],
 "d6/dd7/classspell__q11587__arcane__prisoner__rescue.html#acb4144be3326bcaae9c559d8e7b9d7ec":[7,0,3982,3],
 "d6/dd7/classspell__q11587__arcane__prisoner__rescue.html#ae1dfa086c89a4180d42d231064d88602":[7,0,3982,1],
-"d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html":[5,0,35,18,0],
 "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html":[7,0,13,18,0],
+"d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html":[5,0,35,18,0],
 "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html#a29ffba2a130f0b93d61b2025255502fb":[5,0,35,18,0,5],
 "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html#a29ffba2a130f0b93d61b2025255502fb":[7,0,13,18,0,5],
 "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html#a657c3043204c6957e8438c3c3c7068f3":[5,0,35,18,0,4],
@@ -26,8 +31,8 @@ var NAVTREEINDEX197 =
 "d6/dd8/classnpc__sindragosa__trash.html":[7,0,2185],
 "d6/dd8/classnpc__sindragosa__trash.html#a9634ea10e767b4d6e293fc3fdd491702":[7,0,2185,1],
 "d6/dd8/classnpc__sindragosa__trash.html#ab1de715d98236a853a793d830bc601d7":[7,0,2185,2],
-"d6/dd8/structAcore_1_1find__type__if_3_01Check_00_01T1_00_01Ts_8_8_8_01_4.html":[5,0,0,66],
 "d6/dd8/structAcore_1_1find__type__if_3_01Check_00_01T1_00_01Ts_8_8_8_01_4.html":[7,0,0,54],
+"d6/dd8/structAcore_1_1find__type__if_3_01Check_00_01T1_00_01Ts_8_8_8_01_4.html":[5,0,0,66],
 "d6/dd8/structnpc__ichor__globule.html":[7,0,1938],
 "d6/dd8/structnpc__ichor__globule.html#a1e52599fab1b7e33d958f9815f73c6eb":[7,0,1938,1],
 "d6/dd8/structnpc__ichor__globule.html#a221c58177666ea1eb4a6b831916297eb":[7,0,1938,7],
@@ -244,10 +249,5 @@ var NAVTREEINDEX197 =
 "d6/de3/structScalingStatValuesEntry.html#aba240e0c9f81ca7d5f17d3631410a7b3":[7,0,2596,3],
 "d6/de3/structScalingStatValuesEntry.html#ac83356dba956bfb0aa0a0fb0d976b60e":[7,0,2596,5],
 "d6/de3/structScalingStatValuesEntry.html#ace956cab0056bcf0e116ac0884ad3575":[7,0,2596,8],
-"d6/de3/structScalingStatValuesEntry.html#ae78f00d5ed42704a4093b5df939498d7":[7,0,2596,14],
-"d6/de3/structScalingStatValuesEntry.html#aebc75b8f80cb210b6af081077bd88e85":[7,0,2596,9],
-"d6/de3/structboss__mekgineer__steamrigger.html":[7,0,637],
-"d6/de3/structboss__mekgineer__steamrigger.html#a3e77c20728725739f8679afc7c38a8ab":[7,0,637,2],
-"d6/de3/structboss__mekgineer__steamrigger.html#a79272c233bc0256cca62700fc7a01421":[7,0,637,1],
-"d6/de3/structboss__mekgineer__steamrigger.html#a7a55a9dffaf239e73962356eb0fa88ad":[7,0,637,3]
+"d6/de3/structScalingStatValuesEntry.html#ae78f00d5ed42704a4093b5df939498d7":[7,0,2596,14]
 };

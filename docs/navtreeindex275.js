@@ -1,5 +1,11 @@
 var NAVTREEINDEX275 =
 {
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a572e146e74f47d8f6f5c45b2a8163559":[8,0,0,0,1,2,41,0,0,6,291],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5747dc095a1f3ff0c331ecda00adf927":[8,0,0,0,1,2,41,0,0,6,164],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a579f6853986101dab8f4852793b3fffd":[8,0,0,0,1,2,41,0,0,6,28],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a580875b1aebc02e7661718120c88d561":[8,0,0,0,1,2,41,0,0,6,312],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a580ae19464afb0d72ab7d3414e14796b":[8,0,0,0,1,2,41,0,0,6,150],
+"da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5817711a0b3991073357ded1c749540b":[8,0,0,0,1,2,41,0,0,6,217],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a583bf7e94825b7252010ad12dd50ed6f":[8,0,0,0,1,2,41,0,0,6,236],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a596e3b9fe9debfe471e927863f3d739f":[8,0,0,0,1,2,41,0,0,6,288],
 "da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a5a38d1936dd727a6013df2aec5273112":[8,0,0,0,1,2,41,0,0,6,315],
@@ -240,14 +246,8 @@ var NAVTREEINDEX275 =
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2":[8,0,0,0,1,2,41,0,0,4],
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2a51cd79314936d46d8bc738a8c1207ab4":[8,0,0,0,1,2,41,0,0,4,1],
 "da/d2d/SpellAuraDefines_8h.html#ade4e7c2cbd17c45015f9f70c2a5400b2a9db32fb1dd13d77afd835d5bb6f5d379":[8,0,0,0,1,2,41,0,0,4,0],
-"da/d2d/structTSPosition.html":[7,0,4680],
-"da/d2d/structTSPosition.html#a00c709b4a178ca4f3b6281283e87ff22":[7,0,4680,2],
-"da/d2d/structTSPosition.html#a4ae849df301b612a0d7e8649f0a229e3":[7,0,4680,0],
-"da/d2d/structTSPosition.html#a81590ecc6fa53744ce33882417a980a8":[7,0,4680,1],
-"da/d2e/classnpc__varian__wrynn.html":[7,0,2313],
-"da/d2e/classnpc__varian__wrynn.html#a1dd8e4664da693f3e4ecdd4581b96c87":[7,0,2313,1],
-"da/d2e/classnpc__varian__wrynn.html#a65d02bafebe9c5a45d707f8990d680a3":[7,0,2313,4],
-"da/d2e/classnpc__varian__wrynn.html#a95f6ff3f2a7db807b278d019e187ddec":[7,0,2313,3],
-"da/d2e/classnpc__varian__wrynn.html#aa5aa46f24a128e84ac2a837c012b2e02":[7,0,2313,2],
-"da/d2e/classspell__eredar__twins__handle__touch__periodic.html":[7,0,3008]
+"da/d2d/structTSPosition.html":[7,0,4681],
+"da/d2d/structTSPosition.html#a00c709b4a178ca4f3b6281283e87ff22":[7,0,4681,2],
+"da/d2d/structTSPosition.html#a4ae849df301b612a0d7e8649f0a229e3":[7,0,4681,0],
+"da/d2d/structTSPosition.html#a81590ecc6fa53744ce33882417a980a8":[7,0,4681,1]
 };

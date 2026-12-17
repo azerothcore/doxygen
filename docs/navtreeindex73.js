@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a50bb440da18a3a4a311c749772835619":[8,0,0,0,1,3,10,3,23,7],
+"d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a69346afef71513a66747fa33609d66fd":[8,0,0,0,1,3,10,3,23,6],
+"d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518a848bbd3a6781987f56437fc1a0afeb36":[8,0,0,0,1,3,10,3,23,5],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518aa4f8aa31dde55e6dfb104088409a47fc":[8,0,0,0,1,3,10,3,23,9],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518ab00b9c5337021a5014a3893200fdafc5":[8,0,0,0,1,3,10,3,23,1],
 "d2/d8e/boss__emerald__dragons_8cpp.html#ac873b4b477bc5937fd78578bec85d518acb5c50f1c84e7a9d57df4cda1fe637e8":[8,0,0,0,1,3,10,3,23,3],
@@ -191,10 +194,10 @@ var NAVTREEINDEX73 =
 "d2/d93/classspell__item__healing__touch__refund.html#a6cf02cf1ae3c9b2c24be6dd0d5c13528":[7,0,3477,0],
 "d2/d93/classspell__item__healing__touch__refund.html#a97c9a39b38c3cd74962a1cc7102cbe70":[7,0,3477,1],
 "d2/d93/classspell__item__healing__touch__refund.html#ab5ab7a31b40a88f147fae1e49bc4364e":[7,0,3477,3],
-"d2/d93/classspell__winter__wondervolt__trap.html":[7,0,4477],
-"d2/d93/classspell__winter__wondervolt__trap.html#a09e11d1938279a2302fb8805e71c6c36":[7,0,4477,1],
-"d2/d93/classspell__winter__wondervolt__trap.html#aa0679665ba2c496e0a5aa5f6864d7230":[7,0,4477,2],
-"d2/d93/classspell__winter__wondervolt__trap.html#aebd700897688157ca62405c92fe58680":[7,0,4477,0],
+"d2/d93/classspell__winter__wondervolt__trap.html":[7,0,4478],
+"d2/d93/classspell__winter__wondervolt__trap.html#a09e11d1938279a2302fb8805e71c6c36":[7,0,4478,1],
+"d2/d93/classspell__winter__wondervolt__trap.html#aa0679665ba2c496e0a5aa5f6864d7230":[7,0,4478,2],
+"d2/d93/classspell__winter__wondervolt__trap.html#aebd700897688157ca62405c92fe58680":[7,0,4478,0],
 "d2/d95/zone__crystalsong__forest_8cpp.html":[8,0,0,0,1,3,5,16],
 "d2/d95/zone__crystalsong__forest_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,5,16,4],
 "d2/d95/zone__crystalsong__forest_8cpp.html#a5bd342133be8c2137b831460acc9298ca62335d218ebbb80340180598b850b24c":[8,0,0,0,1,3,5,16,4,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "d2/d99/structboss__jormungarAI.html#a16e42748b51576e6acb7cb30794b47bf":[7,0,580,18],
 "d2/d99/structboss__jormungarAI.html#a2a9278b547776c84b756b6fb2fc89e67":[7,0,580,5],
 "d2/d99/structboss__jormungarAI.html#a4bdfcadfd0ebcc98b0a2c221b3a387b2":[7,0,580,15],
-"d2/d99/structboss__jormungarAI.html#a4be09bf0ae4c96d77edd5b1577b8aa28":[7,0,580,11],
-"d2/d99/structboss__jormungarAI.html#a4c341523dfc63b6c9b73f9e3a49ce854":[7,0,580,17],
-"d2/d99/structboss__jormungarAI.html#a5ce0f99d3889933633e1d88b4bacee88":[7,0,580,2],
-"d2/d99/structboss__jormungarAI.html#a604bcb56112044c4e437a9c447f0db51":[7,0,580,13]
+"d2/d99/structboss__jormungarAI.html#a4be09bf0ae4c96d77edd5b1577b8aa28":[7,0,580,11]
 };

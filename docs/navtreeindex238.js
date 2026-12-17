@@ -1,5 +1,10 @@
 var NAVTREEINDEX238 =
 {
+"d8/d74/classWorldSession.html#ac5e2a76a53721060a27c851c6adbdc74":[4,1,20,327],
+"d8/d74/classWorldSession.html#ac600e2c74800ca2d02e829e7d81c3758":[4,1,20,366],
+"d8/d74/classWorldSession.html#ac7799941b4cf86b2de94ebf210cc41ff":[4,1,20,21],
+"d8/d74/classWorldSession.html#ac7cbfc10b2134790b1a5028b39ccd467":[4,1,20,520],
+"d8/d74/classWorldSession.html#ac842c43e781b3dc5d3cbdfc4ccf35e5d":[4,1,20,93],
 "d8/d74/classWorldSession.html#ac9389848fecc2fc0e708c7fd85861895":[4,1,20,468],
 "d8/d74/classWorldSession.html#aca1fa4e583d3ee9709e97348be0b6fc2":[4,1,20,60],
 "d8/d74/classWorldSession.html#aca65f12c6d03bdd9cc8d62ffdc58b062":[4,1,20,403],
@@ -201,10 +206,10 @@ var NAVTREEINDEX238 =
 "d8/d78/classDeathEvent.html#a497ac46ab1acf95816020fc6be8ce03a":[7,0,1004,1],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html":[5,0,35,6,31],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html":[7,0,13,6,31],
-"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[5,0,35,6,31,0],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[7,0,13,6,31,0],
-"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[5,0,35,6,31,1],
+"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#a585a6a49fe9747d5044ac185f1236cf5":[5,0,35,6,31,0],
 "d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[7,0,13,6,31,1],
+"d8/d78/classWorldPackets_1_1Guild_1_1GuildGetInfo.html#aa2b107f35fcf348fb7f84c2971c5fa00":[5,0,35,6,31,1],
 "d8/d78/structnpc__akilzon__eagle.html":[7,0,1639],
 "d8/d78/structnpc__akilzon__eagle.html#a14d4f82f932569d24f6014ad39640619":[7,0,1639,8],
 "d8/d78/structnpc__akilzon__eagle.html#a37a5861ef690729e2a8bfafddce168be":[7,0,1639,7],
@@ -244,10 +249,5 @@ var NAVTREEINDEX238 =
 "d8/d7b/classspell__item__unstable__power.html#af93da4cc948eff04ff27c04ca7b09618":[7,0,3573,0],
 "d8/d7b/structnpc__twilight__summon.html":[7,0,2274],
 "d8/d7b/structnpc__twilight__summon.html#a34697edd1af94814862a50a038625f93":[7,0,2274,0],
-"d8/d7b/structnpc__twilight__summon.html#a78ef5af35959e8bedbf7a23569a2f8bd":[7,0,2274,1],
-"d8/d7b/structnpc__twilight__summon.html#a998e2efd9e25915d32b953d684352511":[7,0,2274,4],
-"d8/d7b/structnpc__twilight__summon.html#aa909fac05e93a78d3f70222fb82a6841":[7,0,2274,2],
-"d8/d7b/structnpc__twilight__summon.html#afe47f7af23aa7ef5b59473579c649859":[7,0,2274,3],
-"d8/d7c/classspell__kiljaeden__sinister__reflection.html":[7,0,3618],
-"d8/d7c/classspell__kiljaeden__sinister__reflection.html#a3282eb4c27b4256705bba47f4934c9b8":[7,0,3618,0]
+"d8/d7b/structnpc__twilight__summon.html#a78ef5af35959e8bedbf7a23569a2f8bd":[7,0,2274,1]
 };

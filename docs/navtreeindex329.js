@@ -1,5 +1,11 @@
 var NAVTREEINDEX329 =
 {
+"dc/d0b/structnpc__air__force__bots_1_1npc__air__force__botsAI.html#a8da57471dfa875f55f52c3d2b068a0f3":[7,0,1636,0,4],
+"dc/d0b/structnpc__air__force__bots_1_1npc__air__force__botsAI.html#ac4f39049ba15caf314939f12b82ccd05":[7,0,1636,0,1],
+"dc/d0c/AllPackets_8h.html":[8,0,0,0,1,2,39,0,0],
+"dc/d0c/classspell__dru__tiger__s__fury.html":[7,0,2985],
+"dc/d0c/classspell__dru__tiger__s__fury.html#a0d74ce7c43f0cb7329ca990f1b0eecdf":[7,0,2985,1],
+"dc/d0c/classspell__dru__tiger__s__fury.html#a56ecd2ea05f48b874b2890d7f15cc362":[7,0,2985,0],
 "dc/d0c/classspell__dru__tiger__s__fury.html#a7cd2cc858eeb7805a3efb72b081c284e":[7,0,2985,2],
 "dc/d0d/cs__disable_8cpp.html":[8,0,0,0,1,3,0,15],
 "dc/d0d/cs__disable_8cpp.html#a232e1ddbf34ceae5a317df69255bc8de":[8,0,0,0,1,3,0,15,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX329 =
 "dc/d1d/classspell__q12611__deathbolt.html#a1dac2806b74471332aec0595118005a3":[7,0,4007,0],
 "dc/d1d/classspell__q12611__deathbolt.html#a2ff0986c88dcbd9aac263f62b772c992":[7,0,4007,2],
 "dc/d1d/classspell__q12611__deathbolt.html#adb1efd90b7ffa23887ca4aa3afb6d99e":[7,0,4007,1],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html":[5,0,0,27],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html":[7,0,0,15],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html#a3842fa1eceabaa2d40b2bab4393cb431":[7,0,0,15,2],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html#a3842fa1eceabaa2d40b2bab4393cb431":[5,0,0,27,2],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html#a6ad66997d093ffa52e2d80337dcb5460":[5,0,0,27,0],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html#a6ad66997d093ffa52e2d80337dcb5460":[7,0,0,15,0],
-"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html#aca2b8ed7de69c57bb270e0c663781f97":[7,0,0,15,1]
+"dc/d1f/classAcore_1_1AllFriendlyCreaturesInGrid.html":[5,0,0,27]
 };

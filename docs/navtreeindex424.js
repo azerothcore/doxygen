@@ -1,5 +1,16 @@
 var NAVTREEINDEX424 =
 {
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298ca6eecfbc2c50c9c71f3b1ae70c3410c29":[8,0,0,0,1,3,4,8,1,6,1],
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298ca98f404a26bfbbf15da7f43389962c616":[8,0,0,0,1,3,4,8,1,6,9],
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298caa16e09f22d49443bd0eff62c17e9b8a5":[8,0,0,0,1,3,4,8,1,6,0],
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298cac7fe4a075b9a9af0d891907d2f36a97b":[8,0,0,0,1,3,4,8,1,6,7],
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298caef0ec8b4ac0f7cb10c11a0b66ba1bb39":[8,0,0,0,1,3,4,8,1,6,5],
+"df/d5e/boss__buru_8cpp.html#a5bd342133be8c2137b831460acc9298caef133cddbfa17b30af91d5fce490685d":[8,0,0,0,1,3,4,8,1,6,8],
+"df/d5e/boss__buru_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219":[8,0,0,0,1,3,4,8,1,5],
+"df/d5e/boss__buru_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219ab4ee0eb82a93d45e1a90bfd4dfddaeee":[8,0,0,0,1,3,4,8,1,5,0],
+"df/d5e/boss__buru_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219abc9319d9059d77e60ed0ec5de955611d":[8,0,0,0,1,3,4,8,1,5,1],
+"df/d5e/boss__buru_8cpp.html#a94018cbe5853e319d221da9a716e0285":[8,0,0,0,1,3,4,8,1,7],
+"df/d5e/boss__buru_8cpp.html#af60e00b78607064c5be6aa9397ea49c1":[8,0,0,0,1,3,4,8,1,4],
 "df/d5e/boss__buru_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a5808958848c78bd85b03d26a60c7a116":[8,0,0,0,1,3,4,8,1,4,0],
 "df/d5e/boss__buru_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a795aec6d0da3ffbc415e768bd59d71f6":[8,0,0,0,1,3,4,8,1,4,1],
 "df/d5e/boss__buru_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ac265a4d001d329805642332c3984d4de":[8,0,0,0,1,3,4,8,1,4,2],
@@ -238,16 +249,5 @@ var NAVTREEINDEX424 =
 "df/d71/boss__sartharion_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6af14f3bbece9082440193c74782cf1ccd":[8,0,0,0,1,3,5,1,0,0,10,2],
 "df/d71/boss__sartharion_8cpp.html#a37a4d7440f5e61e4df79277efcef24c2":[8,0,0,0,1,3,5,1,0,0,25],
 "df/d71/boss__sartharion_8cpp.html#a3b3febc31b192eee159695acba35ed8f":[8,0,0,0,1,3,5,1,0,0,28],
-"df/d71/boss__sartharion_8cpp.html#a3d70601320e263451a72f0714be25690":[8,0,0,0,1,3,5,1,0,0,26],
-"df/d71/boss__sartharion_8cpp.html#a54c36c08e5af0526cdf68a8bcf184318":[8,0,0,0,1,3,5,1,0,0,24],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,5,1,0,0,13],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca028bd456c32bff29e8587a05b5c71a25":[8,0,0,0,1,3,5,1,0,0,13,13],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca039181f529575fd1e4fe2c9a3e8b3b3c":[8,0,0,0,1,3,5,1,0,0,13,15],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca061d5a2b10ffdfefcd8d2b9500b34eb4":[8,0,0,0,1,3,5,1,0,0,13,18],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca099376550328e9ee8ad3d3b6a238cbc8":[8,0,0,0,1,3,5,1,0,0,13,19],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca0a5588f1fbccd919c9d0575c39c8b629":[8,0,0,0,1,3,5,1,0,0,13,5],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca142a7ffa9068ed86d8d870f51b60e7a2":[8,0,0,0,1,3,5,1,0,0,13,1],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca18548935788e51eea627d670721d36e2":[8,0,0,0,1,3,5,1,0,0,13,6],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca25ebd6e7a85bc990b8150feb702ab896":[8,0,0,0,1,3,5,1,0,0,13,3],
-"df/d71/boss__sartharion_8cpp.html#a5bd342133be8c2137b831460acc9298ca29798fe336e62e3f90e4243c44d76124":[8,0,0,0,1,3,5,1,0,0,13,21]
+"df/d71/boss__sartharion_8cpp.html#a3d70601320e263451a72f0714be25690":[8,0,0,0,1,3,5,1,0,0,26]
 };

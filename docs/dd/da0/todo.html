@@ -246,9 +246,9 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../de/d1c/classGameObject.html#af7301d48623a8b169565a540ae42fdf5">GameObject::ModifyHealth</a>  (int32 change, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *attackerOrHealer=nullptr, uint32 spellId=0)</dt>
 <dd><a class="anchor" id="_todo000038"></a>: is there any packet for healing?  </dd>
 <dt>Member <a class="el" href="../../de/d1c/classGameObject.html#ae38c7dd568ca56e2736bd0bb1c89ed8b">GameObject::Update</a>  (uint32 p_time) override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000035"></a>This is activation radius. Casting radius must be selected from spell data. </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000037"></a>Move activated state code to GO_ACTIVATED, in this place just check for activation and set state. </p>
 <p class="interdd"><a class="anchor" id="_todo000036"></a></p>
-<p class="enddd"><a class="anchor" id="_todo000037"></a>Move activated state code to GO_ACTIVATED, in this place just check for activation and set state.  </p>
+<p class="enddd"><a class="anchor" id="_todo000035"></a>This is activation radius. Casting radius must be selected from spell data.  </p>
 </dd>
 <dt>Member <a class="el" href="../../db/dae/npcs__special_8cpp.html#a3c4edfa73ac0c163e64077c6b1ce6038">Garments</a>  </dt>
 <dd><a class="anchor" id="_todo000203"></a>get text for each NPC  </dd>
@@ -335,8 +335,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d3/d93/classPathGenerator.html#acb82526eba306633683bcced07258c2a">PathGenerator::BuildPointPath</a>  (float const *startPoint, float const *endPoint)</dt>
 <dd><a class="anchor" id="_todo000096"></a>check the exact cases  </dd>
 <dt>Member <a class="el" href="../../d3/d93/classPathGenerator.html#a9b2aabc098350fbaa706a9f665a90290">PathGenerator::BuildPolyPath</a>  (G3D::Vector3 const &amp;startPos, G3D::Vector3 const &amp;endPos)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000095"></a>play with the values here </p>
-<p class="enddd"><a class="anchor" id="_todo000094"></a>we can merge it with getPathPolyByPosition() loop  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000094"></a>we can merge it with getPathPolyByPosition() loop </p>
+<p class="enddd"><a class="anchor" id="_todo000095"></a>play with the values here  </p>
 </dd>
 <dt>Member <a class="el" href="../../df/d14/classPet.html#a6628391579f132dd36b5e8af5ea97f12">Pet::LoadPetFromDB</a>  (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *owner, uint32 petEntry, uint32 petnumber, bool current, uint32 healthPct=0, bool fullMana=false)</dt>
 <dd><a class="anchor" id="_todo000045"></a>pets should be summoned from real cast instead of just faking it?  </dd>
@@ -355,8 +355,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a21733ac1a37808b9c1b76b2167d17fb1">Player::GiveLevel</a>  (uint8 level)</dt>
 <dd><a class="anchor" id="_todo000052"></a>find some better solution  </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#acd2de16de2e3ffc77b0440a4b4447136">Player::HandleDrowning</a>  (uint32 time_diff)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000050"></a>: Check this formula </p>
-<p class="enddd"><a class="anchor" id="_todo000049"></a>: Check this formula  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000049"></a>: Check this formula </p>
+<p class="enddd"><a class="anchor" id="_todo000050"></a>: Check this formula  </p>
 </dd>
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#a236ffb188a4dc65c0493c6c0254add8e">Player::Regenerate</a>  (Powers power)</dt>
 <dd><a class="anchor" id="_todo000051"></a>: possible use of miscvalueb instead of amount  </dd>
@@ -369,9 +369,9 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d2/d4b/classPlayer.html#ab0a89fbfeb233f45420d3b7ff016ada6">Player::UpdateFFAPvPState</a>  (bool reset=true)</dt>
 <dd><a class="anchor" id="_todo000061"></a>: should we always synchronize UNIT_FIELD_BYTES_2, 1 of controller  </dd>
 <dt>Member <a class="el" href="../../d9/d98/classPlayerDumpWriter.html#a17457008e1262c0aed284469e55841c6">PlayerDumpWriter::GetDump</a>  (<a class="el" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> guid, std::string &amp;dump)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000150"></a>Add instance/group.. </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000152"></a>Add a dump level option to skip some non-important tables </p>
 <p class="interdd"><a class="anchor" id="_todo000151"></a></p>
-<p class="enddd"><a class="anchor" id="_todo000152"></a>Add a dump level option to skip some non-important tables  </p>
+<p class="enddd"><a class="anchor" id="_todo000150"></a>Add instance/group..  </p>
 </dd>
 <dt>Member <a class="el" href="../../da/dbe/classPointMovementGenerator.html#af9e5b0c6f330f1a8e6382556d4c719f0">PointMovementGenerator&lt; T &gt;::DoInitialize</a>  (T *)</dt>
 <dd><a class="anchor" id="_todo000097"></a>: rename this flag to something more appropriate since it is set to true even without speed change now.  </dd>
@@ -385,6 +385,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dd><a class="anchor" id="_todo000034"></a>: why long distance .die does not remove it  </dd>
 <dt>Member <a class="el" href="../../df/d20/areatrigger__scripts_8cpp.html#a24ef89c28423d02750eff95a35b3a275a378a874d36260f01327d51d537b33d94">QUEST_MISSING_DIPLO_PT14</a>  </dt>
 <dd><a class="anchor" id="_todo000200"></a>Find the correct spell  </dd>
+<dt>Member <a class="el" href="../../da/d26/TotemAI_8cpp.html#af2613f28333589710e9df54ec1cb043f">RelayOwnerHook</a>  (<a class="el" href="../../db/dd5/classCreature.html">Creature</a> *totem, void(CreatureAI::*hook)(<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *), <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *who)</dt>
+<dd><a class="anchor" id="_todo000011"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d2/d73/classScriptMgr.html#a3984f3c31eeded2f09214d6e9d732559">ScriptMgr::CreateBattleground</a>  (BattlegroundTypeId typeId)</dt>
 <dd><a class="anchor" id="_todo000100"></a>: Implement script-side battlegrounds.  </dd>
 <dt>Member <a class="el" href="../../d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca3856aa21add3ab5d8831e8421c861aae">SMART_ACTION_INVOKER_CAST</a>  </dt>
@@ -444,8 +446,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <p class="enddd"><a class="anchor" id="_todo000131"></a>: move this to scripts  </p>
 </dd>
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#abab498e09375d4d37fb48f8f5daeb30f">Spell::SelectEffectTypeImplicitTargets</a>  (uint8 effIndex)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000118"></a>: this is a workaround - corpses should be added to spell target map too, but we can't do that so we add owner instead </p>
-<p class="enddd"><a class="anchor" id="_todo000117"></a>: this is a workaround - target shouldn't be stored in target map for those spells  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000117"></a>: this is a workaround - target shouldn't be stored in target map for those spells </p>
+<p class="enddd"><a class="anchor" id="_todo000118"></a>: this is a workaround - corpses should be added to spell target map too, but we can't do that so we add owner instead  </p>
 </dd>
 <dt>Member <a class="el" href="../../d1/d16/classSpell.html#ae0145f14c4a608000c5b928e9cb4e099">Spell::SelectImplicitCasterDestTargets</a>  (SpellEffIndex effIndex, <a class="el" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a> const &amp;targetType)</dt>
 <dd><a class="anchor" id="_todo000116"></a>fix this check  </dd>
@@ -523,8 +525,6 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dd><a class="anchor" id="_todo000224"></a>: NYI 13 spells in 3.0.3, mostly controllable  </dd>
 <dt>Member <a class="el" href="../../d4/d2a/FormulasTest_8cpp.html#ac23831b7258f696b9e9a4972c42b5a4c">TEST</a>  (FormulasTest, Gain)</dt>
 <dd><a class="anchor" id="_todo000245"></a>: create mocks of <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> and <a class="el" href="../../db/dd5/classCreature.html">Creature</a>  </dd>
-<dt>Member <a class="el" href="../../d6/da9/classTotemAI.html#a75a0cdb27da98b47cf3ccbd2e594cd18">TotemAI::Permissible</a>  (<a class="el" href="../../db/dd5/classCreature.html">Creature</a> const *creature)</dt>
-<dd><a class="anchor" id="_todo000011"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
 <dt>Member <a class="el" href="../../d5/ddd/classTransportMgr.html#afff76c3893f5a76d83d48f0074e77349">TransportMgr::SpawnContinentTransports</a>  ()</dt>
 <dd><a class="anchor" id="_todo000093"></a>: This is a temporary workaround. Consider removing <a class="el" href="../../d5/ddd/classTransportMgr.html#abbb04cc2b20a061c8044735cd1db7446">TransportMgr::PreloadGridsFromQuery()</a> as part of fix.  </dd>
 <dt>Member <a class="el" href="../../da/d1d/zone__durotar_8cpp.html#ad65e95bd98edfed3fed682911d8737a3">trollmodel</a>  []</dt>
@@ -575,10 +575,10 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dd><a class="anchor" id="_todo000154"></a>Actions on m_allowMovement still to be implemented Is movement allowed?  </dd>
 <dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#a9aa1834cd32eface5af820974547ac70">WorldObject::ModSpellCastTime</a>  (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellProto, int32 &amp;castTime, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> *spell=nullptr) const</dt>
 <dd><a class="anchor" id="_todo000042"></a>:(MadAgos) Eventually check and delete the bool argument  </dd>
-<dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#acd94bf13bfc0299ac273ad45fabe7f31">WorldObject::SpellHitResult</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> const *spell, bool canReflect=false)</dt>
-<dd><a class="anchor" id="_todo000044"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
 <dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#ac52ba551812443de3d254d98eae6e62a">WorldObject::SpellHitResult</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, <a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, bool canReflect=false)</dt>
 <dd><a class="anchor" id="_todo000043"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
+<dt>Member <a class="el" href="../../d4/dd0/classWorldObject.html#acd94bf13bfc0299ac273ad45fabe7f31">WorldObject::SpellHitResult</a>  (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *victim, <a class="el" href="../../d1/d16/classSpell.html">Spell</a> const *spell, bool canReflect=false)</dt>
+<dd><a class="anchor" id="_todo000044"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#ab719dff22cc12b755e1748e1d64d797d">WorldSession::ApplyAddonsInfo</a>  (std::list&lt; AddonInfo &gt; &amp;&amp;addons)</dt>
 <dd><a class="anchor" id="_todo000101"></a>: Find out when to not use CRC/pubkey, and other possible states.  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a29a70a4e237e15a2a76ffc5a17d2831c">WorldSession::HandleCalendarGetCalendar</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvData)</dt>
@@ -586,8 +586,8 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a71d05311517ad35d39072ea808aae6fd">WorldSession::HandleCastSpellOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvPacket)</dt>
 <dd><a class="anchor" id="_todo000087"></a>: Preparation for #23204  </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">WorldSession::HandleCharCreateOpcode</a>  (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000081"></a>what to if account already has characters of both races? </p>
-<p class="enddd"><a class="anchor" id="_todo000082"></a>check if cinematic already shown? (already logged in?; cinematic field)  </p>
+<dd><p class="startdd"><a class="anchor" id="_todo000082"></a>check if cinematic already shown? (already logged in?; cinematic field) </p>
+<p class="enddd"><a class="anchor" id="_todo000081"></a>what to if account already has characters of both races?  </p>
 </dd>
 <dt>Member <a class="el" href="../../d8/d74/classWorldSession.html#a8f639e76bbec1c643a5e2664056abe8e">WorldSession::HandleLogoutRequestOpcode</a>  (<a class="el" href="../../d7/d61/classWorldPackets_1_1Character_1_1LogoutRequest.html">WorldPackets::Character::LogoutRequest</a> &amp;logoutRequest)</dt>
 <dd><a class="anchor" id="_todo000083"></a>: Possibly add RBAC permission to log out in combat  </dd>
@@ -610,7 +610,7 @@ $(document).ready(function(){initNavTree('dd/da0/todo.html','../../'); initResiz
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Wed Dec 16 2026 16:39:15 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 17 2026 12:16:37 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

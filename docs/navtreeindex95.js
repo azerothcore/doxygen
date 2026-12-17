@@ -1,5 +1,8 @@
 var NAVTREEINDEX95 =
 {
+"d3/d09/classspell__q13291__q13292__q13239__q13261__frostbrood__skytalon__grab__decoy.html#afe722c970155b47eac94bb9861a4eb46":[7,0,4041,1],
+"d3/d09/structnpc__gunship_1_1npc__gunshipAI.html":[7,0,1878,0],
+"d3/d09/structnpc__gunship_1_1npc__gunshipAI.html#a0142bec2427c1256431e55d3f74b8948":[7,0,1878,0,2],
 "d3/d09/structnpc__gunship_1_1npc__gunshipAI.html#a195ff7ab2c2e96ab0bcd0a96c1e21512":[7,0,1878,0,10],
 "d3/d09/structnpc__gunship_1_1npc__gunshipAI.html#a21f9c24e80145db0c6847c81261d0e8d":[7,0,1878,0,7],
 "d3/d09/structnpc__gunship_1_1npc__gunshipAI.html#a6f9730b746e195a99dc11357fd0387ba":[7,0,1878,0,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX95 =
 "d3/d0b/namespaceAcore.html#a9c11bc4959af5a82722cea1c36010c09":[5,0,0,208],
 "d3/d0b/namespaceAcore.html#a9c605be8d96841d40f90f900dfdae16a":[5,0,0,248],
 "d3/d0b/namespaceAcore.html#a9de098dac5e38f8c2cdbeb1d4d706881":[5,0,0,227],
-"d3/d0b/namespaceAcore.html#a9ef193f0c3493fdaeeaa5b0816714d1c":[5,0,0,191],
-"d3/d0b/namespaceAcore.html#aa0d982635f9cfc01b01bd05b05ceac08":[5,0,0,207],
-"d3/d0b/namespaceAcore.html#aa0fbdf0f576bf824c7502b6254a7e6f5":[5,0,0,229],
-"d3/d0b/namespaceAcore.html#aa25dd64d4a28b7d93e2c8bf4cf93d888":[5,0,0,197]
+"d3/d0b/namespaceAcore.html#a9ef193f0c3493fdaeeaa5b0816714d1c":[5,0,0,191]
 };

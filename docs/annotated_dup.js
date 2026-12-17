@@ -5035,6 +5035,7 @@ var annotated_dup =
     [ "spell_warr_second_wind", "d0/da6/classspell__warr__second__wind.html", "d0/da6/classspell__warr__second__wind" ],
     [ "spell_warr_shattering_throw", "d2/def/classspell__warr__shattering__throw.html", "d2/def/classspell__warr__shattering__throw" ],
     [ "spell_warr_slam", "de/df9/classspell__warr__slam.html", "de/df9/classspell__warr__slam" ],
+    [ "spell_warr_sunder_armor", "dd/d8e/classspell__warr__sunder__armor.html", "dd/d8e/classspell__warr__sunder__armor" ],
     [ "spell_warr_sweeping_strikes", "d1/d85/classspell__warr__sweeping__strikes.html", "d1/d85/classspell__warr__sweeping__strikes" ],
     [ "spell_warr_sword_and_board", "d4/d16/classspell__warr__sword__and__board.html", "d4/d16/classspell__warr__sword__and__board" ],
     [ "spell_warr_t3_prot_8p_bonus", "d2/dc9/classspell__warr__t3__prot__8p__bonus.html", "d2/dc9/classspell__warr__t3__prot__8p__bonus" ],

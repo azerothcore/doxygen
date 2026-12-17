@@ -1,5 +1,10 @@
 var NAVTREEINDEX229 =
 {
+"d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77cad9e783eda3dbedfe2b46c03fdb4df41e":[8,0,0,0,1,3,2,11,0,6,2],
+"d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77cae8c7b8d8c98b1274f40ea3a0e25f1af9":[8,0,0,0,1,3,2,11,0,6,13],
+"d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77caea1d4ae5c34f2cdc018e5e331625a8c2":[8,0,0,0,1,3,2,11,0,6,21],
+"d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77caecbfefbb37e319d47db8aa6ebe55606a":[8,0,0,0,1,3,2,11,0,6,16],
+"d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77caee9950fce5121ad938990d1d73fa4b92":[8,0,0,0,1,3,2,11,0,6,19],
 "d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77caef00732fe4d2299861cbf4a895899e54":[8,0,0,0,1,3,2,11,0,6,32],
 "d8/d11/boss__brutallus_8cpp.html#a9c013fd339fb1c6ec76dc9784b1fd77caf45172aa367c257ad7c5cda647ca8d1b":[8,0,0,0,1,3,2,11,0,6,11],
 "d8/d11/structSkillLineEntry.html":[7,0,2639],
@@ -21,10 +26,10 @@ var NAVTREEINDEX229 =
 "d8/d12/classCharacterActionIpLogger.html#a48844efac9d9af9c6415ad49d2473688":[7,0,878,2],
 "d8/d12/classCharacterActionIpLogger.html#a753ed387ea50eaf4c56846eab33cdfc0":[7,0,878,3],
 "d8/d12/classCharacterActionIpLogger.html#abf461fe7e7d89057aeb122abbd27e30e":[7,0,878,1],
-"d8/d12/classWorldPackets_1_1InvalidStringValueException.html":[5,0,35,24],
 "d8/d12/classWorldPackets_1_1InvalidStringValueException.html":[7,0,13,24],
-"d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a4b5442d97f2bc8005cb20eefa6c13dc8":[7,0,13,24,0],
+"d8/d12/classWorldPackets_1_1InvalidStringValueException.html":[5,0,35,24],
 "d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a4b5442d97f2bc8005cb20eefa6c13dc8":[5,0,35,24,0],
+"d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a4b5442d97f2bc8005cb20eefa6c13dc8":[7,0,13,24,0],
 "d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a5ef59243610de6d0a9db22ddb9cd7bdd":[5,0,35,24,1],
 "d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a5ef59243610de6d0a9db22ddb9cd7bdd":[7,0,13,24,1],
 "d8/d12/classWorldPackets_1_1InvalidStringValueException.html#a8a8c86a63c34789ab7cce999455eb4bb":[5,0,35,24,2],
@@ -56,10 +61,10 @@ var NAVTREEINDEX229 =
 "d8/d12/structnpc__webbed__creature_1_1npc__webbed__creatureAI.html#ac52ad6512bcaee35932f856abdac80d4":[7,0,2334,0,2],
 "d8/d14/classAllianceChannelMgr.html":[7,0,157],
 "d8/d14/classAllianceChannelMgr.html#a7d90a6a0d987ac461668642c9ecfb619":[7,0,157,0],
-"d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html":[7,0,13,25],
 "d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html":[5,0,35,25],
-"d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html#ad629b46d769fbf8784ce3c4a04c1f121":[7,0,13,25,0],
+"d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html":[7,0,13,25],
 "d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html#ad629b46d769fbf8784ce3c4a04c1f121":[5,0,35,25,0],
+"d8/d14/classWorldPackets_1_1InvalidUtf8ValueException.html#ad629b46d769fbf8784ce3c4a04c1f121":[7,0,13,25,0],
 "d8/d14/instance__shattered__halls_8cpp.html":[8,0,0,0,1,3,7,4,3,4],
 "d8/d14/instance__shattered__halls_8cpp.html#a206458c4d90391b7cb2b182c06ad6360":[8,0,0,0,1,3,7,4,3,4,3],
 "d8/d14/instance__shattered__halls_8cpp.html#a412286b689bd324fedd65ddd8dde8afb":[8,0,0,0,1,3,7,4,3,4,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX229 =
 "d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a4e90511d9daf0545f0fee471f3ab0d5e":[7,0,1741,0,2],
 "d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a51534460a822737ba8f44712713f84a7":[7,0,1741,0,4],
 "d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a7473dff3417d3e7510bc4fb7acbeb494":[7,0,1741,0,13],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a8d7c82f294bb1f4184d35ef829b15c76":[7,0,1741,0,3],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a98315f3202daaac261a1e7f0222b01c5":[7,0,1741,0,9],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#ab64c9da6af7246e1665a5264a26d75ab":[7,0,1741,0,0],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#ad721852353215d46bc623efca358981f":[7,0,1741,0,15],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#ae3b4588a2dfd337ffc71456652fa136f":[7,0,1741,0,12],
-"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#ae3bbfd8374bf667d4eeb26e047ee2186":[7,0,1741,0,7]
+"d8/d19/structnpc__clintar__spirit_1_1npc__clintar__spiritAI.html#a8d7c82f294bb1f4184d35ef829b15c76":[7,0,1741,0,3]
 };

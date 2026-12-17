@@ -1,5 +1,11 @@
 var NAVTREEINDEX345 =
 {
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262":[8,0,0,0,1,2,41,13,70,14],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de":[8,0,0,0,1,2,41,13,70,11],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726":[8,0,0,0,1,2,41,13,70,20],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9":[8,0,0,0,1,2,41,13,70,10],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2":[8,0,0,0,1,2,41,13,70,15],
+"dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c":[8,0,0,0,1,2,41,13,70,0],
 "dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01":[8,0,0,0,1,2,41,13,70,4],
 "dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c":[8,0,0,0,1,2,41,13,70,22],
 "dc/db2/SpellScript_8h.html#a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3":[8,0,0,0,1,2,41,13,70,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX345 =
 "dc/db8/classspell__dk__necrosis.html#ac5020d66d7fca6246a4ccbbf5c681fee":[7,0,2888,4],
 "dc/db8/classspell__dk__necrosis.html#ad100e3d9794da0fac5802e9d059609a8":[7,0,2888,1],
 "dc/db8/structboss__mother__shahraz.html":[7,0,648],
-"dc/db8/structboss__mother__shahraz.html#a021c702e7eff266308fee8a4220a6ec7":[7,0,648,2],
-"dc/db8/structboss__mother__shahraz.html#a81ed314ae9737c0989b62c27c9ce4cc9":[7,0,648,3],
-"dc/db8/structboss__mother__shahraz.html#ab69d81acde4e6e2a3f6adb032090b958":[7,0,648,1],
-"dc/db8/structboss__mother__shahraz.html#ab9e4162ac92e786b84b6497c37251386":[7,0,648,4],
-"dc/db8/structboss__mother__shahraz.html#adba94363f74975301472d79f24894df8":[7,0,648,0],
-"dc/dba/classachievement__mimiron__set__up__us__the__bomb__13.html":[7,0,81],
-"dc/dba/classachievement__mimiron__set__up__us__the__bomb__13.html#a74b0cafbc4be4261c8f8f2af3671cbd9":[7,0,81,0]
+"dc/db8/structboss__mother__shahraz.html#a021c702e7eff266308fee8a4220a6ec7":[7,0,648,2]
 };

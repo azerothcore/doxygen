@@ -1,5 +1,10 @@
 var NAVTREEINDEX258 =
 {
+"d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412":[8,0,0,0,1,3,5,6,13,15],
+"d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412a0ad2feb77f53e0f0697f5efde0ce86b2":[8,0,0,0,1,3,5,6,13,15,1],
+"d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412a4d3d690339871a0bf0a4e54f36ec5941":[8,0,0,0,1,3,5,6,13,15,5],
+"d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412a5c9c239c26486715a37e60ac52a924d5":[8,0,0,0,1,3,5,6,13,15,3],
+"d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412a5cf172c222a07399de125c1d2eb6c104":[8,0,0,0,1,3,5,6,13,15,6],
 "d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412a84c123382ace53bc7cfeed00d2e0d226":[8,0,0,0,1,3,5,6,13,15,0],
 "d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412abfac072d6a956f92518d7859ee6adc70":[8,0,0,0,1,3,5,6,13,15,4],
 "d9/d6a/icecrown__citadel_8h.html#a531bb2dd47a0fb7caffb86934043d412ac9261fd9470dba4ec6928421d873ed0a":[8,0,0,0,1,3,5,6,13,15,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX258 =
 "d9/d6d/structboss__vaelastrasz.html#ac742f8acce5060e5496f43900b1e3cc0":[7,0,776,3],
 "d9/d6d/structboss__vaelastrasz.html#acb5c8baf13a39d560447f3e16f07966c":[7,0,776,9],
 "d9/d6d/structboss__vaelastrasz.html#ae1a22491288380cb50264a51e0b624f6":[7,0,776,13],
-"d9/d6d/structboss__vaelastrasz.html#ae25b1d667393f9af0f3424137d78a9d0":[7,0,776,7],
-"d9/d6d/structnpc__vh__teleportation__portal.html":[7,0,2321],
-"d9/d6d/structnpc__vh__teleportation__portal.html#a0d82b870a2f6bc0de62502f02fd8c1b4":[7,0,2321,11],
-"d9/d6d/structnpc__vh__teleportation__portal.html#a1eb415b24f794c8cbb0d01084eb09669":[7,0,2321,6],
-"d9/d6d/structnpc__vh__teleportation__portal.html#a3bb6021855bed917fdd2ef47f8ddca29":[7,0,2321,4],
-"d9/d6d/structnpc__vh__teleportation__portal.html#a7483553634133f980929aaeef39bd6a6":[7,0,2321,8]
+"d9/d6d/structboss__vaelastrasz.html#ae25b1d667393f9af0f3424137d78a9d0":[7,0,776,7]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX248 =
 {
+"d8/ded/classspell__dru__eclipse.html#a1afbc5f8e86e0382be43c947e88306b3":[7,0,2938,0],
+"d8/ded/classspell__dru__eclipse.html#a43cc9387ce5b1665147dcfecb1476c22":[7,0,2938,3],
+"d8/ded/classspell__dru__eclipse.html#a6f50d14abee53eb06f50edbcc78628c4":[7,0,2938,6],
+"d8/ded/classspell__dru__eclipse.html#a9fbfe3fba6283362bab181fcd15611b3":[7,0,2938,1],
+"d8/ded/classspell__dru__eclipse.html#a9fd6d9c34dba5cb302010df4d5c560c2":[7,0,2938,5],
 "d8/ded/classspell__dru__eclipse.html#aa060ed89bc5e3c80d6402c8e79baa597":[7,0,2938,2],
 "d8/ded/classspell__dru__eclipse.html#ad167a260f9a3d1f71a5a11b0bab6161c":[7,0,2938,4],
 "d8/ded/structnpc__orb__carrier_1_1npc__orb__carrierAI.html":[7,0,2062,0],
@@ -41,10 +46,10 @@ var NAVTREEINDEX248 =
 "d8/df2/classspell__sindragosa__soul__preservation__aura.html#a0e8e8685ce8c1eea2b60e8bf6aeed782":[7,0,4232,2],
 "d8/df2/classspell__sindragosa__soul__preservation__aura.html#a879b657d94c1faf6225fe64f907cdf82":[7,0,4232,3],
 "d8/df2/classspell__sindragosa__soul__preservation__aura.html#afcadfbdd84608e827b89c64bf03c8501":[7,0,4232,1],
-"d8/df2/classspell__yogg__saron__squeeze__aura.html":[7,0,4517],
-"d8/df2/classspell__yogg__saron__squeeze__aura.html#a2afc759693aa4dfbd0ac33b1b770e995":[7,0,4517,1],
-"d8/df2/classspell__yogg__saron__squeeze__aura.html#a3cac25c6136b5dce491b24b7fb0ed33a":[7,0,4517,0],
-"d8/df2/classspell__yogg__saron__squeeze__aura.html#a8fbcf904caf526f37d4a7984791d9fd0":[7,0,4517,2],
+"d8/df2/classspell__yogg__saron__squeeze__aura.html":[7,0,4518],
+"d8/df2/classspell__yogg__saron__squeeze__aura.html#a2afc759693aa4dfbd0ac33b1b770e995":[7,0,4518,1],
+"d8/df2/classspell__yogg__saron__squeeze__aura.html#a3cac25c6136b5dce491b24b7fb0ed33a":[7,0,4518,0],
+"d8/df2/classspell__yogg__saron__squeeze__aura.html#a8fbcf904caf526f37d4a7984791d9fd0":[7,0,4518,2],
 "d8/df2/cs__player_8cpp.html":[8,0,0,0,1,3,0,38],
 "d8/df2/cs__player_8cpp.html#a3a4a77162d5b304dab9a8c8e397c3516":[8,0,0,0,1,3,0,38,1],
 "d8/df3/CreatureAIImpl_8h.html":[8,0,0,0,1,2,3,6],
@@ -232,8 +237,8 @@ var NAVTREEINDEX248 =
 "d8/dfc/structAcore_1_1unary__function.html":[5,0,0,124],
 "d8/dfc/structAcore_1_1unary__function.html#a6dcbf6789c1565b95f16de3d580118a9":[7,0,0,112,1],
 "d8/dfc/structAcore_1_1unary__function.html#a6dcbf6789c1565b95f16de3d580118a9":[5,0,0,124,1],
-"d8/dfc/structAcore_1_1unary__function.html#ad0011a133ce27e947c35917314e60693":[5,0,0,124,0],
 "d8/dfc/structAcore_1_1unary__function.html#ad0011a133ce27e947c35917314e60693":[7,0,0,112,0],
+"d8/dfc/structAcore_1_1unary__function.html#ad0011a133ce27e947c35917314e60693":[5,0,0,124,0],
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html":[7,0,562,0],
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#a03d67054baa87389d619f7a661c7d650":[7,0,562,0,14],
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#a0972a2b86426f6d0efbde3d8b802a8f3":[7,0,562,0,8],
@@ -244,10 +249,5 @@ var NAVTREEINDEX248 =
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#a9e3a3733647d18fce22a9afeb60a711d":[7,0,562,0,7],
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#aac8165285ec44942217e93ad25a3668b":[7,0,562,0,5],
 "d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ab40b1bb5338fab72aa23f650925d5ed0":[7,0,562,0,1],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ab9f08e2f505368869063093f531f8794":[7,0,562,0,11],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ace7b1c523d1845eabe1806fbf75453aa":[7,0,562,0,9],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ae29d8fc7d1ad3e57785c1c31ec73fa86":[7,0,562,0,4],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ae3df64882f344dddc1480574d078e9a0":[7,0,562,0,2],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#aebb7d901669fe987e805e0dfcfe9993a":[7,0,562,0,10],
-"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#afeebf7a1039b3eed4b351e88751818b5":[7,0,562,0,3]
+"d8/dfc/structboss__icehowl_1_1boss__icehowlAI.html#ab9f08e2f505368869063093f531f8794":[7,0,562,0,11]
 };

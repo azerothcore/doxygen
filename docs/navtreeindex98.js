@@ -1,5 +1,8 @@
 var NAVTREEINDEX98 =
 {
+"d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a4dadde7df4c0d545ef06c92d5fcd4ffa":[8,0,0,0,1,1,0,0,5,1,59],
+"d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a4dc6d4105ca603ac701174501c3f439e":[8,0,0,0,1,1,0,0,5,1,25],
+"d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a50184b271468f8fa3314e5dfcaa50fd7":[8,0,0,0,1,1,0,0,5,1,49],
 "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a51abd6d78888450534ec50786c9f4322":[8,0,0,0,1,1,0,0,5,1,15],
 "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a53647962d71478bb5071ec4c379184f4":[8,0,0,0,1,1,0,0,5,1,83],
 "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a53675be7448c87a1dca8233ed997ff49":[8,0,0,0,1,1,0,0,5,1,60],
@@ -229,8 +232,8 @@ var NAVTREEINDEX98 =
 "d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#a5fbfca11889684a0ab6b437eb30527cc":[5,0,35,14,4,1],
 "d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#a9dfc03a60bb8a1f20eb850e3f8a00b88":[7,0,13,14,4,2],
 "d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#a9dfc03a60bb8a1f20eb850e3f8a00b88":[5,0,35,14,4,2],
-"d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#abefcc15670a85ae023d24bfa5dc26a11":[5,0,35,14,4,0],
 "d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#abefcc15670a85ae023d24bfa5dc26a11":[7,0,13,14,4,0],
+"d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html#abefcc15670a85ae023d24bfa5dc26a11":[5,0,35,14,4,0],
 "d3/d26/classspell__ioc__launch.html":[7,0,3405],
 "d3/d26/classspell__ioc__launch.html#a2e5311b631a4cbf6002e27e4a806280c":[7,0,3405,0],
 "d3/d26/classspell__ioc__launch.html#a575a7bf98b629dd91e7ca96e388eb8fd":[7,0,3405,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX98 =
 "d3/d29/classspell__warl__improved__drain__soul.html#a88fc4939e903f4914a41cf18b34ad344":[7,0,4414,0],
 "d3/d29/classspell__warl__improved__drain__soul.html#a99345afecc0612c33db996cebab99e09":[7,0,4414,3],
 "d3/d29/classspell__warl__improved__drain__soul.html#a9b0a80cc044d198178bd629eb8731260":[7,0,4414,4],
-"d3/d29/classspell__warl__improved__drain__soul.html#affe76b0d20d431ba459ceb42934689fc":[7,0,4414,2],
-"d3/d2a/classnpc__icc__lk__checktarget.html":[7,0,1925],
-"d3/d2a/classnpc__icc__lk__checktarget.html#a2cd9a5c7fec791ba8786cf1bb5b7c8bd":[7,0,1925,2],
-"d3/d2a/classnpc__icc__lk__checktarget.html#a3a2cc943e731e472694dcb13417090da":[7,0,1925,1]
+"d3/d29/classspell__warl__improved__drain__soul.html#affe76b0d20d431ba459ceb42934689fc":[7,0,4414,2]
 };

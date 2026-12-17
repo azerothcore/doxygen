@@ -1,5 +1,8 @@
 var NAVTREEINDEX137 =
 {
+"d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298ca9920244895e362fd1d3b8789ac5f5811":[8,0,0,0,1,3,2,1,2,6,20,3],
+"d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298ca9e392d888ec9b34ec132207299aef62f":[8,0,0,0,1,3,2,1,2,6,20,38],
+"d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298caa3626d5428ab2d05b8d93fe51d7c9438":[8,0,0,0,1,3,2,1,2,6,20,1],
 "d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298caabd8e61063e4c654419a9e07d3f76078":[8,0,0,0,1,3,2,1,2,6,20,32],
 "d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298cab043e44c607199afb73be64d2cb02945":[8,0,0,0,1,3,2,1,2,6,20,18],
 "d4/d7b/boss__nefarian_8cpp.html#a5bd342133be8c2137b831460acc9298cab33fff875ac5f6212ff8079d2ba2805b":[8,0,0,0,1,3,2,1,2,6,20,36],
@@ -86,13 +89,13 @@ var NAVTREEINDEX137 =
 "d4/d7e/structnpc__assembly__lightning.html#aee99895b9c4d1b5f4d1a2ae7f4bd09a8":[7,0,1676,6],
 "d4/d7f/structPointOfInterestLocale.html":[7,0,2484],
 "d4/d7f/structPointOfInterestLocale.html#a624a1c1204cbc15acfc810a7720b8ea0":[7,0,2484,0],
-"d4/d80/structWMOAreaTableEntry.html":[7,0,4774],
-"d4/d80/structWMOAreaTableEntry.html#a09052bad3028899580ffedd556672b64":[7,0,4774,3],
-"d4/d80/structWMOAreaTableEntry.html#a60f9a61948d1e28587c9d1a338730f37":[7,0,4774,2],
-"d4/d80/structWMOAreaTableEntry.html#a70e3e94df9d0b0b1c114ed1001768066":[7,0,4774,4],
-"d4/d80/structWMOAreaTableEntry.html#a7997c7ac31abdb40f2e7f0e0a7e04403":[7,0,4774,5],
-"d4/d80/structWMOAreaTableEntry.html#a7f652c68036429350543fc5a2cc6861e":[7,0,4774,1],
-"d4/d80/structWMOAreaTableEntry.html#a9bf7e7dd9dd55e5b1ffeffb0ad3e92e0":[7,0,4774,0],
+"d4/d80/structWMOAreaTableEntry.html":[7,0,4775],
+"d4/d80/structWMOAreaTableEntry.html#a09052bad3028899580ffedd556672b64":[7,0,4775,3],
+"d4/d80/structWMOAreaTableEntry.html#a60f9a61948d1e28587c9d1a338730f37":[7,0,4775,2],
+"d4/d80/structWMOAreaTableEntry.html#a70e3e94df9d0b0b1c114ed1001768066":[7,0,4775,4],
+"d4/d80/structWMOAreaTableEntry.html#a7997c7ac31abdb40f2e7f0e0a7e04403":[7,0,4775,5],
+"d4/d80/structWMOAreaTableEntry.html#a7f652c68036429350543fc5a2cc6861e":[7,0,4775,1],
+"d4/d80/structWMOAreaTableEntry.html#a9bf7e7dd9dd55e5b1ffeffb0ad3e92e0":[7,0,4775,0],
 "d4/d80/structboss__moorabi_1_1boss__moorabiAI.html":[7,0,643,0],
 "d4/d80/structboss__moorabi_1_1boss__moorabiAI.html#a02a3bc20ca7b1b750bfd1bd29f093dd2":[7,0,643,0,8],
 "d4/d80/structboss__moorabi_1_1boss__moorabiAI.html#a1fa46ac21b28ff49382c7389a46fad75":[7,0,643,0,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX137 =
 "d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a4b8106aaab8b34ddd83dae8cb530da42":[8,0,0,0,1,3,5,2,1,1,66,7],
 "d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a4e01d6eb679ee834da7c1640952f98e7":[8,0,0,0,1,3,5,2,1,1,66,5],
 "d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a5a0d904d66dec096d1d013333b118f88":[8,0,0,0,1,3,5,2,1,1,66,4],
-"d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a5b8dc7951828e9c3b9658279646bb47d":[8,0,0,0,1,3,5,2,1,1,66,9],
-"d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a5e89b71161222e725b57fce4f50e0ef4":[8,0,0,0,1,3,5,2,1,1,66,0],
-"d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a8872edea8a2ac8c4e895c975482b9413":[8,0,0,0,1,3,5,2,1,1,66,6],
-"d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a96202845ce0a0e2a5099d834b3cc8cc4":[8,0,0,0,1,3,5,2,1,1,66,2]
+"d4/d81/boss__faction__champions_8cpp.html#a50fdb9aced3566f66426b380ceeff481a5b8dc7951828e9c3b9658279646bb47d":[8,0,0,0,1,3,5,2,1,1,66,9]
 };

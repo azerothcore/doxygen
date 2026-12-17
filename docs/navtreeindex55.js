@@ -1,5 +1,8 @@
 var NAVTREEINDEX55 =
 {
+"d2/d1e/classInstanceScript.html#ac2a179943f6a5d6af95ae96eeb3ba24d":[7,0,1411,54],
+"d2/d1e/classInstanceScript.html#ac83f5fa892368d00add2325b250d1813":[7,0,1411,98],
+"d2/d1e/classInstanceScript.html#ac955978125eaf573f7712a3734cfb33b":[7,0,1411,106],
 "d2/d1e/classInstanceScript.html#ac998b9f8a371f9cc7d5fa2907e6a16f7":[7,0,1411,8],
 "d2/d1e/classInstanceScript.html#acbfafe42a012a82f968d92ea93bd7870":[7,0,1411,91],
 "d2/d1e/classInstanceScript.html#ad264275ff9daaf9d2a235779e1b0bb25":[7,0,1411,68],
@@ -63,8 +66,8 @@ var NAVTREEINDEX55 =
 "d2/d20/classat__cthun__stomach__exit.html":[7,0,226],
 "d2/d20/classat__cthun__stomach__exit.html#ab37174eff353cdbba1f300464645ac63":[7,0,226,0],
 "d2/d20/classat__cthun__stomach__exit.html#ab56dca3fe200dc7822459a22912247bf":[7,0,226,1],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html":[7,0,13,6,5],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html":[5,0,35,6,5],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html":[7,0,13,6,5],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a249a204f5d72d42f562c989b1cb92fc9":[5,0,35,6,5,2],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a249a204f5d72d42f562c989b1cb92fc9":[7,0,13,6,5,2],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a3ca816132a756d3dc939877c57f6045d":[5,0,35,6,5,3],
@@ -77,12 +80,12 @@ var NAVTREEINDEX55 =
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#a6f31a3d750d5c5f1b316f05e7ad9dbe9":[7,0,13,6,5,1],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ad98a20548478fe99f9d6d345c5a3b732":[7,0,13,6,5,5],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ad98a20548478fe99f9d6d345c5a3b732":[5,0,35,6,5,5],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[7,0,13,6,5,0],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[5,0,35,6,5,0],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ada45d7e00efb3bf27afcf9db1ad4d813":[7,0,13,6,5,0],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ae5d493dd4798e11f02d8f02a57ba4274":[7,0,13,6,5,6],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#ae5d493dd4798e11f02d8f02a57ba4274":[5,0,35,6,5,6],
-"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#afcc0a78c2f9a3061830679fece476a64":[7,0,13,6,5,7],
 "d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#afcc0a78c2f9a3061830679fece476a64":[5,0,35,6,5,7],
+"d2/d20/structWorldPackets_1_1Guild_1_1GuildBankItemInfo.html#afcc0a78c2f9a3061830679fece476a64":[7,0,13,6,5,7],
 "d2/d20/structnpc__icc__ice__sphere_1_1npc__icc__ice__sphereAI.html":[7,0,1924,0],
 "d2/d20/structnpc__icc__ice__sphere_1_1npc__icc__ice__sphereAI.html#a3e202f9bde2a202d329066f7aab8897c":[7,0,1924,0,4],
 "d2/d20/structnpc__icc__ice__sphere_1_1npc__icc__ice__sphereAI.html#a42842e92926e18ef2589687d81a7d0d4":[7,0,1924,0,5],
@@ -207,8 +210,8 @@ var NAVTREEINDEX55 =
 "d2/d22/classspell__pri__mana__burn.html#a2a780069022e62b14992a7b69626ac3d":[7,0,3898,2],
 "d2/d22/classspell__pri__mana__burn.html#a6f0ec02c8b1429a6be76465dd9badd1c":[7,0,3898,0],
 "d2/d22/classspell__pri__mana__burn.html#af2e6c3bfc233ee86fa2c9186cdd6b5a4":[7,0,3898,1],
-"d2/d22/structAcore_1_1Impl_1_1ChatCommands_1_1MultiConsumer.html":[5,0,0,8,0,27],
 "d2/d22/structAcore_1_1Impl_1_1ChatCommands_1_1MultiConsumer.html":[7,0,0,5,0,27],
+"d2/d22/structAcore_1_1Impl_1_1ChatCommands_1_1MultiConsumer.html":[5,0,0,8,0,27],
 "d2/d22/structAcore_1_1Impl_1_1ChatCommands_1_1MultiConsumer.html#ad64b76886d0118c6997cae9ff27dfd34":[5,0,0,8,0,27,0],
 "d2/d22/structAcore_1_1Impl_1_1ChatCommands_1_1MultiConsumer.html#ad64b76886d0118c6997cae9ff27dfd34":[7,0,0,5,0,27,0],
 "d2/d22/structinstance__pit__of__saron_1_1instance__pit__of__saron__InstanceScript.html":[7,0,1369,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX55 =
 "d2/d23/classnpc__mcmanus.html":[7,0,2013],
 "d2/d23/classnpc__mcmanus.html#a4e9da3fa22b74f51f72c58cbf22dc683":[7,0,2013,0],
 "d2/d23/classnpc__mcmanus.html#a5e8c37ebcfa737ee3066ab8df3e453f8":[7,0,2013,2],
-"d2/d23/classnpc__mcmanus.html#acb8f8b9c10387c0bb45b7d68f7f9821f":[7,0,2013,1],
-"d2/d23/namespaceboost_1_1system.html":[5,0,7,3],
-"d2/d23/structWMODoodadData.html":[7,0,4775],
-"d2/d23/structWMODoodadData.html#a07f0d7daa9cd934768b8a603dc52bea3":[7,0,4775,1]
+"d2/d23/classnpc__mcmanus.html#acb8f8b9c10387c0bb45b7d68f7f9821f":[7,0,2013,1]
 };

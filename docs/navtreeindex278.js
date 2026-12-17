@@ -1,5 +1,11 @@
 var NAVTREEINDEX278 =
 {
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda52363eb739476da7d7513415a2ede492":[8,0,0,0,1,3,5,12,9,6,17],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda5915a0993a6885ea78af43a4a71ed158":[8,0,0,0,1,3,5,12,9,6,27],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda6b11507e7663b4faf60ca94a4a3a95a2":[8,0,0,0,1,3,5,12,9,6,11],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda6e4d926384ba52fc896c65b81c19b18c":[8,0,0,0,1,3,5,12,9,6,13],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda75d9a118fd53851181659a07edb75d35":[8,0,0,0,1,3,5,12,9,6,5],
+"da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda7747b0a8a3bed4ad48b3579eedb5cb1f":[8,0,0,0,1,3,5,12,9,6,14],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda7c6bd12ae52986083ef52674b9faa0a9":[8,0,0,0,1,3,5,12,9,6,24],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda833709b6f0f4420b7a0b7b059513e694":[8,0,0,0,1,3,5,12,9,6,9],
 "da/d4c/violet__hold_8h.html#a0f05f91fd722eb5a8cc993aaca3c15fda87083a9f428ec24ea432fb05745279b9":[8,0,0,0,1,3,5,12,9,6,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX278 =
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#a9ec34e473b9d478277f472ab3bb7c7ef":[7,0,518,0,3],
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#acb694d20b35d57a315aa4662562af210":[7,0,518,0,4],
 "da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#ad385477740b728e63acff7c184df3c09":[7,0,518,0,5],
-"da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#aeaee071decbe3e9f8f0d5d31755c3915":[7,0,518,0,7],
-"da/d56/BattlegroundRL_8h.html":[8,0,0,0,1,2,8,1,15],
-"da/d56/BattlegroundRL_8h.html#a07ba947d37c83568823ee5313377497a":[8,0,0,0,1,2,8,1,15,1],
-"da/d56/BattlegroundRL_8h.html#a07ba947d37c83568823ee5313377497aa13210caaf34c5aa100455cf4f74d43d1":[8,0,0,0,1,2,8,1,15,1,1],
-"da/d56/BattlegroundRL_8h.html#a07ba947d37c83568823ee5313377497aa4af54ddc0fa71a41b26c859580db7fb0":[8,0,0,0,1,2,8,1,15,1,0],
-"da/d56/BattlegroundRL_8h.html#a07ba947d37c83568823ee5313377497aa5e706f8c7f110903f7301b47b0487921":[8,0,0,0,1,2,8,1,15,1,3],
-"da/d56/BattlegroundRL_8h.html#a07ba947d37c83568823ee5313377497aaf7212d012d9018e008f475bd21bae934":[8,0,0,0,1,2,8,1,15,1,2]
+"da/d54/structboss__general__zarithrian_1_1boss__general__zarithrianAI.html#aeaee071decbe3e9f8f0d5d31755c3915":[7,0,518,0,7]
 };

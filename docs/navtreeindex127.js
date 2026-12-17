@@ -1,5 +1,8 @@
 var NAVTREEINDEX127 =
 {
+"d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08ac15da6fd98ac72d29a0cbce5ff5e5ce9":[8,0,0,0,1,3,5,4,1,3,3,12],
+"d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08ac2a9de5cbe0a4bb50fb69193facaf051":[8,0,0,0,1,3,5,4,1,3,3,24],
+"d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08ac6e8608d8528a6c9c9212a1a23b3fe4f":[8,0,0,0,1,3,5,4,1,3,3,14],
 "d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08ad7b5f6d9b213f87c99f931b456390560":[8,0,0,0,1,3,5,4,1,3,3,7],
 "d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08aefcda6650329a8b944b0f572d59f83c1":[8,0,0,0,1,3,5,4,1,3,3,19],
 "d4/d1e/halls__of__reflection_8h.html#a25a619e6b66096a4f05d048e4a96df08af02d4ca453ab5e0b11f139a7ca161209":[8,0,0,0,1,3,5,4,1,3,3,16],
@@ -246,8 +249,5 @@ var NAVTREEINDEX127 =
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75":[8,0,0,0,1,3,7,4,3,3,5,1],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a16774215bba3b38580ea51987d64cff1ad089ecf6b1860e0cf125942c8697880d":[8,0,0,0,1,3,7,4,3,3,5,3],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a25a619e6b66096a4f05d048e4a96df08":[8,0,0,0,1,3,7,4,3,3,3],
-"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a25a619e6b66096a4f05d048e4a96df08a114e6b5a54a7f21dcf3480b59fa6e9ef":[8,0,0,0,1,3,7,4,3,3,3,1],
-"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a25a619e6b66096a4f05d048e4a96df08a7a9475ef1149b7050dbbd320b5a21b4d":[8,0,0,0,1,3,7,4,3,3,3,0],
-"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a3cbb5a9db36ac87264c7f8751216c8e5":[8,0,0,0,1,3,7,4,3,3,8],
-"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a44b1d2248a1b5876c5f88a4a28d6bb80":[8,0,0,0,1,3,7,4,3,3,4]
+"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a25a619e6b66096a4f05d048e4a96df08a114e6b5a54a7f21dcf3480b59fa6e9ef":[8,0,0,0,1,3,7,4,3,3,3,1]
 };

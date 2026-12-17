@@ -1,5 +1,11 @@
 var NAVTREEINDEX321 =
 {
+"db/dd6/instance__naxxramas_8cpp.html#a78f519adea6cb5310c9cf098d905aa7b":[8,0,0,0,1,3,5,7,15,14],
+"db/dd6/instance__naxxramas_8cpp.html#a81d728e7541832ca3160ce49d4a57662":[8,0,0,0,1,3,5,7,15,17],
+"db/dd6/instance__naxxramas_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1":[8,0,0,0,1,3,5,7,15,7],
+"db/dd6/instance__naxxramas_8cpp.html#aba1e1afda4423e51a1849a33da49a334":[8,0,0,0,1,3,5,7,15,6],
+"db/dd6/instance__naxxramas_8cpp.html#ad383cfd2e594006b34eaa9d37a8b5739":[8,0,0,0,1,3,5,7,15,11],
+"db/dd6/ruby__sanctum_8h.html":[8,0,0,0,1,3,5,1,1,5],
 "db/dd6/ruby__sanctum_8h.html#a042491ef36459046f3866e90f15aae0d":[8,0,0,0,1,3,5,1,1,5,0],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2":[8,0,0,0,1,3,5,1,1,5,2],
 "db/dd6/ruby__sanctum_8h.html#a23860b8d9499fb400f8921261b19efd2a09269c33f305ebf7ddbe031d7d1210f6":[8,0,0,0,1,3,5,1,1,5,2,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX321 =
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54ba3105d94759897e91e1186ba4b93a2fe9":[8,0,0,0,1,3,2,30,35,7],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54ba4959d66cbbfa4b2580009941f0407508":[8,0,0,0,1,3,2,30,35,4],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54ba4d9bc6861ef764baa7f475ebda2a133b":[8,0,0,0,1,3,2,30,35,5],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54ba946cf2ea381d689ffcef19f0a24a835f":[8,0,0,0,1,3,2,30,35,0],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54bab9bf0eb9d1355ba598d6bcca86c3cc16":[8,0,0,0,1,3,2,30,35,6],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54bac2d30da7b378ca6e232c2578d3456ce6":[8,0,0,0,1,3,2,30,35,3],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54bacc6d33f1c0ebf1a434ff8d445570c028":[8,0,0,0,1,3,2,30,35,1],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54bafb3b3ff0c180c391669df10af2f84672":[8,0,0,0,1,3,2,30,35,2],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a86bbb652876f394aaca15b4ed6e2bfa7":[8,0,0,0,1,3,2,30,43],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a87df481f2d1305d48b4acfecca25cbae":[8,0,0,0,1,3,2,30,44]
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#a740e6f9c50ed1d0a3646b0131773e54ba946cf2ea381d689ffcef19f0a24a835f":[8,0,0,0,1,3,2,30,35,0]
 };

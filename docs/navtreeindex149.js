@@ -1,5 +1,8 @@
 var NAVTREEINDEX149 =
 {
+"d4/df5/structboss__kaelthas.html#a989b1df477c6946ed4e4366bb82a5dd2":[7,0,582,21],
+"d4/df5/structboss__kaelthas.html#adcad835ea5eedc1a8f4fe7a7bb9dfdc2":[7,0,582,11],
+"d4/df5/structboss__kaelthas.html#ae40eb228773ab8a057b6ca57d5cc5708":[7,0,582,3],
 "d4/df5/structboss__kaelthas.html#af749ddef90aa3175879ed586d5defa01":[7,0,582,6],
 "d4/df5/structboss__kaelthas.html#afdf4470092452498dfcb27a4bc4c319f":[7,0,582,13],
 "d4/df6/Position_8cpp.html":[8,0,0,0,1,2,16,5,10],
@@ -93,8 +96,8 @@ var NAVTREEINDEX149 =
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a632cab30adc21c22f1a8890b1627262a":[7,0,0,37,6],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a770d30e207e41a8f985776787d53f2cf":[5,0,0,49,4],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a770d30e207e41a8f985776787d53f2cf":[7,0,0,37,4],
-"d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a7c0ee21531ba43d9d2ab427d95da2ec5":[7,0,0,37,1],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a7c0ee21531ba43d9d2ab427d95da2ec5":[5,0,0,49,1],
+"d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a7c0ee21531ba43d9d2ab427d95da2ec5":[7,0,0,37,1],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a8867dd698d0457688202e1a9378255d2":[7,0,0,37,5],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#a8867dd698d0457688202e1a9378255d2":[5,0,0,49,5],
 "d4/df8/classAcore_1_1Battleground2ChatBuilder.html#aa6959944406804f01baa18cd898bfc41":[7,0,0,37,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX149 =
 "d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a55d48a597022d003e1e18a7cb332c3e3":[8,0,0,0,1,3,4,23,11,5],
 "d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a59097ac157a655e4c9371e19a53820fc":[8,0,0,0,1,3,4,23,11,8],
 "d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a6d34405f4268188f4709fddd135879a1":[8,0,0,0,1,3,4,23,11,0],
-"d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51":[8,0,0,0,1,3,4,23,11,6],
-"d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a8a65e86a799ba7daf95b45212e2d0cac":[8,0,0,0,1,3,4,23,11,2],
-"d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a9b4959d7ea485f12c7d67e5bd7672383":[8,0,0,0,1,3,4,23,11,7],
-"d5/d05/zone__moonglade_8cpp.html#a849e20dbd083abdfb7fb96857fb7d89f":[8,0,0,0,1,3,4,23,12]
+"d5/d05/zone__moonglade_8cpp.html#a7fb152206db70a70437b235647a95793a70bba7030d170525f9351e8643ed8e51":[8,0,0,0,1,3,4,23,11,6]
 };

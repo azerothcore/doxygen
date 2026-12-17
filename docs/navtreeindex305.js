@@ -1,5 +1,11 @@
 var NAVTREEINDEX305 =
 {
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704a937beacad369f610742b3d62fe33cab0":[8,0,0,0,1,2,49,5,1,1],
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704a98ebea3b62e2627835de9b62156cf05a":[8,0,0,0,1,2,49,5,1,2],
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704ab875551f6415f6ac57dfd81dae4b1af5":[8,0,0,0,1,2,49,5,1,5],
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704abadeaae10ba1cf07a4e49d58b27a2430":[8,0,0,0,1,2,49,5,1,7],
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704ac530d05014596aa5ace83a6c92b0b5c4":[8,0,0,0,1,2,49,5,1,10],
+"db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704ad53e4065f2edb54c276af531e4cbd158":[8,0,0,0,1,2,49,5,1,8],
 "db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704adf3a2dd8db11cc9c77b39a8eaebce873":[8,0,0,0,1,2,49,5,1,3],
 "db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704adf6f0dde850df588195e298e20884dc3":[8,0,0,0,1,2,49,5,1,6],
 "db/d68/WorldState_8cpp.html#ae92d2d64df97e6d4e504459dbe62a704af367c41748283293358b00d0ceea276b":[8,0,0,0,1,2,49,5,1,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX305 =
 "db/d6e/spell__item_8cpp.html#a6c02603a123227a9dd16602e9b1eb789ae020760cd3419f8833e900e6d7c00417":[8,0,0,0,1,3,9,4,242,0],
 "db/d6e/spell__item_8cpp.html#a71e3828df4cbafb9734b63422b98cfe4":[8,0,0,0,1,3,9,4,262],
 "db/d6e/spell__item_8cpp.html#a71e3828df4cbafb9734b63422b98cfe4a41c9a5dc703f9b28ee134800a6dec78f":[8,0,0,0,1,3,9,4,262,0],
-"db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb":[8,0,0,0,1,3,9,4,284],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89e":[8,0,0,0,1,3,9,4,236],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea35e02b2eaa76853ddc53c445958a2a32":[8,0,0,0,1,3,9,4,236,1],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea75762c3ba54c39de7c655895b112f631":[8,0,0,0,1,3,9,4,236,3],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea89811b7d04b0b5373cfaf84f804d6601":[8,0,0,0,1,3,9,4,236,2],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ead9ef96ad36997770acd6a4115b2be49e":[8,0,0,0,1,3,9,4,236,4],
-"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89eadb82e7630bb089f2992027488732858a":[8,0,0,0,1,3,9,4,236,0]
+"db/d6e/spell__item_8cpp.html#a73293ff4aff7e7ad76fe02954e45f4cb":[8,0,0,0,1,3,9,4,284]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX308 =
 {
+"db/d80/structinstance__blackrock__spire.html#a66e7edac9abc2b69b845ef04d02574d6":[7,0,1337,7],
+"db/d80/structinstance__blackrock__spire.html#a67465c390c9a38c5836d90f6d80a3ca4":[7,0,1337,17],
+"db/d80/structinstance__blackrock__spire.html#a7229b393e56de49281df5d5b90c2251e":[7,0,1337,10],
+"db/d80/structinstance__blackrock__spire.html#a73c945e1f8a0018971e09a4cbab39c53":[7,0,1337,40],
+"db/d80/structinstance__blackrock__spire.html#a87c9d9ba00a96385bb3e538e1157a68a":[7,0,1337,38],
+"db/d80/structinstance__blackrock__spire.html#a897c62eaa5895c196ce31cf380821e55":[7,0,1337,26],
 "db/d80/structinstance__blackrock__spire.html#a8a295c9f6ad4cb2bb79481ccf41b667f":[7,0,1337,9],
 "db/d80/structinstance__blackrock__spire.html#a8abf7ad14daa27fc750bc01b3a80d5b3":[7,0,1337,0],
 "db/d80/structinstance__blackrock__spire.html#a9397bd4889aa0de7452ea7f040a1864f":[7,0,1337,19],
@@ -241,13 +247,7 @@ var NAVTREEINDEX308 =
 "db/d88/classspell__mc__play__dead__aura.html#a94aa1bd618035323b1fd4817fa7f9687":[7,0,3729,5],
 "db/d88/classspell__mc__play__dead__aura.html#ab1f4879fd9bd3982b9695bda886b0b99":[7,0,3729,0],
 "db/d88/classspell__mc__play__dead__aura.html#abec6d69d331e9952c129dc4cc24f0f13":[7,0,3729,3],
-"db/d88/structTimeTracker.html":[7,0,4647],
-"db/d88/structTimeTracker.html#a2009e98647f04c20cb3064e1e9e9a611":[7,0,4647,4],
-"db/d88/structTimeTracker.html#a2b9f585de223c1051136b10b03a27684":[7,0,4647,0],
-"db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572":[7,0,4647,3],
-"db/d88/structTimeTracker.html#a9a13002766153882150b1985a84013ad":[7,0,4647,2],
-"db/d88/structTimeTracker.html#acfc0d5503c1f5ec4d0bdc103d70dfbb3":[7,0,4647,1],
-"db/d88/structTimeTracker.html#adf2e301fdefb32008f14ced5f1c37f33":[7,0,4647,5],
-"db/d88/utgarde__keep_8cpp.html":[8,0,0,0,1,3,5,10,0,4],
-"db/d88/utgarde__keep_8cpp.html#a0a556a898032cb18eabb6df4a3f482e1":[8,0,0,0,1,3,5,10,0,4,8]
+"db/d88/structTimeTracker.html":[7,0,4648],
+"db/d88/structTimeTracker.html#a2009e98647f04c20cb3064e1e9e9a611":[7,0,4648,4],
+"db/d88/structTimeTracker.html#a2b9f585de223c1051136b10b03a27684":[7,0,4648,0]
 };

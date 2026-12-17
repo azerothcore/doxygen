@@ -12,7 +12,7 @@ var dir_89e5b46313b1092bbe526cf6db8e9dcb =
     [ "PetAI.h", "db/d5e/PetAI_8h.html", "db/d5e/PetAI_8h" ],
     [ "ReactorAI.cpp", "da/d2a/ReactorAI_8cpp.html", null ],
     [ "ReactorAI.h", "d0/d11/ReactorAI_8h.html", "d0/d11/ReactorAI_8h" ],
-    [ "TotemAI.cpp", "da/d26/TotemAI_8cpp.html", null ],
+    [ "TotemAI.cpp", "da/d26/TotemAI_8cpp.html", "da/d26/TotemAI_8cpp" ],
     [ "TotemAI.h", "d1/de2/TotemAI_8h.html", "d1/de2/TotemAI_8h" ],
     [ "UnitAI.cpp", "d1/db1/UnitAI_8cpp.html", "d1/db1/UnitAI_8cpp" ],
     [ "UnitAI.h", "d9/d55/UnitAI_8h.html", "d9/d55/UnitAI_8h" ]

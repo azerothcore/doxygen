@@ -1,5 +1,10 @@
 var NAVTREEINDEX267 =
 {
+"d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a495888cf9ed94ec7121295dbc5a36dd7":[8,0,0,0,2,2,0,9,0,9],
+"d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a5189d28d1472560e6b1ea3145f33a902":[8,0,0,0,2,2,0,9,0,2],
+"d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#a8ddceb3b92d079444469f09505c27b15":[8,0,0,0,2,2,0,9,0,0],
+"d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#aa77a925f2e5f18ad87700283909914ad":[8,0,0,0,2,2,0,9,0,8],
+"d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#acd43c1be9a02abbf1550dca60423717d":[8,0,0,0,2,2,0,9,0,7],
 "d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#aec69ec02c47b75b4942f2becbda812cd":[8,0,0,0,2,2,0,9,0,1],
 "d9/ded/GuildBankWithdrawMoneyTest_8cpp.html#af4de5b79f2d8aae219d14ba62d427f38":[8,0,0,0,2,2,0,9,0,6],
 "d9/dee/classspell__aura__of__despair__aura.html":[7,0,2712],
@@ -60,8 +65,8 @@ var NAVTREEINDEX267 =
 "d9/df1/boss__janalai_8cpp.html#a6f6c83424c2a8c83a26640ca7cec4913":[8,0,0,0,1,3,2,14,3,11],
 "d9/df1/boss__janalai_8cpp.html#a74ba8b4c18b9c6237dced9bd57e6fca3":[8,0,0,0,1,3,2,14,3,8],
 "d9/df1/boss__janalai_8cpp.html#aa9b512aa2987259f8ced89aec76a2f4e":[8,0,0,0,1,3,2,14,3,12],
-"d9/df1/structSpellFocusObjectEntry.html":[7,0,4542],
-"d9/df1/structSpellFocusObjectEntry.html#a34a2bcafda3bfe22d829f1782031bb4b":[7,0,4542,0],
+"d9/df1/structSpellFocusObjectEntry.html":[7,0,4543],
+"d9/df1/structSpellFocusObjectEntry.html#a34a2bcafda3bfe22d829f1782031bb4b":[7,0,4543,0],
 "d9/df2/classnpc__q24545__vegard.html":[7,0,2129],
 "d9/df2/classnpc__q24545__vegard.html#a9a7accfb3eea9f08efbb82fbd4bd7e76":[7,0,2129,2],
 "d9/df2/classnpc__q24545__vegard.html#ac12e2f143fab6b93950eaea06f5f7d85":[7,0,2129,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX267 =
 "d9/df5/structinstance__razorfen__downs_1_1instance__razorfen__downs__InstanceMapScript.html#aed9ab9542badb0296ca0660c39541cb8":[7,0,1371,0,2],
 "d9/df6/classat__thaddius__entrance.html":[7,0,257],
 "d9/df6/classat__thaddius__entrance.html#a5e8954c265ead9ab5347b8921e5bd1bb":[7,0,257,1],
-"d9/df6/classat__thaddius__entrance.html#ad81a60cac337baad82ea526de1d151d1":[7,0,257,0],
-"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html":[7,0,2924],
-"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a029820fbfc34af4d0ccb825a9f9d2b0d":[7,0,2924,2],
-"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a3a5fa4814a7724db0ba7be5c5158798b":[7,0,2924,0],
-"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a4ff0ab22db0bbd4483ddb379de069c48":[7,0,2924,1],
-"d9/df6/classspell__dreamwalker__nightmare__cloud__aura.html#a909819dde9d5154f3d2cf04b04fa33f7":[7,0,2924,3]
+"d9/df6/classat__thaddius__entrance.html#ad81a60cac337baad82ea526de1d151d1":[7,0,257,0]
 };

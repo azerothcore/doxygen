@@ -1,5 +1,10 @@
 var NAVTREEINDEX254 =
 {
+"d9/d4a/classinstance__ruins__of__ahnqiraj.html#a6a661e961c2599498de0ccd41c0763b4":[7,0,1374,2],
+"d9/d4a/classinstance__ruins__of__ahnqiraj.html#adeacb1c68e4b12995a335d1bedde075a":[7,0,1374,1],
+"d9/d4d/classmisc__commandscript.html":[7,0,1563],
+"d9/d4d/classmisc__commandscript.html#a03837493d98e1a5dd69aa8e685ef343e":[7,0,1563,13],
+"d9/d4d/classmisc__commandscript.html#a04d67032d711aacaa866659a3d67b544":[7,0,1563,16],
 "d9/d4d/classmisc__commandscript.html#a0dd17ec83a9ae0f86f7f5429c1537ab1":[7,0,1563,15],
 "d9/d4d/classmisc__commandscript.html#a1a7e0ef2e2a69e5a27f891a588f7ec96":[7,0,1563,49],
 "d9/d4d/classmisc__commandscript.html#a1de4c9d4a549fe6f531116b00df84c26":[7,0,1563,6],
@@ -244,10 +249,5 @@ var NAVTREEINDEX254 =
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#a9a31fe843e4ffd6a675f4187fa673067":[7,0,1393,0,12],
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#a9a6651beafde3da1577402c2373b8176":[7,0,1393,0,26],
 "d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#a9b3b37153251811f8bd26ec55014f381":[7,0,1393,0,4],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#a9e83442b1cf047794504679677dd4919":[7,0,1393,0,18],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#aa757f9f15c2eb55b8e78e2867875e777":[7,0,1393,0,3],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#aadb2b61db049eda4d7a09ac5387c3b82":[7,0,1393,0,22],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#ab2933a1651b3f3f646b0faaffd7cec54":[7,0,1393,0,19],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#ab44f15e5e59b4a5c5bb8388d5aef48e1":[7,0,1393,0,6],
-"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#ab77f583b714b73c85c3b82fc2fbb3ad9":[7,0,1393,0,5]
+"d9/d58/structinstance__trial__of__the__champion_1_1instance__trial__of__the__champion__InstanceMapScript.html#a9e83442b1cf047794504679677dd4919":[7,0,1393,0,18]
 };

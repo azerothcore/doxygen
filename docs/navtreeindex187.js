@@ -1,5 +1,8 @@
 var NAVTREEINDEX187 =
 {
+"d6/d68/classspell__gen__bg__preparation.html#aa463442b994b6275b2e12fe06ae7805c":[7,0,3071,2],
+"d6/d68/classspell__gen__bg__preparation.html#accf6cc89fed8dbf7c3cee201f1e9e806":[7,0,3071,0],
+"d6/d68/classspell__gen__bg__preparation.html#ad96a6059cb2f4bdf8e2b341d0a6e294f":[7,0,3071,4],
 "d6/d68/classspell__gen__bg__preparation.html#aff726eef4dbd10dd71f1614ab6755ea1":[7,0,3071,3],
 "d6/d68/structnpc__flameshocker.html":[7,0,1837],
 "d6/d68/structnpc__flameshocker.html#a13cb88e2b33df2d910fb73053684b420":[7,0,1837,2],
@@ -192,8 +195,8 @@ var NAVTREEINDEX187 =
 "d6/d73/classspell__gluth__decimate__damage.html":[7,0,3220],
 "d6/d73/classspell__gluth__decimate__damage.html#a09b852666752f6adde3f9e5bb1f107bc":[7,0,3220,0],
 "d6/d73/classspell__gluth__decimate__damage.html#a80c3077f8f689367276e1054a6236681":[7,0,3220,1],
-"d6/d73/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__inc46755e67ecbf9786bd6c03f45bc1af0.html":[5,0,0,8,0,16],
 "d6/d73/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__inc46755e67ecbf9786bd6c03f45bc1af0.html":[7,0,0,5,0,16],
+"d6/d73/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__inc46755e67ecbf9786bd6c03f45bc1af0.html":[5,0,0,8,0,16],
 "d6/d73/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__inc46755e67ecbf9786bd6c03f45bc1af0.html#a3868b3d4e55cdcd1c1591d8bd09bae5d":[5,0,0,8,0,16,0],
 "d6/d73/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__inc46755e67ecbf9786bd6c03f45bc1af0.html#a3868b3d4e55cdcd1c1591d8bd09bae5d":[7,0,0,5,0,16,0],
 "d6/d73/structnpc__mimirons__inferno.html":[7,0,2022],
@@ -246,8 +249,5 @@ var NAVTREEINDEX187 =
 "d6/d75/boss__varos_8cpp.html#aff9bd9e13f792fe7a1e6587d3240b006a881ba623b2d01d44962ddc174d393488":[8,0,0,0,1,3,5,8,2,3,5,1],
 "d6/d75/boss__varos_8cpp.html#aff9bd9e13f792fe7a1e6587d3240b006addc188f99f0b762351bb96375b425168":[8,0,0,0,1,3,5,8,2,3,5,2],
 "d6/d75/classAuraScript_1_1EffectManaShieldHandler.html":[7,0,301,11],
-"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a1aec2af2a69a90b8038d612d9ebddc2b":[7,0,301,11,2],
-"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a234fb0f6749072f9cc6310f80b3b9583":[7,0,301,11,0],
-"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a30ac72ee0a22ac3e71bcb2eeda903dbc":[7,0,301,11,1],
-"d6/d75/structnpc__ame_1_1npc__ameAI.html":[7,0,1647,0]
+"d6/d75/classAuraScript_1_1EffectManaShieldHandler.html#a1aec2af2a69a90b8038d612d9ebddc2b":[7,0,301,11,2]
 };

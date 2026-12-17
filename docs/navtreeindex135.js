@@ -1,15 +1,18 @@
 var NAVTREEINDEX135 =
 {
+"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da61e900515aec51ba22cfdd63c1082fc7":[8,0,0,0,1,3,7,5,2,2,20,0],
+"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da64e7cddc3bab6442c78dae160b680a31":[8,0,0,0,1,3,7,5,2,2,20,2],
+"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da79771388149255a9fe5d1d12597ab400":[8,0,0,0,1,3,7,5,2,2,20,5],
 "d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da806abcaac7257edd7c5b3645c3599659":[8,0,0,0,1,3,7,5,2,2,20,3],
 "d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9daa9bd6ab0881cbb9d39c5f8140672504f":[8,0,0,0,1,3,7,5,2,2,20,1],
 "d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9dacdde9b5291e2dd6f18fbefffad1e99b7":[8,0,0,0,1,3,7,5,2,2,20,4],
 "d4/d67/boss__kaelthas_8cpp.html#ac35189f8de9e3f9283fb2e533af89637":[8,0,0,0,1,3,7,5,2,2,27],
-"d4/d67/classMovement_1_1counter.html":[7,0,7,1],
 "d4/d67/classMovement_1_1counter.html":[5,0,22,1],
+"d4/d67/classMovement_1_1counter.html":[7,0,7,1],
 "d4/d67/classMovement_1_1counter.html#a0369662be009b781174021a2eb6b3202":[5,0,22,1,3],
 "d4/d67/classMovement_1_1counter.html#a0369662be009b781174021a2eb6b3202":[7,0,7,1,3],
-"d4/d67/classMovement_1_1counter.html#a06d5bc4ea248173316ed4d1ce96d6281":[7,0,7,1,4],
 "d4/d67/classMovement_1_1counter.html#a06d5bc4ea248173316ed4d1ce96d6281":[5,0,22,1,4],
+"d4/d67/classMovement_1_1counter.html#a06d5bc4ea248173316ed4d1ce96d6281":[7,0,7,1,4],
 "d4/d67/classMovement_1_1counter.html#a0efb94229f4a9370dc5b256ba623385b":[5,0,22,1,0],
 "d4/d67/classMovement_1_1counter.html#a0efb94229f4a9370dc5b256ba623385b":[7,0,7,1,0],
 "d4/d67/classMovement_1_1counter.html#a297f1ba5e072e4c90b62c7242ee1b01c":[7,0,7,1,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX135 =
 "d4/d74/classArenaTeamFilter.html":[7,0,201],
 "d4/d74/classArenaTeamFilter.html#a9a0bcfa1e5e79d2539465d84b44a235c":[7,0,201,1],
 "d4/d74/classArenaTeamFilter.html#afc05f637cc782712e6aa09bea6e85693":[7,0,201,0],
-"d4/d74/classspell__item__arcane__shroud.html":[7,0,3412],
-"d4/d74/classspell__item__arcane__shroud.html#a538ab0fdebbafa3c96183f639fe8968b":[7,0,3412,2],
-"d4/d74/classspell__item__arcane__shroud.html#a96c2e2cdd259d96bb7aa12eb42856cf4":[7,0,3412,1],
-"d4/d74/classspell__item__arcane__shroud.html#ad80edf403addb2d907d0d3d778b6745f":[7,0,3412,0]
+"d4/d74/classspell__item__arcane__shroud.html":[7,0,3412]
 };

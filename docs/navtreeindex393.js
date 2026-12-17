@@ -1,5 +1,16 @@
 var NAVTREEINDEX393 =
 {
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a398a31ba383b5d5223724e088ff17557":[8,0,0,0,1,2,41,11,73,2],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a52ade377867275ef44ef4a46a21a36da":[8,0,0,0,1,2,41,11,73,5],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a57821dfb5eca57a0b065728a2d7f2ed9":[8,0,0,0,1,2,41,11,73,9],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a5b34bfdb4153eae1970d33e2eb156f47":[8,0,0,0,1,2,41,11,73,17],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a679d126c8b099282bf161092f9bf1cf2":[8,0,0,0,1,2,41,11,73,21],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a8444f411aca3ba862f404f51e94c79b5":[8,0,0,0,1,2,41,11,73,20],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a857fe32978c50fc86fd72c97526cb9bd":[8,0,0,0,1,2,41,11,73,0],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a881abe2c3bf001abaf082d7f87b9c79d":[8,0,0,0,1,2,41,11,73,14],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620a9bb0ad493ce3eb1cd0ad1a56857975d8":[8,0,0,0,1,2,41,11,73,8],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620aa087c9c6b23d8341f54b0d5bf29a5519":[8,0,0,0,1,2,41,11,73,6],
+"de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620aa22fb9f666c19eb4132e266e0de40d28":[8,0,0,0,1,2,41,11,73,12],
 "de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620ab629601eec5889b3eef25758493d86f5":[8,0,0,0,1,2,41,11,73,13],
 "de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620ac99f036c6231ddaa9566c25ac5b3b4d7":[8,0,0,0,1,2,41,11,73,7],
 "de/d30/SpellMgr_8h.html#a3a218f116ccfd1adeb81fc8b82b90620ad3c525df8a59c4311cc891144b7599f2":[8,0,0,0,1,2,41,11,73,19],
@@ -238,16 +249,5 @@ var NAVTREEINDEX393 =
 "de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html":[7,0,3012],
 "de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html#a0e0424bd590cfc4f85f40728bf6efd22":[7,0,3012,1],
 "de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html#a2bf6921550da3c13730fd98bded2c927":[7,0,3012,2],
-"de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html#a7b24f38bbb7813826520f928b22d30aa":[7,0,3012,0],
-"de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html#ad8b0bb389d232c74acf106b711414fa1":[7,0,3012,3],
-"de/d33/classspell__item__darkmoon__card__illusion.html":[7,0,3430],
-"de/d33/classspell__item__darkmoon__card__illusion.html#a13f11ec412f18d805282b3810aff5e90":[7,0,3430,1],
-"de/d33/classspell__item__darkmoon__card__illusion.html#a2863c81b02f0b08430d9e713e7b644f7":[7,0,3430,3],
-"de/d33/classspell__item__darkmoon__card__illusion.html#a554e2ab9dfd9d157eee13b7a5c33cf2e":[7,0,3430,0],
-"de/d33/classspell__item__darkmoon__card__illusion.html#ac9a6a96da8387d3c51fece7f0a968779":[7,0,3430,2],
-"de/d33/structboss__bronjahm.html":[7,0,425],
-"de/d33/structboss__bronjahm.html#a313bd4510e18ecb529b6358d28a3dc3f":[7,0,425,8],
-"de/d33/structboss__bronjahm.html#a3be47710012bd75a71574f7a4c69f678":[7,0,425,9],
-"de/d33/structboss__bronjahm.html#a44666a47b298efe48c4e86b8677d9845":[7,0,425,0],
-"de/d33/structboss__bronjahm.html#a47c7a8a8413b139cf2d217d33f39aa3d":[7,0,425,6]
+"de/d33/classspell__faction__champion__warl__unstable__affliction__aura.html#a7b24f38bbb7813826520f928b22d30aa":[7,0,3012,0]
 };

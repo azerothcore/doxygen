@@ -1,5 +1,11 @@
 var NAVTREEINDEX306 =
 {
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89e":[8,0,0,0,1,3,9,4,236],
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea35e02b2eaa76853ddc53c445958a2a32":[8,0,0,0,1,3,9,4,236,1],
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea75762c3ba54c39de7c655895b112f631":[8,0,0,0,1,3,9,4,236,3],
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ea89811b7d04b0b5373cfaf84f804d6601":[8,0,0,0,1,3,9,4,236,2],
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89ead9ef96ad36997770acd6a4115b2be49e":[8,0,0,0,1,3,9,4,236,4],
+"db/d6e/spell__item_8cpp.html#a77f3d9f211165aa9c760eeb3a8c2f89eadb82e7630bb089f2992027488732858a":[8,0,0,0,1,3,9,4,236,0],
 "db/d6e/spell__item_8cpp.html#a788e0d41070e3be21e51ba780dac2712":[8,0,0,0,1,3,9,4,221],
 "db/d6e/spell__item_8cpp.html#a788e0d41070e3be21e51ba780dac2712a46e6b7156184c4c39da9a7cff9968220":[8,0,0,0,1,3,9,4,221,0],
 "db/d6e/spell__item_8cpp.html#a79daeb8797f30eb06dbe735fea605df7":[8,0,0,0,1,3,9,4,205],
@@ -243,11 +249,5 @@ var NAVTREEINDEX306 =
 "db/d6f/classnpc__mature__netherwing__drake.html#ac5a1dad24920396156f22ab02bfab84b":[7,0,2010,2],
 "db/d70/structScourgeInvasionData_1_1CityAttack.html":[7,0,2597,0],
 "db/d70/structScourgeInvasionData_1_1CityAttack.html#a0693df9090f40b7b1b8dba0003b6092e":[7,0,2597,0,1],
-"db/d70/structScourgeInvasionData_1_1CityAttack.html#ab52fa79b07a9fad5b0cf8a28669a94eb":[7,0,2597,0,0],
-"db/d70/structScourgeInvasionData_1_1CityAttack.html#ad035d67dce95aa1ad7a1f39b1cf7b847":[7,0,2597,0,3],
-"db/d70/structScourgeInvasionData_1_1CityAttack.html#ae78b3d7448e8f43a993f46208039f0b1":[7,0,2597,0,2],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[5,0,0,121,0],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html":[7,0,0,109,0],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[7,0,0,109,0,0],
-"db/d72/structAcore_1_1SingleThreaded_1_1Lock.html#a0f0b6620e023294fface21ac3f893bdf":[5,0,0,121,0,0]
+"db/d70/structScourgeInvasionData_1_1CityAttack.html#ab52fa79b07a9fad5b0cf8a28669a94eb":[7,0,2597,0,0]
 };

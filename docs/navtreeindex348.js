@@ -1,5 +1,11 @@
 var NAVTREEINDEX348 =
 {
+"dc/dd9/classSACDeactivateEvent.html#acc87b2f689bf2e6a3f19440dceb6ea6d":[7,0,2591,2],
+"dc/dd9/classnpc__icc__valkyr__herald.html":[7,0,1935],
+"dc/dd9/classnpc__icc__valkyr__herald.html#a7537269841d0380d2dc9e4641705acf9":[7,0,1935,2],
+"dc/dd9/classnpc__icc__valkyr__herald.html#a9d06e0dec8cb960d34c2089c1c0d8ccb":[7,0,1935,1],
+"dc/dd9/classspell__igb__rocket__pack__useable__aura.html":[7,0,3371],
+"dc/dd9/classspell__igb__rocket__pack__useable__aura.html#a04f449a062b20e6f9ebc35857a051ed3":[7,0,3371,2],
 "dc/dd9/classspell__igb__rocket__pack__useable__aura.html#a9ce86d32957af07313af379b4176d0b3":[7,0,3371,1],
 "dc/dd9/classspell__igb__rocket__pack__useable__aura.html#aa10821981f3e80262850e5c46449d5d0":[7,0,3371,3],
 "dc/dd9/classspell__igb__rocket__pack__useable__aura.html#ab5b7bc1cc347ea368a9f2753b4c020a7":[7,0,3371,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX348 =
 "dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6daa88719e071deb1e5414e1db0172c4c10":[8,0,0,0,1,3,3,1,28,13],
 "dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dab0579ced8307cb0c751304b46380ba58":[8,0,0,0,1,3,3,1,28,4],
 "dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dacb5e8ddf99b5a719efc4f19ec46dd9e3":[8,0,0,0,1,3,3,1,28,18],
-"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dacfd88d4ffdbbb55e5768fd361a09b608":[8,0,0,0,1,3,3,1,28,5],
-"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad41deaeb36aa8f65bf9a38d26c886a89":[8,0,0,0,1,3,3,1,28,16],
-"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad64f9bf98d7b9fc7cd56ff59b0e7b201":[8,0,0,0,1,3,3,1,28,3],
-"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad9a15738ffeb4bf6f8eab5e9dd25f7d4":[8,0,0,0,1,3,3,1,28,2],
-"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dada4808a60dcf3d2cee150fa32b7c244d":[8,0,0,0,1,3,3,1,28,10],
-"dc/ddf/brewfest_8cpp.html#a7b95e86ce715aad734d059cfc0cf88d7":[8,0,0,0,1,3,3,1,42],
-"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973":[8,0,0,0,1,3,3,1,31]
+"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dacfd88d4ffdbbb55e5768fd361a09b608":[8,0,0,0,1,3,3,1,28,5]
 };

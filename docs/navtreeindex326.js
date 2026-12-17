@@ -1,5 +1,11 @@
 var NAVTREEINDEX326 =
 {
+"db/df9/classboss__grilek.html#acffe0061db18c5725c8c290822c5fed7":[7,0,530,1],
+"db/df9/classspell__warr__overpower.html":[7,0,4456],
+"db/df9/classspell__warr__overpower.html#a15d4ce9c947ca2f25e29f97119c4106e":[7,0,4456,2],
+"db/df9/classspell__warr__overpower.html#a7645af1c876e1f6ad91ef92884d220ac":[7,0,4456,1],
+"db/df9/classspell__warr__overpower.html#a83b2bd3a3f9a9027766f15f23cae95f0":[7,0,4456,0],
+"db/df9/classspell__warr__overpower.html#ab6d78ecb650f13df3376baced8c40a63":[7,0,4456,3],
 "db/dfa/CharacterDatabaseCleaner_8h.html":[8,0,0,0,1,2,46,1],
 "db/dfa/CharacterDatabaseCleaner_8h.html#a02688f57778d28a7bcc4ca6cee2074ad":[8,0,0,0,1,2,46,1,10],
 "db/dfa/CharacterDatabaseCleaner_8h.html#a0f72cf24646d1ece0eb793890840992d":[8,0,0,0,1,2,46,1,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX326 =
 "db/dfb/spell__quest_8cpp.html#aff99d8601eebe0aa83b00d4ad044c90d":[8,0,0,0,1,3,9,8,103],
 "db/dfb/spell__quest_8cpp.html#aff99d8601eebe0aa83b00d4ad044c90daaa1481cbe1b1ee5ed774b64adce2e233":[8,0,0,0,1,3,9,8,103,2],
 "db/dfb/spell__quest_8cpp.html#aff99d8601eebe0aa83b00d4ad044c90dad9f6131e9a41f30d6544aa1332442dcc":[8,0,0,0,1,3,9,8,103,1],
-"db/dfb/spell__quest_8cpp.html#aff99d8601eebe0aa83b00d4ad044c90dade1a3bebfdcf08232b4fbf12b11de8a1":[8,0,0,0,1,3,9,8,103,0],
-"db/dfb/structnpc__ashtongue__sorcerer.html":[7,0,1675],
-"db/dfb/structnpc__ashtongue__sorcerer.html#a0045af5cfbfcd2f26bcde2e2dffd04a6":[7,0,1675,0],
-"db/dfb/structnpc__ashtongue__sorcerer.html#a56fa93f83e8a536b13667c8f780961b7":[7,0,1675,1],
-"db/dfb/structnpc__wounded__skirmisher.html":[7,0,2347],
-"db/dfb/structnpc__wounded__skirmisher.html#a30fe2d901df0cfd9b66f3dbd6a1e6aea":[7,0,2347,0],
-"db/dfb/structnpc__wounded__skirmisher.html#a52f8e7f8df05504cad4b4438c50814a4":[7,0,2347,5]
+"db/dfb/spell__quest_8cpp.html#aff99d8601eebe0aa83b00d4ad044c90dade1a3bebfdcf08232b4fbf12b11de8a1":[8,0,0,0,1,3,9,8,103,0]
 };

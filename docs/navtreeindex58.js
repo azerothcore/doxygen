@@ -1,5 +1,8 @@
 var NAVTREEINDEX58 =
 {
+"d2/d35/BattlegroundAB_8h.html#a51ad679e6affe77350ba6d21554463c3":[8,0,0,0,1,2,8,1,1,14],
+"d2/d35/BattlegroundAB_8h.html#a563cb2a5b26f5e1887d6c53bb865e253":[8,0,0,0,1,2,8,1,1,5],
+"d2/d35/BattlegroundAB_8h.html#a563cb2a5b26f5e1887d6c53bb865e253aa7be5eb32d89899ab0f1d8cf8f00d391":[8,0,0,0,1,2,8,1,1,5,0],
 "d2/d35/BattlegroundAB_8h.html#a563cb2a5b26f5e1887d6c53bb865e253aad167154b48b31856448de2351a98247":[8,0,0,0,1,2,8,1,1,5,1],
 "d2/d35/BattlegroundAB_8h.html#a57b60dbaa9b05ef4b896e2b8ffebf130":[8,0,0,0,1,2,8,1,1,8],
 "d2/d35/BattlegroundAB_8h.html#a57b60dbaa9b05ef4b896e2b8ffebf130a462423d2f622b94627c152cb7e50618e":[8,0,0,0,1,2,8,1,1,8,0],
@@ -57,11 +60,11 @@ var NAVTREEINDEX58 =
 "d2/d35/BattlegroundAB_8h.html#afa4330ec402735b2df3a043a6b018338a70dc7021ef277eafceea927b23e73e4b":[8,0,0,0,1,2,8,1,1,11,6],
 "d2/d35/BattlegroundAB_8h.html#afa4330ec402735b2df3a043a6b018338a82345118263a37caa33c0f0fa160ee58":[8,0,0,0,1,2,8,1,1,11,0],
 "d2/d35/BattlegroundAB_8h.html#afa4330ec402735b2df3a043a6b018338adec8cd5886a496342cf2ade674f4edf6":[8,0,0,0,1,2,8,1,1,11,1],
-"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html":[7,0,4516],
-"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a27fdfe00e5201b6472a282f4589a66cc":[7,0,4516,3],
-"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a35c1e8f81229565e5d333ec42aa2e92c":[7,0,4516,2],
-"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a39510971a0e1dbd800efc37c2e09c74f":[7,0,4516,1],
-"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a7dd5b6217db77373dfba5958a2376ff1":[7,0,4516,0],
+"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html":[7,0,4517],
+"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a27fdfe00e5201b6472a282f4589a66cc":[7,0,4517,3],
+"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a35c1e8f81229565e5d333ec42aa2e92c":[7,0,4517,2],
+"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a39510971a0e1dbd800efc37c2e09c74f":[7,0,4517,1],
+"d2/d35/classspell__yogg__saron__shadow__beacon__aura.html#a7dd5b6217db77373dfba5958a2376ff1":[7,0,4517,0],
 "d2/d38/northrend__script__loader_8cpp.html":[8,0,0,0,1,3,5,14],
 "d2/d38/northrend__script__loader_8cpp.html#a00fbd7d9ffd951ce787d1233aa2c6d86":[8,0,0,0,1,3,5,14,65],
 "d2/d38/northrend__script__loader_8cpp.html#a01a1998120992ed059db815f85926ba6":[8,0,0,0,1,3,5,14,50],
@@ -231,8 +234,8 @@ var NAVTREEINDEX58 =
 "d2/d38/structnpc__toc__warlock_1_1npc__toc__warlockAI.html#a554849d02d923439bd810b7d8c242afa":[7,0,2262,0,3],
 "d2/d38/structnpc__toc__warlock_1_1npc__toc__warlockAI.html#a62b2df362bc07aa4a9c14cbc63a10e05":[7,0,2262,0,2],
 "d2/d39/classDBCFile_1_1NotFound.html":[7,0,995,2],
-"d2/d39/classDBCFile_1_1NotFound.html#a4739d3e517296da2f645383194b13a62":[7,0,995,2,1],
 "d2/d39/classDBCFile_1_1NotFound.html#a4739d3e517296da2f645383194b13a62":[7,0,995,2,0],
+"d2/d39/classDBCFile_1_1NotFound.html#a4739d3e517296da2f645383194b13a62":[7,0,995,2,1],
 "d2/d39/classboss__varos.html":[7,0,779],
 "d2/d39/classboss__varos.html#a36733c4eb6179e43d61a1c37480666ea":[7,0,779,2],
 "d2/d39/classboss__varos.html#a4fdb9de9ee7a3a50ac0972fd6eb8d39c":[7,0,779,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX58 =
 "d2/d3a/structnpc__brewfest__bark__trigger.html#aedc2eded9d0d69e5052c54b1f681f868":[7,0,1719,1],
 "d2/d3b/classspell__pal__divine__storm.html":[7,0,3813],
 "d2/d3b/classspell__pal__divine__storm.html#a33b4d26c34903e45b7274e369f096ce1":[7,0,3813,5],
-"d2/d3b/classspell__pal__divine__storm.html#a5f53a97e97f7959c51e1b5947f7c4418":[7,0,3813,4],
-"d2/d3b/classspell__pal__divine__storm.html#a7a082f577937bf9f794bfb21bbc416f1":[7,0,3813,1],
-"d2/d3b/classspell__pal__divine__storm.html#a7b8f209bff9c2f1dff96f3d90c66cad4":[7,0,3813,2],
-"d2/d3b/classspell__pal__divine__storm.html#acad9295c5c6b46bd969a4fb528a8ec25":[7,0,3813,3]
+"d2/d3b/classspell__pal__divine__storm.html#a5f53a97e97f7959c51e1b5947f7c4418":[7,0,3813,4]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX108 =
 {
+"d3/d81/trial__of__the__champion_8h.html#a72487522adcc4750c21b8b08903bf2fcab0708e168bc9d21892f1f82f60e613b5":[8,0,0,0,1,3,5,2,0,5,10,1],
+"d3/d81/trial__of__the__champion_8h.html#a8aeedba74f37867740bc1bbc9ca95254":[8,0,0,0,1,3,5,2,0,5,3],
+"d3/d81/trial__of__the__champion_8h.html#a8aeedba74f37867740bc1bbc9ca95254a3d800a53184c400dbb1f3384f45c82a4":[8,0,0,0,1,3,5,2,0,5,3,1],
 "d3/d81/trial__of__the__champion_8h.html#a8aeedba74f37867740bc1bbc9ca95254aa7bb9c4fb85a2b94380369d5923e2107":[8,0,0,0,1,3,5,2,0,5,3,0],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963e":[8,0,0,0,1,3,5,2,0,5,5],
 "d3/d81/trial__of__the__champion_8h.html#a92f6fd626e1834a4cc509efc1186963ea0198d22608ad00879a9b77e4d1ee1537":[8,0,0,0,1,3,5,2,0,5,5,35],
@@ -246,8 +249,5 @@ var NAVTREEINDEX108 =
 "d3/d86/classnpc__belnistrasz.html":[7,0,1696],
 "d3/d86/classnpc__belnistrasz.html#a7aa0e9bfcfaf74febe67cbcb94c01ddb":[7,0,1696,1],
 "d3/d86/classnpc__belnistrasz.html#aac9d4389ec1c88be9afb6b9a828da511":[7,0,1696,2],
-"d3/d86/classnpc__grizzlemaw__cw__trigger.html":[7,0,1875],
-"d3/d86/classnpc__grizzlemaw__cw__trigger.html#a1a834bda866033a3cca4fc4ece447313":[7,0,1875,2],
-"d3/d86/classnpc__grizzlemaw__cw__trigger.html#a4514796784d974ba6de09b5a5d4e5f3b":[7,0,1875,1],
-"d3/d86/structnpc__blood__queen__lana__thel_1_1npc__blood__queen__lana__thelAI.html":[7,0,1709,0]
+"d3/d86/classnpc__grizzlemaw__cw__trigger.html":[7,0,1875]
 };

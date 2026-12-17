@@ -1,5 +1,8 @@
 var NAVTREEINDEX128 =
 {
+"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a25a619e6b66096a4f05d048e4a96df08a7a9475ef1149b7050dbbd320b5a21b4d":[8,0,0,0,1,3,7,4,3,3,3,0],
+"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a3cbb5a9db36ac87264c7f8751216c8e5":[8,0,0,0,1,3,7,4,3,3,8],
+"d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a44b1d2248a1b5876c5f88a4a28d6bb80":[8,0,0,0,1,3,7,4,3,3,4],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a44b1d2248a1b5876c5f88a4a28d6bb80a005f6880b74bf446cc004e93601fb1b1":[8,0,0,0,1,3,7,4,3,3,4,1],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a44b1d2248a1b5876c5f88a4a28d6bb80a14f033d696865e62368c34fac2b8526e":[8,0,0,0,1,3,7,4,3,3,4,0],
 "d4/d22/boss__warchief__kargath__bladefist_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,7,4,3,3,6],
@@ -243,11 +246,8 @@ var NAVTREEINDEX128 =
 "d4/d2a/FormulasTest_8cpp.html#a8ffadf8c8dbffb858cf2a925473d6bff":[8,0,0,0,2,2,0,11,0,3],
 "d4/d2a/FormulasTest_8cpp.html#a9b7a926251db0fa2bd2678cee360e161":[8,0,0,0,2,2,0,11,0,5],
 "d4/d2a/FormulasTest_8cpp.html#ac23831b7258f696b9e9a4972c42b5a4c":[8,0,0,0,2,2,0,11,0,1],
-"d4/d2a/structVendorItemCount.html":[7,0,4723],
-"d4/d2a/structVendorItemCount.html#a0b88ba4ea590abbdc9234ff4a2a335fa":[7,0,4723,3],
-"d4/d2a/structVendorItemCount.html#a225158bbb56d6666ba4918155f08f993":[7,0,4723,2],
-"d4/d2a/structVendorItemCount.html#abdf2d2900f75bb2b8d9727bab8fcbbc3":[7,0,4723,0],
-"d4/d2a/structVendorItemCount.html#aff4c062138792ffb37dadb19b725c87c":[7,0,4723,1],
-"d4/d2b/GameObject_8cpp.html":[8,0,0,0,1,2,16,3,0],
-"d4/d2b/OutdoorPvPHP_8h.html":[8,0,0,0,1,3,6,6]
+"d4/d2a/structVendorItemCount.html":[7,0,4724],
+"d4/d2a/structVendorItemCount.html#a0b88ba4ea590abbdc9234ff4a2a335fa":[7,0,4724,3],
+"d4/d2a/structVendorItemCount.html#a225158bbb56d6666ba4918155f08f993":[7,0,4724,2],
+"d4/d2a/structVendorItemCount.html#abdf2d2900f75bb2b8d9727bab8fcbbc3":[7,0,4724,0]
 };

@@ -1,5 +1,15 @@
 var NAVTREEINDEX367 =
 {
+"dd/db1/classspell__gen__replenishment.html#a53262865dfa222de1d020f8c7cbf15fd":[7,0,3177,2],
+"dd/db1/classspell__gen__replenishment.html#a65d5717a25e371e09c44148c679dd390":[7,0,3177,0],
+"dd/db1/classspell__gen__replenishment.html#afb5f3560c022a8ef659d82cf24a46d8a":[7,0,3177,1],
+"dd/db1/classspell__item__blood__draining__enchant.html":[7,0,3416],
+"dd/db1/classspell__item__blood__draining__enchant.html#a04796308cb57993dea310e0aca051c46":[7,0,3416,1],
+"dd/db1/classspell__item__blood__draining__enchant.html#a191d0bcc015b92a6f2481b3b5c196cab":[7,0,3416,3],
+"dd/db1/classspell__item__blood__draining__enchant.html#a1a0291eb2ca9073b0bac8dc8c7d22550":[7,0,3416,2],
+"dd/db1/classspell__item__blood__draining__enchant.html#a53705211974c9e6f0fdbd4aa4dc0f077":[7,0,3416,0],
+"dd/db1/classspell__item__blood__draining__enchant.html#a612cdeca846fb32a994ca4a8433195ac":[7,0,3416,4],
+"dd/db2/classGenericCreatureScript.html":[7,0,1139],
 "dd/db2/classGenericCreatureScript.html#a52157430320e253a5897612623eb796c":[7,0,1139,0],
 "dd/db2/classGenericCreatureScript.html#a9e8eb28ece41af0c4159710c6eb51395":[7,0,1139,1],
 "dd/db2/structGtRegenMPPerSptEntry.html":[7,0,1285],
@@ -239,15 +249,5 @@ var NAVTREEINDEX367 =
 "dd/dba/classspell__the__lich__king__valkyr__target__search.html#a3a84a9d7109845d201b395f05f66d109":[7,0,4321,6],
 "dd/dba/classspell__the__lich__king__valkyr__target__search.html#aa06b7505ff483bc5e534cc37d909b28c":[7,0,4321,5],
 "dd/dba/classspell__the__lich__king__valkyr__target__search.html#af31fd5b1f9cdc67650eec5e305f095bf":[7,0,4321,1],
-"dd/dba/classspell__the__lich__king__valkyr__target__search.html#afcc1efc69d73086a9ab686855911e516":[7,0,4321,2],
-"dd/dba/structboss__moroes.html":[7,0,646],
-"dd/dba/structboss__moroes.html#a3d28056a0d26d426d84363fb0c4f7e4d":[7,0,646,6],
-"dd/dba/structboss__moroes.html#a60d99b80815a2b2626638d6410ce64a2":[7,0,646,11],
-"dd/dba/structboss__moroes.html#a651f53f476f205785d596ed9d52fdb89":[7,0,646,9],
-"dd/dba/structboss__moroes.html#a677f2b8375981d904183dd804f4b32b8":[7,0,646,7],
-"dd/dba/structboss__moroes.html#a73f4b3c1a3a46261cf62143f8359b55e":[7,0,646,2],
-"dd/dba/structboss__moroes.html#a7d425d58b1e64ef174ff92e1263de544":[7,0,646,4],
-"dd/dba/structboss__moroes.html#a815ca169e0787c92c09a5803007355aa":[7,0,646,3],
-"dd/dba/structboss__moroes.html#aa0bf31d8298b4ec6ce205cefd0766194":[7,0,646,5],
-"dd/dba/structboss__moroes.html#aa639032a49b3e9bd4209d17e0863db32":[7,0,646,8]
+"dd/dba/classspell__the__lich__king__valkyr__target__search.html#afcc1efc69d73086a9ab686855911e516":[7,0,4321,2]
 };

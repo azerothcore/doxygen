@@ -1,5 +1,11 @@
 var NAVTREEINDEX349 =
 {
+"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad41deaeb36aa8f65bf9a38d26c886a89":[8,0,0,0,1,3,3,1,28,16],
+"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad64f9bf98d7b9fc7cd56ff59b0e7b201":[8,0,0,0,1,3,3,1,28,3],
+"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dad9a15738ffeb4bf6f8eab5e9dd25f7d4":[8,0,0,0,1,3,3,1,28,2],
+"dc/ddf/brewfest_8cpp.html#a6549548cdb3ada527a0bd16635d61b6dada4808a60dcf3d2cee150fa32b7c244d":[8,0,0,0,1,3,3,1,28,10],
+"dc/ddf/brewfest_8cpp.html#a7b95e86ce715aad734d059cfc0cf88d7":[8,0,0,0,1,3,3,1,42],
+"dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973":[8,0,0,0,1,3,3,1,31],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a0205e563ef02a63cc107e98c2ae143de":[8,0,0,0,1,3,3,1,31,5],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a0390a90037471f50b78d999c6a161a97":[8,0,0,0,1,3,3,1,31,11],
 "dc/ddf/brewfest_8cpp.html#a810128d55b244da5d6f3e1244e683973a0eabeeae0a975034ece1e8c0f113949d":[8,0,0,0,1,3,3,1,31,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX349 =
 "dc/de8/classBattlegroundIC.html#a693a16afd724e8fc335770cf0cf1a614":[7,0,346,32],
 "dc/de8/classBattlegroundIC.html#a6bcb3662cde4d34b017280100d313f14":[7,0,346,15],
 "dc/de8/classBattlegroundIC.html#a81be9659f738913b6bcdd1ceab6581f7":[7,0,346,5],
-"dc/de8/classBattlegroundIC.html#a8a49db361c0eb191c09cda113b088cc0":[7,0,346,34],
-"dc/de8/classBattlegroundIC.html#a8e82886d2fdbbd7fbc0e187aaf9a23ee":[7,0,346,17],
-"dc/de8/classBattlegroundIC.html#a8f8413f379497baa814206e70095066e":[7,0,346,30],
-"dc/de8/classBattlegroundIC.html#a98c203768a32a7d8613d4b7d298ac78b":[7,0,346,4],
-"dc/de8/classBattlegroundIC.html#aa1f5073ec2c5f4aff0de3d1167f3fae5":[7,0,346,38],
-"dc/de8/classBattlegroundIC.html#aa471865e0453c6e1aa09445cd7cd46f1":[7,0,346,16],
-"dc/de8/classBattlegroundIC.html#ab79c104bfaedffc7196a34cec6e28d7f":[7,0,346,31]
+"dc/de8/classBattlegroundIC.html#a8a49db361c0eb191c09cda113b088cc0":[7,0,346,34]
 };

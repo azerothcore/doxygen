@@ -1,7 +1,12 @@
 var NAVTREEINDEX261 =
 {
-"d9/d86/classspell__winter__veil__racer__slam__hit.html#a3d22cc828a2aa59d45e5d648161926fd":[7,0,4475,0],
-"d9/d86/classspell__winter__veil__racer__slam__hit.html#aee5d9189b6df318b57e919511a185a99":[7,0,4475,2],
+"d9/d85/structnpc__paoka__swiftmountain_1_1npc__paoka__swiftmountainAI.html#acae0427957aba04a54e6001823bc7eb4":[7,0,2067,0,2],
+"d9/d86/Systemd_8cpp.html":[8,0,0,0,0,15,31],
+"d9/d86/Systemd_8cpp.html#a0564629d7b84ad2abab3b0a3a78f888e":[8,0,0,0,0,15,31,0],
+"d9/d86/classspell__winter__veil__racer__slam__hit.html":[7,0,4476],
+"d9/d86/classspell__winter__veil__racer__slam__hit.html#a0ecf5662d9cc1296ebdac82233f1fe7c":[7,0,4476,1],
+"d9/d86/classspell__winter__veil__racer__slam__hit.html#a3d22cc828a2aa59d45e5d648161926fd":[7,0,4476,0],
+"d9/d86/classspell__winter__veil__racer__slam__hit.html#aee5d9189b6df318b57e919511a185a99":[7,0,4476,2],
 "d9/d86/namespaceAuthHelper.html":[5,0,6],
 "d9/d86/namespaceAuthHelper.html#a50a906b5a3fdca3508aee0997881a717":[5,0,6,0],
 "d9/d86/namespaceAuthHelper.html#a96896fc9dad2c304f681a24776f6726b":[5,0,6,2],
@@ -105,9 +110,9 @@ var NAVTREEINDEX261 =
 "d9/d8a/LogOperation_8h.html":[8,0,0,0,0,9,16],
 "d9/d8a/structQuestSortEntry.html":[7,0,2544],
 "d9/d8a/structQuestSortEntry.html#a61c817f16c280ee29e1c91bdb0c2fda8":[7,0,2544,0],
-"d9/d8a/structStableSlotPricesEntry.html":[7,0,4601],
-"d9/d8a/structStableSlotPricesEntry.html#a9cf01cf0d41d49613b4ceaf1eeb1716b":[7,0,4601,0],
-"d9/d8a/structStableSlotPricesEntry.html#aa53247914bda0ceca015b8b9ca117379":[7,0,4601,1],
+"d9/d8a/structStableSlotPricesEntry.html":[7,0,4602],
+"d9/d8a/structStableSlotPricesEntry.html#a9cf01cf0d41d49613b4ceaf1eeb1716b":[7,0,4602,0],
+"d9/d8a/structStableSlotPricesEntry.html#aa53247914bda0ceca015b8b9ca117379":[7,0,4602,1],
 "d9/d8b/classMapGridManager.html":[7,0,1540],
 "d9/d8b/classMapGridManager.html#a16a35fb94355d6542a2ef634f5411243":[7,0,1540,17],
 "d9/d8b/classMapGridManager.html#a26255c8542bcfd6b706f73a401b4c5d2":[7,0,1540,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX261 =
 "d9/d90/zone__eversong__woods_8cpp.html":[8,0,0,0,1,3,2,22],
 "d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1e":[8,0,0,0,1,3,2,22,3],
 "d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1ea1d5b4f747a997b97e8ac881aa879bbb9":[8,0,0,0,1,3,2,22,3,4],
-"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1ea37faceace884bd7a013b0d5dd0fac886":[8,0,0,0,1,3,2,22,3,1],
-"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1ea4fd8fdeafd948ad27d906801728d7081":[8,0,0,0,1,3,2,22,3,5],
-"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1eaa67af798691d1e37088900cb7c2ebf51":[8,0,0,0,1,3,2,22,3,3],
-"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1eacaad2f31616c81d6fa79aaad83b2fba4":[8,0,0,0,1,3,2,22,3,2],
-"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1eacb43fc5be7eecf527a639a9122091f96":[8,0,0,0,1,3,2,22,3,0],
-"d9/d90/zone__eversong__woods_8cpp.html#a3222d14ce03d75912e65560ebf2a961b":[8,0,0,0,1,3,2,22,4]
+"d9/d90/zone__eversong__woods_8cpp.html#a2426dcce5ddc33ba72e2c0ebe9c88e1ea37faceace884bd7a013b0d5dd0fac886":[8,0,0,0,1,3,2,22,3,1]
 };

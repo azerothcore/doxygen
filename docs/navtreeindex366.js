@@ -1,5 +1,15 @@
 var NAVTREEINDEX366 =
 {
+"dd/dac/pit__of__saron_8h.html#a4d3b1c72008efc9e89536a95f68309f5":[8,0,0,0,1,3,5,4,2,5,18],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2":[8,0,0,0,1,3,5,4,2,5,15],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a2030d790b86a3852d60c2ba82ce29db1":[8,0,0,0,1,3,5,4,2,5,15,7],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a308f468e9a072be6e9693a794affc7b7":[8,0,0,0,1,3,5,4,2,5,15,4],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a39357c591028f8ea29cc773f854c9076":[8,0,0,0,1,3,5,4,2,5,15,8],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a5e2c7186ad3c4769801e9fe7209c32a8":[8,0,0,0,1,3,5,4,2,5,15,6],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a7068ef4fa4e543273569b1ff8f5247a8":[8,0,0,0,1,3,5,4,2,5,15,10],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a718510117f4d9e31c35ed5d220f6b763":[8,0,0,0,1,3,5,4,2,5,15,1],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a813411a81bd17e28f2c0a4f8ff962566":[8,0,0,0,1,3,5,4,2,5,15,3],
+"dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2a8167bcf69aeeab2b3dcb4e099c47d243":[8,0,0,0,1,3,5,4,2,5,15,11],
 "dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2ab8328640cdf4b1de2ff2a20e3a33fee6":[8,0,0,0,1,3,5,4,2,5,15,0],
 "dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2abe7e6f995b7cddbe5e89a7365d1adf90":[8,0,0,0,1,3,5,4,2,5,15,5],
 "dd/dac/pit__of__saron_8h.html#a55c5aa887ef7897d614272937d3573e2ac1f9ad5a78c8ab10b280c0974261af86":[8,0,0,0,1,3,5,4,2,5,15,9],
@@ -239,15 +249,5 @@ var NAVTREEINDEX366 =
 "dd/db1/classachievement__assembly__of__iron.html#ae66b3e708b38bfe685f9d28c14c2d3f5":[7,0,37,1],
 "dd/db1/classachievement__assembly__of__iron.html#ae90d193b039d88ce38108b6617b5b8e9":[7,0,37,0],
 "dd/db1/classspell__gen__replenishment.html":[7,0,3177],
-"dd/db1/classspell__gen__replenishment.html#a27ee4f0e6d14d15e5da2119c2bc49516":[7,0,3177,3],
-"dd/db1/classspell__gen__replenishment.html#a53262865dfa222de1d020f8c7cbf15fd":[7,0,3177,2],
-"dd/db1/classspell__gen__replenishment.html#a65d5717a25e371e09c44148c679dd390":[7,0,3177,0],
-"dd/db1/classspell__gen__replenishment.html#afb5f3560c022a8ef659d82cf24a46d8a":[7,0,3177,1],
-"dd/db1/classspell__item__blood__draining__enchant.html":[7,0,3416],
-"dd/db1/classspell__item__blood__draining__enchant.html#a04796308cb57993dea310e0aca051c46":[7,0,3416,1],
-"dd/db1/classspell__item__blood__draining__enchant.html#a191d0bcc015b92a6f2481b3b5c196cab":[7,0,3416,3],
-"dd/db1/classspell__item__blood__draining__enchant.html#a1a0291eb2ca9073b0bac8dc8c7d22550":[7,0,3416,2],
-"dd/db1/classspell__item__blood__draining__enchant.html#a53705211974c9e6f0fdbd4aa4dc0f077":[7,0,3416,0],
-"dd/db1/classspell__item__blood__draining__enchant.html#a612cdeca846fb32a994ca4a8433195ac":[7,0,3416,4],
-"dd/db2/classGenericCreatureScript.html":[7,0,1139]
+"dd/db1/classspell__gen__replenishment.html#a27ee4f0e6d14d15e5da2119c2bc49516":[7,0,3177,3]
 };

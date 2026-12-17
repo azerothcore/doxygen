@@ -1,5 +1,8 @@
 var NAVTREEINDEX131 =
 {
+"d4/d3e/classBattlegroundSA.html#a0e2f85fd4aa4e7f843064280cfd3e2dd":[7,0,357,53],
+"d4/d3e/classBattlegroundSA.html#a166c203774538fd4ec1fc774ed50472f":[7,0,357,15],
+"d4/d3e/classBattlegroundSA.html#a16772c19e10e206ebb82368837d5fc22":[7,0,357,24],
 "d4/d3e/classBattlegroundSA.html#a1852a0c722b748ed94de6713e0817694":[7,0,357,22],
 "d4/d3e/classBattlegroundSA.html#a18cef0efe0b3b0889bb319a93cb14613":[7,0,357,43],
 "d4/d3e/classBattlegroundSA.html#a223ddb6603b1b526682c4d3f55a1705e":[7,0,357,3],
@@ -55,10 +58,10 @@ var NAVTREEINDEX131 =
 "d4/d3e/classspell__gen__animal__blood.html#a497776c6ffdda8670fa255b76057bf2c":[7,0,3058,2],
 "d4/d3e/classspell__gen__animal__blood.html#a6aa83e925a93dc7ff89c0357debc75d1":[7,0,3058,0],
 "d4/d3e/classspell__gen__animal__blood.html#ac05f2898ebbb78bf55d70d8a660fb22d":[7,0,3058,3],
-"d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html":[7,0,13,16,4],
 "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html":[5,0,35,16,4],
-"d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html#ab0d4c07b4ce9903a913bdced5e05bbd6":[7,0,13,16,4,0],
+"d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html":[7,0,13,16,4],
 "d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html#ab0d4c07b4ce9903a913bdced5e05bbd6":[5,0,35,16,4,0],
+"d4/d3e/structWorldPackets_1_1Strings_1_1Utf8.html#ab0d4c07b4ce9903a913bdced5e05bbd6":[7,0,13,16,4,0],
 "d4/d3f/AppenderFile_8cpp.html":[8,0,0,0,0,9,4],
 "d4/d3f/vmap4__extractor_2dbcfile_8cpp.html":[8,0,0,0,3,4,3],
 "d4/d40/CharacterPackets_8cpp.html":[8,0,0,0,1,2,39,0,5],
@@ -112,12 +115,12 @@ var NAVTREEINDEX131 =
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html":[5,0,35,6,8],
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a214db612bb08e557dd41d3962c827dca":[5,0,35,6,8,3],
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a214db612bb08e557dd41d3962c827dca":[7,0,13,6,8,3],
-"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a5f3704df5311f06833c3243201d35930":[5,0,35,6,8,2],
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a5f3704df5311f06833c3243201d35930":[7,0,13,6,8,2],
-"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a878f9545b3141a327de85771de4f1779":[7,0,13,6,8,0],
+"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a5f3704df5311f06833c3243201d35930":[5,0,35,6,8,2],
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a878f9545b3141a327de85771de4f1779":[5,0,35,6,8,0],
-"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#aafdb5114c7d0e8a2d18a848f3c94aa38":[7,0,13,6,8,1],
+"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#a878f9545b3141a327de85771de4f1779":[7,0,13,6,8,0],
 "d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#aafdb5114c7d0e8a2d18a848f3c94aa38":[5,0,35,6,8,1],
+"d4/d46/classWorldPackets_1_1Guild_1_1GuildBankLogQueryResults.html#aafdb5114c7d0e8a2d18a848f3c94aa38":[7,0,13,6,8,1],
 "d4/d46/classinstance__uldaman.html":[7,0,1395],
 "d4/d46/classinstance__uldaman.html#a672bb8b5a16d29d25a191ab90d8007b4":[7,0,1395,2],
 "d4/d46/classinstance__uldaman.html#a854807db729d15aa4a09aad051fe3bda":[7,0,1395,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX131 =
 "d4/d51/SpellProcPPMModifierTest_8cpp.html#a6c5b5b7733c23575f0e7064e5eed508d":[8,0,0,0,2,2,0,18,28,15],
 "d4/d51/SpellProcPPMModifierTest_8cpp.html#a7ba996e0597652071689fc2a33d2a2b3":[8,0,0,0,2,2,0,18,28,20],
 "d4/d51/SpellProcPPMModifierTest_8cpp.html#aa2bec39c4b0d12991540f45313533396":[8,0,0,0,2,2,0,18,28,1],
-"d4/d51/SpellProcPPMModifierTest_8cpp.html#aa7d0cc368c07828252aa4d377962f0da":[8,0,0,0,2,2,0,18,28,23],
-"d4/d51/SpellProcPPMModifierTest_8cpp.html#aa89aed3e26b449dff635a2d80b3c6d9e":[8,0,0,0,2,2,0,18,28,2],
-"d4/d51/SpellProcPPMModifierTest_8cpp.html#aabcf8b974f95be4625d5319f67599adf":[8,0,0,0,2,2,0,18,28,3],
-"d4/d51/SpellProcPPMModifierTest_8cpp.html#ab826af751165cb89507993b1e67e4801":[8,0,0,0,2,2,0,18,28,4]
+"d4/d51/SpellProcPPMModifierTest_8cpp.html#aa7d0cc368c07828252aa4d377962f0da":[8,0,0,0,2,2,0,18,28,23]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX318 =
 {
+"db/dce/classAura.html#a59978cc8d9ebb00cb569d64eed5cef03":[7,0,292,127],
+"db/dce/classAura.html#a5cab8afbcc62b7707f39de355695f5cf":[7,0,292,10],
+"db/dce/classAura.html#a5e79eaa33b5f9ae5aaa44a62d096d6fe":[7,0,292,65],
+"db/dce/classAura.html#a62c2b89c6a9269aba7870b36e5872330":[7,0,292,98],
+"db/dce/classAura.html#a6349dd41e39827b8c55464982801d1b4":[7,0,292,124],
+"db/dce/classAura.html#a640ec9d7dd98eaf508209a8e3991ea4c":[7,0,292,122],
 "db/dce/classAura.html#a64355d207f7177e6d35a568b93ec322f":[7,0,292,89],
 "db/dce/classAura.html#a6577a1543d871da43ab8b015f67d4150":[7,0,292,42],
 "db/dce/classAura.html#a666592dc0beef7ab6a2e3d499fdfea0e":[7,0,292,49],
@@ -107,10 +113,10 @@ var NAVTREEINDEX318 =
 "db/dd2/structnpc__ruby__strafe__bunny.html#a36c744a71aba9badd9c4d41335359aad":[7,0,2160,2],
 "db/dd2/structnpc__ruby__strafe__bunny.html#a5d56d403f7efaa888f4ed69877a64e83":[7,0,2160,0],
 "db/dd2/structnpc__ruby__strafe__bunny.html#acd56e8b9e74f0dbada0168c8a06682ec":[7,0,2160,1],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[5,0,35,7,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[7,0,13,7,1],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[7,0,13,7,1,1],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[5,0,35,7,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[5,0,35,7,1,1],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[7,0,13,7,1,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[7,0,13,7,1,2],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[5,0,35,7,1,2],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#ab1ff5009dc40f18c30941e327e5c3863":[5,0,35,7,1,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX318 =
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a47c3d60570bc07d8a9889aa5b02d5488":[8,0,0,0,1,3,5,6,12,101,41],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a4e992fe0f8f5ecfc6476edb1e36a7ef2":[8,0,0,0,1,3,5,6,12,101,4],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a512460e57383a38b656e3a291a4209f5":[8,0,0,0,1,3,5,6,12,101,27],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a53368c30b3fa0936118557e0f8c61094":[8,0,0,0,1,3,5,6,12,101,42],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a57d58744e249758dd29076e406dd346b":[8,0,0,0,1,3,5,6,12,101,19],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a5984aecc11ae6c2ab4eba20c6e97d949":[8,0,0,0,1,3,5,6,12,101,18],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a5b4ffe1eb6ed05b57d662d0bbc51cbea":[8,0,0,0,1,3,5,6,12,101,49],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a630e77c43bec530425462f044725ee5a":[8,0,0,0,1,3,5,6,12,101,31],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a63e376bdcad2909e8b8efbd11dcb81d9":[8,0,0,0,1,3,5,6,12,101,23],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a65e738ea9b9a1b05b681868646fe9d98":[8,0,0,0,1,3,5,6,12,101,33]
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a53368c30b3fa0936118557e0f8c61094":[8,0,0,0,1,3,5,6,12,101,42]
 };

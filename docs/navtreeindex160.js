@@ -1,5 +1,8 @@
 var NAVTREEINDEX160 =
 {
+"d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04adc632ebed01d03ba04b19d27f4620336":[8,0,0,0,1,2,0,3,4,556],
+"d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04ade1a69b52d99558267b4add6da058581":[8,0,0,0,1,2,0,3,4,1],
+"d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04adec95620406cf8403c4abdde499063b6":[8,0,0,0,1,2,0,3,4,450],
 "d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04adef45d701e3ea5b81b88166520ee285e":[8,0,0,0,1,2,0,3,4,385],
 "d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04adf95dcf87b145b8caef37913754ace63":[8,0,0,0,1,2,0,3,4,220],
 "d5/d73/RBAC_8h.html#aa12620253ec88ac8516c1341cf7d8e04adf99973e619d899ec192510f0f90a4e5":[8,0,0,0,1,2,0,3,4,234],
@@ -133,8 +136,8 @@ var NAVTREEINDEX160 =
 "d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799":[7,0,2480,22],
 "d5/d76/classPlayerTaxi.html#ae4a6a1a97932c90ca79a282f131711e7":[7,0,2480,6],
 "d5/d76/classPlayerTaxi.html#ae63c6941e0e8b7c0920cc1f255641e4d":[7,0,2480,11],
-"d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html":[5,0,35,16,3],
 "d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html":[7,0,13,16,3],
+"d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html":[5,0,35,16,3],
 "d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html#a25f2d2033711c905ed702d844416c250":[5,0,35,16,3,0],
 "d5/d76/structWorldPackets_1_1Strings_1_1RawBytes.html#a25f2d2033711c905ed702d844416c250":[7,0,13,16,3,0],
 "d5/d76/structboss__faction__championsAI.html":[7,0,477],
@@ -246,8 +249,5 @@ var NAVTREEINDEX160 =
 "d5/d79/classCreatureAI.html#aa039cf7a893c697b56bc63a78580eb38":[7,0,952,5],
 "d5/d79/classCreatureAI.html#aa84f573bdb0e556cf911d0a00f6ed5fb":[7,0,952,67],
 "d5/d79/classCreatureAI.html#ab0438b14dc1d7f038221d9d7a2f37043":[7,0,952,43],
-"d5/d79/classCreatureAI.html#ab55568d181b4b424e51293f6e8618807":[7,0,952,54],
-"d5/d79/classCreatureAI.html#ab9ec4de552a9f0b08b8494bb782eed58":[7,0,952,38],
-"d5/d79/classCreatureAI.html#abb225912ca18fecf2c80f63d9aa2372f":[7,0,952,78],
-"d5/d79/classCreatureAI.html#abb43fe424c8e27543a935a335c133c86":[7,0,952,60]
+"d5/d79/classCreatureAI.html#ab55568d181b4b424e51293f6e8618807":[7,0,952,54]
 };

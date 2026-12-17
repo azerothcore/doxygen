@@ -1,5 +1,11 @@
 var NAVTREEINDEX281 =
 {
+"da/d72/structboss__krosh__firehand.html":[7,0,604],
+"da/d72/structboss__krosh__firehand.html#a1ef3618844f086de7875f26e7e6190f9":[7,0,604,0],
+"da/d72/structboss__krosh__firehand.html#a261ced01dc1305ab7c2d2f3322022fe5":[7,0,604,6],
+"da/d72/structboss__krosh__firehand.html#a3d26a6f544e9d00514ca5b0ef7d4bf4f":[7,0,604,5],
+"da/d72/structboss__krosh__firehand.html#a74bd2c93ac45efcd163a904b9a52827b":[7,0,604,1],
+"da/d72/structboss__krosh__firehand.html#a876bb040d78cafa9aa22e818f60dce7f":[7,0,604,7],
 "da/d72/structboss__krosh__firehand.html#a989c4b762a7cdb228b245e91881d97a2":[7,0,604,4],
 "da/d72/structboss__krosh__firehand.html#ad20c86b4a3d0cccddf91982c26f56c09":[7,0,604,2],
 "da/d72/structboss__krosh__firehand.html#ad6389c357fb6c09fdf4f3f3ef7095395":[7,0,604,3],
@@ -21,8 +27,8 @@ var NAVTREEINDEX281 =
 "da/d74/classspell__item__pygmy__oil.html#a3fab2057be5de9e2f7703b8f43a99ed5":[7,0,3525,3],
 "da/d74/classspell__item__pygmy__oil.html#a9ad5691f6049078c45052d07513b35a2":[7,0,3525,2],
 "da/d74/classspell__item__pygmy__oil.html#addfcb17cbbb56bda88997b34ce3e3ddd":[7,0,3525,0],
-"da/d74/structAcore_1_1has__type_3_01T_00_01std_1_1tuple_3_01Us_8_8_8_01_4_01_4.html":[5,0,0,77],
 "da/d74/structAcore_1_1has__type_3_01T_00_01std_1_1tuple_3_01Us_8_8_8_01_4_01_4.html":[7,0,0,65],
+"da/d74/structAcore_1_1has__type_3_01T_00_01std_1_1tuple_3_01Us_8_8_8_01_4_01_4.html":[5,0,0,77],
 "da/d74/structAuctionEntryItemEnchants.html":[7,0,271],
 "da/d74/structAuctionEntryItemEnchants.html#a36445b0d9d75886a0697c75513eb6c41":[7,0,271,1],
 "da/d74/structAuctionEntryItemEnchants.html#a583aee5baaad873bcbcc2acad403d0bf":[7,0,271,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX281 =
 "da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba03c59cf1b5f07362dc8b3aeb2e072cf6":[8,0,0,0,1,3,5,6,10,73,1],
 "da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba0ed050a3fe6f39270736e7e0b37c12e9":[8,0,0,0,1,3,5,6,10,73,5],
 "da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba3a27bab4d83d940f5faaa15a2bd2a431":[8,0,0,0,1,3,5,6,10,73,10],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba487d113f5c278059d4b918086c275225":[8,0,0,0,1,3,5,6,10,73,2],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba661c65ae92e776ae2fabf52e13241bd4":[8,0,0,0,1,3,5,6,10,73,3],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba6f518a1d708b492e3304a20b1acc44ab":[8,0,0,0,1,3,5,6,10,73,6],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba967fb816432d73e72a935b03d3fdf287":[8,0,0,0,1,3,5,6,10,73,0],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba9cc87d6fe875c0abce87f9bcf834779b":[8,0,0,0,1,3,5,6,10,73,7],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8badb6489a662fb1f672e55cc152340d6af":[8,0,0,0,1,3,5,6,10,73,9],
-"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8badeac43464c411908539cf214921cf1f3":[8,0,0,0,1,3,5,6,10,73,4]
+"da/d78/boss__the__lich__king_8cpp.html#a1df2a0c7338a4dff24c5b303ccaf2e8ba487d113f5c278059d4b918086c275225":[8,0,0,0,1,3,5,6,10,73,2]
 };

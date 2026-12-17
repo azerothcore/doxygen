@@ -1,5 +1,8 @@
 var NAVTREEINDEX100 =
 {
+"d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530beca7e2621e34e4c3c4e6a46b0a1ab6e5193":[8,0,0,0,1,3,5,9,2,13,51,15],
+"d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530beca7ed4452bcfc1ab7ae3b8cbe39afec042":[8,0,0,0,1,3,5,9,2,13,51,3],
+"d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530beca95e179c4d8f0b04fc47bfdc18e00724c":[8,0,0,0,1,3,5,9,2,13,51,4],
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530beca9b69ef666eeb4844ef6954163d4e30a2":[8,0,0,0,1,3,5,9,2,13,51,21],
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530becab7ae01ae4c1b2d5b0b7ab2e9ea406754":[8,0,0,0,1,3,5,9,2,13,51,18],
 "d3/d32/boss__yoggsaron_8cpp.html#a8eb7ffda51a05ade06197b7d5f530becac91909d26c210c9e1ea12a3d9ebe0832":[8,0,0,0,1,3,5,9,2,13,51,20],
@@ -220,18 +223,18 @@ var NAVTREEINDEX100 =
 "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#a7f18ec80a3f6e2cf1ca3956f81a79211":[7,0,13,8,15,2],
 "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#a924d5eb991c15f6f268bc2ca150f2891":[7,0,13,8,15,0],
 "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#a924d5eb991c15f6f268bc2ca150f2891":[5,0,35,8,15,0],
-"d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#af1c5529065f43ae73410e5fa20988abf":[5,0,35,8,15,1],
 "d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#af1c5529065f43ae73410e5fa20988abf":[7,0,13,8,15,1],
+"d3/d40/classWorldPackets_1_1Item_1_1ReadItemResultOK.html#af1c5529065f43ae73410e5fa20988abf":[5,0,35,8,15,1],
 "d3/d40/classspell__hun__hunting__party.html":[7,0,3307],
 "d3/d40/classspell__hun__hunting__party.html#a133ff30c99bd6521d83e2de2361a5123":[7,0,3307,1],
 "d3/d40/classspell__hun__hunting__party.html#a202ed9cca388b984f0dfebb64a512c47":[7,0,3307,0],
 "d3/d40/classspell__hun__hunting__party.html#a39b41d1560869ef9a1231fd39d0a652f":[7,0,3307,3],
 "d3/d40/classspell__hun__hunting__party.html#a6cab1853296da43b4a4cb39bedb20ffa":[7,0,3307,2],
-"d3/d40/classspell__yogg__saron__sanity__well__aura.html":[7,0,4515],
-"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a2d506669ddc4c84e9ae3eb1746eadce1":[7,0,4515,3],
-"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a87b4517a6ad8630027ab2c3534b9fb8c":[7,0,4515,1],
-"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a95bd054accb5b72c4cfb12caccf0e004":[7,0,4515,2],
-"d3/d40/classspell__yogg__saron__sanity__well__aura.html#af01eb94174952de52615734055b17c1a":[7,0,4515,0],
+"d3/d40/classspell__yogg__saron__sanity__well__aura.html":[7,0,4516],
+"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a2d506669ddc4c84e9ae3eb1746eadce1":[7,0,4516,3],
+"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a87b4517a6ad8630027ab2c3534b9fb8c":[7,0,4516,1],
+"d3/d40/classspell__yogg__saron__sanity__well__aura.html#a95bd054accb5b72c4cfb12caccf0e004":[7,0,4516,2],
+"d3/d40/classspell__yogg__saron__sanity__well__aura.html#af01eb94174952de52615734055b17c1a":[7,0,4516,0],
 "d3/d41/classGameObjectModelOwnerImpl.html":[7,0,1128],
 "d3/d41/classGameObjectModelOwnerImpl.html#a1ca672aa490bd608de30bda7501fc03e":[7,0,1128,8],
 "d3/d41/classGameObjectModelOwnerImpl.html#a3d72c1810a41e2baa7e87ab26f4674f9":[7,0,1128,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX100 =
 "d3/d41/classnpc__wg__queue.html":[7,0,2338],
 "d3/d41/classnpc__wg__queue.html#a20fc6ae4e4377f237a620b7f5b1de8ee":[7,0,2338,3],
 "d3/d41/classnpc__wg__queue.html#a2cc9825e08e982ef195f117a4512c4ae":[7,0,2338,1],
-"d3/d41/classnpc__wg__queue.html#ad2d7746a32b520d37ea826b03627de4e":[7,0,2338,2],
-"d3/d41/classnpc__wg__queue.html#afb707da5d85affc65f7ab5a0fc018c93":[7,0,2338,4],
-"d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html":[7,0,1806,0],
-"d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html#a0ee4038f90d54c75c48b2448dacb5724":[7,0,1806,0,3]
+"d3/d41/classnpc__wg__queue.html#ad2d7746a32b520d37ea826b03627de4e":[7,0,2338,2]
 };

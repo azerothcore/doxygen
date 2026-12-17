@@ -24,6 +24,7 @@ var spell__warrior_8cpp =
     [ "spell_warr_vigilance_redirect_threat", "d9/d84/classspell__warr__vigilance__redirect__threat.html", "d9/d84/classspell__warr__vigilance__redirect__threat" ],
     [ "spell_warr_vigilance_trigger", "dd/dbc/classspell__warr__vigilance__trigger.html", "dd/dbc/classspell__warr__vigilance__trigger" ],
     [ "spell_warr_glyph_of_sunder_armor", "d7/dcd/classspell__warr__glyph__of__sunder__armor.html", "d7/dcd/classspell__warr__glyph__of__sunder__armor" ],
+    [ "spell_warr_sunder_armor", "dd/d8e/classspell__warr__sunder__armor.html", "dd/d8e/classspell__warr__sunder__armor" ],
     [ "spell_warr_t3_prot_8p_bonus", "d2/dc9/classspell__warr__t3__prot__8p__bonus.html", "d2/dc9/classspell__warr__t3__prot__8p__bonus" ],
     [ "spell_warr_retaliation", "db/d23/classspell__warr__retaliation.html", "db/d23/classspell__warr__retaliation" ],
     [ "spell_warr_heroic_strike", "de/daf/classspell__warr__heroic__strike.html", "de/daf/classspell__warr__heroic__strike" ],

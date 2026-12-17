@@ -1,5 +1,8 @@
 var NAVTREEINDEX134 =
 {
+"d4/d64/classspell__gen__divine__storm__cd__reset.html#af7330c1b586b809c78e0bc080cb92c65":[7,0,3103,0],
+"d4/d64/karazhan_8cpp.html":[8,0,0,0,1,3,2,4,14],
+"d4/d64/karazhan_8cpp.html#a06865d985920b2402ef84f039a2e70c3":[8,0,0,0,1,3,2,4,14,21],
 "d4/d64/karazhan_8cpp.html#a0b4823e93d8b170552e61eb307b5d073":[8,0,0,0,1,3,2,4,14,10],
 "d4/d64/karazhan_8cpp.html#a1fc0ea64f68d1d6840aaff196221cb9c":[8,0,0,0,1,3,2,4,14,13],
 "d4/d64/karazhan_8cpp.html#a25a619e6b66096a4f05d048e4a96df08":[8,0,0,0,1,3,2,4,14,15],
@@ -246,8 +249,5 @@ var NAVTREEINDEX134 =
 "d4/d67/boss__kaelthas_8cpp.html#ab7f5be3ff9aba93352ce5f1c4e234b8fac053bfc4599cab42b71cb3513b1503ab":[8,0,0,0,1,3,7,5,2,2,19,7],
 "d4/d67/boss__kaelthas_8cpp.html#ab7f5be3ff9aba93352ce5f1c4e234b8fad61e30ce4f8b15cacac9f115284d460b":[8,0,0,0,1,3,7,5,2,2,19,0],
 "d4/d67/boss__kaelthas_8cpp.html#abaa62e9749b10ffa05287340e7d96f10":[8,0,0,0,1,3,7,5,2,2,26],
-"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9d":[8,0,0,0,1,3,7,5,2,2,20],
-"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da61e900515aec51ba22cfdd63c1082fc7":[8,0,0,0,1,3,7,5,2,2,20,0],
-"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da64e7cddc3bab6442c78dae160b680a31":[8,0,0,0,1,3,7,5,2,2,20,2],
-"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9da79771388149255a9fe5d1d12597ab400":[8,0,0,0,1,3,7,5,2,2,20,5]
+"d4/d67/boss__kaelthas_8cpp.html#abee04218e11edf8c7f46d4e1999fdf9d":[8,0,0,0,1,3,7,5,2,2,20]
 };

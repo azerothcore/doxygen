@@ -53,6 +53,7 @@ var boss__razorscale_8cpp =
       [ "EVENT_FLAME_BREATH", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4a150e396f9798bfba68078c51afc82d40", null ],
       [ "EVENT_FIREBOLT", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4afafa6ad7fb9270128ad8ebcf1b226e75", null ],
       [ "EVENT_FUSE_ARMOR", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4ac26587c9b0b704ea9ebd214c4711ea55", null ],
+      [ "EVENT_FLAME_BUFFET", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4ad8334b879aff40e5e30d16ac9c67b0af", null ],
       [ "EVENT_RESUME_CHASE", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4aed64349f5367a9e783cbc2bf53e29522", null ],
       [ "EVENT_START_COMBAT", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4a288a6566bfd3b580254b27984e4ab870", null ],
       [ "EVENT_HEROIC_STRIKE", "dd/dca/boss__razorscale_8cpp.html#aa722daf7dec2a239ebc78d7c10304eb4ac81d33cfc9ea21287cddff54d2762c9e", null ],

@@ -1825,6 +1825,7 @@ var hierarchy =
         [ "spell_warr_overpower", "db/df9/classspell__warr__overpower.html", null ],
         [ "spell_warr_shattering_throw", "d2/def/classspell__warr__shattering__throw.html", null ],
         [ "spell_warr_slam", "de/df9/classspell__warr__slam.html", null ],
+        [ "spell_warr_sunder_armor", "dd/d8e/classspell__warr__sunder__armor.html", null ],
         [ "spell_warr_victory_rush", "da/d8d/classspell__warr__victory__rush.html", null ],
         [ "spell_warr_vigilance_redirect_threat", "d9/d84/classspell__warr__vigilance__redirect__threat.html", null ],
         [ "spell_warr_vigilance_trigger", "dd/dbc/classspell__warr__vigilance__trigger.html", null ],

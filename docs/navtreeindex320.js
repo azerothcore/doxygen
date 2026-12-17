@@ -1,5 +1,11 @@
 var NAVTREEINDEX320 =
 {
+"db/dd5/classCreature.html#a544a436edc7edf92c0aa269eb4adf04e":[7,0,949,289],
+"db/dd5/classCreature.html#a551005c6ed340bd315986504a75a59c3":[7,0,949,290],
+"db/dd5/classCreature.html#a58f65a0093d74afb248ac9fb5b8ce755":[7,0,949,165],
+"db/dd5/classCreature.html#a597cc3b08ee17de46c3e7ec3cf0d9b58":[7,0,949,0],
+"db/dd5/classCreature.html#a5a66fd80e221d27b29be01d2c20a2c0e":[7,0,949,216],
+"db/dd5/classCreature.html#a5a9647db81a56085f4540249d203ecc2":[7,0,949,249],
 "db/dd5/classCreature.html#a5af69f971391af7f94b6585830ca1d15":[7,0,949,255],
 "db/dd5/classCreature.html#a5cb1b35a90fcf389ab754c1344b1ec5e":[7,0,949,22],
 "db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993":[7,0,949,171],
@@ -243,11 +249,5 @@ var NAVTREEINDEX320 =
 "db/dd6/instance__naxxramas_8cpp.html#a4b033537221c1c9063ff056950ac6fdb":[8,0,0,0,1,3,5,7,15,18],
 "db/dd6/instance__naxxramas_8cpp.html#a5578110813a653c13192cc43263b0f8c":[8,0,0,0,1,3,5,7,15,13],
 "db/dd6/instance__naxxramas_8cpp.html#a69c4a0ca4694d5ed1d42f0373dd5d80c":[8,0,0,0,1,3,5,7,15,9],
-"db/dd6/instance__naxxramas_8cpp.html#a69f7a4f783e1a1b09048327176269e3f":[8,0,0,0,1,3,5,7,15,15],
-"db/dd6/instance__naxxramas_8cpp.html#a78f519adea6cb5310c9cf098d905aa7b":[8,0,0,0,1,3,5,7,15,14],
-"db/dd6/instance__naxxramas_8cpp.html#a81d728e7541832ca3160ce49d4a57662":[8,0,0,0,1,3,5,7,15,17],
-"db/dd6/instance__naxxramas_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1":[8,0,0,0,1,3,5,7,15,7],
-"db/dd6/instance__naxxramas_8cpp.html#aba1e1afda4423e51a1849a33da49a334":[8,0,0,0,1,3,5,7,15,6],
-"db/dd6/instance__naxxramas_8cpp.html#ad383cfd2e594006b34eaa9d37a8b5739":[8,0,0,0,1,3,5,7,15,11],
-"db/dd6/ruby__sanctum_8h.html":[8,0,0,0,1,3,5,1,1,5]
+"db/dd6/instance__naxxramas_8cpp.html#a69f7a4f783e1a1b09048327176269e3f":[8,0,0,0,1,3,5,7,15,15]
 };

@@ -1,7 +1,12 @@
 var NAVTREEINDEX210 =
 {
-"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a7130ecacc379e9f41779a8e0f422b32c":[7,0,0,59,5],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a2ba394a2da9f72c7621567092c175f0b":[7,0,0,59,1],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a4298bd100890e61a34e827f96d70e752":[5,0,0,71,2],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a4298bd100890e61a34e827f96d70e752":[7,0,0,59,2],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a4573ba382a79a34f6c006b7c175f84f1":[5,0,0,71,4],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a4573ba382a79a34f6c006b7c175f84f1":[7,0,0,59,4],
 "d7/d77/structAcore_1_1GameObjectLastSearcher.html#a7130ecacc379e9f41779a8e0f422b32c":[5,0,0,71,5],
+"d7/d77/structAcore_1_1GameObjectLastSearcher.html#a7130ecacc379e9f41779a8e0f422b32c":[7,0,0,59,5],
 "d7/d77/structAcore_1_1GameObjectLastSearcher.html#a9f478f784f46fa502910f621f10238f2":[7,0,0,59,0],
 "d7/d77/structAcore_1_1GameObjectLastSearcher.html#a9f478f784f46fa502910f621f10238f2":[5,0,0,71,0],
 "d7/d78/classnpc__plucky.html":[7,0,2103],
@@ -34,14 +39,14 @@ var NAVTREEINDEX210 =
 "d7/d7d/classnpc__pet__trainer.html#ac2279bce52e911b1c339da5e68aa2501":[7,0,2093,1],
 "d7/d7e/CreatureScript_8cpp.html":[8,0,0,0,1,2,38,0,41],
 "d7/d7e/CreatureScript_8cpp.html#adb066a45d02e899835d90ecde5d40ccd":[8,0,0,0,1,2,38,0,41,0],
-"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[7,0,13,3,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[5,0,35,3,1],
-"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[5,0,35,3,1,1],
+"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html":[7,0,13,3,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[7,0,13,3,1,1],
+"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a3f5532f40b59f47423d2b4e3749da88e":[5,0,35,3,1,1],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a7f4d3ee4353b408f8c795e6fdc552e76":[7,0,13,3,1,2],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#a7f4d3ee4353b408f8c795e6fdc552e76":[5,0,35,3,1,2],
-"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#ab96a1c0933e90872f54eb0995098274a":[7,0,13,3,1,3],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#ab96a1c0933e90872f54eb0995098274a":[5,0,35,3,1,3],
+"d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#ab96a1c0933e90872f54eb0995098274a":[7,0,13,3,1,3],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#acb1620d125ffb11fe43caf4ebf27d1be":[7,0,13,3,1,0],
 "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html#acb1620d125ffb11fe43caf4ebf27d1be":[5,0,35,3,1,0],
 "d7/d7f/classspell__q11719__bloodspore__ruination__45997.html":[7,0,3987],
@@ -244,10 +249,5 @@ var NAVTREEINDEX210 =
 "d7/d89/classnpc__arthas.html#a4bd3d5dd8eebe48b525e2bd162787172":[7,0,1671,3],
 "d7/d89/classnpc__arthas.html#a87c280ff9861187b0a713f795e657266":[7,0,1671,1],
 "d7/d89/classnpc__arthas.html#aeca2f4baa3c943281c676c6498393165":[7,0,1671,4],
-"d7/d89/classspell__the__lich__king__quake.html":[7,0,4310],
-"d7/d89/classspell__the__lich__king__quake.html#a0846e73f467d9c3a63b5e9a5d795aa37":[7,0,4310,3],
-"d7/d89/classspell__the__lich__king__quake.html#a242fa53c2da9ac557623281bccf2af92":[7,0,4310,0],
-"d7/d89/classspell__the__lich__king__quake.html#a6120e057e2ee39d34eaeab79782add8d":[7,0,4310,1],
-"d7/d89/classspell__the__lich__king__quake.html#ae83950dfc35f7c1e64806d6ec273083c":[7,0,4310,4],
-"d7/d89/classspell__the__lich__king__quake.html#af48cdbf87d61cf6d8392f65ae4c9b18a":[7,0,4310,2]
+"d7/d89/classspell__the__lich__king__quake.html":[7,0,4310]
 };

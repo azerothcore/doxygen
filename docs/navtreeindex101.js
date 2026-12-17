@@ -1,5 +1,8 @@
 var NAVTREEINDEX101 =
 {
+"d3/d41/classnpc__wg__queue.html#afb707da5d85affc65f7ab5a0fc018c93":[7,0,2338,4],
+"d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html":[7,0,1806,0],
+"d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html#a0ee4038f90d54c75c48b2448dacb5724":[7,0,1806,0,3],
 "d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html#a5cf28e156cab2e2066bb94bc99233a2b":[7,0,1806,0,1],
 "d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html#a6f1255fead5357001ec85fdaa6980249":[7,0,1806,0,0],
 "d3/d41/structnpc__dragonmaw__peon_1_1npc__dragonmaw__peonAI.html#a7722420716c030b5abe7b760199df14d":[7,0,1806,0,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX101 =
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba62ba41c5ea2604b3fb3c07f2869b3c80":[8,0,0,0,1,2,49,7,0,63],
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba639bd35ba375682bf285f0cb3b857a25":[8,0,0,0,1,2,49,7,0,335],
 "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba63e1eb120c9a8f3ee497191f8d4d38cc":[8,0,0,0,1,2,49,7,0,159],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba63e222b31117030a648d47da70fb9958":[8,0,0,0,1,2,49,7,0,271],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba64fc22c5fe1f9d8f722f5b8256c722e9":[8,0,0,0,1,2,49,7,0,488],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba668a21a7468511f36d3d7fef442ee916":[8,0,0,0,1,2,49,7,0,47],
-"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba66acdf83ce5e091e8360e71286fcd689":[8,0,0,0,1,2,49,7,0,23]
+"d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba63e222b31117030a648d47da70fb9958":[8,0,0,0,1,2,49,7,0,271]
 };
