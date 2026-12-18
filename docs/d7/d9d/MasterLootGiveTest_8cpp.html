@@ -111,7 +111,8 @@ $(document).ready(function(){initNavTree('d7/d9d/MasterLootGiveTest_8cpp.html','
   <div class="headertitle"><div class="title">MasterLootGiveTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
@@ -121,6 +122,7 @@ $(document).ready(function(){initNavTree('d7/d9d/MasterLootGiveTest_8cpp.html','
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -143,6 +145,20 @@ Functions</h2></td></tr>
 <tr class="separator:a7fd063a949687c491b046f2b8c6fae8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f4c75b5fe20086f2f9a907ebd3b0ebf" id="r_a1f4c75b5fe20086f2f9a907ebd3b0ebf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a1f4c75b5fe20086f2f9a907ebd3b0ebf">TEST_F</a> (MasterLootGiveTest, GivesFollowLootRulesQuestItemWhenMasterLooterIsNotAllowed)</td></tr>
 <tr class="separator:a1f4c75b5fe20086f2f9a907ebd3b0ebf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87fa7a92ff6695b2f83ded973b98ec7d" id="r_a87fa7a92ff6695b2f83ded973b98ec7d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a87fa7a92ff6695b2f83ded973b98ec7d">TEST_F</a> (MasterLootGiveTest, HidesQuestItemNoCandidateCanLoot)</td></tr>
+<tr class="separator:a87fa7a92ff6695b2f83ded973b98ec7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a565bd2a30aa35ef6760a9cf68d7cc000" id="r_a565bd2a30aa35ef6760a9cf68d7cc000"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a565bd2a30aa35ef6760a9cf68d7cc000">TEST_F</a> (MasterLootGiveTest, HidesQuestItemOnlyOutOfRangeMemberCanLoot)</td></tr>
+<tr class="separator:a565bd2a30aa35ef6760a9cf68d7cc000"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e44d50cef4167b7ee0acd1bed32c198" id="r_a8e44d50cef4167b7ee0acd1bed32c198"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a8e44d50cef4167b7ee0acd1bed32c198">TEST_F</a> (MasterLootGiveTest, HidesQuestItemFromMasterLooterInPersonalLoot)</td></tr>
+<tr class="separator:a8e44d50cef4167b7ee0acd1bed32c198"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62fd1d9166394ce3e3aa126b53b52fa5" id="r_a62fd1d9166394ce3e3aa126b53b52fa5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a62fd1d9166394ce3e3aa126b53b52fa5">TEST_F</a> (MasterLootGiveTest, HidesFreeForAllQuestItemMasterLooterCannotLoot)</td></tr>
+<tr class="separator:a62fd1d9166394ce3e3aa126b53b52fa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01398242ad3c6f3a0bc226ab832839de" id="r_a01398242ad3c6f3a0bc226ab832839de"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a01398242ad3c6f3a0bc226ab832839de">TEST_F</a> (MasterLootGiveTest, ShowsQuestItemOnlyCandidateCanLootAndGivesIt)</td></tr>
+<tr class="separator:a01398242ad3c6f3a0bc226ab832839de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adbfcfb8ab81194cc60c41eae2717dc58" id="r_adbfcfb8ab81194cc60c41eae2717dc58"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#adbfcfb8ab81194cc60c41eae2717dc58">TEST_F</a> (MasterLootGiveTest, ShowsFollowLootRulesQuestItemBuiltAfterCandidateAndGivesIt)</td></tr>
+<tr class="separator:adbfcfb8ab81194cc60c41eae2717dc58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11ab3a5cc6d6d3c411b9dc90e97c3788" id="r_a11ab3a5cc6d6d3c411b9dc90e97c3788"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a11ab3a5cc6d6d3c411b9dc90e97c3788">TEST_F</a> (MasterLootGiveTest, KeepsQuestItemMasterLooterCanLoot)</td></tr>
+<tr class="separator:a11ab3a5cc6d6d3c411b9dc90e97c3788"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5491b6905dfc1b5c2efc78d6935d6bab" id="r_a5491b6905dfc1b5c2efc78d6935d6bab"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#a5491b6905dfc1b5c2efc78d6935d6bab">TEST_F</a> (MasterLootGiveTest, RefusesOutOfRangeMemberInOpenWorld)</td></tr>
 <tr class="separator:a5491b6905dfc1b5c2efc78d6935d6bab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9fe6337d8701a551faf08ef9f9e7f7b" id="r_ab9fe6337d8701a551faf08ef9f9e7f7b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html#ab9fe6337d8701a551faf08ef9f9e7f7b">TEST_F</a> (MasterLootGiveTest, RefusesDungeonMemberNotInAllowedLooters)</td></tr>
@@ -154,7 +170,7 @@ Functions</h2></td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="aebc1ce77e758556a1bed4888cd148ab0" name="aebc1ce77e758556a1bed4888cd148ab0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aebc1ce77e758556a1bed4888cd148ab0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aebc1ce77e758556a1bed4888cd148ab0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -178,19 +194,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  458</span>{</div>
-<div class="line"><span class="lineno">  459</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  460</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Master-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  461</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  464</span> </div>
-<div class="line"><span class="lineno">  465</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  466</span> </div>
-<div class="line"><span class="lineno">  467</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
-<div class="line"><span class="lineno">  468</span>    EXPECT_TRUE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  469</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
-<div class="line"><span class="lineno">  470</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  639</span>{</div>
+<div class="line"><span class="lineno">  640</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  641</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Master-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  642</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  643</span> </div>
+<div class="line"><span class="lineno">  644</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  645</span> </div>
+<div class="line"><span class="lineno">  646</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  647</span> </div>
+<div class="line"><span class="lineno">  648</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
+<div class="line"><span class="lineno">  649</span>    EXPECT_TRUE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  650</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  651</span>}</div>
 <div class="ttc" id="aclassCorpse_html"><div class="ttname"><a href="../../d3/dc4/classCorpse.html">Corpse</a></div><div class="ttdef"><b>Definition</b> Corpse.h:49</div></div>
 <div class="ttc" id="aclassWorldObject_html_a706ed0075167c14648dd2882f89f27e1"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">WorldObject::AddAllowedLooter</a></div><div class="ttdeci">void AddAllowedLooter(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> Object.cpp:3226</div></div>
 <div class="ttc" id="astructLootItem_html"><div class="ttname"><a href="../../db/d72/structLootItem.html">LootItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:155</div></div>
@@ -201,7 +217,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a1f4c75b5fe20086f2f9a907ebd3b0ebf" name="a1f4c75b5fe20086f2f9a907ebd3b0ebf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f4c75b5fe20086f2f9a907ebd3b0ebf">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f4c75b5fe20086f2f9a907ebd3b0ebf">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,40 +241,253 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
-<div class="line"><span class="lineno">  404</span>    <span class="comment">// Master is Horde, Member is Alliance, and the quest item is Alliance-only with follow_loot_rules.</span></div>
-<div class="line"><span class="lineno">  405</span>    Master-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a>, 0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
-<div class="line"><span class="lineno">  406</span> </div>
-<div class="line"><span class="lineno">  407</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qB{};</div>
-<div class="line"><span class="lineno">  408</span>    qB.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_B_ID;</div>
-<div class="line"><span class="lineno">  409</span>    qB.count = 1;</div>
-<div class="line"><span class="lineno">  410</span>    qB.needs_quest = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  411</span>    qB.follow_loot_rules = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  412</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qB);</div>
-<div class="line"><span class="lineno">  413</span> </div>
-<div class="line"><span class="lineno">  414</span>    <span class="comment">// Under MASTER_LOOT, FillQuestLoot adds quest_items to Master even though Master is not allowed.</span></div>
-<div class="line"><span class="lineno">  415</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a14f72bbfbb5a3434a75157d9a14cd6c1">FillNotNormalLootFor</a>(Master);</div>
-<div class="line"><span class="lineno">  416</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a14f72bbfbb5a3434a75157d9a14cd6c1">FillNotNormalLootFor</a>(Member);</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
-<div class="line"><span class="lineno">  421</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
-<div class="line"><span class="lineno">  422</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
-<div class="line"><span class="lineno">  423</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  468</span>{</div>
+<div class="line"><span class="lineno">  469</span>    <span class="comment">// Master is Horde, Member is Alliance, and the quest item is Alliance-only with follow_loot_rules.</span></div>
+<div class="line"><span class="lineno">  470</span>    Master-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  471</span> </div>
+<div class="line"><span class="lineno">  472</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qB{};</div>
+<div class="line"><span class="lineno">  473</span>    qB.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_B_ID;</div>
+<div class="line"><span class="lineno">  474</span>    qB.count = 1;</div>
+<div class="line"><span class="lineno">  475</span>    qB.needs_quest = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  476</span>    qB.follow_loot_rules = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  477</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qB);</div>
+<div class="line"><span class="lineno">  478</span> </div>
+<div class="line"><span class="lineno">  479</span>    <span class="comment">// Master is not allowed, but FillQuestLoot still lists the item for Master because Member, a master-loot</span></div>
+<div class="line"><span class="lineno">  480</span>    <span class="comment">// candidate, is.</span></div>
+<div class="line"><span class="lineno">  481</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  482</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Member, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  483</span> </div>
+<div class="line"><span class="lineno">  484</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
+<div class="line"><span class="lineno">  487</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  489</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a></div><div class="ttdeci">@ RACE_ORC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:72</div></div>
-<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a></div><div class="ttdeci">@ UNIT_FIELD_BYTES_0</div><div class="ttdef"><b>Definition</b> UpdateFields.h:95</div></div>
 <div class="ttc" id="aclassCorpse_html_a7f839a667b4a10014760a0f4451298b1"><div class="ttname"><a href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">Corpse::loot</a></div><div class="ttdeci">Loot loot</div><div class="ttdef"><b>Definition</b> Corpse.h:78</div></div>
 <div class="ttc" id="astructLootItem_html_a03aad2576badecebacfb0f4658fdbf4c"><div class="ttname"><a href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">LootItem::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> LootMgr.h:156</div></div>
-<div class="ttc" id="astructLoot_html_a14f72bbfbb5a3434a75157d9a14cd6c1"><div class="ttname"><a href="../../d8/d62/structLoot.html#a14f72bbfbb5a3434a75157d9a14cd6c1">Loot::FillNotNormalLootFor</a></div><div class="ttdeci">void FillNotNormalLootFor(Player *player)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:736</div></div>
+<div class="ttc" id="astructLoot_html_a40ee5e058ad3507eb6f1e3798c793cfb"><div class="ttname"><a href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">Loot::FillNotNormalLootFor</a></div><div class="ttdeci">void FillNotNormalLootFor(Player *player, WorldObject const *lootSource=nullptr)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:743</div></div>
 <div class="ttc" id="astructLoot_html_afa9a10adf695d6591d45a3afd74e0825"><div class="ttname"><a href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">Loot::quest_items</a></div><div class="ttdeci">std::vector&lt; LootItem &gt; quest_items</div><div class="ttdef"><b>Definition</b> LootMgr.h:361</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00736">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00156">LootItem::itemid</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00361">Loot::quest_items</a>, <a class="el" href="../../#l00072">RACE_ORC</a>, and <a class="el" href="../../#l00095">UNIT_FIELD_BYTES_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00156">LootItem::itemid</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00361">Loot::quest_items</a>, and <a class="el" href="../../#l00072">RACE_ORC</a>.</p>
+
+</div>
+</div>
+<a id="a62fd1d9166394ce3e3aa126b53b52fa5" name="a62fd1d9166394ce3e3aa126b53b52fa5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62fd1d9166394ce3e3aa126b53b52fa5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">HidesFreeForAllQuestItemMasterLooterCannotLoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  533</span>{</div>
+<div class="line"><span class="lineno">  534</span>    <span class="comment">// Only Member can loot the Horde-only item, and a free-for-all item cannot be given by the master looter.</span></div>
+<div class="line"><span class="lineno">  535</span>    Member-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  536</span>    AddQuestLootItem(TEST_QUEST_ITEM_A_ID, <span class="keyword">false</span>).freeforall = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  537</span> </div>
+<div class="line"><span class="lineno">  538</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  539</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Member, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  540</span> </div>
+<div class="line"><span class="lineno">  541</span>    EXPECT_FALSE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  542</span>    EXPECT_TRUE(IsQuestLootListedFor(Member));</div>
+<div class="line"><span class="lineno">  543</span>    EXPECT_TRUE(LootWindowItems(Master, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a>).empty());</div>
+<div class="line"><span class="lineno">  544</span>    EXPECT_FALSE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a2a48b2d09c4518895c2a1c0c452f82c0">hasItemFor</a>(Master));</div>
+<div class="line"><span class="lineno">  545</span>}</div>
+<div class="ttc" id="aLootMgr_8h_html_a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a></div><div class="ttdeci">@ MASTER_PERMISSION</div><div class="ttdef"><b>Definition</b> LootMgr.h:70</div></div>
+<div class="ttc" id="astructLoot_html_a2a48b2d09c4518895c2a1c0c452f82c0"><div class="ttname"><a href="../../d8/d62/structLoot.html#a2a48b2d09c4518895c2a1c0c452f82c0">Loot::hasItemFor</a></div><div class="ttdeci">bool hasItemFor(Player *player) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1073</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l01073">Loot::hasItemFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00070">MASTER_PERMISSION</a>, and <a class="el" href="../../#l00072">RACE_ORC</a>.</p>
+
+</div>
+</div>
+<a id="a8e44d50cef4167b7ee0acd1bed32c198" name="a8e44d50cef4167b7ee0acd1bed32c198"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e44d50cef4167b7ee0acd1bed32c198">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">HidesQuestItemFromMasterLooterInPersonalLoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  521</span>{</div>
+<div class="line"><span class="lineno">  522</span>    <span class="comment">// Member could loot the Horde-only item, but personal loot passes no looted object to check candidates against.</span></div>
+<div class="line"><span class="lineno">  523</span>    Member-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  524</span>    AddQuestLootItem(TEST_QUEST_ITEM_A_ID, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  525</span> </div>
+<div class="line"><span class="lineno">  526</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master);</div>
+<div class="line"><span class="lineno">  527</span> </div>
+<div class="line"><span class="lineno">  528</span>    EXPECT_FALSE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  529</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, and <a class="el" href="../../#l00072">RACE_ORC</a>.</p>
+
+</div>
+</div>
+<a id="a87fa7a92ff6695b2f83ded973b98ec7d" name="a87fa7a92ff6695b2f83ded973b98ec7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87fa7a92ff6695b2f83ded973b98ec7d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">HidesQuestItemNoCandidateCanLoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  493</span>{</div>
+<div class="line"><span class="lineno">  494</span>    <span class="comment">// Everyone is Alliance and the quest item is Horde-only.</span></div>
+<div class="line"><span class="lineno">  495</span>    AddQuestLootItem(TEST_QUEST_ITEM_A_ID, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  496</span> </div>
+<div class="line"><span class="lineno">  497</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  498</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Member, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    EXPECT_FALSE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  501</span>    EXPECT_FALSE(IsQuestLootListedFor(Member));</div>
+<div class="line"><span class="lineno">  502</span>    EXPECT_TRUE(LootWindowItems(Master, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a>).empty());</div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_FALSE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a2a48b2d09c4518895c2a1c0c452f82c0">hasItemFor</a>(Master));</div>
+<div class="line"><span class="lineno">  504</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l01073">Loot::hasItemFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, and <a class="el" href="../../#l00070">MASTER_PERMISSION</a>.</p>
+
+</div>
+</div>
+<a id="a565bd2a30aa35ef6760a9cf68d7cc000" name="a565bd2a30aa35ef6760a9cf68d7cc000"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a565bd2a30aa35ef6760a9cf68d7cc000">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">HidesQuestItemOnlyOutOfRangeMemberCanLoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  508</span>{</div>
+<div class="line"><span class="lineno">  509</span>    <span class="comment">// Only FarMember can loot the Horde-only item, and FarMember is out of loot range in the open world.</span></div>
+<div class="line"><span class="lineno">  510</span>    FarMember-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  511</span>    AddQuestLootItem(TEST_QUEST_ITEM_A_ID, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  512</span> </div>
+<div class="line"><span class="lineno">  513</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  514</span> </div>
+<div class="line"><span class="lineno">  515</span>    EXPECT_FALSE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  516</span>    EXPECT_TRUE(LootWindowItems(Master, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a>).empty());</div>
+<div class="line"><span class="lineno">  517</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00070">MASTER_PERMISSION</a>, and <a class="el" href="../../#l00072">RACE_ORC</a>.</p>
+
+</div>
+</div>
+<a id="a11ab3a5cc6d6d3c411b9dc90e97c3788" name="a11ab3a5cc6d6d3c411b9dc90e97c3788"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11ab3a5cc6d6d3c411b9dc90e97c3788">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">KeepsQuestItemMasterLooterCanLoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  591</span>{</div>
+<div class="line"><span class="lineno">  592</span>    <span class="comment">// Only Master can loot the Alliance-only item.</span></div>
+<div class="line"><span class="lineno">  593</span>    Member-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  594</span>    FarMember-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  595</span>    AddQuestLootItem(TEST_QUEST_ITEM_B_ID, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  596</span> </div>
+<div class="line"><span class="lineno">  597</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  598</span> </div>
+<div class="line"><span class="lineno">  599</span>    EXPECT_TRUE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  600</span>    EXPECT_EQ(LootWindowItems(Master, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a>),</div>
+<div class="line"><span class="lineno">  601</span>              (std::vector&lt;std::pair&lt;uint32, uint8&gt;&gt;{ { TEST_QUEST_ITEM_B_ID, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a66687cf1196c7fa693fa85de99085c42a2704402003a31c849c6f52da262bf294">LOOT_SLOT_TYPE_MASTER</a> } }));</div>
+<div class="line"><span class="lineno">  602</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
+<div class="line"><span class="lineno">  603</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].GetAllowedLooters() == <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#a8db9118af32d6a6196c348da5aeafdc6">AllowedLooterSet</a>{ Master-&gt;GetGUID() });</div>
+<div class="line"><span class="lineno">  604</span>}</div>
+<div class="ttc" id="aLootMgr_8h_html_a66687cf1196c7fa693fa85de99085c42a2704402003a31c849c6f52da262bf294"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a66687cf1196c7fa693fa85de99085c42a2704402003a31c849c6f52da262bf294">LOOT_SLOT_TYPE_MASTER</a></div><div class="ttdeci">@ LOOT_SLOT_TYPE_MASTER</div><div class="ttdef"><b>Definition</b> LootMgr.h:117</div></div>
+<div class="ttc" id="aLootMgr_8h_html_a8db9118af32d6a6196c348da5aeafdc6"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a8db9118af32d6a6196c348da5aeafdc6">AllowedLooterSet</a></div><div class="ttdeci">GuidSet AllowedLooterSet</div><div class="ttdef"><b>Definition</b> LootMgr.h:152</div></div>
+<div class="ttc" id="astructLoot_html_a5c05488f85ce24fc40f70edade4e48d1"><div class="ttname"><a href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">Loot::unlootedCount</a></div><div class="ttdeci">uint8 unlootedCount</div><div class="ttdef"><b>Definition</b> LootMgr.h:363</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00117">LOOT_SLOT_TYPE_MASTER</a>, <a class="el" href="../../#l00070">MASTER_PERMISSION</a>, <a class="el" href="../../#l00361">Loot::quest_items</a>, <a class="el" href="../../#l00072">RACE_ORC</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
 <a id="a318a21cc02de5443a15dfdaea3476c43" name="a318a21cc02de5443a15dfdaea3476c43"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a318a21cc02de5443a15dfdaea3476c43">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a318a21cc02de5443a15dfdaea3476c43">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -282,31 +511,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  271</span>{</div>
-<div class="line"><span class="lineno">  272</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  273</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a> = 1;</div>
-<div class="line"><span class="lineno">  274</span> </div>
-<div class="line"><span class="lineno">  275</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  276</span> </div>
-<div class="line"><span class="lineno">  277</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  278</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_TRUE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  280</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a>);</div>
-<div class="line"><span class="lineno">  282</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  283</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  336</span>{</div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a> = 1;</div>
+<div class="line"><span class="lineno">  339</span> </div>
+<div class="line"><span class="lineno">  340</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
+<div class="line"><span class="lineno">  344</span>    EXPECT_TRUE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  345</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a>);</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  348</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a></div><div class="ttdeci">@ LOOT_ERROR_MASTER_OTHER</div><div class="ttdef"><b>Definition</b> LootMgr.h:107</div></div>
 <div class="ttc" id="aLootMgr_8h_html_ae2b3575d3c08cdf3eb5d3fe7c52ed0d9"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a></div><div class="ttdeci">LootType</div><div class="ttdef"><b>Definition</b> LootMgr.h:78</div></div>
 <div class="ttc" id="aLootMgr_8h_html_ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a></div><div class="ttdeci">@ LOOT_NONE</div><div class="ttdef"><b>Definition</b> LootMgr.h:79</div></div>
 <div class="ttc" id="acommon_2Configuration_2Config_8h_html_a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">ConfigSeverity::Error</a></div><div class="ttdeci">@ Error</div></div>
-<div class="ttc" id="astructLoot_html_a5c05488f85ce24fc40f70edade4e48d1"><div class="ttname"><a href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">Loot::unlootedCount</a></div><div class="ttdeci">uint8 unlootedCount</div><div class="ttdef"><b>Definition</b> LootMgr.h:363</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, <a class="el" href="../../#l00079">LOOT_NONE</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
 <a id="ab9fe6337d8701a551faf08ef9f9e7f7b" name="ab9fe6337d8701a551faf08ef9f9e7f7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab9fe6337d8701a551faf08ef9f9e7f7b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9fe6337d8701a551faf08ef9f9e7f7b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -330,28 +558,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  440</span>{</div>
-<div class="line"><span class="lineno">  441</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Master-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  443</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  444</span>    FarMember-&gt;Relocate(5.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  445</span> </div>
-<div class="line"><span class="lineno">  446</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>    SendMasterGive(0, FarMember-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  449</span> </div>
-<div class="line"><span class="lineno">  450</span>    EXPECT_EQ(FarMember-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  451</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  452</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  454</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  621</span>{</div>
+<div class="line"><span class="lineno">  622</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  623</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Master-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  624</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a706ed0075167c14648dd2882f89f27e1">AddAllowedLooter</a>(Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  625</span>    FarMember-&gt;Relocate(5.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  626</span> </div>
+<div class="line"><span class="lineno">  627</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  628</span> </div>
+<div class="line"><span class="lineno">  629</span>    SendMasterGive(0, FarMember-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  630</span> </div>
+<div class="line"><span class="lineno">  631</span>    EXPECT_EQ(FarMember-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  632</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  633</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  634</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  635</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03226">WorldObject::AddAllowedLooter()</a>, <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, and <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>.</p>
 
 </div>
 </div>
 <a id="af2770c73678172feb7a37d170922354d" name="af2770c73678172feb7a37d170922354d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2770c73678172feb7a37d170922354d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af2770c73678172feb7a37d170922354d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -375,24 +603,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  306</span>{</div>
-<div class="line"><span class="lineno">  307</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">false</span>, <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  308</span> </div>
-<div class="line"><span class="lineno">  309</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  312</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
-<div class="line"><span class="lineno">  314</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  315</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  316</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  371</span>{</div>
+<div class="line"><span class="lineno">  372</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">false</span>, <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  378</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
+<div class="line"><span class="lineno">  379</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  380</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  381</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
 <a id="a9c50f329c35d35e86f43e34740a5e03f" name="a9c50f329c35d35e86f43e34740a5e03f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c50f329c35d35e86f43e34740a5e03f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c50f329c35d35e86f43e34740a5e03f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -416,26 +644,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  474</span>{</div>
-<div class="line"><span class="lineno">  475</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  476</span>    Member-&gt;SetPendingBind(1, 60000);</div>
-<div class="line"><span class="lineno">  477</span> </div>
-<div class="line"><span class="lineno">  478</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  479</span> </div>
-<div class="line"><span class="lineno">  480</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  481</span> </div>
-<div class="line"><span class="lineno">  482</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  483</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  484</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  485</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  486</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  655</span>{</div>
+<div class="line"><span class="lineno">  656</span>    GetTestMap()-&gt;SetIsDungeon(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  657</span>    Member-&gt;SetPendingBind(1, 60000);</div>
+<div class="line"><span class="lineno">  658</span> </div>
+<div class="line"><span class="lineno">  659</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  660</span> </div>
+<div class="line"><span class="lineno">  661</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  662</span> </div>
+<div class="line"><span class="lineno">  663</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  664</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  665</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  666</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  667</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, and <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>.</p>
 
 </div>
 </div>
 <a id="a5491b6905dfc1b5c2efc78d6935d6bab" name="a5491b6905dfc1b5c2efc78d6935d6bab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5491b6905dfc1b5c2efc78d6935d6bab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5491b6905dfc1b5c2efc78d6935d6bab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -459,23 +687,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  427</span>{</div>
-<div class="line"><span class="lineno">  428</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  429</span> </div>
-<div class="line"><span class="lineno">  430</span>    SendMasterGive(0, FarMember-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  431</span> </div>
-<div class="line"><span class="lineno">  432</span>    EXPECT_EQ(FarMember-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  433</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  434</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  435</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  436</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  608</span>{</div>
+<div class="line"><span class="lineno">  609</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  610</span> </div>
+<div class="line"><span class="lineno">  611</span>    SendMasterGive(0, FarMember-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  612</span> </div>
+<div class="line"><span class="lineno">  613</span>    EXPECT_EQ(FarMember-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  614</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  615</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  616</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  617</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, and <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>.</p>
 
 </div>
 </div>
 <a id="a3960f2b94df4e549ccdad3ced9d837f9" name="a3960f2b94df4e549ccdad3ced9d837f9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3960f2b94df4e549ccdad3ced9d837f9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3960f2b94df4e549ccdad3ced9d837f9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -499,29 +727,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  287</span>{</div>
-<div class="line"><span class="lineno">  288</span>    AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  289</span> </div>
-<div class="line"><span class="lineno">  290</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  291</span>    ASSERT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
-<div class="line"><span class="lineno">  292</span>    ASSERT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 0u);</div>
-<div class="line"><span class="lineno">  293</span>    ASSERT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
-<div class="line"><span class="lineno">  294</span>    ASSERT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  297</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
-<div class="line"><span class="lineno">  298</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 0u);</div>
-<div class="line"><span class="lineno">  299</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
-<div class="line"><span class="lineno">  300</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  301</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  302</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  352</span>{</div>
+<div class="line"><span class="lineno">  353</span>    AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  354</span> </div>
+<div class="line"><span class="lineno">  355</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  356</span>    ASSERT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
+<div class="line"><span class="lineno">  357</span>    ASSERT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 0u);</div>
+<div class="line"><span class="lineno">  358</span>    ASSERT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  359</span>    ASSERT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 1u);</div>
+<div class="line"><span class="lineno">  363</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 0u);</div>
+<div class="line"><span class="lineno">  364</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
+<div class="line"><span class="lineno">  365</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  366</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  367</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
 <a id="ae9dc8e2ad75c86692622f593f93070d1" name="ae9dc8e2ad75c86692622f593f93070d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9dc8e2ad75c86692622f593f93070d1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9dc8e2ad75c86692622f593f93070d1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -545,24 +773,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  348</span>{</div>
-<div class="line"><span class="lineno">  349</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  350</span>    GroupObj-&gt;AddActiveRoll(&amp;<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>, item, 0);</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  353</span> </div>
-<div class="line"><span class="lineno">  354</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  355</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  356</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  357</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  358</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  413</span>{</div>
+<div class="line"><span class="lineno">  414</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  415</span>    GroupObj-&gt;AddActiveRoll(&amp;<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>, item, 0);</div>
+<div class="line"><span class="lineno">  416</span> </div>
+<div class="line"><span class="lineno">  417</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  420</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  421</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  423</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, and <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>.</p>
 
 </div>
 </div>
 <a id="af4f74ded701eede3d41b912e68e49244" name="af4f74ded701eede3d41b912e68e49244"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af4f74ded701eede3d41b912e68e49244">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af4f74ded701eede3d41b912e68e49244">&#9670;&#160;</a></span>TEST_F() <span class="overload">[15/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -586,17 +814,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
-<div class="line"><span class="lineno">  335</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  336</span>    item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a2d10d36b949b8adc0c463912b3f04768">rollWinnerGUID</a> = Member-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  337</span> </div>
-<div class="line"><span class="lineno">  338</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  339</span> </div>
-<div class="line"><span class="lineno">  340</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  341</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  342</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  344</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  399</span>{</div>
+<div class="line"><span class="lineno">  400</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">true</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  401</span>    item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a2d10d36b949b8adc0c463912b3f04768">rollWinnerGUID</a> = Member-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  402</span> </div>
+<div class="line"><span class="lineno">  403</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  406</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  407</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  408</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  409</span>}</div>
 <div class="ttc" id="astructLootItem_html_a2d10d36b949b8adc0c463912b3f04768"><div class="ttname"><a href="../../db/d72/structLootItem.html#a2d10d36b949b8adc0c463912b3f04768">LootItem::rollWinnerGUID</a></div><div class="ttdeci">ObjectGuid rollWinnerGUID</div><div class="ttdef"><b>Definition</b> LootMgr.h:162</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, and <a class="el" href="../../#l00162">LootItem::rollWinnerGUID</a>.</p>
@@ -604,7 +832,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a56482e4d7fccf7d359c298105954decb" name="a56482e4d7fccf7d359c298105954decb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a56482e4d7fccf7d359c298105954decb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a56482e4d7fccf7d359c298105954decb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[16/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -628,24 +856,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  320</span>{</div>
-<div class="line"><span class="lineno">  321</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">false</span>, <span class="keyword">false</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  322</span> </div>
-<div class="line"><span class="lineno">  323</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  324</span> </div>
-<div class="line"><span class="lineno">  325</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
-<div class="line"><span class="lineno">  326</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
-<div class="line"><span class="lineno">  327</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
-<div class="line"><span class="lineno">  328</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  330</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  385</span>{</div>
+<div class="line"><span class="lineno">  386</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a>&amp; item = AddNormalLootItem(TEST_LOOT_ITEM_ID, <span class="keyword">false</span>, <span class="keyword">false</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  389</span> </div>
+<div class="line"><span class="lineno">  390</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_LOOT_ITEM_ID), 0u);</div>
+<div class="line"><span class="lineno">  391</span>    EXPECT_FALSE(item.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a9021fa353f7538706349702498a4e778">is_looted</a>);</div>
+<div class="line"><span class="lineno">  392</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
+<div class="line"><span class="lineno">  393</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00164">LootItem::is_looted</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
 <a id="a7fd063a949687c491b046f2b8c6fae8e" name="a7fd063a949687c491b046f2b8c6fae8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7fd063a949687c491b046f2b8c6fae8e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd063a949687c491b046f2b8c6fae8e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[17/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -669,48 +897,144 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  362</span>{</div>
-<div class="line"><span class="lineno">  363</span>    <span class="comment">// Build PlayerQuestItems while the group is not yet MASTER_LOOT so Master only gets quest_items[1]</span></div>
-<div class="line"><span class="lineno">  364</span>    <span class="comment">// (Alliance item), mapping client slot 0 (items.size() + 0) to quest_items[1] instead of quest_items[0].</span></div>
-<div class="line"><span class="lineno">  365</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qA{};</div>
-<div class="line"><span class="lineno">  366</span>    qA.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_A_ID;</div>
-<div class="line"><span class="lineno">  367</span>    qA.count = 1;</div>
-<div class="line"><span class="lineno">  368</span>    qA.needs_quest = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  369</span>    qA.follow_loot_rules = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  370</span> </div>
-<div class="line"><span class="lineno">  371</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qB{};</div>
-<div class="line"><span class="lineno">  372</span>    qB.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_B_ID;</div>
-<div class="line"><span class="lineno">  373</span>    qB.count = 1;</div>
-<div class="line"><span class="lineno">  374</span>    qB.needs_quest = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  375</span>    qB.follow_loot_rules = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  376</span> </div>
-<div class="line"><span class="lineno">  377</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qA);</div>
-<div class="line"><span class="lineno">  378</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qB);</div>
-<div class="line"><span class="lineno">  379</span> </div>
-<div class="line"><span class="lineno">  380</span>    GroupObj-&gt;SetLootMethodForTest(<a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba73564f8582e2a666fb3c4f4b4bc96bff">GROUP_LOOT</a>);</div>
-<div class="line"><span class="lineno">  381</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a14f72bbfbb5a3434a75157d9a14cd6c1">FillNotNormalLootFor</a>(Master);</div>
-<div class="line"><span class="lineno">  382</span>    GroupObj-&gt;SetLootMethodForTest(<a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba8d79cbace44f9ce8c9f1d4b2a970837e">MASTER_LOOT</a>);</div>
-<div class="line"><span class="lineno">  383</span> </div>
-<div class="line"><span class="lineno">  384</span>    <span class="comment">// Master&#39;s slot 0 corresponds to quest_items[1] (TEST_QUEST_ITEM_B_ID).</span></div>
-<div class="line"><span class="lineno">  385</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  386</span> </div>
-<div class="line"><span class="lineno">  387</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
-<div class="line"><span class="lineno">  388</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_A_ID), 0u);</div>
-<div class="line"><span class="lineno">  389</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[1].is_looted);</div>
-<div class="line"><span class="lineno">  390</span>    EXPECT_FALSE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
-<div class="line"><span class="lineno">  391</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
-<div class="line"><span class="lineno">  392</span> </div>
-<div class="line"><span class="lineno">  393</span>    <span class="comment">// Repeating the same quest slot must be refused.</span></div>
-<div class="line"><span class="lineno">  394</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  395</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
-<div class="line"><span class="lineno">  396</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
-<div class="line"><span class="lineno">  397</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  398</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
-<div class="line"><span class="lineno">  399</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  427</span>{</div>
+<div class="line"><span class="lineno">  428</span>    <span class="comment">// Build PlayerQuestItems while the group is not yet MASTER_LOOT so Master only gets quest_items[1]</span></div>
+<div class="line"><span class="lineno">  429</span>    <span class="comment">// (Alliance item), mapping client slot 0 (items.size() + 0) to quest_items[1] instead of quest_items[0].</span></div>
+<div class="line"><span class="lineno">  430</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qA{};</div>
+<div class="line"><span class="lineno">  431</span>    qA.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_A_ID;</div>
+<div class="line"><span class="lineno">  432</span>    qA.count = 1;</div>
+<div class="line"><span class="lineno">  433</span>    qA.needs_quest = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  434</span>    qA.follow_loot_rules = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>    <a class="code hl_struct" href="../../db/d72/structLootItem.html">LootItem</a> qB{};</div>
+<div class="line"><span class="lineno">  437</span>    qB.<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a> = TEST_QUEST_ITEM_B_ID;</div>
+<div class="line"><span class="lineno">  438</span>    qB.count = 1;</div>
+<div class="line"><span class="lineno">  439</span>    qB.needs_quest = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  440</span>    qB.follow_loot_rules = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  441</span> </div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qA);</div>
+<div class="line"><span class="lineno">  443</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>.push_back(qB);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    GroupObj-&gt;SetLootMethodForTest(<a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba73564f8582e2a666fb3c4f4b4bc96bff">GROUP_LOOT</a>);</div>
+<div class="line"><span class="lineno">  446</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master);</div>
+<div class="line"><span class="lineno">  447</span>    GroupObj-&gt;SetLootMethodForTest(<a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba8d79cbace44f9ce8c9f1d4b2a970837e">MASTER_LOOT</a>);</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>    <span class="comment">// Master&#39;s slot 0 corresponds to quest_items[1] (TEST_QUEST_ITEM_B_ID).</span></div>
+<div class="line"><span class="lineno">  450</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
+<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_A_ID), 0u);</div>
+<div class="line"><span class="lineno">  454</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[1].is_looted);</div>
+<div class="line"><span class="lineno">  455</span>    EXPECT_FALSE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
+<div class="line"><span class="lineno">  456</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>    <span class="comment">// Repeating the same quest slot must be refused.</span></div>
+<div class="line"><span class="lineno">  459</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  460</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
+<div class="line"><span class="lineno">  461</span>    EXPECT_EQ(MasterLootPacketCapture::RemovedSlots, (std::vector&lt;uint8&gt;{ 0 }));</div>
+<div class="line"><span class="lineno">  462</span>    ASSERT_EQ(MasterLootPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  463</span>    EXPECT_EQ(MasterLootPacketCapture::Errors[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09a176acdde6aaa3a258043b2a43a550cb6">LOOT_ERROR_MASTER_OTHER</a>);</div>
+<div class="line"><span class="lineno">  464</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_ab10ff4858d8b83699f25198a47ad628ba73564f8582e2a666fb3c4f4b4bc96bff"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba73564f8582e2a666fb3c4f4b4bc96bff">GROUP_LOOT</a></div><div class="ttdeci">@ GROUP_LOOT</div><div class="ttdef"><b>Definition</b> LootMgr.h:62</div></div>
 <div class="ttc" id="aLootMgr_8h_html_ab10ff4858d8b83699f25198a47ad628ba8d79cbace44f9ce8c9f1d4b2a970837e"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ab10ff4858d8b83699f25198a47ad628ba8d79cbace44f9ce8c9f1d4b2a970837e">MASTER_LOOT</a></div><div class="ttdeci">@ MASTER_LOOT</div><div class="ttdef"><b>Definition</b> LootMgr.h:61</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00736">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00062">GROUP_LOOT</a>, <a class="el" href="../../#l00156">LootItem::itemid</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, <a class="el" href="../../#l00061">MASTER_LOOT</a>, and <a class="el" href="../../#l00361">Loot::quest_items</a>.</p>
+<p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00062">GROUP_LOOT</a>, <a class="el" href="../../#l00156">LootItem::itemid</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00107">LOOT_ERROR_MASTER_OTHER</a>, <a class="el" href="../../#l00061">MASTER_LOOT</a>, and <a class="el" href="../../#l00361">Loot::quest_items</a>.</p>
+
+</div>
+</div>
+<a id="adbfcfb8ab81194cc60c41eae2717dc58" name="adbfcfb8ab81194cc60c41eae2717dc58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbfcfb8ab81194cc60c41eae2717dc58">&#9670;&#160;</a></span>TEST_F() <span class="overload">[18/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ShowsFollowLootRulesQuestItemBuiltAfterCandidateAndGivesIt&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  572</span>{</div>
+<div class="line"><span class="lineno">  573</span>    <span class="comment">// Only Member can loot the Alliance-only item; Master&#39;s list is built after Member&#39;s.</span></div>
+<div class="line"><span class="lineno">  574</span>    Master-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  575</span>    AddQuestLootItem(TEST_QUEST_ITEM_B_ID, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  576</span> </div>
+<div class="line"><span class="lineno">  577</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Member, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  578</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  579</span> </div>
+<div class="line"><span class="lineno">  580</span>    EXPECT_TRUE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  581</span> </div>
+<div class="line"><span class="lineno">  582</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_B_ID), 1u);</div>
+<div class="line"><span class="lineno">  585</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
+<div class="line"><span class="lineno">  586</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  587</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00361">Loot::quest_items</a>, and <a class="el" href="../../#l00072">RACE_ORC</a>.</p>
+
+</div>
+</div>
+<a id="a01398242ad3c6f3a0bc226ab832839de" name="a01398242ad3c6f3a0bc226ab832839de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01398242ad3c6f3a0bc226ab832839de">&#9670;&#160;</a></span>TEST_F() <span class="overload">[19/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">MasterLootGiveTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ShowsQuestItemOnlyCandidateCanLootAndGivesIt&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  549</span>{</div>
+<div class="line"><span class="lineno">  550</span>    <span class="comment">// Only Member can loot the Horde-only item; Master&#39;s list is built before Member&#39;s.</span></div>
+<div class="line"><span class="lineno">  551</span>    Member-&gt;SetRaceForTest(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>);</div>
+<div class="line"><span class="lineno">  552</span>    AddQuestLootItem(TEST_QUEST_ITEM_A_ID, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  553</span> </div>
+<div class="line"><span class="lineno">  554</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Master, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  555</span>    <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_function" href="../../d8/d62/structLoot.html#a40ee5e058ad3507eb6f1e3798c793cfb">FillNotNormalLootFor</a>(Member, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>);</div>
+<div class="line"><span class="lineno">  556</span> </div>
+<div class="line"><span class="lineno">  557</span>    EXPECT_TRUE(IsQuestLootListedFor(Master));</div>
+<div class="line"><span class="lineno">  558</span>    EXPECT_EQ(LootWindowItems(Master, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a10c103da8c7dee2fd4e431c086a4d411ad3110498abe7a1e7532dd1f9688d9bd0">MASTER_PERMISSION</a>),</div>
+<div class="line"><span class="lineno">  559</span>              (std::vector&lt;std::pair&lt;uint32, uint8&gt;&gt;{ { TEST_QUEST_ITEM_A_ID, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a66687cf1196c7fa693fa85de99085c42a2704402003a31c849c6f52da262bf294">LOOT_SLOT_TYPE_MASTER</a> } }));</div>
+<div class="line"><span class="lineno">  560</span>    EXPECT_EQ(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#a5c05488f85ce24fc40f70edade4e48d1">unlootedCount</a>, 1u);</div>
+<div class="line"><span class="lineno">  561</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].GetAllowedLooters() == <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#a8db9118af32d6a6196c348da5aeafdc6">AllowedLooterSet</a>{ Member-&gt;GetGUID() });</div>
+<div class="line"><span class="lineno">  562</span> </div>
+<div class="line"><span class="lineno">  563</span>    SendMasterGive(0, Member-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    EXPECT_EQ(Member-&gt;GetItemCount(TEST_QUEST_ITEM_A_ID), 1u);</div>
+<div class="line"><span class="lineno">  566</span>    EXPECT_TRUE(<a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_variable" href="../../d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1">loot</a>.<a class="code hl_variable" href="../../d8/d62/structLoot.html#afa9a10adf695d6591d45a3afd74e0825">quest_items</a>[0].is_looted);</div>
+<div class="line"><span class="lineno">  567</span>    EXPECT_TRUE(MasterLootPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  568</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00743">Loot::FillNotNormalLootFor()</a>, <a class="el" href="../../#l00078">Corpse::loot</a>, <a class="el" href="../../#l00117">LOOT_SLOT_TYPE_MASTER</a>, <a class="el" href="../../#l00070">MASTER_PERMISSION</a>, <a class="el" href="../../#l00361">Loot::quest_items</a>, <a class="el" href="../../#l00072">RACE_ORC</a>, and <a class="el" href="../../#l00363">Loot::unlootedCount</a>.</p>
 
 </div>
 </div>
@@ -720,7 +1044,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7e401295d0bf4bbcc69a1b7de0c2c765.html">Loot</a></li><li class="navelem"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html">MasterLootGiveTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 12:16:36 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 11:55:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

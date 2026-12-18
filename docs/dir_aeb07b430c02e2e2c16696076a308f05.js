@@ -5,6 +5,7 @@ var dir_aeb07b430c02e2e2c16696076a308f05 =
     [ "GameObjectDirectUseTest.cpp", "df/dc2/GameObjectDirectUseTest_8cpp.html", "df/dc2/GameObjectDirectUseTest_8cpp" ],
     [ "GameObjectUseValidationTest.cpp", "dc/dbc/GameObjectUseValidationTest_8cpp.html", "dc/dbc/GameObjectUseValidationTest_8cpp" ],
     [ "GooberCustomAnimTest.cpp", "d0/d3f/GooberCustomAnimTest_8cpp.html", "d0/d3f/GooberCustomAnimTest_8cpp" ],
+    [ "ItemLimitErrorCodesTest.cpp", "dc/d45/ItemLimitErrorCodesTest_8cpp.html", "dc/d45/ItemLimitErrorCodesTest_8cpp" ],
     [ "ItemTemplateTest.cpp", "da/dfe/ItemTemplateTest_8cpp.html", "da/dfe/ItemTemplateTest_8cpp" ],
     [ "MoveSpeedRatesTest.cpp", "d4/d77/MoveSpeedRatesTest_8cpp.html", "d4/d77/MoveSpeedRatesTest_8cpp" ],
     [ "ObjectScaleTest.cpp", "dc/d8e/ObjectScaleTest_8cpp.html", null ],

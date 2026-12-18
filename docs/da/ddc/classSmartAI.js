@@ -41,6 +41,7 @@ var classSmartAI =
     [ "MoveInLineOfSight", "da/ddc/classSmartAI.html#ae3f9c27efd8f6a580670ccdba823926d", null ],
     [ "MovementInform", "da/ddc/classSmartAI.html#aee67b82ba775d7efb9f2c7b056c23cb6", null ],
     [ "MovepointReached", "da/ddc/classSmartAI.html#a6fe0a1d7166d2dbff60339d7f89f02c1", null ],
+    [ "MoveToFollowTarget", "da/ddc/classSmartAI.html#aea5f621445b55689f9a335b0a233193b", null ],
     [ "OnCharmed", "da/ddc/classSmartAI.html#abce8f429c21f8de84880475a8ae9aa14", null ],
     [ "OnSpellClick", "da/ddc/classSmartAI.html#a2761cba8d20d409c23080f7a0579688c", null ],
     [ "OnSpellFailed", "da/ddc/classSmartAI.html#af233f4b851803e57109acd745d4c7b1d", null ],

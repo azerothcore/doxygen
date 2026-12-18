@@ -198,6 +198,8 @@ Private Attributes</h2></td></tr>
 <tr class="separator:a05fdd93aae459c30774cd4c7a0f80d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af308a03f24aac15b1832baf4700c3be5" id="r_af308a03f24aac15b1832baf4700c3be5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a></td></tr>
 <tr class="separator:af308a03f24aac15b1832baf4700c3be5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39eda71d44843477c6d4bdcf972dc0de" id="r_a39eda71d44843477c6d4bdcf972dc0de"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">_interrupted</a></td></tr>
+<tr class="separator:a39eda71d44843477c6d4bdcf972dc0de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aedabbdde3802a2c1b8bed5eaaade6b73" id="r_aedabbdde3802a2c1b8bed5eaaade6b73"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df4/structPosition.html">Position</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">_lastLeaderPosition</a></td></tr>
 <tr class="separator:aedabbdde3802a2c1b8bed5eaaade6b73"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a627e077489c2249671c29386149bce1c" id="r_a627e077489c2249671c29386149bce1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d88/structTimeTracker.html">TimeTracker</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a></td></tr>
@@ -205,8 +207,14 @@ Private Attributes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
-<tr class="memitem:ac5f36d0f2f2bb73b87b991a78c650765" id="r_ac5f36d0f2f2bb73b87b991a78c650765"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765">FORMATION_MOVEMENT_INTERVAL</a> = 1200</td></tr>
+<tr class="memitem:ac5f36d0f2f2bb73b87b991a78c650765" id="r_ac5f36d0f2f2bb73b87b991a78c650765"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765">FORMATION_MOVEMENT_INTERVAL</a> = 1600</td></tr>
 <tr class="separator:ac5f36d0f2f2bb73b87b991a78c650765"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b782ce994a7bdc7db514a595ba6c212" id="r_a1b782ce994a7bdc7db514a595ba6c212"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212">FORMATION_PREDICTION_TIME</a> = 2050</td></tr>
+<tr class="separator:a1b782ce994a7bdc7db514a595ba6c212"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1655137d36b401d7b71823fb2590699e" id="r_a1655137d36b401d7b71823fb2590699e"><td class="memItemLeft" align="right" valign="top">static constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#a1655137d36b401d7b71823fb2590699e">FORMATION_RUN_THRESHOLD</a> = 0.9f</td></tr>
+<tr class="separator:a1655137d36b401d7b71823fb2590699e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f45fa95eda6acbfb81ecf8b74ab0dca" id="r_a9f45fa95eda6acbfb81ecf8b74ab0dca"><td class="memItemLeft" align="right" valign="top">static constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html#a9f45fa95eda6acbfb81ecf8b74ab0dca">FORMATION_RUN_SPEED_CAP</a> = 1.3f</td></tr>
+<tr class="separator:a9f45fa95eda6acbfb81ecf8b74ab0dca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -261,19 +269,20 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   26</span>    : <a class="code hl_class" href="../../d9/d32/classAbstractFollower.html">AbstractFollower</a>(leader), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>(range), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a>(angle), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a>(point1), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">_point2</a>(point2), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a>(0),</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a>(<span class="keyword">false</span>), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a>(<span class="keyword">false</span>), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>(0)</div>
-<div class="line"><span class="lineno">   28</span>{</div>
-<div class="line"><span class="lineno">   29</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   28</span>    : <a class="code hl_class" href="../../d9/d32/classAbstractFollower.html">AbstractFollower</a>(leader), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>(range), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a>(angle), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a>(point1), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">_point2</a>(point2), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a>(0),</div>
+<div class="line"><span class="lineno">   29</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a>(<span class="keyword">false</span>), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a>(<span class="keyword">false</span>), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">_interrupted</a>(<span class="keyword">false</span>), <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>(0)</div>
+<div class="line"><span class="lineno">   30</span>{</div>
+<div class="line"><span class="lineno">   31</span>}</div>
 <div class="ttc" id="aclassAbstractFollower_html"><div class="ttname"><a href="../../d9/d32/classAbstractFollower.html">AbstractFollower</a></div><div class="ttdef"><b>Definition</b> AbstractFollower.h:24</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a05fdd93aae459c30774cd4c7a0f80d3d"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">FormationMovementGenerator::_hasPredictedDestination</a></div><div class="ttdeci">bool _hasPredictedDestination</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:51</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a559314d339f9850b33c1717401228eb3"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">FormationMovementGenerator::_point2</a></div><div class="ttdeci">uint32 const _point2</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:49</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a627e077489c2249671c29386149bce1c"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">FormationMovementGenerator::_nextMoveTimer</a></div><div class="ttdeci">TimeTracker _nextMoveTimer</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:55</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a7559e40788b0333a4b50e09e5fa8b769"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">FormationMovementGenerator::_range</a></div><div class="ttdeci">float const _range</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:46</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a8813222ca1a47df05cdb34f44ebde1b6"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">FormationMovementGenerator::_point1</a></div><div class="ttdeci">uint32 const _point1</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:48</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_adeace0a77dc204bbe9cd8df6d89b055a"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">FormationMovementGenerator::_angle</a></div><div class="ttdeci">float _angle</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:47</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_af308a03f24aac15b1832baf4700c3be5"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">FormationMovementGenerator::_isMoving</a></div><div class="ttdeci">bool _isMoving</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:52</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_afd67a9517a09f47f0e787205d1e62f18"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">FormationMovementGenerator::_lastLeaderSplineID</a></div><div class="ttdeci">uint32 _lastLeaderSplineID</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:50</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a05fdd93aae459c30774cd4c7a0f80d3d"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">FormationMovementGenerator::_hasPredictedDestination</a></div><div class="ttdeci">bool _hasPredictedDestination</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:57</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a39eda71d44843477c6d4bdcf972dc0de"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">FormationMovementGenerator::_interrupted</a></div><div class="ttdeci">bool _interrupted</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:59</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a559314d339f9850b33c1717401228eb3"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">FormationMovementGenerator::_point2</a></div><div class="ttdeci">uint32 const _point2</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:55</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a627e077489c2249671c29386149bce1c"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">FormationMovementGenerator::_nextMoveTimer</a></div><div class="ttdeci">TimeTracker _nextMoveTimer</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:62</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a7559e40788b0333a4b50e09e5fa8b769"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">FormationMovementGenerator::_range</a></div><div class="ttdeci">float const _range</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:52</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a8813222ca1a47df05cdb34f44ebde1b6"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">FormationMovementGenerator::_point1</a></div><div class="ttdeci">uint32 const _point1</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:54</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_adeace0a77dc204bbe9cd8df6d89b055a"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">FormationMovementGenerator::_angle</a></div><div class="ttdeci">float _angle</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:53</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_af308a03f24aac15b1832baf4700c3be5"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">FormationMovementGenerator::_isMoving</a></div><div class="ttdeci">bool _isMoving</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:58</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_afd67a9517a09f47f0e787205d1e62f18"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">FormationMovementGenerator::_lastLeaderSplineID</a></div><div class="ttdeci">uint32 _lastLeaderSplineID</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:56</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -293,9 +302,9 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
-<div class="line"><span class="lineno">   44</span>    owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0234fee1df2999bda3ca22449164f7b5">ClearUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031">UNIT_STATE_FOLLOW_MOVE</a>);</div>
-<div class="line"><span class="lineno">   45</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
+<div class="line"><span class="lineno">   46</span>    owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0234fee1df2999bda3ca22449164f7b5">ClearUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031">UNIT_STATE_FOLLOW_MOVE</a>);</div>
+<div class="line"><span class="lineno">   47</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031">UNIT_STATE_FOLLOW_MOVE</a></div><div class="ttdeci">@ UNIT_STATE_FOLLOW_MOVE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:199</div></div>
 <div class="ttc" id="aclassUnit_html_a0234fee1df2999bda3ca22449164f7b5"><div class="ttname"><a href="../../df/dd9/classUnit.html#a0234fee1df2999bda3ca22449164f7b5">Unit::ClearUnitState</a></div><div class="ttdeci">void ClearUnitState(uint32 f)</div><div class="ttdef"><b>Definition</b> Unit.h:743</div></div>
 </div><!-- fragment -->
@@ -318,24 +327,24 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
-<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545">UNIT_STATE_NOT_MOVE</a>) || owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af90aacd784c2059ec078510bd58bdb23">IsMovementPreventedByCasting</a>())</div>
-<div class="line"><span class="lineno">   34</span>    {</div>
-<div class="line"><span class="lineno">   35</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
-<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   37</span>    }</div>
-<div class="line"><span class="lineno">   38</span> </div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
-<div class="line"><span class="lineno">   40</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
+<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545">UNIT_STATE_NOT_MOVE</a>) || owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af90aacd784c2059ec078510bd58bdb23">IsMovementPreventedByCasting</a>())</div>
+<div class="line"><span class="lineno">   36</span>    {</div>
+<div class="line"><span class="lineno">   37</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
+<div class="line"><span class="lineno">   38</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   39</span>    }</div>
+<div class="line"><span class="lineno">   40</span> </div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
+<div class="line"><span class="lineno">   42</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545">UNIT_STATE_NOT_MOVE</a></div><div class="ttdeci">@ UNIT_STATE_NOT_MOVE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:225</div></div>
 <div class="ttc" id="aclassCreature_html_af90aacd784c2059ec078510bd58bdb23"><div class="ttname"><a href="../../db/dd5/classCreature.html#af90aacd784c2059ec078510bd58bdb23">Creature::IsMovementPreventedByCasting</a></div><div class="ttdeci">bool IsMovementPreventedByCasting() const override</div><div class="ttdef"><b>Definition</b> Creature.cpp:3604</div></div>
-<div class="ttc" id="aclassUnit_html_a61edf6ab694fa8f7ed6ef194fd4dd103"><div class="ttname"><a href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">Unit::StopMoving</a></div><div class="ttdeci">void StopMoving()</div><div class="ttdef"><b>Definition</b> Unit.cpp:12873</div></div>
+<div class="ttc" id="aclassUnit_html_a61edf6ab694fa8f7ed6ef194fd4dd103"><div class="ttname"><a href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">Unit::StopMoving</a></div><div class="ttdeci">void StopMoving()</div><div class="ttdef"><b>Definition</b> Unit.cpp:12874</div></div>
 <div class="ttc" id="aclassUnit_html_ab78147cd520d2dac6be709b4c80a7de3"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">Unit::HasUnitState</a></div><div class="ttdeci">bool HasUnitState(const uint32 f) const</div><div class="ttdef"><b>Definition</b> Unit.h:742</div></div>
 <div class="ttc" id="astructTimeTracker_html_a798cf19378c4de243fac01d7d51a3572"><div class="ttname"><a href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">TimeTracker::Reset</a></div><div class="ttdeci">void Reset(time_t interval)</div><div class="ttdef"><b>Definition</b> Timer.h:217</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">_nextMoveTimer</a>, <a class="el" href="../../#l00742">Unit::HasUnitState()</a>, <a class="el" href="../../#l03604">Creature::IsMovementPreventedByCasting()</a>, <a class="el" href="../../#l00217">TimeTracker::Reset()</a>, <a class="el" href="../../#l12873">Unit::StopMoving()</a>, and <a class="el" href="../../#l00225">UNIT_STATE_NOT_MOVE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00062">_nextMoveTimer</a>, <a class="el" href="../../#l00742">Unit::HasUnitState()</a>, <a class="el" href="../../#l03604">Creature::IsMovementPreventedByCasting()</a>, <a class="el" href="../../#l00217">TimeTracker::Reset()</a>, <a class="el" href="../../#l12874">Unit::StopMoving()</a>, and <a class="el" href="../../#l00225">UNIT_STATE_NOT_MOVE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00047">DoReset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">DoReset()</a>.</p>
 
 </div>
 </div>
@@ -354,12 +363,12 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   48</span>{</div>
-<div class="line"><span class="lineno">   49</span>    <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#ab8c6e9683c241954c62d731b1c8c53d7">DoInitialize</a>(owner);</div>
-<div class="line"><span class="lineno">   50</span>}</div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_ab8c6e9683c241954c62d731b1c8c53d7"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#ab8c6e9683c241954c62d731b1c8c53d7">FormationMovementGenerator::DoInitialize</a></div><div class="ttdeci">void DoInitialize(Creature *)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:31</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#ab8c6e9683c241954c62d731b1c8c53d7">DoInitialize</a>(owner);</div>
+<div class="line"><span class="lineno">   52</span>}</div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_ab8c6e9683c241954c62d731b1c8c53d7"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#ab8c6e9683c241954c62d731b1c8c53d7">FormationMovementGenerator::DoInitialize</a></div><div class="ttdeci">void DoInitialize(Creature *)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:33</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00031">DoInitialize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">DoInitialize()</a>.</p>
 
 </div>
 </div>
@@ -388,89 +397,93 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
-<div class="line"><span class="lineno">   54</span>    <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d9/d32/classAbstractFollower.html#a43f037557454528a956c379d9efb42ac">GetTarget</a>();</div>
-<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">if</span> (!owner || !target)</div>
-<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   57</span> </div>
-<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545">UNIT_STATE_NOT_MOVE</a>) || owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af90aacd784c2059ec078510bd58bdb23">IsMovementPreventedByCasting</a>())</div>
-<div class="line"><span class="lineno">   59</span>    {</div>
-<div class="line"><span class="lineno">   60</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
-<div class="line"><span class="lineno">   61</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
-<div class="line"><span class="lineno">   62</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   63</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   65</span>    }</div>
-<div class="line"><span class="lineno">   66</span> </div>
-<div class="line"><span class="lineno">   67</span>    <span class="keywordflow">if</span> (target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>() &amp;&amp; target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>() == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a> &amp;&amp; <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a>)</div>
-<div class="line"><span class="lineno">   68</span>    {</div>
-<div class="line"><span class="lineno">   69</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
-<div class="line"><span class="lineno">   70</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
-<div class="line"><span class="lineno">   71</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   72</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   74</span>    }</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>    <span class="keywordflow">if</span> (!owner-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
-<div class="line"><span class="lineno">   77</span>        owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a0ab9e2649cc4b0103aea6a52e8f1a5ea">SetHomePosition</a>(owner-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>());</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">if</span> (!target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>() &amp;&amp; target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>() != <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a>)</div>
-<div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a> &amp;&amp; target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aacc8ee332f66effdc0d77c126dae1961">IsCreature</a>())</div>
-<div class="line"><span class="lineno">   82</span>        {</div>
-<div class="line"><span class="lineno">   83</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d6/dc7/classCreatureGroup.html">CreatureGroup</a>* formation = target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">ToCreature</a>()-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a52ad9185174d0709f5dd2052d770f642">GetFormation</a>())</div>
-<div class="line"><span class="lineno">   84</span>            {</div>
-<div class="line"><span class="lineno">   85</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* leader = formation-&gt;GetLeader())</div>
-<div class="line"><span class="lineno">   86</span>                {</div>
-<div class="line"><span class="lineno">   87</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> currentWaypoint = leader-&gt;GetCurrentWaypointID() + 1;</div>
-<div class="line"><span class="lineno">   88</span>                    <span class="keywordflow">if</span> (currentWaypoint == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a> || currentWaypoint == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">_point2</a>)</div>
-<div class="line"><span class="lineno">   89</span>                        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a> = <a class="code hl_function" href="../../d0/df4/structPosition.html#a47dfa17a367a4824c454c3fa0997b2ee">Position::NormalizeOrientation</a>(<span class="keywordtype">float</span>(2 * M_PI) - <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a>);</div>
-<div class="line"><span class="lineno">   90</span>                }</div>
-<div class="line"><span class="lineno">   91</span>            }</div>
-<div class="line"><span class="lineno">   92</span>        }</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>        <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">LaunchMovement</a>(owner, target);</div>
-<div class="line"><span class="lineno">   95</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a> = target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>();</div>
-<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   97</span>    }</div>
-<div class="line"><span class="lineno">   98</span> </div>
-<div class="line"><span class="lineno">   99</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a2009e98647f04c20cb3064e1e9e9a611">Update</a>(diff);</div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a9a13002766153882150b1985a84013ad">Passed</a>())</div>
-<div class="line"><span class="lineno">  101</span>    {</div>
-<div class="line"><span class="lineno">  102</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765">FORMATION_MOVEMENT_INTERVAL</a>);</div>
-<div class="line"><span class="lineno">  103</span> </div>
-<div class="line"><span class="lineno">  104</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">_lastLeaderPosition</a> != target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>())</div>
-<div class="line"><span class="lineno">  105</span>        {</div>
-<div class="line"><span class="lineno">  106</span>            <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">LaunchMovement</a>(owner, target);</div>
-<div class="line"><span class="lineno">  107</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  108</span>        }</div>
-<div class="line"><span class="lineno">  109</span>    }</div>
-<div class="line"><span class="lineno">  110</span> </div>
-<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> &amp;&amp; owner-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
-<div class="line"><span class="lineno">  112</span>    {</div>
-<div class="line"><span class="lineno">  113</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  114</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a15935c3f574e8b3e72952561c75e6faf">SetFacingTo</a>(target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a74cabfb8f441acb38e1abd5bf6ecdc84">GetOrientation</a>());</div>
-<div class="line"><span class="lineno">  115</span>        <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#a19af2c1d3defef16a4b236db12a7fcc0">MovementInform</a>(owner);</div>
-<div class="line"><span class="lineno">  116</span>    }</div>
-<div class="line"><span class="lineno">  117</span> </div>
-<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  119</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   55</span>{</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../d9/d32/classAbstractFollower.html#a43f037557454528a956c379d9efb42ac">GetTarget</a>();</div>
+<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">if</span> (!owner || !target)</div>
+<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   59</span> </div>
+<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a181f17e7c0d805f0fc82cff6c534b545">UNIT_STATE_NOT_MOVE</a>) || owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af90aacd784c2059ec078510bd58bdb23">IsMovementPreventedByCasting</a>())</div>
+<div class="line"><span class="lineno">   61</span>    {</div>
+<div class="line"><span class="lineno">   62</span>        <span class="comment">// A move cut short must resume once the owner can move, even toward a leader that hasn&#39;t moved since.</span></div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a>)</div>
+<div class="line"><span class="lineno">   64</span>            <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">_interrupted</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
+<div class="line"><span class="lineno">   67</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
+<div class="line"><span class="lineno">   68</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   69</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   71</span>    }</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">if</span> (target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>() &amp;&amp; target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>() == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a> &amp;&amp; <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a>)</div>
+<div class="line"><span class="lineno">   74</span>    {</div>
+<div class="line"><span class="lineno">   75</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103">StopMoving</a>();</div>
+<div class="line"><span class="lineno">   76</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(0);</div>
+<div class="line"><span class="lineno">   77</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   78</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">if</span> (!owner-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
+<div class="line"><span class="lineno">   83</span>        owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a0ab9e2649cc4b0103aea6a52e8f1a5ea">SetHomePosition</a>(owner-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>());</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">if</span> (!target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>() &amp;&amp; target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>() != <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a>)</div>
+<div class="line"><span class="lineno">   86</span>    {</div>
+<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a> &amp;&amp; target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aacc8ee332f66effdc0d77c126dae1961">IsCreature</a>())</div>
+<div class="line"><span class="lineno">   88</span>        {</div>
+<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d6/dc7/classCreatureGroup.html">CreatureGroup</a>* formation = target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">ToCreature</a>()-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a52ad9185174d0709f5dd2052d770f642">GetFormation</a>())</div>
+<div class="line"><span class="lineno">   90</span>            {</div>
+<div class="line"><span class="lineno">   91</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* leader = formation-&gt;GetLeader())</div>
+<div class="line"><span class="lineno">   92</span>                {</div>
+<div class="line"><span class="lineno">   93</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> currentWaypoint = leader-&gt;GetCurrentWaypointID() + 1;</div>
+<div class="line"><span class="lineno">   94</span>                    <span class="keywordflow">if</span> (currentWaypoint == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6">_point1</a> || currentWaypoint == <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3">_point2</a>)</div>
+<div class="line"><span class="lineno">   95</span>                        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a> = <a class="code hl_function" href="../../d0/df4/structPosition.html#a47dfa17a367a4824c454c3fa0997b2ee">Position::NormalizeOrientation</a>(<span class="keywordtype">float</span>(2 * M_PI) - <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a>);</div>
+<div class="line"><span class="lineno">   96</span>                }</div>
+<div class="line"><span class="lineno">   97</span>            }</div>
+<div class="line"><span class="lineno">   98</span>        }</div>
+<div class="line"><span class="lineno">   99</span> </div>
+<div class="line"><span class="lineno">  100</span>        <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">LaunchMovement</a>(owner, target);</div>
+<div class="line"><span class="lineno">  101</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18">_lastLeaderSplineID</a> = target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">GetId</a>();</div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  103</span>    }</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a2009e98647f04c20cb3064e1e9e9a611">Update</a>(diff);</div>
+<div class="line"><span class="lineno">  106</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a9a13002766153882150b1985a84013ad">Passed</a>())</div>
+<div class="line"><span class="lineno">  107</span>    {</div>
+<div class="line"><span class="lineno">  108</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a627e077489c2249671c29386149bce1c">_nextMoveTimer</a>.<a class="code hl_function" href="../../db/d88/structTimeTracker.html#a798cf19378c4de243fac01d7d51a3572">Reset</a>(<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765">FORMATION_MOVEMENT_INTERVAL</a>);</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">_interrupted</a> || <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">_lastLeaderPosition</a> != target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>())</div>
+<div class="line"><span class="lineno">  111</span>        {</div>
+<div class="line"><span class="lineno">  112</span>            <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">LaunchMovement</a>(owner, target);</div>
+<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  114</span>        }</div>
+<div class="line"><span class="lineno">  115</span>    }</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> &amp;&amp; owner-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
+<div class="line"><span class="lineno">  118</span>    {</div>
+<div class="line"><span class="lineno">  119</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  120</span>        owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a15935c3f574e8b3e72952561c75e6faf">SetFacingTo</a>(target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a74cabfb8f441acb38e1abd5bf6ecdc84">GetOrientation</a>());</div>
+<div class="line"><span class="lineno">  121</span>        <a class="code hl_function" href="../../d6/d90/classFormationMovementGenerator.html#a19af2c1d3defef16a4b236db12a7fcc0">MovementInform</a>(owner);</div>
+<div class="line"><span class="lineno">  122</span>    }</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  125</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassAbstractFollower_html_a43f037557454528a956c379d9efb42ac"><div class="ttname"><a href="../../d9/d32/classAbstractFollower.html#a43f037557454528a956c379d9efb42ac">AbstractFollower::GetTarget</a></div><div class="ttdeci">Unit * GetTarget() const</div><div class="ttdef"><b>Definition</b> AbstractFollower.h:30</div></div>
 <div class="ttc" id="aclassCreatureGroup_html"><div class="ttname"><a href="../../d6/dc7/classCreatureGroup.html">CreatureGroup</a></div><div class="ttdef"><b>Definition</b> CreatureGroups.h:95</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 <div class="ttc" id="aclassCreature_html_a0ab9e2649cc4b0103aea6a52e8f1a5ea"><div class="ttname"><a href="../../db/dd5/classCreature.html#a0ab9e2649cc4b0103aea6a52e8f1a5ea">Creature::SetHomePosition</a></div><div class="ttdeci">void SetHomePosition(float x, float y, float z, float o)</div><div class="ttdef"><b>Definition</b> Creature.h:337</div></div>
 <div class="ttc" id="aclassCreature_html_a52ad9185174d0709f5dd2052d770f642"><div class="ttname"><a href="../../db/dd5/classCreature.html#a52ad9185174d0709f5dd2052d770f642">Creature::GetFormation</a></div><div class="ttdeci">CreatureGroup const * GetFormation() const</div><div class="ttdef"><b>Definition</b> Creature.h:362</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_a19af2c1d3defef16a4b236db12a7fcc0"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a19af2c1d3defef16a4b236db12a7fcc0">FormationMovementGenerator::MovementInform</a></div><div class="ttdeci">void MovementInform(Creature *owner)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:170</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a19af2c1d3defef16a4b236db12a7fcc0"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a19af2c1d3defef16a4b236db12a7fcc0">FormationMovementGenerator::MovementInform</a></div><div class="ttdeci">void MovementInform(Creature *owner)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:207</div></div>
 <div class="ttc" id="aclassFormationMovementGenerator_html_ac5f36d0f2f2bb73b87b991a78c650765"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765">FormationMovementGenerator::FORMATION_MOVEMENT_INTERVAL</a></div><div class="ttdeci">static constexpr uint32 FORMATION_MOVEMENT_INTERVAL</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:44</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_aedabbdde3802a2c1b8bed5eaaade6b73"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">FormationMovementGenerator::_lastLeaderPosition</a></div><div class="ttdeci">Position _lastLeaderPosition</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:54</div></div>
-<div class="ttc" id="aclassFormationMovementGenerator_html_afb1f98e27cbba5032747ad2ede6c214f"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">FormationMovementGenerator::LaunchMovement</a></div><div class="ttdeci">void LaunchMovement(Creature *owner, Unit *target)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:121</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_aedabbdde3802a2c1b8bed5eaaade6b73"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">FormationMovementGenerator::_lastLeaderPosition</a></div><div class="ttdeci">Position _lastLeaderPosition</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:61</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_afb1f98e27cbba5032747ad2ede6c214f"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#afb1f98e27cbba5032747ad2ede6c214f">FormationMovementGenerator::LaunchMovement</a></div><div class="ttdeci">void LaunchMovement(Creature *owner, Unit *target)</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.cpp:127</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_a397cd76f394503b4460e746c7cfb2603"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a397cd76f394503b4460e746c7cfb2603">Movement::MoveSpline::GetId</a></div><div class="ttdeci">uint32 GetId() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:119</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_a4c375981abbfa1ea7335cd9369fd93f6"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Movement::MoveSpline::Finalized</a></div><div class="ttdeci">bool Finalized() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:120</div></div>
 <div class="ttc" id="aclassObject_html_aacc8ee332f66effdc0d77c126dae1961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aacc8ee332f66effdc0d77c126dae1961">Object::IsCreature</a></div><div class="ttdeci">bool IsCreature() const</div><div class="ttdef"><b>Definition</b> Object.h:211</div></div>
 <div class="ttc" id="aclassObject_html_ab0e2ef1ac1daa91476f749e0ec6ad3c6"><div class="ttname"><a href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">Object::ToCreature</a></div><div class="ttdeci">Creature * ToCreature()</div><div class="ttdef"><b>Definition</b> Object.h:212</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:669</div></div>
-<div class="ttc" id="aclassUnit_html_a15935c3f574e8b3e72952561c75e6faf"><div class="ttname"><a href="../../df/dd9/classUnit.html#a15935c3f574e8b3e72952561c75e6faf">Unit::SetFacingTo</a></div><div class="ttdeci">void SetFacingTo(float ori)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16376</div></div>
+<div class="ttc" id="aclassUnit_html_a15935c3f574e8b3e72952561c75e6faf"><div class="ttname"><a href="../../df/dd9/classUnit.html#a15935c3f574e8b3e72952561c75e6faf">Unit::SetFacingTo</a></div><div class="ttdeci">void SetFacingTo(float ori)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16377</div></div>
 <div class="ttc" id="aclassUnit_html_a1805acabea4c9a75ad7c0bcab734f627"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">Unit::movespline</a></div><div class="ttdeci">Movement::MoveSpline * movespline</div><div class="ttdef"><b>Definition</b> Unit.h:2143</div></div>
 <div class="ttc" id="astructPosition_html_a47dfa17a367a4824c454c3fa0997b2ee"><div class="ttname"><a href="../../d0/df4/structPosition.html#a47dfa17a367a4824c454c3fa0997b2ee">Position::NormalizeOrientation</a></div><div class="ttdeci">static float NormalizeOrientation(float o)</div><div class="ttdef"><b>Definition</b> Position.h:238</div></div>
 <div class="ttc" id="astructPosition_html_a74cabfb8f441acb38e1abd5bf6ecdc84"><div class="ttname"><a href="../../d0/df4/structPosition.html#a74cabfb8f441acb38e1abd5bf6ecdc84">Position::GetOrientation</a></div><div class="ttdeci">float GetOrientation() const</div><div class="ttdef"><b>Definition</b> Position.h:124</div></div>
@@ -478,7 +491,7 @@ Static Private Attributes</h2></td></tr>
 <div class="ttc" id="astructTimeTracker_html_a2009e98647f04c20cb3064e1e9e9a611"><div class="ttname"><a href="../../db/d88/structTimeTracker.html#a2009e98647f04c20cb3064e1e9e9a611">TimeTracker::Update</a></div><div class="ttdeci">void Update(time_t diff)</div><div class="ttdef"><b>Definition</b> Timer.h:207</div></div>
 <div class="ttc" id="astructTimeTracker_html_a9a13002766153882150b1985a84013ad"><div class="ttname"><a href="../../db/d88/structTimeTracker.html#a9a13002766153882150b1985a84013ad">TimeTracker::Passed</a></div><div class="ttdeci">bool Passed() const</div><div class="ttdef"><b>Definition</b> Timer.h:212</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00047">_angle</a>, <a class="el" href="../../#l00051">_hasPredictedDestination</a>, <a class="el" href="../../#l00052">_isMoving</a>, <a class="el" href="../../#l00054">_lastLeaderPosition</a>, <a class="el" href="../../#l00050">_lastLeaderSplineID</a>, <a class="el" href="../../#l00055">_nextMoveTimer</a>, <a class="el" href="../../#l00048">_point1</a>, <a class="el" href="../../#l00049">_point2</a>, <a class="el" href="../../#l00120">Movement::MoveSpline::Finalized()</a>, <a class="el" href="../../#l00044">FORMATION_MOVEMENT_INTERVAL</a>, <a class="el" href="../../#l00362">Creature::GetFormation()</a>, <a class="el" href="../../#l00119">Movement::MoveSpline::GetId()</a>, <a class="el" href="../../#l00124">Position::GetOrientation()</a>, <a class="el" href="../../#l00126">Position::GetPosition()</a>, <a class="el" href="../../#l00030">AbstractFollower::GetTarget()</a>, <a class="el" href="../../#l00742">Unit::HasUnitState()</a>, <a class="el" href="../../#l00211">Object::IsCreature()</a>, <a class="el" href="../../#l03604">Creature::IsMovementPreventedByCasting()</a>, <a class="el" href="../../#l00121">LaunchMovement()</a>, <a class="el" href="../../#l00170">MovementInform()</a>, <a class="el" href="../../#l02143">Unit::movespline</a>, <a class="el" href="../../#l00238">Position::NormalizeOrientation()</a>, <a class="el" href="../../#l00212">TimeTracker::Passed()</a>, <a class="el" href="../../#l00217">TimeTracker::Reset()</a>, <a class="el" href="../../#l16376">Unit::SetFacingTo()</a>, <a class="el" href="../../#l00337">Creature::SetHomePosition()</a>, <a class="el" href="../../#l12873">Unit::StopMoving()</a>, <a class="el" href="../../#l00212">Object::ToCreature()</a>, <a class="el" href="../../#l00225">UNIT_STATE_NOT_MOVE</a>, and <a class="el" href="../../#l00207">TimeTracker::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_angle</a>, <a class="el" href="../../#l00057">_hasPredictedDestination</a>, <a class="el" href="../../#l00059">_interrupted</a>, <a class="el" href="../../#l00058">_isMoving</a>, <a class="el" href="../../#l00061">_lastLeaderPosition</a>, <a class="el" href="../../#l00056">_lastLeaderSplineID</a>, <a class="el" href="../../#l00062">_nextMoveTimer</a>, <a class="el" href="../../#l00054">_point1</a>, <a class="el" href="../../#l00055">_point2</a>, <a class="el" href="../../#l00120">Movement::MoveSpline::Finalized()</a>, <a class="el" href="../../#l00044">FORMATION_MOVEMENT_INTERVAL</a>, <a class="el" href="../../#l00362">Creature::GetFormation()</a>, <a class="el" href="../../#l00119">Movement::MoveSpline::GetId()</a>, <a class="el" href="../../#l00124">Position::GetOrientation()</a>, <a class="el" href="../../#l00126">Position::GetPosition()</a>, <a class="el" href="../../#l00030">AbstractFollower::GetTarget()</a>, <a class="el" href="../../#l00742">Unit::HasUnitState()</a>, <a class="el" href="../../#l00211">Object::IsCreature()</a>, <a class="el" href="../../#l03604">Creature::IsMovementPreventedByCasting()</a>, <a class="el" href="../../#l00127">LaunchMovement()</a>, <a class="el" href="../../#l00207">MovementInform()</a>, <a class="el" href="../../#l02143">Unit::movespline</a>, <a class="el" href="../../#l00238">Position::NormalizeOrientation()</a>, <a class="el" href="../../#l00212">TimeTracker::Passed()</a>, <a class="el" href="../../#l00217">TimeTracker::Reset()</a>, <a class="el" href="../../#l16377">Unit::SetFacingTo()</a>, <a class="el" href="../../#l00337">Creature::SetHomePosition()</a>, <a class="el" href="../../#l12874">Unit::StopMoving()</a>, <a class="el" href="../../#l00212">Object::ToCreature()</a>, <a class="el" href="../../#l00225">UNIT_STATE_NOT_MOVE</a>, and <a class="el" href="../../#l00207">TimeTracker::Update()</a>.</p>
 
 </div>
 </div>
@@ -546,71 +559,114 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordtype">float</span> relativeAngle = 0.0f;</div>
-<div class="line"><span class="lineno">  124</span> </div>
-<div class="line"><span class="lineno">  125</span>    <span class="keywordflow">if</span> (!target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
-<div class="line"><span class="lineno">  126</span>    {</div>
-<div class="line"><span class="lineno">  127</span>        G3D::Vector3 <span class="keyword">const</span> leaderDestination = target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#acabbd1fc901e287f53b9906e4689815e">CurrentDestination</a>();</div>
-<div class="line"><span class="lineno">  128</span>        relativeAngle = target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ab2b3b05352329cc0bd63a31b8250f930">GetRelativeAngle</a>(leaderDestination.x, leaderDestination.y);</div>
-<div class="line"><span class="lineno">  129</span>    }</div>
-<div class="line"><span class="lineno">  130</span> </div>
-<div class="line"><span class="lineno">  131</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> dest = target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>();</div>
-<div class="line"><span class="lineno">  132</span>    <span class="keywordtype">float</span> velocity = 0.0f;</div>
-<div class="line"><span class="lineno">  133</span> </div>
-<div class="line"><span class="lineno">  134</span>    <span class="keywordflow">if</span> (!target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
-<div class="line"><span class="lineno">  135</span>    {</div>
-<div class="line"><span class="lineno">  136</span>        <span class="comment">// Pick up leader&#39;s spline velocity</span></div>
-<div class="line"><span class="lineno">  137</span>        velocity = target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a1a0dc555de0f51e0b123eb60f5eb439c">Velocity</a>();</div>
-<div class="line"><span class="lineno">  138</span> </div>
-<div class="line"><span class="lineno">  139</span>        <span class="comment">// Calculate travel distance to get a 1650ms result</span></div>
-<div class="line"><span class="lineno">  140</span>        <span class="keywordtype">float</span> travelDist = velocity * 1.65f;</div>
-<div class="line"><span class="lineno">  141</span>        target-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">MovePositionToFirstCollision</a>(dest, travelDist, relativeAngle);</div>
-<div class="line"><span class="lineno">  142</span>        target-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">MovePositionToFirstCollision</a>(dest, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a> + relativeAngle);</div>
-<div class="line"><span class="lineno">  143</span> </div>
-<div class="line"><span class="lineno">  144</span>        <span class="keywordtype">float</span> distance = owner-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a45b83c2b057421d190c01b819b513cdc">GetExactDist</a>(dest);</div>
-<div class="line"><span class="lineno">  145</span>        <span class="keywordtype">float</span> velocityMod = std::min&lt;float&gt;(distance / travelDist, 1.5f);</div>
-<div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>        velocity *= velocityMod;</div>
-<div class="line"><span class="lineno">  148</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  149</span>    }</div>
-<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  151</span>    {</div>
-<div class="line"><span class="lineno">  152</span>        target-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">MovePositionToFirstCollision</a>(dest, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a> + relativeAngle);</div>
-<div class="line"><span class="lineno">  153</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  154</span>    }</div>
-<div class="line"><span class="lineno">  155</span> </div>
-<div class="line"><span class="lineno">  156</span>    <span class="comment">// Spline validation also rejects near-zero catch-up velocities.</span></div>
-<div class="line"><span class="lineno">  157</span>    <span class="keywordflow">if</span> (velocity &lt;= 0.01f)</div>
-<div class="line"><span class="lineno">  158</span>        velocity = target-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">GetSpeed</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4af13a74f1c064b7481beaace4e25531f1">MOVE_WALK</a>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  128</span>{</div>
+<div class="line"><span class="lineno">  129</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> dest = target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>();</div>
+<div class="line"><span class="lineno">  130</span>    <span class="keywordtype">float</span> velocity = 0.0f;</div>
+<div class="line"><span class="lineno">  131</span> </div>
+<div class="line"><span class="lineno">  132</span>    <span class="keywordflow">if</span> (!target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>-&gt;<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a4c375981abbfa1ea7335cd9369fd93f6">Finalized</a>())</div>
+<div class="line"><span class="lineno">  133</span>    {</div>
+<div class="line"><span class="lineno">  134</span>        <a class="code hl_class" href="../../d3/d68/classMovement_1_1MoveSpline.html">Movement::MoveSpline</a> <span class="keyword">const</span>&amp; leaderSpline = *target-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a1805acabea4c9a75ad7c0bcab734f627">movespline</a>;</div>
+<div class="line"><span class="lineno">  135</span>        <span class="keywordtype">float</span> heading = target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a74cabfb8f441acb38e1abd5bf6ecdc84">GetOrientation</a>();</div>
+<div class="line"><span class="lineno">  136</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> leadTime = <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212">FORMATION_PREDICTION_TIME</a>;</div>
+<div class="line"><span class="lineno">  137</span> </div>
+<div class="line"><span class="lineno">  138</span>        <span class="comment">// Aim at where the leader will be along its own spline, so a turning leader doesn&#39;t send the follower</span></div>
+<div class="line"><span class="lineno">  139</span>        <span class="comment">// past the turn. Transport splines hold transport-local points, so those keep the leader&#39;s position.</span></div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">if</span> (!leaderSpline.<a class="code hl_variable" href="../../d3/d68/classMovement_1_1MoveSpline.html#ae68059cf60cd9e73e124d0fd7066c385">onTransport</a>)</div>
+<div class="line"><span class="lineno">  141</span>        {</div>
+<div class="line"><span class="lineno">  142</span>            <span class="comment">// A cyclic spline wraps into its next lap, as the leader does; any other stops at its end, which</span></div>
+<div class="line"><span class="lineno">  143</span>            <span class="comment">// the leader reaches sooner.</span></div>
+<div class="line"><span class="lineno">  144</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> <span class="keyword">const</span> duration = leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a9dd5370cafdd0a3d743ae5f5cceafff6">Duration</a>();</div>
+<div class="line"><span class="lineno">  145</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> <span class="keyword">const</span> lookahead = leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a52b58ec4427998890ece4339f139d307">timePassed</a>() + <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212">FORMATION_PREDICTION_TIME</a>;</div>
+<div class="line"><span class="lineno">  146</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> predictedTime = std::min(lookahead, duration);</div>
+<div class="line"><span class="lineno">  147</span>            <span class="keywordflow">if</span> (leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a0ae53158f6b2d3ed43d66d6b5ee21643">isCyclic</a>() &amp;&amp; duration &gt; 0)</div>
+<div class="line"><span class="lineno">  148</span>                predictedTime = lookahead % duration;</div>
+<div class="line"><span class="lineno">  149</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  150</span>                leadTime = predictedTime - leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a52b58ec4427998890ece4339f139d307">timePassed</a>();</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>            <span class="keywordtype">float</span> <span class="keyword">const</span> progress = duration &gt; 0 ? float(predictedTime) / float(duration) : 1.0f;</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>            G3D::Vector3 predicted;</div>
+<div class="line"><span class="lineno">  155</span>            G3D::Vector3 direction;</div>
+<div class="line"><span class="lineno">  156</span>            leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a6af23fc8b13a82fe0b78a2c75904a090">_Spline</a>().<a class="code hl_function" href="../../d4/d90/classMovement_1_1Spline.html#ae05046412e2825316172dc8b1cdac870">evaluate_percent</a>(progress, predicted);</div>
+<div class="line"><span class="lineno">  157</span>            leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a6af23fc8b13a82fe0b78a2c75904a090">_Spline</a>().<a class="code hl_function" href="../../d4/d90/classMovement_1_1Spline.html#ad4b8334bf969be613fdf68043b602fb1">evaluate_derivative</a>(progress, direction);</div>
+<div class="line"><span class="lineno">  158</span>            dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(predicted.x, predicted.y, predicted.z);</div>
 <div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(owner);</div>
-<div class="line"><span class="lineno">  161</span>    init.MoveTo(dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">GetPositionX</a>(), dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">GetPositionY</a>(), dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">GetPositionZ</a>());</div>
-<div class="line"><span class="lineno">  162</span>    init.SetVelocity(velocity);</div>
-<div class="line"><span class="lineno">  163</span>    init.Launch();</div>
-<div class="line"><span class="lineno">  164</span> </div>
-<div class="line"><span class="lineno">  165</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">_lastLeaderPosition</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>());</div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  167</span>    owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">AddUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031">UNIT_STATE_FOLLOW_MOVE</a>);</div>
-<div class="line"><span class="lineno">  168</span>}</div>
+<div class="line"><span class="lineno">  160</span>            <span class="keywordflow">if</span> (direction.x != 0.0f || direction.y != 0.0f)</div>
+<div class="line"><span class="lineno">  161</span>                heading = std::atan2(direction.y, direction.x);</div>
+<div class="line"><span class="lineno">  162</span>        }</div>
+<div class="line"><span class="lineno">  163</span> </div>
+<div class="line"><span class="lineno">  164</span>        <span class="comment">// The formation offset turns with the leader&#39;s heading there; the call adds the leader&#39;s orientation.</span></div>
+<div class="line"><span class="lineno">  165</span>        target-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">MovePositionToFirstCollision</a>(dest, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a> + heading - target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a74cabfb8f441acb38e1abd5bf6ecdc84">GetOrientation</a>());</div>
+<div class="line"><span class="lineno">  166</span> </div>
+<div class="line"><span class="lineno">  167</span>        <span class="comment">// Pace each move to arrive when the leader reaches the aim point, at half to one and a half times the</span></div>
+<div class="line"><span class="lineno">  168</span>        <span class="comment">// leader&#39;s speed. A fixed prediction time would leave the follower behind a leader on short splines.</span></div>
+<div class="line"><span class="lineno">  169</span>        velocity = leaderSpline.<a class="code hl_function" href="../../d3/d68/classMovement_1_1MoveSpline.html#a1a0dc555de0f51e0b123eb60f5eb439c">Velocity</a>();</div>
+<div class="line"><span class="lineno">  170</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> distance = owner-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a45b83c2b057421d190c01b819b513cdc">GetExactDist</a>(dest);</div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> maxSpeed = velocity * 1.5f;</div>
+<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">if</span> (leadTime &gt; 0)</div>
+<div class="line"><span class="lineno">  173</span>            velocity = std::clamp(distance * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> / leadTime, velocity * 0.5f, maxSpeed);</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>        <span class="comment">// A follower that the capped speed leaves too far behind moves at up to 1.3 times the leader&#39;s run</span></div>
+<div class="line"><span class="lineno">  176</span>        <span class="comment">// speed instead. Only the speed changes: it does not leave walk mode.</span></div>
+<div class="line"><span class="lineno">  177</span>        <span class="comment">// The full prediction time decides it, so a leader about to end its spline doesn&#39;t trigger a sprint.</span></div>
+<div class="line"><span class="lineno">  178</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> catchUpSpeed = distance * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> / <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212">FORMATION_PREDICTION_TIME</a>;</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> runSpeed = target-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">GetSpeed</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4ad231571a48b7742c2a432eb7a8a849de">MOVE_RUN</a>);</div>
+<div class="line"><span class="lineno">  180</span>        <span class="keywordflow">if</span> (catchUpSpeed &gt; maxSpeed &amp;&amp; catchUpSpeed &gt;= runSpeed * <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a1655137d36b401d7b71823fb2590699e">FORMATION_RUN_THRESHOLD</a> &amp;&amp;</div>
+<div class="line"><span class="lineno">  181</span>            runSpeed * <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a9f45fa95eda6acbfb81ecf8b74ab0dca">FORMATION_RUN_SPEED_CAP</a> &gt; maxSpeed)</div>
+<div class="line"><span class="lineno">  182</span>            velocity = std::min(catchUpSpeed, runSpeed * <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a9f45fa95eda6acbfb81ecf8b74ab0dca">FORMATION_RUN_SPEED_CAP</a>);</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  185</span>    }</div>
+<div class="line"><span class="lineno">  186</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  187</span>    {</div>
+<div class="line"><span class="lineno">  188</span>        target-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">MovePositionToFirstCollision</a>(dest, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769">_range</a>, <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a">_angle</a>);</div>
+<div class="line"><span class="lineno">  189</span>        <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d">_hasPredictedDestination</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  190</span>    }</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    <span class="comment">// A standing leader gives no speed to pace by, and spline validation rejects a near-zero velocity.</span></div>
+<div class="line"><span class="lineno">  193</span>    <span class="keywordflow">if</span> (velocity &lt;= 0.01f)</div>
+<div class="line"><span class="lineno">  194</span>        velocity = target-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">GetSpeed</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4af13a74f1c064b7481beaace4e25531f1">MOVE_WALK</a>);</div>
+<div class="line"><span class="lineno">  195</span> </div>
+<div class="line"><span class="lineno">  196</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(owner);</div>
+<div class="line"><span class="lineno">  197</span>    init.MoveTo(dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">GetPositionX</a>(), dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">GetPositionY</a>(), dest.<a class="code hl_function" href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">GetPositionZ</a>());</div>
+<div class="line"><span class="lineno">  198</span>    init.SetVelocity(velocity);</div>
+<div class="line"><span class="lineno">  199</span>    init.Launch();</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73">_lastLeaderPosition</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(target-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad8e55f9b39618093aa625abe3a06e1ed">GetPosition</a>());</div>
+<div class="line"><span class="lineno">  202</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5">_isMoving</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  203</span>    <a class="code hl_variable" href="../../d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de">_interrupted</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  204</span>    owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">AddUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544abba4f3d73cd61dfacf1b99a452039031">UNIT_STATE_FOLLOW_MOVE</a>);</div>
+<div class="line"><span class="lineno">  205</span>}</div>
+<div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
+<div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_af91f7580a89722b7dc45a018bb46fce4ad231571a48b7742c2a432eb7a8a849de"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4ad231571a48b7742c2a432eb7a8a849de">MOVE_RUN</a></div><div class="ttdeci">@ MOVE_RUN</div><div class="ttdef"><b>Definition</b> UnitDefines.h:358</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_af91f7580a89722b7dc45a018bb46fce4af13a74f1c064b7481beaace4e25531f1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4af13a74f1c064b7481beaace4e25531f1">MOVE_WALK</a></div><div class="ttdeci">@ MOVE_WALK</div><div class="ttdef"><b>Definition</b> UnitDefines.h:357</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a1655137d36b401d7b71823fb2590699e"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a1655137d36b401d7b71823fb2590699e">FormationMovementGenerator::FORMATION_RUN_THRESHOLD</a></div><div class="ttdeci">static constexpr float FORMATION_RUN_THRESHOLD</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:49</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a1b782ce994a7bdc7db514a595ba6c212"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212">FormationMovementGenerator::FORMATION_PREDICTION_TIME</a></div><div class="ttdeci">static constexpr int32 FORMATION_PREDICTION_TIME</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:46</div></div>
+<div class="ttc" id="aclassFormationMovementGenerator_html_a9f45fa95eda6acbfb81ecf8b74ab0dca"><div class="ttname"><a href="../../d6/d90/classFormationMovementGenerator.html#a9f45fa95eda6acbfb81ecf8b74ab0dca">FormationMovementGenerator::FORMATION_RUN_SPEED_CAP</a></div><div class="ttdeci">static constexpr float FORMATION_RUN_SPEED_CAP</div><div class="ttdef"><b>Definition</b> FormationMovementGenerator.h:50</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineInit_html"><div class="ttname"><a href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a></div><div class="ttdef"><b>Definition</b> MoveSplineInit.h:63</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html">Movement::MoveSpline</a></div><div class="ttdef"><b>Definition</b> MoveSpline.h:40</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a0ae53158f6b2d3ed43d66d6b5ee21643"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a0ae53158f6b2d3ed43d66d6b5ee21643">Movement::MoveSpline::isCyclic</a></div><div class="ttdeci">bool isCyclic() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:121</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSpline_html_a1a0dc555de0f51e0b123eb60f5eb439c"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a1a0dc555de0f51e0b123eb60f5eb439c">Movement::MoveSpline::Velocity</a></div><div class="ttdeci">float Velocity() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:91</div></div>
-<div class="ttc" id="aclassMovement_1_1MoveSpline_html_acabbd1fc901e287f53b9906e4689815e"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#acabbd1fc901e287f53b9906e4689815e">Movement::MoveSpline::CurrentDestination</a></div><div class="ttdeci">Vector3 CurrentDestination() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:126</div></div>
-<div class="ttc" id="aclassUnit_html_a1aa013dc05741dbd3bc5a13aca1f54df"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">Unit::GetSpeed</a></div><div class="ttdeci">float GetSpeed(UnitMoveType mtype) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:11221</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a52b58ec4427998890ece4339f139d307"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a52b58ec4427998890ece4339f139d307">Movement::MoveSpline::timePassed</a></div><div class="ttdeci">int32 timePassed() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:87</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a6af23fc8b13a82fe0b78a2c75904a090"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a6af23fc8b13a82fe0b78a2c75904a090">Movement::MoveSpline::_Spline</a></div><div class="ttdeci">MySpline const &amp; _Spline() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:89</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_a9dd5370cafdd0a3d743ae5f5cceafff6"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#a9dd5370cafdd0a3d743ae5f5cceafff6">Movement::MoveSpline::Duration</a></div><div class="ttdeci">int32 Duration() const</div><div class="ttdef"><b>Definition</b> MoveSpline.h:88</div></div>
+<div class="ttc" id="aclassMovement_1_1MoveSpline_html_ae68059cf60cd9e73e124d0fd7066c385"><div class="ttname"><a href="../../d3/d68/classMovement_1_1MoveSpline.html#ae68059cf60cd9e73e124d0fd7066c385">Movement::MoveSpline::onTransport</a></div><div class="ttdeci">bool onTransport</div><div class="ttdef"><b>Definition</b> MoveSpline.h:133</div></div>
+<div class="ttc" id="aclassMovement_1_1Spline_html_ad4b8334bf969be613fdf68043b602fb1"><div class="ttname"><a href="../../d4/d90/classMovement_1_1Spline.html#ad4b8334bf969be613fdf68043b602fb1">Movement::Spline::evaluate_derivative</a></div><div class="ttdeci">void evaluate_derivative(float t, Vector3 &amp;hermite) const</div><div class="ttdef"><b>Definition</b> SplineImpl.h:28</div></div>
+<div class="ttc" id="aclassMovement_1_1Spline_html_ae05046412e2825316172dc8b1cdac870"><div class="ttname"><a href="../../d4/d90/classMovement_1_1Spline.html#ae05046412e2825316172dc8b1cdac870">Movement::Spline::evaluate_percent</a></div><div class="ttdeci">void evaluate_percent(float t, Vector3 &amp;c) const</div><div class="ttdef"><b>Definition</b> SplineImpl.h:20</div></div>
+<div class="ttc" id="aclassUnit_html_a1aa013dc05741dbd3bc5a13aca1f54df"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">Unit::GetSpeed</a></div><div class="ttdeci">float GetSpeed(UnitMoveType mtype) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:11222</div></div>
 <div class="ttc" id="aclassUnit_html_a752f5f516257bfdf139098c29a55c466"><div class="ttname"><a href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">Unit::AddUnitState</a></div><div class="ttdeci">void AddUnitState(uint32 f)</div><div class="ttdef"><b>Definition</b> Unit.h:741</div></div>
 <div class="ttc" id="aclassWorldObject_html_a51ee0969c43fed32eacf1a56e24393eb"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a51ee0969c43fed32eacf1a56e24393eb">WorldObject::MovePositionToFirstCollision</a></div><div class="ttdeci">void MovePositionToFirstCollision(Position &amp;pos, float dist, float angle)</div><div class="ttdef"><b>Definition</b> Object.cpp:2997</div></div>
 <div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
 <div class="ttc" id="astructPosition_html_a45b83c2b057421d190c01b819b513cdc"><div class="ttname"><a href="../../d0/df4/structPosition.html#a45b83c2b057421d190c01b819b513cdc">Position::GetExactDist</a></div><div class="ttdeci">float GetExactDist(float x, float y, float z) const</div><div class="ttdef"><b>Definition</b> Position.h:182</div></div>
 <div class="ttc" id="astructPosition_html_a4e813a59345a6275e8b87b96be03e60b"><div class="ttname"><a href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">Position::GetPositionZ</a></div><div class="ttdeci">float GetPositionZ() const</div><div class="ttdef"><b>Definition</b> Position.h:123</div></div>
-<div class="ttc" id="astructPosition_html_ab2b3b05352329cc0bd63a31b8250f930"><div class="ttname"><a href="../../d0/df4/structPosition.html#ab2b3b05352329cc0bd63a31b8250f930">Position::GetRelativeAngle</a></div><div class="ttdeci">float GetRelativeAngle(Position const *pos) const</div><div class="ttdef"><b>Definition</b> Position.h:201</div></div>
 <div class="ttc" id="astructPosition_html_ad5577c934d9e845b44759b67c534c3e8"><div class="ttname"><a href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">Position::GetPositionX</a></div><div class="ttdeci">float GetPositionX() const</div><div class="ttdef"><b>Definition</b> Position.h:121</div></div>
 <div class="ttc" id="astructPosition_html_ae79fc664f6cd027f5d49f6c7df8e4c9e"><div class="ttname"><a href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">Position::GetPositionY</a></div><div class="ttdeci">float GetPositionY() const</div><div class="ttdef"><b>Definition</b> Position.h:122</div></div>
 <div class="ttc" id="astructPosition_html_afdbf0a257fcd7a48066fd92c4eacae3b"><div class="ttname"><a href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Position::Relocate</a></div><div class="ttdeci">void Relocate(float x, float y)</div><div class="ttdef"><b>Definition</b> Position.h:77</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00047">_angle</a>, <a class="el" href="../../#l00051">_hasPredictedDestination</a>, <a class="el" href="../../#l00052">_isMoving</a>, <a class="el" href="../../#l00054">_lastLeaderPosition</a>, <a class="el" href="../../#l00046">_range</a>, <a class="el" href="../../#l00741">Unit::AddUnitState()</a>, <a class="el" href="../../#l00126">Movement::MoveSpline::CurrentDestination()</a>, <a class="el" href="../../#l00120">Movement::MoveSpline::Finalized()</a>, <a class="el" href="../../#l00182">Position::GetExactDist()</a>, <a class="el" href="../../#l00126">Position::GetPosition()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00122">Position::GetPositionY()</a>, <a class="el" href="../../#l00123">Position::GetPositionZ()</a>, <a class="el" href="../../#l00201">Position::GetRelativeAngle()</a>, <a class="el" href="../../#l11221">Unit::GetSpeed()</a>, <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00357">MOVE_WALK</a>, <a class="el" href="../../#l02997">WorldObject::MovePositionToFirstCollision()</a>, <a class="el" href="../../#l02143">Unit::movespline</a>, <a class="el" href="../../#l00203">Movement::MoveSplineInit::MoveTo()</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00166">Movement::MoveSplineInit::SetVelocity()</a>, <a class="el" href="../../#l00199">UNIT_STATE_FOLLOW_MOVE</a>, and <a class="el" href="../../#l00091">Movement::MoveSpline::Velocity()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_angle</a>, <a class="el" href="../../#l00057">_hasPredictedDestination</a>, <a class="el" href="../../#l00059">_interrupted</a>, <a class="el" href="../../#l00058">_isMoving</a>, <a class="el" href="../../#l00061">_lastLeaderPosition</a>, <a class="el" href="../../#l00052">_range</a>, <a class="el" href="../../#l00089">Movement::MoveSpline::_Spline()</a>, <a class="el" href="../../#l00741">Unit::AddUnitState()</a>, <a class="el" href="../../#l00088">Movement::MoveSpline::Duration()</a>, <a class="el" href="../../#l00028">Movement::Spline&lt; length_type &gt;::evaluate_derivative()</a>, <a class="el" href="../../#l00020">Movement::Spline&lt; length_type &gt;::evaluate_percent()</a>, <a class="el" href="../../#l00120">Movement::MoveSpline::Finalized()</a>, <a class="el" href="../../#l00046">FORMATION_PREDICTION_TIME</a>, <a class="el" href="../../#l00050">FORMATION_RUN_SPEED_CAP</a>, <a class="el" href="../../#l00049">FORMATION_RUN_THRESHOLD</a>, <a class="el" href="../../#l00182">Position::GetExactDist()</a>, <a class="el" href="../../#l00124">Position::GetOrientation()</a>, <a class="el" href="../../#l00126">Position::GetPosition()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00122">Position::GetPositionY()</a>, <a class="el" href="../../#l00123">Position::GetPositionZ()</a>, <a class="el" href="../../#l11222">Unit::GetSpeed()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00121">Movement::MoveSpline::isCyclic()</a>, <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00358">MOVE_RUN</a>, <a class="el" href="../../#l00357">MOVE_WALK</a>, <a class="el" href="../../#l02997">WorldObject::MovePositionToFirstCollision()</a>, <a class="el" href="../../#l02143">Unit::movespline</a>, <a class="el" href="../../#l00203">Movement::MoveSplineInit::MoveTo()</a>, <a class="el" href="../../#l00133">Movement::MoveSpline::onTransport</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00166">Movement::MoveSplineInit::SetVelocity()</a>, <a class="el" href="../../#l00087">Movement::MoveSpline::timePassed()</a>, <a class="el" href="../../#l00199">UNIT_STATE_FOLLOW_MOVE</a>, and <a class="el" href="../../#l00091">Movement::MoveSpline::Velocity()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -637,16 +693,16 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  171</span>{</div>
-<div class="line"><span class="lineno">  172</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())</div>
-<div class="line"><span class="lineno">  173</span>        owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ab0438b14dc1d7f038221d9d7a2f37043">MovementInform</a>(<a class="code hl_enumvalue" href="../../db/d10/MotionMaster_8h.html#a4f12806b915efea564eae942207002f9a0c2be8cafce0c581d8b51ac1b31d0721">FORMATION_MOTION_TYPE</a>, 0);</div>
-<div class="line"><span class="lineno">  174</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  208</span>{</div>
+<div class="line"><span class="lineno">  209</span>    <span class="keywordflow">if</span> (owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>())</div>
+<div class="line"><span class="lineno">  210</span>        owner-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ab0438b14dc1d7f038221d9d7a2f37043">MovementInform</a>(<a class="code hl_enumvalue" href="../../db/d10/MotionMaster_8h.html#a4f12806b915efea564eae942207002f9a0c2be8cafce0c581d8b51ac1b31d0721">FORMATION_MOTION_TYPE</a>, 0);</div>
+<div class="line"><span class="lineno">  211</span>}</div>
 <div class="ttc" id="aclassCreatureAI_html_ab0438b14dc1d7f038221d9d7a2f37043"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ab0438b14dc1d7f038221d9d7a2f37043">CreatureAI::MovementInform</a></div><div class="ttdeci">virtual void MovementInform(uint32, uint32)</div><div class="ttdef"><b>Definition</b> CreatureAI.h:187</div></div>
 <div class="ttc" id="aclassCreature_html_af2188eef9620b5af52ef2d3ac142db67"><div class="ttname"><a href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">Creature::AI</a></div><div class="ttdeci">CreatureAI * AI() const</div><div class="ttdef"><b>Definition</b> Creature.h:143</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00143">Creature::AI()</a>, <a class="el" href="../../#l00058">FORMATION_MOTION_TYPE</a>, and <a class="el" href="../../#l00187">CreatureAI::MovementInform()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -671,7 +727,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>, and <a class="el" href="../../#l00121">LaunchMovement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>, and <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -695,7 +751,31 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>, and <a class="el" href="../../#l00121">LaunchMovement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>, and <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
+
+</div>
+</div>
+<a id="a39eda71d44843477c6d4bdcf972dc0de" name="a39eda71d44843477c6d4bdcf972dc0de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39eda71d44843477c6d4bdcf972dc0de">&#9670;&#160;</a></span>_interrupted</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FormationMovementGenerator::_interrupted</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>, and <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -719,7 +799,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>, and <a class="el" href="../../#l00121">LaunchMovement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>, and <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -743,7 +823,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>, and <a class="el" href="../../#l00121">LaunchMovement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>, and <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -767,7 +847,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -791,7 +871,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00031">DoInitialize()</a>, and <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00033">DoInitialize()</a>, and <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -815,7 +895,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -839,7 +919,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -863,7 +943,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00121">LaunchMovement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -877,7 +957,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> FormationMovementGenerator::FORMATION_MOVEMENT_INTERVAL = 1200</td>
+          <td class="memname">constexpr <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> FormationMovementGenerator::FORMATION_MOVEMENT_INTERVAL = 1600</td>
         </tr>
       </table>
   </td>
@@ -887,7 +967,79 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00054">DoUpdate()</a>.</p>
+
+</div>
+</div>
+<a id="a1b782ce994a7bdc7db514a595ba6c212" name="a1b782ce994a7bdc7db514a595ba6c212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b782ce994a7bdc7db514a595ba6c212">&#9670;&#160;</a></span>FORMATION_PREDICTION_TIME</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> FormationMovementGenerator::FORMATION_PREDICTION_TIME = 2050</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
+
+</div>
+</div>
+<a id="a9f45fa95eda6acbfb81ecf8b74ab0dca" name="a9f45fa95eda6acbfb81ecf8b74ab0dca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f45fa95eda6acbfb81ecf8b74ab0dca">&#9670;&#160;</a></span>FORMATION_RUN_SPEED_CAP</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float FormationMovementGenerator::FORMATION_RUN_SPEED_CAP = 1.3f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
+
+</div>
+</div>
+<a id="a1655137d36b401d7b71823fb2590699e" name="a1655137d36b401d7b71823fb2590699e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1655137d36b401d7b71823fb2590699e">&#9670;&#160;</a></span>FORMATION_RUN_THRESHOLD</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr float FormationMovementGenerator::FORMATION_RUN_THRESHOLD = 0.9f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00127">LaunchMovement()</a>.</p>
 
 </div>
 </div>
@@ -901,7 +1053,7 @@ Static Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/d90/classFormationMovementGenerator.html">FormationMovementGenerator</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 12:17:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 11:55:23 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

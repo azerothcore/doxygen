@@ -6,6 +6,7 @@ var namespaceWorldPackets =
     [ "Chat", "d4/d6c/namespaceWorldPackets_1_1Chat.html", "d4/d6c/namespaceWorldPackets_1_1Chat" ],
     [ "Combat", "d1/db8/namespaceWorldPackets_1_1Combat.html", "d1/db8/namespaceWorldPackets_1_1Combat" ],
     [ "CombatLog", "d8/de5/namespaceWorldPackets_1_1CombatLog.html", "d8/de5/namespaceWorldPackets_1_1CombatLog" ],
+    [ "Commentator", "d4/d9d/namespaceWorldPackets_1_1Commentator.html", "d4/d9d/namespaceWorldPackets_1_1Commentator" ],
     [ "Guild", "dd/dcf/namespaceWorldPackets_1_1Guild.html", "dd/dcf/namespaceWorldPackets_1_1Guild" ],
     [ "Instance", "d9/d3e/namespaceWorldPackets_1_1Instance.html", "d9/d3e/namespaceWorldPackets_1_1Instance" ],
     [ "Item", "d5/de6/namespaceWorldPackets_1_1Item.html", "d5/de6/namespaceWorldPackets_1_1Item" ],

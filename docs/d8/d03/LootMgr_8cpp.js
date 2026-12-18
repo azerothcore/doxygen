@@ -3,6 +3,7 @@ var LootMgr_8cpp =
     [ "LootGroupInvalidSelector", "db/ded/structLootGroupInvalidSelector.html", "db/ded/structLootGroupInvalidSelector" ],
     [ "LootTemplate::LootGroup", "de/d92/classLootTemplate_1_1LootGroup.html", "de/d92/classLootTemplate_1_1LootGroup" ],
     [ "CalculateDropAmount", "d8/d03/LootMgr_8cpp.html#a7dcae7e0a0b8541698f3eba9c4cce5be", null ],
+    [ "IsAllowedForMasterLootCandidate", "d8/d03/LootMgr_8cpp.html#a19b2291e606247a31b966f5796117ecb", null ],
     [ "LoadLootTemplates_Creature", "d8/d03/LootMgr_8cpp.html#a2ffebb5466d0f97fdaa495088a046a51", null ],
     [ "LoadLootTemplates_Disenchant", "d8/d03/LootMgr_8cpp.html#aa6e191c54a43255f4cc43af79b20c817", null ],
     [ "LoadLootTemplates_Fishing", "d8/d03/LootMgr_8cpp.html#a5f88815e67cdbdaebef659559cd0d954", null ],

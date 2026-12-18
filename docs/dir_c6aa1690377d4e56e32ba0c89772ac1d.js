@@ -12,6 +12,7 @@ var dir_c6aa1690377d4e56e32ba0c89772ac1d =
     [ "CharacterHandler.cpp", "d9/de6/CharacterHandler_8cpp.html", null ],
     [ "ChatHandler.cpp", "dc/d77/ChatHandler_8cpp.html", "dc/d77/ChatHandler_8cpp" ],
     [ "CombatHandler.cpp", "df/df8/CombatHandler_8cpp.html", null ],
+    [ "CommentatorHandler.cpp", "d2/da2/CommentatorHandler_8cpp.html", null ],
     [ "DuelHandler.cpp", "da/d1c/DuelHandler_8cpp.html", null ],
     [ "GroupHandler.cpp", "d6/d49/GroupHandler_8cpp.html", null ],
     [ "GuildHandler.cpp", "d2/de0/GuildHandler_8cpp.html", null ],

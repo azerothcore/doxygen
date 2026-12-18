@@ -6,6 +6,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "BuiltInChannelTest.cpp", "de/d36/BuiltInChannelTest_8cpp.html", "de/d36/BuiltInChannelTest_8cpp" ],
     [ "CalendarPermissionsTest.cpp", "da/dbd/CalendarPermissionsTest_8cpp.html", "da/dbd/CalendarPermissionsTest_8cpp" ],
     [ "ChannelJoinChecksTest.cpp", "d0/df0/ChannelJoinChecksTest_8cpp.html", "d0/df0/ChannelJoinChecksTest_8cpp" ],
+    [ "CharCreateRulesTest.cpp", "da/d5d/CharCreateRulesTest_8cpp.html", "da/d5d/CharCreateRulesTest_8cpp" ],
     [ "CharScreenGuardsTest.cpp", "d9/d98/CharScreenGuardsTest_8cpp.html", "d9/d98/CharScreenGuardsTest_8cpp" ],
     [ "ChatGroupRulesTest.cpp", "d5/dcb/ChatGroupRulesTest_8cpp.html", "d5/dcb/ChatGroupRulesTest_8cpp" ],
     [ "ChatUtf8TruncationTest.cpp", "d5/dad/ChatUtf8TruncationTest_8cpp.html", "d5/dad/ChatUtf8TruncationTest_8cpp" ],

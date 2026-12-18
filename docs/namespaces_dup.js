@@ -22,6 +22,7 @@ var namespaces_dup =
     ] ],
     [ "ArenaSpectator", "d6/dee/namespaceArenaSpectator.html", [
       [ "CreatePacket", "d6/dee/namespaceArenaSpectator.html#a20983eb9cb8e3f584a4d8f752586d06b", null ],
+      [ "FindCommentatorArena", "d6/dee/namespaceArenaSpectator.html#a8c8d3cb25577f708f5127382632571e9", null ],
       [ "HandleResetCommand", "d6/dee/namespaceArenaSpectator.html#a4508ccc26eb193b85e4d229a088c6be5", null ],
       [ "HandleSpectatorSpectateCommand", "d6/dee/namespaceArenaSpectator.html#ac3b35eed76fdcf00f43b226912317b4a", null ],
       [ "HandleSpectatorWatchCommand", "d6/dee/namespaceArenaSpectator.html#ae611c9f6783ca983d1ff667f36dd7c7d", null ],
@@ -32,8 +33,13 @@ var namespaces_dup =
       [ "SendCommand_Spell", "d6/dee/namespaceArenaSpectator.html#a5907920bd398f8a871b5a57bc5d31bf5", null ],
       [ "SendCommand_String", "d6/dee/namespaceArenaSpectator.html#aef6e3ee8768fae8862eaa6443f72599f", null ],
       [ "SendCommand_UInt32Value", "d6/dee/namespaceArenaSpectator.html#a9ecfc7fe94ba63752a0a11967ab67acf", null ],
+      [ "SendCommentatorMapInfo", "d6/dee/namespaceArenaSpectator.html#a7d76249de5f29a822045ad1991394bc1", null ],
+      [ "SendCommentatorPlayerInfo", "d6/dee/namespaceArenaSpectator.html#aa9533fc143bab79508e371c72edf8955", null ],
+      [ "SendCommentatorStateChanged", "d6/dee/namespaceArenaSpectator.html#a43dc336100de79b682192fa53df1774e", null ],
       [ "SendPacketTo", "d6/dee/namespaceArenaSpectator.html#a2df095851f72dcb92f74c87c9fbc56f1", null ],
-      [ "ShouldSendAura", "d6/dee/namespaceArenaSpectator.html#a29f78349223aca49d417c3f818b2dd4c", null ]
+      [ "SetCommentatorMode", "d6/dee/namespaceArenaSpectator.html#abacf240a0322d032fddc1632695416ca", null ],
+      [ "ShouldSendAura", "d6/dee/namespaceArenaSpectator.html#a29f78349223aca49d417c3f818b2dd4c", null ],
+      [ "SpectatePlayer", "d6/dee/namespaceArenaSpectator.html#aedaca82dd4202f96febd9da4e4b5e6c8", null ]
     ] ],
     [ "AuthHelper", "d9/d86/namespaceAuthHelper.html", [
       [ "IsAcceptedClientBuild", "d9/d86/namespaceAuthHelper.html#a50a906b5a3fdca3508aee0997881a717", null ],

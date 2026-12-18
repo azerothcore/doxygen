@@ -128,6 +128,7 @@ var classGroup =
     [ "ToggleGroupMemberFlag", "d0/db7/classGroup.html#a855685df1e47cad951f1309c89319278", null ],
     [ "Update", "d0/db7/classGroup.html#a835aaf7d35ed5ef238b52f069d608065", null ],
     [ "UpdateLooterGuid", "d0/db7/classGroup.html#aa93b4d789828402e664a20e368695bba", null ],
+    [ "UpdateLootRolls", "d0/db7/classGroup.html#a4a2b8d63e304fdf13ba674b7c779ad42", null ],
     [ "UpdatePlayerOutOfRange", "d0/db7/classGroup.html#aa6163faf0a3269bdb2a55b8a5afe438f", null ],
     [ "ToCloud9GroupHooks", "d0/db7/classGroup.html#a84d82186c336c4943a051310237c2d9f", null ],
     [ "_difficultyChangePreventionTime", "d0/db7/classGroup.html#afd3db9d8c67c455c663b7c1b1fc12817", null ],

@@ -113,8 +113,8 @@ $(document).ready(function(){initNavTree('d4/dd6/LootRollTimeoutDeferralTest_8cp
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">GroupMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">LFGMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
@@ -123,6 +123,7 @@ $(document).ready(function(){initNavTree('d4/dd6/LootRollTimeoutDeferralTest_8cp
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -140,10 +141,26 @@ Functions</h2></td></tr>
 <tr class="separator:aadf1ff209c7b7ef0949a7f9ab928d39f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade3b15a56d31dde41c0cb9d3ada71d72" id="r_ade3b15a56d31dde41c0cb9d3ada71d72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#ade3b15a56d31dde41c0cb9d3ada71d72">TEST_F</a> (LootRollTimeoutDeferralTest, EndRollBySourceOnlySettlesMatchingLootSource)</td></tr>
 <tr class="separator:ade3b15a56d31dde41c0cb9d3ada71d72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae93d202498742cdf44bdc548c6548269" id="r_ae93d202498742cdf44bdc548c6548269"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#ae93d202498742cdf44bdc548c6548269">TEST_F</a> (LootRollTimeoutDeferralTest, TimedOutRollSettlesOnGroupUpdateWithoutSourceUpdate)</td></tr>
+<tr class="separator:ae93d202498742cdf44bdc548c6548269"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8875024e26fadbfd25f494ff4cca1ca4" id="r_a8875024e26fadbfd25f494ff4cca1ca4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#a8875024e26fadbfd25f494ff4cca1ca4">TEST_F</a> (LootRollTimeoutDeferralTest, LootlessRollRemovedOnNextGroupUpdateWithoutPassBroadcast)</td></tr>
+<tr class="separator:a8875024e26fadbfd25f494ff4cca1ca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50468f8ff61b47016a0dd93f0259f074" id="r_a50468f8ff61b47016a0dd93f0259f074"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#a50468f8ff61b47016a0dd93f0259f074">TEST_F</a> (LootRollTimeoutDeferralTest, RollStaysOpenUntilTimeout)</td></tr>
+<tr class="separator:a50468f8ff61b47016a0dd93f0259f074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e3feb6cbbe938b9c7cabdf71f1d1cf4" id="r_a8e3feb6cbbe938b9c7cabdf71f1d1cf4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#a8e3feb6cbbe938b9c7cabdf71f1d1cf4">TEST_F</a> (LootRollTimeoutDeferralTest, TimedOutRollSettlesInEveryGroupType)</td></tr>
+<tr class="separator:a8e3feb6cbbe938b9c7cabdf71f1d1cf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabf036a46b7c403f0e64228050ed05ed" id="r_aabf036a46b7c403f0e64228050ed05ed"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#aabf036a46b7c403f0e64228050ed05ed">TEST_F</a> (LootRollTimeoutDeferralTest, PendingRollResendSendsRollTimeLeft)</td></tr>
+<tr class="separator:aabf036a46b7c403f0e64228050ed05ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac16ac1fa7e54151ce24fda51ff1fec3c" id="r_ac16ac1fa7e54151ce24fda51ff1fec3c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#ac16ac1fa7e54151ce24fda51ff1fec3c">TEST_F</a> (LootRollTimeoutDeferralTest, LfgKickRefusedForOnlineTargetOnlyDuringLiveRoll)</td></tr>
+<tr class="separator:ac16ac1fa7e54151ce24fda51ff1fec3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad91b95c2e1339265b4a43dde57d50755" id="r_ad91b95c2e1339265b4a43dde57d50755"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#ad91b95c2e1339265b4a43dde57d50755">TEST_F</a> (LootRollTimeoutDeferralTest, LfgKickAllowedAfterRollTimesOut)</td></tr>
+<tr class="separator:ad91b95c2e1339265b4a43dde57d50755"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae42edbf660fc3c095f8791c0cb47c0e6" id="r_ae42edbf660fc3c095f8791c0cb47c0e6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html#ae42edbf660fc3c095f8791c0cb47c0e6">TEST_F</a> (LootRollTimeoutDeferralTest, LfgKickAllowedOnceRollLootIsGone)</td></tr>
+<tr class="separator:ae42edbf660fc3c095f8791c0cb47c0e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a1610ef5239bef820a3394581b49ad7cb" name="a1610ef5239bef820a3394581b49ad7cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1610ef5239bef820a3394581b49ad7cb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1610ef5239bef820a3394581b49ad7cb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -167,42 +184,42 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  270</span>{</div>
-<div class="line"><span class="lineno">  271</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* corpse = CreateTestCreature(903001, 903001, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
-<div class="line"><span class="lineno">  272</span>    corpse-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#ad0697d75ff06afb1247424100c99619f">MoveIdle</a>();</div>
-<div class="line"><span class="lineno">  273</span>    corpse-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">setDeathState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
-<div class="line"><span class="lineno">  274</span>    PopulateLootItem(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">loot</a>, corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  275</span>    corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#af446524f197ae14e4f4b46a9f247f223">m_groupLootTimer</a> = 500;</div>
-<div class="line"><span class="lineno">  276</span>    corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#adccf64447a9b0e22bed1b2f3b68b9ad9">lootingGroupLowGUID</a> = _group-&gt;GetGUID().GetCounter();</div>
-<div class="line"><span class="lineno">  277</span> </div>
-<div class="line"><span class="lineno">  278</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906001);</div>
-<div class="line"><span class="lineno">  279</span>    _group-&gt;AddRollForTest(rollGuid, &amp;corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">loot</a>, 0,</div>
-<div class="line"><span class="lineno">  280</span>                           { { _playerA-&gt;GetGUID(), NEED },</div>
-<div class="line"><span class="lineno">  281</span>                             { _playerB-&gt;GetGUID(), NOT_EMITED_YET } });</div>
-<div class="line"><span class="lineno">  282</span> </div>
-<div class="line"><span class="lineno">  283</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    <span class="comment">// During Creature::Update (map thread), the roll timer queues end-roll without settling it inline.</span></div>
-<div class="line"><span class="lineno">  286</span>    corpse-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a2aaf88eaaf8e376030dd034eff91bb37">Update</a>(1000);</div>
-<div class="line"><span class="lineno">  287</span> </div>
-<div class="line"><span class="lineno">  288</span>    EXPECT_EQ(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#af446524f197ae14e4f4b46a9f247f223">m_groupLootTimer</a>, 0u);</div>
-<div class="line"><span class="lineno">  289</span>    EXPECT_EQ(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#adccf64447a9b0e22bed1b2f3b68b9ad9">lootingGroupLowGUID</a>, 0u);</div>
-<div class="line"><span class="lineno">  290</span>    EXPECT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
-<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 0u);</div>
-<div class="line"><span class="lineno">  292</span> </div>
-<div class="line"><span class="lineno">  293</span>    <span class="comment">// Draining pending end-rolls on the world thread resolves the roll and awards it to player A.</span></div>
-<div class="line"><span class="lineno">  294</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
-<div class="line"><span class="lineno">  297</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
-<div class="line"><span class="lineno">  298</span> </div>
-<div class="line"><span class="lineno">  299</span>    <span class="keywordtype">bool</span> sawTimeoutPassForB = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  300</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
-<div class="line"><span class="lineno">  301</span>        if (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a> &amp;&amp; ev.TargetGuid == _playerB-&gt;GetGUID() &amp;&amp; ev.<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5a">RollType</a> == <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa38fed431ec0ae02ffdd70ed6014f03a5">ROLL_PASS</a>)</div>
-<div class="line"><span class="lineno">  302</span>            sawTimeoutPassForB = true;</div>
-<div class="line"><span class="lineno">  303</span> </div>
-<div class="line"><span class="lineno">  304</span>    EXPECT_TRUE(sawTimeoutPassForB);</div>
-<div class="line"><span class="lineno">  305</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  327</span>{</div>
+<div class="line"><span class="lineno">  328</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* corpse = CreateTestCreature(903001, 903001, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
+<div class="line"><span class="lineno">  329</span>    corpse-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#ad0697d75ff06afb1247424100c99619f">MoveIdle</a>();</div>
+<div class="line"><span class="lineno">  330</span>    corpse-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">setDeathState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
+<div class="line"><span class="lineno">  331</span>    PopulateLootItem(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">loot</a>, corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  332</span>    corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#af446524f197ae14e4f4b46a9f247f223">m_groupLootTimer</a> = 500;</div>
+<div class="line"><span class="lineno">  333</span>    corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#adccf64447a9b0e22bed1b2f3b68b9ad9">lootingGroupLowGUID</a> = _group-&gt;GetGUID().GetCounter();</div>
+<div class="line"><span class="lineno">  334</span> </div>
+<div class="line"><span class="lineno">  335</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906001);</div>
+<div class="line"><span class="lineno">  336</span>    _group-&gt;AddRollForTest(rollGuid, &amp;corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">loot</a>, 0,</div>
+<div class="line"><span class="lineno">  337</span>                           { { _playerA-&gt;GetGUID(), NEED },</div>
+<div class="line"><span class="lineno">  338</span>                             { _playerB-&gt;GetGUID(), NOT_EMITED_YET } });</div>
+<div class="line"><span class="lineno">  339</span> </div>
+<div class="line"><span class="lineno">  340</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    <span class="comment">// During Creature::Update (map thread), the roll timer queues end-roll without settling it inline.</span></div>
+<div class="line"><span class="lineno">  343</span>    corpse-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a2aaf88eaaf8e376030dd034eff91bb37">Update</a>(1000);</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    EXPECT_EQ(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#af446524f197ae14e4f4b46a9f247f223">m_groupLootTimer</a>, 0u);</div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_EQ(corpse-&gt;<a class="code hl_variable" href="../../db/dd5/classCreature.html#adccf64447a9b0e22bed1b2f3b68b9ad9">lootingGroupLowGUID</a>, 0u);</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
+<div class="line"><span class="lineno">  348</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 0u);</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>    <span class="comment">// Draining pending end-rolls on the world thread resolves the roll and awards it to player A.</span></div>
+<div class="line"><span class="lineno">  351</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  354</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
+<div class="line"><span class="lineno">  355</span> </div>
+<div class="line"><span class="lineno">  356</span>    <span class="keywordtype">bool</span> sawTimeoutPassForB = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  357</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
+<div class="line"><span class="lineno">  358</span>        if (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a> &amp;&amp; ev.TargetGuid == _playerB-&gt;GetGUID() &amp;&amp; ev.<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5a">RollType</a> == <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa38fed431ec0ae02ffdd70ed6014f03a5">ROLL_PASS</a>)</div>
+<div class="line"><span class="lineno">  359</span>            sawTimeoutPassForB = true;</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    EXPECT_TRUE(sawTimeoutPassForB);</div>
+<div class="line"><span class="lineno">  362</span>}</div>
 <div class="ttc" id="aGroupMgr_8h_html_a9b001b22670103435cf11551af9fa71e"><div class="ttname"><a href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a></div><div class="ttdeci">#define sGroupMgr</div><div class="ttdef"><b>Definition</b> GroupMgr.h:66</div></div>
 <div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:36</div></div>
 <div class="ttc" id="aLootMgr_8h_html_a5d76fe3c2e47015dbdeb747f3c4dfb5a"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5a">RollType</a></div><div class="ttdeci">RollType</div><div class="ttdef"><b>Definition</b> LootMgr.h:33</div></div>
@@ -227,7 +244,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a3b02d617a611dc695032b65681a86afc" name="a3b02d617a611dc695032b65681a86afc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b02d617a611dc695032b65681a86afc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b02d617a611dc695032b65681a86afc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -251,42 +268,42 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  308</span>{</div>
-<div class="line"><span class="lineno">  309</span>    <a class="code hl_class" href="../../d2/d17/classTestMap.html">TestMap</a> otherMap;</div>
-<div class="line"><span class="lineno">  310</span>    _playerA-&gt;RemoveFromWorld();</div>
-<div class="line"><span class="lineno">  311</span>    _playerA-&gt;ResetMap();</div>
-<div class="line"><span class="lineno">  312</span>    _playerA-&gt;SetMap(&amp;otherMap);</div>
-<div class="line"><span class="lineno">  313</span>    _playerA-&gt;AddToWorld();</div>
-<div class="line"><span class="lineno">  314</span> </div>
-<div class="line"><span class="lineno">  315</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
-<div class="line"><span class="lineno">  316</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903002, 903002);</div>
-<div class="line"><span class="lineno">  317</span>    PopulateLootItem(loot, corpseGuid);</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906002);</div>
-<div class="line"><span class="lineno">  320</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
-<div class="line"><span class="lineno">  321</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
-<div class="line"><span class="lineno">  322</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
-<div class="line"><span class="lineno">  323</span> </div>
-<div class="line"><span class="lineno">  324</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  325</span> </div>
-<div class="line"><span class="lineno">  326</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseGuid);</div>
-<div class="line"><span class="lineno">  327</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
-<div class="line"><span class="lineno">  328</span> </div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
-<div class="line"><span class="lineno">  330</span>    ASSERT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
-<div class="line"><span class="lineno">  331</span> </div>
-<div class="line"><span class="lineno">  332</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> winnerGuid;</div>
-<div class="line"><span class="lineno">  333</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
-<div class="line"><span class="lineno">  334</span>        if (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>)</div>
-<div class="line"><span class="lineno">  335</span>            winnerGuid = ev.TargetGuid;</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>    EXPECT_EQ(winnerGuid, _playerA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  338</span> </div>
-<div class="line"><span class="lineno">  339</span>    _playerA-&gt;RemoveFromWorld();</div>
-<div class="line"><span class="lineno">  340</span>    _playerA-&gt;ResetMap();</div>
-<div class="line"><span class="lineno">  341</span>    _playerA-&gt;SetMap(GetTestMap());</div>
-<div class="line"><span class="lineno">  342</span>    _playerA-&gt;AddToWorld();</div>
-<div class="line"><span class="lineno">  343</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  365</span>{</div>
+<div class="line"><span class="lineno">  366</span>    <a class="code hl_class" href="../../d2/d17/classTestMap.html">TestMap</a> otherMap;</div>
+<div class="line"><span class="lineno">  367</span>    _playerA-&gt;RemoveFromWorld();</div>
+<div class="line"><span class="lineno">  368</span>    _playerA-&gt;ResetMap();</div>
+<div class="line"><span class="lineno">  369</span>    _playerA-&gt;SetMap(&amp;otherMap);</div>
+<div class="line"><span class="lineno">  370</span>    _playerA-&gt;AddToWorld();</div>
+<div class="line"><span class="lineno">  371</span> </div>
+<div class="line"><span class="lineno">  372</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  373</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903002, 903002);</div>
+<div class="line"><span class="lineno">  374</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906002);</div>
+<div class="line"><span class="lineno">  377</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  378</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  379</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  380</span> </div>
+<div class="line"><span class="lineno">  381</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  382</span> </div>
+<div class="line"><span class="lineno">  383</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseGuid);</div>
+<div class="line"><span class="lineno">  384</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
+<div class="line"><span class="lineno">  385</span> </div>
+<div class="line"><span class="lineno">  386</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  387</span>    ASSERT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> winnerGuid;</div>
+<div class="line"><span class="lineno">  390</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
+<div class="line"><span class="lineno">  391</span>        if (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>)</div>
+<div class="line"><span class="lineno">  392</span>            winnerGuid = ev.TargetGuid;</div>
+<div class="line"><span class="lineno">  393</span> </div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(winnerGuid, _playerA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>    _playerA-&gt;RemoveFromWorld();</div>
+<div class="line"><span class="lineno">  397</span>    _playerA-&gt;ResetMap();</div>
+<div class="line"><span class="lineno">  398</span>    _playerA-&gt;SetMap(GetTestMap());</div>
+<div class="line"><span class="lineno">  399</span>    _playerA-&gt;AddToWorld();</div>
+<div class="line"><span class="lineno">  400</span>}</div>
 <div class="ttc" id="aGroup_8h_html_a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a></div><div class="ttdeci">@ NOT_EMITED_YET</div><div class="ttdef"><b>Definition</b> Group.h:57</div></div>
 <div class="ttc" id="aGroup_8h_html_a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a></div><div class="ttdeci">@ NEED</div><div class="ttdef"><b>Definition</b> Group.h:54</div></div>
 <div class="ttc" id="aclassTestMap_html"><div class="ttname"><a href="../../d2/d17/classTestMap.html">TestMap</a></div><div class="ttdef"><b>Definition</b> TestMap.h:33</div></div>
@@ -297,7 +314,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ade3b15a56d31dde41c0cb9d3ada71d72" name="ade3b15a56d31dde41c0cb9d3ada71d72"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade3b15a56d31dde41c0cb9d3ada71d72">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ade3b15a56d31dde41c0cb9d3ada71d72">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -321,36 +338,36 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  377</span>{</div>
-<div class="line"><span class="lineno">  378</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> lootA;</div>
-<div class="line"><span class="lineno">  379</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> lootB;</div>
-<div class="line"><span class="lineno">  380</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseAGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903005, 903005);</div>
-<div class="line"><span class="lineno">  381</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseBGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903006, 903006);</div>
-<div class="line"><span class="lineno">  382</span>    PopulateLootItem(lootA, corpseAGuid);</div>
-<div class="line"><span class="lineno">  383</span>    PopulateLootItem(lootB, corpseBGuid);</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollAGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906005);</div>
-<div class="line"><span class="lineno">  386</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollBGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906006);</div>
-<div class="line"><span class="lineno">  387</span>    _group-&gt;AddRollForTest(rollAGuid, &amp;lootA, 0,</div>
-<div class="line"><span class="lineno">  388</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
-<div class="line"><span class="lineno">  389</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
-<div class="line"><span class="lineno">  390</span>    _group-&gt;AddRollForTest(rollBGuid, &amp;lootB, 0,</div>
-<div class="line"><span class="lineno">  391</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> },</div>
-<div class="line"><span class="lineno">  392</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
-<div class="line"><span class="lineno">  393</span> </div>
-<div class="line"><span class="lineno">  394</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseAGuid);</div>
-<div class="line"><span class="lineno">  395</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
-<div class="line"><span class="lineno">  396</span> </div>
-<div class="line"><span class="lineno">  397</span>    ASSERT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
-<div class="line"><span class="lineno">  398</span>    EXPECT_EQ(_group-&gt;GetRolls()[0]-&gt;itemGUID, rollBGuid);</div>
-<div class="line"><span class="lineno">  399</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  434</span>{</div>
+<div class="line"><span class="lineno">  435</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> lootA;</div>
+<div class="line"><span class="lineno">  436</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> lootB;</div>
+<div class="line"><span class="lineno">  437</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseAGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903005, 903005);</div>
+<div class="line"><span class="lineno">  438</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseBGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903006, 903006);</div>
+<div class="line"><span class="lineno">  439</span>    PopulateLootItem(lootA, corpseAGuid);</div>
+<div class="line"><span class="lineno">  440</span>    PopulateLootItem(lootB, corpseBGuid);</div>
+<div class="line"><span class="lineno">  441</span> </div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollAGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906005);</div>
+<div class="line"><span class="lineno">  443</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollBGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906006);</div>
+<div class="line"><span class="lineno">  444</span>    _group-&gt;AddRollForTest(rollAGuid, &amp;lootA, 0,</div>
+<div class="line"><span class="lineno">  445</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  446</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  447</span>    _group-&gt;AddRollForTest(rollBGuid, &amp;lootB, 0,</div>
+<div class="line"><span class="lineno">  448</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> },</div>
+<div class="line"><span class="lineno">  449</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseAGuid);</div>
+<div class="line"><span class="lineno">  452</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
+<div class="line"><span class="lineno">  453</span> </div>
+<div class="line"><span class="lineno">  454</span>    ASSERT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
+<div class="line"><span class="lineno">  455</span>    EXPECT_EQ(_group-&gt;GetRolls()[0]-&gt;itemGUID, rollBGuid);</div>
+<div class="line"><span class="lineno">  456</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00054">NEED</a>, <a class="el" href="../../#l00057">NOT_EMITED_YET</a>, and <a class="el" href="../../#l00066">sGroupMgr</a>.</p>
 
 </div>
 </div>
 <a id="aadf1ff209c7b7ef0949a7f9ab928d39f" name="aadf1ff209c7b7ef0949a7f9ab928d39f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aadf1ff209c7b7ef0949a7f9ab928d39f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aadf1ff209c7b7ef0949a7f9ab928d39f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -374,27 +391,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  354</span>{</div>
-<div class="line"><span class="lineno">  355</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
-<div class="line"><span class="lineno">  356</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903004, 903004);</div>
-<div class="line"><span class="lineno">  357</span>    PopulateLootItem(loot, corpseGuid);</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906004);</div>
-<div class="line"><span class="lineno">  360</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
-<div class="line"><span class="lineno">  361</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> },</div>
-<div class="line"><span class="lineno">  362</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
-<div class="line"><span class="lineno">  363</span> </div>
-<div class="line"><span class="lineno">  364</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  365</span> </div>
-<div class="line"><span class="lineno">  366</span>    <span class="comment">// Simulate corpse despawn / loot clear before ProcessPendingEndRolls runs.</span></div>
-<div class="line"><span class="lineno">  367</span>    loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a3445fd5274565dbd58fa7933124628c7">clear</a>();</div>
-<div class="line"><span class="lineno">  368</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseGuid);</div>
-<div class="line"><span class="lineno">  369</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
-<div class="line"><span class="lineno">  370</span> </div>
-<div class="line"><span class="lineno">  371</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
-<div class="line"><span class="lineno">  372</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a>), 0u);</div>
-<div class="line"><span class="lineno">  373</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba53f4a3e87874c62c610be7f10d3c89f6">SMSG_LOOT_ALL_PASSED</a>), 0u);</div>
-<div class="line"><span class="lineno">  374</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  411</span>{</div>
+<div class="line"><span class="lineno">  412</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  413</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903004, 903004);</div>
+<div class="line"><span class="lineno">  414</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906004);</div>
+<div class="line"><span class="lineno">  417</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  418</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> },</div>
+<div class="line"><span class="lineno">  419</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    <span class="comment">// Simulate corpse despawn / loot clear before ProcessPendingEndRolls runs.</span></div>
+<div class="line"><span class="lineno">  424</span>    loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a3445fd5274565dbd58fa7933124628c7">clear</a>();</div>
+<div class="line"><span class="lineno">  425</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(_group-&gt;GetGUID().GetCounter(), corpseGuid);</div>
+<div class="line"><span class="lineno">  426</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
+<div class="line"><span class="lineno">  427</span> </div>
+<div class="line"><span class="lineno">  428</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  429</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a>), 0u);</div>
+<div class="line"><span class="lineno">  430</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba53f4a3e87874c62c610be7f10d3c89f6">SMSG_LOOT_ALL_PASSED</a>), 0u);</div>
+<div class="line"><span class="lineno">  431</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba53f4a3e87874c62c610be7f10d3c89f6"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba53f4a3e87874c62c610be7f10d3c89f6">SMSG_LOOT_ALL_PASSED</a></div><div class="ttdeci">@ SMSG_LOOT_ALL_PASSED</div><div class="ttdef"><b>Definition</b> Opcodes.h:700</div></div>
 <div class="ttc" id="astructLoot_html_a3445fd5274565dbd58fa7933124628c7"><div class="ttname"><a href="../../d8/d62/structLoot.html#a3445fd5274565dbd58fa7933124628c7">Loot::clear</a></div><div class="ttdeci">void clear()</div><div class="ttdef"><b>Definition</b> LootMgr.h:387</div></div>
 </div><!-- fragment -->
@@ -402,8 +419,201 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ad91b95c2e1339265b4a43dde57d50755" name="ad91b95c2e1339265b4a43dde57d50755"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad91b95c2e1339265b4a43dde57d50755">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LfgKickAllowedAfterRollTimesOut&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  608</span>{</div>
+<div class="line"><span class="lineno">  609</span>    MakeLfgGroupOfFour();</div>
+<div class="line"><span class="lineno">  610</span> </div>
+<div class="line"><span class="lineno">  611</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  612</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903013, 903013);</div>
+<div class="line"><span class="lineno">  613</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  614</span> </div>
+<div class="line"><span class="lineno">  615</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906015);</div>
+<div class="line"><span class="lineno">  616</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  617</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  618</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  619</span> </div>
+<div class="line"><span class="lineno">  620</span>    _group-&gt;Update(<a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a>);</div>
+<div class="line"><span class="lineno">  621</span> </div>
+<div class="line"><span class="lineno">  622</span>    EXPECT_EQ(_playerA-&gt;CanUninviteFromGroup(_playerB-&gt;GetGUID()), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884aea6c07e7e38ca952fcb0ed0cf1000ae1">ERR_PARTY_RESULT_OK</a>);</div>
+<div class="line"><span class="lineno">  623</span>}</div>
+<div class="ttc" id="aGroup_8h_html_a12e64494db75f48b1977e6e070296a50"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a></div><div class="ttdeci">constexpr uint32 LOOT_ROLL_TIMEOUT</div><div class="ttdef"><b>Definition</b> Group.h:152</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_afafe9d186a337e0cf4a6fb7936200884aea6c07e7e38ca952fcb0ed0cf1000ae1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884aea6c07e7e38ca952fcb0ed0cf1000ae1">ERR_PARTY_RESULT_OK</a></div><div class="ttdeci">@ ERR_PARTY_RESULT_OK</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3961</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l03961">ERR_PARTY_RESULT_OK</a>, <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, and <a class="el" href="../../#l00057">NOT_EMITED_YET</a>.</p>
+
+</div>
+</div>
+<a id="ae42edbf660fc3c095f8791c0cb47c0e6" name="ae42edbf660fc3c095f8791c0cb47c0e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae42edbf660fc3c095f8791c0cb47c0e6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LfgKickAllowedOnceRollLootIsGone&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  626</span>{</div>
+<div class="line"><span class="lineno">  627</span>    MakeLfgGroupOfFour();</div>
+<div class="line"><span class="lineno">  628</span> </div>
+<div class="line"><span class="lineno">  629</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  630</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903014, 903014);</div>
+<div class="line"><span class="lineno">  631</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  632</span> </div>
+<div class="line"><span class="lineno">  633</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906016);</div>
+<div class="line"><span class="lineno">  634</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  635</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  636</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  637</span> </div>
+<div class="line"><span class="lineno">  638</span>    loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a3445fd5274565dbd58fa7933124628c7">clear</a>();</div>
+<div class="line"><span class="lineno">  639</span>    _group-&gt;Update(1);</div>
+<div class="line"><span class="lineno">  640</span> </div>
+<div class="line"><span class="lineno">  641</span>    EXPECT_EQ(_playerA-&gt;CanUninviteFromGroup(_playerB-&gt;GetGUID()), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884aea6c07e7e38ca952fcb0ed0cf1000ae1">ERR_PARTY_RESULT_OK</a>);</div>
+<div class="line"><span class="lineno">  642</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00387">Loot::clear()</a>, <a class="el" href="../../#l03961">ERR_PARTY_RESULT_OK</a>, <a class="el" href="../../#l00054">NEED</a>, and <a class="el" href="../../#l00057">NOT_EMITED_YET</a>.</p>
+
+</div>
+</div>
+<a id="ac16ac1fa7e54151ce24fda51ff1fec3c" name="ac16ac1fa7e54151ce24fda51ff1fec3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac16ac1fa7e54151ce24fda51ff1fec3c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LfgKickRefusedForOnlineTargetOnlyDuringLiveRoll&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  588</span>{</div>
+<div class="line"><span class="lineno">  589</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> offlineGuid = MakeLfgGroupOfFour();</div>
+<div class="line"><span class="lineno">  590</span> </div>
+<div class="line"><span class="lineno">  591</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  592</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903012, 903012);</div>
+<div class="line"><span class="lineno">  593</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  594</span> </div>
+<div class="line"><span class="lineno">  595</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906014);</div>
+<div class="line"><span class="lineno">  596</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  597</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  598</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>    _group-&gt;Update(<a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a> / 2);</div>
+<div class="line"><span class="lineno">  601</span> </div>
+<div class="line"><span class="lineno">  602</span>    ASSERT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
+<div class="line"><span class="lineno">  603</span>    EXPECT_EQ(_playerA-&gt;CanUninviteFromGroup(_playerB-&gt;GetGUID()), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884a01687caa13556acfd09e17b8184edcd6">ERR_PARTY_LFG_BOOT_LOOT_ROLLS</a>);</div>
+<div class="line"><span class="lineno">  604</span>    EXPECT_EQ(_playerA-&gt;CanUninviteFromGroup(offlineGuid), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884aea6c07e7e38ca952fcb0ed0cf1000ae1">ERR_PARTY_RESULT_OK</a>);</div>
+<div class="line"><span class="lineno">  605</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_afafe9d186a337e0cf4a6fb7936200884a01687caa13556acfd09e17b8184edcd6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#afafe9d186a337e0cf4a6fb7936200884a01687caa13556acfd09e17b8184edcd6">ERR_PARTY_LFG_BOOT_LOOT_ROLLS</a></div><div class="ttdeci">@ ERR_PARTY_LFG_BOOT_LOOT_ROLLS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3988</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l03988">ERR_PARTY_LFG_BOOT_LOOT_ROLLS</a>, <a class="el" href="../../#l03961">ERR_PARTY_RESULT_OK</a>, <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, and <a class="el" href="../../#l00057">NOT_EMITED_YET</a>.</p>
+
+</div>
+</div>
+<a id="a8875024e26fadbfd25f494ff4cca1ca4" name="a8875024e26fadbfd25f494ff4cca1ca4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8875024e26fadbfd25f494ff4cca1ca4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LootlessRollRemovedOnNextGroupUpdateWithoutPassBroadcast&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  492</span>{</div>
+<div class="line"><span class="lineno">  493</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903008, 903008);</div>
+<div class="line"><span class="lineno">  495</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  496</span> </div>
+<div class="line"><span class="lineno">  497</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906008);</div>
+<div class="line"><span class="lineno">  498</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  499</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> },</div>
+<div class="line"><span class="lineno">  500</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  501</span> </div>
+<div class="line"><span class="lineno">  502</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  503</span> </div>
+<div class="line"><span class="lineno">  504</span>    loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a3445fd5274565dbd58fa7933124628c7">clear</a>();</div>
+<div class="line"><span class="lineno">  505</span>    _group-&gt;Update(1);</div>
+<div class="line"><span class="lineno">  506</span> </div>
+<div class="line"><span class="lineno">  507</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  508</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a>), 0u);</div>
+<div class="line"><span class="lineno">  509</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba53f4a3e87874c62c610be7f10d3c89f6">SMSG_LOOT_ALL_PASSED</a>), 0u);</div>
+<div class="line"><span class="lineno">  510</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00387">Loot::clear()</a>, <a class="el" href="../../#l00057">NOT_EMITED_YET</a>, <a class="el" href="../../#l00700">SMSG_LOOT_ALL_PASSED</a>, and <a class="el" href="../../#l00704">SMSG_LOOT_ROLL</a>.</p>
+
+</div>
+</div>
 <a id="a68247891047850c5d4a4c8f206a47af2" name="a68247891047850c5d4a4c8f206a47af2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a68247891047850c5d4a4c8f206a47af2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a68247891047850c5d4a4c8f206a47af2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -427,14 +637,243 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  346</span>{</div>
-<div class="line"><span class="lineno">  347</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903003, 903003);</div>
-<div class="line"><span class="lineno">  348</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(TEST_TIMEOUT_GROUP_ID + 999, corpseGuid);</div>
-<div class="line"><span class="lineno">  349</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
-<div class="line"><span class="lineno">  350</span>    SUCCEED();</div>
-<div class="line"><span class="lineno">  351</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
+<div class="line"><span class="lineno">  404</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903003, 903003);</div>
+<div class="line"><span class="lineno">  405</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;QueueEndRoll(TEST_TIMEOUT_GROUP_ID + 999, corpseGuid);</div>
+<div class="line"><span class="lineno">  406</span>    <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;ProcessPendingEndRolls();</div>
+<div class="line"><span class="lineno">  407</span>    SUCCEED();</div>
+<div class="line"><span class="lineno">  408</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00066">sGroupMgr</a>.</p>
+
+</div>
+</div>
+<a id="aabf036a46b7c403f0e64228050ed05ed" name="aabf036a46b7c403f0e64228050ed05ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabf036a46b7c403f0e64228050ed05ed">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PendingRollResendSendsRollTimeLeft&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  562</span>{</div>
+<div class="line"><span class="lineno">  563</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  564</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903011, 903011);</div>
+<div class="line"><span class="lineno">  565</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  566</span> </div>
+<div class="line"><span class="lineno">  567</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906013);</div>
+<div class="line"><span class="lineno">  568</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  569</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  570</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  571</span> </div>
+<div class="line"><span class="lineno">  572</span>    _group-&gt;Update(20 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>);</div>
+<div class="line"><span class="lineno">  573</span> </div>
+<div class="line"><span class="lineno">  574</span>    TimeoutPacketCapture::Reset(_playerB-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  575</span>    _group-&gt;SendPendingRollsToPlayer(_playerB, GetTestMap());</div>
+<div class="line"><span class="lineno">  576</span> </div>
+<div class="line"><span class="lineno">  577</span>    ASSERT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0e7d78aac054c399186c429ed4b829">SMSG_LOOT_START_ROLL</a>), 1u);</div>
+<div class="line"><span class="lineno">  578</span> </div>
+<div class="line"><span class="lineno">  579</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> countDown = 0;</div>
+<div class="line"><span class="lineno">  580</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
+<div class="line"><span class="lineno">  581</span>        if (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0e7d78aac054c399186c429ed4b829">SMSG_LOOT_START_ROLL</a>)</div>
+<div class="line"><span class="lineno">  582</span>            countDown = ev.CountDown;</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>    EXPECT_EQ(countDown, <a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a> - 20 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>);</div>
+<div class="line"><span class="lineno">  585</span>}</div>
+<div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4e0e7d78aac054c399186c429ed4b829"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0e7d78aac054c399186c429ed4b829">SMSG_LOOT_START_ROLL</a></div><div class="ttdeci">@ SMSG_LOOT_START_ROLL</div><div class="ttdef"><b>Definition</b> Opcodes.h:703</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, <a class="el" href="../../#l00057">NOT_EMITED_YET</a>, and <a class="el" href="../../#l00703">SMSG_LOOT_START_ROLL</a>.</p>
+
+</div>
+</div>
+<a id="a50468f8ff61b47016a0dd93f0259f074" name="a50468f8ff61b47016a0dd93f0259f074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50468f8ff61b47016a0dd93f0259f074">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RollStaysOpenUntilTimeout&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  513</span>{</div>
+<div class="line"><span class="lineno">  514</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  515</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903009, 903009);</div>
+<div class="line"><span class="lineno">  516</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  517</span> </div>
+<div class="line"><span class="lineno">  518</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906009);</div>
+<div class="line"><span class="lineno">  519</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  520</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  521</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  522</span> </div>
+<div class="line"><span class="lineno">  523</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>    _group-&gt;Update(<a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a> - 1);</div>
+<div class="line"><span class="lineno">  526</span> </div>
+<div class="line"><span class="lineno">  527</span>    EXPECT_EQ(_group-&gt;GetRolls().size(), 1u);</div>
+<div class="line"><span class="lineno">  528</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 0u);</div>
+<div class="line"><span class="lineno">  529</span> </div>
+<div class="line"><span class="lineno">  530</span>    _group-&gt;Update(1);</div>
+<div class="line"><span class="lineno">  531</span> </div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
+<div class="line"><span class="lineno">  534</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, <a class="el" href="../../#l00057">NOT_EMITED_YET</a>, and <a class="el" href="../../#l00701">SMSG_LOOT_ROLL_WON</a>.</p>
+
+</div>
+</div>
+<a id="a8e3feb6cbbe938b9c7cabdf71f1d1cf4" name="a8e3feb6cbbe938b9c7cabdf71f1d1cf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e3feb6cbbe938b9c7cabdf71f1d1cf4">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TimedOutRollSettlesInEveryGroupType&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  537</span>{</div>
+<div class="line"><span class="lineno">  538</span>    <a class="code hl_enumeration" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918">GroupType</a> <span class="keyword">const</span> groupTypes[] = { <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a>, <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>,</div>
+<div class="line"><span class="lineno">  539</span>                                     <a class="code hl_enumeration" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918">GroupType</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918ab0ab78acc1d675d1a7b3285b29c92900">GROUPTYPE_LFG</a> | <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a071dd896c0ef9e458b00ceece61212dc">GROUPTYPE_LFG_RESTRICTED</a>) };</div>
+<div class="line"><span class="lineno">  540</span>    <a class="code hl_typedef" href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> rollLowGuid = 906010;</div>
+<div class="line"><span class="lineno">  541</span> </div>
+<div class="line"><span class="lineno">  542</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918">GroupType</a> groupType : groupTypes)</div>
+<div class="line"><span class="lineno">  543</span>    {</div>
+<div class="line"><span class="lineno">  544</span>        SCOPED_TRACE(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(groupType));</div>
+<div class="line"><span class="lineno">  545</span>        _group-&gt;SetGroupTypeForTest(groupType);</div>
+<div class="line"><span class="lineno">  546</span> </div>
+<div class="line"><span class="lineno">  547</span>        <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  548</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903010, 903010);</div>
+<div class="line"><span class="lineno">  549</span>        PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>        _group-&gt;AddRollForTest(ObjectGuid::Create&lt;HighGuid::Item&gt;(rollLowGuid++), &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  552</span>                               { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  553</span>                                 { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>        _group-&gt;Update(<a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a>);</div>
+<div class="line"><span class="lineno">  556</span> </div>
+<div class="line"><span class="lineno">  557</span>        EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  558</span>    }</div>
+<div class="line"><span class="lineno">  559</span>}</div>
+<div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918">GroupType</a></div><div class="ttdeci">GroupType</div><div class="ttdef"><b>Definition</b> Group.h:88</div></div>
+<div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a></div><div class="ttdeci">@ GROUPTYPE_NORMAL</div><div class="ttdef"><b>Definition</b> Group.h:89</div></div>
+<div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918a071dd896c0ef9e458b00ceece61212dc"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a071dd896c0ef9e458b00ceece61212dc">GROUPTYPE_LFG_RESTRICTED</a></div><div class="ttdeci">@ GROUPTYPE_LFG_RESTRICTED</div><div class="ttdef"><b>Definition</b> Group.h:93</div></div>
+<div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a></div><div class="ttdeci">@ GROUPTYPE_RAID</div><div class="ttdef"><b>Definition</b> Group.h:91</div></div>
+<div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918ab0ab78acc1d675d1a7b3285b29c92900"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918ab0ab78acc1d675d1a7b3285b29c92900">GROUPTYPE_LFG</a></div><div class="ttdeci">@ GROUPTYPE_LFG</div><div class="ttdef"><b>Definition</b> Group.h:94</div></div>
+<div class="ttc" id="aclassObjectGuid_html_aa278d50613c05dc1333df5185a6993eb"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a></div><div class="ttdeci">uint32 LowType</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:125</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00094">GROUPTYPE_LFG</a>, <a class="el" href="../../#l00093">GROUPTYPE_LFG_RESTRICTED</a>, <a class="el" href="../../#l00089">GROUPTYPE_NORMAL</a>, <a class="el" href="../../#l00091">GROUPTYPE_RAID</a>, <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, and <a class="el" href="../../#l00057">NOT_EMITED_YET</a>.</p>
+
+</div>
+</div>
+<a id="ae93d202498742cdf44bdc548c6548269" name="ae93d202498742cdf44bdc548c6548269"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae93d202498742cdf44bdc548c6548269">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LootRollTimeoutDeferralTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TimedOutRollSettlesOnGroupUpdateWithoutSourceUpdate&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
+<div class="line"><span class="lineno">  460</span>    <a class="code hl_struct" href="../../d8/d62/structLoot.html">Loot</a> loot;</div>
+<div class="line"><span class="lineno">  461</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> corpseGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(903007, 903007);</div>
+<div class="line"><span class="lineno">  462</span>    PopulateLootItem(loot, corpseGuid);</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> rollGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(906007);</div>
+<div class="line"><span class="lineno">  465</span>    _group-&gt;AddRollForTest(rollGuid, &amp;loot, 0,</div>
+<div class="line"><span class="lineno">  466</span>                           { { _playerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa79a6b7f188a0c6c0f32beb8d40d5804a">NEED</a> },</div>
+<div class="line"><span class="lineno">  467</span>                             { _playerB-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a">NOT_EMITED_YET</a> } });</div>
+<div class="line"><span class="lineno">  468</span> </div>
+<div class="line"><span class="lineno">  469</span>    TimeoutPacketCapture::Reset(_playerA-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  470</span> </div>
+<div class="line"><span class="lineno">  471</span>    <span class="comment">// The corpse is never updated (no player nearby), so only the group tick can end the roll.</span></div>
+<div class="line"><span class="lineno">  472</span>    _group-&gt;Update(<a class="code hl_variable" href="../../de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50">LOOT_ROLL_TIMEOUT</a>);</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    EXPECT_TRUE(_group-&gt;GetRolls().empty());</div>
+<div class="line"><span class="lineno">  475</span>    ASSERT_EQ(CountCapturedOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>), 1u);</div>
+<div class="line"><span class="lineno">  476</span> </div>
+<div class="line"><span class="lineno">  477</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> winnerGuid;</div>
+<div class="line"><span class="lineno">  478</span>    <span class="keywordtype">bool</span> sawTimeoutPassForB = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  479</span>    <span class="keywordflow">for</span> (TimeoutPacketEvent <span class="keyword">const</span>&amp; ev : TimeoutPacketCapture::<a class="code hl_enumeration" href="../../d0/d58/alterac__valley_8cpp.html#af60e00b78607064c5be6aa9397ea49c1">Events</a>)</div>
+<div class="line"><span class="lineno">  480</span>    {</div>
+<div class="line"><span class="lineno">  481</span>        <span class="keywordflow">if</span> (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bade2676750811677f61a2755543530f73">SMSG_LOOT_ROLL_WON</a>)</div>
+<div class="line"><span class="lineno">  482</span>            winnerGuid = ev.TargetGuid;</div>
+<div class="line"><span class="lineno">  483</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (ev.Opcode == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad4dc79cbcdc640015bd6c1e6529e2360">SMSG_LOOT_ROLL</a> &amp;&amp; ev.TargetGuid == _playerB-&gt;GetGUID() &amp;&amp; ev.RollType == <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#a5d76fe3c2e47015dbdeb747f3c4dfb5aa38fed431ec0ae02ffdd70ed6014f03a5">ROLL_PASS</a>)</div>
+<div class="line"><span class="lineno">  484</span>            sawTimeoutPassForB = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  485</span>    }</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    EXPECT_EQ(winnerGuid, _playerA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_TRUE(sawTimeoutPassForB);</div>
+<div class="line"><span class="lineno">  489</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00152">LOOT_ROLL_TIMEOUT</a>, <a class="el" href="../../#l00054">NEED</a>, <a class="el" href="../../#l00057">NOT_EMITED_YET</a>, <a class="el" href="../../#l00034">ROLL_PASS</a>, <a class="el" href="../../#l00704">SMSG_LOOT_ROLL</a>, and <a class="el" href="../../#l00701">SMSG_LOOT_ROLL_WON</a>.</p>
 
 </div>
 </div>
@@ -444,7 +883,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7e401295d0bf4bbcc69a1b7de0c2c765.html">Loot</a></li><li class="navelem"><a class="el" href="../../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html">LootRollTimeoutDeferralTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 12:16:36 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 11:55:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

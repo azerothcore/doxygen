@@ -14,7 +14,9 @@ var BattlegroundWS_8h =
       [ "BG_WS_TEXT_HORDE_FLAG_PICKED_UP", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437ea36af47cda77304e638481f35504abea3", null ],
       [ "BG_WS_TEXT_HORDE_FLAG_DROPPED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437ea9051cae14ae8f58f9de645c87a45e01c", null ],
       [ "BG_WS_TEXT_ALLIANCE_FLAG_RETURNED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437ea51f1a9dded781ca1a5242035967c4564", null ],
-      [ "BG_WS_TEXT_HORDE_FLAG_RETURNED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437eae9561cf1891c2ddbc53f79f43240adf7", null ]
+      [ "BG_WS_TEXT_HORDE_FLAG_RETURNED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437eae9561cf1891c2ddbc53f79f43240adf7", null ],
+      [ "BG_WS_TEXT_ALLIANCE_FLAG_PLACED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437ea7d89632c4dafa2165d6e90e77f94e07f", null ],
+      [ "BG_WS_TEXT_HORDE_FLAG_PLACED", "d5/db2/BattlegroundWS_8h.html#a7c9154e6ca4e1207a973b539247c437eaa50f1e572b03f1e68109a75bd022359b", null ]
     ] ],
     [ "BG_WS_CreatureTypes", "d5/db2/BattlegroundWS_8h.html#a559917f94b9cc817260b06ee0137bfc7", [
       [ "WS_SPIRIT_MAIN_ALLIANCE", "d5/db2/BattlegroundWS_8h.html#a559917f94b9cc817260b06ee0137bfc7ab6099a4d7aa46ad9f6db1f0bfd2efc42", null ],

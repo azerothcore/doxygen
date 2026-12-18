@@ -6,8 +6,8 @@ var classspell__pet__spellhit__expertise__spellpen__scaling =
     [ "CalculateSpellPenAmount", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a300e649beb785c4ebc84eb1b0613164e", null ],
     [ "HandleEffectApply", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#ac01bc37e10b1072fb12aeb0bbfbdcc41", null ],
     [ "HandlePeriodic", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a26c15c411ff09d8107dfc360b71dbc0a", null ],
-    [ "PrepareAuraScript", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a8b1230d7a14f87966ecf834fcbf83b58", null ],
+    [ "PrepareAuraScript", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#aea77e00e659a1539e0117d7ccd4b3fa0", null ],
     [ "Register", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a47cb8f043f8b8984615520db25696f8e", null ],
-    [ "cap", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a5e168cfe5d9b620d523ea780f1e18cc7", null ],
-    [ "maxChance", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a11f2c759a5587eb865560eceff5b8414", null ]
+    [ "return", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a6987113baa1b794e94c825599eb2f40f", null ],
+    [ "maxChance", "d3/de2/classspell__pet__spellhit__expertise__spellpen__scaling.html#a085637d69468bbd7550efc6894b83c65", null ]
 ];

@@ -37,7 +37,7 @@ var classdebug__commandscript =
     [ "HandleDebugSendBuyErrorCommand", "d1/dae/classdebug__commandscript.html#a83266cb6955804afe3a20f522b95188b", null ],
     [ "HandleDebugSendChannelNotifyCommand", "d1/dae/classdebug__commandscript.html#a94f0be0b6b02564e5f217258c344bf4f", null ],
     [ "HandleDebugSendChatMsgCommand", "d1/dae/classdebug__commandscript.html#a28ed97b1cf731db3c7ecbdeb764b08c3", null ],
-    [ "HandleDebugSendEquipErrorCommand", "d1/dae/classdebug__commandscript.html#a7224a06d5cb6c129343bac3f95ee3b8b", null ],
+    [ "HandleDebugSendEquipErrorCommand", "d1/dae/classdebug__commandscript.html#adec3ea65ed4bacdf70a1a98c26a592d7", null ],
     [ "HandleDebugSendLargePacketCommand", "d1/dae/classdebug__commandscript.html#a1355a891cad09dacc59c6589e9eb0b23", null ],
     [ "HandleDebugSendOpcodeCommand", "d1/dae/classdebug__commandscript.html#a670eae65571fb77ec7b4a1bfe46dc9f4", null ],
     [ "HandleDebugSendQuestInvalidMsgCommand", "d1/dae/classdebug__commandscript.html#ab390490e3128fb8e4a9b417e14e56f72", null ],

@@ -84,5 +84,6 @@ var Group_8h =
       [ "NOT_EMITED_YET", "de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa1b7e37d6dc247df81321e83d0ffe008a", null ],
       [ "NOT_VALID", "de/d3d/Group_8h.html#a1cf1e13f9c5c24c7e321364f6d349d5fa7f1ec5eb59564ae05005b9260e1d974e", null ]
     ] ],
-    [ "GroupUpdateLength", "de/d3d/Group_8h.html#a65e699af45b8fc9a4a8bac43fe403d5c", null ]
+    [ "GroupUpdateLength", "de/d3d/Group_8h.html#a65e699af45b8fc9a4a8bac43fe403d5c", null ],
+    [ "LOOT_ROLL_TIMEOUT", "de/d3d/Group_8h.html#a12e64494db75f48b1977e6e070296a50", null ]
 ];

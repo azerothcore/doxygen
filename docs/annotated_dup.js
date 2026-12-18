@@ -394,6 +394,17 @@ var annotated_dup =
         [ "EnvironmentalDamageLog", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog.html", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog" ],
         [ "SpellBreakLog", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog.html", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog" ]
       ] ],
+      [ "Commentator", "d4/d9d/namespaceWorldPackets_1_1Commentator.html", [
+        [ "CommentatorEnable", "d4/db0/classWorldPackets_1_1Commentator_1_1CommentatorEnable.html", "d4/db0/classWorldPackets_1_1Commentator_1_1CommentatorEnable" ],
+        [ "CommentatorEnterInstance", "dc/d5b/classWorldPackets_1_1Commentator_1_1CommentatorEnterInstance.html", "dc/d5b/classWorldPackets_1_1Commentator_1_1CommentatorEnterInstance" ],
+        [ "CommentatorExitInstance", "d1/d20/classWorldPackets_1_1Commentator_1_1CommentatorExitInstance.html", "d1/d20/classWorldPackets_1_1Commentator_1_1CommentatorExitInstance" ],
+        [ "CommentatorGetMapInfo", "db/d3b/classWorldPackets_1_1Commentator_1_1CommentatorGetMapInfo.html", "db/d3b/classWorldPackets_1_1Commentator_1_1CommentatorGetMapInfo" ],
+        [ "CommentatorGetPlayerInfo", "d9/d1d/classWorldPackets_1_1Commentator_1_1CommentatorGetPlayerInfo.html", "d9/d1d/classWorldPackets_1_1Commentator_1_1CommentatorGetPlayerInfo" ],
+        [ "CommentatorMapInfo", "da/ddf/classWorldPackets_1_1Commentator_1_1CommentatorMapInfo.html", "da/ddf/classWorldPackets_1_1Commentator_1_1CommentatorMapInfo" ],
+        [ "CommentatorPlayerInfo", "dc/d2c/classWorldPackets_1_1Commentator_1_1CommentatorPlayerInfo.html", "dc/d2c/classWorldPackets_1_1Commentator_1_1CommentatorPlayerInfo" ],
+        [ "CommentatorStateChanged", "d5/d2c/classWorldPackets_1_1Commentator_1_1CommentatorStateChanged.html", "d5/d2c/classWorldPackets_1_1Commentator_1_1CommentatorStateChanged" ],
+        [ "InstanceKey", "d0/d2d/structWorldPackets_1_1Commentator_1_1InstanceKey.html", "d0/d2d/structWorldPackets_1_1Commentator_1_1InstanceKey" ]
+      ] ],
       [ "Guild", "dd/dcf/namespaceWorldPackets_1_1Guild.html", [
         [ "AcceptGuildInvite", "db/d7b/classWorldPackets_1_1Guild_1_1AcceptGuildInvite.html", "db/d7b/classWorldPackets_1_1Guild_1_1AcceptGuildInvite" ],
         [ "GuildAddRank", "d1/d36/classWorldPackets_1_1Guild_1_1GuildAddRank.html", "d1/d36/classWorldPackets_1_1Guild_1_1GuildAddRank" ],
@@ -1414,6 +1425,7 @@ var annotated_dup =
     [ "BoundsTrait< GameObjectModel >", "d9/dde/structBoundsTrait_3_01GameObjectModel_01_4.html", "d9/dde/structBoundsTrait_3_01GameObjectModel_01_4" ],
     [ "BoundsTrait< VMAP::GroupModel >", "df/d44/structBoundsTrait_3_01VMAP_1_1GroupModel_01_4.html", "df/d44/structBoundsTrait_3_01VMAP_1_1GroupModel_01_4" ],
     [ "BoundsTrait< VMAP::ModelSpawn * >", "d3/d48/structBoundsTrait_3_01VMAP_1_1ModelSpawn_01_5_01_4.html", "d3/d48/structBoundsTrait_3_01VMAP_1_1ModelSpawn_01_5_01_4" ],
+    [ "BrainLinkTargets", "dd/d7b/structBrainLinkTargets.html", "dd/d7b/structBrainLinkTargets" ],
     [ "brann_bronzebeard", "d2/d5e/structbrann__bronzebeard.html", "d2/d5e/structbrann__bronzebeard" ],
     [ "brd_ironhand_guardian", "d1/d5c/structbrd__ironhand__guardian.html", "d1/d5c/structbrd__ironhand__guardian" ],
     [ "BreakableCCProcTest", "d6/d11/classBreakableCCProcTest.html", "d6/d11/classBreakableCCProcTest" ],

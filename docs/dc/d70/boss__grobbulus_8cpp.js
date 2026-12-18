@@ -18,7 +18,6 @@ var boss__grobbulus_8cpp =
     ] ],
     [ "Misc", "dc/d70/boss__grobbulus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6", [
       [ "NPC_FALLOUT_SLIME", "dc/d70/boss__grobbulus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6abdefdaaa767f3271b85dae75d4a3f920", null ],
-      [ "NPC_SEWAGE_SLIME", "dc/d70/boss__grobbulus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6aec51ad24c8152f7f821576aa2fbaa5ad", null ],
       [ "NPC_STICHED_GIANT", "dc/d70/boss__grobbulus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6aabc6c3d94a26fb54873e0b776c36bfe3", null ]
     ] ],
     [ "Spells", "dc/d70/boss__grobbulus_8cpp.html#a5bd342133be8c2137b831460acc9298c", [

@@ -13,6 +13,8 @@ var dir_07fbe19a361de996bef604f9408f4a7b =
     [ "CombatLogPackets.h", "d0/d3c/CombatLogPackets_8h.html", "d0/d3c/CombatLogPackets_8h" ],
     [ "CombatPackets.cpp", "da/dad/CombatPackets_8cpp.html", null ],
     [ "CombatPackets.h", "dd/d5d/CombatPackets_8h.html", "dd/d5d/CombatPackets_8h" ],
+    [ "CommentatorPackets.cpp", "dc/d21/CommentatorPackets_8cpp.html", null ],
+    [ "CommentatorPackets.h", "d7/d82/CommentatorPackets_8h.html", "d7/d82/CommentatorPackets_8h" ],
     [ "GuildPackets.cpp", "d9/dc8/GuildPackets_8cpp.html", "d9/dc8/GuildPackets_8cpp" ],
     [ "GuildPackets.h", "d6/d77/GuildPackets_8h.html", "d6/d77/GuildPackets_8h" ],
     [ "InstancePackets.cpp", "d7/d4f/InstancePackets_8cpp.html", null ],

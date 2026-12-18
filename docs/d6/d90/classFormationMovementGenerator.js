@@ -10,6 +10,7 @@ var classFormationMovementGenerator =
     [ "MovementInform", "d6/d90/classFormationMovementGenerator.html#a19af2c1d3defef16a4b236db12a7fcc0", null ],
     [ "_angle", "d6/d90/classFormationMovementGenerator.html#adeace0a77dc204bbe9cd8df6d89b055a", null ],
     [ "_hasPredictedDestination", "d6/d90/classFormationMovementGenerator.html#a05fdd93aae459c30774cd4c7a0f80d3d", null ],
+    [ "_interrupted", "d6/d90/classFormationMovementGenerator.html#a39eda71d44843477c6d4bdcf972dc0de", null ],
     [ "_isMoving", "d6/d90/classFormationMovementGenerator.html#af308a03f24aac15b1832baf4700c3be5", null ],
     [ "_lastLeaderPosition", "d6/d90/classFormationMovementGenerator.html#aedabbdde3802a2c1b8bed5eaaade6b73", null ],
     [ "_lastLeaderSplineID", "d6/d90/classFormationMovementGenerator.html#afd67a9517a09f47f0e787205d1e62f18", null ],
@@ -17,5 +18,8 @@ var classFormationMovementGenerator =
     [ "_point1", "d6/d90/classFormationMovementGenerator.html#a8813222ca1a47df05cdb34f44ebde1b6", null ],
     [ "_point2", "d6/d90/classFormationMovementGenerator.html#a559314d339f9850b33c1717401228eb3", null ],
     [ "_range", "d6/d90/classFormationMovementGenerator.html#a7559e40788b0333a4b50e09e5fa8b769", null ],
-    [ "FORMATION_MOVEMENT_INTERVAL", "d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765", null ]
+    [ "FORMATION_MOVEMENT_INTERVAL", "d6/d90/classFormationMovementGenerator.html#ac5f36d0f2f2bb73b87b991a78c650765", null ],
+    [ "FORMATION_PREDICTION_TIME", "d6/d90/classFormationMovementGenerator.html#a1b782ce994a7bdc7db514a595ba6c212", null ],
+    [ "FORMATION_RUN_SPEED_CAP", "d6/d90/classFormationMovementGenerator.html#a9f45fa95eda6acbfb81ecf8b74ab0dca", null ],
+    [ "FORMATION_RUN_THRESHOLD", "d6/d90/classFormationMovementGenerator.html#a1655137d36b401d7b71823fb2590699e", null ]
 ];

@@ -22,6 +22,8 @@ var classCharacterCache =
     [ "instance", "d4/d8b/classCharacterCache.html#a4d7b41878ea4085e99b1445f27c0cdf3", null ],
     [ "LoadCharacterCacheStorage", "d4/d8b/classCharacterCache.html#ab2c07b0f89d63fe7b2299f662047746d", null ],
     [ "RefreshCacheEntry", "d4/d8b/classCharacterCache.html#ad647d2194545d5dff7b64b0689d7f396", null ],
+    [ "ReleaseCharacterName", "d4/d8b/classCharacterCache.html#aca19fbfa738830ab894214c5f09657fc", null ],
+    [ "ReserveCharacterName", "d4/d8b/classCharacterCache.html#a58faa27f276f555fb0c9081974740fb4", null ],
     [ "UpdateCharacterAccountId", "d4/d8b/classCharacterCache.html#a32f75f25d684f979275dc6cf9d0760c2", null ],
     [ "UpdateCharacterArenaTeamId", "d4/d8b/classCharacterCache.html#accaa1a6c032060efdde68d260f081998", null ],
     [ "UpdateCharacterData", "d4/d8b/classCharacterCache.html#a6a500447fdfdce25af8c7e23099613f0", null ],

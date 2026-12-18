@@ -137,6 +137,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a07031e5cff28553e33d98140847b9e0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae1f77934c26f325f403a967016a2125b" id="r_ae1f77934c26f325f403a967016a2125b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a> const *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d1c/classPreparedStatementTask.html#ae1f77934c26f325f403a967016a2125b">GetStatementForTest</a> () const</td></tr>
 <tr class="separator:ae1f77934c26f325f403a967016a2125b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab617bb336a1ffd20ddfedf8b4c010b3d" id="r_ab617bb336a1ffd20ddfedf8b4c010b3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d1c/classPreparedStatementTask.html#ab617bb336a1ffd20ddfedf8b4c010b3d">SetResultForTest</a> (<a class="el" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> result)</td></tr>
+<tr class="separator:ab617bb336a1ffd20ddfedf8b4c010b3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classSQLOperation"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classSQLOperation')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../da/d08/classSQLOperation.html">SQLOperation</a></td></tr>
 <tr class="memitem:a0f69657715b7d24458227b22a3b40b1a inherit pub_methods_classSQLOperation" id="r_a0f69657715b7d24458227b22a3b40b1a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d08/classSQLOperation.html#a0f69657715b7d24458227b22a3b40b1a">SQLOperation</a> ()=default</td></tr>
 <tr class="separator:a0f69657715b7d24458227b22a3b40b1a inherit pub_methods_classSQLOperation"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -199,11 +201,11 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   73</span>        <a class="code hl_variable" href="../../d2/d1c/classPreparedStatementTask.html#a841a7aefd9ea58a76cead1da65a786b2">m_result</a> = <span class="keyword">new</span> <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a1b3aab1f5d953820d83af94034da3da2">PreparedQueryResultPromise</a>();</div>
 <div class="line"><span class="lineno">   74</span>}</div>
 <div class="ttc" id="aDatabaseEnvFwd_8h_html_a1b3aab1f5d953820d83af94034da3da2"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a1b3aab1f5d953820d83af94034da3da2">PreparedQueryResultPromise</a></div><div class="ttdeci">std::promise&lt; PreparedQueryResult &gt; PreparedQueryResultPromise</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:47</div></div>
-<div class="ttc" id="aclassPreparedStatementTask_html_a7c2841b7638c42caa4e8c1116110f8a3"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#a7c2841b7638c42caa4e8c1116110f8a3">PreparedStatementTask::m_has_result</a></div><div class="ttdeci">bool m_has_result</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:181</div></div>
-<div class="ttc" id="aclassPreparedStatementTask_html_a841a7aefd9ea58a76cead1da65a786b2"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#a841a7aefd9ea58a76cead1da65a786b2">PreparedStatementTask::m_result</a></div><div class="ttdeci">PreparedQueryResultPromise * m_result</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:182</div></div>
-<div class="ttc" id="aclassPreparedStatementTask_html_aba9082a717729915a4e4d640220a49d2"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#aba9082a717729915a4e4d640220a49d2">PreparedStatementTask::m_stmt</a></div><div class="ttdeci">PreparedStatementBase * m_stmt</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:180</div></div>
+<div class="ttc" id="aclassPreparedStatementTask_html_a7c2841b7638c42caa4e8c1116110f8a3"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#a7c2841b7638c42caa4e8c1116110f8a3">PreparedStatementTask::m_has_result</a></div><div class="ttdeci">bool m_has_result</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:182</div></div>
+<div class="ttc" id="aclassPreparedStatementTask_html_a841a7aefd9ea58a76cead1da65a786b2"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#a841a7aefd9ea58a76cead1da65a786b2">PreparedStatementTask::m_result</a></div><div class="ttdeci">PreparedQueryResultPromise * m_result</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:183</div></div>
+<div class="ttc" id="aclassPreparedStatementTask_html_aba9082a717729915a4e4d640220a49d2"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html#aba9082a717729915a4e4d640220a49d2">PreparedStatementTask::m_stmt</a></div><div class="ttdeci">PreparedStatementBase * m_stmt</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:181</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00181">m_has_result</a>, and <a class="el" href="../../#l00182">m_result</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00182">m_has_result</a>, and <a class="el" href="../../#l00183">m_result</a>.</p>
 
 </div>
 </div>
@@ -236,7 +238,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   81</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d2/d1c/classPreparedStatementTask.html#a841a7aefd9ea58a76cead1da65a786b2">m_result</a>;</div>
 <div class="line"><span class="lineno">   82</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00181">m_has_result</a>, <a class="el" href="../../#l00182">m_result</a>, and <a class="el" href="../../#l00180">m_stmt</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00182">m_has_result</a>, <a class="el" href="../../#l00183">m_result</a>, and <a class="el" href="../../#l00181">m_stmt</a>.</p>
 
 </div>
 </div>
@@ -289,7 +291,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassPreparedResultSet_html_aa4743826c5cb07b21a5a114b2d9da2e6"><div class="ttname"><a href="../../d0/dad/classPreparedResultSet.html#aa4743826c5cb07b21a5a114b2d9da2e6">PreparedResultSet::GetRowCount</a></div><div class="ttdeci">uint64 GetRowCount() const</div><div class="ttdef"><b>Definition</b> QueryResult.h:105</div></div>
 <div class="ttc" id="aclassSQLOperation_html_adf322db48064fcf4528f713f857f1b40"><div class="ttname"><a href="../../da/d08/classSQLOperation.html#adf322db48064fcf4528f713f857f1b40">SQLOperation::m_conn</a></div><div class="ttdeci">MySQLConnection * m_conn</div><div class="ttdef"><b>Definition</b> SQLOperation.h:56</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00182">MySQLConnection::Execute()</a>, <a class="el" href="../../#l00105">PreparedResultSet::GetRowCount()</a>, <a class="el" href="../../#l00056">SQLOperation::m_conn</a>, <a class="el" href="../../#l00181">m_has_result</a>, <a class="el" href="../../#l00182">m_result</a>, <a class="el" href="../../#l00180">m_stmt</a>, and <a class="el" href="../../#l00325">MySQLConnection::Query()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00182">MySQLConnection::Execute()</a>, <a class="el" href="../../#l00105">PreparedResultSet::GetRowCount()</a>, <a class="el" href="../../#l00056">SQLOperation::m_conn</a>, <a class="el" href="../../#l00182">m_has_result</a>, <a class="el" href="../../#l00183">m_result</a>, <a class="el" href="../../#l00181">m_stmt</a>, and <a class="el" href="../../#l00325">MySQLConnection::Query()</a>.</p>
 
 </div>
 </div>
@@ -344,6 +346,33 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">  177</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d1c/classPreparedStatementTask.html#aba9082a717729915a4e4d640220a49d2">m_stmt</a>; }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ab617bb336a1ffd20ddfedf8b4c010b3d" name="ab617bb336a1ffd20ddfedf8b4c010b3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab617bb336a1ffd20ddfedf8b4c010b3d">&#9670;&#160;</a></span>SetResultForTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PreparedStatementTask::SetResultForTest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a>&#160;</td>
+          <td class="paramname"><em>result</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  178</span>{ <a class="code hl_variable" href="../../d2/d1c/classPreparedStatementTask.html#a841a7aefd9ea58a76cead1da65a786b2">m_result</a>-&gt;set_value(std::move(result)); }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -430,7 +459,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d2/d1c/classPreparedStatementTask.html">PreparedStatementTask</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 12:17:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 11:55:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
