@@ -1,5 +1,7 @@
 var NAVTREEINDEX100 =
 {
+"d3/d32/boss__yoggsaron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a399f435f01db5b6781c8ab55b185c10b":[8,0,0,0,1,3,5,9,2,13,48,27],
+"d3/d32/boss__yoggsaron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a3d6aaca72ce1c9989df53cdba6145162":[8,0,0,0,1,3,5,9,2,13,48,29],
 "d3/d32/boss__yoggsaron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a435e4dde2b1557a4594e2f7b83a718d8":[8,0,0,0,1,3,5,9,2,13,48,22],
 "d3/d32/boss__yoggsaron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a49e9e56a9157f50f5201c2f11d026cb8":[8,0,0,0,1,3,5,9,2,13,48,6],
 "d3/d32/boss__yoggsaron_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6469a42b600da5917faadb514176fda7":[8,0,0,0,1,3,5,9,2,13,48,1],
@@ -215,10 +217,10 @@ var NAVTREEINDEX100 =
 "d3/d37/SpellProcArcanePotencyTest_8cpp.html#ae2b9e360834e97f1938218405f9632c5":[8,0,0,0,2,2,0,18,14,5],
 "d3/d37/SpellProcArcanePotencyTest_8cpp.html#ae2c75192be295f76f95c1d28cb599452":[8,0,0,0,2,2,0,18,14,19],
 "d3/d37/SpellProcArcanePotencyTest_8cpp.html#ae68d06799176ab8a4d7a6b42fc3e0b34":[8,0,0,0,2,2,0,18,14,22],
-"d3/d37/classspell__azjol__nerub__pound.html":[7,0,2728],
-"d3/d37/classspell__azjol__nerub__pound.html#a10cb03ba6175f48b0ccaf69ec90e8f50":[7,0,2728,2],
-"d3/d37/classspell__azjol__nerub__pound.html#ad53341842455d98722c03318dd80fb94":[7,0,2728,1],
-"d3/d37/classspell__azjol__nerub__pound.html#aeddfd61eab5aa077ca07a924ec491285":[7,0,2728,0],
+"d3/d37/classspell__azjol__nerub__pound.html":[7,0,2731],
+"d3/d37/classspell__azjol__nerub__pound.html#a10cb03ba6175f48b0ccaf69ec90e8f50":[7,0,2731,2],
+"d3/d37/classspell__azjol__nerub__pound.html#ad53341842455d98722c03318dd80fb94":[7,0,2731,1],
+"d3/d37/classspell__azjol__nerub__pound.html#aeddfd61eab5aa077ca07a924ec491285":[7,0,2731,0],
 "d3/d39/structboss__quartermaster__zigris.html":[7,0,684],
 "d3/d39/structboss__quartermaster__zigris.html#a1d2f68327cc9b88fdd82d44ac8446d57":[7,0,684,0],
 "d3/d39/structboss__quartermaster__zigris.html#a25335533bc43171687e03f1ed22d4fb3":[7,0,684,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX100 =
 "d3/d3c/player__scripts_8cpp.html":[8,0,0,0,1,3,10,15],
 "d3/d3c/player__scripts_8cpp.html#a1f476a8466c12651b57fd55bf13b9617":[8,0,0,0,1,3,10,15,2],
 "d3/d3c/player__scripts_8cpp.html#a6d8279401bbf1ce28fa9c35fbcf1970c":[8,0,0,0,1,3,10,15,1],
-"d3/d3c/player__scripts_8cpp.html#a6d8279401bbf1ce28fa9c35fbcf1970cacdd3122055e667091697fd808a284aba":[8,0,0,0,1,3,10,15,1,0],
-"d3/d3c/structnpc__freed__protodrake_1_1npc__freed__protodrakeAI.html":[7,0,1846,0],
-"d3/d3c/structnpc__freed__protodrake_1_1npc__freed__protodrakeAI.html#a9e80808035be749c87a1170f37ac3daf":[7,0,1846,0,0]
+"d3/d3c/player__scripts_8cpp.html#a6d8279401bbf1ce28fa9c35fbcf1970cacdd3122055e667091697fd808a284aba":[8,0,0,0,1,3,10,15,1,0]
 };

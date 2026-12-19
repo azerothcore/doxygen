@@ -82,7 +82,6 @@ var classCreature =
     [ "GetPetAutoSpellOnPos", "db/dd5/classCreature.html#acc2c5f7925a968c540b54b5f126a0f7d", null ],
     [ "GetPetAutoSpellSize", "db/dd5/classCreature.html#a0aa6b0526eeec473ca465cf4a1c23b31", null ],
     [ "GetPlayerDamageReq", "db/dd5/classCreature.html#ad3e387db7e6a51869beeffffaf946619", null ],
-    [ "GetRandomId", "db/dd5/classCreature.html#ace7a995ef7043c3b89c5fee2ad9ccb6f", null ],
     [ "GetReactState", "db/dd5/classCreature.html#ac8053a37866fdc948648683c358498a3", null ],
     [ "GetRespawnDelay", "db/dd5/classCreature.html#a989aa9d63c9e511f577bdae373cb211c", null ],
     [ "GetRespawnPosition", "db/dd5/classCreature.html#a17fde890b43973dab12d5b894fb333ee", null ],

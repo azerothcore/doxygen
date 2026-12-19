@@ -4700,6 +4700,9 @@ var hierarchy =
       [ "GameObjectData", "df/dd2/structGameObjectData.html", null ]
     ] ],
     [ "SpawnedPoolData", "d6/d09/classSpawnedPoolData.html", null ],
+    [ "SpawnEntryChoice", "d3/d71/structSpawnEntryChoice.html", null ],
+    [ "SpawnGroupEntryLimit", "df/d06/structSpawnGroupEntryLimit.html", null ],
+    [ "SpawnGroupRollData", "df/d01/structSpawnGroupRollData.html", null ],
     [ "SpawnGroupTemplateData", "dc/d34/structSpawnGroupTemplateData.html", null ],
     [ "SpawnSpells", "da/d7e/structSpawnSpells.html", null ],
     [ "SpectralBlastCheck", "d7/d55/classSpectralBlastCheck.html", null ],

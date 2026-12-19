@@ -247,7 +247,7 @@ var NAVTREEINDEX65 =
 "d2/d4b/classPlayer.html#affc0664ca9876d363ee641e2ce98bba0":[7,0,2457,1040],
 "d2/d4b/classPlayer.html#affc4b060ef3294d9bcdf34623ccd5ecb":[7,0,2457,458],
 "d2/d4b/classPlayer.html#affdbd69b2c33a4a6123e764703b6bd57":[7,0,2457,1073],
-"d2/d4b/classSuckBackEvent.html":[7,0,4611],
-"d2/d4b/classSuckBackEvent.html#a4d8bc09803f7786022c1836457ded488":[7,0,4611,3],
-"d2/d4b/classSuckBackEvent.html#a6525e2aefec2680fde20e27ebf962f4c":[7,0,4611,0]
+"d2/d4b/classSuckBackEvent.html":[7,0,4614],
+"d2/d4b/classSuckBackEvent.html#a4d8bc09803f7786022c1836457ded488":[7,0,4614,3],
+"d2/d4b/classSuckBackEvent.html#a6525e2aefec2680fde20e27ebf962f4c":[7,0,4614,0]
 };

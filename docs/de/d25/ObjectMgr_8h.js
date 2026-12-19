@@ -84,6 +84,7 @@ var ObjectMgr_8h =
     [ "QuestRequestItemsLocaleContainer", "de/d25/ObjectMgr_8h.html#ade636c996e1ed5d559a29d117c73c75f", null ],
     [ "ScriptMap", "de/d25/ObjectMgr_8h.html#a260daf2379f66c27770f8fdc2e527bce", null ],
     [ "ScriptMapMap", "de/d25/ObjectMgr_8h.html#aa132ba0e71cb8e912545ffd9a6ee5b16", null ],
+    [ "SpawnEntryContainer", "de/d25/ObjectMgr_8h.html#adb327991c6cf81e51b7c76e4a70559e6", null ],
     [ "SpawnGroupDataContainer", "de/d25/ObjectMgr_8h.html#ad1103677498d37a9ec53288ef573bde7", null ],
     [ "SpawnGroupLinkContainer", "de/d25/ObjectMgr_8h.html#a18f011003cb13fbe968e6a2ede3e64d3", null ],
     [ "SpellClickInfoContainer", "de/d25/ObjectMgr_8h.html#a8238b7ead47eff1d337db6553f15e438", null ],

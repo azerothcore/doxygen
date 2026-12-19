@@ -1,9 +1,9 @@
 var NAVTREEINDEX50 =
 {
-"d1/de2/classspell__magtheridon__blaze.html":[7,0,3701],
-"d1/de2/classspell__magtheridon__blaze.html#a287bff28e57a86f0176921500de78fa9":[7,0,3701,1],
-"d1/de2/classspell__magtheridon__blaze.html#ad5fb101794dfdef0c08551dd9397b965":[7,0,3701,2],
-"d1/de2/classspell__magtheridon__blaze.html#af0841e5c67c981b792a8d8f0d0d18edc":[7,0,3701,0],
+"d1/de2/classspell__magtheridon__blaze.html":[7,0,3704],
+"d1/de2/classspell__magtheridon__blaze.html#a287bff28e57a86f0176921500de78fa9":[7,0,3704,1],
+"d1/de2/classspell__magtheridon__blaze.html#ad5fb101794dfdef0c08551dd9397b965":[7,0,3704,2],
+"d1/de2/classspell__magtheridon__blaze.html#af0841e5c67c981b792a8d8f0d0d18edc":[7,0,3704,0],
 "d1/de2/structSelectableAI.html":[7,0,2610],
 "d1/de2/structSelectableAI.html#af34ed4ae0c831a3dd41585704488528f":[7,0,2610,0],
 "d1/de4/SteadyTimer_8h.html":[8,0,0,0,0,0,7],

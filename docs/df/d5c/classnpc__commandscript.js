@@ -2,6 +2,7 @@ var classnpc__commandscript =
 [
     [ "npc_commandscript", "df/d5c/classnpc__commandscript.html#aa8896b4302ed0626d0ae02d218a9a36e", null ],
     [ "GetCommands", "df/d5c/classnpc__commandscript.html#ad789c3fb6523abddf4d07d38952e04a8", null ],
+    [ "GetSpawnEntriesString", "df/d5c/classnpc__commandscript.html#ae45a0f52ba3c6cb3de3ab6ea006584f6", null ],
     [ "HandleNpcAddCommand", "df/d5c/classnpc__commandscript.html#a24d43a72ee428246de161ec13ab18a24", null ],
     [ "HandleNpcAddFormationCommand", "df/d5c/classnpc__commandscript.html#a0b63867896d7979cd73016b499d2b0b4", null ],
     [ "HandleNpcAddMoveCommand", "df/d5c/classnpc__commandscript.html#aebdf52c0354ed5f4c951c67d093c175a", null ],

@@ -1,7 +1,11 @@
 var SpawnData_8h =
 [
     [ "SpawnGroupTemplateData", "dc/d34/structSpawnGroupTemplateData.html", "dc/d34/structSpawnGroupTemplateData" ],
+    [ "SpawnEntryChoice", "d3/d71/structSpawnEntryChoice.html", "d3/d71/structSpawnEntryChoice" ],
+    [ "SpawnGroupEntryLimit", "df/d06/structSpawnGroupEntryLimit.html", "df/d06/structSpawnGroupEntryLimit" ],
+    [ "SpawnGroupRollData", "df/d01/structSpawnGroupRollData.html", "df/d01/structSpawnGroupRollData" ],
     [ "SpawnData", "d7/dc4/structSpawnData.html", "d7/dc4/structSpawnData" ],
+    [ "SpawnEntryList", "da/dab/SpawnData_8h.html#a7180269ff82c4ef7a599bdba514940e7", null ],
     [ "SpawnGroupFlags", "da/dab/SpawnData_8h.html#a4d92d9f9c1ddb3ba951f249d8c3a9567", [
       [ "SPAWNGROUP_FLAG_NONE", "da/dab/SpawnData_8h.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a8e60132edd361c998c88ad58f487ff01", null ],
       [ "SPAWNGROUP_FLAG_SYSTEM", "da/dab/SpawnData_8h.html#a4d92d9f9c1ddb3ba951f249d8c3a9567ac7f000051c11e8e64e44d8e559df0769", null ],
