@@ -23,6 +23,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "LFGPacketsTest.cpp", "d6/da7/LFGPacketsTest_8cpp.html", "d6/da7/LFGPacketsTest_8cpp" ],
     [ "MultiLineNotificationTest.cpp", "da/d13/MultiLineNotificationTest_8cpp.html", "da/d13/MultiLineNotificationTest_8cpp" ],
     [ "OpcodeProcessingPlaceTest.cpp", "dc/d85/OpcodeProcessingPlaceTest_8cpp.html", "dc/d85/OpcodeProcessingPlaceTest_8cpp" ],
+    [ "PartyMemberAurasTest.cpp", "d3/d3f/PartyMemberAurasTest_8cpp.html", "d3/d3f/PartyMemberAurasTest_8cpp" ],
     [ "PetAbandonTest.cpp", "d7/d21/PetAbandonTest_8cpp.html", "d7/d21/PetAbandonTest_8cpp" ],
     [ "PetitionDeclineTest.cpp", "db/d55/PetitionDeclineTest_8cpp.html", "db/d55/PetitionDeclineTest_8cpp" ],
     [ "PreLoginDeadlineTest.cpp", "d3/def/PreLoginDeadlineTest_8cpp.html", "d3/def/PreLoginDeadlineTest_8cpp" ],

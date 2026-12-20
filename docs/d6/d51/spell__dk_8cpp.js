@@ -123,6 +123,8 @@ var spell__dk_8cpp =
       [ "SPELL_DK_RAISE_ALLY", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a7befee8ae802023214e825bee24cee5e", null ],
       [ "SPELL_DK_THRASH", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499ad63b26e058e867260272f56ddfaefd5e", null ],
       [ "SPELL_GHOUL_FRENZY", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a2fdf938edf5866750c211e24220b701b", null ],
+      [ "SPELL_HEROIC_PRESENCE", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a0e86f8d0f5332430ebdff34f7331b4bd", null ],
+      [ "SPELL_HEROIC_PRESENCE_CASTER", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a358a91c30cb130027998137c2cf80c3a", null ],
       [ "SPELL_DK_ACCLIMATION_HOLY", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a44dc7d3548dcb56ee64bcb12399b3874", null ],
       [ "SPELL_DK_ACCLIMATION_FIRE", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a6959b89695e6e77debcf697f5c6e22d7", null ],
       [ "SPELL_DK_ACCLIMATION_FROST", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a0e905428a77027e072c86bdc000d97e7", null ],

@@ -240,7 +240,7 @@ var searchData=
   ['equipmentset_237',['EquipmentSet',['../d8/db8/structEquipmentSet.html#acd3085c12c795daceae86e94448109e2',1,'EquipmentSet']]],
   ['equipnewitem_238',['EquipNewItem',['../d2/d4b/classPlayer.html#a564781803e58ff345637b0c236fcb27f',1,'Player']]],
   ['equippedok_239',['EquippedOk',['../d3/da1/npc__professions_8cpp.html#a83b511800a09185fd7b8fb1c1b132b34',1,'npc_professions.cpp']]],
-  ['erase_240',['erase',['../d6/df5/classSummonList.html#a1a260f35364d52e5b99684c8b7392a4c',1,'SummonList::erase()'],['../d3/dcf/classDataMap.html#a2c7b450c8781824135765e5d82b0272e',1,'DataMap::Erase()']]],
+  ['erase_240',['erase',['../d3/dcf/classDataMap.html#a2c7b450c8781824135765e5d82b0272e',1,'DataMap::Erase()'],['../d6/df5/classSummonList.html#a1a260f35364d52e5b99684c8b7392a4c',1,'SummonList::erase()']]],
   ['erasecooldown_241',['EraseCooldown',['../de/d60/classSpellHistory.html#ada4c972f70af5c0d9a0eeaf4e0043f2b',1,'SpellHistory']]],
   ['eraseif_242',['EraseIf',['../d0/d65/namespaceAcore_1_1Containers.html#a7821713bb3723db62da8a4d0e3711407',1,'Acore::Containers']]],
   ['error_243',['Error',['../d3/d0b/namespaceAcore.html#af222a0bd205c0bcecd8a7b6554137e33',1,'Acore']]],

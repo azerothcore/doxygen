@@ -7,6 +7,7 @@ var classAuraApplication =
     [ "BuildUpdatePacket", "d1/d61/classAuraApplication.html#a4af52f837bff39572c28eea21ccb6b80", null ],
     [ "ClientUpdate", "d1/d61/classAuraApplication.html#a45c36a5104886209be9fb1819924f106", null ],
     [ "GetBase", "d1/d61/classAuraApplication.html#a9b6b06314c8c0314cfb8e19ec4e27bfd", null ],
+    [ "GetClientFlags", "d1/d61/classAuraApplication.html#a11c3cf0cfd33d503437607954775641d", null ],
     [ "GetEffectMask", "d1/d61/classAuraApplication.html#a5f37e8e4c660272fa2e73721604b7e97", null ],
     [ "GetEffectsToApply", "d1/d61/classAuraApplication.html#a9b66fdf7b8a011b63cd94f426ecb341e", null ],
     [ "GetFlags", "d1/d61/classAuraApplication.html#a80edba10757210f81008b866c8107e58", null ],

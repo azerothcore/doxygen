@@ -1,7 +1,9 @@
 var SpellAuraDefines_8h =
 [
+    [ "PartyMemberAura", "d8/d8d/structPartyMemberAura.html", "d8/d8d/structPartyMemberAura" ],
     [ "MAX_AURAS", "da/d2d/SpellAuraDefines_8h.html#a4c7deb1171a45d3528d20c5534828707", null ],
     [ "MAX_AURAS_GROUP_UPDATE", "da/d2d/SpellAuraDefines_8h.html#a4046efbd079b39c52565dcb904f27faa", null ],
+    [ "PartyMemberAuraList", "da/d2d/SpellAuraDefines_8h.html#ac0e609d4e3fa842447bd11c70ab98651", null ],
     [ "AURA_FLAGS", "da/d2d/SpellAuraDefines_8h.html#ab37150561c6522271a12b3ea9778fe24", [
       [ "AFLAG_NONE", "da/d2d/SpellAuraDefines_8h.html#ab37150561c6522271a12b3ea9778fe24a8164f31786209a706f519d4e4256d66f", null ],
       [ "AFLAG_EFF_INDEX_0", "da/d2d/SpellAuraDefines_8h.html#ab37150561c6522271a12b3ea9778fe24af3085799aaa478421d8d1f8d4c90e52b", null ],
@@ -361,5 +363,6 @@ var SpellAuraDefines_8h =
     [ "DAMAGE_ABSORB_TYPE", "da/d2d/SpellAuraDefines_8h.html#a25364928f2fb1ad862c0d4d7a278d355", [
       [ "ALL_DAMAGE_ABSORB", "da/d2d/SpellAuraDefines_8h.html#a25364928f2fb1ad862c0d4d7a278d355a1b373482aef2f844cf710d87d64b32d3", null ],
       [ "ONLY_MAGIC_ABSORB", "da/d2d/SpellAuraDefines_8h.html#a25364928f2fb1ad862c0d4d7a278d355a827eb3214b001a19bf1c47b442943648", null ]
-    ] ]
+    ] ],
+    [ "PARTY_MEMBER_AURA_UNKNOWN", "da/d2d/SpellAuraDefines_8h.html#af1f519c2ba477ee12ba5f2ac41fa3090", null ]
 ];

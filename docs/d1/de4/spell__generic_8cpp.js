@@ -320,6 +320,10 @@ var spell__generic_8cpp =
     [ "HeartFood", "d1/de4/spell__generic_8cpp.html#ae8576a41431a98496006b37dcdb6480b", [
       [ "SPELL_VISUAL_KIT_HEART_EMOTE", "d1/de4/spell__generic_8cpp.html#ae8576a41431a98496006b37dcdb6480ba3aa924d3f78dabe0929356e1b7a92389", null ]
     ] ],
+    [ "HeroicPresence", "d1/de4/spell__generic_8cpp.html#a4ffe4ad6b1e793709531ce0c0501f825", [
+      [ "SPELL_HEROIC_PRESENCE", "d1/de4/spell__generic_8cpp.html#a4ffe4ad6b1e793709531ce0c0501f825a0e86f8d0f5332430ebdff34f7331b4bd", null ],
+      [ "SPELL_HEROIC_PRESENCE_CASTER", "d1/de4/spell__generic_8cpp.html#a4ffe4ad6b1e793709531ce0c0501f825a358a91c30cb130027998137c2cf80c3a", null ]
+    ] ],
     [ "HolidayFoodBuffEnum", "d1/de4/spell__generic_8cpp.html#a83a98052375575fe13836138a6134720", [
       [ "SPELL_WELL_FED", "d1/de4/spell__generic_8cpp.html#a83a98052375575fe13836138a6134720a5e004e090ce4bb16a1328cc8423247ae", null ]
     ] ],

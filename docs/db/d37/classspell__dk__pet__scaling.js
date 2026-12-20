@@ -2,6 +2,7 @@ var classspell__dk__pet__scaling =
 [
     [ "CalcPeriodic", "db/d37/classspell__dk__pet__scaling.html#a330ab5ee4c9b16928b3fae701c80acd4", null ],
     [ "CalculateHasteAmount", "db/d37/classspell__dk__pet__scaling.html#a75d428e0b3619d53bd9436712d2e394e", null ],
+    [ "CalculateHitAmount", "db/d37/classspell__dk__pet__scaling.html#adaa9e32ad64b6919e92f90e01a60eae7", null ],
     [ "CalculateSPAmount", "db/d37/classspell__dk__pet__scaling.html#a81805b43a47065281f83889d8be95c54", null ],
     [ "CalculateStatAmount", "db/d37/classspell__dk__pet__scaling.html#a763276aaa00bb6953e0b52118662e7a8", null ],
     [ "HandleEffectApply", "db/d37/classspell__dk__pet__scaling.html#ad5595d4a32336568ac143e1ee1823ab3", null ],

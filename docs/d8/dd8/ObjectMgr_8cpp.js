@@ -1,5 +1,6 @@
 var ObjectMgr_8cpp =
 [
+    [ "ObjectMgr::NameValidationRegexContainer", "d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html", "d0/d8d/structObjectMgr_1_1NameValidationRegexContainer" ],
     [ "LanguageType", "d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34", [
       [ "LT_BASIC_LATIN", "d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5", null ],
       [ "LT_EXTENDEN_LATIN", "d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8", null ],

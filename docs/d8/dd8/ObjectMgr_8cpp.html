@@ -107,6 +107,7 @@ $(document).ready(function(){initNavTree('d8/dd8/ObjectMgr_8cpp.html','../../');
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
@@ -151,11 +152,17 @@ $(document).ready(function(){initNavTree('d8/dd8/ObjectMgr_8cpp.html','../../');
 <code>#include &quot;<a class="el" href="../../">Util.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Vehicle.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
-<code>#include &lt;boost/algorithm/string.hpp&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;boost/regex.hpp&gt;</code><br />
 <code>#include &lt;numeric&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html">ObjectMgr::NameValidationRegexContainer</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
 <tr class="memitem:ada735c6d6b04a8714b2751f0c4053e34" id="r_ada735c6d6b04a8714b2751f0c4053e34"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34">LanguageType</a> { <br />
@@ -239,18 +246,18 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40" name="ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40"></a>LT_EAST_ASIA&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c" name="ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c"></a>LT_ANY&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno"> 9605</span>{</div>
-<div class="line"><span class="lineno"> 9606</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a>    = 0x0000,</div>
-<div class="line"><span class="lineno"> 9607</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a> = 0x0001,</div>
-<div class="line"><span class="lineno"> 9608</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>       = 0x0002,</div>
-<div class="line"><span class="lineno"> 9609</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>      = 0x0004,</div>
-<div class="line"><span class="lineno"> 9610</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>            = 0xFFFF</div>
-<div class="line"><span class="lineno"> 9611</span>};</div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a></div><div class="ttdeci">@ LT_ANY</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9610</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a></div><div class="ttdeci">@ LT_EXTENDEN_LATIN</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9607</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a></div><div class="ttdeci">@ LT_EAST_ASIA</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9609</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a></div><div class="ttdeci">@ LT_BASIC_LATIN</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9606</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a></div><div class="ttdeci">@ LT_CYRILLIC</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9608</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 9773</span>{</div>
+<div class="line"><span class="lineno"> 9774</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a>    = 0x0000,</div>
+<div class="line"><span class="lineno"> 9775</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a> = 0x0001,</div>
+<div class="line"><span class="lineno"> 9776</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>       = 0x0002,</div>
+<div class="line"><span class="lineno"> 9777</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>      = 0x0004,</div>
+<div class="line"><span class="lineno"> 9778</span>    <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>            = 0xFFFF</div>
+<div class="line"><span class="lineno"> 9779</span>};</div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a></div><div class="ttdeci">@ LT_ANY</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9778</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a></div><div class="ttdeci">@ LT_EXTENDEN_LATIN</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9775</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a></div><div class="ttdeci">@ LT_EAST_ASIA</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9777</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a></div><div class="ttdeci">@ LT_BASIC_LATIN</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9774</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a></div><div class="ttdeci">@ LT_CYRILLIC</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9776</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -294,16 +301,16 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7765</span>{</div>
-<div class="line"><span class="lineno"> 7766</span>    <span class="keywordflow">if</span> (dataN &lt;= (<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a> - <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a5f69ecdd2ac916f689d75e1aa3b3a24d">UNIT_STAND_STATE_SIT_LOW_CHAIR</a>))</div>
-<div class="line"><span class="lineno"> 7767</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 7768</span> </div>
-<div class="line"><span class="lineno"> 7769</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but correct chair height in range 0..{}.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 7770</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a> - <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a5f69ecdd2ac916f689d75e1aa3b3a24d">UNIT_STAND_STATE_SIT_LOW_CHAIR</a>);</div>
-<div class="line"><span class="lineno"> 7771</span> </div>
-<div class="line"><span class="lineno"> 7772</span>    <span class="comment">// prevent client and server unexpected work</span></div>
-<div class="line"><span class="lineno"> 7773</span>    <span class="keyword">const_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&amp;<span class="keyword">&gt;</span>(dataN) = 0;</div>
-<div class="line"><span class="lineno"> 7774</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 7786</span>{</div>
+<div class="line"><span class="lineno"> 7787</span>    <span class="keywordflow">if</span> (dataN &lt;= (<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a> - <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a5f69ecdd2ac916f689d75e1aa3b3a24d">UNIT_STAND_STATE_SIT_LOW_CHAIR</a>))</div>
+<div class="line"><span class="lineno"> 7788</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 7789</span> </div>
+<div class="line"><span class="lineno"> 7790</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but correct chair height in range 0..{}.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 7791</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a> - <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a5f69ecdd2ac916f689d75e1aa3b3a24d">UNIT_STAND_STATE_SIT_LOW_CHAIR</a>);</div>
+<div class="line"><span class="lineno"> 7792</span> </div>
+<div class="line"><span class="lineno"> 7793</span>    <span class="comment">// prevent client and server unexpected work</span></div>
+<div class="line"><span class="lineno"> 7794</span>    <span class="keyword">const_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&amp;<span class="keyword">&gt;</span>(dataN) = 0;</div>
+<div class="line"><span class="lineno"> 7795</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a12c50220041ceecc2aa5e9a33c9f7305">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SIT_HIGH_CHAIR</div><div class="ttdef"><b>Definition</b> UnitDefines.h:41</div></div>
@@ -311,7 +318,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00034">GameObjectTemplate::type</a>, <a class="el" href="../../#l00041">UNIT_STAND_STATE_SIT_HIGH_CHAIR</a>, and <a class="el" href="../../#l00039">UNIT_STAND_STATE_SIT_LOW_CHAIR</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -354,18 +361,18 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7786</span>{</div>
-<div class="line"><span class="lineno"> 7787</span>    <span class="comment">// 0/1 correct values</span></div>
-<div class="line"><span class="lineno"> 7788</span>    <span class="keywordflow">if</span> (dataN &lt;= 1)</div>
-<div class="line"><span class="lineno"> 7789</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 7790</span> </div>
-<div class="line"><span class="lineno"> 7791</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but expected boolean (0/1) consumable field value.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 7792</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN);</div>
-<div class="line"><span class="lineno"> 7793</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 7807</span>{</div>
+<div class="line"><span class="lineno"> 7808</span>    <span class="comment">// 0/1 correct values</span></div>
+<div class="line"><span class="lineno"> 7809</span>    <span class="keywordflow">if</span> (dataN &lt;= 1)</div>
+<div class="line"><span class="lineno"> 7810</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 7811</span> </div>
+<div class="line"><span class="lineno"> 7812</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but expected boolean (0/1) consumable field value.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 7813</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN);</div>
+<div class="line"><span class="lineno"> 7814</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -408,21 +415,21 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7746</span>{</div>
-<div class="line"><span class="lineno"> 7747</span>    <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../dd/d3b/structGameObjectTemplate.html">GameObjectTemplate</a> <span class="keyword">const</span>* trapInfo = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGameObjectTemplate(dataN))</div>
-<div class="line"><span class="lineno"> 7748</span>    {</div>
-<div class="line"><span class="lineno"> 7749</span>        <span class="keywordflow">if</span> (trapInfo-&gt;type != <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00">GAMEOBJECT_TYPE_TRAP</a>)</div>
-<div class="line"><span class="lineno"> 7750</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but GO (Entry {}) have not GAMEOBJECT_TYPE_TRAP ({}) type.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 7751</span>                             goInfo-&gt;entry, goInfo-&gt;type, N, dataN, dataN, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00">GAMEOBJECT_TYPE_TRAP</a>);</div>
-<div class="line"><span class="lineno"> 7752</span>    }</div>
-<div class="line"><span class="lineno"> 7753</span>}</div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1790</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 7767</span>{</div>
+<div class="line"><span class="lineno"> 7768</span>    <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../dd/d3b/structGameObjectTemplate.html">GameObjectTemplate</a> <span class="keyword">const</span>* trapInfo = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetGameObjectTemplate(dataN))</div>
+<div class="line"><span class="lineno"> 7769</span>    {</div>
+<div class="line"><span class="lineno"> 7770</span>        <span class="keywordflow">if</span> (trapInfo-&gt;type != <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00">GAMEOBJECT_TYPE_TRAP</a>)</div>
+<div class="line"><span class="lineno"> 7771</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but GO (Entry {}) have not GAMEOBJECT_TYPE_TRAP ({}) type.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 7772</span>                             goInfo-&gt;entry, goInfo-&gt;type, N, dataN, dataN, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00">GAMEOBJECT_TYPE_TRAP</a>);</div>
+<div class="line"><span class="lineno"> 7773</span>    }</div>
+<div class="line"><span class="lineno"> 7774</span>}</div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1797</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a53f894b7f924900a25913535b9ae3e00">GAMEOBJECT_TYPE_TRAP</a></div><div class="ttdeci">@ GAMEOBJECT_TYPE_TRAP</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1570</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html">GameObjectTemplate</a></div><div class="ttdef"><b>Definition</b> GameObjectData.h:32</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l01570">GAMEOBJECT_TYPE_TRAP</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l01790">sObjectMgr</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l01570">GAMEOBJECT_TYPE_TRAP</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l01797">sObjectMgr</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -465,18 +472,18 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7737</span>{</div>
-<div class="line"><span class="lineno"> 7738</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a4702d03a245a571da652d6c354d94cff">sLockStore</a>.LookupEntry(dataN))</div>
-<div class="line"><span class="lineno"> 7739</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 7740</span> </div>
-<div class="line"><span class="lineno"> 7741</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but lock (Id: {}) not found.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 7742</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, goInfo-&gt;door.lockId, goInfo-&gt;door.lockId);</div>
-<div class="line"><span class="lineno"> 7743</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 7758</span>{</div>
+<div class="line"><span class="lineno"> 7759</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a4702d03a245a571da652d6c354d94cff">sLockStore</a>.LookupEntry(dataN))</div>
+<div class="line"><span class="lineno"> 7760</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 7761</span> </div>
+<div class="line"><span class="lineno"> 7762</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but lock (Id: {}) not found.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 7763</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, goInfo-&gt;door.lockId, goInfo-&gt;door.lockId);</div>
+<div class="line"><span class="lineno"> 7764</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a4702d03a245a571da652d6c354d94cff"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a4702d03a245a571da652d6c354d94cff">sLockStore</a></div><div class="ttdeci">DBCStorage&lt; LockEntry &gt; sLockStore(LockEntryfmt)</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../dd/d3b/structGameObjectTemplate.html#a62faaca9cc79fde5a30bcf6482284b2a">GameObjectTemplate::door</a>, <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l00047">GameObjectTemplate::lockId</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a4702d03a245a571da652d6c354d94cff">sLockStore</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -519,19 +526,19 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7777</span>{</div>
-<div class="line"><span class="lineno"> 7778</span>    <span class="comment">// 0/1 correct values</span></div>
-<div class="line"><span class="lineno"> 7779</span>    <span class="keywordflow">if</span> (dataN &lt;= 1)</div>
-<div class="line"><span class="lineno"> 7780</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 7781</span> </div>
-<div class="line"><span class="lineno"> 7782</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but expected boolean (0/1) noDamageImmune field value.&quot;</span>, goTemplate-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a2a6f00cb9178f48c4e79e0640eaad81b">entry</a>, goTemplate-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">type</a>, N, dataN);</div>
-<div class="line"><span class="lineno"> 7783</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 7798</span>{</div>
+<div class="line"><span class="lineno"> 7799</span>    <span class="comment">// 0/1 correct values</span></div>
+<div class="line"><span class="lineno"> 7800</span>    <span class="keywordflow">if</span> (dataN &lt;= 1)</div>
+<div class="line"><span class="lineno"> 7801</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 7802</span> </div>
+<div class="line"><span class="lineno"> 7803</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but expected boolean (0/1) noDamageImmune field value.&quot;</span>, goTemplate-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a2a6f00cb9178f48c4e79e0640eaad81b">entry</a>, goTemplate-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">type</a>, N, dataN);</div>
+<div class="line"><span class="lineno"> 7804</span>}</div>
 <div class="ttc" id="astructGameObjectTemplate_html_a1c78664b7272010dac83e9f4ea132330"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">GameObjectTemplate::type</a></div><div class="ttdeci">uint32 type</div><div class="ttdef"><b>Definition</b> GameObjectData.h:34</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html_a2a6f00cb9178f48c4e79e0640eaad81b"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#a2a6f00cb9178f48c4e79e0640eaad81b">GameObjectTemplate::entry</a></div><div class="ttdeci">uint32 entry</div><div class="ttdef"><b>Definition</b> GameObjectData.h:33</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -574,18 +581,18 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 7756</span>{</div>
-<div class="line"><span class="lineno"> 7757</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(dataN))</div>
-<div class="line"><span class="lineno"> 7758</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 7759</span> </div>
-<div class="line"><span class="lineno"> 7760</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but Spell (Entry {}) not exist.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 7761</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN, dataN);</div>
-<div class="line"><span class="lineno"> 7762</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 7777</span>{</div>
+<div class="line"><span class="lineno"> 7778</span>    <span class="keywordflow">if</span> (<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(dataN))</div>
+<div class="line"><span class="lineno"> 7779</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 7780</span> </div>
+<div class="line"><span class="lineno"> 7781</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Gameobject (Entry: {} GoType: {}) have data{}={} but Spell (Entry {}) not exist.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 7782</span>                     goInfo-&gt;entry, goInfo-&gt;type, N, dataN, dataN);</div>
+<div class="line"><span class="lineno"> 7783</span>}</div>
 <div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:853</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">GameObjectTemplate::entry</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00853">sSpellMgr</a>, and <a class="el" href="../../#l00034">GameObjectTemplate::type</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07795">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07816">ObjectMgr::LoadGameObjectTemplate()</a>.</p>
 
 </div>
 </div>
@@ -626,23 +633,23 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 4212</span>{</div>
-<div class="line"><span class="lineno"> 4213</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> raceId = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>; raceId &lt; maxRaces; ++raceId)</div>
-<div class="line"><span class="lineno"> 4214</span>    {</div>
-<div class="line"><span class="lineno"> 4215</span>        <span class="comment">// Race and class ids are 1-based, so race 1 is bit 0. Ids past the width of the mask have</span></div>
-<div class="line"><span class="lineno"> 4216</span>        <span class="comment">// no bit to test and are skipped rather than shifted out of range.</span></div>
-<div class="line"><span class="lineno"> 4217</span>        <span class="keywordflow">if</span> (raceMask &amp;&amp; (raceId &gt; 32 || !(raceMask &amp; (1u &lt;&lt; (raceId - 1)))))</div>
-<div class="line"><span class="lineno"> 4218</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 4219</span> </div>
-<div class="line"><span class="lineno"> 4220</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> classId = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa679de5e410197d42cea53f371aba7f59">CLASS_WARRIOR</a>; classId &lt; <a class="code hl_define" href="../../de/d0a/SharedDefines_8h.html#aa322a61b17e1d56852d53d5ef6a728c6">MAX_CLASSES</a>; ++classId)</div>
-<div class="line"><span class="lineno"> 4221</span>        {</div>
-<div class="line"><span class="lineno"> 4222</span>            <span class="keywordflow">if</span> (classMask &amp;&amp; !(classMask &amp; (1u &lt;&lt; (classId - 1))))</div>
-<div class="line"><span class="lineno"> 4223</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 4224</span> </div>
-<div class="line"><span class="lineno"> 4225</span>            fn(raceId, classId);</div>
-<div class="line"><span class="lineno"> 4226</span>        }</div>
-<div class="line"><span class="lineno"> 4227</span>    }</div>
-<div class="line"><span class="lineno"> 4228</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 4233</span>{</div>
+<div class="line"><span class="lineno"> 4234</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> raceId = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>; raceId &lt; maxRaces; ++raceId)</div>
+<div class="line"><span class="lineno"> 4235</span>    {</div>
+<div class="line"><span class="lineno"> 4236</span>        <span class="comment">// Race and class ids are 1-based, so race 1 is bit 0. Ids past the width of the mask have</span></div>
+<div class="line"><span class="lineno"> 4237</span>        <span class="comment">// no bit to test and are skipped rather than shifted out of range.</span></div>
+<div class="line"><span class="lineno"> 4238</span>        <span class="keywordflow">if</span> (raceMask &amp;&amp; (raceId &gt; 32 || !(raceMask &amp; (1u &lt;&lt; (raceId - 1)))))</div>
+<div class="line"><span class="lineno"> 4239</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 4240</span> </div>
+<div class="line"><span class="lineno"> 4241</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> classId = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa679de5e410197d42cea53f371aba7f59">CLASS_WARRIOR</a>; classId &lt; <a class="code hl_define" href="../../de/d0a/SharedDefines_8h.html#aa322a61b17e1d56852d53d5ef6a728c6">MAX_CLASSES</a>; ++classId)</div>
+<div class="line"><span class="lineno"> 4242</span>        {</div>
+<div class="line"><span class="lineno"> 4243</span>            <span class="keywordflow">if</span> (classMask &amp;&amp; !(classMask &amp; (1u &lt;&lt; (classId - 1))))</div>
+<div class="line"><span class="lineno"> 4244</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 4245</span> </div>
+<div class="line"><span class="lineno"> 4246</span>            fn(raceId, classId);</div>
+<div class="line"><span class="lineno"> 4247</span>        }</div>
+<div class="line"><span class="lineno"> 4248</span>    }</div>
+<div class="line"><span class="lineno"> 4249</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa679de5e410197d42cea53f371aba7f59"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa679de5e410197d42cea53f371aba7f59">CLASS_WARRIOR</a></div><div class="ttdeci">@ CLASS_WARRIOR</div><div class="ttdef"><b>Definition</b> SharedDefines.h:126</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa322a61b17e1d56852d53d5ef6a728c6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa322a61b17e1d56852d53d5ef6a728c6">MAX_CLASSES</a></div><div class="ttdeci">#define MAX_CLASSES</div><div class="ttdef"><b>Definition</b> SharedDefines.h:140</div></div>
@@ -650,7 +657,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00126">CLASS_WARRIOR</a>, <a class="el" href="../../#l00140">MAX_CLASSES</a>, and <a class="el" href="../../#l00071">RACE_HUMAN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l04278">ObjectMgr::LoadPlayerInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04299">ObjectMgr::LoadPlayerInfo()</a>.</p>
 
 </div>
 </div>
@@ -669,21 +676,21 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  254</span>{</div>
-<div class="line"><span class="lineno">  255</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../de/d0a/SharedDefines_8h.html#a27a1fd993f2db7b4025c32c736e1886b">LANGUAGES_COUNT</a>; ++i)</div>
-<div class="line"><span class="lineno">  256</span>    {</div>
-<div class="line"><span class="lineno">  257</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a>[i].lang_id) == lang)</div>
-<div class="line"><span class="lineno">  258</span>            <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a>[i];</div>
-<div class="line"><span class="lineno">  259</span>    }</div>
-<div class="line"><span class="lineno">  260</span> </div>
-<div class="line"><span class="lineno">  261</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  262</span>}</div>
-<div class="ttc" id="aObjectMgr_8cpp_html_a04765c27af649777907160e1147fb8fa"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a></div><div class="ttdeci">LanguageDesc lang_description[LANGUAGES_COUNT]</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:230</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  256</span>{</div>
+<div class="line"><span class="lineno">  257</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../de/d0a/SharedDefines_8h.html#a27a1fd993f2db7b4025c32c736e1886b">LANGUAGES_COUNT</a>; ++i)</div>
+<div class="line"><span class="lineno">  258</span>    {</div>
+<div class="line"><span class="lineno">  259</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a>[i].lang_id) == lang)</div>
+<div class="line"><span class="lineno">  260</span>            <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a>[i];</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  264</span>}</div>
+<div class="ttc" id="aObjectMgr_8cpp_html_a04765c27af649777907160e1147fb8fa"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a04765c27af649777907160e1147fb8fa">lang_description</a></div><div class="ttdeci">LanguageDesc lang_description[LANGUAGES_COUNT]</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:232</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a27a1fd993f2db7b4025c32c736e1886b"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a27a1fd993f2db7b4025c32c736e1886b">LANGUAGES_COUNT</a></div><div class="ttdeci">#define LANGUAGES_COUNT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:744</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00230">lang_description</a>, and <a class="el" href="../../#l00744">LANGUAGES_COUNT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00232">lang_description</a>, and <a class="el" href="../../#l00744">LANGUAGES_COUNT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00062">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l10971">ObjectMgr::LoadBroadcastTexts()</a>, and <a class="el" href="../../#l00083">CreatureTextMgr::LoadCreatureTexts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00062">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l11153">ObjectMgr::LoadBroadcastTexts()</a>, and <a class="el" href="../../#l00083">CreatureTextMgr::LoadCreatureTexts()</a>.</p>
 
 </div>
 </div>
@@ -710,33 +717,33 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9614</span>{</div>
-<div class="line"><span class="lineno"> 9615</span>    <span class="keywordflow">switch</span> (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e">CONFIG_REALM_ZONE</a>))</div>
-<div class="line"><span class="lineno"> 9616</span>    {</div>
-<div class="line"><span class="lineno"> 9617</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba507b40d8e1860051d9bd9d2fcada3053">REALM_ZONE_UNKNOWN</a>:                            <span class="comment">// any language</span></div>
-<div class="line"><span class="lineno"> 9618</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abae7a19f9c62c04561c69306240938c64e">REALM_ZONE_DEVELOPMENT</a>:</div>
-<div class="line"><span class="lineno"> 9619</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba09e6d6b40910f762c092171266a042cc">REALM_ZONE_TEST_SERVER</a>:</div>
-<div class="line"><span class="lineno"> 9620</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba984d95c5dabcb241fc9e4888e6544417">REALM_ZONE_QA_SERVER</a>:</div>
-<div class="line"><span class="lineno"> 9621</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>;</div>
-<div class="line"><span class="lineno"> 9622</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba6832d41458638376fa102ad339beafd2">REALM_ZONE_UNITED_STATES</a>:                      <span class="comment">// extended-Latin</span></div>
-<div class="line"><span class="lineno"> 9623</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4ac5df4b9eff2cf69d2312d1cf3174db">REALM_ZONE_OCEANIC</a>:</div>
-<div class="line"><span class="lineno"> 9624</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba3b6507bcbebedb32e913002e218ff156">REALM_ZONE_LATIN_AMERICA</a>:</div>
-<div class="line"><span class="lineno"> 9625</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba81e54f655d7352ad0fb5f74b7a7af326">REALM_ZONE_ENGLISH</a>:</div>
-<div class="line"><span class="lineno"> 9626</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafea27caf1483a582a7377c67b122334b">REALM_ZONE_GERMAN</a>:</div>
-<div class="line"><span class="lineno"> 9627</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba86bbc26ecd3cbf3bb1d2337033394ed8">REALM_ZONE_FRENCH</a>:</div>
-<div class="line"><span class="lineno"> 9628</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4a3d3718b458559db2843274259e9caf">REALM_ZONE_SPANISH</a>:</div>
-<div class="line"><span class="lineno"> 9629</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a>;</div>
-<div class="line"><span class="lineno"> 9630</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4f8f0506d09c5079326b000d5d074611">REALM_ZONE_KOREA</a>:                              <span class="comment">// East-Asian</span></div>
-<div class="line"><span class="lineno"> 9631</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafcdb39c5842623895a4019df95d6dad8">REALM_ZONE_TAIWAN</a>:</div>
-<div class="line"><span class="lineno"> 9632</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abac109484ffee5df2c967a65b4104d22e5">REALM_ZONE_CHINA</a>:</div>
-<div class="line"><span class="lineno"> 9633</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>;</div>
-<div class="line"><span class="lineno"> 9634</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abae5bd48e696a93fdab8960b7a2880dd61">REALM_ZONE_RUSSIAN</a>:                            <span class="comment">// Cyrillic</span></div>
-<div class="line"><span class="lineno"> 9635</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>;</div>
-<div class="line"><span class="lineno"> 9636</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno"> 9637</span>            <span class="keywordflow">return</span> create ? <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a> : <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>;        <span class="comment">// basic-Latin at create, any at login</span></div>
-<div class="line"><span class="lineno"> 9638</span>    }</div>
-<div class="line"><span class="lineno"> 9639</span>}</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e">CONFIG_REALM_ZONE</a></div><div class="ttdeci">@ CONFIG_REALM_ZONE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:184</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 9782</span>{</div>
+<div class="line"><span class="lineno"> 9783</span>    <span class="keywordflow">switch</span> (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e">CONFIG_REALM_ZONE</a>))</div>
+<div class="line"><span class="lineno"> 9784</span>    {</div>
+<div class="line"><span class="lineno"> 9785</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba507b40d8e1860051d9bd9d2fcada3053">REALM_ZONE_UNKNOWN</a>:                            <span class="comment">// any language</span></div>
+<div class="line"><span class="lineno"> 9786</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abae7a19f9c62c04561c69306240938c64e">REALM_ZONE_DEVELOPMENT</a>:</div>
+<div class="line"><span class="lineno"> 9787</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba09e6d6b40910f762c092171266a042cc">REALM_ZONE_TEST_SERVER</a>:</div>
+<div class="line"><span class="lineno"> 9788</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba984d95c5dabcb241fc9e4888e6544417">REALM_ZONE_QA_SERVER</a>:</div>
+<div class="line"><span class="lineno"> 9789</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>;</div>
+<div class="line"><span class="lineno"> 9790</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba6832d41458638376fa102ad339beafd2">REALM_ZONE_UNITED_STATES</a>:                      <span class="comment">// extended-Latin</span></div>
+<div class="line"><span class="lineno"> 9791</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4ac5df4b9eff2cf69d2312d1cf3174db">REALM_ZONE_OCEANIC</a>:</div>
+<div class="line"><span class="lineno"> 9792</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba3b6507bcbebedb32e913002e218ff156">REALM_ZONE_LATIN_AMERICA</a>:</div>
+<div class="line"><span class="lineno"> 9793</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba81e54f655d7352ad0fb5f74b7a7af326">REALM_ZONE_ENGLISH</a>:</div>
+<div class="line"><span class="lineno"> 9794</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafea27caf1483a582a7377c67b122334b">REALM_ZONE_GERMAN</a>:</div>
+<div class="line"><span class="lineno"> 9795</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba86bbc26ecd3cbf3bb1d2337033394ed8">REALM_ZONE_FRENCH</a>:</div>
+<div class="line"><span class="lineno"> 9796</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4a3d3718b458559db2843274259e9caf">REALM_ZONE_SPANISH</a>:</div>
+<div class="line"><span class="lineno"> 9797</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a>;</div>
+<div class="line"><span class="lineno"> 9798</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba4f8f0506d09c5079326b000d5d074611">REALM_ZONE_KOREA</a>:                              <span class="comment">// East-Asian</span></div>
+<div class="line"><span class="lineno"> 9799</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafcdb39c5842623895a4019df95d6dad8">REALM_ZONE_TAIWAN</a>:</div>
+<div class="line"><span class="lineno"> 9800</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abac109484ffee5df2c967a65b4104d22e5">REALM_ZONE_CHINA</a>:</div>
+<div class="line"><span class="lineno"> 9801</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>;</div>
+<div class="line"><span class="lineno"> 9802</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abae5bd48e696a93fdab8960b7a2880dd61">REALM_ZONE_RUSSIAN</a>:                            <span class="comment">// Cyrillic</span></div>
+<div class="line"><span class="lineno"> 9803</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>;</div>
+<div class="line"><span class="lineno"> 9804</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno"> 9805</span>            <span class="keywordflow">return</span> create ? <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34ab693cfd22bb1894887b280b4d51ea3f5">LT_BASIC_LATIN</a> : <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a400f6aeeb5f21442c121cccfda55689c">LT_ANY</a>;        <span class="comment">// basic-Latin at create, any at login</span></div>
+<div class="line"><span class="lineno"> 9806</span>    }</div>
+<div class="line"><span class="lineno"> 9807</span>}</div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9f75f33a95d06bac344dadef85d7674e">CONFIG_REALM_ZONE</a></div><div class="ttdeci">@ CONFIG_REALM_ZONE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:183</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="agroup__world_html_gga26aa1cb8ae0de12da27fef70a5b9c7aba09e6d6b40910f762c092171266a042cc"><div class="ttname"><a href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba09e6d6b40910f762c092171266a042cc">REALM_ZONE_TEST_SERVER</a></div><div class="ttdeci">@ REALM_ZONE_TEST_SERVER</div><div class="ttdef"><b>Definition</b> World.h:114</div></div>
 <div class="ttc" id="agroup__world_html_gga26aa1cb8ae0de12da27fef70a5b9c7aba3b6507bcbebedb32e913002e218ff156"><div class="ttname"><a href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7aba3b6507bcbebedb32e913002e218ff156">REALM_ZONE_LATIN_AMERICA</a></div><div class="ttdeci">@ REALM_ZONE_LATIN_AMERICA</div><div class="ttdef"><b>Definition</b> World.h:92</div></div>
@@ -754,9 +761,9 @@ Variables</h2></td></tr>
 <div class="ttc" id="agroup__world_html_gga26aa1cb8ae0de12da27fef70a5b9c7abafcdb39c5842623895a4019df95d6dad8"><div class="ttname"><a href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafcdb39c5842623895a4019df95d6dad8">REALM_ZONE_TAIWAN</a></div><div class="ttdeci">@ REALM_ZONE_TAIWAN</div><div class="ttdef"><b>Definition</b> World.h:102</div></div>
 <div class="ttc" id="agroup__world_html_gga26aa1cb8ae0de12da27fef70a5b9c7abafea27caf1483a582a7377c67b122334b"><div class="ttname"><a href="../../df/d17/group__world.html#gga26aa1cb8ae0de12da27fef70a5b9c7abafea27caf1483a582a7377c67b122334b">REALM_ZONE_GERMAN</a></div><div class="ttdeci">@ REALM_ZONE_GERMAN</div><div class="ttdef"><b>Definition</b> World.h:97</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00184">CONFIG_REALM_ZONE</a>, <a class="el" href="../../#l09610">LT_ANY</a>, <a class="el" href="../../#l09606">LT_BASIC_LATIN</a>, <a class="el" href="../../#l09608">LT_CYRILLIC</a>, <a class="el" href="../../#l09609">LT_EAST_ASIA</a>, <a class="el" href="../../#l09607">LT_EXTENDEN_LATIN</a>, <a class="el" href="../../#l00104">REALM_ZONE_CHINA</a>, <a class="el" href="../../#l00089">REALM_ZONE_DEVELOPMENT</a>, <a class="el" href="../../#l00096">REALM_ZONE_ENGLISH</a>, <a class="el" href="../../#l00098">REALM_ZONE_FRENCH</a>, <a class="el" href="../../#l00097">REALM_ZONE_GERMAN</a>, <a class="el" href="../../#l00094">REALM_ZONE_KOREA</a>, <a class="el" href="../../#l00092">REALM_ZONE_LATIN_AMERICA</a>, <a class="el" href="../../#l00091">REALM_ZONE_OCEANIC</a>, <a class="el" href="../../#l00116">REALM_ZONE_QA_SERVER</a>, <a class="el" href="../../#l00100">REALM_ZONE_RUSSIAN</a>, <a class="el" href="../../#l00099">REALM_ZONE_SPANISH</a>, <a class="el" href="../../#l00102">REALM_ZONE_TAIWAN</a>, <a class="el" href="../../#l00114">REALM_ZONE_TEST_SERVER</a>, <a class="el" href="../../#l00090">REALM_ZONE_UNITED_STATES</a>, <a class="el" href="../../#l00088">REALM_ZONE_UNKNOWN</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00183">CONFIG_REALM_ZONE</a>, <a class="el" href="../../#l09778">LT_ANY</a>, <a class="el" href="../../#l09774">LT_BASIC_LATIN</a>, <a class="el" href="../../#l09776">LT_CYRILLIC</a>, <a class="el" href="../../#l09777">LT_EAST_ASIA</a>, <a class="el" href="../../#l09775">LT_EXTENDEN_LATIN</a>, <a class="el" href="../../#l00104">REALM_ZONE_CHINA</a>, <a class="el" href="../../#l00089">REALM_ZONE_DEVELOPMENT</a>, <a class="el" href="../../#l00096">REALM_ZONE_ENGLISH</a>, <a class="el" href="../../#l00098">REALM_ZONE_FRENCH</a>, <a class="el" href="../../#l00097">REALM_ZONE_GERMAN</a>, <a class="el" href="../../#l00094">REALM_ZONE_KOREA</a>, <a class="el" href="../../#l00092">REALM_ZONE_LATIN_AMERICA</a>, <a class="el" href="../../#l00091">REALM_ZONE_OCEANIC</a>, <a class="el" href="../../#l00116">REALM_ZONE_QA_SERVER</a>, <a class="el" href="../../#l00100">REALM_ZONE_RUSSIAN</a>, <a class="el" href="../../#l00099">REALM_ZONE_SPANISH</a>, <a class="el" href="../../#l00102">REALM_ZONE_TAIWAN</a>, <a class="el" href="../../#l00114">REALM_ZONE_TEST_SERVER</a>, <a class="el" href="../../#l00090">REALM_ZONE_UNITED_STATES</a>, <a class="el" href="../../#l00088">REALM_ZONE_UNKNOWN</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l09641">isValidString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09809">isValidString()</a>.</p>
 
 </div>
 </div>
@@ -775,102 +782,102 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  104</span>{</div>
-<div class="line"><span class="lineno">  105</span>    std::string res = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">  106</span>    <span class="keywordflow">switch</span> (command)</div>
-<div class="line"><span class="lineno">  107</span>    {</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a557e396d18284cd0b2720c4d116efaf2">SCRIPT_COMMAND_TALK</a>:</div>
-<div class="line"><span class="lineno">  109</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TALK&quot;</span>;</div>
-<div class="line"><span class="lineno">  110</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a07934cfc5549d0b0c00336404054a634">SCRIPT_COMMAND_EMOTE</a>:</div>
-<div class="line"><span class="lineno">  112</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_EMOTE&quot;</span>;</div>
-<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7277b5094e7148c6ddc212cde5c203f1">SCRIPT_COMMAND_FIELD_SET</a>:</div>
-<div class="line"><span class="lineno">  115</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FIELD_SET&quot;</span>;</div>
-<div class="line"><span class="lineno">  116</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  117</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a8fd93000c340721cbb753fdd9815d1a3">SCRIPT_COMMAND_MOVE_TO</a>:</div>
-<div class="line"><span class="lineno">  118</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_MOVE_TO&quot;</span>;</div>
-<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a9efe52b8902149190d7ce752c2aa23a3">SCRIPT_COMMAND_FLAG_SET</a>:</div>
-<div class="line"><span class="lineno">  121</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FLAG_SET&quot;</span>;</div>
-<div class="line"><span class="lineno">  122</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  123</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ae63cbc716e0c18cfd582a8e999c24ff5">SCRIPT_COMMAND_FLAG_REMOVE</a>:</div>
-<div class="line"><span class="lineno">  124</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FLAG_REMOVE&quot;</span>;</div>
-<div class="line"><span class="lineno">  125</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a8715e5628e28cb805c7696e57010f04c">SCRIPT_COMMAND_TELEPORT_TO</a>:</div>
-<div class="line"><span class="lineno">  127</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TELEPORT_TO&quot;</span>;</div>
-<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a496300fa10e038ca4636e65bb21efa25">SCRIPT_COMMAND_QUEST_EXPLORED</a>:</div>
-<div class="line"><span class="lineno">  130</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_QUEST_EXPLORED&quot;</span>;</div>
-<div class="line"><span class="lineno">  131</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  132</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa1d41cb6a839eaada47dd419c21b1a00">SCRIPT_COMMAND_KILL_CREDIT</a>:</div>
-<div class="line"><span class="lineno">  133</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_KILL_CREDIT&quot;</span>;</div>
-<div class="line"><span class="lineno">  134</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  135</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a44e424b7ba51ff13c1646c9e78cc7f22">SCRIPT_COMMAND_RESPAWN_GAMEOBJECT</a>:</div>
-<div class="line"><span class="lineno">  136</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_RESPAWN_GAMEOBJECT&quot;</span>;</div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  138</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a9ffc1e49ed4cb980ad553802a707883b">SCRIPT_COMMAND_TEMP_SUMMON_CREATURE</a>:</div>
-<div class="line"><span class="lineno">  139</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TEMP_SUMMON_CREATURE&quot;</span>;</div>
-<div class="line"><span class="lineno">  140</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a5fdf5556403c282bc3cd94dc56fbace0">SCRIPT_COMMAND_OPEN_DOOR</a>:</div>
-<div class="line"><span class="lineno">  142</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_OPEN_DOOR&quot;</span>;</div>
-<div class="line"><span class="lineno">  143</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a325d5cee7289c38e3dab82bcaef7744b">SCRIPT_COMMAND_CLOSE_DOOR</a>:</div>
-<div class="line"><span class="lineno">  145</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CLOSE_DOOR&quot;</span>;</div>
-<div class="line"><span class="lineno">  146</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  147</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a50aa732afb5613a93b21f9d4384bbf48">SCRIPT_COMMAND_ACTIVATE_OBJECT</a>:</div>
-<div class="line"><span class="lineno">  148</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_ACTIVATE_OBJECT&quot;</span>;</div>
-<div class="line"><span class="lineno">  149</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  150</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ac79f317cb60b763b07a031407cb58e3b">SCRIPT_COMMAND_REMOVE_AURA</a>:</div>
-<div class="line"><span class="lineno">  151</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_REMOVE_AURA&quot;</span>;</div>
-<div class="line"><span class="lineno">  152</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a361af1be830a773001e83e20df570cf6">SCRIPT_COMMAND_CAST_SPELL</a>:</div>
-<div class="line"><span class="lineno">  154</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CAST_SPELL&quot;</span>;</div>
-<div class="line"><span class="lineno">  155</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ab91cf8605c2ff15416499a62599f929c">SCRIPT_COMMAND_PLAY_SOUND</a>:</div>
-<div class="line"><span class="lineno">  157</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_PLAY_SOUND&quot;</span>;</div>
-<div class="line"><span class="lineno">  158</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a0c3067ad6a4ce61b97189771f8e4cb19">SCRIPT_COMMAND_CREATE_ITEM</a>:</div>
-<div class="line"><span class="lineno">  160</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CREATE_ITEM&quot;</span>;</div>
-<div class="line"><span class="lineno">  161</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  162</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a2feb542dd9468174570162fe2d99eb78">SCRIPT_COMMAND_DESPAWN_SELF</a>:</div>
-<div class="line"><span class="lineno">  163</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_DESPAWN_SELF&quot;</span>;</div>
-<div class="line"><span class="lineno">  164</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa3f07d4a701c45a3eb3b0618dbbf4988">SCRIPT_COMMAND_LOAD_PATH</a>:</div>
-<div class="line"><span class="lineno">  166</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_LOAD_PATH&quot;</span>;</div>
-<div class="line"><span class="lineno">  167</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  168</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7a0d2762bd6ba8af165f08d824b7585b">SCRIPT_COMMAND_CALLSCRIPT_TO_UNIT</a>:</div>
-<div class="line"><span class="lineno">  169</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CALLSCRIPT_TO_UNIT&quot;</span>;</div>
-<div class="line"><span class="lineno">  170</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa3e0fa2c9f2463d4860dfe12f3c50baf">SCRIPT_COMMAND_KILL</a>:</div>
-<div class="line"><span class="lineno">  172</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_KILL&quot;</span>;</div>
-<div class="line"><span class="lineno">  173</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  174</span>        <span class="comment">// AzerothCore only</span></div>
-<div class="line"><span class="lineno">  175</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ab671fec2ae711f8a71847b9ff223f753">SCRIPT_COMMAND_ORIENTATION</a>:</div>
-<div class="line"><span class="lineno">  176</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_ORIENTATION&quot;</span>;</div>
-<div class="line"><span class="lineno">  177</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  178</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a6a64985f5a189ba7252a447565661e5f">SCRIPT_COMMAND_EQUIP</a>:</div>
-<div class="line"><span class="lineno">  179</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_EQUIP&quot;</span>;</div>
-<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  181</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1abf6b0143074365cfcfe390d4ee04e65d">SCRIPT_COMMAND_MODEL</a>:</div>
-<div class="line"><span class="lineno">  182</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_MODEL&quot;</span>;</div>
-<div class="line"><span class="lineno">  183</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  184</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ac60e397bde6e50bbf131a9a643aa4cf6">SCRIPT_COMMAND_CLOSE_GOSSIP</a>:</div>
-<div class="line"><span class="lineno">  185</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CLOSE_GOSSIP&quot;</span>;</div>
-<div class="line"><span class="lineno">  186</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7714b19c1781b6cadddb0d569ccdb9a9">SCRIPT_COMMAND_PLAYMOVIE</a>:</div>
-<div class="line"><span class="lineno">  188</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_PLAYMOVIE&quot;</span>;</div>
-<div class="line"><span class="lineno">  189</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  190</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  191</span>            {</div>
-<div class="line"><span class="lineno">  192</span>                <span class="keywordtype">char</span> sz[32];</div>
-<div class="line"><span class="lineno">  193</span>                snprintf(sz, <span class="keyword">sizeof</span>(sz), <span class="stringliteral">&quot;Unknown command: %d&quot;</span>, command);</div>
-<div class="line"><span class="lineno">  194</span>                res = sz;</div>
-<div class="line"><span class="lineno">  195</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  196</span>            }</div>
-<div class="line"><span class="lineno">  197</span>    }</div>
-<div class="line"><span class="lineno">  198</span>    <span class="keywordflow">return</span> res;</div>
-<div class="line"><span class="lineno">  199</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  105</span>{</div>
+<div class="line"><span class="lineno">  106</span>    std::string res = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">  107</span>    <span class="keywordflow">switch</span> (command)</div>
+<div class="line"><span class="lineno">  108</span>    {</div>
+<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a557e396d18284cd0b2720c4d116efaf2">SCRIPT_COMMAND_TALK</a>:</div>
+<div class="line"><span class="lineno">  110</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TALK&quot;</span>;</div>
+<div class="line"><span class="lineno">  111</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a07934cfc5549d0b0c00336404054a634">SCRIPT_COMMAND_EMOTE</a>:</div>
+<div class="line"><span class="lineno">  113</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_EMOTE&quot;</span>;</div>
+<div class="line"><span class="lineno">  114</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7277b5094e7148c6ddc212cde5c203f1">SCRIPT_COMMAND_FIELD_SET</a>:</div>
+<div class="line"><span class="lineno">  116</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FIELD_SET&quot;</span>;</div>
+<div class="line"><span class="lineno">  117</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a8fd93000c340721cbb753fdd9815d1a3">SCRIPT_COMMAND_MOVE_TO</a>:</div>
+<div class="line"><span class="lineno">  119</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_MOVE_TO&quot;</span>;</div>
+<div class="line"><span class="lineno">  120</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a9efe52b8902149190d7ce752c2aa23a3">SCRIPT_COMMAND_FLAG_SET</a>:</div>
+<div class="line"><span class="lineno">  122</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FLAG_SET&quot;</span>;</div>
+<div class="line"><span class="lineno">  123</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ae63cbc716e0c18cfd582a8e999c24ff5">SCRIPT_COMMAND_FLAG_REMOVE</a>:</div>
+<div class="line"><span class="lineno">  125</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_FLAG_REMOVE&quot;</span>;</div>
+<div class="line"><span class="lineno">  126</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  127</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a8715e5628e28cb805c7696e57010f04c">SCRIPT_COMMAND_TELEPORT_TO</a>:</div>
+<div class="line"><span class="lineno">  128</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TELEPORT_TO&quot;</span>;</div>
+<div class="line"><span class="lineno">  129</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  130</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a496300fa10e038ca4636e65bb21efa25">SCRIPT_COMMAND_QUEST_EXPLORED</a>:</div>
+<div class="line"><span class="lineno">  131</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_QUEST_EXPLORED&quot;</span>;</div>
+<div class="line"><span class="lineno">  132</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa1d41cb6a839eaada47dd419c21b1a00">SCRIPT_COMMAND_KILL_CREDIT</a>:</div>
+<div class="line"><span class="lineno">  134</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_KILL_CREDIT&quot;</span>;</div>
+<div class="line"><span class="lineno">  135</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a44e424b7ba51ff13c1646c9e78cc7f22">SCRIPT_COMMAND_RESPAWN_GAMEOBJECT</a>:</div>
+<div class="line"><span class="lineno">  137</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_RESPAWN_GAMEOBJECT&quot;</span>;</div>
+<div class="line"><span class="lineno">  138</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a9ffc1e49ed4cb980ad553802a707883b">SCRIPT_COMMAND_TEMP_SUMMON_CREATURE</a>:</div>
+<div class="line"><span class="lineno">  140</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_TEMP_SUMMON_CREATURE&quot;</span>;</div>
+<div class="line"><span class="lineno">  141</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a5fdf5556403c282bc3cd94dc56fbace0">SCRIPT_COMMAND_OPEN_DOOR</a>:</div>
+<div class="line"><span class="lineno">  143</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_OPEN_DOOR&quot;</span>;</div>
+<div class="line"><span class="lineno">  144</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  145</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a325d5cee7289c38e3dab82bcaef7744b">SCRIPT_COMMAND_CLOSE_DOOR</a>:</div>
+<div class="line"><span class="lineno">  146</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CLOSE_DOOR&quot;</span>;</div>
+<div class="line"><span class="lineno">  147</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a50aa732afb5613a93b21f9d4384bbf48">SCRIPT_COMMAND_ACTIVATE_OBJECT</a>:</div>
+<div class="line"><span class="lineno">  149</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_ACTIVATE_OBJECT&quot;</span>;</div>
+<div class="line"><span class="lineno">  150</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  151</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ac79f317cb60b763b07a031407cb58e3b">SCRIPT_COMMAND_REMOVE_AURA</a>:</div>
+<div class="line"><span class="lineno">  152</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_REMOVE_AURA&quot;</span>;</div>
+<div class="line"><span class="lineno">  153</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a361af1be830a773001e83e20df570cf6">SCRIPT_COMMAND_CAST_SPELL</a>:</div>
+<div class="line"><span class="lineno">  155</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CAST_SPELL&quot;</span>;</div>
+<div class="line"><span class="lineno">  156</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ab91cf8605c2ff15416499a62599f929c">SCRIPT_COMMAND_PLAY_SOUND</a>:</div>
+<div class="line"><span class="lineno">  158</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_PLAY_SOUND&quot;</span>;</div>
+<div class="line"><span class="lineno">  159</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  160</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a0c3067ad6a4ce61b97189771f8e4cb19">SCRIPT_COMMAND_CREATE_ITEM</a>:</div>
+<div class="line"><span class="lineno">  161</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CREATE_ITEM&quot;</span>;</div>
+<div class="line"><span class="lineno">  162</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  163</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a2feb542dd9468174570162fe2d99eb78">SCRIPT_COMMAND_DESPAWN_SELF</a>:</div>
+<div class="line"><span class="lineno">  164</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_DESPAWN_SELF&quot;</span>;</div>
+<div class="line"><span class="lineno">  165</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa3f07d4a701c45a3eb3b0618dbbf4988">SCRIPT_COMMAND_LOAD_PATH</a>:</div>
+<div class="line"><span class="lineno">  167</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_LOAD_PATH&quot;</span>;</div>
+<div class="line"><span class="lineno">  168</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7a0d2762bd6ba8af165f08d824b7585b">SCRIPT_COMMAND_CALLSCRIPT_TO_UNIT</a>:</div>
+<div class="line"><span class="lineno">  170</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CALLSCRIPT_TO_UNIT&quot;</span>;</div>
+<div class="line"><span class="lineno">  171</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1aa3e0fa2c9f2463d4860dfe12f3c50baf">SCRIPT_COMMAND_KILL</a>:</div>
+<div class="line"><span class="lineno">  173</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_KILL&quot;</span>;</div>
+<div class="line"><span class="lineno">  174</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  175</span>        <span class="comment">// AzerothCore only</span></div>
+<div class="line"><span class="lineno">  176</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ab671fec2ae711f8a71847b9ff223f753">SCRIPT_COMMAND_ORIENTATION</a>:</div>
+<div class="line"><span class="lineno">  177</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_ORIENTATION&quot;</span>;</div>
+<div class="line"><span class="lineno">  178</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a6a64985f5a189ba7252a447565661e5f">SCRIPT_COMMAND_EQUIP</a>:</div>
+<div class="line"><span class="lineno">  180</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_EQUIP&quot;</span>;</div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  182</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1abf6b0143074365cfcfe390d4ee04e65d">SCRIPT_COMMAND_MODEL</a>:</div>
+<div class="line"><span class="lineno">  183</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_MODEL&quot;</span>;</div>
+<div class="line"><span class="lineno">  184</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  185</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1ac60e397bde6e50bbf131a9a643aa4cf6">SCRIPT_COMMAND_CLOSE_GOSSIP</a>:</div>
+<div class="line"><span class="lineno">  186</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_CLOSE_GOSSIP&quot;</span>;</div>
+<div class="line"><span class="lineno">  187</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  188</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a7714b19c1781b6cadddb0d569ccdb9a9">SCRIPT_COMMAND_PLAYMOVIE</a>:</div>
+<div class="line"><span class="lineno">  189</span>            res = <span class="stringliteral">&quot;SCRIPT_COMMAND_PLAYMOVIE&quot;</span>;</div>
+<div class="line"><span class="lineno">  190</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  191</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  192</span>            {</div>
+<div class="line"><span class="lineno">  193</span>                <span class="keywordtype">char</span> sz[32];</div>
+<div class="line"><span class="lineno">  194</span>                snprintf(sz, <span class="keyword">sizeof</span>(sz), <span class="stringliteral">&quot;Unknown command: %d&quot;</span>, command);</div>
+<div class="line"><span class="lineno">  195</span>                res = sz;</div>
+<div class="line"><span class="lineno">  196</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  197</span>            }</div>
+<div class="line"><span class="lineno">  198</span>    }</div>
+<div class="line"><span class="lineno">  199</span>    <span class="keywordflow">return</span> res;</div>
+<div class="line"><span class="lineno">  200</span>}</div>
 <div class="ttc" id="aObjectMgr_8h_html_a3b5dc6beed23a198fcf9b4b0c2da57e1a07934cfc5549d0b0c00336404054a634"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a07934cfc5549d0b0c00336404054a634">SCRIPT_COMMAND_EMOTE</a></div><div class="ttdeci">@ SCRIPT_COMMAND_EMOTE</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:98</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_a3b5dc6beed23a198fcf9b4b0c2da57e1a0c3067ad6a4ce61b97189771f8e4cb19"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a0c3067ad6a4ce61b97189771f8e4cb19">SCRIPT_COMMAND_CREATE_ITEM</a></div><div class="ttdeci">@ SCRIPT_COMMAND_CREATE_ITEM</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:114</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_a3b5dc6beed23a198fcf9b4b0c2da57e1a2feb542dd9468174570162fe2d99eb78"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a3b5dc6beed23a198fcf9b4b0c2da57e1a2feb542dd9468174570162fe2d99eb78">SCRIPT_COMMAND_DESPAWN_SELF</a></div><div class="ttdeci">@ SCRIPT_COMMAND_DESPAWN_SELF</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:115</div></div>
@@ -901,7 +908,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00110">SCRIPT_COMMAND_ACTIVATE_OBJECT</a>, <a class="el" href="../../#l00118">SCRIPT_COMMAND_CALLSCRIPT_TO_UNIT</a>, <a class="el" href="../../#l00112">SCRIPT_COMMAND_CAST_SPELL</a>, <a class="el" href="../../#l00109">SCRIPT_COMMAND_CLOSE_DOOR</a>, <a class="el" href="../../#l00125">SCRIPT_COMMAND_CLOSE_GOSSIP</a>, <a class="el" href="../../#l00114">SCRIPT_COMMAND_CREATE_ITEM</a>, <a class="el" href="../../#l00115">SCRIPT_COMMAND_DESPAWN_SELF</a>, <a class="el" href="../../#l00098">SCRIPT_COMMAND_EMOTE</a>, <a class="el" href="../../#l00123">SCRIPT_COMMAND_EQUIP</a>, <a class="el" href="../../#l00099">SCRIPT_COMMAND_FIELD_SET</a>, <a class="el" href="../../#l00102">SCRIPT_COMMAND_FLAG_REMOVE</a>, <a class="el" href="../../#l00101">SCRIPT_COMMAND_FLAG_SET</a>, <a class="el" href="../../#l00119">SCRIPT_COMMAND_KILL</a>, <a class="el" href="../../#l00105">SCRIPT_COMMAND_KILL_CREDIT</a>, <a class="el" href="../../#l00117">SCRIPT_COMMAND_LOAD_PATH</a>, <a class="el" href="../../#l00124">SCRIPT_COMMAND_MODEL</a>, <a class="el" href="../../#l00100">SCRIPT_COMMAND_MOVE_TO</a>, <a class="el" href="../../#l00108">SCRIPT_COMMAND_OPEN_DOOR</a>, <a class="el" href="../../#l00122">SCRIPT_COMMAND_ORIENTATION</a>, <a class="el" href="../../#l00113">SCRIPT_COMMAND_PLAY_SOUND</a>, <a class="el" href="../../#l00126">SCRIPT_COMMAND_PLAYMOVIE</a>, <a class="el" href="../../#l00104">SCRIPT_COMMAND_QUEST_EXPLORED</a>, <a class="el" href="../../#l00111">SCRIPT_COMMAND_REMOVE_AURA</a>, <a class="el" href="../../#l00106">SCRIPT_COMMAND_RESPAWN_GAMEOBJECT</a>, <a class="el" href="../../#l00097">SCRIPT_COMMAND_TALK</a>, <a class="el" href="../../#l00103">SCRIPT_COMMAND_TELEPORT_TO</a>, and <a class="el" href="../../#l00107">SCRIPT_COMMAND_TEMP_SUMMON_CREATURE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00201">ScriptInfo::GetDebugInfo()</a>, and <a class="el" href="../../#l05938">ObjectMgr::LoadScripts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00202">ScriptInfo::GetDebugInfo()</a>, and <a class="el" href="../../#l05959">ObjectMgr::LoadScripts()</a>.</p>
 
 </div>
 </div>
@@ -920,35 +927,35 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   84</span>{</div>
-<div class="line"><span class="lineno">   85</span>    <a class="code hl_typedef" href="../../de/d25/ObjectMgr_8h.html#aa132ba0e71cb8e912545ffd9a6ee5b16">ScriptMapMap</a>* res = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">switch</span> (type)</div>
-<div class="line"><span class="lineno">   87</span>    {</div>
-<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13">SCRIPTS_SPELL</a>:</div>
-<div class="line"><span class="lineno">   89</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a3c2a9c06ca944c1ce8c2f02692bda619">sSpellScripts</a>;</div>
-<div class="line"><span class="lineno">   90</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5">SCRIPTS_EVENT</a>:</div>
-<div class="line"><span class="lineno">   92</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a99fc90e0f89dbe2684b6563324d8c23b">sEventScripts</a>;</div>
-<div class="line"><span class="lineno">   93</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980">SCRIPTS_WAYPOINT</a>:</div>
-<div class="line"><span class="lineno">   95</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#ad3bd41d0f54f2baa59f94e7fb1b426d1">sWaypointScripts</a>;</div>
-<div class="line"><span class="lineno">   96</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   98</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   99</span>    }</div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">return</span> res;</div>
-<div class="line"><span class="lineno">  101</span>}</div>
-<div class="ttc" id="aObjectMgr_8cpp_html_a3c2a9c06ca944c1ce8c2f02692bda619"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a3c2a9c06ca944c1ce8c2f02692bda619">sSpellScripts</a></div><div class="ttdeci">ScriptMapMap sSpellScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:59</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_a99fc90e0f89dbe2684b6563324d8c23b"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a99fc90e0f89dbe2684b6563324d8c23b">sEventScripts</a></div><div class="ttdeci">ScriptMapMap sEventScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:60</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ad3bd41d0f54f2baa59f94e7fb1b426d1"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ad3bd41d0f54f2baa59f94e7fb1b426d1">sWaypointScripts</a></div><div class="ttdeci">ScriptMapMap sWaypointScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:61</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>{</div>
+<div class="line"><span class="lineno">   86</span>    <a class="code hl_typedef" href="../../de/d25/ObjectMgr_8h.html#aa132ba0e71cb8e912545ffd9a6ee5b16">ScriptMapMap</a>* res = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   87</span>    <span class="keywordflow">switch</span> (type)</div>
+<div class="line"><span class="lineno">   88</span>    {</div>
+<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13">SCRIPTS_SPELL</a>:</div>
+<div class="line"><span class="lineno">   90</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a3c2a9c06ca944c1ce8c2f02692bda619">sSpellScripts</a>;</div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5">SCRIPTS_EVENT</a>:</div>
+<div class="line"><span class="lineno">   93</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#a99fc90e0f89dbe2684b6563324d8c23b">sEventScripts</a>;</div>
+<div class="line"><span class="lineno">   94</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980">SCRIPTS_WAYPOINT</a>:</div>
+<div class="line"><span class="lineno">   96</span>            res = &amp;<a class="code hl_variable" href="../../d8/dd8/ObjectMgr_8cpp.html#ad3bd41d0f54f2baa59f94e7fb1b426d1">sWaypointScripts</a>;</div>
+<div class="line"><span class="lineno">   97</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">   99</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  100</span>    }</div>
+<div class="line"><span class="lineno">  101</span>    <span class="keywordflow">return</span> res;</div>
+<div class="line"><span class="lineno">  102</span>}</div>
+<div class="ttc" id="aObjectMgr_8cpp_html_a3c2a9c06ca944c1ce8c2f02692bda619"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a3c2a9c06ca944c1ce8c2f02692bda619">sSpellScripts</a></div><div class="ttdeci">ScriptMapMap sSpellScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:60</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_a99fc90e0f89dbe2684b6563324d8c23b"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a99fc90e0f89dbe2684b6563324d8c23b">sEventScripts</a></div><div class="ttdeci">ScriptMapMap sEventScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:61</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ad3bd41d0f54f2baa59f94e7fb1b426d1"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ad3bd41d0f54f2baa59f94e7fb1b426d1">sWaypointScripts</a></div><div class="ttdeci">ScriptMapMap sWaypointScripts</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:62</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_aa132ba0e71cb8e912545ffd9a6ee5b16"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#aa132ba0e71cb8e912545ffd9a6ee5b16">ScriptMapMap</a></div><div class="ttdeci">std::map&lt; uint32, ScriptMap &gt; ScriptMapMap</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:391</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980">SCRIPTS_WAYPOINT</a></div><div class="ttdeci">@ SCRIPTS_WAYPOINT</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:155</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5">SCRIPTS_EVENT</a></div><div class="ttdeci">@ SCRIPTS_EVENT</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:154</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13">SCRIPTS_SPELL</a></div><div class="ttdeci">@ SCRIPTS_SPELL</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:153</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00154">SCRIPTS_EVENT</a>, <a class="el" href="../../#l00153">SCRIPTS_SPELL</a>, <a class="el" href="../../#l00155">SCRIPTS_WAYPOINT</a>, <a class="el" href="../../#l00060">sEventScripts</a>, <a class="el" href="../../#l00059">sSpellScripts</a>, and <a class="el" href="../../#l00061">sWaypointScripts</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00154">SCRIPTS_EVENT</a>, <a class="el" href="../../#l00153">SCRIPTS_SPELL</a>, <a class="el" href="../../#l00155">SCRIPTS_WAYPOINT</a>, <a class="el" href="../../#l00061">sEventScripts</a>, <a class="el" href="../../#l00060">sSpellScripts</a>, and <a class="el" href="../../#l00062">sWaypointScripts</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05938">ObjectMgr::LoadScripts()</a>, and <a class="el" href="../../#l00277">Map::ScriptsProcess()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05959">ObjectMgr::LoadScripts()</a>, and <a class="el" href="../../#l00277">Map::ScriptsProcess()</a>.</p>
 
 </div>
 </div>
@@ -967,28 +974,28 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   64</span>{</div>
-<div class="line"><span class="lineno">   65</span>    std::string res = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">   66</span>    <span class="keywordflow">switch</span> (type)</div>
-<div class="line"><span class="lineno">   67</span>    {</div>
-<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13">SCRIPTS_SPELL</a>:</div>
-<div class="line"><span class="lineno">   69</span>            res = <span class="stringliteral">&quot;spell_scripts&quot;</span>;</div>
-<div class="line"><span class="lineno">   70</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5">SCRIPTS_EVENT</a>:</div>
-<div class="line"><span class="lineno">   72</span>            res = <span class="stringliteral">&quot;event_scripts&quot;</span>;</div>
-<div class="line"><span class="lineno">   73</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980">SCRIPTS_WAYPOINT</a>:</div>
-<div class="line"><span class="lineno">   75</span>            res = <span class="stringliteral">&quot;waypoint_scripts&quot;</span>;</div>
-<div class="line"><span class="lineno">   76</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   78</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   79</span>    }</div>
-<div class="line"><span class="lineno">   80</span>    <span class="keywordflow">return</span> res;</div>
-<div class="line"><span class="lineno">   81</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   65</span>{</div>
+<div class="line"><span class="lineno">   66</span>    std::string res = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">   67</span>    <span class="keywordflow">switch</span> (type)</div>
+<div class="line"><span class="lineno">   68</span>    {</div>
+<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda604b727cddbbea4da351ba9b20333c13">SCRIPTS_SPELL</a>:</div>
+<div class="line"><span class="lineno">   70</span>            res = <span class="stringliteral">&quot;spell_scripts&quot;</span>;</div>
+<div class="line"><span class="lineno">   71</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   72</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda1962508e9a154073ebdd62dec764dcb5">SCRIPTS_EVENT</a>:</div>
+<div class="line"><span class="lineno">   73</span>            res = <span class="stringliteral">&quot;event_scripts&quot;</span>;</div>
+<div class="line"><span class="lineno">   74</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#ae0061fb890317fec4256af76d67272bda00844b0c2b1d7ad346a98bb2e1c4d980">SCRIPTS_WAYPOINT</a>:</div>
+<div class="line"><span class="lineno">   76</span>            res = <span class="stringliteral">&quot;waypoint_scripts&quot;</span>;</div>
+<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">   79</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
+<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">return</span> res;</div>
+<div class="line"><span class="lineno">   82</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00154">SCRIPTS_EVENT</a>, <a class="el" href="../../#l00153">SCRIPTS_SPELL</a>, and <a class="el" href="../../#l00155">SCRIPTS_WAYPOINT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00201">ScriptInfo::GetDebugInfo()</a>, and <a class="el" href="../../#l05938">ObjectMgr::LoadScripts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00202">ScriptInfo::GetDebugInfo()</a>, and <a class="el" href="../../#l05959">ObjectMgr::LoadScripts()</a>.</p>
 
 </div>
 </div>
@@ -1007,33 +1014,33 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">10159</span>{</div>
-<div class="line"><span class="lineno">10160</span>    <a class="code hl_struct" href="../../d8/d11/structSkillLineEntry.html">SkillLineEntry</a> <span class="keyword">const</span>* skill = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab4bb35cde6511a56d8b9d23f4290f8e7">sSkillLineStore</a>.LookupEntry(rcEntry-&gt;SkillID);</div>
-<div class="line"><span class="lineno">10161</span>    <span class="keywordflow">if</span> (!skill)</div>
-<div class="line"><span class="lineno">10162</span>    {</div>
-<div class="line"><span class="lineno">10163</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a45a5df47172b7b6a42469001aaf5a980">SKILL_RANGE_NONE</a>;</div>
-<div class="line"><span class="lineno">10164</span>    }</div>
-<div class="line"><span class="lineno">10165</span> </div>
-<div class="line"><span class="lineno">10166</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a48f208d73a9f906cf5f8f92d8d885fa9">sSkillTiersStore</a>.LookupEntry(rcEntry-&gt;SkillTierID))</div>
-<div class="line"><span class="lineno">10167</span>    {</div>
-<div class="line"><span class="lineno">10168</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a74c910b835e0492fb79550380d3f163b">SKILL_RANGE_RANK</a>;</div>
-<div class="line"><span class="lineno">10169</span>    }</div>
-<div class="line"><span class="lineno">10170</span> </div>
-<div class="line"><span class="lineno">10171</span>    <span class="keywordflow">if</span> (rcEntry-&gt;SkillID == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234ab05776d4e4650677906614d28589caf1">SKILL_RUNEFORGING</a>)</div>
-<div class="line"><span class="lineno">10172</span>    {</div>
-<div class="line"><span class="lineno">10173</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517">SKILL_RANGE_MONO</a>;</div>
-<div class="line"><span class="lineno">10174</span>    }</div>
-<div class="line"><span class="lineno">10175</span> </div>
-<div class="line"><span class="lineno">10176</span>    <span class="keywordflow">switch</span> (skill-&gt;<a class="code hl_variable" href="../../d8/d11/structSkillLineEntry.html#abf285e69e8e2a90626a157cb0c50d158">categoryId</a>)</div>
-<div class="line"><span class="lineno">10177</span>    {</div>
-<div class="line"><span class="lineno">10178</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a347be03c72c20860f46f78c9bed72ad4a3cb6651c3e5e2219229f886cd86dd411">SKILL_CATEGORY_ARMOR</a>:</div>
-<div class="line"><span class="lineno">10179</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517">SKILL_RANGE_MONO</a>;</div>
-<div class="line"><span class="lineno">10180</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a347be03c72c20860f46f78c9bed72ad4a79e1863d69891d47892f384391f85359">SKILL_CATEGORY_LANGUAGES</a>:</div>
-<div class="line"><span class="lineno">10181</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169">SKILL_RANGE_LANGUAGE</a>;</div>
-<div class="line"><span class="lineno">10182</span>    }</div>
-<div class="line"><span class="lineno">10183</span> </div>
-<div class="line"><span class="lineno">10184</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1ab034e8b421a29b919345eb6f46f498fd">SKILL_RANGE_LEVEL</a>;</div>
-<div class="line"><span class="lineno">10185</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">10341</span>{</div>
+<div class="line"><span class="lineno">10342</span>    <a class="code hl_struct" href="../../d8/d11/structSkillLineEntry.html">SkillLineEntry</a> <span class="keyword">const</span>* skill = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab4bb35cde6511a56d8b9d23f4290f8e7">sSkillLineStore</a>.LookupEntry(rcEntry-&gt;SkillID);</div>
+<div class="line"><span class="lineno">10343</span>    <span class="keywordflow">if</span> (!skill)</div>
+<div class="line"><span class="lineno">10344</span>    {</div>
+<div class="line"><span class="lineno">10345</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a45a5df47172b7b6a42469001aaf5a980">SKILL_RANGE_NONE</a>;</div>
+<div class="line"><span class="lineno">10346</span>    }</div>
+<div class="line"><span class="lineno">10347</span> </div>
+<div class="line"><span class="lineno">10348</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a48f208d73a9f906cf5f8f92d8d885fa9">sSkillTiersStore</a>.LookupEntry(rcEntry-&gt;SkillTierID))</div>
+<div class="line"><span class="lineno">10349</span>    {</div>
+<div class="line"><span class="lineno">10350</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a74c910b835e0492fb79550380d3f163b">SKILL_RANGE_RANK</a>;</div>
+<div class="line"><span class="lineno">10351</span>    }</div>
+<div class="line"><span class="lineno">10352</span> </div>
+<div class="line"><span class="lineno">10353</span>    <span class="keywordflow">if</span> (rcEntry-&gt;SkillID == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234ab05776d4e4650677906614d28589caf1">SKILL_RUNEFORGING</a>)</div>
+<div class="line"><span class="lineno">10354</span>    {</div>
+<div class="line"><span class="lineno">10355</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517">SKILL_RANGE_MONO</a>;</div>
+<div class="line"><span class="lineno">10356</span>    }</div>
+<div class="line"><span class="lineno">10357</span> </div>
+<div class="line"><span class="lineno">10358</span>    <span class="keywordflow">switch</span> (skill-&gt;<a class="code hl_variable" href="../../d8/d11/structSkillLineEntry.html#abf285e69e8e2a90626a157cb0c50d158">categoryId</a>)</div>
+<div class="line"><span class="lineno">10359</span>    {</div>
+<div class="line"><span class="lineno">10360</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a347be03c72c20860f46f78c9bed72ad4a3cb6651c3e5e2219229f886cd86dd411">SKILL_CATEGORY_ARMOR</a>:</div>
+<div class="line"><span class="lineno">10361</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517">SKILL_RANGE_MONO</a>;</div>
+<div class="line"><span class="lineno">10362</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a347be03c72c20860f46f78c9bed72ad4a79e1863d69891d47892f384391f85359">SKILL_CATEGORY_LANGUAGES</a>:</div>
+<div class="line"><span class="lineno">10363</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169">SKILL_RANGE_LANGUAGE</a>;</div>
+<div class="line"><span class="lineno">10364</span>    }</div>
+<div class="line"><span class="lineno">10365</span> </div>
+<div class="line"><span class="lineno">10366</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1ab034e8b421a29b919345eb6f46f498fd">SKILL_RANGE_LEVEL</a>;</div>
+<div class="line"><span class="lineno">10367</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a48f208d73a9f906cf5f8f92d8d885fa9"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a48f208d73a9f906cf5f8f92d8d885fa9">sSkillTiersStore</a></div><div class="ttdeci">DBCStorage&lt; SkillTiersEntry &gt; sSkillTiersStore(SkillTiersfmt)</div></div>
 <div class="ttc" id="aDBCStores_8cpp_html_ab4bb35cde6511a56d8b9d23f4290f8e7"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ab4bb35cde6511a56d8b9d23f4290f8e7">sSkillLineStore</a></div><div class="ttdeci">DBCStorage&lt; SkillLineEntry &gt; sSkillLineStore(SkillLinefmt)</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a0e2fa46595e86120500ebed3364c4517">SKILL_RANGE_MONO</a></div><div class="ttdeci">@ SKILL_RANGE_MONO</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:683</div></div>
@@ -1049,7 +1056,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01621">SkillLineEntry::categoryId</a>, <a class="el" href="../../#l03308">SKILL_CATEGORY_ARMOR</a>, <a class="el" href="../../#l03310">SKILL_CATEGORY_LANGUAGES</a>, <a class="el" href="../../#l00681">SKILL_RANGE_LANGUAGE</a>, <a class="el" href="../../#l00682">SKILL_RANGE_LEVEL</a>, <a class="el" href="../../#l00683">SKILL_RANGE_MONO</a>, <a class="el" href="../../#l00685">SKILL_RANGE_NONE</a>, <a class="el" href="../../#l00684">SKILL_RANGE_RANK</a>, <a class="el" href="../../#l03237">SKILL_RUNEFORGING</a>, <a class="el" href="../../#l01607">SkillRaceClassInfoEntry::SkillID</a>, <a class="el" href="../../#l01612">SkillRaceClassInfoEntry::SkillTierID</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab4bb35cde6511a56d8b9d23f4290f8e7">sSkillLineStore</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a48f208d73a9f906cf5f8f92d8d885fa9">sSkillTiersStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l14119">Player::_LoadSkills()</a>, <a class="el" href="../../#l12061">Player::LearnDefaultSkill()</a>, and <a class="el" href="../../#l01143">Player::UpdateSkillsForLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l14130">Player::_LoadSkills()</a>, <a class="el" href="../../#l12062">Player::LearnDefaultSkill()</a>, and <a class="el" href="../../#l01143">Player::UpdateSkillsForLevel()</a>.</p>
 
 </div>
 </div>
@@ -1090,50 +1097,50 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9642</span>{</div>
-<div class="line"><span class="lineno"> 9643</span>    <span class="keywordflow">if</span> (strictMask == 0)                                       <span class="comment">// any language, ignore realm</span></div>
-<div class="line"><span class="lineno"> 9644</span>    {</div>
-<div class="line"><span class="lineno"> 9645</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#ac8c6579d9a48433260196b0d175b5753">isExtendedLatinString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9646</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9647</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a1e1dc42a29190b67dacf6d732fd3b858">isCyrillicString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9648</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9649</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a9d36a3ef3837ebd69d58afb115a3d476">isEastAsianString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9650</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9651</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9652</span>    }</div>
-<div class="line"><span class="lineno"> 9653</span> </div>
-<div class="line"><span class="lineno"> 9654</span>    <span class="keywordflow">if</span> (strictMask &amp; 0x2)                                    <span class="comment">// realm zone specific</span></div>
-<div class="line"><span class="lineno"> 9655</span>    {</div>
-<div class="line"><span class="lineno"> 9656</span>        <a class="code hl_enumeration" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34">LanguageType</a> lt = <a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#a1d95dafadc9b3a7d7bc91fa7f188d464">GetRealmLanguageType</a>(create);</div>
-<div class="line"><span class="lineno"> 9657</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a>)</div>
-<div class="line"><span class="lineno"> 9658</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#ac8c6579d9a48433260196b0d175b5753">isExtendedLatinString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9659</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9660</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>)</div>
-<div class="line"><span class="lineno"> 9661</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a1e1dc42a29190b67dacf6d732fd3b858">isCyrillicString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9662</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9663</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>)</div>
-<div class="line"><span class="lineno"> 9664</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a9d36a3ef3837ebd69d58afb115a3d476">isEastAsianString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9665</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9666</span>    }</div>
-<div class="line"><span class="lineno"> 9667</span> </div>
-<div class="line"><span class="lineno"> 9668</span>    <span class="keywordflow">if</span> (strictMask &amp; 0x1)                                    <span class="comment">// basic Latin</span></div>
-<div class="line"><span class="lineno"> 9669</span>    {</div>
-<div class="line"><span class="lineno"> 9670</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a78011ad560b15ee8f60de80494709c10">isBasicLatinString</a>(wstr, numericOrSpace))</div>
-<div class="line"><span class="lineno"> 9671</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9672</span>    }</div>
-<div class="line"><span class="lineno"> 9673</span> </div>
-<div class="line"><span class="lineno"> 9674</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9675</span>}</div>
-<div class="ttc" id="aObjectMgr_8cpp_html_a1d95dafadc9b3a7d7bc91fa7f188d464"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a1d95dafadc9b3a7d7bc91fa7f188d464">GetRealmLanguageType</a></div><div class="ttdeci">static LanguageType GetRealmLanguageType(bool create)</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9613</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34">LanguageType</a></div><div class="ttdeci">LanguageType</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9605</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 9810</span>{</div>
+<div class="line"><span class="lineno"> 9811</span>    <span class="keywordflow">if</span> (strictMask == 0)                                       <span class="comment">// any language, ignore realm</span></div>
+<div class="line"><span class="lineno"> 9812</span>    {</div>
+<div class="line"><span class="lineno"> 9813</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#ac8c6579d9a48433260196b0d175b5753">isExtendedLatinString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9814</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9815</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a1e1dc42a29190b67dacf6d732fd3b858">isCyrillicString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9816</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9817</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a9d36a3ef3837ebd69d58afb115a3d476">isEastAsianString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9818</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9819</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9820</span>    }</div>
+<div class="line"><span class="lineno"> 9821</span> </div>
+<div class="line"><span class="lineno"> 9822</span>    <span class="keywordflow">if</span> (strictMask &amp; 0x2)                                    <span class="comment">// realm zone specific</span></div>
+<div class="line"><span class="lineno"> 9823</span>    {</div>
+<div class="line"><span class="lineno"> 9824</span>        <a class="code hl_enumeration" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34">LanguageType</a> lt = <a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#a1d95dafadc9b3a7d7bc91fa7f188d464">GetRealmLanguageType</a>(create);</div>
+<div class="line"><span class="lineno"> 9825</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34a42315588f1a9e4d3e29a1b49e7d973b8">LT_EXTENDEN_LATIN</a>)</div>
+<div class="line"><span class="lineno"> 9826</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#ac8c6579d9a48433260196b0d175b5753">isExtendedLatinString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9827</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9828</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aef4a14b5eb73e84982c14ba00e70b402">LT_CYRILLIC</a>)</div>
+<div class="line"><span class="lineno"> 9829</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a1e1dc42a29190b67dacf6d732fd3b858">isCyrillicString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9830</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9831</span>        <span class="keywordflow">if</span> (lt &amp; <a class="code hl_enumvalue" href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34aa059d83464c94afd9e5a7257238efa40">LT_EAST_ASIA</a>)</div>
+<div class="line"><span class="lineno"> 9832</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a9d36a3ef3837ebd69d58afb115a3d476">isEastAsianString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9833</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9834</span>    }</div>
+<div class="line"><span class="lineno"> 9835</span> </div>
+<div class="line"><span class="lineno"> 9836</span>    <span class="keywordflow">if</span> (strictMask &amp; 0x1)                                    <span class="comment">// basic Latin</span></div>
+<div class="line"><span class="lineno"> 9837</span>    {</div>
+<div class="line"><span class="lineno"> 9838</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d1/dc8/Util_8h.html#a78011ad560b15ee8f60de80494709c10">isBasicLatinString</a>(wstr, numericOrSpace))</div>
+<div class="line"><span class="lineno"> 9839</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9840</span>    }</div>
+<div class="line"><span class="lineno"> 9841</span> </div>
+<div class="line"><span class="lineno"> 9842</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9843</span>}</div>
+<div class="ttc" id="aObjectMgr_8cpp_html_a1d95dafadc9b3a7d7bc91fa7f188d464"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a1d95dafadc9b3a7d7bc91fa7f188d464">GetRealmLanguageType</a></div><div class="ttdeci">static LanguageType GetRealmLanguageType(bool create)</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9781</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_ada735c6d6b04a8714b2751f0c4053e34"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#ada735c6d6b04a8714b2751f0c4053e34">LanguageType</a></div><div class="ttdeci">LanguageType</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9773</div></div>
 <div class="ttc" id="aUtil_8h_html_a1e1dc42a29190b67dacf6d732fd3b858"><div class="ttname"><a href="../../d1/dc8/Util_8h.html#a1e1dc42a29190b67dacf6d732fd3b858">isCyrillicString</a></div><div class="ttdeci">bool isCyrillicString(std::wstring_view wstr, bool numericOrSpace)</div><div class="ttdef"><b>Definition</b> Util.h:246</div></div>
 <div class="ttc" id="aUtil_8h_html_a78011ad560b15ee8f60de80494709c10"><div class="ttname"><a href="../../d1/dc8/Util_8h.html#a78011ad560b15ee8f60de80494709c10">isBasicLatinString</a></div><div class="ttdeci">bool isBasicLatinString(std::wstring_view wstr, bool numericOrSpace)</div><div class="ttdef"><b>Definition</b> Util.h:226</div></div>
 <div class="ttc" id="aUtil_8h_html_a9d36a3ef3837ebd69d58afb115a3d476"><div class="ttname"><a href="../../d1/dc8/Util_8h.html#a9d36a3ef3837ebd69d58afb115a3d476">isEastAsianString</a></div><div class="ttdeci">bool isEastAsianString(std::wstring_view wstr, bool numericOrSpace)</div><div class="ttdef"><b>Definition</b> Util.h:256</div></div>
 <div class="ttc" id="aUtil_8h_html_ac8c6579d9a48433260196b0d175b5753"><div class="ttname"><a href="../../d1/dc8/Util_8h.html#ac8c6579d9a48433260196b0d175b5753">isExtendedLatinString</a></div><div class="ttdeci">bool isExtendedLatinString(std::wstring_view wstr, bool numericOrSpace)</div><div class="ttdef"><b>Definition</b> Util.h:236</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l09613">GetRealmLanguageType()</a>, <a class="el" href="../../#l00226">isBasicLatinString()</a>, <a class="el" href="../../#l00246">isCyrillicString()</a>, <a class="el" href="../../#l00256">isEastAsianString()</a>, <a class="el" href="../../#l00236">isExtendedLatinString()</a>, <a class="el" href="../../#l09608">LT_CYRILLIC</a>, <a class="el" href="../../#l09609">LT_EAST_ASIA</a>, and <a class="el" href="../../#l09607">LT_EXTENDEN_LATIN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l09781">GetRealmLanguageType()</a>, <a class="el" href="../../#l00226">isBasicLatinString()</a>, <a class="el" href="../../#l00246">isCyrillicString()</a>, <a class="el" href="../../#l00256">isEastAsianString()</a>, <a class="el" href="../../#l00236">isExtendedLatinString()</a>, <a class="el" href="../../#l09776">LT_CYRILLIC</a>, <a class="el" href="../../#l09777">LT_EAST_ASIA</a>, and <a class="el" href="../../#l09775">LT_EXTENDEN_LATIN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l09763">ObjectMgr::CheckPetName()</a>, <a class="el" href="../../#l09677">ObjectMgr::CheckPlayerName()</a>, <a class="el" href="../../#l09749">ObjectMgr::IsValidChannelName()</a>, and <a class="el" href="../../#l09723">ObjectMgr::IsValidCharterName()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09945">ObjectMgr::CheckPetName()</a>, <a class="el" href="../../#l09845">ObjectMgr::CheckPlayerName()</a>, <a class="el" href="../../#l09931">ObjectMgr::IsValidChannelName()</a>, and <a class="el" href="../../#l09902">ObjectMgr::IsValidCharterName()</a>.</p>
 
 </div>
 </div>
@@ -1152,26 +1159,27 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  209</span>{</div>
-<div class="line"><span class="lineno">  210</span>    <span class="keywordflow">if</span> (name.empty())</div>
-<div class="line"><span class="lineno">  211</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (name.find(<span class="stringliteral">&quot; &quot;</span>) != std::string::npos)</div>
-<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    std::wstring tmp;</div>
-<div class="line"><span class="lineno">  217</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, tmp))</div>
-<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  219</span> </div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(tmp);</div>
-<div class="line"><span class="lineno">  221</span>    <span class="keywordflow">if</span> (!tmp.empty())</div>
-<div class="line"><span class="lineno">  222</span>        tmp[0] = <a class="code hl_function" href="../../d1/dc8/Util_8h.html#a80a7f6cc28920544273725ac0fb1c734">wcharToUpper</a>(tmp[0]);</div>
-<div class="line"><span class="lineno">  223</span> </div>
-<div class="line"><span class="lineno">  224</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a>(tmp, name))</div>
-<div class="line"><span class="lineno">  225</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  226</span> </div>
-<div class="line"><span class="lineno">  227</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  228</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">if</span> (name.empty())</div>
+<div class="line"><span class="lineno">  212</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    <span class="keywordflow">if</span> (name.find(<span class="stringliteral">&quot; &quot;</span>) != std::string::npos)</div>
+<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>    std::wstring tmp;</div>
+<div class="line"><span class="lineno">  218</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(name, tmp))</div>
+<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a>(tmp);</div>
+<div class="line"><span class="lineno">  222</span>    <span class="comment">// Keep leading sharp s (ß) unchanged; the client does not uppercase it to U+1E9E</span></div>
+<div class="line"><span class="lineno">  223</span>    <span class="keywordflow">if</span> (!tmp.empty() &amp;&amp; tmp[0] != 0x00DF)</div>
+<div class="line"><span class="lineno">  224</span>        tmp[0] = <a class="code hl_function" href="../../d1/dc8/Util_8h.html#a80a7f6cc28920544273725ac0fb1c734">wcharToUpper</a>(tmp[0]);</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a>(tmp, name))</div>
+<div class="line"><span class="lineno">  227</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  230</span>}</div>
 <div class="ttc" id="aUtil_8cpp_html_a096388bd1034eb78e43e5d60cc4f657a"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a></div><div class="ttdeci">bool Utf8toWStr(char const *utf8str, std::size_t csize, wchar_t *wstr, std::size_t &amp;wsize)</div><div class="ttdef"><b>Definition</b> Util.cpp:281</div></div>
 <div class="ttc" id="aUtil_8cpp_html_a5302f395421817e94da66c7535b22e18"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a5302f395421817e94da66c7535b22e18">WStrToUtf8</a></div><div class="ttdeci">bool WStrToUtf8(wchar_t const *wstr, std::size_t size, std::string &amp;utf8str)</div><div class="ttdef"><b>Definition</b> Util.cpp:333</div></div>
 <div class="ttc" id="aUtil_8cpp_html_a58af07e1af657c56b4a20b6c7ef83615"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a58af07e1af657c56b4a20b6c7ef83615">wstrToLower</a></div><div class="ttdeci">void wstrToLower(std::wstring &amp;str)</div><div class="ttdef"><b>Definition</b> Util.cpp:382</div></div>
@@ -1179,7 +1187,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00281">Utf8toWStr()</a>, <a class="el" href="../../#l00269">wcharToUpper()</a>, <a class="el" href="../../#l00382">wstrToLower()</a>, and <a class="el" href="../../#l00333">WStrToUtf8()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00778">ChatHandler::extractLowGuidFromLink()</a>, <a class="el" href="../../#l00835">ChatHandler::extractPlayerNameFromLink()</a>, <a class="el" href="../../#l00127">PlayerNameMapHolder::Find()</a>, <a class="el" href="../../#l00113">character_commandscript::GetDeletedCharacterInfoList()</a>, <a class="el" href="../../#l01004">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, <a class="el" href="../../#l00039">WorldSession::HandleAddFriendOpcode()</a>, <a class="el" href="../../#l00104">WorldSession::HandleAddIgnoreOpcode()</a>, <a class="el" href="../../#l00084">WorldSession::HandleArenaTeamInviteOpcode()</a>, <a class="el" href="../../#l00363">WorldSession::HandleArenaTeamLeaderOpcode()</a>, <a class="el" href="../../#l00298">WorldSession::HandleArenaTeamRemoveOpcode()</a>, <a class="el" href="../../#l00097">ban_commandscript::HandleBanCharacterCommand()</a>, <a class="el" href="../../#l00158">ban_commandscript::HandleBanHelper()</a>, <a class="el" href="../../#l00313">WorldSession::HandleChannelBan()</a>, <a class="el" href="../../#l00278">WorldSession::HandleChannelInvite()</a>, <a class="el" href="../../#l00293">WorldSession::HandleChannelKick()</a>, <a class="el" href="../../#l00218">WorldSession::HandleChannelModerator()</a>, <a class="el" href="../../#l00248">WorldSession::HandleChannelMute()</a>, <a class="el" href="../../#l00191">WorldSession::HandleChannelSetOwner()</a>, <a class="el" href="../../#l00333">WorldSession::HandleChannelUnban()</a>, <a class="el" href="../../#l00233">WorldSession::HandleChannelUnmoderator()</a>, <a class="el" href="../../#l00263">WorldSession::HandleChannelUnmute()</a>, <a class="el" href="../../#l00332">character_commandscript::HandleCharacterRenameCommand()</a>, <a class="el" href="../../#l00311">WorldSession::HandleCharCreateOpcode()</a>, <a class="el" href="../../#l01807">WorldSession::HandleCharCustomizeCallback()</a>, <a class="el" href="../../#l02204">WorldSession::HandleCharFactionOrRaceChangeCallback()</a>, <a class="el" href="../../#l01465">WorldSession::HandleCharRenameOpcode()</a>, <a class="el" href="../../#l00100">deserter_commandscript::HandleDeserterAdd()</a>, <a class="el" href="../../#l00070">ticket_commandscript::HandleGMTicketAssignToCommand()</a>, <a class="el" href="../../#l00395">ticket_commandscript::HandleGMTicketGetByNameCommand()</a>, <a class="el" href="../../#l00064">WorldSession::HandleGroupInviteOpcode()</a>, <a class="el" href="../../#l01159">WorldSession::HandleGroupSwapSubGroupOpcode()</a>, <a class="el" href="../../#l00427">WorldSession::HandleGroupUninviteOpcode()</a>, <a class="el" href="../../#l00116">WorldSession::HandleGuildDemoteOpcode()</a>, <a class="el" href="../../#l00042">WorldSession::HandleGuildInviteOpcode()</a>, <a class="el" href="../../#l00141">WorldSession::HandleGuildLeaderOpcode()</a>, <a class="el" href="../../#l00107">WorldSession::HandleGuildPromoteOpcode()</a>, <a class="el" href="../../#l00050">WorldSession::HandleGuildRemoveOpcode()</a>, <a class="el" href="../../#l00167">WorldSession::HandleGuildSetOfficerNoteOpcode()</a>, <a class="el" href="../../#l00158">WorldSession::HandleGuildSetPublicNoteOpcode()</a>, <a class="el" href="../../#l00062">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l00065">WorldSession::HandleSendMail()</a>, <a class="el" href="../../#l01562">WorldSession::HandleSetPlayerDeclinedNames()</a>, <a class="el" href="../../#l00659">ban_commandscript::HandleUnBanCharacterCommand()</a>, <a class="el" href="../../#l00695">ban_commandscript::HandleUnBanHelper()</a>, <a class="el" href="../../#l00132">message_commandscript::HandleWhispersCommand()</a>, <a class="el" href="../../#l01121">WorldSession::HandleWhoisOpcode()</a>, <a class="el" href="../../#l00786">PlayerDumpReader::LoadDump()</a>, <a class="el" href="../../#l00090">Acore::ChatCommands::PlayerIdentifier::TryConsume()</a>, and <a class="el" href="../../#l00791">character_commandscript::ValidatePDumpTarget()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00778">ChatHandler::extractLowGuidFromLink()</a>, <a class="el" href="../../#l00835">ChatHandler::extractPlayerNameFromLink()</a>, <a class="el" href="../../#l00127">PlayerNameMapHolder::Find()</a>, <a class="el" href="../../#l00113">character_commandscript::GetDeletedCharacterInfoList()</a>, <a class="el" href="../../#l01004">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, <a class="el" href="../../#l00039">WorldSession::HandleAddFriendOpcode()</a>, <a class="el" href="../../#l00104">WorldSession::HandleAddIgnoreOpcode()</a>, <a class="el" href="../../#l00084">WorldSession::HandleArenaTeamInviteOpcode()</a>, <a class="el" href="../../#l00363">WorldSession::HandleArenaTeamLeaderOpcode()</a>, <a class="el" href="../../#l00298">WorldSession::HandleArenaTeamRemoveOpcode()</a>, <a class="el" href="../../#l00097">ban_commandscript::HandleBanCharacterCommand()</a>, <a class="el" href="../../#l00158">ban_commandscript::HandleBanHelper()</a>, <a class="el" href="../../#l00313">WorldSession::HandleChannelBan()</a>, <a class="el" href="../../#l00278">WorldSession::HandleChannelInvite()</a>, <a class="el" href="../../#l00293">WorldSession::HandleChannelKick()</a>, <a class="el" href="../../#l00218">WorldSession::HandleChannelModerator()</a>, <a class="el" href="../../#l00248">WorldSession::HandleChannelMute()</a>, <a class="el" href="../../#l00191">WorldSession::HandleChannelSetOwner()</a>, <a class="el" href="../../#l00333">WorldSession::HandleChannelUnban()</a>, <a class="el" href="../../#l00233">WorldSession::HandleChannelUnmoderator()</a>, <a class="el" href="../../#l00263">WorldSession::HandleChannelUnmute()</a>, <a class="el" href="../../#l00332">character_commandscript::HandleCharacterRenameCommand()</a>, <a class="el" href="../../#l00311">WorldSession::HandleCharCreateOpcode()</a>, <a class="el" href="../../#l01807">WorldSession::HandleCharCustomizeCallback()</a>, <a class="el" href="../../#l02205">WorldSession::HandleCharFactionOrRaceChangeCallback()</a>, <a class="el" href="../../#l01465">WorldSession::HandleCharRenameOpcode()</a>, <a class="el" href="../../#l00100">deserter_commandscript::HandleDeserterAdd()</a>, <a class="el" href="../../#l00070">ticket_commandscript::HandleGMTicketAssignToCommand()</a>, <a class="el" href="../../#l00395">ticket_commandscript::HandleGMTicketGetByNameCommand()</a>, <a class="el" href="../../#l00141">WorldSession::HandleGroupInviteOpcode()</a>, <a class="el" href="../../#l01204">WorldSession::HandleGroupSwapSubGroupOpcode()</a>, <a class="el" href="../../#l00504">WorldSession::HandleGroupUninviteOpcode()</a>, <a class="el" href="../../#l00116">WorldSession::HandleGuildDemoteOpcode()</a>, <a class="el" href="../../#l00042">WorldSession::HandleGuildInviteOpcode()</a>, <a class="el" href="../../#l00141">WorldSession::HandleGuildLeaderOpcode()</a>, <a class="el" href="../../#l00107">WorldSession::HandleGuildPromoteOpcode()</a>, <a class="el" href="../../#l00050">WorldSession::HandleGuildRemoveOpcode()</a>, <a class="el" href="../../#l00167">WorldSession::HandleGuildSetOfficerNoteOpcode()</a>, <a class="el" href="../../#l00158">WorldSession::HandleGuildSetPublicNoteOpcode()</a>, <a class="el" href="../../#l00062">WorldSession::HandleMessagechatOpcode()</a>, <a class="el" href="../../#l00065">WorldSession::HandleSendMail()</a>, <a class="el" href="../../#l01562">WorldSession::HandleSetPlayerDeclinedNames()</a>, <a class="el" href="../../#l00659">ban_commandscript::HandleUnBanCharacterCommand()</a>, <a class="el" href="../../#l00695">ban_commandscript::HandleUnBanHelper()</a>, <a class="el" href="../../#l00132">message_commandscript::HandleWhispersCommand()</a>, <a class="el" href="../../#l01121">WorldSession::HandleWhoisOpcode()</a>, <a class="el" href="../../#l00786">PlayerDumpReader::LoadDump()</a>, <a class="el" href="../../#l00224">TEST_F()</a>, <a class="el" href="../../#l00240">TEST_F()</a>, <a class="el" href="../../#l00090">Acore::ChatCommands::PlayerIdentifier::TryConsume()</a>, and <a class="el" href="../../#l00797">character_commandscript::ValidatePDumpTarget()</a>.</p>
 
 </div>
 </div>
@@ -1250,29 +1258,29 @@ Variables</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a8858662cbdbb149f8e191a98e4c4ced0"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a8858662cbdbb149f8e191a98e4c4ced0">SKILL_LANG_DWARVEN</a></div><div class="ttdeci">@ SKILL_LANG_DWARVEN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3118</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a9cd45e4699d8611ba74a49e5747a75aa"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a9cd45e4699d8611ba74a49e5747a75aa">SKILL_LANG_THALASSIAN</a></div><div class="ttdeci">@ SKILL_LANG_THALASSIAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3128</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234ac90c9622b3da9a19c63c32741bce3af8"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234ac90c9622b3da9a19c63c32741bce3af8">SKILL_LANG_DRACONIC</a></div><div class="ttdeci">@ SKILL_LANG_DRACONIC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3129</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
-<div class="line"><span class="lineno">  232</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705aa85e31bb25e43732ec93feb7e5355e18">LANG_ADDON</a>,           0, 0                       },</div>
-<div class="line"><span class="lineno">  233</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a15adb0ab094ffe068674ecc6ea720d3a">LANG_UNIVERSAL</a>,       0, 0                       },</div>
-<div class="line"><span class="lineno">  234</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ae19e1e0a1598542ff07358ab8f964142">LANG_ORCISH</a>,        669, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>       },</div>
-<div class="line"><span class="lineno">  235</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ae87128d33156ffe4934df26e2fa1feda">LANG_DARNASSIAN</a>,    671, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a7e3d439029d59cb1d3a7bca2e76f0b5c">SKILL_LANG_DARNASSIAN</a>   },</div>
-<div class="line"><span class="lineno">  236</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a7d59bfccc8e9ef2c64398206706adda5">LANG_TAURAHE</a>,       670, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a6ca5908ec0e3552ebde599a13cf59be1">SKILL_LANG_TAURAHE</a>      },</div>
-<div class="line"><span class="lineno">  237</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705aa8871e0180096b8b3164bf8dfb416715">LANG_DWARVISH</a>,      672, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a8858662cbdbb149f8e191a98e4c4ced0">SKILL_LANG_DWARVEN</a>      },</div>
-<div class="line"><span class="lineno">  238</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ac55bcf41bc4cb1780d61386f7c415fc7">LANG_COMMON</a>,        668, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a0c531f48ca1947cfbe8af1377a01e148">SKILL_LANG_COMMON</a>       },</div>
-<div class="line"><span class="lineno">  239</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a318e78fa9f7137ad9a8ef13bf09a244b">LANG_DEMONIC</a>,       815, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a82793e7bba2ceb78024f183a5a9443d5">SKILL_LANG_DEMON_TONGUE</a> },</div>
-<div class="line"><span class="lineno">  240</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a109b34a72f354c9b9f06b4451bf1e7c4">LANG_TITAN</a>,         816, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a74eba16b7ad15891052a565db08654c0">SKILL_LANG_TITAN</a>        },</div>
-<div class="line"><span class="lineno">  241</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a44b0eef511e35960a0f0836c96b09cdc">LANG_THALASSIAN</a>,    813, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a9cd45e4699d8611ba74a49e5747a75aa">SKILL_LANG_THALASSIAN</a>   },</div>
-<div class="line"><span class="lineno">  242</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a470f09ec9cc9c0d9d7bfd5233d70b1cd">LANG_DRACONIC</a>,      814, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234ac90c9622b3da9a19c63c32741bce3af8">SKILL_LANG_DRACONIC</a>     },</div>
-<div class="line"><span class="lineno">  243</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a89a8feec6d5b7938fc68a17934a1b840">LANG_KALIMAG</a>,       817, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a41245e3668282b60e01f31514e36a540">SKILL_LANG_OLD_TONGUE</a>   },</div>
-<div class="line"><span class="lineno">  244</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a25280f4242c36bc5d5523ae907cc7691">LANG_GNOMISH</a>,      7340, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a029d3f782ecbcc1d6ad13d4ec0ceb680">SKILL_LANG_GNOMISH</a>      },</div>
-<div class="line"><span class="lineno">  245</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a75fe0d6bc26117b13ec6958c234ef999">LANG_TROLL</a>,        7341, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a3acd12913f9e062c9e2987d5af039fd4">SKILL_LANG_TROLL</a>        },</div>
-<div class="line"><span class="lineno">  246</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705abf389c98511c3f365f27dd7d390f05a5">LANG_GUTTERSPEAK</a>, 17737, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a3f65cdf176925c58898ea7c316109dfa">SKILL_LANG_GUTTERSPEAK</a>  },</div>
-<div class="line"><span class="lineno">  247</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a406c4ae73dd32a90cb5db2ec1d0da281">LANG_DRAENEI</a>,     29932, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a280fb10c02fa35828e3505dd1d0f5814">SKILL_LANG_DRAENEI</a>      },</div>
-<div class="line"><span class="lineno">  248</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a8f43aab819ffe8db83aa5a0afcd124c4">LANG_ZOMBIE</a>,          0, 0                       },</div>
-<div class="line"><span class="lineno">  249</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a14b84090fb83f21d0da59be3786cba7c">LANG_GNOMISH_BINARY</a>,  0, 0                       },</div>
-<div class="line"><span class="lineno">  250</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a2e0e896fb74e4217309ff2b0ba7d27f3">LANG_GOBLIN_BINARY</a>,   0, 0                       }</div>
-<div class="line"><span class="lineno">  251</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  233</span>{</div>
+<div class="line"><span class="lineno">  234</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705aa85e31bb25e43732ec93feb7e5355e18">LANG_ADDON</a>,           0, 0                       },</div>
+<div class="line"><span class="lineno">  235</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a15adb0ab094ffe068674ecc6ea720d3a">LANG_UNIVERSAL</a>,       0, 0                       },</div>
+<div class="line"><span class="lineno">  236</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ae19e1e0a1598542ff07358ab8f964142">LANG_ORCISH</a>,        669, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>       },</div>
+<div class="line"><span class="lineno">  237</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ae87128d33156ffe4934df26e2fa1feda">LANG_DARNASSIAN</a>,    671, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a7e3d439029d59cb1d3a7bca2e76f0b5c">SKILL_LANG_DARNASSIAN</a>   },</div>
+<div class="line"><span class="lineno">  238</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a7d59bfccc8e9ef2c64398206706adda5">LANG_TAURAHE</a>,       670, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a6ca5908ec0e3552ebde599a13cf59be1">SKILL_LANG_TAURAHE</a>      },</div>
+<div class="line"><span class="lineno">  239</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705aa8871e0180096b8b3164bf8dfb416715">LANG_DWARVISH</a>,      672, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a8858662cbdbb149f8e191a98e4c4ced0">SKILL_LANG_DWARVEN</a>      },</div>
+<div class="line"><span class="lineno">  240</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705ac55bcf41bc4cb1780d61386f7c415fc7">LANG_COMMON</a>,        668, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a0c531f48ca1947cfbe8af1377a01e148">SKILL_LANG_COMMON</a>       },</div>
+<div class="line"><span class="lineno">  241</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a318e78fa9f7137ad9a8ef13bf09a244b">LANG_DEMONIC</a>,       815, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a82793e7bba2ceb78024f183a5a9443d5">SKILL_LANG_DEMON_TONGUE</a> },</div>
+<div class="line"><span class="lineno">  242</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a109b34a72f354c9b9f06b4451bf1e7c4">LANG_TITAN</a>,         816, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a74eba16b7ad15891052a565db08654c0">SKILL_LANG_TITAN</a>        },</div>
+<div class="line"><span class="lineno">  243</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a44b0eef511e35960a0f0836c96b09cdc">LANG_THALASSIAN</a>,    813, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a9cd45e4699d8611ba74a49e5747a75aa">SKILL_LANG_THALASSIAN</a>   },</div>
+<div class="line"><span class="lineno">  244</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a470f09ec9cc9c0d9d7bfd5233d70b1cd">LANG_DRACONIC</a>,      814, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234ac90c9622b3da9a19c63c32741bce3af8">SKILL_LANG_DRACONIC</a>     },</div>
+<div class="line"><span class="lineno">  245</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a89a8feec6d5b7938fc68a17934a1b840">LANG_KALIMAG</a>,       817, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a41245e3668282b60e01f31514e36a540">SKILL_LANG_OLD_TONGUE</a>   },</div>
+<div class="line"><span class="lineno">  246</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a25280f4242c36bc5d5523ae907cc7691">LANG_GNOMISH</a>,      7340, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a029d3f782ecbcc1d6ad13d4ec0ceb680">SKILL_LANG_GNOMISH</a>      },</div>
+<div class="line"><span class="lineno">  247</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a75fe0d6bc26117b13ec6958c234ef999">LANG_TROLL</a>,        7341, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a3acd12913f9e062c9e2987d5af039fd4">SKILL_LANG_TROLL</a>        },</div>
+<div class="line"><span class="lineno">  248</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705abf389c98511c3f365f27dd7d390f05a5">LANG_GUTTERSPEAK</a>, 17737, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a3f65cdf176925c58898ea7c316109dfa">SKILL_LANG_GUTTERSPEAK</a>  },</div>
+<div class="line"><span class="lineno">  249</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a406c4ae73dd32a90cb5db2ec1d0da281">LANG_DRAENEI</a>,     29932, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a280fb10c02fa35828e3505dd1d0f5814">SKILL_LANG_DRAENEI</a>      },</div>
+<div class="line"><span class="lineno">  250</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a8f43aab819ffe8db83aa5a0afcd124c4">LANG_ZOMBIE</a>,          0, 0                       },</div>
+<div class="line"><span class="lineno">  251</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a14b84090fb83f21d0da59be3786cba7c">LANG_GNOMISH_BINARY</a>,  0, 0                       },</div>
+<div class="line"><span class="lineno">  252</span>    { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a2e0e896fb74e4217309ff2b0ba7d27f3">LANG_GOBLIN_BINARY</a>,   0, 0                       }</div>
+<div class="line"><span class="lineno">  253</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00253">GetLanguageDescByID()</a>, and <a class="el" href="../../#l00284">learn_commandscript::HandleLearnAllLangCommand()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00255">GetLanguageDescByID()</a>, and <a class="el" href="../../#l00284">learn_commandscript::HandleLearnAllLangCommand()</a>.</p>
 
 </div>
 </div>
@@ -1298,26 +1306,26 @@ Variables</h2></td></tr>
 <div class="line">    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495">RATE_BUYVALUE_ITEM_ARTIFACT</a>,                                </div>
 <div class="line">    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8">RATE_BUYVALUE_ITEM_HEIRLOOM</a>,                                </div>
 <div class="line">}</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495">RATE_BUYVALUE_ITEM_ARTIFACT</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_ARTIFACT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:445</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f">RATE_BUYVALUE_ITEM_POOR</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_POOR</div><div class="ttdef"><b>Definition</b> WorldConfig.h:439</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747">RATE_BUYVALUE_ITEM_UNCOMMON</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_UNCOMMON</div><div class="ttdef"><b>Definition</b> WorldConfig.h:441</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb">RATE_BUYVALUE_ITEM_LEGENDARY</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_LEGENDARY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:444</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24">RATE_BUYVALUE_ITEM_NORMAL</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_NORMAL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:440</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8">RATE_BUYVALUE_ITEM_HEIRLOOM</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_HEIRLOOM</div><div class="ttdef"><b>Definition</b> WorldConfig.h:446</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130">RATE_BUYVALUE_ITEM_EPIC</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_EPIC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:443</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586">RATE_BUYVALUE_ITEM_RARE</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_RARE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:442</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno"> 3184</span>{</div>
-<div class="line"><span class="lineno"> 3185</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f">RATE_BUYVALUE_ITEM_POOR</a>,                                    <span class="comment">// ITEM_QUALITY_POOR</span></div>
-<div class="line"><span class="lineno"> 3186</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24">RATE_BUYVALUE_ITEM_NORMAL</a>,                                  <span class="comment">// ITEM_QUALITY_NORMAL</span></div>
-<div class="line"><span class="lineno"> 3187</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747">RATE_BUYVALUE_ITEM_UNCOMMON</a>,                                <span class="comment">// ITEM_QUALITY_UNCOMMON</span></div>
-<div class="line"><span class="lineno"> 3188</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586">RATE_BUYVALUE_ITEM_RARE</a>,                                    <span class="comment">// ITEM_QUALITY_RARE</span></div>
-<div class="line"><span class="lineno"> 3189</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130">RATE_BUYVALUE_ITEM_EPIC</a>,                                    <span class="comment">// ITEM_QUALITY_EPIC</span></div>
-<div class="line"><span class="lineno"> 3190</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb">RATE_BUYVALUE_ITEM_LEGENDARY</a>,                               <span class="comment">// ITEM_QUALITY_LEGENDARY</span></div>
-<div class="line"><span class="lineno"> 3191</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495">RATE_BUYVALUE_ITEM_ARTIFACT</a>,                                <span class="comment">// ITEM_QUALITY_ARTIFACT</span></div>
-<div class="line"><span class="lineno"> 3192</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8">RATE_BUYVALUE_ITEM_HEIRLOOM</a>,                                <span class="comment">// ITEM_QUALITY_HEIRLOOM</span></div>
-<div class="line"><span class="lineno"> 3193</span>};</div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495">RATE_BUYVALUE_ITEM_ARTIFACT</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_ARTIFACT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:444</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f">RATE_BUYVALUE_ITEM_POOR</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_POOR</div><div class="ttdef"><b>Definition</b> WorldConfig.h:438</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747">RATE_BUYVALUE_ITEM_UNCOMMON</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_UNCOMMON</div><div class="ttdef"><b>Definition</b> WorldConfig.h:440</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb">RATE_BUYVALUE_ITEM_LEGENDARY</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_LEGENDARY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:443</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24">RATE_BUYVALUE_ITEM_NORMAL</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_NORMAL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:439</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8">RATE_BUYVALUE_ITEM_HEIRLOOM</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_HEIRLOOM</div><div class="ttdef"><b>Definition</b> WorldConfig.h:445</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130">RATE_BUYVALUE_ITEM_EPIC</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_EPIC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:442</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586">RATE_BUYVALUE_ITEM_RARE</a></div><div class="ttdeci">@ RATE_BUYVALUE_ITEM_RARE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:441</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno"> 3205</span>{</div>
+<div class="line"><span class="lineno"> 3206</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2293664a1b7402104d27de8132cdca5f">RATE_BUYVALUE_ITEM_POOR</a>,                                    <span class="comment">// ITEM_QUALITY_POOR</span></div>
+<div class="line"><span class="lineno"> 3207</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a7916efc9ce6ee42850d9245ab02fcd24">RATE_BUYVALUE_ITEM_NORMAL</a>,                                  <span class="comment">// ITEM_QUALITY_NORMAL</span></div>
+<div class="line"><span class="lineno"> 3208</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6ccc6f4d405b375519c6a64c5b49d747">RATE_BUYVALUE_ITEM_UNCOMMON</a>,                                <span class="comment">// ITEM_QUALITY_UNCOMMON</span></div>
+<div class="line"><span class="lineno"> 3209</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0abdb04375c32d6b3d0b95f571c92c0586">RATE_BUYVALUE_ITEM_RARE</a>,                                    <span class="comment">// ITEM_QUALITY_RARE</span></div>
+<div class="line"><span class="lineno"> 3210</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a96cb2db8caf36a95983799ccb3f7b130">RATE_BUYVALUE_ITEM_EPIC</a>,                                    <span class="comment">// ITEM_QUALITY_EPIC</span></div>
+<div class="line"><span class="lineno"> 3211</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a72ae4de5beb135f06a1ef80b2bcc6acb">RATE_BUYVALUE_ITEM_LEGENDARY</a>,                               <span class="comment">// ITEM_QUALITY_LEGENDARY</span></div>
+<div class="line"><span class="lineno"> 3212</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0597357bb5d5726cb209b70c1e70f495">RATE_BUYVALUE_ITEM_ARTIFACT</a>,                                <span class="comment">// ITEM_QUALITY_ARTIFACT</span></div>
+<div class="line"><span class="lineno"> 3213</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a835d445c2eb76448e359775866f097d8">RATE_BUYVALUE_ITEM_HEIRLOOM</a>,                                <span class="comment">// ITEM_QUALITY_HEIRLOOM</span></div>
+<div class="line"><span class="lineno"> 3214</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l03207">ObjectMgr::LoadItemTemplates()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03228">ObjectMgr::LoadItemTemplates()</a>.</p>
 
 </div>
 </div>
@@ -1343,26 +1351,26 @@ Variables</h2></td></tr>
 <div class="line">    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8">RATE_SELLVALUE_ITEM_ARTIFACT</a>,                               </div>
 <div class="line">    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c">RATE_SELLVALUE_ITEM_HEIRLOOM</a>,                               </div>
 <div class="line">}</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8">RATE_SELLVALUE_ITEM_ARTIFACT</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_ARTIFACT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:437</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b">RATE_SELLVALUE_ITEM_EPIC</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_EPIC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:435</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117">RATE_SELLVALUE_ITEM_NORMAL</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_NORMAL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:432</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c">RATE_SELLVALUE_ITEM_HEIRLOOM</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_HEIRLOOM</div><div class="ttdef"><b>Definition</b> WorldConfig.h:438</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a">RATE_SELLVALUE_ITEM_UNCOMMON</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_UNCOMMON</div><div class="ttdef"><b>Definition</b> WorldConfig.h:433</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e">RATE_SELLVALUE_ITEM_POOR</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_POOR</div><div class="ttdef"><b>Definition</b> WorldConfig.h:431</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f">RATE_SELLVALUE_ITEM_RARE</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_RARE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:434</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358">RATE_SELLVALUE_ITEM_LEGENDARY</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_LEGENDARY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:436</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno"> 3196</span>{</div>
-<div class="line"><span class="lineno"> 3197</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e">RATE_SELLVALUE_ITEM_POOR</a>,                                   <span class="comment">// ITEM_QUALITY_POOR</span></div>
-<div class="line"><span class="lineno"> 3198</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117">RATE_SELLVALUE_ITEM_NORMAL</a>,                                 <span class="comment">// ITEM_QUALITY_NORMAL</span></div>
-<div class="line"><span class="lineno"> 3199</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a">RATE_SELLVALUE_ITEM_UNCOMMON</a>,                               <span class="comment">// ITEM_QUALITY_UNCOMMON</span></div>
-<div class="line"><span class="lineno"> 3200</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f">RATE_SELLVALUE_ITEM_RARE</a>,                                   <span class="comment">// ITEM_QUALITY_RARE</span></div>
-<div class="line"><span class="lineno"> 3201</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b">RATE_SELLVALUE_ITEM_EPIC</a>,                                   <span class="comment">// ITEM_QUALITY_EPIC</span></div>
-<div class="line"><span class="lineno"> 3202</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358">RATE_SELLVALUE_ITEM_LEGENDARY</a>,                              <span class="comment">// ITEM_QUALITY_LEGENDARY</span></div>
-<div class="line"><span class="lineno"> 3203</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8">RATE_SELLVALUE_ITEM_ARTIFACT</a>,                               <span class="comment">// ITEM_QUALITY_ARTIFACT</span></div>
-<div class="line"><span class="lineno"> 3204</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c">RATE_SELLVALUE_ITEM_HEIRLOOM</a>,                               <span class="comment">// ITEM_QUALITY_HEIRLOOM</span></div>
-<div class="line"><span class="lineno"> 3205</span>};</div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8">RATE_SELLVALUE_ITEM_ARTIFACT</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_ARTIFACT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:436</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b">RATE_SELLVALUE_ITEM_EPIC</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_EPIC</div><div class="ttdef"><b>Definition</b> WorldConfig.h:434</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117">RATE_SELLVALUE_ITEM_NORMAL</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_NORMAL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:431</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c">RATE_SELLVALUE_ITEM_HEIRLOOM</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_HEIRLOOM</div><div class="ttdef"><b>Definition</b> WorldConfig.h:437</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a">RATE_SELLVALUE_ITEM_UNCOMMON</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_UNCOMMON</div><div class="ttdef"><b>Definition</b> WorldConfig.h:432</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e">RATE_SELLVALUE_ITEM_POOR</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_POOR</div><div class="ttdef"><b>Definition</b> WorldConfig.h:430</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f">RATE_SELLVALUE_ITEM_RARE</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_RARE</div><div class="ttdef"><b>Definition</b> WorldConfig.h:433</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358">RATE_SELLVALUE_ITEM_LEGENDARY</a></div><div class="ttdeci">@ RATE_SELLVALUE_ITEM_LEGENDARY</div><div class="ttdef"><b>Definition</b> WorldConfig.h:435</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno"> 3217</span>{</div>
+<div class="line"><span class="lineno"> 3218</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a95ec5050ddcf7bc1bc50a245d818f24e">RATE_SELLVALUE_ITEM_POOR</a>,                                   <span class="comment">// ITEM_QUALITY_POOR</span></div>
+<div class="line"><span class="lineno"> 3219</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a54476e64f9d1e7c84d44ce5d016b4117">RATE_SELLVALUE_ITEM_NORMAL</a>,                                 <span class="comment">// ITEM_QUALITY_NORMAL</span></div>
+<div class="line"><span class="lineno"> 3220</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a9462c2609a755b6c1d2343f83b2a896a">RATE_SELLVALUE_ITEM_UNCOMMON</a>,                               <span class="comment">// ITEM_QUALITY_UNCOMMON</span></div>
+<div class="line"><span class="lineno"> 3221</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa568bb251da690f664fa871637140f9f">RATE_SELLVALUE_ITEM_RARE</a>,                                   <span class="comment">// ITEM_QUALITY_RARE</span></div>
+<div class="line"><span class="lineno"> 3222</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a2394ff883ee437cf9370e704a603415b">RATE_SELLVALUE_ITEM_EPIC</a>,                                   <span class="comment">// ITEM_QUALITY_EPIC</span></div>
+<div class="line"><span class="lineno"> 3223</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ac81b3c8dd1499b33e230d2b64ef59358">RATE_SELLVALUE_ITEM_LEGENDARY</a>,                              <span class="comment">// ITEM_QUALITY_LEGENDARY</span></div>
+<div class="line"><span class="lineno"> 3224</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a04f1091c27a7df596e469cada16e41a8">RATE_SELLVALUE_ITEM_ARTIFACT</a>,                               <span class="comment">// ITEM_QUALITY_ARTIFACT</span></div>
+<div class="line"><span class="lineno"> 3225</span>    <a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a731d9bf844e61fb280682b23ed579a1c">RATE_SELLVALUE_ITEM_HEIRLOOM</a>,                               <span class="comment">// ITEM_QUALITY_HEIRLOOM</span></div>
+<div class="line"><span class="lineno"> 3226</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l03207">ObjectMgr::LoadItemTemplates()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03228">ObjectMgr::LoadItemTemplates()</a>.</p>
 
 </div>
 </div>
@@ -1378,7 +1386,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00778">MotionTransport::DoEventIfAny()</a>, <a class="el" href="../../#l00794">FlightPathMovementGenerator::DoEventIfAny()</a>, <a class="el" href="../../#l00358">WorldSession::DoLootRelease()</a>, <a class="el" href="../../#l01421">Spell::EffectSendEvent()</a>, <a class="el" href="../../#l00083">GetScriptsMapByType()</a>, <a class="el" href="../../#l06280">ObjectMgr::LoadEventScripts()</a>, and <a class="el" href="../../#l01855">GameObject::Use()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00778">MotionTransport::DoEventIfAny()</a>, <a class="el" href="../../#l00794">FlightPathMovementGenerator::DoEventIfAny()</a>, <a class="el" href="../../#l00358">WorldSession::DoLootRelease()</a>, <a class="el" href="../../#l01421">Spell::EffectSendEvent()</a>, <a class="el" href="../../#l00084">GetScriptsMapByType()</a>, <a class="el" href="../../#l06301">ObjectMgr::LoadEventScripts()</a>, and <a class="el" href="../../#l01855">GameObject::Use()</a>.</p>
 
 </div>
 </div>
@@ -1394,7 +1402,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00694">Spell::EffectDummy()</a>, <a class="el" href="../../#l04007">Spell::EffectScriptEffect()</a>, <a class="el" href="../../#l00083">GetScriptsMapByType()</a>, and <a class="el" href="../../#l06252">ObjectMgr::LoadSpellScripts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00694">Spell::EffectDummy()</a>, <a class="el" href="../../#l04007">Spell::EffectScriptEffect()</a>, <a class="el" href="../../#l00084">GetScriptsMapByType()</a>, and <a class="el" href="../../#l06273">ObjectMgr::LoadSpellScripts()</a>.</p>
 
 </div>
 </div>
@@ -1410,7 +1418,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00370">WaypointMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00083">GetScriptsMapByType()</a>, <a class="el" href="../../#l06324">ObjectMgr::LoadWaypointScripts()</a>, and <a class="el" href="../../#l00135">WaypointMovementGenerator&lt; Creature &gt;::ProcessWaypointArrival()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00370">WaypointMovementGenerator&lt; Creature &gt;::DoUpdate()</a>, <a class="el" href="../../#l00084">GetScriptsMapByType()</a>, <a class="el" href="../../#l06345">ObjectMgr::LoadWaypointScripts()</a>, and <a class="el" href="../../#l00135">WaypointMovementGenerator&lt; Creature &gt;::ProcessWaypointArrival()</a>.</p>
 
 </div>
 </div>
@@ -1420,7 +1428,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_a12bdf17fc4860c5ac78d8e274fbb711.html">Globals</a></li><li class="navelem"><a class="el" href="../../d8/dd8/ObjectMgr_8cpp.html">ObjectMgr.cpp</a></li>
-    <li class="footer">Generated on Sat Dec 19 2026 11:24:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 20 2026 11:34:14 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
