@@ -685,7 +685,6 @@ var classPlayer =
     [ "MustDelayTeleport", "d2/d4b/classPlayer.html#ad4765f5f31e484e3fd7c8a39ede36499", null ],
     [ "NeedSendSpectatorData", "d2/d4b/classPlayer.html#a0e0d50a8cdedda02db6c52eca13f6ace", null ],
     [ "NeedToSaveGlyphs", "d2/d4b/classPlayer.html#af547b3a363996e03e6dcfa44854684ae", null ],
-    [ "OCTRegenHPPerSpirit", "d2/d4b/classPlayer.html#a9ca605bd48b1fff4a500718a81aaeadf", null ],
     [ "OCTRegenMPPerSpirit", "d2/d4b/classPlayer.html#aef40e1ee82395e9dfcce10ed50382469", null ],
     [ "OfflineResurrect", "d2/d4b/classPlayer.html#a42b2ced88654d79bd07c4c3a65fcc0cd", null ],
     [ "OnGossipSelect", "d2/d4b/classPlayer.html#ab247f7e2170880b37372f1fd6948df89", null ],

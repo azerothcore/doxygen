@@ -132,6 +132,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ad2dd22651470f47e7a7ba6f687ba54e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6b39190d1195915ea0b4b191d864da6" id="r_ab6b39190d1195915ea0b4b191d864da6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ab6b39190d1195915ea0b4b191d864da6">IsSummonedBy</a> (<a class="el" href="../../d4/dd0/classWorldObject.html">WorldObject</a> *summoner) override</td></tr>
 <tr class="separator:ab6b39190d1195915ea0b4b191d864da6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ce62c907ab5056f09a9a0c126549d5a" id="r_a1ce62c907ab5056f09a9a0c126549d5a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/dd5/classCreature.html">Creature</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#a1ce62c907ab5056f09a9a0c126549d5a">FindToaluu</a> () const</td></tr>
+<tr class="separator:a1ce62c907ab5056f09a9a0c126549d5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classNullCreatureAI"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classNullCreatureAI')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../df/dc8/classNullCreatureAI.html">NullCreatureAI</a></td></tr>
 <tr class="memitem:aa9969eeb9a79559c9f2d3bd907b3fd85 inherit pub_methods_classNullCreatureAI" id="r_aa9969eeb9a79559c9f2d3bd907b3fd85"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc8/classNullCreatureAI.html#aa9969eeb9a79559c9f2d3bd907b3fd85">NullCreatureAI</a> (<a class="el" href="../../db/dd5/classCreature.html">Creature</a> *c)</td></tr>
 <tr class="separator:aa9969eeb9a79559c9f2d3bd907b3fd85 inherit pub_methods_classNullCreatureAI"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -489,12 +491,61 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2186</span>: <a class="code hl_class" href="../../df/dc8/classNullCreatureAI.html">NullCreatureAI</a>(c) {}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2191</span>: <a class="code hl_class" href="../../df/dc8/classNullCreatureAI.html">NullCreatureAI</a>(c) {}</div>
 <div class="ttc" id="aclassNullCreatureAI_html"><div class="ttname"><a href="../../df/dc8/classNullCreatureAI.html">NullCreatureAI</a></div><div class="ttdef"><b>Definition</b> PassiveAI.h:56</div></div>
 </div><!-- fragment -->
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a1ce62c907ab5056f09a9a0c126549d5a" name="a1ce62c907ab5056f09a9a0c126549d5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ce62c907ab5056f09a9a0c126549d5a">&#9670;&#160;</a></span>FindToaluu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/dd5/classCreature.html">Creature</a> * npc_spiritual_insight::npc_spiritual_insightAI::FindToaluu </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno"> 2226</span>        {</div>
+<div class="line"><span class="lineno"> 2227</span>            <a class="code hl_struct" href="../../dd/d52/structCreatureData.html">CreatureData</a> <span class="keyword">const</span>* data = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetCreatureData(<a class="code hl_enumvalue" href="../../de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a6d658b3f28e5b41586ab0cc292b91428">GUID_TOALUU_THE_MYSTIC</a>);</div>
+<div class="line"><span class="lineno"> 2228</span>            <span class="keywordflow">if</span> (!data)</div>
+<div class="line"><span class="lineno"> 2229</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno"> 2230</span> </div>
+<div class="line"><span class="lineno"> 2231</span>            <a class="code hl_class" href="../../d7/db0/classMap.html">Map</a>* map = <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">GetMap</a>();</div>
+<div class="line"><span class="lineno"> 2232</span>            map-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a2bde51e9e566b6752bbc03bfe3633700">LoadGrid</a>(data-&gt;<a class="code hl_variable" href="../../d7/dc4/structSpawnData.html#a038b864df6fc5db9a47ae565a5e8d627">posX</a>, data-&gt;<a class="code hl_variable" href="../../d7/dc4/structSpawnData.html#a13dc41e4c6b296b6b7a0a1ca402f407b">posY</a>);</div>
+<div class="line"><span class="lineno"> 2233</span>            <span class="keyword">auto</span> <span class="keyword">const</span> bounds = map-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ad8d292cbfb60dc5fa1d0210eb1f4b0ab">GetCreatureBySpawnIdStore</a>().equal_range(<a class="code hl_enumvalue" href="../../de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a6d658b3f28e5b41586ab0cc292b91428">GUID_TOALUU_THE_MYSTIC</a>);</div>
+<div class="line"><span class="lineno"> 2234</span>            <span class="keywordflow">return</span> bounds.first != bounds.second ? bounds.first-&gt;second : <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno"> 2235</span>        }</div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1797</div></div>
+<div class="ttc" id="aclassCreatureAI_html_aee5bf3d421199445de241a34798ae819"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">CreatureAI::me</a></div><div class="ttdeci">Creature *const me</div><div class="ttdef"><b>Definition</b> CreatureAI.h:71</div></div>
+<div class="ttc" id="aclassMap_html"><div class="ttname"><a href="../../d7/db0/classMap.html">Map</a></div><div class="ttdef"><b>Definition</b> Map.h:169</div></div>
+<div class="ttc" id="aclassMap_html_a2bde51e9e566b6752bbc03bfe3633700"><div class="ttname"><a href="../../d7/db0/classMap.html#a2bde51e9e566b6752bbc03bfe3633700">Map::LoadGrid</a></div><div class="ttdeci">void LoadGrid(float x, float y)</div><div class="ttdef"><b>Definition</b> Map.cpp:217</div></div>
+<div class="ttc" id="aclassMap_html_ad8d292cbfb60dc5fa1d0210eb1f4b0ab"><div class="ttname"><a href="../../d7/db0/classMap.html#ad8d292cbfb60dc5fa1d0210eb1f4b0ab">Map::GetCreatureBySpawnIdStore</a></div><div class="ttdeci">CreatureBySpawnIdContainer &amp; GetCreatureBySpawnIdStore()</div><div class="ttdef"><b>Definition</b> Map.h:363</div></div>
+<div class="ttc" id="aclassWorldObject_html_a1013c27be4347a1b1a4a986a07456deb"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">WorldObject::GetMap</a></div><div class="ttdeci">Map * GetMap() const</div><div class="ttdef"><b>Definition</b> Object.h:639</div></div>
+<div class="ttc" id="astructCreatureData_html"><div class="ttname"><a href="../../dd/d52/structCreatureData.html">CreatureData</a></div><div class="ttdef"><b>Definition</b> CreatureData.h:370</div></div>
+<div class="ttc" id="astructSpawnData_html_a038b864df6fc5db9a47ae565a5e8d627"><div class="ttname"><a href="../../d7/dc4/structSpawnData.html#a038b864df6fc5db9a47ae565a5e8d627">SpawnData::posX</a></div><div class="ttdeci">float posX</div><div class="ttdef"><b>Definition</b> SpawnData.h:94</div></div>
+<div class="ttc" id="astructSpawnData_html_a13dc41e4c6b296b6b7a0a1ca402f407b"><div class="ttname"><a href="../../d7/dc4/structSpawnData.html#a13dc41e4c6b296b6b7a0a1ca402f407b">SpawnData::posY</a></div><div class="ttdeci">float posY</div><div class="ttdef"><b>Definition</b> SpawnData.h:95</div></div>
+<div class="ttc" id="azone__dragonblight_8cpp_html_af19d8d75bea19b8ae5739ef159013ee3a6d658b3f28e5b41586ab0cc292b91428"><div class="ttname"><a href="../../de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a6d658b3f28e5b41586ab0cc292b91428">GUID_TOALUU_THE_MYSTIC</a></div><div class="ttdeci">@ GUID_TOALUU_THE_MYSTIC</div><div class="ttdef"><b>Definition</b> zone_dragonblight.cpp:2176</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00363">Map::GetCreatureBySpawnIdStore()</a>, <a class="el" href="../../#l00639">WorldObject::GetMap()</a>, <a class="el" href="../../#l02176">GUID_TOALUU_THE_MYSTIC</a>, <a class="el" href="../../#l00217">Map::LoadGrid()</a>, <a class="el" href="../../#l00071">CreatureAI::me</a>, <a class="el" href="../../#l00094">SpawnData::posX</a>, <a class="el" href="../../#l00095">SpawnData::posY</a>, and <a class="el" href="../../#l01797">sObjectMgr</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l02209">IsSummonedBy()</a>.</p>
+
+</div>
+</div>
 <a id="ad2dd22651470f47e7a7ba6f687ba54e9" name="ad2dd22651470f47e7a7ba6f687ba54e9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad2dd22651470f47e7a7ba6f687ba54e9">&#9670;&#160;</a></span>GetSpeachId()</h2>
 
@@ -517,26 +568,25 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2189</span>        {</div>
-<div class="line"><span class="lineno"> 2190</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(2686, 934) &lt; 2.0f)</div>
-<div class="line"><span class="lineno"> 2191</span>                <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno"> 2192</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3097, 1037) &lt; 2.0f)</div>
-<div class="line"><span class="lineno"> 2193</span>                <span class="keywordflow">return</span> 1;</div>
-<div class="line"><span class="lineno"> 2194</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3014, 1321) &lt; 2.0f)</div>
-<div class="line"><span class="lineno"> 2195</span>                <span class="keywordflow">return</span> 2;</div>
-<div class="line"><span class="lineno"> 2196</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(2854, 1514) &lt; 2.0f)</div>
-<div class="line"><span class="lineno"> 2197</span>                <span class="keywordflow">return</span> 3;</div>
-<div class="line"><span class="lineno"> 2198</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3129, 1556) &lt; 2.0f)</div>
-<div class="line"><span class="lineno"> 2199</span>                <span class="keywordflow">return</span> 4;</div>
-<div class="line"><span class="lineno"> 2200</span> </div>
-<div class="line"><span class="lineno"> 2201</span>            <span class="keywordflow">return</span> 5;</div>
-<div class="line"><span class="lineno"> 2202</span>        }</div>
-<div class="ttc" id="aclassCreatureAI_html_aee5bf3d421199445de241a34798ae819"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">CreatureAI::me</a></div><div class="ttdeci">Creature *const me</div><div class="ttdef"><b>Definition</b> CreatureAI.h:71</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 2194</span>        {</div>
+<div class="line"><span class="lineno"> 2195</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(2686, 934) &lt; 2.0f)</div>
+<div class="line"><span class="lineno"> 2196</span>                <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno"> 2197</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3097, 1037) &lt; 2.0f)</div>
+<div class="line"><span class="lineno"> 2198</span>                <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno"> 2199</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3014, 1321) &lt; 2.0f)</div>
+<div class="line"><span class="lineno"> 2200</span>                <span class="keywordflow">return</span> 2;</div>
+<div class="line"><span class="lineno"> 2201</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(2854, 1514) &lt; 2.0f)</div>
+<div class="line"><span class="lineno"> 2202</span>                <span class="keywordflow">return</span> 3;</div>
+<div class="line"><span class="lineno"> 2203</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">GetDistance2d</a>(3129, 1556) &lt; 2.0f)</div>
+<div class="line"><span class="lineno"> 2204</span>                <span class="keywordflow">return</span> 4;</div>
+<div class="line"><span class="lineno"> 2205</span> </div>
+<div class="line"><span class="lineno"> 2206</span>            <span class="keywordflow">return</span> 5;</div>
+<div class="line"><span class="lineno"> 2207</span>        }</div>
 <div class="ttc" id="aclassWorldObject_html_a73f3c7fa817faebff6b2752ba3bb1a50"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a73f3c7fa817faebff6b2752ba3bb1a50">WorldObject::GetDistance2d</a></div><div class="ttdeci">float GetDistance2d(WorldObject const *obj) const</div><div class="ttdef"><b>Definition</b> Object.cpp:1321</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01321">WorldObject::GetDistance2d()</a>, and <a class="el" href="../../#l00071">CreatureAI::me</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02204">IsSummonedBy()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02209">IsSummonedBy()</a>.</p>
 
 </div>
 </div>
@@ -565,41 +615,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#ae994802040dee85cb8b020d8629b9f94">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2205</span>        {</div>
-<div class="line"><span class="lineno"> 2206</span>            <span class="keywordflow">if</span> (!summoner || !summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">IsPlayer</a>())</div>
-<div class="line"><span class="lineno"> 2207</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 2208</span> </div>
-<div class="line"><span class="lineno"> 2209</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> <span class="keywordtype">id</span> = <a class="code hl_function" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9">GetSpeachId</a>();</div>
-<div class="line"><span class="lineno"> 2210</span>            std::string <span class="keyword">const</span>&amp; text = <a class="code hl_define" href="../../d1/dfa/CreatureTextMgr_8h.html#a2dc428da007cefe454220dcb355a1cde">sCreatureTextMgr</a>-&gt;GetLocalizedChatString(<a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>(), 0, <span class="keywordtype">id</span>, 0, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>);</div>
-<div class="line"><span class="lineno"> 2211</span>            <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
-<div class="line"><span class="lineno"> 2212</span>            <a class="code hl_function" href="../../d6/d38/classChatHandler.html#a3295cee708d267aac165f9ee55d2e615">ChatHandler::BuildChatPacket</a>(data, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a249e68b260c9857b5d0d4cf4697fae16a1156d69b4214408b80dc93c321e717d8">CHAT_MSG_MONSTER_WHISPER</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a15adb0ab094ffe068674ecc6ea720d3a">LANG_UNIVERSAL</a>, <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#aee5bf3d421199445de241a34798ae819">me</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), text, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#ae1f5dfd68177d7823343e24d6f44ad53afe80129742a819c84d6da0a747ba1b36">CHAT_TAG_NONE</a>, <span class="stringliteral">&quot;Toalu&#39;u the Mystic&quot;</span>);</div>
-<div class="line"><span class="lineno"> 2213</span>            summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
-<div class="line"><span class="lineno"> 2214</span> </div>
-<div class="line"><span class="lineno"> 2215</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> == 1)</div>
-<div class="line"><span class="lineno"> 2216</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* aura = summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">ToUnit</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a135e4d345c338da83450a60528f71222">GetAura</a>(47189)) <span class="comment">// Transform Aura</span></div>
-<div class="line"><span class="lineno"> 2217</span>                    aura-&gt;SetDuration(aura-&gt;GetDuration() - <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>);</div>
-<div class="line"><span class="lineno"> 2218</span>        }</div>
-<div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a></div><div class="ttdeci">@ LOCALE_enUS</div><div class="ttdef"><b>Definition</b> Common.h:126</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 2210</span>        {</div>
+<div class="line"><span class="lineno"> 2211</span>            <span class="keywordflow">if</span> (!summoner || !summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">IsPlayer</a>())</div>
+<div class="line"><span class="lineno"> 2212</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 2213</span> </div>
+<div class="line"><span class="lineno"> 2214</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = summoner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>();</div>
+<div class="line"><span class="lineno"> 2215</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> <span class="keywordtype">id</span> = <a class="code hl_function" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9">GetSpeachId</a>();</div>
+<div class="line"><span class="lineno"> 2216</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>* toaluu = <a class="code hl_function" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#a1ce62c907ab5056f09a9a0c126549d5a">FindToaluu</a>())</div>
+<div class="line"><span class="lineno"> 2217</span>                toaluu-&gt;AI()-&gt;Talk(<span class="keywordtype">id</span>, player);</div>
+<div class="line"><span class="lineno"> 2218</span> </div>
+<div class="line"><span class="lineno"> 2219</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> == 1)</div>
+<div class="line"><span class="lineno"> 2220</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* aura = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a135e4d345c338da83450a60528f71222">GetAura</a>(<a class="code hl_enumvalue" href="../../de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a2ec2d0c4f102df7fe738f2c2cef2abb8">SPELL_SPIRITUAL_INSIGHT</a>))</div>
+<div class="line"><span class="lineno"> 2221</span>                    aura-&gt;SetDuration(aura-&gt;GetDuration() - <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>);</div>
+<div class="line"><span class="lineno"> 2222</span>        }</div>
 <div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
 <div class="ttc" id="aCommon_8h_html_afacf27522adfacf698390ddafc53fa30"><div class="ttname"><a href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a></div><div class="ttdeci">constexpr auto MINUTE</div><div class="ttdef"><b>Definition</b> Common.h:47</div></div>
-<div class="ttc" id="aCreatureTextMgr_8h_html_a2dc428da007cefe454220dcb355a1cde"><div class="ttname"><a href="../../d1/dfa/CreatureTextMgr_8h.html#a2dc428da007cefe454220dcb355a1cde">sCreatureTextMgr</a></div><div class="ttdeci">#define sCreatureTextMgr</div><div class="ttdef"><b>Definition</b> CreatureTextMgr.h:123</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aPlayer_8h_html_ae1f5dfd68177d7823343e24d6f44ad53afe80129742a819c84d6da0a747ba1b36"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ae1f5dfd68177d7823343e24d6f44ad53afe80129742a819c84d6da0a747ba1b36">CHAT_TAG_NONE</a></div><div class="ttdeci">@ CHAT_TAG_NONE</div><div class="ttdef"><b>Definition</b> Player.h:830</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_a249e68b260c9857b5d0d4cf4697fae16a1156d69b4214408b80dc93c321e717d8"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a249e68b260c9857b5d0d4cf4697fae16a1156d69b4214408b80dc93c321e717d8">CHAT_MSG_MONSTER_WHISPER</a></div><div class="ttdeci">@ CHAT_MSG_MONSTER_WHISPER</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3400</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_a315ca917ad583797f709ea477dd28705a15adb0ab094ffe068674ecc6ea720d3a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a315ca917ad583797f709ea477dd28705a15adb0ab094ffe068674ecc6ea720d3a">LANG_UNIVERSAL</a></div><div class="ttdeci">@ LANG_UNIVERSAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:723</div></div>
 <div class="ttc" id="aclassAura_html"><div class="ttname"><a href="../../db/dce/classAura.html">Aura</a></div><div class="ttdef"><b>Definition</b> SpellAuras.h:90</div></div>
-<div class="ttc" id="aclassChatHandler_html_a3295cee708d267aac165f9ee55d2e615"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a3295cee708d267aac165f9ee55d2e615">ChatHandler::BuildChatPacket</a></div><div class="ttdeci">static std::size_t BuildChatPacket(WorldPacket &amp;data, ChatMsg chatType, Language language, ObjectGuid senderGUID, ObjectGuid receiverGUID, std::string_view message, uint8 chatTag, std::string const &amp;senderName=&quot;&quot;, std::string const &amp;receiverName=&quot;&quot;, uint32 achievementId=0, bool gmMessage=false, std::string const &amp;channelName=&quot;&quot;)</div><div class="ttdef"><b>Definition</b> Chat.cpp:346</div></div>
+<div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 <div class="ttc" id="aclassObject_html_a1b9ed00e8d7ac5fed698ef6431905296"><div class="ttname"><a href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">Object::IsPlayer</a></div><div class="ttdeci">bool IsPlayer() const</div><div class="ttdef"><b>Definition</b> Object.h:208</div></div>
 <div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:209</div></div>
-<div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:121</div></div>
-<div class="ttc" id="aclassObject_html_afd88f95deffad982ca0b5ef16b6244e8"><div class="ttname"><a href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">Object::ToUnit</a></div><div class="ttdeci">Unit * ToUnit()</div><div class="ttdef"><b>Definition</b> Object.h:217</div></div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5892</div></div>
-<div class="ttc" id="aclassUnit_html_a135e4d345c338da83450a60528f71222"><div class="ttname"><a href="../../df/dd9/classUnit.html#a135e4d345c338da83450a60528f71222">Unit::GetAura</a></div><div class="ttdeci">Aura * GetAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:5776</div></div>
-<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
-<div class="ttc" id="astructnpc__spiritual__insight_1_1npc__spiritual__insightAI_html_ad2dd22651470f47e7a7ba6f687ba54e9"><div class="ttname"><a href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9">npc_spiritual_insight::npc_spiritual_insightAI::GetSpeachId</a></div><div class="ttdeci">uint8 GetSpeachId()</div><div class="ttdef"><b>Definition</b> zone_dragonblight.cpp:2188</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1081</div></div>
+<div class="ttc" id="aclassUnit_html_a135e4d345c338da83450a60528f71222"><div class="ttname"><a href="../../df/dd9/classUnit.html#a135e4d345c338da83450a60528f71222">Unit::GetAura</a></div><div class="ttdeci">Aura * GetAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:5786</div></div>
+<div class="ttc" id="astructnpc__spiritual__insight_1_1npc__spiritual__insightAI_html_a1ce62c907ab5056f09a9a0c126549d5a"><div class="ttname"><a href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#a1ce62c907ab5056f09a9a0c126549d5a">npc_spiritual_insight::npc_spiritual_insightAI::FindToaluu</a></div><div class="ttdeci">Creature * FindToaluu() const</div><div class="ttdef"><b>Definition</b> zone_dragonblight.cpp:2225</div></div>
+<div class="ttc" id="astructnpc__spiritual__insight_1_1npc__spiritual__insightAI_html_ad2dd22651470f47e7a7ba6f687ba54e9"><div class="ttname"><a href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html#ad2dd22651470f47e7a7ba6f687ba54e9">npc_spiritual_insight::npc_spiritual_insightAI::GetSpeachId</a></div><div class="ttdeci">uint8 GetSpeachId()</div><div class="ttdef"><b>Definition</b> zone_dragonblight.cpp:2193</div></div>
+<div class="ttc" id="azone__dragonblight_8cpp_html_af19d8d75bea19b8ae5739ef159013ee3a2ec2d0c4f102df7fe738f2c2cef2abb8"><div class="ttname"><a href="../../de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a2ec2d0c4f102df7fe738f2c2cef2abb8">SPELL_SPIRITUAL_INSIGHT</a></div><div class="ttdeci">@ SPELL_SPIRITUAL_INSIGHT</div><div class="ttdef"><b>Definition</b> zone_dragonblight.cpp:2175</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00346">ChatHandler::BuildChatPacket()</a>, <a class="el" href="../../#l03400">CHAT_MSG_MONSTER_WHISPER</a>, <a class="el" href="../../#l00830">CHAT_TAG_NONE</a>, <a class="el" href="../../#l05776">Unit::GetAura()</a>, <a class="el" href="../../#l00124">Object::GetEntry()</a>, <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l02188">GetSpeachId()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00208">Object::IsPlayer()</a>, <a class="el" href="../../#l00723">LANG_UNIVERSAL</a>, <a class="el" href="../../#l00126">LOCALE_enUS</a>, <a class="el" href="../../#l00071">CreatureAI::me</a>, <a class="el" href="../../#l00047">MINUTE</a>, <a class="el" href="../../#l00123">sCreatureTextMgr</a>, <a class="el" href="../../#l05892">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00209">Object::ToPlayer()</a>, and <a class="el" href="../../#l00217">Object::ToUnit()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02225">FindToaluu()</a>, <a class="el" href="../../#l05786">Unit::GetAura()</a>, <a class="el" href="../../#l02193">GetSpeachId()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00208">Object::IsPlayer()</a>, <a class="el" href="../../#l00047">MINUTE</a>, <a class="el" href="../../#l02175">SPELL_SPIRITUAL_INSIGHT</a>, and <a class="el" href="../../#l00209">Object::ToPlayer()</a>.</p>
 
 </div>
 </div>
@@ -612,7 +654,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/dca/classnpc__spiritual__insight.html">npc_spiritual_insight</a></li><li class="navelem"><a class="el" href="../../d0/d84/structnpc__spiritual__insight_1_1npc__spiritual__insightAI.html">npc_spiritual_insightAI</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 11:35:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 21 2026 14:02:14 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

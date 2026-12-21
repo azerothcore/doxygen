@@ -122,6 +122,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:ab6e59a68360f177d99daee6a6d6adc93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4099018da53c5e45400a4ae34e9283dd" id="r_a4099018da53c5e45400a4ae34e9283dd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d2a/structSpellHistory_1_1PersistenceHelper_3_01Pet_01_4.html#a4099018da53c5e45400a4ae34e9283dd">WriteCooldown</a> (<a class="el" href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a> *stmt, <a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> &amp;index, CooldownStorageType::value_type const &amp;cooldown)</td></tr>
 <tr class="separator:a4099018da53c5e45400a4ae34e9283dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aacb1b8e9847aecee8f8f79edcb87330e" id="r_aacb1b8e9847aecee8f8f79edcb87330e"><td class="memItemLeft" align="right" valign="top">static std::pair&lt; <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d2a/structSpellHistory_1_1PersistenceHelper_3_01Pet_01_4.html#aacb1b8e9847aecee8f8f79edcb87330e">RowKey</a> (CooldownStorageType::value_type const &amp;cooldown)</td></tr>
+<tr class="separator:aacb1b8e9847aecee8f8f79edcb87330e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -171,24 +173,53 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
-<div class="line"><span class="lineno">   75</span>        *spellId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(*spellId))</div>
-<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>        cooldownEntry-&gt;SpellId = *spellId;</div>
-<div class="line"><span class="lineno">   80</span>        cooldownEntry-&gt;CooldownEnd = Clock::from_time_t(time_t(fields[1].Get&lt;uint32&gt;()));</div>
-<div class="line"><span class="lineno">   81</span>        cooldownEntry-&gt;ItemId = 0;</div>
-<div class="line"><span class="lineno">   82</span>        cooldownEntry-&gt;CategoryId = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   83</span>        cooldownEntry-&gt;CategoryEnd = Clock::from_time_t(time_t(fields[3].Get&lt;uint32&gt;()));</div>
-<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   85</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>    {</div>
+<div class="line"><span class="lineno">   87</span>        *spellId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(*spellId))</div>
+<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>        cooldownEntry-&gt;SpellId = *spellId;</div>
+<div class="line"><span class="lineno">   92</span>        cooldownEntry-&gt;CooldownEnd = Clock::from_time_t(time_t(fields[1].Get&lt;uint32&gt;()));</div>
+<div class="line"><span class="lineno">   93</span>        cooldownEntry-&gt;ItemId = 0;</div>
+<div class="line"><span class="lineno">   94</span>        cooldownEntry-&gt;CategoryId = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   95</span>        cooldownEntry-&gt;CategoryEnd = Clock::from_time_t(time_t(fields[3].Get&lt;uint32&gt;()));</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   97</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:853</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:861</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00044">SpellHistory::CooldownEntry::CooldownEnd</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00045">SpellHistory::CooldownEntry::ItemId</a>, <a class="el" href="../../#l00043">SpellHistory::CooldownEntry::SpellId</a>, and <a class="el" href="../../#l00853">sSpellMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00045">SpellHistory::CooldownEntry::CooldownEnd</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::ItemId</a>, <a class="el" href="../../#l00044">SpellHistory::CooldownEntry::SpellId</a>, and <a class="el" href="../../#l00861">sSpellMgr</a>.</p>
 
+</div>
+</div>
+<a id="aacb1b8e9847aecee8f8f79edcb87330e" name="aacb1b8e9847aecee8f8f79edcb87330e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacb1b8e9847aecee8f8f79edcb87330e">&#9670;&#160;</a></span>RowKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static std::pair&lt; <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &gt; <a class="el" href="../../d6/def/structSpellHistory_1_1PersistenceHelper.html">SpellHistory::PersistenceHelper</a>&lt; <a class="el" href="../../df/d14/classPet.html">Pet</a> &gt;::RowKey </td>
+          <td>(</td>
+          <td class="paramtype">CooldownStorageType::value_type const &amp;&#160;</td>
+          <td class="paramname"><em>cooldown</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  109</span>    {</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">return</span> { cooldown.first.SpellId, 0 };</div>
+<div class="line"><span class="lineno">  111</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a7ef205e2a990b34322fecf9227e4c0b1" name="a7ef205e2a990b34322fecf9227e4c0b1"></a>
@@ -230,12 +261,12 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   71</span>{ stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index, owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2d02468db5b8d79e794a23d6ba1038d4">GetPetNumber</a>()); }</div>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>{ stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index, owner-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2d02468db5b8d79e794a23d6ba1038d4">GetPetNumber</a>()); }</div>
 <div class="ttc" id="aclassPreparedStatementBase_html_a52fc2e65042c1db51f0923725a0f0ed0"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">PreparedStatementBase::SetData</a></div><div class="ttdeci">Acore::Types::is_default&lt; T &gt; SetData(const uint8 index, T value)</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:77</div></div>
-<div class="ttc" id="aclassUnit_html_a66f99d0d7cdf9c7013788fe6265a5c3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">Unit::GetCharmInfo</a></div><div class="ttdeci">CharmInfo * GetCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.h:1306</div></div>
+<div class="ttc" id="aclassUnit_html_a66f99d0d7cdf9c7013788fe6265a5c3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">Unit::GetCharmInfo</a></div><div class="ttdeci">CharmInfo * GetCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.h:1308</div></div>
 <div class="ttc" id="astructCharmInfo_html_a2d02468db5b8d79e794a23d6ba1038d4"><div class="ttname"><a href="../../dd/d80/structCharmInfo.html#a2d02468db5b8d79e794a23d6ba1038d4">CharmInfo::GetPetNumber</a></div><div class="ttdeci">uint32 GetPetNumber() const</div><div class="ttdef"><b>Definition</b> CharmInfo.h:106</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01306">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00106">CharmInfo::GetPetNumber()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01308">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00106">CharmInfo::GetPetNumber()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
 
 </div>
 </div>
@@ -278,12 +309,12 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   88</span>    {</div>
-<div class="line"><span class="lineno">   89</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, cooldown.first);</div>
-<div class="line"><span class="lineno">   90</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Clock::to_time_t(cooldown.second.CooldownEnd)));</div>
-<div class="line"><span class="lineno">   91</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, cooldown.second.CategoryId);</div>
-<div class="line"><span class="lineno">   92</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Clock::to_time_t(cooldown.second.CategoryEnd)));</div>
-<div class="line"><span class="lineno">   93</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>    {</div>
+<div class="line"><span class="lineno">  101</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, cooldown.first.SpellId);</div>
+<div class="line"><span class="lineno">  102</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Clock::to_time_t(cooldown.second.CooldownEnd)));</div>
+<div class="line"><span class="lineno">  103</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, cooldown.second.CategoryId);</div>
+<div class="line"><span class="lineno">  104</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(index++, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Clock::to_time_t(cooldown.second.CategoryEnd)));</div>
+<div class="line"><span class="lineno">  105</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
 
@@ -343,7 +374,7 @@ Static Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></li><li class="navelem"><a class="el" href="../../d3/d2a/structSpellHistory_1_1PersistenceHelper_3_01Pet_01_4.html">PersistenceHelper&lt; Pet &gt;</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 11:35:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 21 2026 14:02:37 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

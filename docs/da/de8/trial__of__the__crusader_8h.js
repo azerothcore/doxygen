@@ -75,7 +75,8 @@ var trial__of__the__crusader_8h =
       [ "EVENT_SCENE_409", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a0cf475742a730c46c755b19f5da54ecc", null ],
       [ "EVENT_SCENE_410", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a1131f60f4bc1c4e2db607bbc1ec83865", null ],
       [ "EVENT_SCENE_501", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a11d18ea727a1f8a8245a242dea3b4ca8", null ],
-      [ "EVENT_SCENE_502", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a668084cc1f8c66aad210107b4ab94bdb", null ]
+      [ "EVENT_SCENE_502", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1a668084cc1f8c66aad210107b4ab94bdb", null ],
+      [ "EVENT_RESPAWN_ANUBARAK", "da/de8/trial__of__the__crusader_8h.html#af60e00b78607064c5be6aa9397ea49c1ac4a73c9cf7721ebeec53b2726d44db7d", null ]
     ] ],
     [ "EventSpells", "da/de8/trial__of__the__crusader_8h.html#ab07d2c2f03457c67895bdafb642ac363", [
       [ "SPELL_OPEN_PORTAL", "da/de8/trial__of__the__crusader_8h.html#ab07d2c2f03457c67895bdafb642ac363a95a9d8deab38e53d26ed9d4554881f25", null ],

@@ -107,7 +107,8 @@ $(document).ready(function(){initNavTree('d0/d9b/SpellHistory_8cpp.html','../../
 
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">SpellHistory.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -122,6 +123,7 @@ $(document).ready(function(){initNavTree('d0/d9b/SpellHistory_8cpp.html','../../
 <code>#include &quot;<a class="el" href="../../">Spell.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;set&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -132,14 +134,129 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d2a/structSpellHistory_1_1PersistenceHelper_3_01Pet_01_4.html">SpellHistory::PersistenceHelper&lt; Pet &gt;</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a55c4aada0c1c870974917d08c1eee1fb" id="r_a55c4aada0c1c870974917d08c1eee1fb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d9b/SpellHistory_8cpp.html#a55c4aada0c1c870974917d08c1eee1fb">StoredCooldownItem</a> (<a class="el" href="../../d7/dc6/structSpellHistory_1_1SpellCooldownKey.html">SpellHistory::SpellCooldownKey</a> const &amp;key, <a class="el" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html">SpellHistory::CooldownEntry</a> const &amp;entry)</td></tr>
+<tr class="separator:a55c4aada0c1c870974917d08c1eee1fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27acafe9002bef61f162f4f429a72474" id="r_a27acafe9002bef61f162f4f429a72474"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d9b/SpellHistory_8cpp.html#a27acafe9002bef61f162f4f429a72474">IsPerItemCooldownRow</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> spellId, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId)</td></tr>
+<tr class="separator:a27acafe9002bef61f162f4f429a72474"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="a27acafe9002bef61f162f4f429a72474" name="a27acafe9002bef61f162f4f429a72474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27acafe9002bef61f162f4f429a72474">&#9670;&#160;</a></span>IsPerItemCooldownRow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool IsPerItemCooldownRow </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>spellId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>itemId</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">if</span> (!itemId || !<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;IsUseSpellEnchantmentSpell(spellId))</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>    <a class="code hl_struct" href="../../d4/d69/structItemTemplate.html">ItemTemplate</a> <span class="keyword">const</span>* proto = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplate(itemId);</div>
+<div class="line"><span class="lineno">  121</span>    <span class="keywordflow">if</span> (!proto)</div>
+<div class="line"><span class="lineno">  122</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../db/d8b/ItemTemplate_8h.html#a9e238c2727e820f5207cccdb26e2ce95">MAX_ITEM_PROTO_SPELLS</a>; ++i)</div>
+<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(proto-&gt;<a class="code hl_variable" href="../../d4/d69/structItemTemplate.html#a5176cdcd72686fe37bbff9f2bd1d3de2">Spells</a>[i].<a class="code hl_variable" href="../../d1/dc3/struct__Spell.html#af6973a8a9a258a87a916bcd431c33d8d">SpellId</a>) == spellId &amp;&amp; proto-&gt;<a class="code hl_variable" href="../../d4/d69/structItemTemplate.html#a5176cdcd72686fe37bbff9f2bd1d3de2">Spells</a>[i].<a class="code hl_variable" href="../../d1/dc3/struct__Spell.html#a39657ff9e561a3c86a671f7b3c78ef98">SpellTrigger</a> == <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c">ITEM_SPELLTRIGGER_ON_USE</a>)</div>
+<div class="line"><span class="lineno">  126</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  127</span> </div>
+<div class="line"><span class="lineno">  128</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  129</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aItemTemplate_8h_html_a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c"><div class="ttname"><a href="../../db/d8b/ItemTemplate_8h.html#a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c">ITEM_SPELLTRIGGER_ON_USE</a></div><div class="ttdeci">@ ITEM_SPELLTRIGGER_ON_USE</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:77</div></div>
+<div class="ttc" id="aItemTemplate_8h_html_a9e238c2727e820f5207cccdb26e2ce95"><div class="ttname"><a href="../../db/d8b/ItemTemplate_8h.html#a9e238c2727e820f5207cccdb26e2ce95">MAX_ITEM_PROTO_SPELLS</a></div><div class="ttdeci">#define MAX_ITEM_PROTO_SPELLS</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:615</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1797</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:861</div></div>
+<div class="ttc" id="astructItemTemplate_html"><div class="ttname"><a href="../../d4/d69/structItemTemplate.html">ItemTemplate</a></div><div class="ttdef"><b>Definition</b> ItemTemplate.h:619</div></div>
+<div class="ttc" id="astructItemTemplate_html_a5176cdcd72686fe37bbff9f2bd1d3de2"><div class="ttname"><a href="../../d4/d69/structItemTemplate.html#a5176cdcd72686fe37bbff9f2bd1d3de2">ItemTemplate::Spells</a></div><div class="ttdeci">_Spell Spells[MAX_ITEM_PROTO_SPELLS]</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:662</div></div>
+<div class="ttc" id="astruct__Spell_html_a39657ff9e561a3c86a671f7b3c78ef98"><div class="ttname"><a href="../../d1/dc3/struct__Spell.html#a39657ff9e561a3c86a671f7b3c78ef98">_Spell::SpellTrigger</a></div><div class="ttdeci">uint32 SpellTrigger</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:592</div></div>
+<div class="ttc" id="astruct__Spell_html_af6973a8a9a258a87a916bcd431c33d8d"><div class="ttname"><a href="../../d1/dc3/struct__Spell.html#af6973a8a9a258a87a916bcd431c33d8d">_Spell::SpellId</a></div><div class="ttdeci">int32 SpellId</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:591</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00077">ITEM_SPELLTRIGGER_ON_USE</a>, <a class="el" href="../../#l00615">MAX_ITEM_PROTO_SPELLS</a>, <a class="el" href="../../#l01797">sObjectMgr</a>, <a class="el" href="../../#l00591">_Spell::SpellId</a>, <a class="el" href="../../#l00662">ItemTemplate::Spells</a>, <a class="el" href="../../#l00592">_Spell::SpellTrigger</a>, and <a class="el" href="../../#l00861">sSpellMgr</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00706">SpellHistory::FindSpellCooldown()</a>, and <a class="el" href="../../#l00132">SpellHistory::LoadFromDB()</a>.</p>
+
+</div>
+</div>
+<a id="a55c4aada0c1c870974917d08c1eee1fb" name="a55c4aada0c1c870974917d08c1eee1fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55c4aada0c1c870974917d08c1eee1fb">&#9670;&#160;</a></span>StoredCooldownItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> StoredCooldownItem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/dc6/structSpellHistory_1_1SpellCooldownKey.html">SpellHistory::SpellCooldownKey</a> const &amp;&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html">SpellHistory::CooldownEntry</a> const &amp;&#160;</td>
+          <td class="paramname"><em>entry</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   36</span>{</div>
+<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">return</span> key.ItemId ? key.ItemId : entry.ItemId;</div>
+<div class="line"><span class="lineno">   38</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::ItemId</a>, and <a class="el" href="../../#l00058">SpellHistory::SpellCooldownKey::ItemId</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00071">SpellHistory::PersistenceHelper&lt; Player &gt;::RowKey()</a>, and <a class="el" href="../../#l00062">SpellHistory::PersistenceHelper&lt; Player &gt;::WriteCooldown()</a>.</p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_ef7aca743453a8310aabb86ba904b3f6.html">Spells</a></li><li class="navelem"><a class="el" href="../../d0/d9b/SpellHistory_8cpp.html">SpellHistory.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 11:34:15 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 21 2026 14:01:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -3,6 +3,7 @@ var boss__shade__of__aran_8cpp =
     [ "boss_shade_of_aran", "d7/d66/structboss__shade__of__aran.html", "d7/d66/structboss__shade__of__aran" ],
     [ "spell_flamewreath", "d2/d70/classspell__flamewreath.html", "d2/d70/classspell__flamewreath" ],
     [ "spell_flamewreath_aura", "d7/de3/classspell__flamewreath__aura.html", "d7/de3/classspell__flamewreath__aura" ],
+    [ "spell_shade_of_aran_drink_aura", "d9/d2c/classspell__shade__of__aran__drink__aura.html", "d9/d2c/classspell__shade__of__aran__drink__aura" ],
     [ "at_karazhan_atiesh_aran", "d7/da5/classat__karazhan__atiesh__aran.html", "d7/da5/classat__karazhan__atiesh__aran" ],
     [ "Creatures", "db/dde/boss__shade__of__aran_8cpp.html#a25a619e6b66096a4f05d048e4a96df08", [
       [ "NPC_SHADOW_OF_ARAN", "db/dde/boss__shade__of__aran_8cpp.html#a25a619e6b66096a4f05d048e4a96df08a20029c58282cf9c3559c32a2aed1b1bd", null ]
@@ -11,7 +12,8 @@ var boss__shade__of__aran_8cpp =
       [ "GROUP_DRINKING", "db/dde/boss__shade__of__aran_8cpp.html#aab072245ab577ff0e12efe20a536b99aa80ba99dcffa62244d61ae4cdfeae4f89", null ]
     ] ],
     [ "Misc", "db/dde/boss__shade__of__aran_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6", [
-      [ "ACTION_ATIESH_REACT", "db/dde/boss__shade__of__aran_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6aa8b38ca1921472af643c37666aaba81a", null ]
+      [ "ACTION_ATIESH_REACT", "db/dde/boss__shade__of__aran_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6aa8b38ca1921472af643c37666aaba81a", null ],
+      [ "ACTION_DRINK_INTERRUPTED", "db/dde/boss__shade__of__aran_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ac252ff0119a7825382cbd2600259b7d7", null ]
     ] ],
     [ "Spells", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298c", [
       [ "SPELL_FROSTBOLT", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298ca1c6a7f86c2818960d6f6f23a4554e39e", null ],
@@ -38,6 +40,7 @@ var boss__shade__of__aran_8cpp =
       [ "SPELL_SUMMON_WELEMENTAL_3", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298ca3b2b8efa4765cef187663035ee47ef6d", null ],
       [ "SPELL_SUMMON_WELEMENTAL_4", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298ca4799ed6726a007f936e2fb219cbc98f6", null ],
       [ "SPELL_SUMMON_BLIZZARD", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298cac82d546d00dd6af58e94f9bbf0f6fad4", null ],
+      [ "SPELL_DISPEL_BLIZZARD", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298caf77a11c2efb857b506bb1ba414149762", null ],
       [ "SPELL_SHADOW_PYRO", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298cadf2b71d4639d8d9d3509193aecef9319", null ],
       [ "SPELL_ATIESH_VISUAL", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298ca81edadcf7f7f8e2f17a8081ca9d53aa8", null ],
       [ "SPELL_CURSE_OF_TONGUE_RANK1", "db/dde/boss__shade__of__aran_8cpp.html#a5bd342133be8c2137b831460acc9298ca86f344cd2f62afe7cef31611949f4c45", null ],

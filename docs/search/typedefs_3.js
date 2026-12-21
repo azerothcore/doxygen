@@ -44,7 +44,7 @@ var searchData=
   ['const_5freference_41',['const_reference',['../df/dd9/classWorldPackets_1_1Array.html#af7498377cf931f643d8322d3a28c06f1',1,'WorldPackets::Array::const_reference'],['../d0/d45/classLinkedListHead_1_1Iterator.html#a08df6fce951ba2b79a28b60ba4a99866',1,'LinkedListHead::Iterator::const_reference']]],
   ['controlarray_42',['ControlArray',['../d4/d2d/classMovement_1_1SplineBase.html#a1519aa715d924d84efc27560b523f869',1,'Movement::SplineBase']]],
   ['controlset_43',['ControlSet',['../df/dd9/classUnit.html#a59c57336604d755173891e5dfea2ae77',1,'Unit']]],
-  ['cooldownstoragetype_44',['CooldownStorageType',['../de/d60/classSpellHistory.html#aca143ffc109f905809c494c6ef3673a7',1,'SpellHistory']]],
+  ['cooldownstoragetype_44',['CooldownStorageType',['../de/d60/classSpellHistory.html#a2acb0547fa863e2c35d251d4a120ff43',1,'SpellHistory']]],
   ['corpsemaptype_45',['CorpseMapType',['../d7/d34/GridDefines_8h.html#a8e87d05ee9fb2b4f64470fce9231de12',1,'GridDefines.h']]],
   ['countermap_46',['CounterMap',['../d0/d1f/classSmartScript.html#ab022130e0c784f3e454f22f894d79b1c',1,'SmartScript']]],
   ['creatureaddoncontainer_47',['CreatureAddonContainer',['../de/d2f/CreatureData_8h.html#ac7a71ba63817249171653509906de7c8',1,'CreatureData.h']]],

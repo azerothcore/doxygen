@@ -23,7 +23,7 @@ var structbrann__bronzebeard =
     [ "SchedulePhaseTalks", "d2/d5e/structbrann__bronzebeard.html#a2b4ab9d532048d780e2a091d493065c4", null ],
     [ "SchedulePostFightConversation", "d2/d5e/structbrann__bronzebeard.html#a5d6562e730ab10d44988792042067dd3", null ],
     [ "SetGameObjectState", "d2/d5e/structbrann__bronzebeard.html#a6dcc4baf750ae6e4ceb118065c32c4d1", null ],
-    [ "sGossipSelect", "d2/d5e/structbrann__bronzebeard.html#ad19dffddcce718aeac7e8468849533c2", null ],
+    [ "sGossipSelect", "d2/d5e/structbrann__bronzebeard.html#a52dfbe093d16505f5672426dd28f9c9e", null ],
     [ "SummonCreatures", "d2/d5e/structbrann__bronzebeard.html#a972fc27c6ab06186d3bdbc5e1f7e8796", null ],
     [ "SwitchHeadVisual", "d2/d5e/structbrann__bronzebeard.html#adeea83baa4d63a00223eb51acefae037", null ],
     [ "TeleportTo", "d2/d5e/structbrann__bronzebeard.html#ab5959701eadb68430fc0aafe0301461e", null ],

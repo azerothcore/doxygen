@@ -234,6 +234,7 @@ var classSpell =
     [ "InitExplicitTargets", "d1/d16/classSpell.html#abdc134022ad7f84ff75cb80d870d1f76", null ],
     [ "IsAutoActionResetSpell", "d1/d16/classSpell.html#ae725849679772b2ba09107720606bea4", null ],
     [ "IsAutoRepeat", "d1/d16/classSpell.html#a3378c5e643dbbde893606505c42817b5", null ],
+    [ "IsCastItemUseSpellEnchant", "d1/d16/classSpell.html#a7cedf5594906940f1f381c6a8f54993c", null ],
     [ "IsChannelActive", "d1/d16/classSpell.html#aaf9581e80903c8fb7f96ea3e1d9e0173", null ],
     [ "isDelayableNoMore", "d1/d16/classSpell.html#abe31237cfa9f26394765589cd7c3a58c", null ],
     [ "IsDeletable", "d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5", null ],

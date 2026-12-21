@@ -102,7 +102,8 @@ var searchData=
   ['dumptabletype_99',['DumpTableType',['../d9/d27/PlayerDump_8h.html#ad4739d865080bb5590831b606365e7ef',1,'PlayerDump.h']]],
   ['dungeonstatusflag_100',['DungeonStatusFlag',['../de/d0a/SharedDefines_8h.html#aa0a655b47be63f43fb5ad08b9ed29e46',1,'SharedDefines.h']]],
   ['duskdata_101',['DuskData',['../d3/d09/zone__borean__tundra_8cpp.html#a5c653900d72bf0403ec77511d1086d16',1,'zone_borean_tundra.cpp']]],
-  ['duskwitherspirepowersource_102',['DuskwitherSpirePowersource',['../d6/d0c/go__scripts_8cpp.html#ac6b02a297c94062e319baae58b848232',1,'go_scripts.cpp']]],
-  ['dyingkodo_103',['DyingKodo',['../d9/d2d/zone__desolace_8cpp.html#af45ec6fee60329d3c66726e0fa939663',1,'zone_desolace.cpp']]],
-  ['dynamicobjecttype_104',['DynamicObjectType',['../d8/d18/DynamicObject_8h.html#aee85c2f840289bcf773609333ee91131',1,'DynamicObject.h']]]
+  ['duskwitherspire_102',['DuskwitherSpire',['../d9/d90/zone__eversong__woods_8cpp.html#ad1e78f4826c7506a78db970db1b3cf84',1,'zone_eversong_woods.cpp']]],
+  ['duskwitherspirepowersource_103',['DuskwitherSpirePowersource',['../d6/d0c/go__scripts_8cpp.html#ac6b02a297c94062e319baae58b848232',1,'go_scripts.cpp']]],
+  ['dyingkodo_104',['DyingKodo',['../d9/d2d/zone__desolace_8cpp.html#af45ec6fee60329d3c66726e0fa939663',1,'zone_desolace.cpp']]],
+  ['dynamicobjecttype_105',['DynamicObjectType',['../d8/d18/DynamicObject_8h.html#aee85c2f840289bcf773609333ee91131',1,'DynamicObject.h']]]
 ];

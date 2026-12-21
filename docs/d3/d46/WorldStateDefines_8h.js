@@ -495,10 +495,6 @@ var WorldStateDefines_8h =
       [ "WORLD_STATE_OLD_HILLSBRAD_BARRELS_PLANTED", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bab7f5ebf2155446743d02f4725af1453d", null ],
       [ "WORLD_STATE_TRIAL_OF_THE_CRUSADER_UI_COUNT", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba8b81d5b1db805b95b33e5da5010df276", null ],
       [ "WORLD_STATE_TRIAL_OF_THE_CRUSADER_UI_SHOW", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21baa3b15f55ea5afbf5897c1873a049be82", null ],
-      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_PREV_WIN_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba723380cecd563c40dc60fb2b824a1553", null ],
-      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_HAS_WINNER", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba25ff64fe26e09eac4be5a563724fe71d", null ],
-      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_ANNOUNCE_EVENT_BEGIN", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba036f4ffcca491dcff52f45c295c35da9", null ],
-      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_ANNOUNCE_POOLS_DESPAWN", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba04423ce58a3d11e2ddaf5b404d2437ca", null ],
       [ "WORLD_STATE_CUSTOM_ARENA_DISTRIBUTION_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba6d8dc88c382742f447655896c72f1161", null ],
       [ "WORLD_STATE_CUSTOM_WEEKLY_QUEST_RESET_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba36dc8b34607210b5e1eaaf8af1d44e44", null ],
       [ "WORLD_STATE_CUSTOM_BG_DAILY_RESET_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba323d1ccfe5289e090af7942457f9171c", null ],
@@ -506,6 +502,10 @@ var WorldStateDefines_8h =
       [ "WORLD_STATE_CUSTOM_DAILY_QUEST_RESET_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba33f0d261e3a684a48700d5958ae0f2e9", null ],
       [ "WORLD_STATE_CUSTOM_GUILD_DAILY_RESET_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bac47c72c9d07f9764ad42845581411983", null ],
       [ "WORLD_STATE_CUSTOM_MONTHLY_QUEST_RESET_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bab570ffe87e73a45b7f284d21caaab61a", null ],
-      [ "WORLD_STATE_CUSTOM_DAILY_CALENDAR_DELETION_OLD_EVENTS_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba4861b6ef7b7085e7441605fe7717f938", null ]
+      [ "WORLD_STATE_CUSTOM_DAILY_CALENDAR_DELETION_OLD_EVENTS_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba4861b6ef7b7085e7441605fe7717f938", null ],
+      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_PREV_WIN_TIME", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba723380cecd563c40dc60fb2b824a1553", null ],
+      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_HAS_WINNER", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba25ff64fe26e09eac4be5a563724fe71d", null ],
+      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_ANNOUNCE_EVENT_BEGIN", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba036f4ffcca491dcff52f45c295c35da9", null ],
+      [ "WORLD_STATE_STRANGLETHORN_VALE_FISHING_ANNOUNCE_POOLS_DESPAWN", "d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba04423ce58a3d11e2ddaf5b404d2437ca", null ]
     ] ]
 ];

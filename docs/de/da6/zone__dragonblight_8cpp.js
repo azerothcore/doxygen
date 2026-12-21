@@ -303,6 +303,10 @@ var zone__dragonblight_8cpp =
       [ "SPELL_EMBER_FLAME", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a43c4c70f99aaa27a203734f7738934f3", null ],
       [ "SPELL_SUMMON_DAHLIAS_TEARS", "de/da6/zone__dragonblight_8cpp.html#a6d6154a31d73ad388b92b0c690020c17a2e8f3ce1494ee0702d7d4b6756e36112", null ]
     ] ],
+    [ "SpiritualInsight", "de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3", [
+      [ "SPELL_SPIRITUAL_INSIGHT", "de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a2ec2d0c4f102df7fe738f2c2cef2abb8", null ],
+      [ "GUID_TOALUU_THE_MYSTIC", "de/da6/zone__dragonblight_8cpp.html#af19d8d75bea19b8ae5739ef159013ee3a6d658b3f28e5b41586ab0cc292b91428", null ]
+    ] ],
     [ "StrengthenAncientsMisc", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51ac", [
       [ "SAY_WALKER_FRIENDLY", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51acaddd53882ac63b1106f8e8512adeead4c", null ],
       [ "SAY_WALKER_ENEMY", "de/da6/zone__dragonblight_8cpp.html#a9518c38611ddc9d1c42359fc6a4c51aca5bdd8b63e6a77c139d6ac9c078b58ef8", null ],
