@@ -13,6 +13,7 @@ var AuctionCommandResultTest_8cpp =
     [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#a1af412493ae67c6a346ef1c7d3f4df77", null ],
     [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#ae344d469a04859673a7eb89da01a3051", null ],
     [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#af6e558098a5aa5de968f8604c02d7a67", null ],
+    [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#ab16a45b5a7ce7c339c5fe058abaf2203", null ],
     [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#a470bcce9c7e129f15d2dc428e1ab8fec", null ],
     [ "TEST_F", "d6/d33/AuctionCommandResultTest_8cpp.html#ae3f735e8a6909a61a68542324920b002", null ]
 ];

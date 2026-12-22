@@ -115,6 +115,7 @@ $(document).ready(function(){initNavTree('d1/da0/boss__ambassador__flamelash_8cp
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">GameObject.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">blackrock_depths.h</a>&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -181,16 +182,16 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c" name="a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c"></a>EVENT_SUMMON_SPIRITS&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78" name="a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78"></a>EVENT_KILL_SPIRIT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9">AGGRO_TEXT</a>              = 0,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919">EVENT_SPELL_FIREBLAST</a>   = 1,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c">EVENT_SUMMON_SPIRITS</a>    = 2,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78">EVENT_KILL_SPIRIT</a>       = 3</div>
-<div class="line"><span class="lineno">   36</span>};</div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9">AGGRO_TEXT</a></div><div class="ttdeci">@ AGGRO_TEXT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:32</div></div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78">EVENT_KILL_SPIRIT</a></div><div class="ttdeci">@ EVENT_KILL_SPIRIT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:35</div></div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c">EVENT_SUMMON_SPIRITS</a></div><div class="ttdeci">@ EVENT_SUMMON_SPIRITS</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:34</div></div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919">EVENT_SPELL_FIREBLAST</a></div><div class="ttdeci">@ EVENT_SPELL_FIREBLAST</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:33</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9">AGGRO_TEXT</a>              = 0,</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919">EVENT_SPELL_FIREBLAST</a>   = 1,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c">EVENT_SUMMON_SPIRITS</a>    = 2,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78">EVENT_KILL_SPIRIT</a>       = 3</div>
+<div class="line"><span class="lineno">   37</span>};</div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea5b8aad11d0c55c9f7c0a9a6f2fa819d9">AGGRO_TEXT</a></div><div class="ttdeci">@ AGGRO_TEXT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:33</div></div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ea8f2637b5df85ed094463ae0367132c78">EVENT_KILL_SPIRIT</a></div><div class="ttdeci">@ EVENT_KILL_SPIRIT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:36</div></div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3ead73498fbe1c096cdcb15c0fc31bcf62c">EVENT_SUMMON_SPIRITS</a></div><div class="ttdeci">@ EVENT_SUMMON_SPIRITS</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:35</div></div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a6408fb2256d254e95ca33854b1e92f3eaf938480f48b00e9201b4290fa26de919">EVENT_SPELL_FIREBLAST</a></div><div class="ttdeci">@ EVENT_SPELL_FIREBLAST</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:34</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -209,13 +210,13 @@ Variables</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b" name="a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b"></a>SPELL_FIREBLAST&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1" name="a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1"></a>SPELL_BURNING_SPIRIT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
-<div class="line"><span class="lineno">   25</span>    <span class="comment">// Old fireblast value 15573</span></div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b">SPELL_FIREBLAST</a>         = 13342,</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1">SPELL_BURNING_SPIRIT</a>    = 14744,</div>
-<div class="line"><span class="lineno">   28</span>};</div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b">SPELL_FIREBLAST</a></div><div class="ttdeci">@ SPELL_FIREBLAST</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:26</div></div>
-<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1">SPELL_BURNING_SPIRIT</a></div><div class="ttdeci">@ SPELL_BURNING_SPIRIT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:27</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
+<div class="line"><span class="lineno">   26</span>    <span class="comment">// Old fireblast value 15573</span></div>
+<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b">SPELL_FIREBLAST</a>         = 13342,</div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1">SPELL_BURNING_SPIRIT</a>    = 14744,</div>
+<div class="line"><span class="lineno">   29</span>};</div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298ca250533bd2923a3390fcb7c2492b6c05b">SPELL_FIREBLAST</a></div><div class="ttdeci">@ SPELL_FIREBLAST</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:27</div></div>
+<div class="ttc" id="aboss__ambassador__flamelash_8cpp_html_a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1"><div class="ttname"><a href="../../d1/da0/boss__ambassador__flamelash_8cpp.html#a5bd342133be8c2137b831460acc9298cab8e927dcc6182504d2d00d2adb1ff1a1">SPELL_BURNING_SPIRIT</a></div><div class="ttdeci">@ SPELL_BURNING_SPIRIT</div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:28</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -234,13 +235,13 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
-<div class="line"><span class="lineno">  231</span>    <a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#ad8a3ba7dab406252a979d5af66be980a">RegisterBlackrockDepthsCreatureAI</a>(<a class="code hl_struct" href="../../d9/d56/structboss__ambassador__flamelash.html">boss_ambassador_flamelash</a>);</div>
-<div class="line"><span class="lineno">  232</span>    <a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#ad8a3ba7dab406252a979d5af66be980a">RegisterBlackrockDepthsCreatureAI</a>(<a class="code hl_struct" href="../../da/d92/structnpc__burning__spirit.html">npc_burning_spirit</a>);</div>
-<div class="line"><span class="lineno">  233</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
+<div class="line"><span class="lineno">  232</span>    <a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#ad8a3ba7dab406252a979d5af66be980a">RegisterBlackrockDepthsCreatureAI</a>(<a class="code hl_struct" href="../../d9/d56/structboss__ambassador__flamelash.html">boss_ambassador_flamelash</a>);</div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#ad8a3ba7dab406252a979d5af66be980a">RegisterBlackrockDepthsCreatureAI</a>(<a class="code hl_struct" href="../../da/d92/structnpc__burning__spirit.html">npc_burning_spirit</a>);</div>
+<div class="line"><span class="lineno">  234</span>}</div>
 <div class="ttc" id="ablackrock__depths_8h_html_ad8a3ba7dab406252a979d5af66be980a"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#ad8a3ba7dab406252a979d5af66be980a">RegisterBlackrockDepthsCreatureAI</a></div><div class="ttdeci">#define RegisterBlackrockDepthsCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:178</div></div>
-<div class="ttc" id="astructboss__ambassador__flamelash_html"><div class="ttname"><a href="../../d9/d56/structboss__ambassador__flamelash.html">boss_ambassador_flamelash</a></div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:54</div></div>
-<div class="ttc" id="astructnpc__burning__spirit_html"><div class="ttname"><a href="../../da/d92/structnpc__burning__spirit.html">npc_burning_spirit</a></div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:195</div></div>
+<div class="ttc" id="astructboss__ambassador__flamelash_html"><div class="ttname"><a href="../../d9/d56/structboss__ambassador__flamelash.html">boss_ambassador_flamelash</a></div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:55</div></div>
+<div class="ttc" id="astructnpc__burning__spirit_html"><div class="ttname"><a href="../../da/d92/structnpc__burning__spirit.html">npc_burning_spirit</a></div><div class="ttdef"><b>Definition</b> boss_ambassador_flamelash.cpp:196</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00178">RegisterBlackrockDepthsCreatureAI</a>.</p>
 
@@ -260,9 +261,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   51</span>{ 170578, 170579, 170580, 170581, 170582, 170583, 170584 };</div>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>{ 170578, 170579, 170580, 170581, 170582, 170583, 170584 };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00075">boss_ambassador_flamelash::TurnRunes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00076">boss_ambassador_flamelash::TurnRunes()</a>.</p>
 
 </div>
 </div>
@@ -278,7 +279,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00159">boss_ambassador_flamelash::SummonSpirits()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00160">boss_ambassador_flamelash::SummonSpirits()</a>.</p>
 
 </div>
 </div>
@@ -303,17 +304,17 @@ Variables</h2></td></tr>
 <div class="line">    { 979.358704f, -240.535309f, -61.983044f, 3.617599f},</div>
 <div class="line">    {1012.252747f, -206.696487f, -61.980618f, 3.617599f},</div>
 <div class="line">}</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>    {1028.786987f, -224.787186f, -61.840500f, 3.617599f},</div>
-<div class="line"><span class="lineno">   43</span>    {1045.144775f, -241.108292f, -61.967422f, 3.617599f},</div>
-<div class="line"><span class="lineno">   44</span>    {1028.852905f, -257.484222f, -61.981380f, 3.617599f},</div>
-<div class="line"><span class="lineno">   45</span>    {1012.461060f, -273.803406f, -61.994171f, 3.617599f},</div>
-<div class="line"><span class="lineno">   46</span>    { 995.503052f, -257.563751f, -62.013153f, 3.617599f},</div>
-<div class="line"><span class="lineno">   47</span>    { 979.358704f, -240.535309f, -61.983044f, 3.617599f},</div>
-<div class="line"><span class="lineno">   48</span>    {1012.252747f, -206.696487f, -61.980618f, 3.617599f},</div>
-<div class="line"><span class="lineno">   49</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   42</span>{</div>
+<div class="line"><span class="lineno">   43</span>    {1028.786987f, -224.787186f, -61.840500f, 3.617599f},</div>
+<div class="line"><span class="lineno">   44</span>    {1045.144775f, -241.108292f, -61.967422f, 3.617599f},</div>
+<div class="line"><span class="lineno">   45</span>    {1028.852905f, -257.484222f, -61.981380f, 3.617599f},</div>
+<div class="line"><span class="lineno">   46</span>    {1012.461060f, -273.803406f, -61.994171f, 3.617599f},</div>
+<div class="line"><span class="lineno">   47</span>    { 995.503052f, -257.563751f, -62.013153f, 3.617599f},</div>
+<div class="line"><span class="lineno">   48</span>    { 979.358704f, -240.535309f, -61.983044f, 3.617599f},</div>
+<div class="line"><span class="lineno">   49</span>    {1012.252747f, -206.696487f, -61.980618f, 3.617599f},</div>
+<div class="line"><span class="lineno">   50</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00159">boss_ambassador_flamelash::SummonSpirits()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00160">boss_ambassador_flamelash::SummonSpirits()</a>.</p>
 
 </div>
 </div>
@@ -323,7 +324,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_ddeb450e5fe586f747c0635391d1d1d6.html">EasternKingdoms</a></li><li class="navelem"><a class="el" href="../../dir_ee257430e29f6025af1a91f2d4e4e3f4.html">BlackrockMountain</a></li><li class="navelem"><a class="el" href="../../dir_27480f4b138219461115b0c89185026b.html">BlackrockDepths</a></li><li class="navelem"><a class="el" href="../../d1/da0/boss__ambassador__flamelash_8cpp.html">boss_ambassador_flamelash.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:01:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:22:38 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

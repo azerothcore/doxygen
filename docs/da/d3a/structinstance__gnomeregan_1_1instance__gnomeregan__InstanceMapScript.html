@@ -395,10 +395,10 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   39</span>                                                        : <a class="code hl_class" href="../../d2/d1e/classInstanceScript.html">InstanceScript</a>(map)</div>
-<div class="line"><span class="lineno">   40</span>        {</div>
-<div class="line"><span class="lineno">   41</span>            <a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#af245e9c6f05b94e3ca41f7f25915db95">SetHeaders</a>(<a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#a042491ef36459046f3866e90f15aae0d">DataHeader</a>);</div>
-<div class="line"><span class="lineno">   42</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>                                                        : <a class="code hl_class" href="../../d2/d1e/classInstanceScript.html">InstanceScript</a>(map)</div>
+<div class="line"><span class="lineno">   41</span>        {</div>
+<div class="line"><span class="lineno">   42</span>            <a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#af245e9c6f05b94e3ca41f7f25915db95">SetHeaders</a>(<a class="code hl_define" href="../../d7/d26/blackrock__depths_8h.html#a042491ef36459046f3866e90f15aae0d">DataHeader</a>);</div>
+<div class="line"><span class="lineno">   43</span>        }</div>
 <div class="ttc" id="ablackrock__depths_8h_html_a042491ef36459046f3866e90f15aae0d"><div class="ttname"><a href="../../d7/d26/blackrock__depths_8h.html#a042491ef36459046f3866e90f15aae0d">DataHeader</a></div><div class="ttdeci">#define DataHeader</div><div class="ttdef"><b>Definition</b> blackrock_depths.h:23</div></div>
 <div class="ttc" id="aclassInstanceScript_html"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html">InstanceScript</a></div><div class="ttdef"><b>Definition</b> InstanceScript.h:143</div></div>
 <div class="ttc" id="aclassInstanceScript_html_af245e9c6f05b94e3ca41f7f25915db95"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html#af245e9c6f05b94e3ca41f7f25915db95">InstanceScript::SetHeaders</a></div><div class="ttdeci">void SetHeaders(std::string const &amp;dataHeaders)</div><div class="ttdef"><b>Definition</b> InstanceScript.cpp:169</div></div>
@@ -433,25 +433,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../dc/d7d/classZoneScript.html#ae61020e57e9ca8ae0d42a51e39b1fee0">ZoneScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   45</span>        {</div>
-<div class="line"><span class="lineno">   46</span>            <span class="keywordflow">switch</span> (creature-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
-<div class="line"><span class="lineno">   47</span>            {</div>
-<div class="line"><span class="lineno">   48</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a6986ec7b2d3274669934af9795f26d5ca9e4a9c0c7e0adc0ef8c70ad7a302078a">NPC_EMI_SHORTFUSE</a>:</div>
-<div class="line"><span class="lineno">   49</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>] == <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>)</div>
-<div class="line"><span class="lineno">   50</span>                    {</div>
-<div class="line"><span class="lineno">   51</span>                        creature-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
-<div class="line"><span class="lineno">   52</span>                    }</div>
-<div class="line"><span class="lineno">   53</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   54</span>            }</div>
-<div class="line"><span class="lineno">   55</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   46</span>        {</div>
+<div class="line"><span class="lineno">   47</span>            <span class="keywordflow">switch</span> (creature-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
+<div class="line"><span class="lineno">   48</span>            {</div>
+<div class="line"><span class="lineno">   49</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a6986ec7b2d3274669934af9795f26d5ca9e4a9c0c7e0adc0ef8c70ad7a302078a">NPC_EMI_SHORTFUSE</a>:</div>
+<div class="line"><span class="lineno">   50</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>] == <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>)</div>
+<div class="line"><span class="lineno">   51</span>                    {</div>
+<div class="line"><span class="lineno">   52</span>                        creature-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">DespawnOrUnsummon</a>();</div>
+<div class="line"><span class="lineno">   53</span>                    }</div>
+<div class="line"><span class="lineno">   54</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   55</span>            }</div>
+<div class="line"><span class="lineno">   56</span>        }</div>
 <div class="ttc" id="aInstanceScript_8h_html_ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749"><div class="ttname"><a href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a></div><div class="ttdeci">@ DONE</div><div class="ttdef"><b>Definition</b> InstanceScript.h:61</div></div>
 <div class="ttc" id="aclassCreature_html_ab5bbc9b5cedb702466f5d0c1fcddb8f9"><div class="ttname"><a href="../../db/dd5/classCreature.html#ab5bbc9b5cedb702466f5d0c1fcddb8f9">Creature::DespawnOrUnsummon</a></div><div class="ttdeci">void DespawnOrUnsummon(Milliseconds msTimeToDespawn=0ms, Seconds forcedRespawnTimer=0s)</div><div class="ttdef"><b>Definition</b> Creature.cpp:2268</div></div>
 <div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 <div class="ttc" id="agnomeregan_8h_html_a6986ec7b2d3274669934af9795f26d5ca9e4a9c0c7e0adc0ef8c70ad7a302078a"><div class="ttname"><a href="../../d3/df7/gnomeregan_8h.html#a6986ec7b2d3274669934af9795f26d5ca9e4a9c0c7e0adc0ef8c70ad7a302078a">NPC_EMI_SHORTFUSE</a></div><div class="ttdeci">@ NPC_EMI_SHORTFUSE</div><div class="ttdef"><b>Definition</b> gnomeregan.h:49</div></div>
 <div class="ttc" id="agnomeregan_8h_html_afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746"><div class="ttname"><a href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a></div><div class="ttdeci">@ TYPE_GRUBBIS</div><div class="ttdef"><b>Definition</b> gnomeregan.h:35</div></div>
-<div class="ttc" id="astructinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript_html_ae19a56e7fdcb2d0204d444cba11b7441"><div class="ttname"><a href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">instance_gnomeregan::instance_gnomeregan_InstanceMapScript::_encounters</a></div><div class="ttdeci">uint32 _encounters[MAX_ENCOUNTERS]</div><div class="ttdef"><b>Definition</b> instance_gnomeregan.cpp:94</div></div>
+<div class="ttc" id="astructinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript_html_ae19a56e7fdcb2d0204d444cba11b7441"><div class="ttname"><a href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">instance_gnomeregan::instance_gnomeregan_InstanceMapScript::_encounters</a></div><div class="ttdeci">uint32 _encounters[MAX_ENCOUNTERS]</div><div class="ttdef"><b>Definition</b> instance_gnomeregan.cpp:95</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_encounters</a>, <a class="el" href="../../#l02268">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l00124">Object::GetEntry()</a>, <a class="el" href="../../#l00049">NPC_EMI_SHORTFUSE</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_encounters</a>, <a class="el" href="../../#l02268">Creature::DespawnOrUnsummon()</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l00124">Object::GetEntry()</a>, <a class="el" href="../../#l00049">NPC_EMI_SHORTFUSE</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
 
 </div>
 </div>
@@ -480,17 +480,17 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../dc/d7d/classZoneScript.html#afa02089edff085ecd4eb7178b94ffe26">ZoneScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   58</span>        {</div>
-<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">switch</span> (gameobject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
-<div class="line"><span class="lineno">   60</span>            {</div>
-<div class="line"><span class="lineno">   61</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da1361d5d9b957a262fe7f88441f7d1690">GO_CAVE_IN_1</a>:</div>
-<div class="line"><span class="lineno">   62</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3daf79e76e21dbda033c783ed95a0a12ff7">GO_CAVE_IN_2</a>:</div>
-<div class="line"><span class="lineno">   63</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da02bc5961ef003d0a269c7a49273c147e">GO_WORKSHOP_DOOR</a>:</div>
-<div class="line"><span class="lineno">   64</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da9aaef9156bbd2b2036f20598f14ebd81">GO_FINAL_CHAMBER_DOOR</a>:</div>
-<div class="line"><span class="lineno">   65</span>                    gameobject-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#afacf7f1516a6ef175df34000b77e884d">AllowSaveToDB</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">   66</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   67</span>            }</div>
-<div class="line"><span class="lineno">   68</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>        {</div>
+<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">switch</span> (gameobject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
+<div class="line"><span class="lineno">   61</span>            {</div>
+<div class="line"><span class="lineno">   62</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da1361d5d9b957a262fe7f88441f7d1690">GO_CAVE_IN_1</a>:</div>
+<div class="line"><span class="lineno">   63</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3daf79e76e21dbda033c783ed95a0a12ff7">GO_CAVE_IN_2</a>:</div>
+<div class="line"><span class="lineno">   64</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da02bc5961ef003d0a269c7a49273c147e">GO_WORKSHOP_DOOR</a>:</div>
+<div class="line"><span class="lineno">   65</span>                <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da9aaef9156bbd2b2036f20598f14ebd81">GO_FINAL_CHAMBER_DOOR</a>:</div>
+<div class="line"><span class="lineno">   66</span>                    gameobject-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#afacf7f1516a6ef175df34000b77e884d">AllowSaveToDB</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   67</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   68</span>            }</div>
+<div class="line"><span class="lineno">   69</span>        }</div>
 <div class="ttc" id="aclassGameObject_html_afacf7f1516a6ef175df34000b77e884d"><div class="ttname"><a href="../../de/d1c/classGameObject.html#afacf7f1516a6ef175df34000b77e884d">GameObject::AllowSaveToDB</a></div><div class="ttdeci">void AllowSaveToDB(bool enable)</div><div class="ttdef"><b>Definition</b> GameObject.h:388</div></div>
 <div class="ttc" id="agnomeregan_8h_html_a11b4fe9f4efc221e06a058a1b6650e3da02bc5961ef003d0a269c7a49273c147e"><div class="ttname"><a href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da02bc5961ef003d0a269c7a49273c147e">GO_WORKSHOP_DOOR</a></div><div class="ttdeci">@ GO_WORKSHOP_DOOR</div><div class="ttdef"><b>Definition</b> gnomeregan.h:43</div></div>
 <div class="ttc" id="agnomeregan_8h_html_a11b4fe9f4efc221e06a058a1b6650e3da1361d5d9b957a262fe7f88441f7d1690"><div class="ttname"><a href="../../d3/df7/gnomeregan_8h.html#a11b4fe9f4efc221e06a058a1b6650e3da1361d5d9b957a262fe7f88441f7d1690">GO_CAVE_IN_1</a></div><div class="ttdeci">@ GO_CAVE_IN_1</div><div class="ttdef"><b>Definition</b> gnomeregan.h:41</div></div>
@@ -526,11 +526,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d2/d1e/classInstanceScript.html#a31f75bf8f2474a84d439c96a78e6f964">InstanceScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   84</span>        {</div>
-<div class="line"><span class="lineno">   85</span>            data &gt;&gt; <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>];</div>
-<div class="line"><span class="lineno">   86</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>        {</div>
+<div class="line"><span class="lineno">   86</span>            data &gt;&gt; <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>];</div>
+<div class="line"><span class="lineno">   87</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_encounters</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_encounters</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
 
 </div>
 </div>
@@ -569,20 +569,20 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../dc/d7d/classZoneScript.html#a949e67ea24c7e4b70a20806952735576">ZoneScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   71</span>        {</div>
-<div class="line"><span class="lineno">   72</span>            <span class="keywordflow">switch</span> (type)</div>
-<div class="line"><span class="lineno">   73</span>            {</div>
-<div class="line"><span class="lineno">   74</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>:</div>
-<div class="line"><span class="lineno">   75</span>                <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[type] = data;</div>
-<div class="line"><span class="lineno">   76</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   77</span>            }</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>            <span class="keywordflow">if</span> (data == <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>)</div>
-<div class="line"><span class="lineno">   80</span>                <a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a99f69b7706e28b78008952ceefe09b69">SaveToDB</a>();</div>
-<div class="line"><span class="lineno">   81</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   72</span>        {</div>
+<div class="line"><span class="lineno">   73</span>            <span class="keywordflow">switch</span> (type)</div>
+<div class="line"><span class="lineno">   74</span>            {</div>
+<div class="line"><span class="lineno">   75</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>:</div>
+<div class="line"><span class="lineno">   76</span>                <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[type] = data;</div>
+<div class="line"><span class="lineno">   77</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   78</span>            }</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>            <span class="keywordflow">if</span> (data == <a class="code hl_enumvalue" href="../../db/d8e/InstanceScript_8h.html#ab6cf09cd975286c705a19a75a947d438a9c954bcf443428c80b0f107b3bc48749">DONE</a>)</div>
+<div class="line"><span class="lineno">   81</span>                <a class="code hl_function" href="../../d2/d1e/classInstanceScript.html#a99f69b7706e28b78008952ceefe09b69">SaveToDB</a>();</div>
+<div class="line"><span class="lineno">   82</span>        }</div>
 <div class="ttc" id="aclassInstanceScript_html_a99f69b7706e28b78008952ceefe09b69"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html#a99f69b7706e28b78008952ceefe09b69">InstanceScript::SaveToDB</a></div><div class="ttdeci">void SaveToDB()</div><div class="ttdef"><b>Definition</b> InstanceScript.cpp:43</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_encounters</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l00043">InstanceScript::SaveToDB()</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_encounters</a>, <a class="el" href="../../#l00061">DONE</a>, <a class="el" href="../../#l00043">InstanceScript::SaveToDB()</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
 
 </div>
 </div>
@@ -611,11 +611,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d2/d1e/classInstanceScript.html#af9831f70d615cb9f5182ebddf1210621">InstanceScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   89</span>        {</div>
-<div class="line"><span class="lineno">   90</span>            data &lt;&lt; <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>];</div>
-<div class="line"><span class="lineno">   91</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>        {</div>
+<div class="line"><span class="lineno">   91</span>            data &lt;&lt; <a class="code hl_variable" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html#ae19a56e7fdcb2d0204d444cba11b7441">_encounters</a>[<a class="code hl_enumvalue" href="../../d3/df7/gnomeregan_8h.html#afb6eb4f28419b652027fad41104a6d22a32c932ab07cefdbe17d15290ab965746">TYPE_GRUBBIS</a>];</div>
+<div class="line"><span class="lineno">   92</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_encounters</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_encounters</a>, and <a class="el" href="../../#l00035">TYPE_GRUBBIS</a>.</p>
 
 </div>
 </div>
@@ -639,9 +639,9 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   94</span>{};</div>
+<div class="fragment"><div class="line"><span class="lineno">   95</span>{};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00044">OnCreatureCreate()</a>, <a class="el" href="../../#l00083">ReadSaveDataMore()</a>, <a class="el" href="../../#l00070">SetData()</a>, and <a class="el" href="../../#l00088">WriteSaveDataMore()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00045">OnCreatureCreate()</a>, <a class="el" href="../../#l00084">ReadSaveDataMore()</a>, <a class="el" href="../../#l00071">SetData()</a>, and <a class="el" href="../../#l00089">WriteSaveDataMore()</a>.</p>
 
 </div>
 </div>
@@ -654,7 +654,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d73/classinstance__gnomeregan.html">instance_gnomeregan</a></li><li class="navelem"><a class="el" href="../../da/d3a/structinstance__gnomeregan_1_1instance__gnomeregan__InstanceMapScript.html">instance_gnomeregan_InstanceMapScript</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:02:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:23:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -1,5 +1,16 @@
 var NAVTREEINDEX50 =
 {
+"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aa3d68021828c516d7b1995811e8df7d7":[5,0,35,7,26,0],
+"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aca46670c89e3d15df6a3f6694ab3dcb6":[7,0,13,7,26,1],
+"d1/de0/classWorldPackets_1_1Guild_1_1GuildDemoteMember.html#aca46670c89e3d15df6a3f6694ab3dcb6":[5,0,35,7,26,1],
+"d1/de0/classnpc__stable__master.html":[7,0,2203],
+"d1/de0/classnpc__stable__master.html#a7e34e18d2dad465eb88b0388fa830490":[7,0,2203,2],
+"d1/de0/classnpc__stable__master.html#ad327340f47e10bec7f077192227b0899":[7,0,2203,1],
+"d1/de1/OutdoorPvPMgr_8cpp.html":[8,0,0,0,1,2,32,2],
+"d1/de1/structQuestMenuItem.html":[7,0,2542],
+"d1/de1/structQuestMenuItem.html#a522a4fcb28daec3e1a620b6f02c3d8fe":[7,0,2542,1],
+"d1/de1/structQuestMenuItem.html#ad8bbfe08780eaa68a8205e2634d211b8":[7,0,2542,0],
+"d1/de2/TotemAI_8h.html":[8,0,0,0,1,2,3,0,13],
 "d1/de2/boss__nethermancer__sepethrea_8cpp.html":[8,0,0,0,1,3,7,5,3,3],
 "d1/de2/boss__nethermancer__sepethrea_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,7,5,3,3,3],
 "d1/de2/boss__nethermancer__sepethrea_8cpp.html#a16774215bba3b38580ea51987d64cff1a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,7,5,3,3,3,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX50 =
 "d1/de4/spell__generic_8cpp.html#a99b94a224cc4fa67cd9b003342face3eaab2ad775c80cd952e6ece746e0f14992":[8,0,0,0,1,3,9,2,178,3],
 "d1/de4/spell__generic_8cpp.html#a99b94a224cc4fa67cd9b003342face3eaec3f2b2640007c589a3a728d980143e5":[8,0,0,0,1,3,9,2,178,1],
 "d1/de4/spell__generic_8cpp.html#a9fa08357bdabcf224d7592c2ee727fc7":[8,0,0,0,1,3,9,2,228],
-"d1/de4/spell__generic_8cpp.html#a9fa08357bdabcf224d7592c2ee727fc7a40962bbd634072d72eb6dc33a8e6b845":[8,0,0,0,1,3,9,2,228,0],
-"d1/de4/spell__generic_8cpp.html#a9fa08357bdabcf224d7592c2ee727fc7a69767030564311fbebf9a944c2299d7a":[8,0,0,0,1,3,9,2,228,1],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609":[8,0,0,0,1,3,9,2,219],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a075f121c6298d3a02d5bf5a91064e8a3":[8,0,0,0,1,3,9,2,219,15],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a0ebd6581190dcb9af9c78007c1dc7300":[8,0,0,0,1,3,9,2,219,18],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a0fe9048e296d787a40432723242bf3d8":[8,0,0,0,1,3,9,2,219,3],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a11863def8598b3dc0e03477db3152fdd":[8,0,0,0,1,3,9,2,219,35],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a13ed09bab4d7f0f08aaf3549e14d73e5":[8,0,0,0,1,3,9,2,219,20],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a1c4da6655bb56c8ba901a578cfae055c":[8,0,0,0,1,3,9,2,219,26],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a265d9569eea6e841d7c759652cbeac75":[8,0,0,0,1,3,9,2,219,29],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a2be7c82f16e390459bfeb49dc086674c":[8,0,0,0,1,3,9,2,219,25],
-"d1/de4/spell__generic_8cpp.html#aa5a7a1d4377ce125ec27e0c810a98609a3405b52166828001c0c08676dc52ad43":[8,0,0,0,1,3,9,2,219,2]
+"d1/de4/spell__generic_8cpp.html#a9fa08357bdabcf224d7592c2ee727fc7a40962bbd634072d72eb6dc33a8e6b845":[8,0,0,0,1,3,9,2,228,0]
 };

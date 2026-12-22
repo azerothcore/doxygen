@@ -322,34 +322,34 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  102</span>    {</div>
-<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* caster = <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>())</div>
-<div class="line"><span class="lineno">  104</span>        {</div>
-<div class="line"><span class="lineno">  105</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d1e/classInstanceScript.html">InstanceScript</a>* instanceScript = caster-&gt;GetInstanceScript())</div>
-<div class="line"><span class="lineno">  106</span>            {</div>
-<div class="line"><span class="lineno">  107</span>                <span class="keywordflow">if</span> (!instanceScript-&gt;GetData(<a class="code hl_enumvalue" href="../../dc/df0/zulgurub_8h.html#afb6eb4f28419b652027fad41104a6d22a1278b584e2ec7cc8f6d5bf654d60c723">DATA_GAHZRANKA</a>) &amp;&amp; !caster-&gt;FindNearestCreature(<a class="code hl_enumvalue" href="../../dc/df0/zulgurub_8h.html#a92f6fd626e1834a4cc509efc1186963ea8a44010fa75bbda43fd629e8bf15fd97">NPC_GAHZRANKA</a>, 50.0f))</div>
-<div class="line"><span class="lineno">  108</span>                {</div>
-<div class="line"><span class="lineno">  109</span>                    caster-&gt;m_Events.AddEventAtOffset([caster]()</div>
-<div class="line"><span class="lineno">  110</span>                    {</div>
-<div class="line"><span class="lineno">  111</span>                        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../de/d1c/classGameObject.html">GameObject</a>* lure = caster-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ae5570989260234d213323c44ab5fb44c">SummonGameObject</a>(<a class="code hl_enumvalue" href="../../db/d0c/boss__gahzranka_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98">GAMEOBJECT_MUDSKUNK_LURE</a>, -11688.5f, -1737.74f, 10.409842f, 1.f, 0.f, 0.f, 0.f, 0.f, 30 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>))</div>
-<div class="line"><span class="lineno">  112</span>                        {</div>
-<div class="line"><span class="lineno">  113</span>                            lure-&gt;DespawnOrUnsummon(5s);</div>
-<div class="line"><span class="lineno">  114</span>                            caster-&gt;m_Events.AddEventAtOffset([caster]()</div>
-<div class="line"><span class="lineno">  115</span>                            {</div>
-<div class="line"><span class="lineno">  116</span>                                if (!caster-&gt;FindNearestCreature(NPC_GAHZRANKA, 50.0f))</div>
-<div class="line"><span class="lineno">  117</span>                                {</div>
-<div class="line"><span class="lineno">  118</span>                                    caster-&gt;CastSpell(caster, SPELL_SPLASH, true);</div>
-<div class="line"><span class="lineno">  119</span>                                    caster-&gt;SummonCreature(NPC_GAHZRANKA, -11688.5f, -1723.74f, -5.78f, 0.f, TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT, 5 * DAY * IN_MILLISECONDS);</div>
-<div class="line"><span class="lineno">  120</span>                                }</div>
-<div class="line"><span class="lineno">  121</span>                            }, 5s);</div>
-<div class="line"><span class="lineno">  122</span>                        }</div>
-<div class="line"><span class="lineno">  123</span>                    }, 2s);</div>
-<div class="line"><span class="lineno">  124</span>                }</div>
-<div class="line"><span class="lineno">  125</span>            }</div>
-<div class="line"><span class="lineno">  126</span>        }</div>
-<div class="line"><span class="lineno">  127</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  103</span>    {</div>
+<div class="line"><span class="lineno">  104</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* caster = <a class="code hl_function" href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">GetCaster</a>())</div>
+<div class="line"><span class="lineno">  105</span>        {</div>
+<div class="line"><span class="lineno">  106</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d1e/classInstanceScript.html">InstanceScript</a>* instanceScript = caster-&gt;GetInstanceScript())</div>
+<div class="line"><span class="lineno">  107</span>            {</div>
+<div class="line"><span class="lineno">  108</span>                <span class="keywordflow">if</span> (!instanceScript-&gt;GetData(<a class="code hl_enumvalue" href="../../dc/df0/zulgurub_8h.html#afb6eb4f28419b652027fad41104a6d22a1278b584e2ec7cc8f6d5bf654d60c723">DATA_GAHZRANKA</a>) &amp;&amp; !caster-&gt;FindNearestCreature(<a class="code hl_enumvalue" href="../../dc/df0/zulgurub_8h.html#a92f6fd626e1834a4cc509efc1186963ea8a44010fa75bbda43fd629e8bf15fd97">NPC_GAHZRANKA</a>, 50.0f))</div>
+<div class="line"><span class="lineno">  109</span>                {</div>
+<div class="line"><span class="lineno">  110</span>                    caster-&gt;m_Events.AddEventAtOffset([caster]()</div>
+<div class="line"><span class="lineno">  111</span>                    {</div>
+<div class="line"><span class="lineno">  112</span>                        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../de/d1c/classGameObject.html">GameObject</a>* lure = caster-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ae5570989260234d213323c44ab5fb44c">SummonGameObject</a>(<a class="code hl_enumvalue" href="../../db/d0c/boss__gahzranka_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98">GAMEOBJECT_MUDSKUNK_LURE</a>, -11688.5f, -1737.74f, 10.409842f, 1.f, 0.f, 0.f, 0.f, 0.f, 30 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>))</div>
+<div class="line"><span class="lineno">  113</span>                        {</div>
+<div class="line"><span class="lineno">  114</span>                            lure-&gt;DespawnOrUnsummon(5s);</div>
+<div class="line"><span class="lineno">  115</span>                            caster-&gt;m_Events.AddEventAtOffset([caster]()</div>
+<div class="line"><span class="lineno">  116</span>                            {</div>
+<div class="line"><span class="lineno">  117</span>                                if (!caster-&gt;FindNearestCreature(NPC_GAHZRANKA, 50.0f))</div>
+<div class="line"><span class="lineno">  118</span>                                {</div>
+<div class="line"><span class="lineno">  119</span>                                    caster-&gt;CastSpell(caster, SPELL_SPLASH, true);</div>
+<div class="line"><span class="lineno">  120</span>                                    caster-&gt;SummonCreature(NPC_GAHZRANKA, -11688.5f, -1723.74f, -5.78f, 0.f, TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT, 5 * DAY * IN_MILLISECONDS);</div>
+<div class="line"><span class="lineno">  121</span>                                }</div>
+<div class="line"><span class="lineno">  122</span>                            }, 5s);</div>
+<div class="line"><span class="lineno">  123</span>                        }</div>
+<div class="line"><span class="lineno">  124</span>                    }, 2s);</div>
+<div class="line"><span class="lineno">  125</span>                }</div>
+<div class="line"><span class="lineno">  126</span>            }</div>
+<div class="line"><span class="lineno">  127</span>        }</div>
+<div class="line"><span class="lineno">  128</span>    }</div>
 <div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
-<div class="ttc" id="aboss__gahzranka_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98"><div class="ttname"><a href="../../db/d0c/boss__gahzranka_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98">GAMEOBJECT_MUDSKUNK_LURE</a></div><div class="ttdeci">@ GAMEOBJECT_MUDSKUNK_LURE</div><div class="ttdef"><b>Definition</b> boss_gahzranka.cpp:35</div></div>
+<div class="ttc" id="aboss__gahzranka_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98"><div class="ttname"><a href="../../db/d0c/boss__gahzranka_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a3bb58e8e8eabf806990ab28acae27d98">GAMEOBJECT_MUDSKUNK_LURE</a></div><div class="ttdeci">@ GAMEOBJECT_MUDSKUNK_LURE</div><div class="ttdef"><b>Definition</b> boss_gahzranka.cpp:36</div></div>
 <div class="ttc" id="aclassGameObject_html"><div class="ttname"><a href="../../de/d1c/classGameObject.html">GameObject</a></div><div class="ttdef"><b>Definition</b> GameObject.h:125</div></div>
 <div class="ttc" id="aclassInstanceScript_html"><div class="ttname"><a href="../../d2/d1e/classInstanceScript.html">InstanceScript</a></div><div class="ttdef"><b>Definition</b> InstanceScript.h:143</div></div>
 <div class="ttc" id="aclassSpellScript_html_ae630e2d388177707e28cecd5fa5a2b48"><div class="ttname"><a href="../../df/d92/classSpellScript.html#ae630e2d388177707e28cecd5fa5a2b48">SpellScript::GetCaster</a></div><div class="ttdeci">Unit * GetCaster()</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:408</div></div>
@@ -358,9 +358,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="azulgurub_8h_html_a92f6fd626e1834a4cc509efc1186963ea8a44010fa75bbda43fd629e8bf15fd97"><div class="ttname"><a href="../../dc/df0/zulgurub_8h.html#a92f6fd626e1834a4cc509efc1186963ea8a44010fa75bbda43fd629e8bf15fd97">NPC_GAHZRANKA</a></div><div class="ttdeci">@ NPC_GAHZRANKA</div><div class="ttdef"><b>Definition</b> zulgurub.h:69</div></div>
 <div class="ttc" id="azulgurub_8h_html_afb6eb4f28419b652027fad41104a6d22a1278b584e2ec7cc8f6d5bf654d60c723"><div class="ttname"><a href="../../dc/df0/zulgurub_8h.html#afb6eb4f28419b652027fad41104a6d22a1278b584e2ec7cc8f6d5bf654d60c723">DATA_GAHZRANKA</a></div><div class="ttdeci">@ DATA_GAHZRANKA</div><div class="ttdef"><b>Definition</b> zulgurub.h:39</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00039">DATA_GAHZRANKA</a>, <a class="el" href="../../#l00035">GAMEOBJECT_MUDSKUNK_LURE</a>, <a class="el" href="../../#l00408">SpellScript::GetCaster()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00069">NPC_GAHZRANKA</a>, and <a class="el" href="../../#l02481">WorldObject::SummonGameObject()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00039">DATA_GAHZRANKA</a>, <a class="el" href="../../#l00036">GAMEOBJECT_MUDSKUNK_LURE</a>, <a class="el" href="../../#l00408">SpellScript::GetCaster()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00069">NPC_GAHZRANKA</a>, and <a class="el" href="../../#l02481">WorldObject::SummonGameObject()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00129">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00130">Register()</a>.</p>
 
 </div>
 </div>
@@ -414,16 +414,16 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../dd/ddb/class__SpellScript.html#ab6fed9e44aa0c11342abffd74ee5bfe1">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  130</span>    {</div>
-<div class="line"><span class="lineno">  131</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#acf9d3c62feafc004af1f45af05652e3b">OnEffectLaunch</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a551b0adb8eaf82985a7e55cef0695dcb">SpellEffectFn</a>(<a class="code hl_function" href="../../dc/d5c/classspell__pagles__point__cast.html#a50c7e1c65315b5d46749b335e85e15e4">spell_pagles_point_cast::OnEffect</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97a8715eb5a36de38e3caa81115dfb9e2db">SPELL_EFFECT_SEND_EVENT</a>);</div>
-<div class="line"><span class="lineno">  132</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  131</span>    {</div>
+<div class="line"><span class="lineno">  132</span>        <a class="code hl_variable" href="../../df/d92/classSpellScript.html#acf9d3c62feafc004af1f45af05652e3b">OnEffectLaunch</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a551b0adb8eaf82985a7e55cef0695dcb">SpellEffectFn</a>(<a class="code hl_function" href="../../dc/d5c/classspell__pagles__point__cast.html#a50c7e1c65315b5d46749b335e85e15e4">spell_pagles_point_cast::OnEffect</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97a8715eb5a36de38e3caa81115dfb9e2db">SPELL_EFFECT_SEND_EVENT</a>);</div>
+<div class="line"><span class="lineno">  133</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a></div><div class="ttdeci">@ EFFECT_1</div><div class="ttdef"><b>Definition</b> SharedDefines.h:32</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97a8715eb5a36de38e3caa81115dfb9e2db"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97a8715eb5a36de38e3caa81115dfb9e2db">SPELL_EFFECT_SEND_EVENT</a></div><div class="ttdeci">@ SPELL_EFFECT_SEND_EVENT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:827</div></div>
 <div class="ttc" id="aSpellScript_8h_html_a551b0adb8eaf82985a7e55cef0695dcb"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a551b0adb8eaf82985a7e55cef0695dcb">SpellEffectFn</a></div><div class="ttdeci">#define SpellEffectFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:338</div></div>
 <div class="ttc" id="aclassSpellScript_html_acf9d3c62feafc004af1f45af05652e3b"><div class="ttname"><a href="../../df/d92/classSpellScript.html#acf9d3c62feafc004af1f45af05652e3b">SpellScript::OnEffectLaunch</a></div><div class="ttdeci">HookList&lt; EffectHandler &gt; OnEffectLaunch</div><div class="ttdef"><b>Definition</b> SpellScript.h:334</div></div>
-<div class="ttc" id="aclassspell__pagles__point__cast_html_a50c7e1c65315b5d46749b335e85e15e4"><div class="ttname"><a href="../../dc/d5c/classspell__pagles__point__cast.html#a50c7e1c65315b5d46749b335e85e15e4">spell_pagles_point_cast::OnEffect</a></div><div class="ttdeci">void OnEffect(SpellEffIndex)</div><div class="ttdef"><b>Definition</b> boss_gahzranka.cpp:101</div></div>
+<div class="ttc" id="aclassspell__pagles__point__cast_html_a50c7e1c65315b5d46749b335e85e15e4"><div class="ttname"><a href="../../dc/d5c/classspell__pagles__point__cast.html#a50c7e1c65315b5d46749b335e85e15e4">spell_pagles_point_cast::OnEffect</a></div><div class="ttdeci">void OnEffect(SpellEffIndex)</div><div class="ttdef"><b>Definition</b> boss_gahzranka.cpp:102</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l00101">OnEffect()</a>, <a class="el" href="../../#l00827">SPELL_EFFECT_SEND_EVENT</a>, and <a class="el" href="../../#l00338">SpellEffectFn</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l00102">OnEffect()</a>, <a class="el" href="../../#l00827">SPELL_EFFECT_SEND_EVENT</a>, and <a class="el" href="../../#l00338">SpellEffectFn</a>.</p>
 
 </div>
 </div>
@@ -436,7 +436,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/d5c/classspell__pagles__point__cast.html">spell_pagles_point_cast</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:02:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:23:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

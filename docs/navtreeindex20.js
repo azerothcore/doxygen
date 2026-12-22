@@ -1,13 +1,16 @@
 var NAVTREEINDEX20 =
 {
+"d0/dc2/namespaceMySQL.html#aff44554b66bd7ef0e21f1db5beb0b81a":[5,0,23,1],
+"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html":[5,0,35,9,20],
+"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html":[7,0,13,9,20],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a0cf0b21ebfccb843ee23831e17982081":[5,0,35,9,20,3],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a0cf0b21ebfccb843ee23831e17982081":[7,0,13,9,20,3],
-"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a19d0895bf7a25da8d8bdaceed14ff0a1":[5,0,35,9,20,4],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a19d0895bf7a25da8d8bdaceed14ff0a1":[7,0,13,9,20,4],
-"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a30a5a1fccf9c028fa207e58dd0ff82b6":[7,0,13,9,20,2],
+"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a19d0895bf7a25da8d8bdaceed14ff0a1":[5,0,35,9,20,4],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a30a5a1fccf9c028fa207e58dd0ff82b6":[5,0,35,9,20,2],
-"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a475122a155c96446ecad1b92ef5c7a19":[7,0,13,9,20,1],
+"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a30a5a1fccf9c028fa207e58dd0ff82b6":[7,0,13,9,20,2],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a475122a155c96446ecad1b92ef5c7a19":[5,0,35,9,20,1],
+"d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a475122a155c96446ecad1b92ef5c7a19":[7,0,13,9,20,1],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a603871bfd69a2bcc2083de350f48875a":[5,0,35,9,20,0],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#a603871bfd69a2bcc2083de350f48875a":[7,0,13,9,20,0],
 "d0/dc4/classWorldPackets_1_1Item_1_1SwapItem.html#ab080d55f63eb07c8db090123260bee23":[5,0,35,9,20,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX20 =
 "d0/dd3/classspell__rog__remorseless__attacks.html#a58924c10a44b57f1b64d4b06955749b0":[7,0,4119,3],
 "d0/dd3/classspell__rog__remorseless__attacks.html#a79a79a3d7d45eb6bf0a284aadb4cb0d0":[7,0,4119,2],
 "d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6":[7,0,4119,4],
-"d0/dd3/structSpellDestination.html":[7,0,4546],
-"d0/dd3/structSpellDestination.html#a0bf1d731787bfed47b593d8cb4943f2a":[7,0,4546,5],
-"d0/dd3/structSpellDestination.html#a12f65757f20436b02b7aa00bb1682c8e":[7,0,4546,2],
-"d0/dd3/structSpellDestination.html#a52f0f9f741985bb4d78289145fe66ba0":[7,0,4546,8]
+"d0/dd3/structSpellDestination.html":[7,0,4546]
 };

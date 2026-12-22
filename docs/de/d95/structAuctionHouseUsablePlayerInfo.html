@@ -155,21 +155,21 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  707</span>{</div>
-<div class="line"><span class="lineno">  708</span>    <span class="keywordflow">if</span> (!skill)</div>
-<div class="line"><span class="lineno">  709</span>        <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  710</span> </div>
-<div class="line"><span class="lineno">  711</span>    AuctionPlayerSkills::const_iterator itr = <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a55c2ad9d1cdea4913cb35deb4adc87fd">skills</a>.find(skill);</div>
-<div class="line"><span class="lineno">  712</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a55c2ad9d1cdea4913cb35deb4adc87fd">skills</a>.end())</div>
-<div class="line"><span class="lineno">  713</span>        <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  714</span> </div>
-<div class="line"><span class="lineno">  715</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  716</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  708</span>{</div>
+<div class="line"><span class="lineno">  709</span>    <span class="keywordflow">if</span> (!skill)</div>
+<div class="line"><span class="lineno">  710</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  711</span> </div>
+<div class="line"><span class="lineno">  712</span>    AuctionPlayerSkills::const_iterator itr = <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a55c2ad9d1cdea4913cb35deb4adc87fd">skills</a>.find(skill);</div>
+<div class="line"><span class="lineno">  713</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a55c2ad9d1cdea4913cb35deb4adc87fd">skills</a>.end())</div>
+<div class="line"><span class="lineno">  714</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  715</span> </div>
+<div class="line"><span class="lineno">  716</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  717</span>}</div>
 <div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a55c2ad9d1cdea4913cb35deb4adc87fd"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a55c2ad9d1cdea4913cb35deb4adc87fd">AuctionHouseUsablePlayerInfo::skills</a></div><div class="ttdeci">AuctionPlayerSkills skills</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:122</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00122">skills</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00663">PlayerCanUseItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00664">PlayerCanUseItem()</a>.</p>
 
 </div>
 </div>
@@ -188,13 +188,13 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  719</span>{</div>
-<div class="line"><span class="lineno">  720</span>    AuctionPlayerSpells::const_iterator itr = <a class="code hl_enumeration" href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a>.find(spell);</div>
-<div class="line"><span class="lineno">  721</span>    <span class="keywordflow">return</span> (itr != <a class="code hl_enumeration" href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a>.end());</div>
-<div class="line"><span class="lineno">  722</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  720</span>{</div>
+<div class="line"><span class="lineno">  721</span>    AuctionPlayerSpells::const_iterator itr = <a class="code hl_enumeration" href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a>.find(spell);</div>
+<div class="line"><span class="lineno">  722</span>    <span class="keywordflow">return</span> (itr != <a class="code hl_enumeration" href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a>.end());</div>
+<div class="line"><span class="lineno">  723</span>}</div>
 <div class="ttc" id="aboss__krystallus_8cpp_html_abdbd89eacbc02a7997082886574e8ec2"><div class="ttname"><a href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a></div><div class="ttdeci">spells</div><div class="ttdef"><b>Definition</b> boss_krystallus.cpp:26</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00663">PlayerCanUseItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00664">PlayerCanUseItem()</a>.</p>
 
 </div>
 </div>
@@ -213,59 +213,59 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  664</span>{</div>
-<div class="line"><span class="lineno">  665</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemSkill = proto-&gt;GetSkill();</div>
-<div class="line"><span class="lineno">  666</span>    <span class="keywordflow">if</span> (itemSkill != 0)</div>
-<div class="line"><span class="lineno">  667</span>    {</div>
-<div class="line"><span class="lineno">  668</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(itemSkill) == 0)</div>
-<div class="line"><span class="lineno">  669</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  670</span>    }</div>
-<div class="line"><span class="lineno">  671</span> </div>
-<div class="line"><span class="lineno">  672</span>    <span class="keywordflow">if</span> ((proto-&gt;AllowableClass &amp; <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a41a57c372871c84a572d2f3697cb18aa">classMask</a>) == 0 || (proto-&gt;AllowableRace &amp; <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a96e56943da42f1a1258fc1d716259e1a">raceMask</a>) == 0)</div>
-<div class="line"><span class="lineno">  673</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  674</span> </div>
-<div class="line"><span class="lineno">  675</span>    <span class="keywordflow">if</span> (proto-&gt;RequiredSkill != 0)</div>
-<div class="line"><span class="lineno">  676</span>    {</div>
-<div class="line"><span class="lineno">  677</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(proto-&gt;RequiredSkill) == 0)</div>
-<div class="line"><span class="lineno">  678</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  679</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(proto-&gt;RequiredSkill) &lt; proto-&gt;RequiredSkillRank)</div>
-<div class="line"><span class="lineno">  680</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  681</span>    }</div>
-<div class="line"><span class="lineno">  682</span> </div>
-<div class="line"><span class="lineno">  683</span>    <span class="keywordflow">if</span> (proto-&gt;RequiredSpell != 0 &amp;&amp; !<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(proto-&gt;RequiredSpell))</div>
-<div class="line"><span class="lineno">  684</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  685</span> </div>
-<div class="line"><span class="lineno">  686</span>    <span class="keywordflow">if</span> (level &lt; proto-&gt;RequiredLevel)</div>
-<div class="line"><span class="lineno">  687</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  688</span> </div>
-<div class="line"><span class="lineno">  689</span>    <span class="keywordflow">if</span> (proto-&gt;Spells[0].SpellId)</div>
-<div class="line"><span class="lineno">  690</span>    {</div>
-<div class="line"><span class="lineno">  691</span>        <span class="comment">// this check is for vanilla recipies. Spells are learned through individual learning spells instead of spell 483 and 55884</span></div>
-<div class="line"><span class="lineno">  692</span>        <a class="code hl_struct" href="../../d5/dc7/structSpellEntry.html">SpellEntry</a> <span class="keyword">const</span>* spellEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab07c8126df92da43a32dfe00d7986cf6">sSpellStore</a>.LookupEntry(proto-&gt;Spells[0].SpellId);</div>
-<div class="line"><span class="lineno">  693</span>        <span class="keywordflow">if</span> (spellEntry &amp;&amp; spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a9b37b50c55d7a887d61805e6197bfa21">Effect</a>[0] == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97acef490c9f3480852d33dbbec7727fa7f">SPELL_EFFECT_LEARN_SPELL</a> &amp;&amp; spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a2a76a4db284742bee6b7293fb291c18d">EffectTriggerSpell</a>[0])</div>
-<div class="line"><span class="lineno">  694</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a2a76a4db284742bee6b7293fb291c18d">EffectTriggerSpell</a>[0]))</div>
-<div class="line"><span class="lineno">  695</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  696</span> </div>
-<div class="line"><span class="lineno">  697</span>        <span class="comment">// this check is for tbc/wotlk recipies. Spells are learned through 483 and 55884, the second spell in the item will be the actual spell learned.</span></div>
-<div class="line"><span class="lineno">  698</span>        <span class="keywordflow">if</span> (proto-&gt;Spells[0].SpellId == 483 || proto-&gt;Spells[0].SpellId == 55884)</div>
-<div class="line"><span class="lineno">  699</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(proto-&gt;Spells[1].SpellId))</div>
-<div class="line"><span class="lineno">  700</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  701</span>    }</div>
-<div class="line"><span class="lineno">  702</span> </div>
-<div class="line"><span class="lineno">  703</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  704</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  665</span>{</div>
+<div class="line"><span class="lineno">  666</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemSkill = proto-&gt;GetSkill();</div>
+<div class="line"><span class="lineno">  667</span>    <span class="keywordflow">if</span> (itemSkill != 0)</div>
+<div class="line"><span class="lineno">  668</span>    {</div>
+<div class="line"><span class="lineno">  669</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(itemSkill) == 0)</div>
+<div class="line"><span class="lineno">  670</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  671</span>    }</div>
+<div class="line"><span class="lineno">  672</span> </div>
+<div class="line"><span class="lineno">  673</span>    <span class="keywordflow">if</span> ((proto-&gt;AllowableClass &amp; <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a41a57c372871c84a572d2f3697cb18aa">classMask</a>) == 0 || (proto-&gt;AllowableRace &amp; <a class="code hl_variable" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a96e56943da42f1a1258fc1d716259e1a">raceMask</a>) == 0)</div>
+<div class="line"><span class="lineno">  674</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  675</span> </div>
+<div class="line"><span class="lineno">  676</span>    <span class="keywordflow">if</span> (proto-&gt;RequiredSkill != 0)</div>
+<div class="line"><span class="lineno">  677</span>    {</div>
+<div class="line"><span class="lineno">  678</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(proto-&gt;RequiredSkill) == 0)</div>
+<div class="line"><span class="lineno">  679</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  680</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">GetSkillValue</a>(proto-&gt;RequiredSkill) &lt; proto-&gt;RequiredSkillRank)</div>
+<div class="line"><span class="lineno">  681</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  682</span>    }</div>
+<div class="line"><span class="lineno">  683</span> </div>
+<div class="line"><span class="lineno">  684</span>    <span class="keywordflow">if</span> (proto-&gt;RequiredSpell != 0 &amp;&amp; !<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(proto-&gt;RequiredSpell))</div>
+<div class="line"><span class="lineno">  685</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  686</span> </div>
+<div class="line"><span class="lineno">  687</span>    <span class="keywordflow">if</span> (level &lt; proto-&gt;RequiredLevel)</div>
+<div class="line"><span class="lineno">  688</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  689</span> </div>
+<div class="line"><span class="lineno">  690</span>    <span class="keywordflow">if</span> (proto-&gt;Spells[0].SpellId)</div>
+<div class="line"><span class="lineno">  691</span>    {</div>
+<div class="line"><span class="lineno">  692</span>        <span class="comment">// this check is for vanilla recipies. Spells are learned through individual learning spells instead of spell 483 and 55884</span></div>
+<div class="line"><span class="lineno">  693</span>        <a class="code hl_struct" href="../../d5/dc7/structSpellEntry.html">SpellEntry</a> <span class="keyword">const</span>* spellEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab07c8126df92da43a32dfe00d7986cf6">sSpellStore</a>.LookupEntry(proto-&gt;Spells[0].SpellId);</div>
+<div class="line"><span class="lineno">  694</span>        <span class="keywordflow">if</span> (spellEntry &amp;&amp; spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a9b37b50c55d7a887d61805e6197bfa21">Effect</a>[0] == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97acef490c9f3480852d33dbbec7727fa7f">SPELL_EFFECT_LEARN_SPELL</a> &amp;&amp; spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a2a76a4db284742bee6b7293fb291c18d">EffectTriggerSpell</a>[0])</div>
+<div class="line"><span class="lineno">  695</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(spellEntry-&gt;<a class="code hl_variable" href="../../d5/dc7/structSpellEntry.html#a2a76a4db284742bee6b7293fb291c18d">EffectTriggerSpell</a>[0]))</div>
+<div class="line"><span class="lineno">  696</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  697</span> </div>
+<div class="line"><span class="lineno">  698</span>        <span class="comment">// this check is for tbc/wotlk recipies. Spells are learned through 483 and 55884, the second spell in the item will be the actual spell learned.</span></div>
+<div class="line"><span class="lineno">  699</span>        <span class="keywordflow">if</span> (proto-&gt;Spells[0].SpellId == 483 || proto-&gt;Spells[0].SpellId == 55884)</div>
+<div class="line"><span class="lineno">  700</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">HasSpell</a>(proto-&gt;Spells[1].SpellId))</div>
+<div class="line"><span class="lineno">  701</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  702</span>    }</div>
+<div class="line"><span class="lineno">  703</span> </div>
+<div class="line"><span class="lineno">  704</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  705</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_ab07c8126df92da43a32dfe00d7986cf6"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ab07c8126df92da43a32dfe00d7986cf6">sSpellStore</a></div><div class="ttdeci">DBCStorage&lt; SpellEntry &gt; sSpellStore(SpellEntryfmt)</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97acef490c9f3480852d33dbbec7727fa7f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97acef490c9f3480852d33dbbec7727fa7f">SPELL_EFFECT_LEARN_SPELL</a></div><div class="ttdeci">@ SPELL_EFFECT_LEARN_SPELL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:802</div></div>
-<div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a3400ad05d8423ae6878fab815521ec6f"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">AuctionHouseUsablePlayerInfo::HasSpell</a></div><div class="ttdeci">bool HasSpell(uint32 spell) const</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:718</div></div>
+<div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a3400ad05d8423ae6878fab815521ec6f"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a3400ad05d8423ae6878fab815521ec6f">AuctionHouseUsablePlayerInfo::HasSpell</a></div><div class="ttdeci">bool HasSpell(uint32 spell) const</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:719</div></div>
 <div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a41a57c372871c84a572d2f3697cb18aa"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a41a57c372871c84a572d2f3697cb18aa">AuctionHouseUsablePlayerInfo::classMask</a></div><div class="ttdeci">uint32 classMask</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:119</div></div>
-<div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a8f5894a5729d4c8d26376bbe1a2ac29e"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">AuctionHouseUsablePlayerInfo::GetSkillValue</a></div><div class="ttdeci">uint16 GetSkillValue(uint32 skill) const</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:706</div></div>
+<div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a8f5894a5729d4c8d26376bbe1a2ac29e"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a8f5894a5729d4c8d26376bbe1a2ac29e">AuctionHouseUsablePlayerInfo::GetSkillValue</a></div><div class="ttdeci">uint16 GetSkillValue(uint32 skill) const</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:707</div></div>
 <div class="ttc" id="astructAuctionHouseUsablePlayerInfo_html_a96e56943da42f1a1258fc1d716259e1a"><div class="ttname"><a href="../../de/d95/structAuctionHouseUsablePlayerInfo.html#a96e56943da42f1a1258fc1d716259e1a">AuctionHouseUsablePlayerInfo::raceMask</a></div><div class="ttdeci">uint32 raceMask</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:120</div></div>
 <div class="ttc" id="astructSpellEntry_html"><div class="ttname"><a href="../../d5/dc7/structSpellEntry.html">SpellEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1678</div></div>
 <div class="ttc" id="astructSpellEntry_html_a2a76a4db284742bee6b7293fb291c18d"><div class="ttname"><a href="../../d5/dc7/structSpellEntry.html#a2a76a4db284742bee6b7293fb291c18d">SpellEntry::EffectTriggerSpell</a></div><div class="ttdeci">std::array&lt; uint32, MAX_SPELL_EFFECTS &gt; EffectTriggerSpell</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1748</div></div>
 <div class="ttc" id="astructSpellEntry_html_a9b37b50c55d7a887d61805e6197bfa21"><div class="ttname"><a href="../../d5/dc7/structSpellEntry.html#a9b37b50c55d7a887d61805e6197bfa21">SpellEntry::Effect</a></div><div class="ttdeci">std::array&lt; uint32, MAX_SPELL_EFFECTS &gt; Effect</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1733</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00633">ItemTemplate::AllowableClass</a>, <a class="el" href="../../#l00634">ItemTemplate::AllowableRace</a>, <a class="el" href="../../#l00119">classMask</a>, <a class="el" href="../../#l01733">SpellEntry::Effect</a>, <a class="el" href="../../#l01748">SpellEntry::EffectTriggerSpell</a>, <a class="el" href="../../#l00783">ItemTemplate::GetSkill()</a>, <a class="el" href="../../#l00706">GetSkillValue()</a>, <a class="el" href="../../#l00718">HasSpell()</a>, <a class="el" href="../../#l00120">raceMask</a>, <a class="el" href="../../#l00637">ItemTemplate::RequiredSkill</a>, <a class="el" href="../../#l00638">ItemTemplate::RequiredSkillRank</a>, <a class="el" href="../../#l00639">ItemTemplate::RequiredSpell</a>, <a class="el" href="../../#l00802">SPELL_EFFECT_LEARN_SPELL</a>, <a class="el" href="../../#l00591">_Spell::SpellId</a>, <a class="el" href="../../#l00662">ItemTemplate::Spells</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab07c8126df92da43a32dfe00d7986cf6">sSpellStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00633">ItemTemplate::AllowableClass</a>, <a class="el" href="../../#l00634">ItemTemplate::AllowableRace</a>, <a class="el" href="../../#l00119">classMask</a>, <a class="el" href="../../#l01733">SpellEntry::Effect</a>, <a class="el" href="../../#l01748">SpellEntry::EffectTriggerSpell</a>, <a class="el" href="../../#l00783">ItemTemplate::GetSkill()</a>, <a class="el" href="../../#l00707">GetSkillValue()</a>, <a class="el" href="../../#l00719">HasSpell()</a>, <a class="el" href="../../#l00120">raceMask</a>, <a class="el" href="../../#l00637">ItemTemplate::RequiredSkill</a>, <a class="el" href="../../#l00638">ItemTemplate::RequiredSkillRank</a>, <a class="el" href="../../#l00639">ItemTemplate::RequiredSpell</a>, <a class="el" href="../../#l00802">SPELL_EFFECT_LEARN_SPELL</a>, <a class="el" href="../../#l00591">_Spell::SpellId</a>, <a class="el" href="../../#l00662">ItemTemplate::Spells</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab07c8126df92da43a32dfe00d7986cf6">sSpellStore</a>.</p>
 
 </div>
 </div>
@@ -282,7 +282,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>, and <a class="el" href="../../#l00663">PlayerCanUseItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>, and <a class="el" href="../../#l00664">PlayerCanUseItem()</a>.</p>
 
 </div>
 </div>
@@ -314,7 +314,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>, and <a class="el" href="../../#l00663">PlayerCanUseItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>, and <a class="el" href="../../#l00664">PlayerCanUseItem()</a>.</p>
 
 </div>
 </div>
@@ -330,7 +330,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00706">GetSkillValue()</a>, and <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00707">GetSkillValue()</a>, and <a class="el" href="../../#l00793">WorldSession::HandleAuctionListItems()</a>.</p>
 
 </div>
 </div>
@@ -360,7 +360,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d95/structAuctionHouseUsablePlayerInfo.html">AuctionHouseUsablePlayerInfo</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:01:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:22:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

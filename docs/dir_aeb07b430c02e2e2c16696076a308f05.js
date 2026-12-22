@@ -16,6 +16,7 @@ var dir_aeb07b430c02e2e2c16696076a308f05 =
     [ "PlayerDurabilityRepairTest.cpp", "da/d21/PlayerDurabilityRepairTest_8cpp.html", "da/d21/PlayerDurabilityRepairTest_8cpp" ],
     [ "PlayerSpecActivationTest.cpp", "d2/dc6/PlayerSpecActivationTest_8cpp.html", "d2/dc6/PlayerSpecActivationTest_8cpp" ],
     [ "PlayerTalentResetTest.cpp", "dd/dc7/PlayerTalentResetTest_8cpp.html", "dd/dc7/PlayerTalentResetTest_8cpp" ],
+    [ "PlayerTaxiTest.cpp", "db/dc8/PlayerTaxiTest_8cpp.html", "db/dc8/PlayerTaxiTest_8cpp" ],
     [ "RageWeaponSpeedHitFactorTest.cpp", "d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html", "d0/d81/RageWeaponSpeedHitFactorTest_8cpp" ],
     [ "ResetAttackTimerTest.cpp", "d4/d5d/ResetAttackTimerTest_8cpp.html", "d4/d5d/ResetAttackTimerTest_8cpp" ],
     [ "UnitReactionTest.cpp", "d2/d1d/UnitReactionTest_8cpp.html", "d2/d1d/UnitReactionTest_8cpp" ],

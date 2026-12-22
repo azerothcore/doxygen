@@ -14,6 +14,7 @@ var classWardenPayloadMgr =
     [ "CachedChecks", "d4/d08/classWardenPayloadMgr.html#a65c6878274bc49b921714278d77eed56", null ],
     [ "QueuedPayloads", "d4/d08/classWardenPayloadMgr.html#a0d473fcc12806a29a6cf191ebd1ec9ff", null ],
     [ "WardenPayloadCheckType", "d4/d08/classWardenPayloadMgr.html#a5d6853734e30d11fce42dfeeb3a06c22", null ],
+    [ "WardenPayloadMaxLength", "d4/d08/classWardenPayloadMgr.html#a844950e529a7013ae1a9e38eaeb77d54", null ],
     [ "WardenPayloadOffsetMax", "d4/d08/classWardenPayloadMgr.html#a0a6537e719e9f8f4c371340d0d1b4db7", null ],
     [ "WardenPayloadOffsetMin", "d4/d08/classWardenPayloadMgr.html#a9f7e5a100c56a6ee9a6bd39a792b9e44", null ]
 ];

@@ -1,5 +1,16 @@
 var NAVTREEINDEX27 =
 {
+"d1/d16/classSpell.html#a47efe087ed24e95913fca681d9bb74d9":[7,0,2675,58],
+"d1/d16/classSpell.html#a48371fc36b56594c7ec8df04292b195b":[7,0,2675,290],
+"d1/d16/classSpell.html#a48b9d93136110a4bee3b3a482959becb":[7,0,2675,287],
+"d1/d16/classSpell.html#a48fd89b8b3d0181a5f56e9c0327ee2df":[7,0,2675,238],
+"d1/d16/classSpell.html#a4b302ddcf11ebcdc3bb67dea0099d218":[7,0,2675,72],
+"d1/d16/classSpell.html#a4b89533356cf0fe417a3e646c30e5a04":[7,0,2675,341],
+"d1/d16/classSpell.html#a4bfaed9d17ac37fd430323c18a96af00":[7,0,2675,126],
+"d1/d16/classSpell.html#a4c57115e0a422b49facecc75a6e25808":[7,0,2675,279],
+"d1/d16/classSpell.html#a4d27fb610b4ddc2329ba29d63fb2ad3a":[7,0,2675,132],
+"d1/d16/classSpell.html#a504753412a8af2e23f05313bbb5b6e66":[7,0,2675,342],
+"d1/d16/classSpell.html#a504a723a100b28a538f2dd47f683e991":[7,0,2675,10],
 "d1/d16/classSpell.html#a505bcbc8601de91d59cc76bbcc750925":[7,0,2675,3],
 "d1/d16/classSpell.html#a50b0a91f418741bf174485877ec5a966":[7,0,2675,165],
 "d1/d16/classSpell.html#a52090bc1299ceae016ccfea6a8989d92":[7,0,2675,89],
@@ -238,16 +249,5 @@ var NAVTREEINDEX27 =
 "d1/d16/classSpell.html#aecb2b2a5f569bd67fd97bc349250e5f5":[7,0,2675,362],
 "d1/d16/classSpell.html#aee1c635bfb3209ea438b9e3c4e625b28":[7,0,2675,55],
 "d1/d16/classSpell.html#aee612e3b6536f756da8c1f8d5a165539":[7,0,2675,102],
-"d1/d16/classSpell.html#aeea039859c2f94a60300b6c744e907b9":[7,0,2675,319],
-"d1/d16/classSpell.html#aeeab045a707ea46dd34f819bd49fb7b8":[7,0,2675,23],
-"d1/d16/classSpell.html#aeef261617653139ba6ecd8a8156c87ab":[7,0,2675,186],
-"d1/d16/classSpell.html#aef14aec071e052950a1ce0875f61572b":[7,0,2675,154],
-"d1/d16/classSpell.html#af00e9acbbb3dfc69919dba4518a4be45":[7,0,2675,82],
-"d1/d16/classSpell.html#af0af54631e2f159c5a70092bafac71c6":[7,0,2675,193],
-"d1/d16/classSpell.html#af1bf1df90e8ad256ee5b6ae224c1085c":[7,0,2675,309],
-"d1/d16/classSpell.html#af29009de4460469d4a4157fa1eda8173":[7,0,2675,43],
-"d1/d16/classSpell.html#af322c6aa308c93950f370d71e5fef3ad":[7,0,2675,59],
-"d1/d16/classSpell.html#af3b9a45289f5012f7b5a408b8d13c55d":[7,0,2675,276],
-"d1/d16/classSpell.html#af46c9b635b8928c161d943f10ae693f1":[7,0,2675,374],
-"d1/d16/classSpell.html#af5b979f4290c2172523aae0d2d09077a":[7,0,2675,225]
+"d1/d16/classSpell.html#aeea039859c2f94a60300b6c744e907b9":[7,0,2675,319]
 };

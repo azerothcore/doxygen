@@ -59,6 +59,8 @@ var structSpellEntry =
     [ "MaxLevel", "d5/dc7/structSpellEntry.html#a7d8b051aad61c0bc5e3672c5701e2e79", null ],
     [ "MaxTargetLevel", "d5/dc7/structSpellEntry.html#abe316061c52c1e6fdcc778232efac1ac", null ],
     [ "Mechanic", "d5/dc7/structSpellEntry.html#a00a5387370626b3d3226aad2d6cbd1e7", null ],
+    [ "MinFactionId", "d5/dc7/structSpellEntry.html#a9fc4a174f57b8e2d402a9d57061e7a08", null ],
+    [ "MinReputation", "d5/dc7/structSpellEntry.html#ae76effd95b8469d59c60f2a4ec3d656c", null ],
     [ "PowerType", "d5/dc7/structSpellEntry.html#a83123cc9969e13a83040926054cabf24", null ],
     [ "PreventionType", "d5/dc7/structSpellEntry.html#ac2d17132ffcbb75f8748f9c04930526d", null ],
     [ "ProcChance", "d5/dc7/structSpellEntry.html#a984081fa1da8940bf04d4480550aa1e6", null ],

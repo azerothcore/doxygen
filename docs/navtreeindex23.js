@@ -1,5 +1,8 @@
 var NAVTREEINDEX23 =
 {
+"d0/df1/boss__majordomo__executus_8cpp.html#a5469eeae4a6e1b44cc2f9fd5219c0206":[8,0,0,0,1,3,2,1,3,6,10],
+"d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,2,1,3,6,7],
+"d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298ca14c2f56b8440f5f5fb81fe6be2aeb5d3":[8,0,0,0,1,3,2,1,3,6,7,14],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298ca18e9c8702576ea4182ef70ea4b172087":[8,0,0,0,1,3,2,1,3,6,7,15],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298ca22d983da133b1aa712845965faacd5e8":[8,0,0,0,1,3,2,1,3,6,7,17],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298ca2ce91146df1b72978c33ed2895c78392":[8,0,0,0,1,3,2,1,3,6,7,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX23 =
 "d0/df3/instance__auchenai__crypts_8cpp.html":[8,0,0,0,1,3,7,0,0,3],
 "d0/df3/instance__auchenai__crypts_8cpp.html#a3a9866226f3a0e32fdb3501e506ab0b5":[8,0,0,0,1,3,7,0,0,3,2],
 "d0/df4/structPosition.html":[7,0,2499],
-"d0/df4/structPosition.html#a0be2bae5e7cc6b0e66e04b8942781481":[7,0,2499,10],
-"d0/df4/structPosition.html#a0c809407f6a671597467291f811e4a27":[7,0,2499,38],
-"d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e":[7,0,2499,67],
-"d0/df4/structPosition.html#a0fec82bd27def5d6fd528da4a8167211":[7,0,2499,58]
+"d0/df4/structPosition.html#a0be2bae5e7cc6b0e66e04b8942781481":[7,0,2499,10]
 };

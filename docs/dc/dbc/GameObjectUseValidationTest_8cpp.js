@@ -6,6 +6,7 @@ var GameObjectUseValidationTest_8cpp =
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#af01311c852f60e2fd177a4e0295720f0", null ],
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#aa6a7fcac2e43e969fc9025777c4f70a8", null ],
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#acccafcab7db54d00342390a418829db1", null ],
+    [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#ac899785e5c4f98f5bb221786719dec98", null ],
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#ac1eb280b766b47db7c077fbf7a712491", null ],
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#aa730d783edca23f078cee8ea1167911d", null ],
     [ "TEST_F", "dc/dbc/GameObjectUseValidationTest_8cpp.html#a1d3a33122fd2f57b36231504f3123ab8", null ],

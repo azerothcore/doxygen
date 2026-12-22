@@ -1,5 +1,8 @@
 var NAVTREEINDEX24 =
 {
+"d0/df4/structPosition.html#a0c809407f6a671597467291f811e4a27":[7,0,2499,38],
+"d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e":[7,0,2499,67],
+"d0/df4/structPosition.html#a0fec82bd27def5d6fd528da4a8167211":[7,0,2499,58],
 "d0/df4/structPosition.html#a18d31b5e7b176a14502dcb667a898865":[7,0,2499,17],
 "d0/df4/structPosition.html#a2437cec3e8084e365b51a87861c369b9":[7,0,2499,4],
 "d0/df4/structPosition.html#a2c4639bb74233e1c02c99c465e28895e":[7,0,2499,14],
@@ -61,8 +64,8 @@ var NAVTREEINDEX24 =
 "d0/df4/structPosition.html#afbbbf953e0cc505fbc596ff7cee17be0":[7,0,2499,20],
 "d0/df4/structPosition.html#afce8d9c4d5ec07f0d11d5fc96032f0c9":[7,0,2499,59],
 "d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b":[7,0,2499,54],
-"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html":[5,0,35,2,6],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html":[7,0,13,2,6],
+"d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html":[5,0,35,2,6],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a092b32f76df529a4f1284d7231b8fc6b":[5,0,35,2,6,2],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a092b32f76df529a4f1284d7231b8fc6b":[7,0,13,2,6,2],
 "d0/df6/classWorldPackets_1_1Character_1_1PlayedTimeClient.html#a0d25fccc9fb4fdaa5ba3bb11851a14f3":[5,0,35,2,6,1],
@@ -148,16 +151,16 @@ var NAVTREEINDEX24 =
 "d0/dfd/classSkillConditionValidationTest.html#a62365d79056844a2615900e8e627c84b":[7,0,2639,4],
 "d0/dfd/classSkillConditionValidationTest.html#ae5bb5f7eb5ee7435930d54723c9eb278":[7,0,2639,5],
 "d0/dfd/classSkillConditionValidationTest.html#afec4fc284d2ae2d176b78926155cb282":[7,0,2639,3],
-"d0/dfe/classAcore_1_1EmoteChatBuilder.html":[5,0,0,63],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html":[7,0,0,51],
+"d0/dfe/classAcore_1_1EmoteChatBuilder.html":[5,0,0,63],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a133a7bb35e86cf40425910c4f19a3337":[7,0,0,51,1],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a133a7bb35e86cf40425910c4f19a3337":[5,0,0,63,1],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a966b8afcbf5afca3a3466d8e075a9437":[5,0,0,63,2],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a966b8afcbf5afca3a3466d8e075a9437":[7,0,0,51,2],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#abc538e056d91ea1ee8d6203c96174b1d":[5,0,0,63,4],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#abc538e056d91ea1ee8d6203c96174b1d":[7,0,0,51,4],
-"d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[5,0,0,63,5],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[7,0,0,51,5],
+"d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[5,0,0,63,5],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae09dbfe01b2a24e57b63b2b1df5ad232":[5,0,0,63,3],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae09dbfe01b2a24e57b63b2b1df5ad232":[7,0,0,51,3],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae1aeb36aad24d5ef28074edfbf2f9e7e":[5,0,0,63,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX24 =
 "d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a3706da3826c14e90db730235e296123f":[8,0,0,0,1,3,4,1,0,6,5,14],
 "d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a406261d838491a6554a4bbfd611fbe0c":[8,0,0,0,1,3,4,1,0,6,5,39],
 "d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a43ee53753e8fbe146ee86053466a939f":[8,0,0,0,1,3,4,1,0,6,5,15],
-"d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a4557191066381d0de2632f614c653535":[8,0,0,0,1,3,4,1,0,6,5,34],
-"d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a48e2b878d485f3e132de0e5d922a498f":[8,0,0,0,1,3,4,1,0,6,5,26],
-"d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a5669ac2b44029ffd205215bbc44c4e9b":[8,0,0,0,1,3,4,1,0,6,5,6],
-"d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a573acfd74012089f8c162a7332fb1d9a":[8,0,0,0,1,3,4,1,0,6,5,22]
+"d0/dff/hyjal_8h.html#a9e8dc23238e4b54d4a243b454a29c0e1a4557191066381d0de2632f614c653535":[8,0,0,0,1,3,4,1,0,6,5,34]
 };

@@ -600,8 +600,8 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  291</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
-<div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:202</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  292</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
+<div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:203</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -633,60 +633,60 @@ Additional Inherited Members</h2></td></tr>
 <p>Called for reaction when initially engaged - this happens <em>after</em> JustEnteredCombat. </p>
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  299</span>    {</div>
-<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
-<div class="line"><span class="lineno">  301</span>        {</div>
-<div class="line"><span class="lineno">  302</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, 5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno">  303</span>            {</div>
-<div class="line"><span class="lineno">  304</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88">SPELL_FEAR</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  305</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 20s);</div>
-<div class="line"><span class="lineno">  306</span>            });</div>
-<div class="line"><span class="lineno">  307</span>        }</div>
-<div class="line"><span class="lineno">  308</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  309</span>        {</div>
-<div class="line"><span class="lineno">  310</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, 5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno">  311</span>            {</div>
-<div class="line"><span class="lineno">  312</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3">SPELL_ENTAGLING_ROOTS</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  313</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 20s);</div>
-<div class="line"><span class="lineno">  314</span>            });</div>
-<div class="line"><span class="lineno">  315</span>        }</div>
-<div class="line"><span class="lineno">  316</span> </div>
-<div class="line"><span class="lineno">  317</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
-<div class="line"><span class="lineno">  318</span>        {</div>
-<div class="line"><span class="lineno">  319</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(4s, 4s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno">  320</span>            {</div>
-<div class="line"><span class="lineno">  321</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba">SPELL_SILENCE</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  322</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 15s);</div>
-<div class="line"><span class="lineno">  323</span>            });</div>
-<div class="line"><span class="lineno">  324</span>        }</div>
-<div class="line"><span class="lineno">  325</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  326</span>        {</div>
-<div class="line"><span class="lineno">  327</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(4s, 4s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno">  328</span>            {</div>
-<div class="line"><span class="lineno">  329</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba">SPELL_DUST_CLOUD</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  330</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 15s);</div>
-<div class="line"><span class="lineno">  331</span>            });</div>
-<div class="line"><span class="lineno">  332</span>        }</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(2s, 2s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
-<div class="line"><span class="lineno">  335</span>        {</div>
-<div class="line"><span class="lineno">  336</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414">SPELL_FIRE_NOVA</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  337</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(8s, 15s);</div>
-<div class="line"><span class="lineno">  338</span>        });</div>
-<div class="line"><span class="lineno">  339</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  300</span>    {</div>
+<div class="line"><span class="lineno">  301</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
+<div class="line"><span class="lineno">  302</span>        {</div>
+<div class="line"><span class="lineno">  303</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, 5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno">  304</span>            {</div>
+<div class="line"><span class="lineno">  305</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88">SPELL_FEAR</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  306</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 20s);</div>
+<div class="line"><span class="lineno">  307</span>            });</div>
+<div class="line"><span class="lineno">  308</span>        }</div>
+<div class="line"><span class="lineno">  309</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  310</span>        {</div>
+<div class="line"><span class="lineno">  311</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, 5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno">  312</span>            {</div>
+<div class="line"><span class="lineno">  313</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3">SPELL_ENTAGLING_ROOTS</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  314</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 20s);</div>
+<div class="line"><span class="lineno">  315</span>            });</div>
+<div class="line"><span class="lineno">  316</span>        }</div>
+<div class="line"><span class="lineno">  317</span> </div>
+<div class="line"><span class="lineno">  318</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
+<div class="line"><span class="lineno">  319</span>        {</div>
+<div class="line"><span class="lineno">  320</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(4s, 4s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno">  321</span>            {</div>
+<div class="line"><span class="lineno">  322</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba">SPELL_SILENCE</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  323</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 15s);</div>
+<div class="line"><span class="lineno">  324</span>            });</div>
+<div class="line"><span class="lineno">  325</span>        }</div>
+<div class="line"><span class="lineno">  326</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  327</span>        {</div>
+<div class="line"><span class="lineno">  328</span>            <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(4s, 4s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno">  329</span>            {</div>
+<div class="line"><span class="lineno">  330</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba">SPELL_DUST_CLOUD</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  331</span>                context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(15s, 15s);</div>
+<div class="line"><span class="lineno">  332</span>            });</div>
+<div class="line"><span class="lineno">  333</span>        }</div>
+<div class="line"><span class="lineno">  334</span> </div>
+<div class="line"><span class="lineno">  335</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(2s, 2s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> context)</div>
+<div class="line"><span class="lineno">  336</span>        {</div>
+<div class="line"><span class="lineno">  337</span>            <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">DoCastAOE</a>(<a class="code hl_enumvalue" href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414">SPELL_FIRE_NOVA</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  338</span>            context.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(8s, 15s);</div>
+<div class="line"><span class="lineno">  339</span>        });</div>
+<div class="line"><span class="lineno">  340</span>    }</div>
 <div class="ttc" id="aRandom_8cpp_html_ab17def34ccbbd868dc87a16bf35acdbd"><div class="ttname"><a href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a></div><div class="ttdeci">uint32 urand(uint32 min, uint32 max)</div><div class="ttdef"><b>Definition</b> Random.cpp:44</div></div>
 <div class="ttc" id="aclassCreatureAI_html_a7a708f334e3ff40b7e1bbdfbff7ba765"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">CreatureAI::scheduler</a></div><div class="ttdeci">TaskScheduler scheduler</div><div class="ttdef"><b>Definition</b> CreatureAI.h:74</div></div>
 <div class="ttc" id="aclassTaskContext_html"><div class="ttname"><a href="../../db/ddb/classTaskContext.html">TaskContext</a></div><div class="ttdef"><b>Definition</b> TaskScheduler.h:422</div></div>
 <div class="ttc" id="aclassTaskContext_html_a380c596857dd0030414db5e8d28a3dda"><div class="ttname"><a href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">TaskContext::Repeat</a></div><div class="ttdeci">TaskContext &amp; Repeat(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;duration)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:494</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a0e0579d2a2397de5a79c756d5e59a830"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">TaskScheduler::Schedule</a></div><div class="ttdeci">TaskScheduler &amp; Schedule(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;time, task_handler_t const &amp;task)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:233</div></div>
-<div class="ttc" id="aclassUnitAI_html_a1e37cbb75f91c247b04131afc7ce35f5"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">UnitAI::DoCastAOE</a></div><div class="ttdeci">SpellCastResult DoCastAOE(uint32 spellId, bool triggered=false)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:282</div></div>
-<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba">SPELL_SILENCE</a></div><div class="ttdeci">@ SPELL_SILENCE</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:57</div></div>
-<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88">SPELL_FEAR</a></div><div class="ttdeci">@ SPELL_FEAR</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:55</div></div>
-<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414">SPELL_FIRE_NOVA</a></div><div class="ttdeci">@ SPELL_FIRE_NOVA</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:59</div></div>
-<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba">SPELL_DUST_CLOUD</a></div><div class="ttdeci">@ SPELL_DUST_CLOUD</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:58</div></div>
-<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3">SPELL_ENTAGLING_ROOTS</a></div><div class="ttdeci">@ SPELL_ENTAGLING_ROOTS</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:56</div></div>
+<div class="ttc" id="aclassUnitAI_html_a1e37cbb75f91c247b04131afc7ce35f5"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a1e37cbb75f91c247b04131afc7ce35f5">UnitAI::DoCastAOE</a></div><div class="ttdeci">SpellCastResult DoCastAOE(uint32 spellId, bool triggered=false)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:283</div></div>
+<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca3fb0854cb76a3dd2c796a5339f0e4eba">SPELL_SILENCE</a></div><div class="ttdeci">@ SPELL_SILENCE</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:58</div></div>
+<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca5a0d904d66dec096d1d013333b118f88">SPELL_FEAR</a></div><div class="ttdeci">@ SPELL_FEAR</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:56</div></div>
+<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298ca675194ae1ebcc6b507bf7f88be2f8414">SPELL_FIRE_NOVA</a></div><div class="ttdeci">@ SPELL_FIRE_NOVA</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:60</div></div>
+<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298cab197ca800b89fe5f62e660c40d21b9ba">SPELL_DUST_CLOUD</a></div><div class="ttdeci">@ SPELL_DUST_CLOUD</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:59</div></div>
+<div class="ttc" id="atemple__of__ahnqiraj_8cpp_html_a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3"><div class="ttname"><a href="../../db/dec/temple__of__ahnqiraj_8cpp.html#a5bd342133be8c2137b831460acc9298caf0e20cad46ac003fdde837c171d8e9d3">SPELL_ENTAGLING_ROOTS</a></div><div class="ttdeci">@ SPELL_ENTAGLING_ROOTS</div><div class="ttdef"><b>Definition</b> temple_of_ahnqiraj.cpp:57</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00282">UnitAI::DoCastAOE()</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00058">SPELL_DUST_CLOUD</a>, <a class="el" href="../../#l00056">SPELL_ENTAGLING_ROOTS</a>, <a class="el" href="../../#l00055">SPELL_FEAR</a>, <a class="el" href="../../#l00059">SPELL_FIRE_NOVA</a>, <a class="el" href="../../#l00057">SPELL_SILENCE</a>, and <a class="el" href="../../#l00044">urand()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00283">UnitAI::DoCastAOE()</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00059">SPELL_DUST_CLOUD</a>, <a class="el" href="../../#l00057">SPELL_ENTAGLING_ROOTS</a>, <a class="el" href="../../#l00056">SPELL_FEAR</a>, <a class="el" href="../../#l00060">SPELL_FIRE_NOVA</a>, <a class="el" href="../../#l00058">SPELL_SILENCE</a>, and <a class="el" href="../../#l00044">urand()</a>.</p>
 
 </div>
 </div>
@@ -714,9 +714,9 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  294</span>    {</div>
-<div class="line"><span class="lineno">  295</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">CancelAll</a>();</div>
-<div class="line"><span class="lineno">  296</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  295</span>    {</div>
+<div class="line"><span class="lineno">  296</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">CancelAll</a>();</div>
+<div class="line"><span class="lineno">  297</span>    }</div>
 <div class="ttc" id="aclassTaskScheduler_html_a05da7a474b80d725c991dde9d24df4a4"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">TaskScheduler::CancelAll</a></div><div class="ttdeci">TaskScheduler &amp; CancelAll()</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:45</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00045">TaskScheduler::CancelAll()</a>, and <a class="el" href="../../#l00074">CreatureAI::scheduler</a>.</p>
@@ -750,20 +750,20 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../d9/d7a/structnpc__anubisath__warder.html#a579318fa519eb669573b2cea78c2fee3" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  342</span>    {</div>
-<div class="line"><span class="lineno">  343</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
-<div class="line"><span class="lineno">  344</span>        {</div>
-<div class="line"><span class="lineno">  345</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  346</span>        }</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff,</div>
-<div class="line"><span class="lineno">  349</span>            std::bind(&amp;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">ScriptedAI::DoMeleeAttackIfReady</a>, <span class="keyword">this</span>));</div>
-<div class="line"><span class="lineno">  350</span>    }</div>
-<div class="ttc" id="aclassCreatureAI_html_ae03ccfe1e27501ed9ccbfecdbd3c4e39"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">CreatureAI::UpdateVictim</a></div><div class="ttdeci">bool UpdateVictim()</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:350</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  343</span>    {</div>
+<div class="line"><span class="lineno">  344</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">UpdateVictim</a>())</div>
+<div class="line"><span class="lineno">  345</span>        {</div>
+<div class="line"><span class="lineno">  346</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  347</span>        }</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff,</div>
+<div class="line"><span class="lineno">  350</span>            std::bind(&amp;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">ScriptedAI::DoMeleeAttackIfReady</a>, <span class="keyword">this</span>));</div>
+<div class="line"><span class="lineno">  351</span>    }</div>
+<div class="ttc" id="aclassCreatureAI_html_ae03ccfe1e27501ed9ccbfecdbd3c4e39"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#ae03ccfe1e27501ed9ccbfecdbd3c4e39">CreatureAI::UpdateVictim</a></div><div class="ttdeci">bool UpdateVictim()</div><div class="ttdef"><b>Definition</b> CreatureAI.cpp:351</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a35c0891c7aded13c6ae7ecd2e6d480a9"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">TaskScheduler::Update</a></div><div class="ttdeci">TaskScheduler &amp; Update(success_t const &amp;callback=EmptyCallback)</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:27</div></div>
-<div class="ttc" id="aclassUnitAI_html_a348a472089a9be6210b58aace8fafa9f"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">UnitAI::DoMeleeAttackIfReady</a></div><div class="ttdeci">void DoMeleeAttackIfReady()</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:41</div></div>
+<div class="ttc" id="aclassUnitAI_html_a348a472089a9be6210b58aace8fafa9f"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a348a472089a9be6210b58aace8fafa9f">UnitAI::DoMeleeAttackIfReady</a></div><div class="ttdeci">void DoMeleeAttackIfReady()</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00041">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00027">TaskScheduler::Update()</a>, and <a class="el" href="../../#l00350">CreatureAI::UpdateVictim()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00042">UnitAI::DoMeleeAttackIfReady()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00027">TaskScheduler::Update()</a>, and <a class="el" href="../../#l00351">CreatureAI::UpdateVictim()</a>.</p>
 
 </div>
 </div>
@@ -776,7 +776,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d9/d7a/structnpc__anubisath__warder.html">npc_anubisath_warder</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:02:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:23:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

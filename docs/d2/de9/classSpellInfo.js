@@ -176,6 +176,8 @@ var classSpellInfo =
     [ "MaxLevel", "d2/de9/classSpellInfo.html#a05440c40b5df16a65decb684f884d33b", null ],
     [ "MaxTargetLevel", "d2/de9/classSpellInfo.html#a1dbf49afa821937a1f84938df6bde31e", null ],
     [ "Mechanic", "d2/de9/classSpellInfo.html#a492c1698b1b9fdfff3037515575d6f86", null ],
+    [ "MinFactionId", "d2/de9/classSpellInfo.html#a53064eb51448efe3f02fd5004801cd7f", null ],
+    [ "MinReputation", "d2/de9/classSpellInfo.html#a2b0390286e6cdbdf4bb50e804297be59", null ],
     [ "PowerType", "d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85", null ],
     [ "PreventionType", "d2/de9/classSpellInfo.html#a16e049ec579732409fb7029e8f8863a1", null ],
     [ "ProcChance", "d2/de9/classSpellInfo.html#ae3a8f9ea2f783862a59d0dac50d154d3", null ],

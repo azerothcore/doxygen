@@ -197,24 +197,24 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  645</span>{</div>
-<div class="line"><span class="lineno">  646</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;empty())                      <span class="comment">// not sorted</span></div>
-<div class="line"><span class="lineno">  647</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  648</span> </div>
-<div class="line"><span class="lineno">  649</span>    <span class="keywordflow">for</span> (AuctionSortOrderVector::const_iterator itr = <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;begin(); itr != <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;end(); ++itr)</div>
-<div class="line"><span class="lineno">  650</span>    {</div>
-<div class="line"><span class="lineno">  651</span>        <span class="keywordtype">int</span> res = auc1-&gt;CompareAuctionEntry(itr-&gt;sortOrder, *auc2, <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a11708aa660757db95c88d9dc7e9b9521">_loc_idx</a>);</div>
-<div class="line"><span class="lineno">  652</span>        <span class="comment">// &quot;equal&quot; by used column</span></div>
-<div class="line"><span class="lineno">  653</span>        <span class="keywordflow">if</span> (res == 0)</div>
-<div class="line"><span class="lineno">  654</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  655</span>        <span class="comment">// less/greater and normal/reversed ordered</span></div>
-<div class="line"><span class="lineno">  656</span>        <span class="keywordflow">return</span> (res &lt; 0) == itr-&gt;isDesc;</div>
-<div class="line"><span class="lineno">  657</span>    }</div>
-<div class="line"><span class="lineno">  658</span> </div>
-<div class="line"><span class="lineno">  659</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;                                           <span class="comment">// &quot;equal&quot; by all sorts</span></div>
-<div class="line"><span class="lineno">  660</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  646</span>{</div>
+<div class="line"><span class="lineno">  647</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;empty())                      <span class="comment">// not sorted</span></div>
+<div class="line"><span class="lineno">  648</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>    <span class="keywordflow">for</span> (AuctionSortOrderVector::const_iterator itr = <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;begin(); itr != <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a9c777b91d8b80940daee0b32c4f11c37">_sort</a>-&gt;end(); ++itr)</div>
+<div class="line"><span class="lineno">  651</span>    {</div>
+<div class="line"><span class="lineno">  652</span>        <span class="keywordtype">int</span> res = auc1-&gt;CompareAuctionEntry(itr-&gt;sortOrder, *auc2, <a class="code hl_variable" href="../../d5/d3b/classAuctionSorter.html#a11708aa660757db95c88d9dc7e9b9521">_loc_idx</a>);</div>
+<div class="line"><span class="lineno">  653</span>        <span class="comment">// &quot;equal&quot; by used column</span></div>
+<div class="line"><span class="lineno">  654</span>        <span class="keywordflow">if</span> (res == 0)</div>
+<div class="line"><span class="lineno">  655</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  656</span>        <span class="comment">// less/greater and normal/reversed ordered</span></div>
+<div class="line"><span class="lineno">  657</span>        <span class="keywordflow">return</span> (res &lt; 0) == itr-&gt;isDesc;</div>
+<div class="line"><span class="lineno">  658</span>    }</div>
+<div class="line"><span class="lineno">  659</span> </div>
+<div class="line"><span class="lineno">  660</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;                                           <span class="comment">// &quot;equal&quot; by all sorts</span></div>
+<div class="line"><span class="lineno">  661</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00240">_loc_idx</a>, <a class="el" href="../../#l00239">_sort</a>, and <a class="el" href="../../#l00520">SearchableAuctionEntry::CompareAuctionEntry()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00240">_loc_idx</a>, <a class="el" href="../../#l00239">_sort</a>, and <a class="el" href="../../#l00521">SearchableAuctionEntry::CompareAuctionEntry()</a>.</p>
 
 </div>
 </div>
@@ -239,7 +239,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00644">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00645">operator()()</a>.</p>
 
 </div>
 </div>
@@ -263,7 +263,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00644">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00645">operator()()</a>.</p>
 
 </div>
 </div>
@@ -277,7 +277,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d3b/classAuctionSorter.html">AuctionSorter</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:01:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:22:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

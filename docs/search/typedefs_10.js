@@ -12,7 +12,7 @@ var searchData=
   ['peffect_9',['pEffect',['../d0/d78/Spell_8h.html#ac4912996788d32123000e7fc35065c29',1,'Spell.h']]],
   ['pendingaddupdatableobjectlist_10',['PendingAddUpdatableObjectList',['../d7/db0/classMap.html#ad44a8275dc7b736cc1a9c43eee8bd471',1,'Map']]],
   ['petauramap_11',['PetAuraMap',['../d5/d09/classPetAura.html#a6c020340ff467b5f2d00c3b5f9fee817',1,'PetAura']]],
-  ['petauraset_12',['PetAuraSet',['../df/dd9/classUnit.html#a3d8b1049423f34f047b87dfacf776287',1,'Unit']]],
+  ['petauraset_12',['PetAuraSet',['../df/dd9/classUnit.html#addea910c93b2081186ff51a47560a942',1,'Unit']]],
   ['petdefaultspellsmap_13',['PetDefaultSpellsMap',['../de/d30/SpellMgr_8h.html#aa48a311ee3f1729a60deb3e4cddca333',1,'SpellMgr.h']]],
   ['petfamilyspellsset_14',['PetFamilySpellsSet',['../d3/dbd/DBCStructure_8h.html#ad93484e8f4ff5cbe27a41c4822b0c232',1,'DBCStructure.h']]],
   ['petfamilyspellsstore_15',['PetFamilySpellsStore',['../d3/dbd/DBCStructure_8h.html#a0e08729fa68ec0715f2af029e8a0d1d8',1,'DBCStructure.h']]],

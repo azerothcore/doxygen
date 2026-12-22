@@ -20,6 +20,7 @@ var classToCloud9Sidecar =
     [ "ProcessAsyncTasks", "de/d02/classToCloud9Sidecar.html#a67eebe7b2853518db492ae2271ba5b0d", null ],
     [ "ProcessGrpcOrHttpRequests", "de/d02/classToCloud9Sidecar.html#ae220b9c9ea580e1d597b366dd7832a90", null ],
     [ "ProcessHooks", "de/d02/classToCloud9Sidecar.html#accf7d35797dd41733e0aacf21ce652fb", null ],
+    [ "SetCrossrealmForTest", "de/d02/classToCloud9Sidecar.html#a09a32b74512573138c8dfc432480a058", null ],
     [ "SetupGrpcHandlers", "de/d02/classToCloud9Sidecar.html#abd173b93577f8ac8816b49635d4df312", null ],
     [ "SetupHooks", "de/d02/classToCloud9Sidecar.html#aed5bde100a87de663bea3171ee39755e", null ],
     [ "_assignedMapsByID", "de/d02/classToCloud9Sidecar.html#a9fe828ab362d91f54da66a7fef8e53f6", null ],

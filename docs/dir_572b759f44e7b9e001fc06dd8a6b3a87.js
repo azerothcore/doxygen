@@ -3,6 +3,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "Packets", "dir_958bb27ac81859502ebf5489c092dbc1.html", "dir_958bb27ac81859502ebf5489c092dbc1" ],
     [ "AddonsInfoTest.cpp", "df/d02/AddonsInfoTest_8cpp.html", "df/d02/AddonsInfoTest_8cpp" ],
     [ "AuctionCommandResultTest.cpp", "d6/d33/AuctionCommandResultTest_8cpp.html", "d6/d33/AuctionCommandResultTest_8cpp" ],
+    [ "BankItemMoveChecksTest.cpp", "d1/d11/BankItemMoveChecksTest_8cpp.html", "d1/d11/BankItemMoveChecksTest_8cpp" ],
     [ "BuiltInChannelTest.cpp", "de/d36/BuiltInChannelTest_8cpp.html", "de/d36/BuiltInChannelTest_8cpp" ],
     [ "CalendarPermissionsTest.cpp", "da/dbd/CalendarPermissionsTest_8cpp.html", "da/dbd/CalendarPermissionsTest_8cpp" ],
     [ "ChannelJoinChecksTest.cpp", "d0/df0/ChannelJoinChecksTest_8cpp.html", "d0/df0/ChannelJoinChecksTest_8cpp" ],
@@ -16,7 +17,9 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "EquipmentSetHandlersTest.cpp", "db/db0/EquipmentSetHandlersTest_8cpp.html", "db/db0/EquipmentSetHandlersTest_8cpp" ],
     [ "FarTeleportSessionTest.cpp", "d9/df5/FarTeleportSessionTest_8cpp.html", "d9/df5/FarTeleportSessionTest_8cpp" ],
     [ "FriendStatusTest.cpp", "da/d45/FriendStatusTest_8cpp.html", "da/d45/FriendStatusTest_8cpp" ],
+    [ "GossipSelectChecksTest.cpp", "d4/d5d/GossipSelectChecksTest_8cpp.html", "d4/d5d/GossipSelectChecksTest_8cpp" ],
     [ "GroupCancelTest.cpp", "d8/d47/GroupCancelTest_8cpp.html", "d8/d47/GroupCancelTest_8cpp" ],
+    [ "GroupUninviteByNameTest.cpp", "df/d06/GroupUninviteByNameTest_8cpp.html", "df/d06/GroupUninviteByNameTest_8cpp" ],
     [ "InvalidatePlayerTest.cpp", "d7/d3a/InvalidatePlayerTest_8cpp.html", "d7/d3a/InvalidatePlayerTest_8cpp" ],
     [ "ItemPacketsTest.cpp", "d7/d1f/ItemPacketsTest_8cpp.html", "d7/d1f/ItemPacketsTest_8cpp" ],
     [ "ItemQueryCooldownTest.cpp", "dc/d20/ItemQueryCooldownTest_8cpp.html", "dc/d20/ItemQueryCooldownTest_8cpp" ],
@@ -33,7 +36,10 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "SessionThrottlesTest.cpp", "d1/df8/SessionThrottlesTest_8cpp.html", "d1/df8/SessionThrottlesTest_8cpp" ],
     [ "SpellPacketValidationTest.cpp", "d1/dcb/SpellPacketValidationTest_8cpp.html", "d1/dcb/SpellPacketValidationTest_8cpp" ],
     [ "SpiritHealerChecksTest.cpp", "da/d0c/SpiritHealerChecksTest_8cpp.html", "da/d0c/SpiritHealerChecksTest_8cpp" ],
+    [ "TaxiActivateChecksTest.cpp", "d7/d31/TaxiActivateChecksTest_8cpp.html", "d7/d31/TaxiActivateChecksTest_8cpp" ],
     [ "TradeAcceptChecksTest.cpp", "d8/d61/TradeAcceptChecksTest_8cpp.html", "d8/d61/TradeAcceptChecksTest_8cpp" ],
+    [ "UseItemShapeshiftTest.cpp", "d0/dbe/UseItemShapeshiftTest_8cpp.html", "d0/dbe/UseItemShapeshiftTest_8cpp" ],
+    [ "VendorBankAccessTest.cpp", "d4/d21/VendorBankAccessTest_8cpp.html", "d4/d21/VendorBankAccessTest_8cpp" ],
     [ "WhoListMatchingTest.cpp", "d9/d66/WhoListMatchingTest_8cpp.html", "d9/d66/WhoListMatchingTest_8cpp" ],
     [ "WorldTeleportPacketsTest.cpp", "de/d91/WorldTeleportPacketsTest_8cpp.html", "de/d91/WorldTeleportPacketsTest_8cpp" ]
 ];

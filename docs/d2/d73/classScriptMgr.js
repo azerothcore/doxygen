@@ -86,7 +86,7 @@ var classScriptMgr =
     [ "OnAfterLootTemplateProcess", "d2/d73/classScriptMgr.html#a969c908e9da43e1ecab71b11ea65db89", null ],
     [ "OnAfterRefCount", "d2/d73/classScriptMgr.html#ad0eea7806c77aec4714794abe8047fd4", null ],
     [ "OnAfterUnloadAllMaps", "d2/d73/classScriptMgr.html#a38eef97a7b26adcddbc23fe004e743b4", null ],
-    [ "OnAfterUpdateEncounterState", "d2/d73/classScriptMgr.html#a720e2e355482f9d9c94e4979716d2267", null ],
+    [ "OnAfterUpdateEncounterState", "d2/d73/classScriptMgr.html#a672f382c83df440e9e85198565a14119", null ],
     [ "OnAllowedForPlayerLootCheck", "d2/d73/classScriptMgr.html#a8756840acce1f74572694fdf119e957a", null ],
     [ "OnAllowedToLootContainerCheck", "d2/d73/classScriptMgr.html#aa69b2a93b2c6bb699a7caf70b4e43d3b", null ],
     [ "OnAreaTrigger", "d2/d73/classScriptMgr.html#a90cf60c04068b96e406981aceb893c86", null ],

@@ -256,8 +256,8 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   29</span>                               : <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a>(1), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#abc834aa4f0c75fc49320e110a2f5cb2b">_eventId</a>(0), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a1a6cc7497129199fc6104908b0ed730d">_statusTime</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()),</div>
-<div class="line"><span class="lineno">   30</span><a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#af4637e1f05f816c0cc5aae9c06a55e21">_status</a>(<a class="code hl_enumvalue" href="../../dc/d1a/CalendarMgr_8h.html#abdb1aa687194b3d8b2fc19da7b3334b4a2a057d25b8c726dc09413d9bb9c8be92">CALENDAR_STATUS_INVITED</a>), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a2048bc229d49660b03b0a6454a8d04cd">_rank</a>(<a class="code hl_enumvalue" href="../../dc/d1a/CalendarMgr_8h.html#a5113854272ddc0db2f1b16775df15bb4a9b29fdfc41a609791c42bfd6c0947b0b">CALENDAR_RANK_PLAYER</a>), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a9a702608978e5f064c25f07b0037b500">_text</a>(<span class="stringliteral">&quot;&quot;</span>) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>                               : <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a>(1), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#abc834aa4f0c75fc49320e110a2f5cb2b">_eventId</a>(0), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a1a6cc7497129199fc6104908b0ed730d">_statusTime</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()),</div>
+<div class="line"><span class="lineno">   31</span><a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#af4637e1f05f816c0cc5aae9c06a55e21">_status</a>(<a class="code hl_enumvalue" href="../../dc/d1a/CalendarMgr_8h.html#abdb1aa687194b3d8b2fc19da7b3334b4a2a057d25b8c726dc09413d9bb9c8be92">CALENDAR_STATUS_INVITED</a>), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a2048bc229d49660b03b0a6454a8d04cd">_rank</a>(<a class="code hl_enumvalue" href="../../dc/d1a/CalendarMgr_8h.html#a5113854272ddc0db2f1b16775df15bb4a9b29fdfc41a609791c42bfd6c0947b0b">CALENDAR_RANK_PLAYER</a>), <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a9a702608978e5f064c25f07b0037b500">_text</a>(<span class="stringliteral">&quot;&quot;</span>) { }</div>
 <div class="ttc" id="aCalendarMgr_8h_html_a5113854272ddc0db2f1b16775df15bb4a9b29fdfc41a609791c42bfd6c0947b0b"><div class="ttname"><a href="../../dc/d1a/CalendarMgr_8h.html#a5113854272ddc0db2f1b16775df15bb4a9b29fdfc41a609791c42bfd6c0947b0b">CALENDAR_RANK_PLAYER</a></div><div class="ttdeci">@ CALENDAR_RANK_PLAYER</div><div class="ttdef"><b>Definition</b> CalendarMgr.h:47</div></div>
 <div class="ttc" id="aCalendarMgr_8h_html_abdb1aa687194b3d8b2fc19da7b3334b4a2a057d25b8c726dc09413d9bb9c8be92"><div class="ttname"><a href="../../dc/d1a/CalendarMgr_8h.html#abdb1aa687194b3d8b2fc19da7b3334b4a2a057d25b8c726dc09413d9bb9c8be92">CALENDAR_STATUS_INVITED</a></div><div class="ttdeci">@ CALENDAR_STATUS_INVITED</div><div class="ttdef"><b>Definition</b> CalendarMgr.h:78</div></div>
 <div class="ttc" id="anamespaceGameTime_html_adbe1785d1327dedf2ac403b7cc8e99c2"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a></div><div class="ttdeci">Seconds GetGameTime()</div><div class="ttdef"><b>Definition</b> GameTime.cpp:39</div></div>
@@ -353,11 +353,11 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   33</span>{</div>
-<div class="line"><span class="lineno">   34</span>    <span class="comment">// Free _inviteId only if it&#39;s a real invite and not just a pre-invite or guild announcement</span></div>
-<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a> != 0 &amp;&amp; <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#abc834aa4f0c75fc49320e110a2f5cb2b">_eventId</a> != 0)</div>
-<div class="line"><span class="lineno">   36</span>        <a class="code hl_define" href="../../dc/d1a/CalendarMgr_8h.html#a19ac4cd787f75380716d027d20c06b7a">sCalendarMgr</a>-&gt;FreeInviteId(<a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a>);</div>
-<div class="line"><span class="lineno">   37</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
+<div class="line"><span class="lineno">   35</span>    <span class="comment">// Free _inviteId only if it&#39;s a real invite and not just a pre-invite or guild announcement</span></div>
+<div class="line"><span class="lineno">   36</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a> != 0 &amp;&amp; <a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#abc834aa4f0c75fc49320e110a2f5cb2b">_eventId</a> != 0)</div>
+<div class="line"><span class="lineno">   37</span>        <a class="code hl_define" href="../../dc/d1a/CalendarMgr_8h.html#a19ac4cd787f75380716d027d20c06b7a">sCalendarMgr</a>-&gt;FreeInviteId(<a class="code hl_variable" href="../../d8/de1/structCalendarInvite.html#a68f5a8f97f68d0ab2303f0dcfa8138ef">_inviteId</a>);</div>
+<div class="line"><span class="lineno">   38</span>}</div>
 <div class="ttc" id="aCalendarMgr_8h_html_a19ac4cd787f75380716d027d20c06b7a"><div class="ttname"><a href="../../dc/d1a/CalendarMgr_8h.html#a19ac4cd787f75380716d027d20c06b7a">sCalendarMgr</a></div><div class="ttdeci">#define sCalendarMgr</div><div class="ttdef"><b>Definition</b> CalendarMgr.h:351</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00187">_eventId</a>, <a class="el" href="../../#l00186">_inviteId</a>, and <a class="el" href="../../#l00351">sCalendarMgr</a>.</p>
@@ -391,7 +391,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00187">_eventId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00143">CalendarMgr::AddInvite()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00676">CalendarMgr::SendCalendarEventInviteRemove()</a>, <a class="el" href="../../#l00687">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00144">CalendarMgr::AddInvite()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00677">CalendarMgr::SendCalendarEventInviteRemove()</a>, <a class="el" href="../../#l00688">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -421,7 +421,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00188">_invitee</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00143">CalendarMgr::AddInvite()</a>, <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00781">WorldSession::HandleCalendarEventRemoveInvite()</a>, <a class="el" href="../../#l00737">WorldSession::HandleCalendarEventRsvp()</a>, <a class="el" href="../../#l00173">CalendarMgr::RemoveEvent()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00698">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00676">CalendarMgr::SendCalendarEventInviteRemove()</a>, <a class="el" href="../../#l00687">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, <a class="el" href="../../#l00652">CalendarMgr::SendCalendarEventStatus()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00144">CalendarMgr::AddInvite()</a>, <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00781">WorldSession::HandleCalendarEventRemoveInvite()</a>, <a class="el" href="../../#l00737">WorldSession::HandleCalendarEventRsvp()</a>, <a class="el" href="../../#l00174">CalendarMgr::RemoveEvent()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00699">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00677">CalendarMgr::SendCalendarEventInviteRemove()</a>, <a class="el" href="../../#l00688">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, <a class="el" href="../../#l00653">CalendarMgr::SendCalendarEventStatus()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -451,7 +451,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00186">_inviteId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00173">CalendarMgr::RemoveEvent()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00698">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00570">TEST_F()</a>, <a class="el" href="../../#l00613">TEST_F()</a>, <a class="el" href="../../#l00682">TEST_F()</a>, <a class="el" href="../../#l00722">TEST_F()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00174">CalendarMgr::RemoveEvent()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00699">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00570">TEST_F()</a>, <a class="el" href="../../#l00613">TEST_F()</a>, <a class="el" href="../../#l00682">TEST_F()</a>, <a class="el" href="../../#l00722">TEST_F()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -481,7 +481,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00192">_rank</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00781">WorldSession::HandleCalendarEventRemoveInvite()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00698">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00687">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, <a class="el" href="../../#l00652">CalendarMgr::SendCalendarEventStatus()</a>, <a class="el" href="../../#l00613">TEST_F()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00781">WorldSession::HandleCalendarEventRemoveInvite()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00699">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00688">CalendarMgr::SendCalendarEventModeratorStatusAlert()</a>, <a class="el" href="../../#l00653">CalendarMgr::SendCalendarEventStatus()</a>, <a class="el" href="../../#l00613">TEST_F()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -511,7 +511,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00189">_senderGUID</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00698">CalendarMgr::SendCalendarEventInviteAlert()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00699">CalendarMgr::SendCalendarEventInviteAlert()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -541,7 +541,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00191">_status</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00698">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00652">CalendarMgr::SendCalendarEventStatus()</a>, <a class="el" href="../../#l00570">TEST_F()</a>, <a class="el" href="../../#l00722">TEST_F()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00699">CalendarMgr::SendCalendarEventInviteAlert()</a>, <a class="el" href="../../#l00653">CalendarMgr::SendCalendarEventStatus()</a>, <a class="el" href="../../#l00570">TEST_F()</a>, <a class="el" href="../../#l00722">TEST_F()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -571,7 +571,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00190">_statusTime</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00598">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00652">CalendarMgr::SendCalendarEventStatus()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, <a class="el" href="../../#l00599">CalendarMgr::SendCalendarEventInvite()</a>, <a class="el" href="../../#l00653">CalendarMgr::SendCalendarEventStatus()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -601,7 +601,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00193">_text</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00722">CalendarMgr::SendCalendarEvent()</a>, and <a class="el" href="../../#l00275">CalendarMgr::UpdateInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00723">CalendarMgr::SendCalendarEvent()</a>, and <a class="el" href="../../#l00276">CalendarMgr::UpdateInvite()</a>.</p>
 
 </div>
 </div>
@@ -864,7 +864,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00165">GetEventId()</a>, <a class="el" href="../../#l00164">SetEventId()</a>, and <a class="el" href="../../#l00032">~CalendarInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00165">GetEventId()</a>, <a class="el" href="../../#l00164">SetEventId()</a>, and <a class="el" href="../../#l00033">~CalendarInvite()</a>.</p>
 
 </div>
 </div>
@@ -912,7 +912,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00162">GetInviteId()</a>, <a class="el" href="../../#l00161">SetInviteId()</a>, and <a class="el" href="../../#l00032">~CalendarInvite()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00140">CalendarInvite()</a>, <a class="el" href="../../#l00162">GetInviteId()</a>, <a class="el" href="../../#l00161">SetInviteId()</a>, and <a class="el" href="../../#l00033">~CalendarInvite()</a>.</p>
 
 </div>
 </div>
@@ -1046,7 +1046,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/de1/structCalendarInvite.html">CalendarInvite</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:01:59 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:22:59 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

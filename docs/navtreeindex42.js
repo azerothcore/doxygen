@@ -1,5 +1,16 @@
 var NAVTREEINDEX42 =
 {
+"d1/daa/structboss__highlord__omokk.html":[7,0,557],
+"d1/daa/structboss__highlord__omokk.html#a131ebd1dd8d95c7d910af1b21442c861":[7,0,557,4],
+"d1/daa/structboss__highlord__omokk.html#a2a8931227eb65759ceebd27919976cb5":[7,0,557,1],
+"d1/daa/structboss__highlord__omokk.html#a31dd2c47b3ed33fa65d3b6a7a5cb384c":[7,0,557,0],
+"d1/daa/structboss__highlord__omokk.html#acd876b6f282341d1d20ea2ed81dc2de6":[7,0,557,2],
+"d1/daa/structboss__highlord__omokk.html#ada6bf702dc1827e60b558b4fb752b789":[7,0,557,3],
+"d1/dab/classnpc__wintergarde__gryphon.html":[7,0,2346],
+"d1/dab/classnpc__wintergarde__gryphon.html#a16c01d26aef06358f979f59fe68c09ca":[7,0,2346,5],
+"d1/dab/classnpc__wintergarde__gryphon.html#a56a7973a05061197192111ecf55ef14a":[7,0,2346,8],
+"d1/dab/classnpc__wintergarde__gryphon.html#a6c87d55ef29e14b4b8b87a0321179542":[7,0,2346,3],
+"d1/dab/classnpc__wintergarde__gryphon.html#a7f20f5e124e013ad8f57ca31b9fb86d7":[7,0,2346,1],
 "d1/dab/classnpc__wintergarde__gryphon.html#a8f2faf49533d27d971110681e050c060":[7,0,2346,4],
 "d1/dab/classnpc__wintergarde__gryphon.html#aa161f280e7a7370696cecc27c51ee55c":[7,0,2346,7],
 "d1/dab/classnpc__wintergarde__gryphon.html#acd7cea6226034d53b854c5ed659ff949":[7,0,2346,2],
@@ -238,16 +249,5 @@ var NAVTREEINDEX42 =
 "d1/daf/Unit_8h.html#a67df18abace700a63e433024dee15b90":[8,0,0,0,1,2,16,10,5,19],
 "d1/daf/Unit_8h.html#a6e75af6bfeb72695535b30f4523d119a":[8,0,0,0,1,2,16,10,5,16],
 "d1/daf/Unit_8h.html#a7987df2bda81f8939c39418ea78d20a5":[8,0,0,0,1,2,16,10,5,30],
-"d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3":[8,0,0,0,1,2,16,10,5,49],
-"d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef":[8,0,0,0,1,2,16,10,5,49,2],
-"d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a663e093617d37a13962555e10c530187":[8,0,0,0,1,2,16,10,5,49,1],
-"d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a91b5375b6d01dcf322150126fb2018ae":[8,0,0,0,1,2,16,10,5,49,0],
-"d1/daf/Unit_8h.html#a7d920511c20f084098c0f68a75006159":[8,0,0,0,1,2,16,10,5,57],
-"d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352":[8,0,0,0,1,2,16,10,5,54],
-"d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67":[8,0,0,0,1,2,16,10,5,54,1],
-"d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a0f966a2f1219b75a945c686c3cad21e4":[8,0,0,0,1,2,16,10,5,54,3],
-"d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae":[8,0,0,0,1,2,16,10,5,54,0],
-"d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352aa2557af152c5f2b27bbf59915cbd1670":[8,0,0,0,1,2,16,10,5,54,2],
-"d1/daf/Unit_8h.html#a89a822f82e3d3eafe03f7ae0d1310300":[8,0,0,0,1,2,16,10,5,22],
-"d1/daf/Unit_8h.html#a8c9f2cb96962bbba77bd38e8bd014659":[8,0,0,0,1,2,16,10,5,23]
+"d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3":[8,0,0,0,1,2,16,10,5,49]
 };

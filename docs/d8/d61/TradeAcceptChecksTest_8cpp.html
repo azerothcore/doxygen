@@ -111,7 +111,8 @@ $(document).ready(function(){initNavTree('d8/d61/TradeAcceptChecksTest_8cpp.html
   <div class="headertitle"><div class="title">TradeAcceptChecksTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Item.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
@@ -120,16 +121,22 @@ $(document).ready(function(){initNavTree('d8/d61/TradeAcceptChecksTest_8cpp.html
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SocialMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TC9Sidecar.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">TradeData.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
+<code>#include &lt;set&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:aa91449ef90dcd7ac09f1e670bd01996f" id="r_aa91449ef90dcd7ac09f1e670bd01996f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html#aa91449ef90dcd7ac09f1e670bd01996f">TEST_F</a> (TradeAcceptChecksTest, BankItemOfferNeedsBanker)</td></tr>
+<tr class="separator:aa91449ef90dcd7ac09f1e670bd01996f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa4ded2ae9064e81973c23eef3e0a636" id="r_aaa4ded2ae9064e81973c23eef3e0a636"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html#aaa4ded2ae9064e81973c23eef3e0a636">TEST_F</a> (TradeAcceptChecksTest, AcceptSequenceTracksChangesAndRejectsStaleAccept)</td></tr>
 <tr class="separator:aaa4ded2ae9064e81973c23eef3e0a636"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad1270b3683caf5c8d7c1f29c64f4a9d7" id="r_ad1270b3683caf5c8d7c1f29c64f4a9d7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html#ad1270b3683caf5c8d7c1f29c64f4a9d7">TEST_F</a> (TradeAcceptChecksTest, StaleAcceptDoesNotCompleteWhenPartnerAlreadyAccepted)</td></tr>
@@ -152,10 +159,12 @@ Functions</h2></td></tr>
 <tr class="separator:a42b47b7850a6cadb95b7a0243b013f94"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0cdc800ea51e4a456397382632308bca" id="r_a0cdc800ea51e4a456397382632308bca"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html#a0cdc800ea51e4a456397382632308bca">TEST_F</a> (TradeAcceptChecksTest, CloseWindowFlagForBagFullPreserved)</td></tr>
 <tr class="separator:a0cdc800ea51e4a456397382632308bca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e982b650ee65cd8ef155c56847681ba" id="r_a9e982b650ee65cd8ef155c56847681ba"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html#a9e982b650ee65cd8ef155c56847681ba">TEST_F</a> (TradeAcceptChecksTest, CrossrealmTradeSavesEachRealmInOneTransaction)</td></tr>
+<tr class="separator:a9e982b650ee65cd8ef155c56847681ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="aaa4ded2ae9064e81973c23eef3e0a636" name="aaa4ded2ae9064e81973c23eef3e0a636"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa4ded2ae9064e81973c23eef3e0a636">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa4ded2ae9064e81973c23eef3e0a636">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -179,57 +188,124 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  332</span>{</div>
-<div class="line"><span class="lineno">  333</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
-<div class="line"><span class="lineno">  334</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  335</span>    PlayerA-&gt;SetMoney(10000);</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  338</span> </div>
-<div class="line"><span class="lineno">  339</span>    <span class="comment">// Initial empty offer has accept sequence 1; the old hardcoded constant 7 must be rejected.</span></div>
-<div class="line"><span class="lineno">  340</span>    SendAcceptTrade(PlayerB, <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>);</div>
-<div class="line"><span class="lineno">  341</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  342</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  343</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  346</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    TradeUpdateEvent <span class="keyword">const</span>* upd1 = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  349</span>    ASSERT_NE(upd1, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  350</span>    EXPECT_EQ(upd1-&gt;AcceptSeq, 2u);</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  353</span>    SendSetTradeGold(PlayerA, 500);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    TradeUpdateEvent <span class="keyword">const</span>* upd2 = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  356</span>    ASSERT_NE(upd2, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  357</span>    EXPECT_EQ(upd2-&gt;AcceptSeq, 3u);</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    <span class="comment">// Stale accept carrying the previous sequence (2) must be rejected.</span></div>
-<div class="line"><span class="lineno">  360</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  361</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  362</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  363</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  364</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
-<div class="line"><span class="lineno">  365</span> </div>
-<div class="line"><span class="lineno">  366</span>    <span class="comment">// Current sequence (3) is accepted.</span></div>
-<div class="line"><span class="lineno">  367</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  368</span>    SendAcceptTrade(PlayerB, 3);</div>
-<div class="line"><span class="lineno">  369</span>    EXPECT_TRUE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  370</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
-<div class="line"><span class="lineno">  371</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  429</span>{</div>
+<div class="line"><span class="lineno">  430</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  431</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  432</span>    PlayerA-&gt;SetMoney(10000);</div>
+<div class="line"><span class="lineno">  433</span> </div>
+<div class="line"><span class="lineno">  434</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>    <span class="comment">// Initial empty offer has accept sequence 1; the old hardcoded constant 7 must be rejected.</span></div>
+<div class="line"><span class="lineno">  437</span>    SendAcceptTrade(PlayerB, <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>);</div>
+<div class="line"><span class="lineno">  438</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  439</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  440</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
+<div class="line"><span class="lineno">  441</span> </div>
+<div class="line"><span class="lineno">  442</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  443</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    TradeUpdateEvent <span class="keyword">const</span>* upd1 = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  446</span>    ASSERT_NE(upd1, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  447</span>    EXPECT_EQ(upd1-&gt;AcceptSeq, 2u);</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  450</span>    SendSetTradeGold(PlayerA, 500);</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    TradeUpdateEvent <span class="keyword">const</span>* upd2 = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  453</span>    ASSERT_NE(upd2, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  454</span>    EXPECT_EQ(upd2-&gt;AcceptSeq, 3u);</div>
+<div class="line"><span class="lineno">  455</span> </div>
+<div class="line"><span class="lineno">  456</span>    <span class="comment">// Stale accept carrying the previous sequence (2) must be rejected.</span></div>
+<div class="line"><span class="lineno">  457</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  458</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  459</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  460</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  461</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>    <span class="comment">// Current sequence (3) is accepted.</span></div>
+<div class="line"><span class="lineno">  464</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  465</span>    SendAcceptTrade(PlayerB, 3);</div>
+<div class="line"><span class="lineno">  466</span>    EXPECT_TRUE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  467</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a>));</div>
+<div class="line"><span class="lineno">  468</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a511dc86ab19b480b7e6f4ba8754cce9a">TRADE_STATUS_TRADE_ACCEPT</a></div><div class="ttdeci">@ TRADE_STATUS_TRADE_ACCEPT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3810</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a></div><div class="ttdeci">@ TRADE_STATUS_BACK_TO_TRADE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3813</div></div>
 <div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a></div><div class="ttdeci">@ TRADE_SLOT_COUNT</div><div class="ttdef"><b>Definition</b> TradeData.h:29</div></div>
 <div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:220</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l01650">Player::SetMoney()</a>, <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03810">TRADE_STATUS_TRADE_ACCEPT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l01652">Player::SetMoney()</a>, <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03810">TRADE_STATUS_TRADE_ACCEPT</a>.</p>
+
+</div>
+</div>
+<a id="aa91449ef90dcd7ac09f1e670bd01996f" name="aa91449ef90dcd7ac09f1e670bd01996f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa91449ef90dcd7ac09f1e670bd01996f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">TradeAcceptChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BankItemOfferNeedsBanker&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  402</span>{</div>
+<div class="line"><span class="lineno">  403</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  404</span>    ASSERT_NE(item, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  405</span>    PlayerA-&gt;SwapItem(item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>((<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a> &lt;&lt; 8) | <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a>));</div>
+<div class="line"><span class="lineno">  406</span>    ASSERT_EQ(PlayerA-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a>), item);</div>
+<div class="line"><span class="lineno">  407</span> </div>
+<div class="line"><span class="lineno">  408</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  409</span>    SendSetTradeItem(PlayerA, 0, item);</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  412</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(0)), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  413</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0ab4c64fb248d4594aa0b1d38f57cd4432">TRADE_STATUS_TRADE_CANCELED</a>));</div>
+<div class="line"><span class="lineno">  414</span> </div>
+<div class="line"><span class="lineno">  415</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* banker = CreateTestCreature(9511, 904211, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>);</div>
+<div class="line"><span class="lineno">  416</span>    banker-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aea06ec7c050df356832ced656e5c162c">ReplaceAllNpcFlags</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f">UNIT_NPC_FLAG_BANKER</a>);</div>
+<div class="line"><span class="lineno">  417</span>    banker-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(1.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  418</span>    GetTestMap()-&gt;GetObjectsStore().Insert&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(banker-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), banker);</div>
+<div class="line"><span class="lineno">  419</span>    PlayerA-&gt;GetSession()-&gt;SendShowBank(banker-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>    SendSetTradeItem(PlayerA, 0, item);</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(0)), item);</div>
+<div class="line"><span class="lineno">  424</span>    GetTestMap()-&gt;GetObjectsStore().Remove&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(banker-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  425</span>}</div>
+<div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
+<div class="ttc" id="aIntegrationTestFixture_8h_html_af72a10157e381ef81a175a8ac4844d73"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_MONSTERS</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:37</div></div>
+<div class="ttc" id="aPlayer_8h_html_a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a></div><div class="ttdeci">@ BANK_SLOT_ITEM_START</div><div class="ttdef"><b>Definition</b> Player.h:688</div></div>
+<div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:647</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0ab4c64fb248d4594aa0b1d38f57cd4432"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0ab4c64fb248d4594aa0b1d38f57cd4432">TRADE_STATUS_TRADE_CANCELED</a></div><div class="ttdeci">@ TRADE_STATUS_TRADE_CANCELED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3809</div></div>
+<div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a></div><div class="ttdeci">TradeSlots</div><div class="ttdef"><b>Definition</b> TradeData.h:28</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f">UNIT_NPC_FLAG_BANKER</a></div><div class="ttdeci">@ UNIT_NPC_FLAG_BANKER</div><div class="ttdef"><b>Definition</b> UnitDefines.h:340</div></div>
+<div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
+<div class="ttc" id="aclassItem_html_a99b0a6a75ee480ff3586f191bb64a19a"><div class="ttname"><a href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">Item::GetPos</a></div><div class="ttdeci">uint16 GetPos() const</div><div class="ttdef"><b>Definition</b> Item.h:285</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:121</div></div>
+<div class="ttc" id="aclassTestCreature_html"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html">TestCreature</a></div><div class="ttdef"><b>Definition</b> TestCreature.h:36</div></div>
+<div class="ttc" id="aclassUnit_html_aea06ec7c050df356832ced656e5c162c"><div class="ttname"><a href="../../df/dd9/classUnit.html#aea06ec7c050df356832ced656e5c162c">Unit::ReplaceAllNpcFlags</a></div><div class="ttdeci">void ReplaceAllNpcFlags(NPCFlags flags)</div><div class="ttdef"><b>Definition</b> Unit.h:772</div></div>
+<div class="ttc" id="astructPosition_html_afdbf0a257fcd7a48066fd92c4eacae3b"><div class="ttname"><a href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Position::Relocate</a></div><div class="ttdeci">void Relocate(float x, float y)</div><div class="ttdef"><b>Definition</b> Position.h:77</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00688">BANK_SLOT_ITEM_START</a>, <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00028">TradeData::GetItem()</a>, <a class="el" href="../../#l00450">Player::GetItemByPos()</a>, <a class="el" href="../../#l00285">Item::GetPos()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00647">INVENTORY_SLOT_BAG_0</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00772">Unit::ReplaceAllNpcFlags()</a>, <a class="el" href="../../#l00186">WorldSession::SendShowBank()</a>, <a class="el" href="../../#l03645">Player::SwapItem()</a>, <a class="el" href="../../#l00037">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, <a class="el" href="../../#l03809">TRADE_STATUS_TRADE_CANCELED</a>, and <a class="el" href="../../#l00340">UNIT_NPC_FLAG_BANKER</a>.</p>
 
 </div>
 </div>
 <a id="af214fe34fb9aae4c9d74321eeda2c837" name="af214fe34fb9aae4c9d74321eeda2c837"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af214fe34fb9aae4c9d74321eeda2c837">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af214fe34fb9aae4c9d74321eeda2c837">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253,40 +329,40 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  501</span>{</div>
-<div class="line"><span class="lineno">  502</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  503</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  504</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  505</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa">TRADE_STATUS_BEGIN_TRADE</a>));</div>
-<div class="line"><span class="lineno">  506</span> </div>
-<div class="line"><span class="lineno">  507</span>    <span class="comment">// Initiator A sending CMSG_BEGIN_TRADE must not open the window.</span></div>
-<div class="line"><span class="lineno">  508</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  509</span>    SendBeginTrade(PlayerA);</div>
-<div class="line"><span class="lineno">  510</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
-<div class="line"><span class="lineno">  511</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
-<div class="line"><span class="lineno">  512</span> </div>
-<div class="line"><span class="lineno">  513</span>    <span class="comment">// Target B sending CMSG_BEGIN_TRADE opens the window once for both sides.</span></div>
-<div class="line"><span class="lineno">  514</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  515</span>    SendBeginTrade(PlayerB);</div>
-<div class="line"><span class="lineno">  516</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 1u);</div>
-<div class="line"><span class="lineno">  517</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 1u);</div>
-<div class="line"><span class="lineno">  518</span> </div>
-<div class="line"><span class="lineno">  519</span>    <span class="comment">// A second CMSG_BEGIN_TRADE from either side once open must be ignored.</span></div>
-<div class="line"><span class="lineno">  520</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  521</span>    SendBeginTrade(PlayerB);</div>
-<div class="line"><span class="lineno">  522</span>    SendBeginTrade(PlayerA);</div>
-<div class="line"><span class="lineno">  523</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
-<div class="line"><span class="lineno">  524</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
-<div class="line"><span class="lineno">  525</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  598</span>{</div>
+<div class="line"><span class="lineno">  599</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  600</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  601</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  602</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa">TRADE_STATUS_BEGIN_TRADE</a>));</div>
+<div class="line"><span class="lineno">  603</span> </div>
+<div class="line"><span class="lineno">  604</span>    <span class="comment">// Initiator A sending CMSG_BEGIN_TRADE must not open the window.</span></div>
+<div class="line"><span class="lineno">  605</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  606</span>    SendBeginTrade(PlayerA);</div>
+<div class="line"><span class="lineno">  607</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
+<div class="line"><span class="lineno">  608</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
+<div class="line"><span class="lineno">  609</span> </div>
+<div class="line"><span class="lineno">  610</span>    <span class="comment">// Target B sending CMSG_BEGIN_TRADE opens the window once for both sides.</span></div>
+<div class="line"><span class="lineno">  611</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  612</span>    SendBeginTrade(PlayerB);</div>
+<div class="line"><span class="lineno">  613</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 1u);</div>
+<div class="line"><span class="lineno">  614</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 1u);</div>
+<div class="line"><span class="lineno">  615</span> </div>
+<div class="line"><span class="lineno">  616</span>    <span class="comment">// A second CMSG_BEGIN_TRADE from either side once open must be ignored.</span></div>
+<div class="line"><span class="lineno">  617</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  618</span>    SendBeginTrade(PlayerB);</div>
+<div class="line"><span class="lineno">  619</span>    SendBeginTrade(PlayerA);</div>
+<div class="line"><span class="lineno">  620</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
+<div class="line"><span class="lineno">  621</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a>), 0u);</div>
+<div class="line"><span class="lineno">  622</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa">TRADE_STATUS_BEGIN_TRADE</a></div><div class="ttdeci">@ TRADE_STATUS_BEGIN_TRADE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3807</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0af0c9fe65a0cabaebe314474c186f0c47">TRADE_STATUS_OPEN_WINDOW</a></div><div class="ttdeci">@ TRADE_STATUS_OPEN_WINDOW</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3808</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l03807">TRADE_STATUS_BEGIN_TRADE</a>, and <a class="el" href="../../#l03808">TRADE_STATUS_OPEN_WINDOW</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l03807">TRADE_STATUS_BEGIN_TRADE</a>, and <a class="el" href="../../#l03808">TRADE_STATUS_OPEN_WINDOW</a>.</p>
 
 </div>
 </div>
 <a id="a0cdc800ea51e4a456397382632308bca" name="a0cdc800ea51e4a456397382632308bca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cdc800ea51e4a456397382632308bca">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cdc800ea51e4a456397382632308bca">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -310,30 +386,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  659</span>{</div>
-<div class="line"><span class="lineno">  660</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
-<div class="line"><span class="lineno">  661</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  662</span> </div>
-<div class="line"><span class="lineno">  663</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> slot = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3f01594f5f05965df25a0f1ebba196f4a26ae565f8a97797a81412a9f148f28bb">INVENTORY_SLOT_ITEM_START</a>; slot &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3f01594f5f05965df25a0f1ebba196f4a8adf93fe675626b28fcba2ffce8d4e62">INVENTORY_SLOT_ITEM_END</a>; ++slot)</div>
-<div class="line"><span class="lineno">  664</span>        ASSERT_NE(AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_B, 20), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  665</span> </div>
-<div class="line"><span class="lineno">  666</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  667</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  668</span> </div>
-<div class="line"><span class="lineno">  669</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  670</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  671</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  672</span> </div>
-<div class="line"><span class="lineno">  673</span>    <span class="comment">// For EQUIP_ERR_BAG_FULL, client expects flag 1 on the failing player (PlayerB) and 0 on the partner (PlayerA).</span></div>
-<div class="line"><span class="lineno">  674</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  675</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  676</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  677</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  678</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600">EQUIP_ERR_BAG_FULL</a>));</div>
-<div class="line"><span class="lineno">  679</span>    EXPECT_EQ(statusB-&gt;Flag, 1u);</div>
-<div class="line"><span class="lineno">  680</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600">EQUIP_ERR_BAG_FULL</a>));</div>
-<div class="line"><span class="lineno">  681</span>    EXPECT_EQ(statusA-&gt;Flag, 0u);</div>
-<div class="line"><span class="lineno">  682</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  756</span>{</div>
+<div class="line"><span class="lineno">  757</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  758</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  759</span> </div>
+<div class="line"><span class="lineno">  760</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> slot = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3f01594f5f05965df25a0f1ebba196f4a26ae565f8a97797a81412a9f148f28bb">INVENTORY_SLOT_ITEM_START</a>; slot &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3f01594f5f05965df25a0f1ebba196f4a8adf93fe675626b28fcba2ffce8d4e62">INVENTORY_SLOT_ITEM_END</a>; ++slot)</div>
+<div class="line"><span class="lineno">  761</span>        ASSERT_NE(AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_B, 20), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  762</span> </div>
+<div class="line"><span class="lineno">  763</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  764</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  765</span> </div>
+<div class="line"><span class="lineno">  766</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  767</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  768</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  769</span> </div>
+<div class="line"><span class="lineno">  770</span>    <span class="comment">// For EQUIP_ERR_BAG_FULL, client expects flag 1 on the failing player (PlayerB) and 0 on the partner (PlayerA).</span></div>
+<div class="line"><span class="lineno">  771</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  772</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  773</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  774</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  775</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600">EQUIP_ERR_BAG_FULL</a>));</div>
+<div class="line"><span class="lineno">  776</span>    EXPECT_EQ(statusB-&gt;Flag, 1u);</div>
+<div class="line"><span class="lineno">  777</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600">EQUIP_ERR_BAG_FULL</a>));</div>
+<div class="line"><span class="lineno">  778</span>    EXPECT_EQ(statusA-&gt;Flag, 0u);</div>
+<div class="line"><span class="lineno">  779</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06061d5a85b206ea070288dfdf79b600">EQUIP_ERR_BAG_FULL</a></div><div class="ttdeci">@ EQUIP_ERR_BAG_FULL</div><div class="ttdef"><b>Definition</b> Item.h:51</div></div>
@@ -341,12 +417,12 @@ Functions</h2></td></tr>
 <div class="ttc" id="aPlayer_8h_html_a3f01594f5f05965df25a0f1ebba196f4a8adf93fe675626b28fcba2ffce8d4e62"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3f01594f5f05965df25a0f1ebba196f4a8adf93fe675626b28fcba2ffce8d4e62">INVENTORY_SLOT_ITEM_END</a></div><div class="ttdeci">@ INVENTORY_SLOT_ITEM_END</div><div class="ttdef"><b>Definition</b> Player.h:683</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a></div><div class="ttdeci">@ TRADE_STATUS_CLOSE_WINDOW</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3818</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">EQUIP_ERR_BAG_FULL</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l00683">INVENTORY_SLOT_ITEM_END</a>, <a class="el" href="../../#l00682">INVENTORY_SLOT_ITEM_START</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">EQUIP_ERR_BAG_FULL</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l00683">INVENTORY_SLOT_ITEM_END</a>, <a class="el" href="../../#l00682">INVENTORY_SLOT_ITEM_START</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
 
 </div>
 </div>
 <a id="a42b47b7850a6cadb95b7a0243b013f94" name="a42b47b7850a6cadb95b7a0243b013f94"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a42b47b7850a6cadb95b7a0243b013f94">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a42b47b7850a6cadb95b7a0243b013f94">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -370,40 +446,40 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  630</span>{</div>
-<div class="line"><span class="lineno">  631</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_LIMITCAT_ITEM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  632</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_LIMITCAT_ITEM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  633</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  634</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  635</span> </div>
-<div class="line"><span class="lineno">  636</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  637</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  638</span> </div>
-<div class="line"><span class="lineno">  639</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  640</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  641</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  642</span> </div>
-<div class="line"><span class="lineno">  643</span>    <span class="comment">// PlayerB hits the carry limit category (hisCanCompleteInfo branch): flag 0 to PlayerB, 1 to PlayerA,</span></div>
-<div class="line"><span class="lineno">  644</span>    <span class="comment">// itemId preserved.</span></div>
-<div class="line"><span class="lineno">  645</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  646</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  647</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  648</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  649</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  650</span>    EXPECT_EQ(statusB-&gt;Flag, 0u);</div>
-<div class="line"><span class="lineno">  651</span>    EXPECT_EQ(statusB-&gt;ItemId, TEST_TRADE_LIMITCAT_ITEM_ENTRY);</div>
-<div class="line"><span class="lineno">  652</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  653</span>    EXPECT_EQ(statusA-&gt;Flag, 1u);</div>
-<div class="line"><span class="lineno">  654</span>    EXPECT_EQ(statusA-&gt;ItemId, TEST_TRADE_LIMITCAT_ITEM_ENTRY);</div>
-<div class="line"><span class="lineno">  655</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  727</span>{</div>
+<div class="line"><span class="lineno">  728</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_LIMITCAT_ITEM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  729</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_LIMITCAT_ITEM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  730</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  731</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  732</span> </div>
+<div class="line"><span class="lineno">  733</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  734</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  735</span> </div>
+<div class="line"><span class="lineno">  736</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  737</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  738</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  739</span> </div>
+<div class="line"><span class="lineno">  740</span>    <span class="comment">// PlayerB hits the carry limit category (hisCanCompleteInfo branch): flag 0 to PlayerB, 1 to PlayerA,</span></div>
+<div class="line"><span class="lineno">  741</span>    <span class="comment">// itemId preserved.</span></div>
+<div class="line"><span class="lineno">  742</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  743</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  744</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  745</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  746</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  747</span>    EXPECT_EQ(statusB-&gt;Flag, 0u);</div>
+<div class="line"><span class="lineno">  748</span>    EXPECT_EQ(statusB-&gt;ItemId, TEST_TRADE_LIMITCAT_ITEM_ENTRY);</div>
+<div class="line"><span class="lineno">  749</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  750</span>    EXPECT_EQ(statusA-&gt;Flag, 1u);</div>
+<div class="line"><span class="lineno">  751</span>    EXPECT_EQ(statusA-&gt;ItemId, TEST_TRADE_LIMITCAT_ITEM_ENTRY);</div>
+<div class="line"><span class="lineno">  752</span>}</div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:130</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00130">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00130">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
 
 </div>
 </div>
 <a id="a33c76c3d2c6179d41c11487fcdd7b7cd" name="a33c76c3d2c6179d41c11487fcdd7b7cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a33c76c3d2c6179d41c11487fcdd7b7cd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a33c76c3d2c6179d41c11487fcdd7b7cd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -427,38 +503,133 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  603</span>{</div>
-<div class="line"><span class="lineno">  604</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_UNIQUE_ITEM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  605</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_UNIQUE_ITEM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  606</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  607</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  608</span> </div>
-<div class="line"><span class="lineno">  609</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  610</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  611</span> </div>
-<div class="line"><span class="lineno">  612</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  613</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  614</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  615</span> </div>
-<div class="line"><span class="lineno">  616</span>    <span class="comment">// PlayerB already holds the unique item: client expects flag 0 on PlayerB (&quot;You...&quot;) and 1 on PlayerA</span></div>
-<div class="line"><span class="lineno">  617</span>    <span class="comment">// (&quot;Your trade partner...&quot;).</span></div>
-<div class="line"><span class="lineno">  618</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  619</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
-<div class="line"><span class="lineno">  620</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  621</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  622</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>));</div>
-<div class="line"><span class="lineno">  623</span>    EXPECT_EQ(statusB-&gt;Flag, 0u);</div>
-<div class="line"><span class="lineno">  624</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>));</div>
-<div class="line"><span class="lineno">  625</span>    EXPECT_EQ(statusA-&gt;Flag, 1u);</div>
-<div class="line"><span class="lineno">  626</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  700</span>{</div>
+<div class="line"><span class="lineno">  701</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_UNIQUE_ITEM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  702</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_UNIQUE_ITEM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  703</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  704</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  705</span> </div>
+<div class="line"><span class="lineno">  706</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  707</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  708</span> </div>
+<div class="line"><span class="lineno">  709</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  710</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  711</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  712</span> </div>
+<div class="line"><span class="lineno">  713</span>    <span class="comment">// PlayerB already holds the unique item: client expects flag 0 on PlayerB (&quot;You...&quot;) and 1 on PlayerA</span></div>
+<div class="line"><span class="lineno">  714</span>    <span class="comment">// (&quot;Your trade partner...&quot;).</span></div>
+<div class="line"><span class="lineno">  715</span>    TradeStatusEvent <span class="keyword">const</span>* statusB = TradePacketCapture::LastStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  716</span>    TradeStatusEvent <span class="keyword">const</span>* statusA = TradePacketCapture::LastStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>);</div>
+<div class="line"><span class="lineno">  717</span>    ASSERT_NE(statusB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  718</span>    ASSERT_NE(statusA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  719</span>    EXPECT_EQ(statusB-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>));</div>
+<div class="line"><span class="lineno">  720</span>    EXPECT_EQ(statusB-&gt;Flag, 0u);</div>
+<div class="line"><span class="lineno">  721</span>    EXPECT_EQ(statusA-&gt;Result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>));</div>
+<div class="line"><span class="lineno">  722</span>    EXPECT_EQ(statusA-&gt;Flag, 1u);</div>
+<div class="line"><span class="lineno">  723</span>}</div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faac38e8d6381e5ed7855a06a1b34163dca">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a></div><div class="ttdeci">@ EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</div><div class="ttdef"><b>Definition</b> Item.h:64</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00064">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00064">EQUIP_ERR_CANT_CARRY_MORE_OF_THIS</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, and <a class="el" href="../../#l03818">TRADE_STATUS_CLOSE_WINDOW</a>.</p>
+
+</div>
+</div>
+<a id="a9e982b650ee65cd8ef155c56847681ba" name="a9e982b650ee65cd8ef155c56847681ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e982b650ee65cd8ef155c56847681ba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">TradeAcceptChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CrossrealmTradeSavesEachRealmInOneTransaction&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  783</span>{</div>
+<div class="line"><span class="lineno">  784</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>, 32);</div>
+<div class="line"><span class="lineno">  785</span>    MoveToRealm(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  786</span>    MoveToRealm(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  787</span>    <a class="code hl_define" href="../../de/df6/TC9Sidecar_8h.html#a269ff175e81e59511267ed3605cb45cb">sToCloud9Sidecar</a>-&gt;SetCrossrealmForTest(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  788</span> </div>
+<div class="line"><span class="lineno">  789</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  790</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_B, 1);</div>
+<div class="line"><span class="lineno">  791</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  792</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  793</span> </div>
+<div class="line"><span class="lineno">  794</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  795</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  796</span>    SendSetTradeItem(PlayerB, 0, itemB);</div>
+<div class="line"><span class="lineno">  797</span>    DrainQueuedTransactions();</div>
+<div class="line"><span class="lineno">  798</span> </div>
+<div class="line"><span class="lineno">  799</span>    <span class="comment">// The traded originals are deleted by the trade; keep their guids.</span></div>
+<div class="line"><span class="lineno">  800</span>    std::map&lt;uint16, uint32&gt; givenItemByRealm;</div>
+<div class="line"><span class="lineno">  801</span>    givenItemByRealm[1] = itemA-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>();</div>
+<div class="line"><span class="lineno">  802</span>    givenItemByRealm[2] = itemB-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>();</div>
+<div class="line"><span class="lineno">  803</span> </div>
+<div class="line"><span class="lineno">  804</span>    SendAcceptTrade(PlayerA, 2);</div>
+<div class="line"><span class="lineno">  805</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  806</span> </div>
+<div class="line"><span class="lineno">  807</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
+<div class="line"><span class="lineno">  808</span>    EXPECT_TRUE(PlayerA-&gt;HasItemCount(TEST_TRADE_ITEM_ENTRY_B, 1));</div>
+<div class="line"><span class="lineno">  809</span>    EXPECT_TRUE(PlayerB-&gt;HasItemCount(TEST_TRADE_ITEM_ENTRY_A, 1));</div>
+<div class="line"><span class="lineno">  810</span> </div>
+<div class="line"><span class="lineno">  811</span>    <span class="comment">// Each realm&#39;s database gets one transaction: the given item&#39;s rows go away together</span></div>
+<div class="line"><span class="lineno">  812</span>    <span class="comment">// with the save of the item that player received and of their money.</span></div>
+<div class="line"><span class="lineno">  813</span>    std::vector&lt;QueuedTransaction&gt; transactions = DrainQueuedTransactions();</div>
+<div class="line"><span class="lineno">  814</span>    ASSERT_EQ(transactions.size(), 2u);</div>
+<div class="line"><span class="lineno">  815</span>    std::set&lt;uint16&gt; realms = { transactions[0].RealmContext, transactions[1].RealmContext };</div>
+<div class="line"><span class="lineno">  816</span>    EXPECT_EQ(realms, (std::set&lt;uint16&gt;{ 1, 2 }));</div>
+<div class="line"><span class="lineno">  817</span>    <span class="keywordflow">for</span> (QueuedTransaction <span class="keyword">const</span>&amp; trans : transactions)</div>
+<div class="line"><span class="lineno">  818</span>    {</div>
+<div class="line"><span class="lineno">  819</span>        std::vector&lt;uint32&gt; <span class="keyword">const</span>&amp; statements = trans.Statements;</div>
+<div class="line"><span class="lineno">  820</span>        ASSERT_FALSE(statements.empty());</div>
+<div class="line"><span class="lineno">  821</span>        EXPECT_EQ(statements.front(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a024fc37563f41acb30182ac4e6bf4f25">CHAR_NO_OP_PROVIDE_REALM_CONTEXT</a>));</div>
+<div class="line"><span class="lineno">  822</span>        <span class="comment">// The money saved in a realm&#39;s transaction belongs to that realm&#39;s player.</span></div>
+<div class="line"><span class="lineno">  823</span>        EXPECT_EQ(<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>(trans.MoneyOwnerGuid).<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a69e28b98ae5200208e1bb5de922e66f3">GetRealmID</a>(), trans.RealmContext);</div>
+<div class="line"><span class="lineno">  824</span>        <span class="comment">// And the rows it deletes are those of the item that realm&#39;s player gave.</span></div>
+<div class="line"><span class="lineno">  825</span>        std::vector&lt;uint32&gt; givenItem = { givenItemByRealm[trans.RealmContext] };</div>
+<div class="line"><span class="lineno">  826</span>        EXPECT_EQ(trans.InventoryDeletes, givenItem);</div>
+<div class="line"><span class="lineno">  827</span>        EXPECT_EQ(trans.InstanceDeletes, givenItem);</div>
+<div class="line"><span class="lineno">  828</span>        EXPECT_TRUE(HasStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a31ad8dd473be3841178caa8172aea056">CHAR_DEL_CHAR_INVENTORY_BY_ITEM</a>));</div>
+<div class="line"><span class="lineno">  829</span>        EXPECT_TRUE(HasStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a26bb2c6af3003484824da406edf04f2c">CHAR_DEL_ITEM_INSTANCE</a>));</div>
+<div class="line"><span class="lineno">  830</span>        EXPECT_TRUE(HasStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a3dd833747cff62e91566233e27e3976f">CHAR_REP_INVENTORY_ITEM</a>));</div>
+<div class="line"><span class="lineno">  831</span>        EXPECT_TRUE(HasStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad8a7966e778c22ccabdabcb1eb3bf2b1">CHAR_REP_ITEM_INSTANCE</a>));</div>
+<div class="line"><span class="lineno">  832</span>        EXPECT_TRUE(HasStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ae83139f56429e021e888cf0eb093cfb4">CHAR_UDP_CHAR_MONEY</a>));</div>
+<div class="line"><span class="lineno">  833</span>    }</div>
+<div class="line"><span class="lineno">  834</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a024fc37563f41acb30182ac4e6bf4f25"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a024fc37563f41acb30182ac4e6bf4f25">CHAR_NO_OP_PROVIDE_REALM_CONTEXT</a></div><div class="ttdeci">@ CHAR_NO_OP_PROVIDE_REALM_CONTEXT</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:560</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a26bb2c6af3003484824da406edf04f2c"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a26bb2c6af3003484824da406edf04f2c">CHAR_DEL_ITEM_INSTANCE</a></div><div class="ttdeci">@ CHAR_DEL_ITEM_INSTANCE</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:128</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a31ad8dd473be3841178caa8172aea056"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a31ad8dd473be3841178caa8172aea056">CHAR_DEL_CHAR_INVENTORY_BY_ITEM</a></div><div class="ttdeci">@ CHAR_DEL_CHAR_INVENTORY_BY_ITEM</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:445</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a3dd833747cff62e91566233e27e3976f"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a3dd833747cff62e91566233e27e3976f">CHAR_REP_INVENTORY_ITEM</a></div><div class="ttdeci">@ CHAR_REP_INVENTORY_ITEM</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:123</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad8a7966e778c22ccabdabcb1eb3bf2b1"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad8a7966e778c22ccabdabcb1eb3bf2b1">CHAR_REP_ITEM_INSTANCE</a></div><div class="ttdeci">@ CHAR_REP_ITEM_INSTANCE</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:124</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ae83139f56429e021e888cf0eb093cfb4"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ae83139f56429e021e888cf0eb093cfb4">CHAR_UDP_CHAR_MONEY</a></div><div class="ttdeci">@ CHAR_UDP_CHAR_MONEY</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:439</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a></div><div class="ttdeci">@ TRADE_STATUS_TRADE_COMPLETE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3814</div></div>
+<div class="ttc" id="aTC9Sidecar_8h_html_a269ff175e81e59511267ed3605cb45cb"><div class="ttname"><a href="../../de/df6/TC9Sidecar_8h.html#a269ff175e81e59511267ed3605cb45cb">sToCloud9Sidecar</a></div><div class="ttdeci">#define sToCloud9Sidecar</div><div class="ttdef"><b>Definition</b> TC9Sidecar.h:82</div></div>
+<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:121</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a0df27b85c91a2c619e8f1d9c2cb31677"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">ObjectGuid::GetCounter</a></div><div class="ttdeci">LowType GetCounter() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:149</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a69e28b98ae5200208e1bb5de922e66f3"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a69e28b98ae5200208e1bb5de922e66f3">ObjectGuid::GetRealmID</a></div><div class="ttdeci">uint16 GetRealmID() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:148</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00445">CHAR_DEL_CHAR_INVENTORY_BY_ITEM</a>, <a class="el" href="../../#l00128">CHAR_DEL_ITEM_INSTANCE</a>, <a class="el" href="../../#l00560">CHAR_NO_OP_PROVIDE_REALM_CONTEXT</a>, <a class="el" href="../../#l00123">CHAR_REP_INVENTORY_ITEM</a>, <a class="el" href="../../#l00124">CHAR_REP_ITEM_INSTANCE</a>, <a class="el" href="../../#l00439">CHAR_UDP_CHAR_MONEY</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00149">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00148">ObjectGuid::GetRealmID()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l00664">Player::HasItemCount()</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00082">sToCloud9Sidecar</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_TRADE_COMPLETE</a>.</p>
 
 </div>
 </div>
 <a id="a3dfa34c258b4acbd7c30f165c7128e5a" name="a3dfa34c258b4acbd7c30f165c7128e5a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3dfa34c258b4acbd7c30f165c7128e5a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3dfa34c258b4acbd7c30f165c7128e5a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -482,25 +653,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  488</span>{</div>
-<div class="line"><span class="lineno">  489</span>    SocialB-&gt;SetSocialEntryForTest(PlayerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea97d7bfbfcb1e9318134f55b72f5fdf2c">SOCIAL_FLAG_IGNORED</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  490</span> </div>
-<div class="line"><span class="lineno">  491</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  492</span> </div>
-<div class="line"><span class="lineno">  493</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  494</span>    EXPECT_EQ(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  495</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a144fea0d3d0b91a8238f5c7650cc7245">TRADE_STATUS_IGNORE_YOU</a>));</div>
-<div class="line"><span class="lineno">  496</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa">TRADE_STATUS_BEGIN_TRADE</a>), 0u);</div>
-<div class="line"><span class="lineno">  497</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  585</span>{</div>
+<div class="line"><span class="lineno">  586</span>    SocialB-&gt;SetSocialEntryForTest(PlayerA-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea97d7bfbfcb1e9318134f55b72f5fdf2c">SOCIAL_FLAG_IGNORED</a>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  587</span> </div>
+<div class="line"><span class="lineno">  588</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  589</span> </div>
+<div class="line"><span class="lineno">  590</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  591</span>    EXPECT_EQ(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  592</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a144fea0d3d0b91a8238f5c7650cc7245">TRADE_STATUS_IGNORE_YOU</a>));</div>
+<div class="line"><span class="lineno">  593</span>    EXPECT_EQ(TradePacketCapture::CountStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0aa54fbe1c7b1828c135128fa05a17deaa">TRADE_STATUS_BEGIN_TRADE</a>), 0u);</div>
+<div class="line"><span class="lineno">  594</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a144fea0d3d0b91a8238f5c7650cc7245"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a144fea0d3d0b91a8238f5c7650cc7245">TRADE_STATUS_IGNORE_YOU</a></div><div class="ttdeci">@ TRADE_STATUS_IGNORE_YOU</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3820</div></div>
 <div class="ttc" id="aSocialMgr_8h_html_ad0ac931a69e6d8885728cb1fca06fc6ea97d7bfbfcb1e9318134f55b72f5fdf2c"><div class="ttname"><a href="../../dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea97d7bfbfcb1e9318134f55b72f5fdf2c">SOCIAL_FLAG_IGNORED</a></div><div class="ttdeci">@ SOCIAL_FLAG_IGNORED</div><div class="ttdef"><b>Definition</b> SocialMgr.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00042">SOCIAL_FLAG_IGNORED</a>, <a class="el" href="../../#l03807">TRADE_STATUS_BEGIN_TRADE</a>, and <a class="el" href="../../#l03820">TRADE_STATUS_IGNORE_YOU</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00211">PlayerSocial::SetSocialEntryForTest()</a>, <a class="el" href="../../#l00042">SOCIAL_FLAG_IGNORED</a>, <a class="el" href="../../#l03807">TRADE_STATUS_BEGIN_TRADE</a>, and <a class="el" href="../../#l03820">TRADE_STATUS_IGNORE_YOU</a>.</p>
 
 </div>
 </div>
 <a id="aa2b2144372c67e7ccb951e9180b80d8c" name="aa2b2144372c67e7ccb951e9180b80d8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa2b2144372c67e7ccb951e9180b80d8c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2b2144372c67e7ccb951e9180b80d8c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -524,51 +695,51 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  566</span>{</div>
-<div class="line"><span class="lineno">  567</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
-<div class="line"><span class="lineno">  568</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  569</span> </div>
-<div class="line"><span class="lineno">  570</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  571</span>    SendSetTradeItem(PlayerB, <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>, itemB);</div>
-<div class="line"><span class="lineno">  572</span>    PlayerA-&gt;GetTradeData()-&gt;SetSpell(7418);</div>
-<div class="line"><span class="lineno">  573</span>    ASSERT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetSpell(), 7418u);</div>
-<div class="line"><span class="lineno">  574</span> </div>
-<div class="line"><span class="lineno">  575</span>    <span class="comment">// Non-traded item disappears out of band.</span></div>
-<div class="line"><span class="lineno">  576</span>    PlayerB-&gt;DestroyItem(itemB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#adfcfd40507681d503b6115ac3fc11a79">GetBagSlot</a>(), itemB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295">GetSlot</a>(), <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  577</span> </div>
-<div class="line"><span class="lineno">  578</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  579</span>    SendAcceptTrade(PlayerA, 2);</div>
-<div class="line"><span class="lineno">  580</span> </div>
-<div class="line"><span class="lineno">  581</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetSpell(), 0u);</div>
-<div class="line"><span class="lineno">  582</span>    EXPECT_EQ(PlayerB-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  583</span> </div>
-<div class="line"><span class="lineno">  584</span>    TradeUpdateEvent <span class="keyword">const</span>* partnerSpellUpdate = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  585</span>    ASSERT_NE(partnerSpellUpdate, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  586</span>    EXPECT_EQ(partnerSpellUpdate-&gt;Spell, 0u);</div>
-<div class="line"><span class="lineno">  587</span>    EXPECT_EQ(partnerSpellUpdate-&gt;AcceptSeq, 3u);</div>
-<div class="line"><span class="lineno">  588</span> </div>
-<div class="line"><span class="lineno">  589</span>    TradeUpdateEvent <span class="keyword">const</span>* ownSpellUpdate = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 0);</div>
-<div class="line"><span class="lineno">  590</span>    ASSERT_NE(ownSpellUpdate, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  591</span>    EXPECT_EQ(ownSpellUpdate-&gt;Spell, 0u);</div>
-<div class="line"><span class="lineno">  592</span> </div>
-<div class="line"><span class="lineno">  593</span>    <span class="comment">// Out-of-bounds slot passed to RecordSentSlot must be ignored safely.</span></div>
-<div class="line"><span class="lineno">  594</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_B, 1);</div>
-<div class="line"><span class="lineno">  595</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  596</span>    PlayerB-&gt;GetTradeData()-&gt;RecordSentSlot(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62ab98427dca4bc30e207c0433e5e307ad4">TRADE_SLOT_INVALID</a>, itemA);</div>
-<div class="line"><span class="lineno">  597</span>    PlayerB-&gt;GetTradeData()-&gt;RecordSentSlot(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>, itemA);</div>
-<div class="line"><span class="lineno">  598</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;HasSentOfferChanged());</div>
-<div class="line"><span class="lineno">  599</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  663</span>{</div>
+<div class="line"><span class="lineno">  664</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  665</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  666</span> </div>
+<div class="line"><span class="lineno">  667</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  668</span>    SendSetTradeItem(PlayerB, <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>, itemB);</div>
+<div class="line"><span class="lineno">  669</span>    PlayerA-&gt;GetTradeData()-&gt;SetSpell(7418);</div>
+<div class="line"><span class="lineno">  670</span>    ASSERT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetSpell(), 7418u);</div>
+<div class="line"><span class="lineno">  671</span> </div>
+<div class="line"><span class="lineno">  672</span>    <span class="comment">// Non-traded item disappears out of band.</span></div>
+<div class="line"><span class="lineno">  673</span>    PlayerB-&gt;DestroyItem(itemB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#adfcfd40507681d503b6115ac3fc11a79">GetBagSlot</a>(), itemB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295">GetSlot</a>(), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  674</span> </div>
+<div class="line"><span class="lineno">  675</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  676</span>    SendAcceptTrade(PlayerA, 2);</div>
+<div class="line"><span class="lineno">  677</span> </div>
+<div class="line"><span class="lineno">  678</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetSpell(), 0u);</div>
+<div class="line"><span class="lineno">  679</span>    EXPECT_EQ(PlayerB-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  680</span> </div>
+<div class="line"><span class="lineno">  681</span>    TradeUpdateEvent <span class="keyword">const</span>* partnerSpellUpdate = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  682</span>    ASSERT_NE(partnerSpellUpdate, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  683</span>    EXPECT_EQ(partnerSpellUpdate-&gt;Spell, 0u);</div>
+<div class="line"><span class="lineno">  684</span>    EXPECT_EQ(partnerSpellUpdate-&gt;AcceptSeq, 3u);</div>
+<div class="line"><span class="lineno">  685</span> </div>
+<div class="line"><span class="lineno">  686</span>    TradeUpdateEvent <span class="keyword">const</span>* ownSpellUpdate = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 0);</div>
+<div class="line"><span class="lineno">  687</span>    ASSERT_NE(ownSpellUpdate, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  688</span>    EXPECT_EQ(ownSpellUpdate-&gt;Spell, 0u);</div>
+<div class="line"><span class="lineno">  689</span> </div>
+<div class="line"><span class="lineno">  690</span>    <span class="comment">// Out-of-bounds slot passed to RecordSentSlot must be ignored safely.</span></div>
+<div class="line"><span class="lineno">  691</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_B, 1);</div>
+<div class="line"><span class="lineno">  692</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  693</span>    PlayerB-&gt;GetTradeData()-&gt;RecordSentSlot(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62ab98427dca4bc30e207c0433e5e307ad4">TRADE_SLOT_INVALID</a>, itemA);</div>
+<div class="line"><span class="lineno">  694</span>    PlayerB-&gt;GetTradeData()-&gt;RecordSentSlot(<a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>, itemA);</div>
+<div class="line"><span class="lineno">  695</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;HasSentOfferChanged());</div>
+<div class="line"><span class="lineno">  696</span>}</div>
 <div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62ab98427dca4bc30e207c0433e5e307ad4"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62ab98427dca4bc30e207c0433e5e307ad4">TRADE_SLOT_INVALID</a></div><div class="ttdeci">@ TRADE_SLOT_INVALID</div><div class="ttdef"><b>Definition</b> TradeData.h:32</div></div>
 <div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a></div><div class="ttdeci">@ TRADE_SLOT_NONTRADED</div><div class="ttdef"><b>Definition</b> TradeData.h:31</div></div>
 <div class="ttc" id="aclassItem_html_a04019a011a5f4df849f39b413df68295"><div class="ttname"><a href="../../d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295">Item::GetSlot</a></div><div class="ttdeci">uint8 GetSlot() const</div><div class="ttdef"><b>Definition</b> Item.h:281</div></div>
 <div class="ttc" id="aclassItem_html_adfcfd40507681d503b6115ac3fc11a79"><div class="ttname"><a href="../../d0/dae/classItem.html#adfcfd40507681d503b6115ac3fc11a79">Item::GetBagSlot</a></div><div class="ttdeci">uint8 GetBagSlot() const</div><div class="ttdef"><b>Definition</b> Item.cpp:788</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03141">Player::DestroyItem()</a>, <a class="el" href="../../#l00788">Item::GetBagSlot()</a>, <a class="el" href="../../#l00028">TradeData::GetItem()</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l00281">Item::GetSlot()</a>, <a class="el" href="../../#l00051">TradeData::GetSpell()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00151">TradeData::HasSentOfferChanged()</a>, <a class="el" href="../../#l00143">TradeData::RecordSentSlot()</a>, <a class="el" href="../../#l00079">TradeData::SetSpell()</a>, <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>, <a class="el" href="../../#l00032">TRADE_SLOT_INVALID</a>, and <a class="el" href="../../#l00031">TRADE_SLOT_NONTRADED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03141">Player::DestroyItem()</a>, <a class="el" href="../../#l00788">Item::GetBagSlot()</a>, <a class="el" href="../../#l00028">TradeData::GetItem()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l00281">Item::GetSlot()</a>, <a class="el" href="../../#l00051">TradeData::GetSpell()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00151">TradeData::HasSentOfferChanged()</a>, <a class="el" href="../../#l00143">TradeData::RecordSentSlot()</a>, <a class="el" href="../../#l00079">TradeData::SetSpell()</a>, <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>, <a class="el" href="../../#l00032">TRADE_SLOT_INVALID</a>, and <a class="el" href="../../#l00031">TRADE_SLOT_NONTRADED</a>.</p>
 
 </div>
 </div>
 <a id="a725c533f984b225a53e3341678463258" name="a725c533f984b225a53e3341678463258"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a725c533f984b225a53e3341678463258">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a725c533f984b225a53e3341678463258">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -592,63 +763,62 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
-<div class="line"><span class="lineno">  404</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* stackB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 20);</div>
-<div class="line"><span class="lineno">  405</span>    ASSERT_NE(stackB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  406</span>    PlayerA-&gt;SetMoney(100000);</div>
-<div class="line"><span class="lineno">  407</span> </div>
-<div class="line"><span class="lineno">  408</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  409</span>    SendSetTradeItem(PlayerB, 0, stackB);</div>
-<div class="line"><span class="lineno">  410</span>    SendSetTradeGold(PlayerA, 100000);</div>
-<div class="line"><span class="lineno">  411</span> </div>
-<div class="line"><span class="lineno">  412</span>    TradeUpdateEvent <span class="keyword">const</span>* initialUpd = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  413</span>    ASSERT_NE(initialUpd, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  414</span>    EXPECT_EQ(initialUpd-&gt;Slot0Entry, TEST_TRADE_ITEM_ENTRY_A);</div>
-<div class="line"><span class="lineno">  415</span>    EXPECT_EQ(initialUpd-&gt;Slot0Count, 20u);</div>
-<div class="line"><span class="lineno">  416</span>    EXPECT_EQ(initialUpd-&gt;AcceptSeq, 2u);</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    <span class="comment">// Buyer A accepts the 20-stack offer.</span></div>
-<div class="line"><span class="lineno">  419</span>    SendAcceptTrade(PlayerA, initialUpd-&gt;AcceptSeq);</div>
-<div class="line"><span class="lineno">  420</span>    ASSERT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  421</span> </div>
-<div class="line"><span class="lineno">  422</span>    <span class="comment">// Seller B&#39;s stack shrinks out of band (e.g. consumed or partially destroyed) to 5.</span></div>
-<div class="line"><span class="lineno">  423</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> removeCount = 15;</div>
-<div class="line"><span class="lineno">  424</span>    PlayerB-&gt;DestroyItemCount(stackB, removeCount, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  425</span>    ASSERT_EQ(stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 5u);</div>
-<div class="line"><span class="lineno">  426</span> </div>
-<div class="line"><span class="lineno">  427</span>    <span class="comment">// Seller B now accepts with A&#39;s current sequence (2): must detect mismatch, reset both accepts, and resend 5.</span></div>
-<div class="line"><span class="lineno">  428</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  429</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  430</span> </div>
-<div class="line"><span class="lineno">  431</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  432</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  433</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  434</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  435</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  436</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  437</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
-<div class="line"><span class="lineno">  438</span> </div>
-<div class="line"><span class="lineno">  439</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedUpd = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  440</span>    ASSERT_NE(refreshedUpd, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  441</span>    EXPECT_EQ(refreshedUpd-&gt;Slot0Entry, TEST_TRADE_ITEM_ENTRY_A);</div>
-<div class="line"><span class="lineno">  442</span>    EXPECT_EQ(refreshedUpd-&gt;Slot0Count, 5u);</div>
-<div class="line"><span class="lineno">  443</span>    EXPECT_EQ(refreshedUpd-&gt;AcceptSeq, 3u);</div>
-<div class="line"><span class="lineno">  444</span> </div>
-<div class="line"><span class="lineno">  445</span>    <span class="comment">// Buyer A re-accepting with the refreshed sequence succeeds.</span></div>
-<div class="line"><span class="lineno">  446</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> refreshedSeq = refreshedUpd-&gt;AcceptSeq;</div>
-<div class="line"><span class="lineno">  447</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  448</span>    SendAcceptTrade(PlayerA, refreshedSeq);</div>
-<div class="line"><span class="lineno">  449</span>    EXPECT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  450</span>}</div>
-<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a></div><div class="ttdeci">@ TRADE_STATUS_TRADE_COMPLETE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3814</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  500</span>{</div>
+<div class="line"><span class="lineno">  501</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* stackB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 20);</div>
+<div class="line"><span class="lineno">  502</span>    ASSERT_NE(stackB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  503</span>    PlayerA-&gt;SetMoney(100000);</div>
+<div class="line"><span class="lineno">  504</span> </div>
+<div class="line"><span class="lineno">  505</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  506</span>    SendSetTradeItem(PlayerB, 0, stackB);</div>
+<div class="line"><span class="lineno">  507</span>    SendSetTradeGold(PlayerA, 100000);</div>
+<div class="line"><span class="lineno">  508</span> </div>
+<div class="line"><span class="lineno">  509</span>    TradeUpdateEvent <span class="keyword">const</span>* initialUpd = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  510</span>    ASSERT_NE(initialUpd, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  511</span>    EXPECT_EQ(initialUpd-&gt;Slot0Entry, TEST_TRADE_ITEM_ENTRY_A);</div>
+<div class="line"><span class="lineno">  512</span>    EXPECT_EQ(initialUpd-&gt;Slot0Count, 20u);</div>
+<div class="line"><span class="lineno">  513</span>    EXPECT_EQ(initialUpd-&gt;AcceptSeq, 2u);</div>
+<div class="line"><span class="lineno">  514</span> </div>
+<div class="line"><span class="lineno">  515</span>    <span class="comment">// Buyer A accepts the 20-stack offer.</span></div>
+<div class="line"><span class="lineno">  516</span>    SendAcceptTrade(PlayerA, initialUpd-&gt;AcceptSeq);</div>
+<div class="line"><span class="lineno">  517</span>    ASSERT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  518</span> </div>
+<div class="line"><span class="lineno">  519</span>    <span class="comment">// Seller B&#39;s stack shrinks out of band (e.g. consumed or partially destroyed) to 5.</span></div>
+<div class="line"><span class="lineno">  520</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> removeCount = 15;</div>
+<div class="line"><span class="lineno">  521</span>    PlayerB-&gt;DestroyItemCount(stackB, removeCount, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  522</span>    ASSERT_EQ(stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 5u);</div>
+<div class="line"><span class="lineno">  523</span> </div>
+<div class="line"><span class="lineno">  524</span>    <span class="comment">// Seller B now accepts with A&#39;s current sequence (2): must detect mismatch, reset both accepts, and resend 5.</span></div>
+<div class="line"><span class="lineno">  525</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  526</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  527</span> </div>
+<div class="line"><span class="lineno">  528</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  529</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  530</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  531</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  534</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
+<div class="line"><span class="lineno">  535</span> </div>
+<div class="line"><span class="lineno">  536</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedUpd = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  537</span>    ASSERT_NE(refreshedUpd, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  538</span>    EXPECT_EQ(refreshedUpd-&gt;Slot0Entry, TEST_TRADE_ITEM_ENTRY_A);</div>
+<div class="line"><span class="lineno">  539</span>    EXPECT_EQ(refreshedUpd-&gt;Slot0Count, 5u);</div>
+<div class="line"><span class="lineno">  540</span>    EXPECT_EQ(refreshedUpd-&gt;AcceptSeq, 3u);</div>
+<div class="line"><span class="lineno">  541</span> </div>
+<div class="line"><span class="lineno">  542</span>    <span class="comment">// Buyer A re-accepting with the refreshed sequence succeeds.</span></div>
+<div class="line"><span class="lineno">  543</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> refreshedSeq = refreshedUpd-&gt;AcceptSeq;</div>
+<div class="line"><span class="lineno">  544</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  545</span>    SendAcceptTrade(PlayerA, refreshedSeq);</div>
+<div class="line"><span class="lineno">  546</span>    EXPECT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  547</span>}</div>
 <div class="ttc" id="aclassItem_html_acfce1d883f464dc73696f17c62d5ba5c"><div class="ttname"><a href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">Item::GetCount</a></div><div class="ttdeci">uint32 GetCount() const</div><div class="ttdef"><b>Definition</b> Item.h:272</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03229">Player::DestroyItemCount()</a>, <a class="el" href="../../#l00272">Item::GetCount()</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l01650">Player::SetMoney()</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_TRADE_COMPLETE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03229">Player::DestroyItemCount()</a>, <a class="el" href="../../#l00272">Item::GetCount()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l01652">Player::SetMoney()</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_TRADE_COMPLETE</a>.</p>
 
 </div>
 </div>
 <a id="a17f48fe9dda8195fc42f17b1f19987fd" name="a17f48fe9dda8195fc42f17b1f19987fd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17f48fe9dda8195fc42f17b1f19987fd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a17f48fe9dda8195fc42f17b1f19987fd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -672,44 +842,44 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  454</span>{</div>
-<div class="line"><span class="lineno">  455</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* stackB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 5);</div>
-<div class="line"><span class="lineno">  456</span>    ASSERT_NE(stackB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  457</span> </div>
-<div class="line"><span class="lineno">  458</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  459</span>    SendSetTradeItem(PlayerB, 0, stackB);</div>
-<div class="line"><span class="lineno">  460</span> </div>
-<div class="line"><span class="lineno">  461</span>    <span class="comment">// Seller B&#39;s offered item is completely removed before A accepts.</span></div>
-<div class="line"><span class="lineno">  462</span>    PlayerB-&gt;DestroyItem(stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#adfcfd40507681d503b6115ac3fc11a79">GetBagSlot</a>(), stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295">GetSlot</a>(), <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  463</span> </div>
-<div class="line"><span class="lineno">  464</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  465</span>    SendAcceptTrade(PlayerA, 2);</div>
-<div class="line"><span class="lineno">  466</span> </div>
-<div class="line"><span class="lineno">  467</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  468</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  469</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  470</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  471</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  472</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  473</span> </div>
-<div class="line"><span class="lineno">  474</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedForA = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
-<div class="line"><span class="lineno">  475</span>    ASSERT_NE(refreshedForA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  476</span>    EXPECT_EQ(refreshedForA-&gt;Slot0Entry, 0u);</div>
-<div class="line"><span class="lineno">  477</span>    EXPECT_EQ(refreshedForA-&gt;Slot0Count, 0u);</div>
-<div class="line"><span class="lineno">  478</span>    EXPECT_EQ(refreshedForA-&gt;AcceptSeq, 3u);</div>
-<div class="line"><span class="lineno">  479</span> </div>
-<div class="line"><span class="lineno">  480</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedForB = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 0);</div>
-<div class="line"><span class="lineno">  481</span>    ASSERT_NE(refreshedForB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  482</span>    EXPECT_EQ(refreshedForB-&gt;Slot0Entry, 0u);</div>
-<div class="line"><span class="lineno">  483</span>    EXPECT_EQ(refreshedForB-&gt;Slot0Count, 0u);</div>
-<div class="line"><span class="lineno">  484</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  551</span>{</div>
+<div class="line"><span class="lineno">  552</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* stackB = AddItemToBackpack(PlayerB, TEST_TRADE_ITEM_ENTRY_A, 5);</div>
+<div class="line"><span class="lineno">  553</span>    ASSERT_NE(stackB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  556</span>    SendSetTradeItem(PlayerB, 0, stackB);</div>
+<div class="line"><span class="lineno">  557</span> </div>
+<div class="line"><span class="lineno">  558</span>    <span class="comment">// Seller B&#39;s offered item is completely removed before A accepts.</span></div>
+<div class="line"><span class="lineno">  559</span>    PlayerB-&gt;DestroyItem(stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#adfcfd40507681d503b6115ac3fc11a79">GetBagSlot</a>(), stackB-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295">GetSlot</a>(), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  560</span> </div>
+<div class="line"><span class="lineno">  561</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  562</span>    SendAcceptTrade(PlayerA, 2);</div>
+<div class="line"><span class="lineno">  563</span> </div>
+<div class="line"><span class="lineno">  564</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  565</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  566</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  567</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  568</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  569</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  570</span> </div>
+<div class="line"><span class="lineno">  571</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedForA = TradePacketCapture::LastUpdate(PlayerA-&gt;GetSession(), 1);</div>
+<div class="line"><span class="lineno">  572</span>    ASSERT_NE(refreshedForA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  573</span>    EXPECT_EQ(refreshedForA-&gt;Slot0Entry, 0u);</div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_EQ(refreshedForA-&gt;Slot0Count, 0u);</div>
+<div class="line"><span class="lineno">  575</span>    EXPECT_EQ(refreshedForA-&gt;AcceptSeq, 3u);</div>
+<div class="line"><span class="lineno">  576</span> </div>
+<div class="line"><span class="lineno">  577</span>    TradeUpdateEvent <span class="keyword">const</span>* refreshedForB = TradePacketCapture::LastUpdate(PlayerB-&gt;GetSession(), 0);</div>
+<div class="line"><span class="lineno">  578</span>    ASSERT_NE(refreshedForB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  579</span>    EXPECT_EQ(refreshedForB-&gt;Slot0Entry, 0u);</div>
+<div class="line"><span class="lineno">  580</span>    EXPECT_EQ(refreshedForB-&gt;Slot0Count, 0u);</div>
+<div class="line"><span class="lineno">  581</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03141">Player::DestroyItem()</a>, <a class="el" href="../../#l00788">Item::GetBagSlot()</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l00281">Item::GetSlot()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, and <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03141">Player::DestroyItem()</a>, <a class="el" href="../../#l00788">Item::GetBagSlot()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l00281">Item::GetSlot()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, and <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>.</p>
 
 </div>
 </div>
 <a id="ad1270b3683caf5c8d7c1f29c64f4a9d7" name="ad1270b3683caf5c8d7c1f29c64f4a9d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad1270b3683caf5c8d7c1f29c64f4a9d7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1270b3683caf5c8d7c1f29c64f4a9d7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -733,38 +903,38 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  375</span>{</div>
-<div class="line"><span class="lineno">  376</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
-<div class="line"><span class="lineno">  377</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_B, 1);</div>
-<div class="line"><span class="lineno">  378</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  379</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  380</span> </div>
-<div class="line"><span class="lineno">  381</span>    OpenTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  382</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  383</span>    SendSetTradeItem(PlayerA, 0, itemB);</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>    <span class="comment">// Partner A accepts B&#39;s unchanged empty offer (acceptSeq 1).</span></div>
-<div class="line"><span class="lineno">  386</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  387</span>    ASSERT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  388</span> </div>
-<div class="line"><span class="lineno">  389</span>    <span class="comment">// B&#39;s in-flight accept for itemA&#39;s sequence (2) arrives after A swapped to itemB (sequence 3).</span></div>
-<div class="line"><span class="lineno">  390</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  391</span>    SendAcceptTrade(PlayerB, 2);</div>
-<div class="line"><span class="lineno">  392</span> </div>
-<div class="line"><span class="lineno">  393</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  394</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  395</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  396</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
-<div class="line"><span class="lineno">  397</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
-<div class="line"><span class="lineno">  398</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
-<div class="line"><span class="lineno">  399</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  472</span>{</div>
+<div class="line"><span class="lineno">  473</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  474</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemB = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_B, 1);</div>
+<div class="line"><span class="lineno">  475</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  476</span>    ASSERT_NE(itemB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    OpenTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  479</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  480</span>    SendSetTradeItem(PlayerA, 0, itemB);</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    <span class="comment">// Partner A accepts B&#39;s unchanged empty offer (acceptSeq 1).</span></div>
+<div class="line"><span class="lineno">  483</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  484</span>    ASSERT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    <span class="comment">// B&#39;s in-flight accept for itemA&#39;s sequence (2) arrives after A swapped to itemB (sequence 3).</span></div>
+<div class="line"><span class="lineno">  487</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  488</span>    SendAcceptTrade(PlayerB, 2);</div>
+<div class="line"><span class="lineno">  489</span> </div>
+<div class="line"><span class="lineno">  490</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  491</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  492</span>    EXPECT_FALSE(PlayerB-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  493</span>    EXPECT_TRUE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>));</div>
+<div class="line"><span class="lineno">  494</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerA-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
+<div class="line"><span class="lineno">  495</span>    EXPECT_FALSE(TradePacketCapture::HasStatus(PlayerB-&gt;GetSession(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a1fb6b87ffdd34a81deb40c3a5740fc94">TRADE_STATUS_TRADE_COMPLETE</a>));</div>
+<div class="line"><span class="lineno">  496</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_TRADE_COMPLETE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, <a class="el" href="../../#l03813">TRADE_STATUS_BACK_TO_TRADE</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_TRADE_COMPLETE</a>.</p>
 
 </div>
 </div>
 <a id="aaa4ad9ba77e19df64cd08a01db696821" name="aaa4ad9ba77e19df64cd08a01db696821"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa4ad9ba77e19df64cd08a01db696821">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa4ad9ba77e19df64cd08a01db696821">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -788,46 +958,45 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  529</span>{</div>
-<div class="line"><span class="lineno">  530</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
-<div class="line"><span class="lineno">  531</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  532</span>    PlayerA-&gt;SetMoney(10000);</div>
-<div class="line"><span class="lineno">  533</span> </div>
-<div class="line"><span class="lineno">  534</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
-<div class="line"><span class="lineno">  535</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  536</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  537</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  538</span> </div>
-<div class="line"><span class="lineno">  539</span>    <span class="comment">// Offer mutations and accept/unaccept before target opens the window must be ignored.</span></div>
-<div class="line"><span class="lineno">  540</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
-<div class="line"><span class="lineno">  541</span>    SendSetTradeGold(PlayerA, 500);</div>
-<div class="line"><span class="lineno">  542</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba6159089d2427b05583feb7baa3f7e04d">CMSG_CLEAR_TRADE_ITEM</a>, 1);</div>
-<div class="line"><span class="lineno">  543</span>    clearPkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
-<div class="line"><span class="lineno">  544</span>    PlayerA-&gt;GetSession()-&gt;HandleClearTradeItemOpcode(clearPkt);</div>
-<div class="line"><span class="lineno">  545</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  546</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unacceptPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba199ce03f69858c8936e91a851c30e984">CMSG_UNACCEPT_TRADE</a>, 0);</div>
-<div class="line"><span class="lineno">  547</span>    PlayerA-&gt;GetSession()-&gt;HandleUnacceptTradeOpcode(unacceptPkt);</div>
-<div class="line"><span class="lineno">  548</span> </div>
-<div class="line"><span class="lineno">  549</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetClientStateIndex(), 1u);</div>
-<div class="line"><span class="lineno">  550</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetServerStateIndex(), 1u);</div>
-<div class="line"><span class="lineno">  551</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetMoney(), 0u);</div>
-<div class="line"><span class="lineno">  552</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(0)), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  553</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  554</span>    EXPECT_TRUE(TradePacketCapture::Statuses.empty());</div>
-<div class="line"><span class="lineno">  555</span>    EXPECT_TRUE(TradePacketCapture::Updates.empty());</div>
-<div class="line"><span class="lineno">  556</span> </div>
-<div class="line"><span class="lineno">  557</span>    <span class="comment">// Once target opens the window, sequences start cleanly at 1.</span></div>
-<div class="line"><span class="lineno">  558</span>    SendBeginTrade(PlayerB);</div>
-<div class="line"><span class="lineno">  559</span>    TradePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  560</span>    SendAcceptTrade(PlayerA, 1);</div>
-<div class="line"><span class="lineno">  561</span>    EXPECT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
-<div class="line"><span class="lineno">  562</span>}</div>
-<div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a></div><div class="ttdeci">TradeSlots</div><div class="ttdef"><b>Definition</b> TradeData.h:28</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  626</span>{</div>
+<div class="line"><span class="lineno">  627</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* itemA = AddItemToBackpack(PlayerA, TEST_TRADE_ITEM_ENTRY_A, 1);</div>
+<div class="line"><span class="lineno">  628</span>    ASSERT_NE(itemA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  629</span>    PlayerA-&gt;SetMoney(10000);</div>
+<div class="line"><span class="lineno">  630</span> </div>
+<div class="line"><span class="lineno">  631</span>    SendInitiateTrade(PlayerA, PlayerB);</div>
+<div class="line"><span class="lineno">  632</span>    ASSERT_NE(PlayerA-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  633</span>    ASSERT_NE(PlayerB-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  634</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  635</span> </div>
+<div class="line"><span class="lineno">  636</span>    <span class="comment">// Offer mutations and accept/unaccept before target opens the window must be ignored.</span></div>
+<div class="line"><span class="lineno">  637</span>    SendSetTradeItem(PlayerA, 0, itemA);</div>
+<div class="line"><span class="lineno">  638</span>    SendSetTradeGold(PlayerA, 500);</div>
+<div class="line"><span class="lineno">  639</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba6159089d2427b05583feb7baa3f7e04d">CMSG_CLEAR_TRADE_ITEM</a>, 1);</div>
+<div class="line"><span class="lineno">  640</span>    clearPkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
+<div class="line"><span class="lineno">  641</span>    PlayerA-&gt;GetSession()-&gt;HandleClearTradeItemOpcode(clearPkt);</div>
+<div class="line"><span class="lineno">  642</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  643</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unacceptPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba199ce03f69858c8936e91a851c30e984">CMSG_UNACCEPT_TRADE</a>, 0);</div>
+<div class="line"><span class="lineno">  644</span>    PlayerA-&gt;GetSession()-&gt;HandleUnacceptTradeOpcode(unacceptPkt);</div>
+<div class="line"><span class="lineno">  645</span> </div>
+<div class="line"><span class="lineno">  646</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetClientStateIndex(), 1u);</div>
+<div class="line"><span class="lineno">  647</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetServerStateIndex(), 1u);</div>
+<div class="line"><span class="lineno">  648</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetMoney(), 0u);</div>
+<div class="line"><span class="lineno">  649</span>    EXPECT_EQ(PlayerA-&gt;GetTradeData()-&gt;GetItem(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(0)), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  650</span>    EXPECT_FALSE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  651</span>    EXPECT_TRUE(TradePacketCapture::Statuses.empty());</div>
+<div class="line"><span class="lineno">  652</span>    EXPECT_TRUE(TradePacketCapture::Updates.empty());</div>
+<div class="line"><span class="lineno">  653</span> </div>
+<div class="line"><span class="lineno">  654</span>    <span class="comment">// Once target opens the window, sequences start cleanly at 1.</span></div>
+<div class="line"><span class="lineno">  655</span>    SendBeginTrade(PlayerB);</div>
+<div class="line"><span class="lineno">  656</span>    TradePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  657</span>    SendAcceptTrade(PlayerA, 1);</div>
+<div class="line"><span class="lineno">  658</span>    EXPECT_TRUE(PlayerA-&gt;GetTradeData()-&gt;IsAccepted());</div>
+<div class="line"><span class="lineno">  659</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba199ce03f69858c8936e91a851c30e984"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba199ce03f69858c8936e91a851c30e984">CMSG_UNACCEPT_TRADE</a></div><div class="ttdeci">@ CMSG_UNACCEPT_TRADE</div><div class="ttdef"><b>Definition</b> Opcodes.h:313</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba6159089d2427b05583feb7baa3f7e04d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba6159089d2427b05583feb7baa3f7e04d">CMSG_CLEAR_TRADE_ITEM</a></div><div class="ttdeci">@ CMSG_CLEAR_TRADE_ITEM</div><div class="ttdef"><b>Definition</b> Opcodes.h:316</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00316">CMSG_CLEAR_TRADE_ITEM</a>, <a class="el" href="../../#l00313">CMSG_UNACCEPT_TRADE</a>, <a class="el" href="../../#l00072">TradeData::GetClientStateIndex()</a>, <a class="el" href="../../#l00028">TradeData::GetItem()</a>, <a class="el" href="../../#l00057">TradeData::GetMoney()</a>, <a class="el" href="../../#l00076">TradeData::GetServerStateIndex()</a>, <a class="el" href="../../#l02025">Player::GetSession()</a>, <a class="el" href="../../#l01408">Player::GetTradeData()</a>, <a class="el" href="../../#l00995">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00730">WorldSession::HandleUnacceptTradeOpcode()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, and <a class="el" href="../../#l01650">Player::SetMoney()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00316">CMSG_CLEAR_TRADE_ITEM</a>, <a class="el" href="../../#l00313">CMSG_UNACCEPT_TRADE</a>, <a class="el" href="../../#l00072">TradeData::GetClientStateIndex()</a>, <a class="el" href="../../#l00028">TradeData::GetItem()</a>, <a class="el" href="../../#l00057">TradeData::GetMoney()</a>, <a class="el" href="../../#l00076">TradeData::GetServerStateIndex()</a>, <a class="el" href="../../#l02027">Player::GetSession()</a>, <a class="el" href="../../#l01410">Player::GetTradeData()</a>, <a class="el" href="../../#l00999">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00733">WorldSession::HandleUnacceptTradeOpcode()</a>, <a class="el" href="../../#l00060">TradeData::IsAccepted()</a>, and <a class="el" href="../../#l01652">Player::SetMoney()</a>.</p>
 
 </div>
 </div>
@@ -837,7 +1006,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d8/d61/TradeAcceptChecksTest_8cpp.html">TradeAcceptChecksTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:01:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:22:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

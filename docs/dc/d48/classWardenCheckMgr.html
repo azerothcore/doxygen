@@ -279,13 +279,13 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  212</span>{</div>
-<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size() &lt;= check.CheckId)</div>
-<div class="line"><span class="lineno">  214</span>        <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.resize(check.CheckId + 1);</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>[check.CheckId] = check;</div>
-<div class="line"><span class="lineno">  217</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[pool].push_back(check.CheckId);</div>
-<div class="line"><span class="lineno">  218</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
+<div class="line"><span class="lineno">  214</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size() &lt;= check.CheckId)</div>
+<div class="line"><span class="lineno">  215</span>        <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.resize(check.CheckId + 1);</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>[check.CheckId] = check;</div>
+<div class="line"><span class="lineno">  218</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[pool].push_back(check.CheckId);</div>
+<div class="line"><span class="lineno">  219</span>}</div>
 <div class="ttc" id="aclassWardenCheckMgr_html_aac59e154d81b838f27c577af87b86bd1"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">WardenCheckMgr::CheckStore</a></div><div class="ttdeci">std::vector&lt; WardenCheck &gt; CheckStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:88</div></div>
 <div class="ttc" id="aclassWardenCheckMgr_html_ac1d20dec3028cdff0f475c4aff8af928"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">WardenCheckMgr::CheckIdPool</a></div><div class="ttdeci">std::vector&lt; uint16 &gt; CheckIdPool[MAX_WARDEN_CHECK_TYPES]</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:79</div></div>
 </div><!-- fragment -->
@@ -307,13 +307,13 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  221</span>{</div>
-<div class="line"><span class="lineno">  222</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.clear();</div>
-<div class="line"><span class="lineno">  223</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.clear();</div>
-<div class="line"><span class="lineno">  224</span> </div>
-<div class="line"><span class="lineno">  225</span>    <span class="keywordflow">for</span> (std::vector&lt;uint16&gt;&amp; pool : <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>)</div>
-<div class="line"><span class="lineno">  226</span>        pool.clear();</div>
-<div class="line"><span class="lineno">  227</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  222</span>{</div>
+<div class="line"><span class="lineno">  223</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.clear();</div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.clear();</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="keywordflow">for</span> (std::vector&lt;uint16&gt;&amp; pool : <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>)</div>
+<div class="line"><span class="lineno">  227</span>        pool.clear();</div>
+<div class="line"><span class="lineno">  228</span>}</div>
 <div class="ttc" id="aclassWardenCheckMgr_html_a4f0224b8377827aced304b28fdefbda7"><div class="ttname"><a href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">WardenCheckMgr::CheckResultStore</a></div><div class="ttdeci">std::map&lt; uint32, WardenCheckResult &gt; CheckResultStore</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:89</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00089">CheckResultStore</a>, and <a class="el" href="../../#l00088">CheckStore</a>.</p>
@@ -364,12 +364,12 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
-<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">if</span> (Id &lt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
-<div class="line"><span class="lineno">  232</span>        <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(Id);</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  235</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
+<div class="line"><span class="lineno">  232</span>    <span class="keywordflow">if</span> (Id &lt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
+<div class="line"><span class="lineno">  233</span>        <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(Id);</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  236</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00088">CheckStore</a>.</p>
 
@@ -390,15 +390,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  238</span>{</div>
-<div class="line"><span class="lineno">  239</span>    CheckResultContainer::const_iterator itr = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.find(Id);</div>
-<div class="line"><span class="lineno">  240</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.end())</div>
-<div class="line"><span class="lineno">  241</span>    {</div>
-<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
-<div class="line"><span class="lineno">  243</span>    }</div>
-<div class="line"><span class="lineno">  244</span> </div>
-<div class="line"><span class="lineno">  245</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  246</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  239</span>{</div>
+<div class="line"><span class="lineno">  240</span>    CheckResultContainer::const_iterator itr = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.find(Id);</div>
+<div class="line"><span class="lineno">  241</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>.end())</div>
+<div class="line"><span class="lineno">  242</span>    {</div>
+<div class="line"><span class="lineno">  243</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
+<div class="line"><span class="lineno">  244</span>    }</div>
+<div class="line"><span class="lineno">  245</span> </div>
+<div class="line"><span class="lineno">  246</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  247</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00089">CheckResultStore</a>.</p>
 
@@ -501,81 +501,82 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   86</span>        std::string str         = fields[6].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
 <div class="line"><span class="lineno">   87</span>        std::string comment     = fields[7].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
 <div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>        <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> &amp;wardenCheck = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">   90</span>        wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">Type</a> = checkType;</div>
-<div class="line"><span class="lineno">   91</span>        wardenCheck.CheckId = id;</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>        <span class="comment">// Initialize action with default action from config</span></div>
-<div class="line"><span class="lineno">   94</span>        wardenCheck.Action = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>);</div>
-<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">if</span> (wardenCheck.Action &gt; <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#afa0b1cff6db4dd71ef500011182f2834">MAX_WARDEN_ACTION</a>)</div>
-<div class="line"><span class="lineno">   96</span>        {</div>
-<div class="line"><span class="lineno">   97</span>            wardenCheck.Action = <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>;</div>
-<div class="line"><span class="lineno">   98</span>        }</div>
+<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a> &amp;&amp; str.size() &gt; <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#a005df8388201fb598a4eedfeac422fbc">WARDEN_MAX_LUA_CHECK_LENGTH</a>)</div>
+<div class="line"><span class="lineno">   90</span>        {</div>
+<div class="line"><span class="lineno">   91</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;sql.sql: Found over-long Lua check for Warden check with id {} in `warden_checks`. &quot;</span></div>
+<div class="line"><span class="lineno">   92</span>                <span class="stringliteral">&quot;Max length is {}. Skipped.&quot;</span>, <span class="keywordtype">id</span>, <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#a005df8388201fb598a4eedfeac422fbc">WARDEN_MAX_LUA_CHECK_LENGTH</a>);</div>
+<div class="line"><span class="lineno">   93</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   94</span>        }</div>
+<div class="line"><span class="lineno">   95</span> </div>
+<div class="line"><span class="lineno">   96</span>        <a class="code hl_struct" href="../../db/d29/structWardenCheck.html">WardenCheck</a> &amp;wardenCheck = <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">   97</span>        wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">Type</a> = checkType;</div>
+<div class="line"><span class="lineno">   98</span>        wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a51a0cea0381f2b64e9d240ac39591172">CheckId</a> = id;</div>
 <div class="line"><span class="lineno">   99</span> </div>
-<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a19186939917116389af429c3c658293d">PROC_CHECK</a>)</div>
-<div class="line"><span class="lineno">  101</span>        {</div>
-<div class="line"><span class="lineno">  102</span>            wardenCheck.Address = address;</div>
-<div class="line"><span class="lineno">  103</span>            wardenCheck.Length = length;</div>
-<div class="line"><span class="lineno">  104</span>        }</div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>        <span class="comment">// PROC_CHECK support missing</span></div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2ab22116b6a319b5c4ad88eaf90291090b">MPQ_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2adc2e09d27e8f622121d11ba931c4ff77">MODULE_CHECK</a>)</div>
+<div class="line"><span class="lineno">  100</span>        <span class="comment">// Initialize action with default action from config</span></div>
+<div class="line"><span class="lineno">  101</span>        wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">Action</a> = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aec3a59266bdaf51d0f9c604741b8d0b7">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>);</div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">if</span> (wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">Action</a> &gt; <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#afa0b1cff6db4dd71ef500011182f2834">MAX_WARDEN_ACTION</a>)</div>
+<div class="line"><span class="lineno">  103</span>        {</div>
+<div class="line"><span class="lineno">  104</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">Action</a> = <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>;</div>
+<div class="line"><span class="lineno">  105</span>        }</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a19186939917116389af429c3c658293d">PROC_CHECK</a>)</div>
 <div class="line"><span class="lineno">  108</span>        {</div>
-<div class="line"><span class="lineno">  109</span>            wardenCheck.Str = str;</div>
-<div class="line"><span class="lineno">  110</span>        }</div>
-<div class="line"><span class="lineno">  111</span> </div>
-<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2ab22116b6a319b5c4ad88eaf90291090b">MPQ_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a>)</div>
-<div class="line"><span class="lineno">  113</span>        {</div>
-<div class="line"><span class="lineno">  114</span>            <a class="code hl_struct" href="../../d4/d5d/structWardenCheckResult.html">WardenCheckResult</a> wr;</div>
-<div class="line"><span class="lineno">  115</span>            wr.<a class="code hl_variable" href="../../d4/d5d/structWardenCheckResult.html#afcac99b5c5e876f3da1a72c1063c465f">Result</a>.<a class="code hl_function" href="../../d4/d8a/classBigNumber.html#afeefbcfb38816531e8b4879be770f730">SetHexStr</a>(checkResult.c_str());</div>
-<div class="line"><span class="lineno">  116</span>            <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>[id] = wr;</div>
+<div class="line"><span class="lineno">  109</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#aaae2d4fd576f3eeb40c1413d54802345">Address</a> = address;</div>
+<div class="line"><span class="lineno">  110</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#abe0249d9550042e696eb74edf06aaec8">Length</a> = length;</div>
+<div class="line"><span class="lineno">  111</span>        }</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>        <span class="comment">// PROC_CHECK support missing</span></div>
+<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2ab22116b6a319b5c4ad88eaf90291090b">MPQ_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2adc2e09d27e8f622121d11ba931c4ff77">MODULE_CHECK</a>)</div>
+<div class="line"><span class="lineno">  115</span>        {</div>
+<div class="line"><span class="lineno">  116</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a1fc1eba87b344d4681498aafcaa496cb">Str</a> = str;</div>
 <div class="line"><span class="lineno">  117</span>        }</div>
 <div class="line"><span class="lineno">  118</span> </div>
-<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">if</span> (comment.empty())</div>
-<div class="line"><span class="lineno">  120</span>            wardenCheck.Comment = <span class="stringliteral">&quot;Undocumented Check&quot;</span>;</div>
-<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  122</span>            wardenCheck.Comment = comment;</div>
-<div class="line"><span class="lineno">  123</span> </div>
-<div class="line"><span class="lineno">  124</span>        <span class="comment">// Prepare check pools</span></div>
-<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">switch</span> (checkType)</div>
-<div class="line"><span class="lineno">  126</span>        {</div>
-<div class="line"><span class="lineno">  127</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a>:</div>
-<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2adc2e09d27e8f622121d11ba931c4ff77">MODULE_CHECK</a>:</div>
-<div class="line"><span class="lineno">  129</span>            {</div>
-<div class="line"><span class="lineno">  130</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0a3a995022793f145e1eb48b42d3aadfb3">WARDEN_CHECK_MEM_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  131</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  132</span>            }</div>
-<div class="line"><span class="lineno">  133</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>:</div>
-<div class="line"><span class="lineno">  134</span>            {</div>
-<div class="line"><span class="lineno">  135</span>                <span class="keywordflow">if</span> (wardenCheck.Length &gt; <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#a005df8388201fb598a4eedfeac422fbc">WARDEN_MAX_LUA_CHECK_LENGTH</a>)</div>
-<div class="line"><span class="lineno">  136</span>                {</div>
-<div class="line"><span class="lineno">  137</span>                    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;sql.sql: Found over-long Lua check for Warden check with id {} in `warden_checks`. Max length is {}. Skipped.&quot;</span>, <span class="keywordtype">id</span>, <a class="code hl_variable" href="../../db/d90/WardenCheckMgr_8h.html#a005df8388201fb598a4eedfeac422fbc">WARDEN_MAX_LUA_CHECK_LENGTH</a>);</div>
-<div class="line"><span class="lineno">  138</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  139</span>                }</div>
-<div class="line"><span class="lineno">  140</span> </div>
-<div class="line"><span class="lineno">  141</span>                std::string str2 = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{:04}&quot;</span>, <span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  142</span>                <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(str2.size() == 4);</div>
-<div class="line"><span class="lineno">  143</span>                std::copy(str2.begin(), str2.end(), wardenCheck.IdStr.begin());</div>
-<div class="line"><span class="lineno">  144</span> </div>
-<div class="line"><span class="lineno">  145</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0a78405e80a7b4bf4186706d64389e96af">WARDEN_CHECK_LUA_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  146</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  147</span>            }</div>
-<div class="line"><span class="lineno">  148</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  149</span>            {</div>
-<div class="line"><span class="lineno">  150</span>                <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a>)</div>
-<div class="line"><span class="lineno">  151</span>                    wardenCheck.Data.SetHexStr(data.c_str());</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0ab3ea81385a6db9185a94c0715749ffe2">WARDEN_CHECK_OTHER_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  154</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  155</span>            }</div>
-<div class="line"><span class="lineno">  156</span>        }</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>        ++count;</div>
-<div class="line"><span class="lineno">  159</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  160</span> </div>
-<div class="line"><span class="lineno">  161</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} warden checks.&quot;</span>, count);</div>
-<div class="line"><span class="lineno">  162</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  163</span>}</div>
+<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2ab22116b6a319b5c4ad88eaf90291090b">MPQ_CHECK</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a>)</div>
+<div class="line"><span class="lineno">  120</span>        {</div>
+<div class="line"><span class="lineno">  121</span>            <a class="code hl_struct" href="../../d4/d5d/structWardenCheckResult.html">WardenCheckResult</a> wr;</div>
+<div class="line"><span class="lineno">  122</span>            wr.<a class="code hl_variable" href="../../d4/d5d/structWardenCheckResult.html#afcac99b5c5e876f3da1a72c1063c465f">Result</a>.<a class="code hl_function" href="../../d4/d8a/classBigNumber.html#afeefbcfb38816531e8b4879be770f730">SetHexStr</a>(checkResult.c_str());</div>
+<div class="line"><span class="lineno">  123</span>            <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#a4f0224b8377827aced304b28fdefbda7">CheckResultStore</a>[id] = wr;</div>
+<div class="line"><span class="lineno">  124</span>        }</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">if</span> (comment.empty())</div>
+<div class="line"><span class="lineno">  127</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a> = <span class="stringliteral">&quot;Undocumented Check&quot;</span>;</div>
+<div class="line"><span class="lineno">  128</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  129</span>            wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">Comment</a> = comment;</div>
+<div class="line"><span class="lineno">  130</span> </div>
+<div class="line"><span class="lineno">  131</span>        <span class="comment">// Prepare check pools</span></div>
+<div class="line"><span class="lineno">  132</span>        <span class="keywordflow">switch</span> (checkType)</div>
+<div class="line"><span class="lineno">  133</span>        {</div>
+<div class="line"><span class="lineno">  134</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2aba449b452d425f871a9c01be028b5074">MEM_CHECK</a>:</div>
+<div class="line"><span class="lineno">  135</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2adc2e09d27e8f622121d11ba931c4ff77">MODULE_CHECK</a>:</div>
+<div class="line"><span class="lineno">  136</span>            {</div>
+<div class="line"><span class="lineno">  137</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0a3a995022793f145e1eb48b42d3aadfb3">WARDEN_CHECK_MEM_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  138</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  139</span>            }</div>
+<div class="line"><span class="lineno">  140</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a88364ba9c51997e2baa92428922caada">LUA_EVAL_CHECK</a>:</div>
+<div class="line"><span class="lineno">  141</span>            {</div>
+<div class="line"><span class="lineno">  142</span>                std::string str2 = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{:04}&quot;</span>, <span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  143</span>                <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(str2.size() == 4);</div>
+<div class="line"><span class="lineno">  144</span>                std::copy(str2.begin(), str2.end(), wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a15ecbc1a6582666a14423fa157d2fb84">IdStr</a>.begin());</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0a78405e80a7b4bf4186706d64389e96af">WARDEN_CHECK_LUA_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  147</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  148</span>            }</div>
+<div class="line"><span class="lineno">  149</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  150</span>            {</div>
+<div class="line"><span class="lineno">  151</span>                <span class="keywordflow">if</span> (checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a331b64b77a83e62b070746aab1ea995f">PAGE_CHECK_A</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a366d33d737ecb1b63b92e5c4fc13ed87">PAGE_CHECK_B</a> || checkType == <a class="code hl_enumvalue" href="../../d7/dc7/Warden_8h.html#a7598131f87414a66259189a0518ca6f2a2b63e52f1c3146183a59fffa98919c93">DRIVER_CHECK</a>)</div>
+<div class="line"><span class="lineno">  152</span>                    wardenCheck.<a class="code hl_variable" href="../../db/d29/structWardenCheck.html#a962795028d40645fe67e4290ea64b10b">Data</a>.<a class="code hl_function" href="../../d4/d8a/classBigNumber.html#afeefbcfb38816531e8b4879be770f730">SetHexStr</a>(data.c_str());</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>                <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#ac1d20dec3028cdff0f475c4aff8af928">CheckIdPool</a>[<a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#ad353d1b1b229bf72b97440ac296da2f0ab3ea81385a6db9185a94c0715749ffe2">WARDEN_CHECK_OTHER_TYPE</a>].push_back(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  155</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  156</span>            }</div>
+<div class="line"><span class="lineno">  157</span>        }</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>        ++count;</div>
+<div class="line"><span class="lineno">  160</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} warden checks.&quot;</span>, count);</div>
+<div class="line"><span class="lineno">  163</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  164</span>}</div>
 <div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:27</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_afa9a6509f9913c9c7dd3081523badd7c"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#afa9a6509f9913c9c7dd3081523badd7c">WorldDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; WorldDatabaseConnection &gt; WorldDatabase</div><div class="ttdoc">Accessor to the world database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:20</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
@@ -608,9 +609,17 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="astructWardenCheckResult_html"><div class="ttname"><a href="../../d4/d5d/structWardenCheckResult.html">WardenCheckResult</a></div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:59</div></div>
 <div class="ttc" id="astructWardenCheckResult_html_afcac99b5c5e876f3da1a72c1063c465f"><div class="ttname"><a href="../../d4/d5d/structWardenCheckResult.html#afcac99b5c5e876f3da1a72c1063c465f">WardenCheckResult::Result</a></div><div class="ttdeci">BigNumber Result</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:60</div></div>
 <div class="ttc" id="astructWardenCheck_html"><div class="ttname"><a href="../../db/d29/structWardenCheck.html">WardenCheck</a></div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:44</div></div>
+<div class="ttc" id="astructWardenCheck_html_a0aba96ac9e7af155a1d9bdf120afae25"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a0aba96ac9e7af155a1d9bdf120afae25">WardenCheck::Action</a></div><div class="ttdeci">uint32 Action</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:53</div></div>
+<div class="ttc" id="astructWardenCheck_html_a15ecbc1a6582666a14423fa157d2fb84"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a15ecbc1a6582666a14423fa157d2fb84">WardenCheck::IdStr</a></div><div class="ttdeci">std::array&lt; char, 4 &gt; IdStr</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:52</div></div>
+<div class="ttc" id="astructWardenCheck_html_a1fc1eba87b344d4681498aafcaa496cb"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a1fc1eba87b344d4681498aafcaa496cb">WardenCheck::Str</a></div><div class="ttdeci">std::string Str</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:49</div></div>
+<div class="ttc" id="astructWardenCheck_html_a51a0cea0381f2b64e9d240ac39591172"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a51a0cea0381f2b64e9d240ac39591172">WardenCheck::CheckId</a></div><div class="ttdeci">uint16 CheckId</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:51</div></div>
+<div class="ttc" id="astructWardenCheck_html_a6abdb409f49751b2f6aa8df88c349ba2"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a6abdb409f49751b2f6aa8df88c349ba2">WardenCheck::Comment</a></div><div class="ttdeci">std::string Comment</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:50</div></div>
+<div class="ttc" id="astructWardenCheck_html_a962795028d40645fe67e4290ea64b10b"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#a962795028d40645fe67e4290ea64b10b">WardenCheck::Data</a></div><div class="ttdeci">BigNumber Data</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:46</div></div>
+<div class="ttc" id="astructWardenCheck_html_aaae2d4fd576f3eeb40c1413d54802345"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#aaae2d4fd576f3eeb40c1413d54802345">WardenCheck::Address</a></div><div class="ttdeci">uint32 Address</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:47</div></div>
+<div class="ttc" id="astructWardenCheck_html_abe0249d9550042e696eb74edf06aaec8"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#abe0249d9550042e696eb74edf06aaec8">WardenCheck::Length</a></div><div class="ttdeci">uint8 Length</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:48</div></div>
 <div class="ttc" id="astructWardenCheck_html_aca31cdb700dca4801dfa514812639c70"><div class="ttname"><a href="../../db/d29/structWardenCheck.html#aca31cdb700dca4801dfa514812639c70">WardenCheck::Type</a></div><div class="ttdeci">uint8 Type</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00089">CheckResultStore</a>, <a class="el" href="../../#l00088">CheckStore</a>, <a class="el" href="../../#l00355">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00112">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00054">DRIVER_CHECK</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00032">MAX_WARDEN_ACTION</a>, <a class="el" href="../../#l00049">MEM_CHECK</a>, <a class="el" href="../../#l00057">MODULE_CHECK</a>, <a class="el" href="../../#l00052">MPQ_CHECK</a>, <a class="el" href="../../#l00050">PAGE_CHECK_A</a>, <a class="el" href="../../#l00051">PAGE_CHECK_B</a>, <a class="el" href="../../#l00056">PROC_CHECK</a>, <a class="el" href="../../#l00060">WardenCheckResult::Result</a>, <a class="el" href="../../#l00065">BigNumber::SetHexStr()</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00045">WardenCheck::Type</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00037">WARDEN_CHECK_LUA_TYPE</a>, <a class="el" href="../../#l00036">WARDEN_CHECK_MEM_TYPE</a>, <a class="el" href="../../#l00038">WARDEN_CHECK_OTHER_TYPE</a>, <a class="el" href="../../#l00056">WARDEN_MAX_LUA_CHECK_LENGTH</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">WardenCheck::Action</a>, <a class="el" href="../../#l00047">WardenCheck::Address</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00051">WardenCheck::CheckId</a>, <a class="el" href="../../#l00079">CheckIdPool</a>, <a class="el" href="../../#l00089">CheckResultStore</a>, <a class="el" href="../../#l00088">CheckStore</a>, <a class="el" href="../../#l00050">WardenCheck::Comment</a>, <a class="el" href="../../#l00355">CONFIG_WARDEN_CLIENT_FAIL_ACTION</a>, <a class="el" href="../../#l00112">CONFIG_WARDEN_ENABLED</a>, <a class="el" href="../../#l00046">WardenCheck::Data</a>, <a class="el" href="../../#l00054">DRIVER_CHECK</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00052">WardenCheck::IdStr</a>, <a class="el" href="../../#l00048">WardenCheck::Length</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00154">LOG_INFO</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, <a class="el" href="../../#l00053">LUA_EVAL_CHECK</a>, <a class="el" href="../../#l00032">MAX_WARDEN_ACTION</a>, <a class="el" href="../../#l00049">MEM_CHECK</a>, <a class="el" href="../../#l00057">MODULE_CHECK</a>, <a class="el" href="../../#l00052">MPQ_CHECK</a>, <a class="el" href="../../#l00050">PAGE_CHECK_A</a>, <a class="el" href="../../#l00051">PAGE_CHECK_B</a>, <a class="el" href="../../#l00056">PROC_CHECK</a>, <a class="el" href="../../#l00060">WardenCheckResult::Result</a>, <a class="el" href="../../#l00065">BigNumber::SetHexStr()</a>, <a class="el" href="../../#l00049">WardenCheck::Str</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l00045">WardenCheck::Type</a>, <a class="el" href="../../#l00029">WARDEN_ACTION_BAN</a>, <a class="el" href="../../#l00037">WARDEN_CHECK_LUA_TYPE</a>, <a class="el" href="../../#l00036">WARDEN_CHECK_MEM_TYPE</a>, <a class="el" href="../../#l00038">WARDEN_CHECK_OTHER_TYPE</a>, <a class="el" href="../../#l00056">WARDEN_MAX_LUA_CHECK_LENGTH</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 </div>
 </div>
@@ -628,50 +637,50 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
-<div class="line"><span class="lineno">  167</span>    <span class="comment">// Check if Warden is enabled by config before loading anything</span></div>
-<div class="line"><span class="lineno">  168</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ab80c7b8fe3f2967f24799a6d8dee10ef">CONFIG_WARDEN_ENABLED</a>))</div>
-<div class="line"><span class="lineno">  169</span>    {</div>
-<div class="line"><span class="lineno">  170</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Warden disabled, loading check overrides skipped.&quot;</span>);</div>
-<div class="line"><span class="lineno">  171</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  173</span>    }</div>
-<div class="line"><span class="lineno">  174</span> </div>
-<div class="line"><span class="lineno">  175</span>    <span class="comment">//                                                      0        1</span></div>
-<div class="line"><span class="lineno">  176</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT wardenId, action FROM warden_action&quot;</span>);</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  179</span>    {</div>
-<div class="line"><span class="lineno">  180</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Warden action overrides. DB table `warden_action` is empty!&quot;</span>);</div>
-<div class="line"><span class="lineno">  181</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  182</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  183</span>    }</div>
-<div class="line"><span class="lineno">  184</span> </div>
-<div class="line"><span class="lineno">  185</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  188</span>    {</div>
-<div class="line"><span class="lineno">  189</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  190</span> </div>
-<div class="line"><span class="lineno">  191</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> checkId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;();</div>
-<div class="line"><span class="lineno">  192</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>  action  = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>        <span class="comment">// Check if action value is in range (0-2, see WardenActions enum)</span></div>
-<div class="line"><span class="lineno">  195</span>        <span class="keywordflow">if</span> (action &gt; <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>)</div>
-<div class="line"><span class="lineno">  196</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Warden check override action out of range (ID: {}, action: {})&quot;</span>, checkId, action);</div>
-<div class="line"><span class="lineno">  197</span>        <span class="comment">// Check if check actually exists before accessing the CheckStore vector</span></div>
-<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (checkId &gt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
-<div class="line"><span class="lineno">  199</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Warden check action override for non-existing check (ID: {}, action: {}), skipped&quot;</span>, checkId, action);</div>
-<div class="line"><span class="lineno">  200</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  201</span>        {</div>
-<div class="line"><span class="lineno">  202</span>            <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(checkId).Action = <a class="code hl_enumeration" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a>(action);</div>
-<div class="line"><span class="lineno">  203</span>            ++count;</div>
-<div class="line"><span class="lineno">  204</span>        }</div>
-<div class="line"><span class="lineno">  205</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  206</span> </div>
-<div class="line"><span class="lineno">  207</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} warden action overrides.&quot;</span>, count);</div>
-<div class="line"><span class="lineno">  208</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  209</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
+<div class="line"><span class="lineno">  168</span>    <span class="comment">// Check if Warden is enabled by config before loading anything</span></div>
+<div class="line"><span class="lineno">  169</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ab80c7b8fe3f2967f24799a6d8dee10ef">CONFIG_WARDEN_ENABLED</a>))</div>
+<div class="line"><span class="lineno">  170</span>    {</div>
+<div class="line"><span class="lineno">  171</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Warden disabled, loading check overrides skipped.&quot;</span>);</div>
+<div class="line"><span class="lineno">  172</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  174</span>    }</div>
+<div class="line"><span class="lineno">  175</span> </div>
+<div class="line"><span class="lineno">  176</span>    <span class="comment">//                                                      0        1</span></div>
+<div class="line"><span class="lineno">  177</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT wardenId, action FROM warden_action&quot;</span>);</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  180</span>    {</div>
+<div class="line"><span class="lineno">  181</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Warden action overrides. DB table `warden_action` is empty!&quot;</span>);</div>
+<div class="line"><span class="lineno">  182</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  183</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  184</span>    }</div>
+<div class="line"><span class="lineno">  185</span> </div>
+<div class="line"><span class="lineno">  186</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  189</span>    {</div>
+<div class="line"><span class="lineno">  190</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> checkId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;();</div>
+<div class="line"><span class="lineno">  193</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>  action  = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>        <span class="comment">// Check if action value is in range (0-2, see WardenActions enum)</span></div>
+<div class="line"><span class="lineno">  196</span>        <span class="keywordflow">if</span> (action &gt; <a class="code hl_enumvalue" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0">WARDEN_ACTION_BAN</a>)</div>
+<div class="line"><span class="lineno">  197</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Warden check override action out of range (ID: {}, action: {})&quot;</span>, checkId, action);</div>
+<div class="line"><span class="lineno">  198</span>        <span class="comment">// Check if check actually exists before accessing the CheckStore vector</span></div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (checkId &gt; <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.size())</div>
+<div class="line"><span class="lineno">  200</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;warden&quot;</span>, <span class="stringliteral">&quot;Warden check action override for non-existing check (ID: {}, action: {}), skipped&quot;</span>, checkId, action);</div>
+<div class="line"><span class="lineno">  201</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  202</span>        {</div>
+<div class="line"><span class="lineno">  203</span>            <a class="code hl_variable" href="../../dc/d48/classWardenCheckMgr.html#aac59e154d81b838f27c577af87b86bd1">CheckStore</a>.at(checkId).Action = <a class="code hl_enumeration" href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a>(action);</div>
+<div class="line"><span class="lineno">  204</span>            ++count;</div>
+<div class="line"><span class="lineno">  205</span>        }</div>
+<div class="line"><span class="lineno">  206</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} warden action overrides.&quot;</span>, count);</div>
+<div class="line"><span class="lineno">  209</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  210</span>}</div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aWardenCheckMgr_8h_html_acd25f1c729cc9c78338c6bc117dcd5e1"><div class="ttname"><a href="../../db/d90/WardenCheckMgr_8h.html#acd25f1c729cc9c78338c6bc117dcd5e1">WardenActions</a></div><div class="ttdeci">WardenActions</div><div class="ttdef"><b>Definition</b> WardenCheckMgr.h:26</div></div>
 </div><!-- fragment -->
@@ -692,7 +701,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00211">AddCheckForTest()</a>, <a class="el" href="../../#l00220">ClearChecksForTest()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00212">AddCheckForTest()</a>, <a class="el" href="../../#l00221">ClearChecksForTest()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
 
 </div>
 </div>
@@ -716,7 +725,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00220">ClearChecksForTest()</a>, <a class="el" href="../../#l00237">GetWardenResultById()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00221">ClearChecksForTest()</a>, <a class="el" href="../../#l00238">GetWardenResultById()</a>, and <a class="el" href="../../#l00040">LoadWardenChecks()</a>.</p>
 
 </div>
 </div>
@@ -740,7 +749,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00211">AddCheckForTest()</a>, <a class="el" href="../../#l00220">ClearChecksForTest()</a>, <a class="el" href="../../#l00075">GetMaxValidCheckId()</a>, <a class="el" href="../../#l00229">GetWardenDataById()</a>, <a class="el" href="../../#l00040">LoadWardenChecks()</a>, and <a class="el" href="../../#l00165">LoadWardenOverrides()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00212">AddCheckForTest()</a>, <a class="el" href="../../#l00221">ClearChecksForTest()</a>, <a class="el" href="../../#l00075">GetMaxValidCheckId()</a>, <a class="el" href="../../#l00230">GetWardenDataById()</a>, <a class="el" href="../../#l00040">LoadWardenChecks()</a>, and <a class="el" href="../../#l00166">LoadWardenOverrides()</a>.</p>
 
 </div>
 </div>
@@ -754,7 +763,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/d48/classWardenCheckMgr.html">WardenCheckMgr</a></li>
-    <li class="footer">Generated on Mon Dec 21 2026 14:02:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 22 2026 13:23:57 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
