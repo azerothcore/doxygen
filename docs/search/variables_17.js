@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['w_0',['w',['../dc/dc7/structQuaternion.html#adc2e55b935dcc2daefd60739bdb31cec',1,'Quaternion::W'],['../db/df4/structTransportRotationEntry.html#a4158a2babefbf4e148a64fe16bf113f6',1,'TransportRotationEntry::W'],['../dc/d84/structQuaternionData.html#a1f5567b478ebb94161786c85a29ad66a',1,'QuaternionData::w']]],
+  ['w_0',['w',['../db/df4/structTransportRotationEntry.html#a4158a2babefbf4e148a64fe16bf113f6',1,'TransportRotationEntry::W'],['../dc/d84/structQuaternionData.html#a1f5567b478ebb94161786c85a29ad66a',1,'QuaternionData::w'],['../dc/dc7/structQuaternion.html#adc2e55b935dcc2daefd60739bdb31cec',1,'Quaternion::W']]],
   ['waittime_1',['waitTime',['../da/d5e/structlfg_1_1LfgQueueStatusData.html#aa794f234bf93e66916f7eadb986f17ef',1,'lfg::LfgQueueStatusData']]],
   ['waittimeavg_2',['waitTimeAvg',['../da/d5e/structlfg_1_1LfgQueueStatusData.html#af44b91dd7ddfb702662663f989f026fc',1,'lfg::LfgQueueStatusData']]],
   ['waittimedps_3',['waitTimeDps',['../da/d5e/structlfg_1_1LfgQueueStatusData.html#aa95e69bcfb84de1d37bc7ff1a4ece8bf',1,'lfg::LfgQueueStatusData']]],
@@ -35,7 +35,7 @@ var searchData=
   ['wave_32',['Wave',['../d2/d19/structnpc__twiggy__flathead_1_1npc__twiggy__flatheadAI.html#a5a38a9a8da1b9cd03e800fcd90e38d1a',1,'npc_twiggy_flathead::npc_twiggy_flatheadAI']]],
   ['wave_5finterval_33',['WAVE_INTERVAL',['../de/da6/zone__dragonblight_8cpp.html#aac3b8f0f3ffb5c2af444ec1f97d4816f',1,'zone_dragonblight.cpp']]],
   ['wavechances_34',['WaveChances',['../d6/d81/zone__icecrown_8cpp.html#ae40705bb69c38bbfb24daddb83e5a82b',1,'zone_icecrown.cpp']]],
-  ['wavecount_35',['wavecount',['../df/d6e/structboss__gothik_1_1boss__gothikAI.html#a4ed9dfac7e4d22fcb1f8396ca1318073',1,'boss_gothik::boss_gothikAI::waveCount'],['../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e',1,'npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveCount'],['../d3/d8e/structnpc__anachronos__quest__trigger_1_1npc__anachronos__quest__triggerAI.html#ac3a32a11e5f99d081371c49363509deb',1,'npc_anachronos_quest_trigger::npc_anachronos_quest_triggerAI::WaveCount']]],
+  ['wavecount_35',['wavecount',['../d9/dac/structnpc__lord__illidan__stormrage_1_1npc__lord__illidan__stormrageAI.html#abdd03400f582e9477bb376e2b34e7a0e',1,'npc_lord_illidan_stormrage::npc_lord_illidan_stormrageAI::WaveCount'],['../d3/d8e/structnpc__anachronos__quest__trigger_1_1npc__anachronos__quest__triggerAI.html#ac3a32a11e5f99d081371c49363509deb',1,'npc_anachronos_quest_trigger::npc_anachronos_quest_triggerAI::WaveCount'],['../df/d6e/structboss__gothik_1_1boss__gothikAI.html#a4ed9dfac7e4d22fcb1f8396ca1318073',1,'boss_gothik::boss_gothikAI::waveCount']]],
   ['wavegroupid_36',['waveGroupId',['../d2/df9/structnpc__arthas_1_1npc__arthasAI.html#a552bf13e89cb6f5fe9a79c596a3d7b99',1,'npc_arthas::npc_arthasAI']]],
   ['waveid_37',['waveid',['../d1/d07/structnpc__muglash_1_1npc__muglashAI.html#a06c0af398e53b5ea6bfd6fa80256f845',1,'npc_muglash::npc_muglashAI::waveId'],['../d2/ddb/structPyramidEventData.html#a09b48f7f6da7e203ed50a8abc7f24e56',1,'PyramidEventData::waveID']]],
   ['wavekillcount_38',['waveKillCount',['../d2/df9/structnpc__arthas_1_1npc__arthasAI.html#a37d5ead96159ee03d31a2ac3bcf955de',1,'npc_arthas::npc_arthasAI']]],
@@ -131,7 +131,7 @@ var searchData=
   ['worldmapoverlayentryfmt_128',['WorldMapOverlayEntryfmt',['../d8/dd6/DBCfmt_8h.html#ab0eaceb243d0f66908b69a408e41ac3a',1,'DBCfmt.h']]],
   ['worldmock_5f_129',['worldmock_',['../dd/d7c/classLowLevelsMinPlayersOverrideTest.html#a87098b65420dc95aa878a9a4b15490b5',1,'LowLevelsMinPlayersOverrideTest::worldMock_'],['../d8/d32/classPendingInvitesCountTest.html#ac6ad2964fa458f5d3484792a563c6a69',1,'PendingInvitesCountTest::worldMock_']]],
   ['worldrotation_130',['WorldRotation',['../de/d1c/classGameObject.html#a783520d842e4147f88945f4d04ee0d6c',1,'GameObject']]],
-  ['worldstate_131',['worldstate',['../d9/d28/structAreaPOIEntry.html#a9d745d26316726c861cc5a242f6a4f57',1,'AreaPOIEntry::worldState'],['../d2/d3e/structWintergraspBuildingSpawnData.html#a4b4881aba2d297e125443f0c8ccab618',1,'WintergraspBuildingSpawnData::WorldState'],['../d0/dbb/structWGWorkshopData.html#a342ef087df4f9326952728c2192a3da3',1,'WGWorkshopData::worldstate']]],
+  ['worldstate_131',['worldstate',['../d2/d3e/structWintergraspBuildingSpawnData.html#a4b4881aba2d297e125443f0c8ccab618',1,'WintergraspBuildingSpawnData::WorldState'],['../d0/dbb/structWGWorkshopData.html#a342ef087df4f9326952728c2192a3da3',1,'WGWorkshopData::worldstate'],['../d9/d28/structAreaPOIEntry.html#a9d745d26316726c861cc5a242f6a4f57',1,'AreaPOIEntry::worldState']]],
   ['worldstate1_132',['worldState1',['../dd/d3b/structGameObjectTemplate.html#afc807e66fd487510edaa21cfa5930e5e',1,'GameObjectTemplate']]],
   ['worldstate2_133',['worldstate2',['../dd/d3b/structGameObjectTemplate.html#a08af1aef620d8dfa8c1ec9566f6c746e',1,'GameObjectTemplate']]],
   ['worldstate3_134',['worldstate3',['../dd/d3b/structGameObjectTemplate.html#a050e002c4a6bf7eb71ea6027587db6ac',1,'GameObjectTemplate']]],

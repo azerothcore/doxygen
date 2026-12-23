@@ -71,6 +71,7 @@ var classChatHandler =
     [ "SendWorldTextOptional", "d6/d38/classChatHandler.html#a24baacb6556d36625df4be583b8d675f", null ],
     [ "SetSentErrorMessage", "d6/d38/classChatHandler.html#aaabf84568161763e66bf375c14f100c5", null ],
     [ "TrimTrailingIncompleteUtf8", "d6/d38/classChatHandler.html#a47871f18b5aaffee29f3b8deaee340bd", null ],
+    [ "UseSessionOf", "d6/d38/classChatHandler.html#a2d214d1900eac93f34d33fab64faa0d5", null ],
     [ "m_session", "d6/d38/classChatHandler.html#a7d91e1a37684e5794dd8cec360555ad4", null ],
     [ "sentErrorMessage", "d6/d38/classChatHandler.html#ac3950d97f94ebc522133ea4a254924ca", null ]
 ];

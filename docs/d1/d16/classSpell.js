@@ -36,7 +36,7 @@ var classSpell =
     [ "CanOpenLock", "d1/d16/classSpell.html#a371faf13dbf7a8bdeb9624c76df1cb9f", null ],
     [ "cast", "d1/d16/classSpell.html#a1c2c59eb34d0bd66300708cdedd83805", null ],
     [ "CheckCast", "d1/d16/classSpell.html#ad881b64f25523dcc660475e7c0180e5e", null ],
-    [ "CheckCasterAuras", "d1/d16/classSpell.html#ab37e8ef4d45dab98c1004b5cce154654", null ],
+    [ "CheckCasterAuras", "d1/d16/classSpell.html#a9ae09c9e8cb58401ddca2fa025a42d77", null ],
     [ "CheckDst", "d1/d16/classSpell.html#a008f1f0412e0e017fd6a4891f5f56562", null ],
     [ "CheckEffectExecuteData", "d1/d16/classSpell.html#a1a56efb039da71c3aebbde66c66d66cb", null ],
     [ "CheckEffectTarget", "d1/d16/classSpell.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77", null ],

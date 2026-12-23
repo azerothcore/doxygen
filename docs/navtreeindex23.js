@@ -1,5 +1,8 @@
 var NAVTREEINDEX23 =
 {
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6afb2f70eb1f6da7d3fde623dc94304bcd":[8,0,0,0,1,3,2,1,3,6,6,7],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6afba753ad41eca923af6245603dd0c380":[8,0,0,0,1,3,2,1,3,6,6,1],
+"d0/df1/boss__majordomo__executus_8cpp.html#a4ec2269bdb7fdf4d7103f1163f5bbc1c":[8,0,0,0,1,3,2,1,3,6,13],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5469eeae4a6e1b44cc2f9fd5219c0206":[8,0,0,0,1,3,2,1,3,6,10],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298c":[8,0,0,0,1,3,2,1,3,6,7],
 "d0/df1/boss__majordomo__executus_8cpp.html#a5bd342133be8c2137b831460acc9298ca14c2f56b8440f5f5fb81fe6be2aeb5d3":[8,0,0,0,1,3,2,1,3,6,7,14],
@@ -56,13 +59,13 @@ var NAVTREEINDEX23 =
 "d0/df1/boss__majordomo__executus_8cpp.html#af60e00b78607064c5be6aa9397ea49c1affd3c84e0ccaed269d8341ed36866de5":[8,0,0,0,1,3,2,1,3,6,5,6],
 "d0/df2/instance__wailing__caverns_8cpp.html":[8,0,0,0,1,3,4,10,0],
 "d0/df2/instance__wailing__caverns_8cpp.html#a67427453c8ec357648c276eaed523225":[8,0,0,0,1,3,4,10,0,2],
-"d0/df2/structSummonPropertiesEntry.html":[7,0,4623],
-"d0/df2/structSummonPropertiesEntry.html#a24449c3e3fd89ae3dbe4be3f64248115":[7,0,4623,4],
-"d0/df2/structSummonPropertiesEntry.html#a4876df0f9a92e10634b7bc0b389ade00":[7,0,4623,1],
-"d0/df2/structSummonPropertiesEntry.html#a8b41ed573eae71196664a61bac83fe3e":[7,0,4623,2],
-"d0/df2/structSummonPropertiesEntry.html#aa1cbad19aaa973e21fdbd74cec5119f6":[7,0,4623,5],
-"d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d":[7,0,4623,0],
-"d0/df2/structSummonPropertiesEntry.html#ae0b89d5ae5f82b4f807a2f8dbbec351a":[7,0,4623,3],
+"d0/df2/structSummonPropertiesEntry.html":[7,0,4624],
+"d0/df2/structSummonPropertiesEntry.html#a24449c3e3fd89ae3dbe4be3f64248115":[7,0,4624,4],
+"d0/df2/structSummonPropertiesEntry.html#a4876df0f9a92e10634b7bc0b389ade00":[7,0,4624,1],
+"d0/df2/structSummonPropertiesEntry.html#a8b41ed573eae71196664a61bac83fe3e":[7,0,4624,2],
+"d0/df2/structSummonPropertiesEntry.html#aa1cbad19aaa973e21fdbd74cec5119f6":[7,0,4624,5],
+"d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d":[7,0,4624,0],
+"d0/df2/structSummonPropertiesEntry.html#ae0b89d5ae5f82b4f807a2f8dbbec351a":[7,0,4624,3],
 "d0/df3/BattlegroundEY_8h.html":[8,0,0,0,1,2,8,1,9],
 "d0/df3/BattlegroundEY_8h.html#a0249cc17563cf762e09fd2bb8edfe050":[8,0,0,0,1,2,8,1,9,6],
 "d0/df3/BattlegroundEY_8h.html#a0249cc17563cf762e09fd2bb8edfe050a0b0cce464621636a1dc97261dd901ca5":[8,0,0,0,1,2,8,1,9,6,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX23 =
 "d0/df3/classspell__item__feast.html#a3ad488a1b6115bb1ec8cfe6717d3b4cf":[7,0,3465,0],
 "d0/df3/classspell__item__feast.html#addbe722d9f3727578f817789e3010bab":[7,0,3465,3],
 "d0/df3/classspell__item__feast.html#af89783564da25769be15e22291717f6a":[7,0,3465,1],
-"d0/df3/instance__auchenai__crypts_8cpp.html":[8,0,0,0,1,3,7,0,0,3],
-"d0/df3/instance__auchenai__crypts_8cpp.html#a3a9866226f3a0e32fdb3501e506ab0b5":[8,0,0,0,1,3,7,0,0,3,2],
-"d0/df4/structPosition.html":[7,0,2499],
-"d0/df4/structPosition.html#a0be2bae5e7cc6b0e66e04b8942781481":[7,0,2499,10]
+"d0/df3/instance__auchenai__crypts_8cpp.html":[8,0,0,0,1,3,7,0,0,3]
 };

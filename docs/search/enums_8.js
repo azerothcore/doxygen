@@ -31,7 +31,7 @@ var searchData=
   ['instancemisc_28',['InstanceMisc',['../dd/d8d/instance__trial__of__the__crusader_8cpp.html#a051557b3d6e020ae9d3322350657d974',1,'instance_trial_of_the_crusader.cpp']]],
   ['instanceobjects_29',['InstanceObjects',['../d3/d79/instance__icecrown__citadel_8cpp.html#aa9d539f99ffeb5a65876de8d20f981d1',1,'instance_icecrown_citadel.cpp']]],
   ['instanceprogressconst_30',['InstanceProgressConst',['../dd/dac/pit__of__saron_8h.html#ad704e62a7c0c0da38a89f6a67fe0825d',1,'pit_of_saron.h']]],
-  ['instanceresetfailurereason_31',['InstanceResetFailureReason',['../da/dbf/Player_8h.html#acbb3cb41f64738b82263cc9200c01f11',1,'Player.h']]],
+  ['instanceresetfailurereason_31',['InstanceResetFailureReason',['../d1/d98/PlayerDefines_8h.html#acbb3cb41f64738b82263cc9200c01f11',1,'PlayerDefines.h']]],
   ['instanceresetmethod_32',['InstanceResetMethod',['../df/d79/Map_8h.html#a85895841def625e565ac3122a1267447',1,'Map.h']]],
   ['instanceresetwarningtype_33',['InstanceResetWarningType',['../da/dbf/Player_8h.html#a96ff8529b2e55f6def4fe3c9dc1b5a4a',1,'Player.h']]],
   ['instancespell_34',['InstanceSpell',['../db/dd6/ruby__sanctum_8h.html#abd5c064ef0f388f63e0c43e917b05273',1,'ruby_sanctum.h']]],

@@ -195,7 +195,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   48</span>: <a class="code hl_class" href="../../df/d30/classAccountScript.html">AccountScript</a>(<span class="stringliteral">&quot;AccountActionIpLogger&quot;</span>) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">   49</span>: <a class="code hl_class" href="../../df/d30/classAccountScript.html">AccountScript</a>(<span class="stringliteral">&quot;AccountActionIpLogger&quot;</span>) { }</div>
 <div class="ttc" id="aclassAccountScript_html"><div class="ttname"><a href="../../df/d30/classAccountScript.html">AccountScript</a></div><div class="ttdef"><b>Definition</b> AccountScript.h:39</div></div>
 </div><!-- fragment -->
 </div>
@@ -234,98 +234,98 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   93</span>    {</div>
-<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a566ece3d73cf06867de4f3d544672793">CONFIG_IP_BASED_ACTION_LOGGING</a>))</div>
-<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   96</span> </div>
-<div class="line"><span class="lineno">   97</span>        <span class="comment">// Action IP Logger is only intialized if config is set up</span></div>
-<div class="line"><span class="lineno">   98</span>        <span class="comment">// Else, this script isn&#39;t loaded in the first place: We require no config check.</span></div>
-<div class="line"><span class="lineno">   99</span> </div>
-<div class="line"><span class="lineno">  100</span>        <span class="comment">// We declare all the required variables</span></div>
-<div class="line"><span class="lineno">  101</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playerGuid = accountId;</div>
-<div class="line"><span class="lineno">  102</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> characterGuid = 0;</div>
-<div class="line"><span class="lineno">  103</span>        std::string systemNote = <span class="stringliteral">&quot;ERROR&quot;</span>; <span class="comment">// &quot;ERROR&quot; is a placeholder here. We change it later.</span></div>
-<div class="line"><span class="lineno">  104</span> </div>
-<div class="line"><span class="lineno">  105</span>        <span class="comment">// With this switch, we change systemNote so that we have a more accurate phrasing of what type it is.</span></div>
-<div class="line"><span class="lineno">  106</span>        <span class="comment">// Avoids Magicnumbers in SQL table</span></div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">switch</span> (aType)</div>
-<div class="line"><span class="lineno">  108</span>        {</div>
-<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a>:</div>
-<div class="line"><span class="lineno">  110</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful AccountLogin&quot;</span>;</div>
-<div class="line"><span class="lineno">  111</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  112</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>:</div>
-<div class="line"><span class="lineno">  113</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed AccountLogin&quot;</span>;</div>
-<div class="line"><span class="lineno">  114</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  115</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a>:</div>
-<div class="line"><span class="lineno">  116</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful Account Password Change&quot;</span>;</div>
-<div class="line"><span class="lineno">  117</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  118</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a>:</div>
-<div class="line"><span class="lineno">  119</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed Account Password Change&quot;</span>;</div>
-<div class="line"><span class="lineno">  120</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  121</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a>:</div>
-<div class="line"><span class="lineno">  122</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful Account Email Change&quot;</span>;</div>
-<div class="line"><span class="lineno">  123</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  124</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a>:</div>
-<div class="line"><span class="lineno">  125</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed Account Email Change&quot;</span>;</div>
-<div class="line"><span class="lineno">  126</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  127</span>            <span class="comment">/*case ACCOUNT_LOGOUT:</span></div>
-<div class="line"><span class="lineno">  128</span><span class="comment">                systemNote = &quot;Logged on AccountLogout&quot;; //Can not be logged</span></div>
-<div class="line"><span class="lineno">  129</span><span class="comment">                break;*/</span></div>
-<div class="line"><span class="lineno">  130</span>            <span class="comment">// Neither should happen. Ever. Period. If it does, call Ghostbusters and all your local software defences to investigate.</span></div>
-<div class="line"><span class="lineno">  131</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8">UNKNOWN_ACTION</a>:</div>
-<div class="line"><span class="lineno">  132</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  133</span>                systemNote = <span class="stringliteral">&quot;ERROR! Unknown action!&quot;</span>;</div>
-<div class="line"><span class="lineno">  134</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  135</span>        }</div>
-<div class="line"><span class="lineno">  136</span> </div>
-<div class="line"><span class="lineno">  137</span>        <span class="comment">// Once we have done everything, we can insert the new log.</span></div>
-<div class="line"><span class="lineno">  138</span>        <span class="comment">// Seeing as the time differences should be minimal, we do not get unixtime and the timestamp right now;</span></div>
-<div class="line"><span class="lineno">  139</span>        <span class="comment">// Rather, we let it be added with the SQL query.</span></div>
-<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">if</span> (aType != <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>)</div>
-<div class="line"><span class="lineno">  141</span>        {</div>
-<div class="line"><span class="lineno">  142</span>            <span class="comment">// As we can assume most account actions are NOT failed login, so this is the more accurate check.</span></div>
-<div class="line"><span class="lineno">  143</span>            <span class="comment">// For those, we need last_ip...</span></div>
-<div class="line"><span class="lineno">  144</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">LoginDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fba30846cd0e83a2622636486726c8cc4c8">LOGIN_INS_ALDL_IP_LOGGING</a>);</div>
-<div class="line"><span class="lineno">  145</span> </div>
-<div class="line"><span class="lineno">  146</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerGuid);</div>
-<div class="line"><span class="lineno">  147</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, characterGuid);</div>
-<div class="line"><span class="lineno">  148</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, aType);</div>
-<div class="line"><span class="lineno">  149</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, playerGuid);</div>
-<div class="line"><span class="lineno">  150</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(4, systemNote.c_str());</div>
-<div class="line"><span class="lineno">  151</span>            <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.Execute(stmt);</div>
-<div class="line"><span class="lineno">  152</span>        }</div>
-<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">else</span> <span class="comment">// ... but for failed login, we query last_attempt_ip from account table. Which we do with an unique query</span></div>
-<div class="line"><span class="lineno">  154</span>        {</div>
-<div class="line"><span class="lineno">  155</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">LoginDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fbaacf6136e7d16e6044e499cf1d587f391">LOGIN_INS_FACL_IP_LOGGING</a>);</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerGuid);</div>
-<div class="line"><span class="lineno">  158</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, characterGuid);</div>
-<div class="line"><span class="lineno">  159</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, aType);</div>
-<div class="line"><span class="lineno">  160</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, playerGuid);</div>
-<div class="line"><span class="lineno">  161</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(4, systemNote.c_str());</div>
-<div class="line"><span class="lineno">  162</span>            <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.Execute(stmt);</div>
-<div class="line"><span class="lineno">  163</span>        }</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  165</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   94</span>    {</div>
+<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a566ece3d73cf06867de4f3d544672793">CONFIG_IP_BASED_ACTION_LOGGING</a>))</div>
+<div class="line"><span class="lineno">   96</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>        <span class="comment">// Action IP Logger is only intialized if config is set up</span></div>
+<div class="line"><span class="lineno">   99</span>        <span class="comment">// Else, this script isn&#39;t loaded in the first place: We require no config check.</span></div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>        <span class="comment">// We declare all the required variables</span></div>
+<div class="line"><span class="lineno">  102</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playerGuid = accountId;</div>
+<div class="line"><span class="lineno">  103</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> characterGuid = 0;</div>
+<div class="line"><span class="lineno">  104</span>        std::string systemNote = <span class="stringliteral">&quot;ERROR&quot;</span>; <span class="comment">// &quot;ERROR&quot; is a placeholder here. We change it later.</span></div>
+<div class="line"><span class="lineno">  105</span> </div>
+<div class="line"><span class="lineno">  106</span>        <span class="comment">// With this switch, we change systemNote so that we have a more accurate phrasing of what type it is.</span></div>
+<div class="line"><span class="lineno">  107</span>        <span class="comment">// Avoids Magicnumbers in SQL table</span></div>
+<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">switch</span> (aType)</div>
+<div class="line"><span class="lineno">  109</span>        {</div>
+<div class="line"><span class="lineno">  110</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a>:</div>
+<div class="line"><span class="lineno">  111</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful AccountLogin&quot;</span>;</div>
+<div class="line"><span class="lineno">  112</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>:</div>
+<div class="line"><span class="lineno">  114</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed AccountLogin&quot;</span>;</div>
+<div class="line"><span class="lineno">  115</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  116</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a>:</div>
+<div class="line"><span class="lineno">  117</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful Account Password Change&quot;</span>;</div>
+<div class="line"><span class="lineno">  118</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a>:</div>
+<div class="line"><span class="lineno">  120</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed Account Password Change&quot;</span>;</div>
+<div class="line"><span class="lineno">  121</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  122</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a>:</div>
+<div class="line"><span class="lineno">  123</span>                systemNote = <span class="stringliteral">&quot;Logged on Successful Account Email Change&quot;</span>;</div>
+<div class="line"><span class="lineno">  124</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  125</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a>:</div>
+<div class="line"><span class="lineno">  126</span>                systemNote = <span class="stringliteral">&quot;Logged on Failed Account Email Change&quot;</span>;</div>
+<div class="line"><span class="lineno">  127</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  128</span>            <span class="comment">/*case ACCOUNT_LOGOUT:</span></div>
+<div class="line"><span class="lineno">  129</span><span class="comment">                systemNote = &quot;Logged on AccountLogout&quot;; //Can not be logged</span></div>
+<div class="line"><span class="lineno">  130</span><span class="comment">                break;*/</span></div>
+<div class="line"><span class="lineno">  131</span>            <span class="comment">// Neither should happen. Ever. Period. If it does, call Ghostbusters and all your local software defences to investigate.</span></div>
+<div class="line"><span class="lineno">  132</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8">UNKNOWN_ACTION</a>:</div>
+<div class="line"><span class="lineno">  133</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  134</span>                systemNote = <span class="stringliteral">&quot;ERROR! Unknown action!&quot;</span>;</div>
+<div class="line"><span class="lineno">  135</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  136</span>        }</div>
+<div class="line"><span class="lineno">  137</span> </div>
+<div class="line"><span class="lineno">  138</span>        <span class="comment">// Once we have done everything, we can insert the new log.</span></div>
+<div class="line"><span class="lineno">  139</span>        <span class="comment">// Seeing as the time differences should be minimal, we do not get unixtime and the timestamp right now;</span></div>
+<div class="line"><span class="lineno">  140</span>        <span class="comment">// Rather, we let it be added with the SQL query.</span></div>
+<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">if</span> (aType != <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>)</div>
+<div class="line"><span class="lineno">  142</span>        {</div>
+<div class="line"><span class="lineno">  143</span>            <span class="comment">// As we can assume most account actions are NOT failed login, so this is the more accurate check.</span></div>
+<div class="line"><span class="lineno">  144</span>            <span class="comment">// For those, we need last_ip...</span></div>
+<div class="line"><span class="lineno">  145</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">LoginDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fba30846cd0e83a2622636486726c8cc4c8">LOGIN_INS_ALDL_IP_LOGGING</a>);</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerGuid);</div>
+<div class="line"><span class="lineno">  148</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, characterGuid);</div>
+<div class="line"><span class="lineno">  149</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, aType);</div>
+<div class="line"><span class="lineno">  150</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, playerGuid);</div>
+<div class="line"><span class="lineno">  151</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(4, systemNote.c_str());</div>
+<div class="line"><span class="lineno">  152</span>            <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.Execute(stmt);</div>
+<div class="line"><span class="lineno">  153</span>        }</div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">else</span> <span class="comment">// ... but for failed login, we query last_attempt_ip from account table. Which we do with an unique query</span></div>
+<div class="line"><span class="lineno">  155</span>        {</div>
+<div class="line"><span class="lineno">  156</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">LoginDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fbaacf6136e7d16e6044e499cf1d587f391">LOGIN_INS_FACL_IP_LOGGING</a>);</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerGuid);</div>
+<div class="line"><span class="lineno">  159</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, characterGuid);</div>
+<div class="line"><span class="lineno">  160</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, aType);</div>
+<div class="line"><span class="lineno">  161</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, playerGuid);</div>
+<div class="line"><span class="lineno">  162</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(4, systemNote.c_str());</div>
+<div class="line"><span class="lineno">  163</span>            <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a>.Execute(stmt);</div>
+<div class="line"><span class="lineno">  164</span>        }</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  166</span>    }</div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a2cf25eafe7f2f73b61ccde11d55daf0c"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a2cf25eafe7f2f73b61ccde11d55daf0c">LoginDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; LoginDatabaseConnection &gt; LoginDatabase</div><div class="ttdoc">Accessor to the realm/login database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:22</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aLoginDatabase_8h_html_a2bc6eef17d8ecd1b7027058f5fecc9fba30846cd0e83a2622636486726c8cc4c8"><div class="ttname"><a href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fba30846cd0e83a2622636486726c8cc4c8">LOGIN_INS_ALDL_IP_LOGGING</a></div><div class="ttdeci">@ LOGIN_INS_ALDL_IP_LOGGING</div><div class="ttdef"><b>Definition</b> LoginDatabase.h:119</div></div>
 <div class="ttc" id="aLoginDatabase_8h_html_a2bc6eef17d8ecd1b7027058f5fecc9fbaacf6136e7d16e6044e499cf1d587f391"><div class="ttname"><a href="../../d8/d37/LoginDatabase_8h.html#a2bc6eef17d8ecd1b7027058f5fecc9fbaacf6136e7d16e6044e499cf1d587f391">LOGIN_INS_FACL_IP_LOGGING</a></div><div class="ttdeci">@ LOGIN_INS_FACL_IP_LOGGING</div><div class="ttdef"><b>Definition</b> LoginDatabase.h:120</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a566ece3d73cf06867de4f3d544672793"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a566ece3d73cf06867de4f3d544672793">CONFIG_IP_BASED_ACTION_LOGGING</a></div><div class="ttdeci">@ CONFIG_IP_BASED_ACTION_LOGGING</div><div class="ttdef"><b>Definition</b> WorldConfig.h:116</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_PW</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:29</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_EMAIL_FAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:32</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a></div><div class="ttdeci">@ ACCOUNT_LOGIN</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:27</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_PW_FAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:30</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8">UNKNOWN_ACTION</a></div><div class="ttdeci">@ UNKNOWN_ACTION</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:42</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_EMAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:31</div></div>
-<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a></div><div class="ttdeci">@ ACCOUNT_FAIL_LOGIN</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:28</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_PW</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:30</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_EMAIL_FAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:33</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a></div><div class="ttdeci">@ ACCOUNT_LOGIN</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:28</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_PW_FAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:31</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137bae16d79bf07a3994731f4ac1a6ece5ec8">UNKNOWN_ACTION</a></div><div class="ttdeci">@ UNKNOWN_ACTION</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:43</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a></div><div class="ttdeci">@ ACCOUNT_CHANGE_EMAIL</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:32</div></div>
+<div class="ttc" id="aaction__ip__logger_8cpp_html_a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f"><div class="ttname"><a href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a></div><div class="ttdeci">@ ACCOUNT_FAIL_LOGIN</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:29</div></div>
 <div class="ttc" id="aclassPreparedStatementBase_html_a52fc2e65042c1db51f0923725a0f0ed0"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">PreparedStatementBase::SetData</a></div><div class="ttdeci">Acore::Types::is_default&lt; T &gt; SetData(const uint8 index, T value)</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:77</div></div>
 <div class="ttc" id="aclassPreparedStatement_html"><div class="ttname"><a href="../../d7/d0f/classPreparedStatement.html">PreparedStatement</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:157</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00031">ACCOUNT_CHANGE_EMAIL</a>, <a class="el" href="../../#l00032">ACCOUNT_CHANGE_EMAIL_FAIL</a>, <a class="el" href="../../#l00029">ACCOUNT_CHANGE_PW</a>, <a class="el" href="../../#l00030">ACCOUNT_CHANGE_PW_FAIL</a>, <a class="el" href="../../#l00028">ACCOUNT_FAIL_LOGIN</a>, <a class="el" href="../../#l00027">ACCOUNT_LOGIN</a>, <a class="el" href="../../#l00116">CONFIG_IP_BASED_ACTION_LOGGING</a>, <a class="el" href="../../#l00119">LOGIN_INS_ALDL_IP_LOGGING</a>, <a class="el" href="../../#l00120">LOGIN_INS_FACL_IP_LOGGING</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00042">UNKNOWN_ACTION</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">ACCOUNT_CHANGE_EMAIL</a>, <a class="el" href="../../#l00033">ACCOUNT_CHANGE_EMAIL_FAIL</a>, <a class="el" href="../../#l00030">ACCOUNT_CHANGE_PW</a>, <a class="el" href="../../#l00031">ACCOUNT_CHANGE_PW_FAIL</a>, <a class="el" href="../../#l00029">ACCOUNT_FAIL_LOGIN</a>, <a class="el" href="../../#l00028">ACCOUNT_LOGIN</a>, <a class="el" href="../../#l00116">CONFIG_IP_BASED_ACTION_LOGGING</a>, <a class="el" href="../../#l00119">LOGIN_INS_ALDL_IP_LOGGING</a>, <a class="el" href="../../#l00120">LOGIN_INS_FACL_IP_LOGGING</a>, <a class="el" href="../../#l00022">LoginDatabase</a>, <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00043">UNKNOWN_ACTION</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">OnAccountLogin()</a>, <a class="el" href="../../#l00078">OnEmailChange()</a>, <a class="el" href="../../#l00059">OnFailedAccountLogin()</a>, <a class="el" href="../../#l00084">OnFailedEmailChange()</a>, <a class="el" href="../../#l00071">OnFailedPasswordChange()</a>, and <a class="el" href="../../#l00065">OnPasswordChange()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00053">OnAccountLogin()</a>, <a class="el" href="../../#l00079">OnEmailChange()</a>, <a class="el" href="../../#l00060">OnFailedAccountLogin()</a>, <a class="el" href="../../#l00085">OnFailedEmailChange()</a>, <a class="el" href="../../#l00072">OnFailedPasswordChange()</a>, and <a class="el" href="../../#l00066">OnPasswordChange()</a>.</p>
 
 </div>
 </div>
@@ -354,12 +354,12 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#afbebc7186ba77b0fefe0a6d32a774601">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   53</span>    {</div>
-<div class="line"><span class="lineno">   54</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a>);</div>
-<div class="line"><span class="lineno">   55</span>    }</div>
-<div class="ttc" id="aclassAccountActionIpLogger_html_a9c978dafb71e67b8b278806df507e34b"><div class="ttname"><a href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountActionIpLogger::AccountIPLogAction</a></div><div class="ttdeci">void AccountIPLogAction(uint32 accountId, IPLoggingTypes aType)</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:92</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>    {</div>
+<div class="line"><span class="lineno">   55</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba8f9e397f01ecf6030118a21051f37eb8">ACCOUNT_LOGIN</a>);</div>
+<div class="line"><span class="lineno">   56</span>    }</div>
+<div class="ttc" id="aclassAccountActionIpLogger_html_a9c978dafb71e67b8b278806df507e34b"><div class="ttname"><a href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountActionIpLogger::AccountIPLogAction</a></div><div class="ttdeci">void AccountIPLogAction(uint32 accountId, IPLoggingTypes aType)</div><div class="ttdef"><b>Definition</b> action_ip_logger.cpp:93</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00027">ACCOUNT_LOGIN</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00028">ACCOUNT_LOGIN</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -388,11 +388,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#adf20bd20cdc97b91db664dca95f82670">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   79</span>    {</div>
-<div class="line"><span class="lineno">   80</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a>); <span class="comment">// ... they get logged by gm command logger anyway</span></div>
-<div class="line"><span class="lineno">   81</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   80</span>    {</div>
+<div class="line"><span class="lineno">   81</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf435090459154eb1ba7b8c994842b06c">ACCOUNT_CHANGE_EMAIL</a>); <span class="comment">// ... they get logged by gm command logger anyway</span></div>
+<div class="line"><span class="lineno">   82</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00031">ACCOUNT_CHANGE_EMAIL</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">ACCOUNT_CHANGE_EMAIL</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -421,11 +421,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#aae3401d74bdc9e8328a5f084462ae740">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   60</span>    {</div>
-<div class="line"><span class="lineno">   61</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>);</div>
-<div class="line"><span class="lineno">   62</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   61</span>    {</div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baf5dfdd830d71ca55c98a2a6bbc49895f">ACCOUNT_FAIL_LOGIN</a>);</div>
+<div class="line"><span class="lineno">   63</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00028">ACCOUNT_FAIL_LOGIN</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00029">ACCOUNT_FAIL_LOGIN</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -454,11 +454,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#a23261a238db9ddd618ebb6a45aaabcbf">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>    {</div>
-<div class="line"><span class="lineno">   86</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a>);</div>
-<div class="line"><span class="lineno">   87</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>    {</div>
+<div class="line"><span class="lineno">   87</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba4bd2be99e9a5252be0bbf26a71541e30">ACCOUNT_CHANGE_EMAIL_FAIL</a>);</div>
+<div class="line"><span class="lineno">   88</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00032">ACCOUNT_CHANGE_EMAIL_FAIL</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">ACCOUNT_CHANGE_EMAIL_FAIL</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -487,11 +487,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#a45d58c0f669f37b24e3dabf0ac4b2423">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   72</span>    {</div>
-<div class="line"><span class="lineno">   73</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a>);</div>
-<div class="line"><span class="lineno">   74</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>    {</div>
+<div class="line"><span class="lineno">   74</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137baa0990c000cd17b2abe8225b66cac6b53">ACCOUNT_CHANGE_PW_FAIL</a>);</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00030">ACCOUNT_CHANGE_PW_FAIL</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00031">ACCOUNT_CHANGE_PW_FAIL</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -520,11 +520,11 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../df/d30/classAccountScript.html#aefa30b298f52d7c1a44e7648d088c3f0">AccountScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>    {</div>
-<div class="line"><span class="lineno">   67</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a>);</div>
-<div class="line"><span class="lineno">   68</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   67</span>    {</div>
+<div class="line"><span class="lineno">   68</span>        <a class="code hl_function" href="../../de/db3/classAccountActionIpLogger.html#a9c978dafb71e67b8b278806df507e34b">AccountIPLogAction</a>(accountId, <a class="code hl_enumvalue" href="../../dc/d6f/action__ip__logger_8cpp.html#a3b67d8dbf539fa5519b3e33da9d0137ba38e1a216027e5110edeced016ff5c059">ACCOUNT_CHANGE_PW</a>);</div>
+<div class="line"><span class="lineno">   69</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">ACCOUNT_CHANGE_PW</a>, and <a class="el" href="../../#l00092">AccountIPLogAction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00030">ACCOUNT_CHANGE_PW</a>, and <a class="el" href="../../#l00093">AccountIPLogAction()</a>.</p>
 
 </div>
 </div>
@@ -537,7 +537,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/db3/classAccountActionIpLogger.html">AccountActionIpLogger</a></li>
-    <li class="footer">Generated on Tue Dec 22 2026 13:22:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 23 2026 13:01:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

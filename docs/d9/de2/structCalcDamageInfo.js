@@ -12,6 +12,7 @@ var structCalcDamageInfo =
     [ "hitOutCome", "d9/de2/structCalcDamageInfo.html#a114dcabcb8bff10c2452cb27e75da115", null ],
     [ "procAttacker", "d9/de2/structCalcDamageInfo.html#a21bed657c7e3d2338f30fb5237884d5f", null ],
     [ "procVictim", "d9/de2/structCalcDamageInfo.html#a236b06649e715fab9dbddb074ef2f075", null ],
+    [ "rageGained", "d9/de2/structCalcDamageInfo.html#ac4e0955f7dc3e8a03d6d02c97d50ad3d", null ],
     [ "resist", "d9/de2/structCalcDamageInfo.html#ab57d348b500203649bf532405cd9ceec", null ],
     [ "target", "d9/de2/structCalcDamageInfo.html#af2976fa1245b3e3177dcbac464345829", null ],
     [ "TargetState", "d9/de2/structCalcDamageInfo.html#a73ef30ca87444da617b8c2e05b70e9fc", null ]

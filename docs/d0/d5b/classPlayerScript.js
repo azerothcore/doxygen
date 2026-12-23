@@ -83,6 +83,7 @@ var classPlayerScript =
     [ "OnPlayerCanPlaceAuctionBid", "d0/d5b/classPlayerScript.html#a3b94bc0974c5f7564fd98b848546b676", null ],
     [ "OnPlayerCanRepopAtGraveyard", "d0/d5b/classPlayerScript.html#aa78bd0f92ec5282196d3723fe0488d64", null ],
     [ "OnPlayerCanResurrect", "d0/d5b/classPlayerScript.html#a6383a1107e66713eaceee27a08f869e8", null ],
+    [ "OnPlayerCanRollNeed", "d0/d5b/classPlayerScript.html#a290bd0eefd2f894fe2de4f40239d70fc", null ],
     [ "OnPlayerCanSaveEquipNewItem", "d0/d5b/classPlayerScript.html#ad75ac09627a784418b99d283e6dd71c3", null ],
     [ "OnPlayerCanSellItem", "d0/d5b/classPlayerScript.html#aff27d01a92654d33b6b682df96b72892", null ],
     [ "OnPlayerCanSendErrorAlreadyLooted", "d0/d5b/classPlayerScript.html#a610ff70105814e8aaa534cb285eaed35", null ],

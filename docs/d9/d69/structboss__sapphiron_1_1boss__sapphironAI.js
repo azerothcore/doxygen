@@ -3,6 +3,7 @@ var structboss__sapphiron_1_1boss__sapphironAI =
     [ "boss_sapphironAI", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#a96866122f159f818b2a4312fb7d3057c", null ],
     [ "DoAction", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#acf45e7c200afb41f90784e75066c2ef4", null ],
     [ "EnterCombatSelfFunction", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#a62e6b1482b2fa791813b9a5520a234e4", null ],
+    [ "EnterEvadeMode", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#a33c70d4515b8e74e2ab551c49bcfe12f", null ],
     [ "InitializeAI", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#a38c4586095aeaf404914369ae5414351", null ],
     [ "IsInRoom", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#a18ae5aa0e2fa5a5a37359fed5a16f4be", null ],
     [ "JustDied", "d9/d69/structboss__sapphiron_1_1boss__sapphironAI.html#aebb211a381a74128489986e32954c089", null ],

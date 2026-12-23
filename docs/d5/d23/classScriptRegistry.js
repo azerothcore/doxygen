@@ -7,7 +7,7 @@ var classScriptRegistry =
     [ "ScriptVector", "d5/d23/classScriptRegistry.html#abf04ad36ed630be4499f0be2d53016a9", null ],
     [ "ScriptVectorIterator", "d5/d23/classScriptRegistry.html#ac0554c5200368592f5d0bfb1025935fe", null ],
     [ "_checkMemory", "d5/d23/classScriptRegistry.html#a8d784f25a47c9ca4be72fca0215bf1c8", null ],
-    [ "AddALScripts", "d5/d23/classScriptRegistry.html#a2232119db285cb0325333e264c70fcd0", null ],
+    [ "AddALScripts", "d5/d23/classScriptRegistry.html#aa86b74a2560deae81f5c2a38cf1f72c8", null ],
     [ "AddScript", "d5/d23/classScriptRegistry.html#a4a25c0e3b90f6af4563baf0e7a1c0622", null ],
     [ "GetScriptById", "d5/d23/classScriptRegistry.html#a22226c545e7975d4c612e7adcc766d05", null ],
     [ "InitEnabledHooksIfNeeded", "d5/d23/classScriptRegistry.html#a44238d9b122f50192b989b1efe2107bd", null ],

@@ -1,6 +1,9 @@
 var dir_aeb07b430c02e2e2c16696076a308f05 =
 [
+    [ "ArenaMountPetModeTest.cpp", "d8/d6f/ArenaMountPetModeTest_8cpp.html", "d8/d6f/ArenaMountPetModeTest_8cpp" ],
     [ "CharacterSheetStatsTest.cpp", "d9/d98/CharacterSheetStatsTest_8cpp.html", "d9/d98/CharacterSheetStatsTest_8cpp" ],
+    [ "CharmBarTest.cpp", "df/d01/CharmBarTest_8cpp.html", "df/d01/CharmBarTest_8cpp" ],
+    [ "ControlledPvPFlagsTest.cpp", "da/d2a/ControlledPvPFlagsTest_8cpp.html", "da/d2a/ControlledPvPFlagsTest_8cpp" ],
     [ "FlatMultimapAuraPatternTest.cpp", "d8/d01/FlatMultimapAuraPatternTest_8cpp.html", "d8/d01/FlatMultimapAuraPatternTest_8cpp" ],
     [ "GameObjectDirectUseTest.cpp", "df/dc2/GameObjectDirectUseTest_8cpp.html", "df/dc2/GameObjectDirectUseTest_8cpp" ],
     [ "GameObjectUseValidationTest.cpp", "dc/dbc/GameObjectUseValidationTest_8cpp.html", "dc/dbc/GameObjectUseValidationTest_8cpp" ],
@@ -14,6 +17,7 @@ var dir_aeb07b430c02e2e2c16696076a308f05 =
     [ "PlayerChatFloodTest.cpp", "d4/d84/PlayerChatFloodTest_8cpp.html", "d4/d84/PlayerChatFloodTest_8cpp" ],
     [ "PlayerChatTagTest.cpp", "d9/da6/PlayerChatTagTest_8cpp.html", "d9/da6/PlayerChatTagTest_8cpp" ],
     [ "PlayerDurabilityRepairTest.cpp", "da/d21/PlayerDurabilityRepairTest_8cpp.html", "da/d21/PlayerDurabilityRepairTest_8cpp" ],
+    [ "PlayerPvPTimerTest.cpp", "da/dbd/PlayerPvPTimerTest_8cpp.html", "da/dbd/PlayerPvPTimerTest_8cpp" ],
     [ "PlayerSpecActivationTest.cpp", "d2/dc6/PlayerSpecActivationTest_8cpp.html", "d2/dc6/PlayerSpecActivationTest_8cpp" ],
     [ "PlayerTalentResetTest.cpp", "dd/dc7/PlayerTalentResetTest_8cpp.html", "dd/dc7/PlayerTalentResetTest_8cpp" ],
     [ "PlayerTaxiTest.cpp", "db/dc8/PlayerTaxiTest_8cpp.html", "db/dc8/PlayerTaxiTest_8cpp" ],

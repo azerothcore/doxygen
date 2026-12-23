@@ -5,6 +5,7 @@ var namespaceWorldPackets_1_1Pet =
     [ "PetActionSound", "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html", "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound" ],
     [ "PetDismissSound", "d7/d33/classWorldPackets_1_1Pet_1_1PetDismissSound.html", "d7/d33/classWorldPackets_1_1Pet_1_1PetDismissSound" ],
     [ "PetLearnedSpell", "dd/dee/classWorldPackets_1_1Pet_1_1PetLearnedSpell.html", "dd/dee/classWorldPackets_1_1Pet_1_1PetLearnedSpell" ],
+    [ "PetMode", "d9/da9/classWorldPackets_1_1Pet_1_1PetMode.html", "d9/da9/classWorldPackets_1_1Pet_1_1PetMode" ],
     [ "PetSpellAutocast", "d5/da9/classWorldPackets_1_1Pet_1_1PetSpellAutocast.html", "d5/da9/classWorldPackets_1_1Pet_1_1PetSpellAutocast" ],
     [ "PetStopAttack", "d6/d8a/classWorldPackets_1_1Pet_1_1PetStopAttack.html", "d6/d8a/classWorldPackets_1_1Pet_1_1PetStopAttack" ],
     [ "PetUnlearnedSpell", "d7/d94/classWorldPackets_1_1Pet_1_1PetUnlearnedSpell.html", "d7/d94/classWorldPackets_1_1Pet_1_1PetUnlearnedSpell" ],

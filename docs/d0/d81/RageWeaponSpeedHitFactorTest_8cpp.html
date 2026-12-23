@@ -111,8 +111,8 @@ $(document).ready(function(){initNavTree('d0/d81/RageWeaponSpeedHitFactorTest_8c
   <div class="headertitle"><div class="title">RageWeaponSpeedHitFactorTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
-<code>#include &quot;gtest/gtest.h&quot;</code><br />
+<div class="textblock"><code>#include &quot;gtest/gtest.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -120,10 +120,12 @@ $(document).ready(function(){initNavTree('d0/d81/RageWeaponSpeedHitFactorTest_8c
 Functions</h2></td></tr>
 <tr class="memitem:aa443095c7d1ee6423c16313f9bdbcbf8" id="r_aa443095c7d1ee6423c16313f9bdbcbf8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#aa443095c7d1ee6423c16313f9bdbcbf8">TEST_F</a> (<a class="el" href="../../d2/de4/classIntegrationTestFixture.html">IntegrationTestFixture</a>, HasteChangesIntervalNotRage)</td></tr>
 <tr class="separator:aa443095c7d1ee6423c16313f9bdbcbf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e760c294a80a6c8d384e94983b8d598" id="r_a2e760c294a80a6c8d384e94983b8d598"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#a2e760c294a80a6c8d384e94983b8d598">TEST_F</a> (<a class="el" href="../../d2/de4/classIntegrationTestFixture.html">IntegrationTestFixture</a>, WeaponSpeedFactorKeepsItsFraction)</td></tr>
+<tr class="separator:a2e760c294a80a6c8d384e94983b8d598"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="aa443095c7d1ee6423c16313f9bdbcbf8" name="aa443095c7d1ee6423c16313f9bdbcbf8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa443095c7d1ee6423c16313f9bdbcbf8">&#9670;&#160;</a></span>TEST_F()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa443095c7d1ee6423c16313f9bdbcbf8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -154,16 +156,16 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">   27</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#adeb215374587957e59c2551053895fa1">SetAttackTime</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>, 2000);</div>
 <div class="line"><span class="lineno">   28</span> </div>
 <div class="line"><span class="lineno">   29</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> before = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>);</div>
-<div class="line"><span class="lineno">   30</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a62cc22731d4d9af6f6f5bbf39d29356d">RewardRage</a>(1000, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6006eef28382a59a63d9f0c0abd0292d">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   30</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a67a0d77b8d21f49cf6d4a3dcca07a4eb">RewardRage</a>(1000, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), <span class="keyword">true</span>);</div>
 <div class="line"><span class="lineno">   31</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> rageNoHaste = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>) - before;</div>
 <div class="line"><span class="lineno">   32</span>    EXPECT_GT(rageNoHaste, 0u); <span class="comment">// rage was granted</span></div>
 <div class="line"><span class="lineno">   33</span> </div>
 <div class="line"><span class="lineno">   34</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a60d7ad5197284d3caaed380dfc740ff0">ApplyAttackTimePercentMod</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>, 50.0f, <span class="keyword">true</span>); <span class="comment">// 50% haste</span></div>
 <div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>    EXPECT_EQ(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6006eef28382a59a63d9f0c0abd0292d">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), 7u); <span class="comment">// 2000/1000 * 3.5</span></div>
+<div class="line"><span class="lineno">   36</span>    EXPECT_FLOAT_EQ(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), 7.0f); <span class="comment">// 2000/1000 * 3.5</span></div>
 <div class="line"><span class="lineno">   37</span> </div>
 <div class="line"><span class="lineno">   38</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> beforeHasted = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>);</div>
-<div class="line"><span class="lineno">   39</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a62cc22731d4d9af6f6f5bbf39d29356d">RewardRage</a>(1000, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6006eef28382a59a63d9f0c0abd0292d">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   39</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a67a0d77b8d21f49cf6d4a3dcca07a4eb">RewardRage</a>(1000, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), <span class="keyword">true</span>);</div>
 <div class="line"><span class="lineno">   40</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> rageHasted = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>) - beforeHasted;</div>
 <div class="line"><span class="lineno">   41</span> </div>
 <div class="line"><span class="lineno">   42</span>    EXPECT_EQ(rageHasted, rageNoHaste); <span class="comment">// per-swing rage unaffected by haste</span></div>
@@ -177,17 +179,62 @@ Functions</h2></td></tr>
 <div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a></div><div class="ttdeci">@ BASE_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:222</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a49af271c782fa1b5d80c569f71f65d70"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49af271c782fa1b5d80c569f71f65d70">UNIT_FIELD_LEVEL</a></div><div class="ttdeci">@ UNIT_FIELD_LEVEL</div><div class="ttdef"><b>Definition</b> UpdateFields.h:114</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
-<div class="ttc" id="aclassUnit_html_a6006eef28382a59a63d9f0c0abd0292d"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6006eef28382a59a63d9f0c0abd0292d">Unit::GetRageWeaponSpeedHitFactor</a></div><div class="ttdeci">uint32 GetRageWeaponSpeedHitFactor(WeaponAttackType att) const</div><div class="ttdef"><b>Definition</b> Unit.h:929</div></div>
-<div class="ttc" id="aclassUnit_html_a60d7ad5197284d3caaed380dfc740ff0"><div class="ttname"><a href="../../df/dd9/classUnit.html#a60d7ad5197284d3caaed380dfc740ff0">Unit::ApplyAttackTimePercentMod</a></div><div class="ttdeci">void ApplyAttackTimePercentMod(WeaponAttackType att, float val, bool apply)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13352</div></div>
-<div class="ttc" id="aclassUnit_html_a62cc22731d4d9af6f6f5bbf39d29356d"><div class="ttname"><a href="../../df/dd9/classUnit.html#a62cc22731d4d9af6f6f5bbf39d29356d">Unit::RewardRage</a></div><div class="ttdeci">void RewardRage(uint32 damage, uint32 weaponSpeedHitFactor, bool attacker)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16030</div></div>
-<div class="ttc" id="aclassUnit_html_a665cb09340bb34d09800ac518f8b40b8"><div class="ttname"><a href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">Unit::SetMaxPower</a></div><div class="ttdeci">void SetMaxPower(Powers power, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:12368</div></div>
-<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:17367</div></div>
-<div class="ttc" id="aclassUnit_html_ac8c48d671a9b11b7e51d96ec89cd6d3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac8c48d671a9b11b7e51d96ec89cd6d3b">Unit::getAttackTimer</a></div><div class="ttdeci">int32 getAttackTimer(WeaponAttackType type) const</div><div class="ttdef"><b>Definition</b> Unit.h:894</div></div>
-<div class="ttc" id="aclassUnit_html_ad7e475d80b9af430cc076d7c01f967e9"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">Unit::GetPower</a></div><div class="ttdeci">uint32 GetPower(Powers power) const</div><div class="ttdef"><b>Definition</b> Unit.h:1155</div></div>
-<div class="ttc" id="aclassUnit_html_adeb215374587957e59c2551053895fa1"><div class="ttname"><a href="../../df/dd9/classUnit.html#adeb215374587957e59c2551053895fa1">Unit::SetAttackTime</a></div><div class="ttdeci">void SetAttackTime(WeaponAttackType att, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.h:934</div></div>
+<div class="ttc" id="aclassUnit_html_a60d7ad5197284d3caaed380dfc740ff0"><div class="ttname"><a href="../../df/dd9/classUnit.html#a60d7ad5197284d3caaed380dfc740ff0">Unit::ApplyAttackTimePercentMod</a></div><div class="ttdeci">void ApplyAttackTimePercentMod(WeaponAttackType att, float val, bool apply)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13364</div></div>
+<div class="ttc" id="aclassUnit_html_a665cb09340bb34d09800ac518f8b40b8"><div class="ttname"><a href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">Unit::SetMaxPower</a></div><div class="ttdeci">void SetMaxPower(Powers power, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:12380</div></div>
+<div class="ttc" id="aclassUnit_html_a67a0d77b8d21f49cf6d4a3dcca07a4eb"><div class="ttname"><a href="../../df/dd9/classUnit.html#a67a0d77b8d21f49cf6d4a3dcca07a4eb">Unit::RewardRage</a></div><div class="ttdeci">void RewardRage(uint32 damage, float weaponSpeedHitFactor, bool attacker)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16126</div></div>
+<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:17443</div></div>
+<div class="ttc" id="aclassUnit_html_ac8c48d671a9b11b7e51d96ec89cd6d3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac8c48d671a9b11b7e51d96ec89cd6d3b">Unit::getAttackTimer</a></div><div class="ttdeci">int32 getAttackTimer(WeaponAttackType type) const</div><div class="ttdef"><b>Definition</b> Unit.h:895</div></div>
+<div class="ttc" id="aclassUnit_html_ad7e475d80b9af430cc076d7c01f967e9"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">Unit::GetPower</a></div><div class="ttdeci">uint32 GetPower(Powers power) const</div><div class="ttdef"><b>Definition</b> Unit.h:1158</div></div>
+<div class="ttc" id="aclassUnit_html_adeb215374587957e59c2551053895fa1"><div class="ttname"><a href="../../df/dd9/classUnit.html#adeb215374587957e59c2551053895fa1">Unit::SetAttackTime</a></div><div class="ttdeci">void SetAttackTime(WeaponAttackType att, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.h:935</div></div>
+<div class="ttc" id="aclassUnit_html_ae7d5dceeda18731b1b47f6126d9c0e5e"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">Unit::GetRageWeaponSpeedHitFactor</a></div><div class="ttdeci">float GetRageWeaponSpeedHitFactor(WeaponAttackType att) const</div><div class="ttdef"><b>Definition</b> Unit.h:930</div></div>
 <div class="ttc" id="aclassUnit_html_ae7f942c448b14628617639978bf6bd00"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae7f942c448b14628617639978bf6bd00">Unit::resetAttackTimer</a></div><div class="ttdeci">void resetAttackTimer(WeaponAttackType type=BASE_ATTACK)</div><div class="ttdef"><b>Definition</b> Unit.cpp:816</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l13352">Unit::ApplyAttackTimePercentMod()</a>, <a class="el" href="../../#l00222">BASE_ATTACK</a>, <a class="el" href="../../#l00894">Unit::getAttackTimer()</a>, <a class="el" href="../../#l01155">Unit::GetPower()</a>, <a class="el" href="../../#l00929">Unit::GetRageWeaponSpeedHitFactor()</a>, <a class="el" href="../../#l00258">POWER_RAGE</a>, <a class="el" href="../../#l00816">Unit::resetAttackTimer()</a>, <a class="el" href="../../#l16030">Unit::RewardRage()</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00934">Unit::SetAttackTime()</a>, <a class="el" href="../../#l12368">Unit::SetMaxPower()</a>, <a class="el" href="../../#l17367">Unit::SetUInt32Value()</a>, and <a class="el" href="../../#l00114">UNIT_FIELD_LEVEL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l13364">Unit::ApplyAttackTimePercentMod()</a>, <a class="el" href="../../#l00222">BASE_ATTACK</a>, <a class="el" href="../../#l00895">Unit::getAttackTimer()</a>, <a class="el" href="../../#l01158">Unit::GetPower()</a>, <a class="el" href="../../#l00930">Unit::GetRageWeaponSpeedHitFactor()</a>, <a class="el" href="../../#l00258">POWER_RAGE</a>, <a class="el" href="../../#l00816">Unit::resetAttackTimer()</a>, <a class="el" href="../../#l16126">Unit::RewardRage()</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00935">Unit::SetAttackTime()</a>, <a class="el" href="../../#l12380">Unit::SetMaxPower()</a>, <a class="el" href="../../#l17443">Unit::SetUInt32Value()</a>, and <a class="el" href="../../#l00114">UNIT_FIELD_LEVEL</a>.</p>
+
+</div>
+</div>
+<a id="a2e760c294a80a6c8d384e94983b8d598" name="a2e760c294a80a6c8d384e94983b8d598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e760c294a80a6c8d384e94983b8d598">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/de4/classIntegrationTestFixture.html">IntegrationTestFixture</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WeaponSpeedFactorKeepsItsFraction&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(1, <span class="stringliteral">&quot;RageFraction&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">   52</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49af271c782fa1b5d80c569f71f65d70">UNIT_FIELD_LEVEL</a>, 70);</div>
+<div class="line"><span class="lineno">   53</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">SetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>, 10000);</div>
+<div class="line"><span class="lineno">   54</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#adeb215374587957e59c2551053895fa1">SetAttackTime</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>, 1600);</div>
+<div class="line"><span class="lineno">   55</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#adeb215374587957e59c2551053895fa1">SetAttackTime</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>, 1700);</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>    EXPECT_FLOAT_EQ(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), 5.6f);</div>
+<div class="line"><span class="lineno">   58</span>    EXPECT_FLOAT_EQ(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>), 2.975f); <span class="comment">// 1.7 * 1.75</span></div>
+<div class="line"><span class="lineno">   59</span> </div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> before = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>);</div>
+<div class="line"><span class="lineno">   61</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a67a0d77b8d21f49cf6d4a3dcca07a4eb">RewardRage</a>(332, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae7d5dceeda18731b1b47f6126d9c0e5e">GetRageWeaponSpeedHitFactor</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   62</span>    EXPECT_EQ(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad7e475d80b9af430cc076d7c01f967e9">GetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a>) - before, 73u);</div>
+<div class="line"><span class="lineno">   63</span>}</div>
+<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a></div><div class="ttdeci">@ OFF_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:223</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00222">BASE_ATTACK</a>, <a class="el" href="../../#l01158">Unit::GetPower()</a>, <a class="el" href="../../#l00930">Unit::GetRageWeaponSpeedHitFactor()</a>, <a class="el" href="../../#l00223">OFF_ATTACK</a>, <a class="el" href="../../#l00258">POWER_RAGE</a>, <a class="el" href="../../#l16126">Unit::RewardRage()</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00935">Unit::SetAttackTime()</a>, <a class="el" href="../../#l12380">Unit::SetMaxPower()</a>, <a class="el" href="../../#l17443">Unit::SetUInt32Value()</a>, and <a class="el" href="../../#l00114">UNIT_FIELD_LEVEL</a>.</p>
 
 </div>
 </div>
@@ -197,7 +244,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html">RageWeaponSpeedHitFactorTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 22 2026 13:22:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 23 2026 13:01:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

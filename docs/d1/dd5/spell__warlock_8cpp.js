@@ -45,6 +45,7 @@ var spell__warlock_8cpp =
     [ "spell_warl_t4_2p_bonus_shadow", "d2/d86/classspell__warl__t4__2p__bonus__shadow.html", "d2/d86/classspell__warl__t4__2p__bonus__shadow" ],
     [ "spell_warl_nether_protection", "de/d47/classspell__warl__nether__protection.html", "de/d47/classspell__warl__nether__protection" ],
     [ "WarlockSpellIcons", "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246", [
+      [ "WARLOCK_ICON_ID_DARK_PACT", "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aa13d497e466381c57e4667db26927e39", null ],
       [ "WARLOCK_ICON_ID_IMPROVED_LIFE_TAP", "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246adea40db7f41c66b6468b60477e5469e6", null ],
       [ "WARLOCK_ICON_ID_MANA_FEED", "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aa1df9e85fd9caa7e9a3eaca54c0f5494", null ],
       [ "WARLOCK_ICON_ID_DEMONIC_PACT", "d1/dd5/spell__warlock_8cpp.html#a93ac337fe309b60a0dfb634fc04f4246aef142cf9f2a11810eb7c5af834e0f5d6", null ]

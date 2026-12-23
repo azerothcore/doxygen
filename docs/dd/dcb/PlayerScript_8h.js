@@ -200,6 +200,7 @@ var PlayerScript_8h =
       [ "PLAYERHOOK_ON_GET_TRAINER_SPELL_STATE", "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357ab0b267cfb187ffea89dffee955e067bd", null ],
       [ "PLAYERHOOK_ON_AFTER_TRAIN_SPELL", "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1988cb6fc0c09e87df42baca6d4da84a", null ],
       [ "PLAYERHOOK_ON_GET_QUEST_MIN_LEVEL", "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a8e076b5fe21f29b4f7a0470c5ef59850", null ],
+      [ "PLAYERHOOK_CAN_ROLL_NEED", "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a1ad2044d47e8faf482ebc1b71936d994", null ],
       [ "PLAYERHOOK_END", "dd/dcb/PlayerScript_8h.html#a7d525e751616f7554a64c9ae6e12a357a50b5e2c75225d4ec9a0c5f9f32b889b9", null ]
     ] ]
 ];

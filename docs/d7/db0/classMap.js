@@ -234,6 +234,7 @@ var classMap =
     [ "SetZoneMusic", "d7/db0/classMap.html#a10aa3dda3d879ae58a51c9e584a90948", null ],
     [ "SetZoneOverrideLight", "d7/db0/classMap.html#ac1c96f4061f210aad8d8cb1c7de0aa0f", null ],
     [ "SetZoneWeather", "d7/db0/classMap.html#a64f4e50b011c1bde4c4bb4fbb8d9bda9", null ],
+    [ "ShouldSpawnOnGridLoad", "d7/db0/classMap.html#ad8ada43244de39b840bec115d8d1183e", null ],
     [ "SpawnGroupDespawn", "d7/db0/classMap.html#afd63265aea0b66772abec69628d82c3c", null ],
     [ "SpawnGroupSpawn", "d7/db0/classMap.html#a004402aaa7db66ff1348552b2c2b2652", null ],
     [ "StartPlayersRedirectKickTimer", "d7/db0/classMap.html#aee8361ee2df816c4b190726883995a8b", null ],

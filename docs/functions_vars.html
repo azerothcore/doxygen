@@ -150,6 +150,7 @@ $(document).ready(function(){initNavTree('functions_vars.html',''); initResizabl
 <li>_achievRocketStrike&#160;:&#160;<a class="el" href="d1/dab/structboss__mimiron.html#a406cf4b6b01e1fbd6e995173c5cade4a">boss_mimiron</a></li>
 <li>_acoreStringStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#ac9a2bf2fd945aa1c73ebbf03a2415bfc">ObjectMgr</a></li>
 <li>_action&#160;:&#160;<a class="el" href="d2/d4b/classSuckBackEvent.html#abc54669df2dba0238723a40ababe4c0a">SuckBackEvent</a></li>
+<li>_actionsDisabled&#160;:&#160;<a class="el" href="df/d14/classPet.html#ac4f64048c6ddcbf6ab084c373ab47279">Pet</a></li>
 <li>_actionTarget&#160;:&#160;<a class="el" href="d0/dde/classProcEventInfo.html#a63af0f82889fbd7e036b3beb1c2a84c6">ProcEventInfo</a>, <a class="el" href="d2/d52/classProcEventInfoBuilder.html#a8571e92b47a6ad8327bdf8d1a0b57f04">ProcEventInfoBuilder</a></li>
 <li>_actionTimer&#160;:&#160;<a class="el" href="d9/dc8/classDialogueHelper.html#a33b8551c136bcbc896b29d935c155a75">DialogueHelper</a></li>
 <li>_activate&#160;:&#160;<a class="el" href="d2/dea/classGameEventAIHookWorker.html#a756665eafa08f3c8c51ccef69bdd619f">GameEventAIHookWorker</a></li>
@@ -1324,6 +1325,7 @@ $(document).ready(function(){initNavTree('functions_vars.html',''); initResizabl
 <li>_lastPredictedPosition&#160;:&#160;<a class="el" href="d0/dac/classFollowMovementGenerator.html#afa5e1acb94fb1e3ce7854533f6e3d2ac">FollowMovementGenerator&lt; T &gt;</a></li>
 <li>_lastRecordTime&#160;:&#160;<a class="el" href="de/dad/classWorldUpdateTime.html#a7bc68a1a700deb4bc4d19992edf3ffa7">WorldUpdateTime</a></li>
 <li>_lastSchool&#160;:&#160;<a class="el" href="db/d74/classspell__botanica__shift__form__aura.html#afc2e3e388615ed5cf0f4dd672f26de85">spell_botanica_shift_form_aura</a></li>
+<li>_lastShowHour&#160;:&#160;<a class="el" href="dd/d5e/structgo__firework__show.html#a677702eb4bc24cd4b7dbd793fd2a6911">go_firework_show</a></li>
 <li>_lastSide&#160;:&#160;<a class="el" href="d0/d7e/structboss__skadi__grauf_1_1boss__skadi__graufAI.html#a6b4ef194bf96b7fc8dae2b22536e31b1">boss_skadi_grauf::boss_skadi_graufAI</a></li>
 <li>_lastSpeed&#160;:&#160;<a class="el" href="db/d30/structnpc__valkyr__shadowguard_1_1npc__valkyr__shadowguardAI.html#a8a6d32250ac109bd20bde1aa139621ea">npc_valkyr_shadowguard::npc_valkyr_shadowguardAI</a></li>
 <li>_lastSplineId&#160;:&#160;<a class="el" href="d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a9c49da35e49b00ada71895649aff1722">WaypointMovementGenerator&lt; Creature &gt;</a></li>
@@ -2094,6 +2096,7 @@ $(document).ready(function(){initNavTree('functions_vars.html',''); initResizabl
 <li>_show&#160;:&#160;<a class="el" href="dd/d5e/structgo__firework__show.html#a4392d7e2cffa2342b53092cbd9ccea3f">go_firework_show</a></li>
 <li>_showCrateTimer&#160;:&#160;<a class="el" href="de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#ae6948cd547db988418c5d98f435ef2b8">instance_culling_of_stratholme::instance_culling_of_stratholme_InstanceMapScript</a></li>
 <li>_shownMailIds&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a3fe9570f89ef982fe17ab4a94bea8043">WorldSession</a></li>
+<li>_shownMailTracked&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#ab95767263cc6e9d38e779d56ad6aee6f">WorldSession</a></li>
 <li>_showRunning&#160;:&#160;<a class="el" href="dd/d5e/structgo__firework__show.html#ae7e870de692c61630d0fd2f44d487aa4">go_firework_show</a></li>
 <li>_showUnderground&#160;:&#160;<a class="el" href="df/d76/structnpc__wormhole_1_1npc__wormholeAI.html#a6a2fbf623b8fc55cfd48a12e2c515134">npc_wormhole::npc_wormholeAI</a></li>
 <li>_shutdown&#160;:&#160;<a class="el" href="df/dbb/structboss__flame__leviathan.html#a68aa6766bc44e29856fdcd96b558dce6">boss_flame_leviathan</a>, <a class="el" href="d7/d29/classProducerConsumerQueue.html#a994ad012dfe4e9cd4d76d8eb9270f0d2">ProducerConsumerQueue&lt; T &gt;</a></li>
@@ -2584,7 +2587,7 @@ $(document).ready(function(){initNavTree('functions_vars.html',''); initResizabl
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 22 2026 13:24:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 23 2026 13:02:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

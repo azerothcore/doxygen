@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea0713f44c22333f7c44a81ad6cf567a0b":[8,0,0,0,1,3,5,9,2,11,21,16],
+"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea0ddbc0f5ebb947aa587ff9245323827f":[8,0,0,0,1,3,5,9,2,11,21,10],
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea1226773bba0382d2e70b2e18e2d7ef81":[8,0,0,0,1,3,5,9,2,11,21,6],
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea4029b262f86896772e6976fd49a9bc84":[8,0,0,0,1,3,5,9,2,11,21,0],
 "d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea5018e188b0c460b22a8a68653f723b48":[8,0,0,0,1,3,5,9,2,11,21,4],
@@ -113,6 +115,7 @@ var NAVTREEINDEX13 =
 "d0/d89/structnpc__algalon__worm__hole.html#a363814abdee714faddfd966b11a4fddc":[7,0,1645,2],
 "d0/d89/structnpc__algalon__worm__hole.html#a546bd0ede2586fcbe3812698b68528d4":[7,0,1645,0],
 "d0/d8a/ScriptMgr_8h.html":[8,0,0,0,1,2,38,3],
+"d0/d8a/ScriptMgr_8h.html#a357e6986cb00962758ec69644cdce449":[8,0,0,0,1,2,38,3,3],
 "d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087":[8,0,0,0,1,2,38,3,2],
 "d0/d8b/structboss__moragg.html":[7,0,646],
 "d0/d8b/structboss__moragg.html#a0ac597810a43e30c2cffcc4c878a9998":[7,0,646,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX13 =
 "d0/d8c/classEnumUtils.html#ad200a1b5a49b9c6242720d44858974fe":[7,0,1062,85],
 "d0/d8c/classEnumUtils.html#ad2ce64f56a1202072fc5e76fa650278f":[7,0,1062,113],
 "d0/d8c/classEnumUtils.html#ad30cd1df5951d8f68640ca393e0451f8":[7,0,1062,111],
-"d0/d8c/classEnumUtils.html#ad5914727b29da50137316ea264fe209d":[7,0,1062,44],
-"d0/d8c/classEnumUtils.html#ad8ce1ad1cb689a4d12ff5875deee2d4f":[7,0,1062,108],
-"d0/d8c/classEnumUtils.html#ada88e6243d722a231bd5dc6bc77f542a":[7,0,1062,104],
-"d0/d8c/classEnumUtils.html#addcb05e845256461de4188552e54a926":[7,0,1062,98]
+"d0/d8c/classEnumUtils.html#ad5914727b29da50137316ea264fe209d":[7,0,1062,44]
 };

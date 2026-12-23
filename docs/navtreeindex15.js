@@ -1,5 +1,8 @@
 var NAVTREEINDEX15 =
 {
+"d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da1ea9d456244db636a53ad4aaf49db42e":[8,0,0,0,1,2,8,1,11,11,4],
+"d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da316782d4b3ed8d4144138ccff27accda":[8,0,0,0,1,2,8,1,11,11,12],
+"d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da410d0f03f0042150e05fcbb7e489926c":[8,0,0,0,1,2,8,1,11,11,11],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da4c46bf1b989019aff8c51b225370e2d5":[8,0,0,0,1,2,8,1,11,11,0],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da6d1593c85f86512713fe1e510aa52fce":[8,0,0,0,1,2,8,1,11,11,7],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da6e78f909c0c1defa90987995b4aac3a3":[8,0,0,0,1,2,8,1,11,11,15],
@@ -246,8 +249,5 @@ var NAVTREEINDEX15 =
 "d0/d94/structboss__keleseth.html#a64d14f1b8f169128bbbc507730f4f1eb":[7,0,588,4],
 "d0/d94/structboss__keleseth.html#a731ebf8e9ff4f64582a8f9373ce08a39":[7,0,588,1],
 "d0/d94/structboss__keleseth.html#a7c015c91f51d9e4d90b05b54f096b4d7":[7,0,588,3],
-"d0/d94/structboss__keleseth.html#ad23ede5c869ab12dc1c2f6a783e9b539":[7,0,588,2],
-"d0/d94/structboss__keleseth.html#ad2f0f020b0c92852dedadea5730e4e80":[7,0,588,0],
-"d0/d95/classspell__mage__missile__barrage.html":[7,0,3702],
-"d0/d95/classspell__mage__missile__barrage.html#a0802e87836e910dc7007e2a2e7a888fd":[7,0,3702,2]
+"d0/d94/structboss__keleseth.html#ad23ede5c869ab12dc1c2f6a783e9b539":[7,0,588,2]
 };

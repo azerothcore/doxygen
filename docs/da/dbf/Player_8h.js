@@ -19,7 +19,6 @@ var Player_8h =
     [ "EnchantDuration", "da/d17/structEnchantDuration.html", "da/d17/structEnchantDuration" ],
     [ "SkillStatusData", "d8/df3/structSkillStatusData.html", "d8/df3/structSkillStatusData" ],
     [ "EquipmentSet", "d8/db8/structEquipmentSet.html", "d8/db8/structEquipmentSet" ],
-    [ "ItemPosCount", "de/d2c/structItemPosCount.html", "de/d2c/structItemPosCount" ],
     [ "SavedItem", "d8/d60/structSavedItem.html", "d8/d60/structSavedItem" ],
     [ "ProgressionRequirement", "d5/d34/structProgressionRequirement.html", "d5/d34/structProgressionRequirement" ],
     [ "DungeonProgressionRequirements", "d1/d5e/structDungeonProgressionRequirements.html", "d1/d5e/structDungeonProgressionRequirements" ],
@@ -68,7 +67,6 @@ var Player_8h =
     [ "EquipmentSets", "da/dbf/Player_8h.html#a9c5d66387ebbe380eb85dc073bb477e1", null ],
     [ "InstanceTimeMap", "da/dbf/Player_8h.html#a55fbc0250544fd9279ce898ab7c99f97", null ],
     [ "ItemDurationList", "da/dbf/Player_8h.html#afd821be77e7efb1d6b6515cacc42b993", null ],
-    [ "ItemPosCountVec", "da/dbf/Player_8h.html#a06f492a0a20f5264c8395684220fec84", null ],
     [ "PlayerCreateInfoActions", "da/dbf/Player_8h.html#a845b4a4f1fbd851dbce7bb2890187eb8", null ],
     [ "PlayerCreateInfoItems", "da/dbf/Player_8h.html#a5a5358007f5f17ad3fa9afed3b6379ee", null ],
     [ "PlayerCreateInfoSkills", "da/dbf/Player_8h.html#a05d3791bb92bf5e59af156e6b00009f4", null ],
@@ -162,15 +160,6 @@ var Player_8h =
     [ "EmoteBroadcastTextID", "da/dbf/Player_8h.html#af160f4ea09947fc773712def1eead2d1", [
       [ "EMOTE_BROADCAST_TEXT_ID_STRANGE_GESTURES", "da/dbf/Player_8h.html#af160f4ea09947fc773712def1eead2d1abd8b00e53bf08abd44986f8d05f39acf", null ]
     ] ],
-    [ "EnviromentalDamage", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0e", [
-      [ "DAMAGE_EXHAUSTED", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0eaf2f82d203447677b0e6fd61c9f6805f6", null ],
-      [ "DAMAGE_DROWNING", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0eab526385fff812ce58ad0263baa7bbb09", null ],
-      [ "DAMAGE_FALL", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0ea4e07f767d39ffd8e48e5138ec45710f8", null ],
-      [ "DAMAGE_LAVA", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0eaa5a0269734b9add5ce6f09cccfcf0aef", null ],
-      [ "DAMAGE_SLIME", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0ea462f686f2a4bc0002bbb334607d746cd", null ],
-      [ "DAMAGE_FIRE", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0eac50b14cf6946cd1d0767f4601733fca8", null ],
-      [ "DAMAGE_FALL_TO_VOID", "da/dbf/Player_8h.html#a1e86199a591cea72849e4e4b3c3a0e0eab46a1fed925746a6a0fd964191f4fa82", null ]
-    ] ],
     [ "EquipmentSetUpdateState", "da/dbf/Player_8h.html#a54991a2b7a7195de0963e7133d320655", [
       [ "EQUIPMENT_SET_UNCHANGED", "da/dbf/Player_8h.html#a54991a2b7a7195de0963e7133d320655a6d1b05b5d96cdc1a161dd7962d565c34", null ],
       [ "EQUIPMENT_SET_CHANGED", "da/dbf/Player_8h.html#a54991a2b7a7195de0963e7133d320655a272492f05745bcff1f5da3136a865078", null ],
@@ -199,11 +188,6 @@ var Player_8h =
       [ "EQUIPMENT_SLOT_RANGED", "da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afafc73f33a54a6e48f474648a2ad5bd72a", null ],
       [ "EQUIPMENT_SLOT_TABARD", "da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa591f131493398617246860f52b2999b8", null ],
       [ "EQUIPMENT_SLOT_END", "da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9", null ]
-    ] ],
-    [ "InstanceResetFailureReason", "da/dbf/Player_8h.html#acbb3cb41f64738b82263cc9200c01f11", [
-      [ "INSTANCE_RESET_FAILED", "da/dbf/Player_8h.html#acbb3cb41f64738b82263cc9200c01f11a02132eaf2309a727da1c078ef639aeaa", null ],
-      [ "INSTANCE_RESET_FAILED_OFFLINE", "da/dbf/Player_8h.html#acbb3cb41f64738b82263cc9200c01f11acb3de73ceab8349ae331fb86a0379e09", null ],
-      [ "INSTANCE_RESET_FAILED_ZONING", "da/dbf/Player_8h.html#acbb3cb41f64738b82263cc9200c01f11a58ebf9a15ed31d08d2db6cbc4b0f2433", null ]
     ] ],
     [ "InstanceResetWarningType", "da/dbf/Player_8h.html#a96ff8529b2e55f6def4fe3c9dc1b5a4a", [
       [ "RAID_INSTANCE_WARNING_HOURS", "da/dbf/Player_8h.html#a96ff8529b2e55f6def4fe3c9dc1b5a4aa997298918391902d13f306ff08b35468", null ],

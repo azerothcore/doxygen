@@ -50,6 +50,9 @@ var PetDefines_8h =
       [ "PET_LOAD_NO_RESULT", "d6/d9a/PetDefines_8h.html#a80290db1e4b163e172e9bd2cf5cb6d6ba2e0f5a56669ad0bd1e738d94090e06cc", null ],
       [ "PET_LOAD_ERROR", "d6/d9a/PetDefines_8h.html#a80290db1e4b163e172e9bd2cf5cb6d6ba22f9afd7d3f47ad0de0d10534e0275b1", null ]
     ] ],
+    [ "PetModeFlags", "d6/d9a/PetDefines_8h.html#a8ee3215862f9b0ead0422673d909accb", [
+      [ "PET_MODE_FLAG_DISABLE_ACTIONS", "d6/d9a/PetDefines_8h.html#a8ee3215862f9b0ead0422673d909accba8643b777395f3f2ae2d372a2f027ab82", null ]
+    ] ],
     [ "PetSaveMode", "d6/d9a/PetDefines_8h.html#a6950071a5ecec4c8754d5fbb9908bc31", [
       [ "PET_SAVE_AS_DELETED", "d6/d9a/PetDefines_8h.html#a6950071a5ecec4c8754d5fbb9908bc31ae32b2ad103ad490f5f16a85f9a173dd1", null ],
       [ "PET_SAVE_AS_CURRENT", "d6/d9a/PetDefines_8h.html#a6950071a5ecec4c8754d5fbb9908bc31afd6db825b6f344f6f64ae53dc19cf503", null ],

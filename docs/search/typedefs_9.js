@@ -27,7 +27,7 @@ var searchData=
   ['itemdurationlist_24',['ItemDurationList',['../da/dbf/Player_8h.html#afd821be77e7efb1d6b6515cacc42b993',1,'Player.h']]],
   ['itemlocalecontainer_25',['ItemLocaleContainer',['../de/d25/ObjectMgr_8h.html#ab8892683bfcbd1f7a8d9c16827b0e70f',1,'ObjectMgr.h']]],
   ['itemmap_26',['itemmap',['../d5/dfb/classObjectMgr.html#a3f6d229249aeb98a30c03caf7300f5fd',1,'ObjectMgr::ItemMap'],['../d2/d4b/classPlayer.html#a34e94b71e3c735dbb886aaedbd17a365',1,'Player::ItemMap'],['../d8/dbe/classAuctionHouseMgr.html#a22f05742b6db3f4443764d1bed08ea39',1,'AuctionHouseMgr::ItemMap']]],
-  ['itemposcountvec_27',['ItemPosCountVec',['../da/dbf/Player_8h.html#a06f492a0a20f5264c8395684220fec84',1,'Player.h']]],
+  ['itemposcountvec_27',['ItemPosCountVec',['../d1/d98/PlayerDefines_8h.html#a06f492a0a20f5264c8395684220fec84',1,'PlayerDefines.h']]],
   ['itemsetnamecontainer_28',['ItemSetNameContainer',['../d5/dfb/classObjectMgr.html#a7558af0fcdde335bfd4833b3aa20c455',1,'ObjectMgr']]],
   ['itemsetnamelocalecontainer_29',['ItemSetNameLocaleContainer',['../de/d25/ObjectMgr_8h.html#afc8e96385c8104938600f9b83185fcfd',1,'ObjectMgr.h']]],
   ['itemtemplatecontainer_30',['ItemTemplateContainer',['../db/d8b/ItemTemplate_8h.html#a30b2c5e67a06f97667d605729fa89555',1,'ItemTemplate.h']]],

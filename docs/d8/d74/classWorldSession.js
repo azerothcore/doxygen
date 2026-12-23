@@ -656,6 +656,7 @@ var classWorldSession =
     [ "_reportedComplaints", "d8/d74/classWorldSession.html#a2b1a149935c4df90e4ebaee654abd88e", null ],
     [ "_security", "d8/d74/classWorldSession.html#ab78736eea8305bba97a27445066a10ec", null ],
     [ "_shownMailIds", "d8/d74/classWorldSession.html#a3fe9570f89ef982fe17ab4a94bea8043", null ],
+    [ "_shownMailTracked", "d8/d74/classWorldSession.html#ab95767263cc6e9d38e779d56ad6aee6f", null ],
     [ "_skipQueue", "d8/d74/classWorldSession.html#a2c6c38bbb2d040ed650fb0e0c9914c68", null ],
     [ "_timeSyncClockDelta", "d8/d74/classWorldSession.html#a3fd53d0d648a183db9c349b416c2f34c", null ],
     [ "_timeSyncClockDeltaQueue", "d8/d74/classWorldSession.html#a2de46d820d366a14c89f6d6da910e616", null ],

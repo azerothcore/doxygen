@@ -114,7 +114,7 @@ $(document).ready(function(){initNavTree('de/d2c/structItemPosCount.html','../..
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code></p>
+<p><code>#include &quot;<a class="el" href="../../">PlayerDefines.h</a>&quot;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -165,9 +165,9 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  743</span>: <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">pos</a>(_pos), <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#a4e09f94aa0808f76b2d5ff23691abb27">count</a>(_count) {}</div>
-<div class="ttc" id="astructItemPosCount_html_a4e09f94aa0808f76b2d5ff23691abb27"><div class="ttname"><a href="../../de/d2c/structItemPosCount.html#a4e09f94aa0808f76b2d5ff23691abb27">ItemPosCount::count</a></div><div class="ttdeci">uint32 count</div><div class="ttdef"><b>Definition</b> Player.h:746</div></div>
-<div class="ttc" id="astructItemPosCount_html_ad8954f1a6323316510cfe0f332ee495f"><div class="ttname"><a href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">ItemPosCount::pos</a></div><div class="ttdeci">uint16 pos</div><div class="ttdef"><b>Definition</b> Player.h:745</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>: <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">pos</a>(_pos), <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#a4e09f94aa0808f76b2d5ff23691abb27">count</a>(_count) {}</div>
+<div class="ttc" id="astructItemPosCount_html_a4e09f94aa0808f76b2d5ff23691abb27"><div class="ttname"><a href="../../de/d2c/structItemPosCount.html#a4e09f94aa0808f76b2d5ff23691abb27">ItemPosCount::count</a></div><div class="ttdeci">uint32 count</div><div class="ttdef"><b>Definition</b> PlayerDefines.h:29</div></div>
+<div class="ttc" id="astructItemPosCount_html_ad8954f1a6323316510cfe0f332ee495f"><div class="ttname"><a href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">ItemPosCount::pos</a></div><div class="ttdeci">uint16 pos</div><div class="ttdef"><b>Definition</b> PlayerDefines.h:28</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -187,14 +187,14 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">13617</span>{</div>
-<div class="line"><span class="lineno">13618</span>    <span class="keywordflow">for</span> (ItemPosCountVec::const_iterator itr = vec.begin(); itr != vec.end(); ++itr)</div>
-<div class="line"><span class="lineno">13619</span>        <span class="keywordflow">if</span> (itr-&gt;pos == <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">pos</a>)</div>
-<div class="line"><span class="lineno">13620</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">13621</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">13622</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">13637</span>{</div>
+<div class="line"><span class="lineno">13638</span>    <span class="keywordflow">for</span> (ItemPosCountVec::const_iterator itr = vec.begin(); itr != vec.end(); ++itr)</div>
+<div class="line"><span class="lineno">13639</span>        <span class="keywordflow">if</span> (itr-&gt;pos == <a class="code hl_variable" href="../../de/d2c/structItemPosCount.html#ad8954f1a6323316510cfe0f332ee495f">pos</a>)</div>
+<div class="line"><span class="lineno">13640</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">13641</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">13642</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00745">pos</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00028">pos</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00958">Guild::BankMoveItemData::_ReserveSpace()</a>, <a class="el" href="../../#l00994">Player::CanStoreItem_InBag()</a>, <a class="el" href="../../#l01064">Player::CanStoreItem_InInventorySlots()</a>, and <a class="el" href="../../#l00923">Player::CanStoreItem_InSpecificSlot()</a>.</p>
 
@@ -229,12 +229,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00925">Guild::BankMoveItemData::_StoreItem()</a>, and <a class="el" href="../../#l13616">isContainedIn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00925">Guild::BankMoveItemData::_StoreItem()</a>, and <a class="el" href="../../#l13636">isContainedIn()</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following files:<ul>
-<li>azerothcore-wotlk/src/server/game/Entities/Player/<a class="el" href="../../">Player.h</a></li>
+<li>azerothcore-wotlk/src/server/game/Entities/Player/<a class="el" href="../../">PlayerDefines.h</a></li>
 <li>azerothcore-wotlk/src/server/game/Entities/Player/<a class="el" href="../../">Player.cpp</a></li>
 </ul>
 </div><!-- contents -->
@@ -243,7 +243,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d2c/structItemPosCount.html">ItemPosCount</a></li>
-    <li class="footer">Generated on Tue Dec 22 2026 13:23:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 23 2026 13:01:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

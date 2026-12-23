@@ -1,5 +1,8 @@
 var NAVTREEINDEX17 =
 {
+"d0/dac/classFollowMovementGenerator.html#aaf0860a5a14b59e8b45f9cfa29f34387":[7,0,1099,9],
+"d0/dac/classFollowMovementGenerator.html#ab48307cc97a09d8aed0ecaeab95f6bf6":[7,0,1099,21],
+"d0/dac/classFollowMovementGenerator.html#aba650091163aa7a072af72aa59ea9a2e":[7,0,1099,14],
 "d0/dac/classFollowMovementGenerator.html#ac19610399e3ee4d581b1439956d928e7":[7,0,1099,4],
 "d0/dac/classFollowMovementGenerator.html#acc35c63291f2d84051ac69bb5d32effb":[7,0,1099,7],
 "d0/dac/classFollowMovementGenerator.html#ada41372b5aaf8f87eb4efde96285421c":[7,0,1099,1],
@@ -38,11 +41,11 @@ var NAVTREEINDEX17 =
 "d0/dad/classPreparedResultSet.html#ab9a259a4f96842e0003d075f66466018":[7,0,2505,13],
 "d0/dad/classPreparedResultSet.html#abcbe474eb95b356120258e61873cd719":[7,0,2505,9],
 "d0/dad/classPreparedResultSet.html#acd4d9b8c86f6fd19305b1499d553dfe3":[7,0,2505,17],
-"d0/dad/classSpellScriptLoader.html":[7,0,4597],
-"d0/dad/classSpellScriptLoader.html#a3b6fe2ba310f95c438b7cf941865fe46":[7,0,4597,0],
-"d0/dad/classSpellScriptLoader.html#a6f3a101a0517ba1440399809cf7f5b5b":[7,0,4597,2],
-"d0/dad/classSpellScriptLoader.html#a9c60850e39ffe3d151a128b12777859d":[7,0,4597,1],
-"d0/dad/classSpellScriptLoader.html#ae60bf9957b950c7f5c9927f71510dc06":[7,0,4597,3],
+"d0/dad/classSpellScriptLoader.html":[7,0,4598],
+"d0/dad/classSpellScriptLoader.html#a3b6fe2ba310f95c438b7cf941865fe46":[7,0,4598,0],
+"d0/dad/classSpellScriptLoader.html#a6f3a101a0517ba1440399809cf7f5b5b":[7,0,4598,2],
+"d0/dad/classSpellScriptLoader.html#a9c60850e39ffe3d151a128b12777859d":[7,0,4598,1],
+"d0/dad/classSpellScriptLoader.html#ae60bf9957b950c7f5c9927f71510dc06":[7,0,4598,3],
 "d0/dad/molten__core_8h.html":[8,0,0,0,1,3,2,1,3,12],
 "d0/dad/molten__core_8h.html#a042491ef36459046f3866e90f15aae0d":[8,0,0,0,1,3,2,1,3,12,0],
 "d0/dad/molten__core_8h.html#a3158d4369addc88fa0a904d24172341f":[8,0,0,0,1,3,2,1,3,12,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX17 =
 "d0/dae/classnpc__cork__gizelton.html#a915aa2abc18109e7d0197863f59536f2":[7,0,1755,1],
 "d0/dae/classspell__gen__periodic__knock__away.html":[7,0,3165],
 "d0/dae/classspell__gen__periodic__knock__away.html#a3bcef6bd4501489320ef1242a66c50e8":[7,0,3165,0],
-"d0/dae/classspell__gen__periodic__knock__away.html#ab18f839ab70cc61e52c5e9ddb4847140":[7,0,3165,1],
-"d0/dae/classspell__gen__periodic__knock__away.html#afbc707f30b7db0329f24b9ab8e8134e0":[7,0,3165,2],
-"d0/dae/namespaceAcore_1_1UnitReactionUtils.html":[5,0,0,17],
-"d0/dae/namespaceAcore_1_1UnitReactionUtils.html#a3f6dc3275c9c7507ecccf3d1a4ae8f16":[5,0,0,17,0]
+"d0/dae/classspell__gen__periodic__knock__away.html#ab18f839ab70cc61e52c5e9ddb4847140":[7,0,3165,1]
 };

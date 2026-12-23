@@ -6,6 +6,7 @@ var dir_47dd4bd942ccc740eef16326f5a4c0e4 =
     [ "KillRewarder.h", "da/d12/KillRewarder_8h.html", "da/d12/KillRewarder_8h" ],
     [ "Player.cpp", "d5/d11/Player_8cpp.html", "d5/d11/Player_8cpp" ],
     [ "Player.h", "da/dbf/Player_8h.html", "da/dbf/Player_8h" ],
+    [ "PlayerDefines.h", "d1/d98/PlayerDefines_8h.html", "d1/d98/PlayerDefines_8h" ],
     [ "PlayerGossip.cpp", "df/d55/PlayerGossip_8cpp.html", null ],
     [ "PlayerMisc.cpp", "d7/d8f/PlayerMisc_8cpp.html", null ],
     [ "PlayerQuest.cpp", "d7/dbf/PlayerQuest_8cpp.html", null ],
