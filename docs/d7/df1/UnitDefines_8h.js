@@ -232,7 +232,7 @@ var UnitDefines_8h =
       [ "UNIT_FLAG_NON_ATTACKABLE", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a2ecf000dcea1c08aeb8721570707f922", null ],
       [ "UNIT_FLAG_DISABLE_MOVE", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a88d4148840a6a1106f35646a4580d6fe", null ],
       [ "UNIT_FLAG_PLAYER_CONTROLLED", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ac75aa2eacc0e809ae582c85d245c1e4c", null ],
-      [ "UNIT_FLAG_RENAME", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a9d7b684ff2b06e94dffa670b96f295cb", null ],
+      [ "UNIT_FLAG_EVADING_HOME", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a1e2fbb25d105d0b2e8d80bca06e0a37f", null ],
       [ "UNIT_FLAG_PREPARATION", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a41af335bbeaec4b3a181af2366a6a9ba", null ],
       [ "UNIT_FLAG_UNK_6", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a38ed55703c6dc7c07fe29f9ee8cfbdba", null ],
       [ "UNIT_FLAG_NOT_ATTACKABLE_1", "d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ab09e74a0f81436c6512becde08fd3d43", null ],

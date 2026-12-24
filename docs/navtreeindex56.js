@@ -1,5 +1,14 @@
 var NAVTREEINDEX56 =
 {
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca6fbd68967c7271ea6c14ae38243ae4b3":[8,0,0,0,1,3,2,4,0,11,8],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca8af9a1bece1ad080d3c270900bf86fc8":[8,0,0,0,1,3,2,4,0,11,2],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021cca970a29148ef19b0f22cee4694426a6b6":[8,0,0,0,1,3,2,4,0,11,7],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccac61da5837abe9b9f609b1496b04a68b1":[8,0,0,0,1,3,2,4,0,11,3],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccacb42ff6ac051bc2adccc227f98cd5acd":[8,0,0,0,1,3,2,4,0,11,10],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccad45a23df32f5ac4029b878f7889df13c":[8,0,0,0,1,3,2,4,0,11,11],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccaef9adbc6fe7ba78c484dc6fd2eb433b7":[8,0,0,0,1,3,2,4,0,11,15],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccaf2f13cd2ee61b6733ce1ade32e2bf1ab":[8,0,0,0,1,3,2,4,0,11,12],
+"d2/d22/boss__chess__event_8cpp.html#a93de1abbe5ca9b0310834761850021ccafec1e7f2fc128374410f53054710247c":[8,0,0,0,1,3,2,4,0,11,6],
 "d2/d22/boss__chess__event_8cpp.html#aa4645cfc0b7a0584b9ecbd37750353c9":[8,0,0,0,1,3,2,4,0,12],
 "d2/d22/boss__chess__event_8cpp.html#aa4645cfc0b7a0584b9ecbd37750353c9a5017a5153042b7b36d8553b0ef124d6f":[8,0,0,0,1,3,2,4,0,12,0],
 "d2/d22/boss__chess__event_8cpp.html#aa4645cfc0b7a0584b9ecbd37750353c9ad0837cac4ab4436c80232204ecf0ff86":[8,0,0,0,1,3,2,4,0,12,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX56 =
 "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada4726399798328d7ca8e96079d8938024":[8,0,0,0,1,2,36,2,19,9],
 "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada49d3399783473d7ca4b2d1e76dcabfac":[8,0,0,0,1,2,36,2,19,1],
 "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada4afd8bfda28dd7b52858a29f88d80a1f":[8,0,0,0,1,2,36,2,19,8],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27":[8,0,0,0,1,2,36,2,19,13],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada74f7227e5e838cffed6fc49e42b55992":[8,0,0,0,1,2,36,2,19,10],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada7cdb9968510dd711ea90b4b1f1275413":[8,0,0,0,1,2,36,2,19,2],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaa049b2a7ddc857305235a314a1e3145c":[8,0,0,0,1,2,36,2,19,4],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaa209b4bca5d726dbff521ce023e7eaa5":[8,0,0,0,1,2,36,2,19,0],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaaac498fa185a33b894ef8dbce9c7ec01":[8,0,0,0,1,2,36,2,19,7],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaae331a9f2b83cc198f7bdd130fc3c8d8":[8,0,0,0,1,2,36,2,19,12],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adada41fcb30316a71cc3c1f9a32a4f487c":[8,0,0,0,1,2,36,2,19,5],
-"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335":[8,0,0,0,1,2,36,2,19,15],
-"d2/d27/classspell__dru__omen__of__clarity.html":[7,0,2969]
+"d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27":[8,0,0,0,1,2,36,2,19,13]
 };

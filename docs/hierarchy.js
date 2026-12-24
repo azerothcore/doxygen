@@ -3467,6 +3467,8 @@ var hierarchy =
       [ "WorldPackets::ServerPacket", "d5/d7b/classWorldPackets_1_1ServerPacket.html", [
         [ "WorldPackets::Bank::BuyBankSlotResult", "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html", null ],
         [ "WorldPackets::Bank::ShowBank", "d0/d08/classWorldPackets_1_1Bank_1_1ShowBank.html", null ],
+        [ "WorldPackets::Battlefield::BFMgrQueueInvite", "d7/dc5/classWorldPackets_1_1Battlefield_1_1BFMgrQueueInvite.html", null ],
+        [ "WorldPackets::Battlefield::BFMgrQueueRequestResponse", "de/d24/classWorldPackets_1_1Battlefield_1_1BFMgrQueueRequestResponse.html", null ],
         [ "WorldPackets::Character::LogoutCancelAck", "df/dc7/classWorldPackets_1_1Character_1_1LogoutCancelAck.html", null ],
         [ "WorldPackets::Character::LogoutComplete", "d0/d63/classWorldPackets_1_1Character_1_1LogoutComplete.html", null ],
         [ "WorldPackets::Character::LogoutResponse", "df/d14/classWorldPackets_1_1Character_1_1LogoutResponse.html", null ],
@@ -3474,6 +3476,7 @@ var hierarchy =
         [ "WorldPackets::Chat::ChatServerMessage", "d4/d1b/classWorldPackets_1_1Chat_1_1ChatServerMessage.html", null ],
         [ "WorldPackets::Chat::Emote", "d7/d7f/classWorldPackets_1_1Chat_1_1Emote.html", null ],
         [ "WorldPackets::Combat::SAttackStop", "dd/d49/classWorldPackets_1_1Combat_1_1SAttackStop.html", null ],
+        [ "WorldPackets::CombatLog::DestructibleBuildingDamage", "d5/d2c/classWorldPackets_1_1CombatLog_1_1DestructibleBuildingDamage.html", null ],
         [ "WorldPackets::CombatLog::EnvironmentalDamageLog", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog.html", null ],
         [ "WorldPackets::CombatLog::SpellBreakLog", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog.html", null ],
         [ "WorldPackets::Commentator::CommentatorMapInfo", "da/ddf/classWorldPackets_1_1Commentator_1_1CommentatorMapInfo.html", null ],
@@ -3539,6 +3542,7 @@ var hierarchy =
         [ "WorldPackets::Quest::QuestUpdateAddPvPKill", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html", null ],
         [ "WorldPackets::Quest::QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", null ],
         [ "WorldPackets::Quest::QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", null ],
+        [ "WorldPackets::Spells::ResumeCastBar", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html", null ],
         [ "WorldPackets::Totem::TotemCreated", "d1/d48/classWorldPackets_1_1Totem_1_1TotemCreated.html", null ],
         [ "WorldPackets::WorldState::InitWorldStates", "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html", null ],
         [ "WorldPackets::WorldState::UpdateWorldState", "d1/d02/classWorldPackets_1_1WorldState_1_1UpdateWorldState.html", null ]

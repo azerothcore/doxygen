@@ -23,6 +23,7 @@ var classSpellHistory =
     [ "GetBlockingCategoryCooldown", "de/d60/classSpellHistory.html#afe50ded11658dc2fd63d86226cbc1ad9", null ],
     [ "GetCooldownDurations", "de/d60/classSpellHistory.html#ab947f70688d75d55c6efe327d999934c", null ],
     [ "GetCooldownsSizeForPacket", "de/d60/classSpellHistory.html#a4f40962b677113abe600a9c0c6699aee", null ],
+    [ "GetOrAddCooldown", "de/d60/classSpellHistory.html#afab2bedaeef77013757b53fe159f68c5", null ],
     [ "GetPlayerOwner", "de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23", null ],
     [ "GetRemainingCooldown", "de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269", null ],
     [ "GetRemainingCooldown", "de/d60/classSpellHistory.html#a1611d4b3c3db74d7f56f3e8518111096", null ],

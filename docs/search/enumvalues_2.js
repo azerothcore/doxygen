@@ -2112,7 +2112,7 @@ var searchData=
   ['context_5fgroup_5frifts_2109',['CONTEXT_GROUP_RIFTS',['../d5/d48/the__black__morass_8h.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a8dc72aef6d7df6916c2c9ceeac75d388',1,'the_black_morass.h']]],
   ['context_5fgroup_5ftransition_2110',['CONTEXT_GROUP_TRANSITION',['../d4/d3c/brann__bronzebeard_8cpp.html#a4d506003ef46dcfcd2997e90578fcbd5a35bb131a8193b5c62336a1bc5e9a3097',1,'brann_bronzebeard.cpp']]],
   ['context_5fgroup_5fwaves_2111',['CONTEXT_GROUP_WAVES',['../d0/dff/hyjal_8h.html#abd6cce1437900ab106eccd088558498eac4cdd51691e061e219e9befc6c3d4057',1,'hyjal.h']]],
-  ['cooldowns_2112',['COOLDOWNS',['../d2/db8/classPetLoadQueryHolder.html#a6a8cde00d88ab9c6f4517afe7788e1beaefb2927a23c2943a069cf019a812e8c3',1,'PetLoadQueryHolder']]],
+  ['cooldowns_2112',['COOLDOWNS',['../d2/db8/classPetLoadQueryHolder.html#a933ae845b4baf3bc1ba335403b18522eaefb2927a23c2943a069cf019a812e8c3',1,'PetLoadQueryHolder']]],
   ['copper_2113',['COPPER',['../de/d0a/SharedDefines_8h.html#aa61850c8cc16fdf9ea749bfde3adb448aa7006aecd3fddb9a7bd047f277ed7381',1,'SharedDefines.h']]],
   ['corpse_2114',['corpse',['../dc/dc9/ObjectGuid_8h.html#abe8666ac87665ba963053cdd2b014750a417799dc63b3ebb2852970ae4b5c0f4a',1,'Corpse:&#160;ObjectGuid.h'],['../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a',1,'Corpse:&#160;Unit.h']]],
   ['corpse_5fbones_2115',['CORPSE_BONES',['../dc/d1d/Corpse_8h.html#a43260eb47484e62a16a868f79646c683ae7046aabaa7e6f435370eb1c49335356',1,'Corpse.h']]],

@@ -7,6 +7,7 @@ var classPlayerTaxi =
     [ "ClearTaxiDestinations", "d5/d76/classPlayerTaxi.html#ab4422be16e69b1f32bce002ab71ab5a5", null ],
     [ "empty", "d5/d76/classPlayerTaxi.html#a76919e4ba603f6a1b88a3c213767e09d", null ],
     [ "GetCurrentTaxiPath", "d5/d76/classPlayerTaxi.html#ae4a6a1a97932c90ca79a282f131711e7", null ],
+    [ "GetDiscountedHopCost", "d5/d76/classPlayerTaxi.html#ac12e09423439b35f656bb691a3833834", null ],
     [ "GetFlightMasterFactionTemplate", "d5/d76/classPlayerTaxi.html#a487e2760da8446a3c34dddc2d4c5c0f5", null ],
     [ "GetPath", "d5/d76/classPlayerTaxi.html#a031051c85f1ce8fb8ab172c86bb4382b", null ],
     [ "GetTaxiDestination", "d5/d76/classPlayerTaxi.html#aa54293e7ea1125b0e7dd2a79f9a7e0a0", null ],

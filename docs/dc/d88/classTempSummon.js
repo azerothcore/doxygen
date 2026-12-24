@@ -15,6 +15,7 @@ var classTempSummon =
     [ "IsVisibleBySummonerOnly", "dc/d88/classTempSummon.html#ab187d5d52c135d6dfc19ba813cd43337", null ],
     [ "RemoveFromWorld", "dc/d88/classTempSummon.html#a6ed76ef6de27814adf38bce8666d2a15", null ],
     [ "SaveToDB", "dc/d88/classTempSummon.html#ad1ad9eab83db2b811ef9831fb9d21f7c", null ],
+    [ "SendTotemCreated", "dc/d88/classTempSummon.html#a421351bf5c04e741c6fa5d9296cfe10b", null ],
     [ "SetTempSummonType", "dc/d88/classTempSummon.html#a5b711bd3a4003da1507be950e4d33d0f", null ],
     [ "SetTimer", "dc/d88/classTempSummon.html#ab4a878bb7338a3b3a20b35a44a910235", null ],
     [ "SetVisibleBySummonerOnly", "dc/d88/classTempSummon.html#a976f9dc646a72b1e642458f7f9943657", null ],

@@ -1,5 +1,11 @@
 var NAVTREEINDEX23 =
 {
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a27dc74a7ca72691e25a0d6f5978057fb":[8,0,0,0,1,3,2,1,3,6,6,2],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a28766e4b8f58571a428ba581037d6ed8":[8,0,0,0,1,3,2,1,3,6,6,6],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a50de6b9989b59df9b7ab2dcde0c5592a":[8,0,0,0,1,3,2,1,3,6,6,0],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a61e900515aec51ba22cfdd63c1082fc7":[8,0,0,0,1,3,2,1,3,6,6,4],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ac6009ed4080909bdd62ab6175ce26709":[8,0,0,0,1,3,2,1,3,6,6,3],
+"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6addfe924b2f0ce0eceb2a811186f83825":[8,0,0,0,1,3,2,1,3,6,6,5],
 "d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6afb2f70eb1f6da7d3fde623dc94304bcd":[8,0,0,0,1,3,2,1,3,6,6,7],
 "d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6afba753ad41eca923af6245603dd0c380":[8,0,0,0,1,3,2,1,3,6,6,1],
 "d0/df1/boss__majordomo__executus_8cpp.html#a4ec2269bdb7fdf4d7103f1163f5bbc1c":[8,0,0,0,1,3,2,1,3,6,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX23 =
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3a2e43192cc8f08bcd6f434cf032933cdb":[8,0,0,0,1,2,8,1,9,9,1],
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3a32661f0f356194241e2cc27357c5f249":[8,0,0,0,1,2,8,1,9,9,3],
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3ae89c96248599408451ba22818a779a72":[8,0,0,0,1,2,8,1,9,9,0],
-"d0/df3/WeatherMgr_8h.html":[4,2,3],
-"d0/df3/classspell__item__feast.html":[7,0,3465],
-"d0/df3/classspell__item__feast.html#a1e7e4137712fcaa378d1ac7ff1b0a6c7":[7,0,3465,2],
-"d0/df3/classspell__item__feast.html#a3ad488a1b6115bb1ec8cfe6717d3b4cf":[7,0,3465,0],
-"d0/df3/classspell__item__feast.html#addbe722d9f3727578f817789e3010bab":[7,0,3465,3],
-"d0/df3/classspell__item__feast.html#af89783564da25769be15e22291717f6a":[7,0,3465,1],
-"d0/df3/instance__auchenai__crypts_8cpp.html":[8,0,0,0,1,3,7,0,0,3]
+"d0/df3/WeatherMgr_8h.html":[4,2,3]
 };

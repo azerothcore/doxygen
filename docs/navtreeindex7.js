@@ -1,5 +1,11 @@
 var NAVTREEINDEX7 =
 {
+"d0/d5b/classPlayerScript.html#a781cc15f395b6755f4ee91d0e76dc6d8":[7,0,2478,131],
+"d0/d5b/classPlayerScript.html#a78b1a3bb14f9bdb842a8f1cc21c0e9f2":[7,0,2478,101],
+"d0/d5b/classPlayerScript.html#a7ce4b3df298df0320a73322a684baada":[7,0,2478,185],
+"d0/d5b/classPlayerScript.html#a7cfa904bfa1ef63b1374215514da5fe6":[7,0,2478,168],
+"d0/d5b/classPlayerScript.html#a7d277fedc1dca8a89130dc04fcadab43":[7,0,2478,16],
+"d0/d5b/classPlayerScript.html#a7d3250477cf00d53e734f63cd9a5854d":[7,0,2478,35],
 "d0/d5b/classPlayerScript.html#a7ec6429c22b98029975e72c0695586d6":[7,0,2478,79],
 "d0/d5b/classPlayerScript.html#a7f622046c41db5f39818db80d3b119c9":[7,0,2478,110],
 "d0/d5b/classPlayerScript.html#a7fdd03a8e3ea8c45c4b56535dd469d14":[7,0,2478,98],
@@ -243,11 +249,5 @@ var NAVTREEINDEX7 =
 "d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a2afcbd3a0f99f3410cd2790a28a336ec":[8,0,0,0,1,2,41,3,10,8],
 "d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a46b19c637e2d215e517d571113dd92a5":[8,0,0,0,1,2,41,3,10,7],
 "d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a48312ab84a5a26304af95a17fa15b88b":[8,0,0,0,1,2,41,3,10,28],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a5a5938edfefba1d603e6da5a65e82e01":[8,0,0,0,1,2,41,3,10,24],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a707c5251dd2bb2719dd4d3abe90fdbae":[8,0,0,0,1,2,41,3,10,23],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a7251c33da097f1bf91b7b55df34c42cc":[8,0,0,0,1,2,41,3,10,29],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a72bafe00e2d036fcd1612f019bf029fc":[8,0,0,0,1,2,41,3,10,26],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a85b77e2af7965880659d6549b8e4165e":[8,0,0,0,1,2,41,3,10,20],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a85c840b68b717ff35353069eea160270":[8,0,0,0,1,2,41,3,10,21],
-"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a895b283e156e84e9719343e4963d10dd":[8,0,0,0,1,2,41,3,10,25]
+"d0/d60/SpellDefines_8h.html#a39b60e1f12cca9b6873cb817e7717351a5a5938edfefba1d603e6da5a65e82e01":[8,0,0,0,1,2,41,3,10,24]
 };

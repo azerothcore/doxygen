@@ -10352,7 +10352,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno"> 3471</span>{</div>
 <div class="line"><span class="lineno"> 3472</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a21f9ac545667a1cab87c59511f983564">AI_REACTION_ALERT</a>    = 0,                               <span class="comment">// pre-aggro (used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3473</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4ab53d9d175f3b870be9fab7409a847053">AI_REACTION_FRIENDLY</a> = 1,                               <span class="comment">// (NOT used in client packet handler)</span></div>
-<div class="line"><span class="lineno"> 3474</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a49ef9a8648347ca7a01b7f41d73f3449">AI_REACTION_HOSTILE</a>  = 2,                               <span class="comment">// sent on every attack, triggers aggro sound (used in client packet handler)</span></div>
+<div class="line"><span class="lineno"> 3474</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a49ef9a8648347ca7a01b7f41d73f3449">AI_REACTION_HOSTILE</a>  = 2,                               <span class="comment">// sent at fight start, plays the aggro sound in the client</span></div>
 <div class="line"><span class="lineno"> 3475</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a92d109bc070803c27ebe74428d562a01">AI_REACTION_AFRAID</a>   = 3,                               <span class="comment">// seen for polymorph (when AI not in control of self?) (NOT used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3476</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a0e0f3bf806425942db2acc965ebfb8de">AI_REACTION_DESTROY</a>  = 4,                               <span class="comment">// used on object destroy (NOT used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3477</span>};</div>
@@ -14644,7 +14644,7 @@ Variables</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno"> 3472</span>{</div>
 <div class="line"><span class="lineno"> 3473</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a21f9ac545667a1cab87c59511f983564">AI_REACTION_ALERT</a>    = 0,                               <span class="comment">// pre-aggro (used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3474</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4ab53d9d175f3b870be9fab7409a847053">AI_REACTION_FRIENDLY</a> = 1,                               <span class="comment">// (NOT used in client packet handler)</span></div>
-<div class="line"><span class="lineno"> 3475</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a49ef9a8648347ca7a01b7f41d73f3449">AI_REACTION_HOSTILE</a>  = 2,                               <span class="comment">// sent on every attack, triggers aggro sound (used in client packet handler)</span></div>
+<div class="line"><span class="lineno"> 3475</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a49ef9a8648347ca7a01b7f41d73f3449">AI_REACTION_HOSTILE</a>  = 2,                               <span class="comment">// sent at fight start, plays the aggro sound in the client</span></div>
 <div class="line"><span class="lineno"> 3476</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a92d109bc070803c27ebe74428d562a01">AI_REACTION_AFRAID</a>   = 3,                               <span class="comment">// seen for polymorph (when AI not in control of self?) (NOT used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3477</span>    <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a778970dac3bad037a4c508ce518dc7b4a0e0f3bf806425942db2acc965ebfb8de">AI_REACTION_DESTROY</a>  = 4,                               <span class="comment">// used on object destroy (NOT used in client packet handler)</span></div>
 <div class="line"><span class="lineno"> 3478</span>};</div>
@@ -23248,7 +23248,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00280">MAX_SPELL_SCHOOL</a>, and <a class="el" href="../../#l00271">SPELL_SCHOOL_NORMAL</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02856">SpellInfo::CalcPowerCost()</a>, <a class="el" href="../../#l00642">spell_karazhan_wrath_titans_aura::CheckProc()</a>, <a class="el" href="../../#l00101">spell_botanica_shift_form_aura::CheckProc()</a>, <a class="el" href="../../#l00969">spell_dk_acclimation::CheckProc()</a>, <a class="el" href="../../#l01326">spell_gen_adaptive_warding::CheckProc()</a>, <a class="el" href="../../#l01710">spell_gen_obsidian_armor::CheckProc()</a>, <a class="el" href="../../#l01760">spell_warl_nether_protection::CheckProc()</a>, <a class="el" href="../../#l00656">spell_karazhan_wrath_titans_aura::HandleProc()</a>, <a class="el" href="../../#l00990">spell_dk_acclimation::HandleProc()</a>, <a class="el" href="../../#l01347">spell_gen_adaptive_warding::HandleProc()</a>, <a class="el" href="../../#l01721">spell_gen_obsidian_armor::HandleProc()</a>, <a class="el" href="../../#l01781">spell_warl_nether_protection::HandleProc()</a>, and <a class="el" href="../../#l09018">Unit::SpellDoneCritChance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02856">SpellInfo::CalcPowerCost()</a>, <a class="el" href="../../#l00642">spell_karazhan_wrath_titans_aura::CheckProc()</a>, <a class="el" href="../../#l00101">spell_botanica_shift_form_aura::CheckProc()</a>, <a class="el" href="../../#l00973">spell_dk_acclimation::CheckProc()</a>, <a class="el" href="../../#l01326">spell_gen_adaptive_warding::CheckProc()</a>, <a class="el" href="../../#l01710">spell_gen_obsidian_armor::CheckProc()</a>, <a class="el" href="../../#l01760">spell_warl_nether_protection::CheckProc()</a>, <a class="el" href="../../#l00656">spell_karazhan_wrath_titans_aura::HandleProc()</a>, <a class="el" href="../../#l00994">spell_dk_acclimation::HandleProc()</a>, <a class="el" href="../../#l01347">spell_gen_adaptive_warding::HandleProc()</a>, <a class="el" href="../../#l01721">spell_gen_obsidian_armor::HandleProc()</a>, <a class="el" href="../../#l01781">spell_warl_nether_protection::HandleProc()</a>, and <a class="el" href="../../#l09046">Unit::SpellDoneCritChance()</a>.</p>
 
 </div>
 </div>
@@ -23382,7 +23382,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l02614">LOCKTYPE_FISHING</a>, <a class="el" href="../../#l02597">LOCKTYPE_HERBALISM</a>, <a class="el" href="../../#l02615">LOCKTYPE_INSCRIPTION</a>, <a class="el" href="../../#l02598">LOCKTYPE_MINING</a>, <a class="el" href="../../#l02596">LOCKTYPE_PICKLOCK</a>, <a class="el" href="../../#l03190">SKILL_FISHING</a>, <a class="el" href="../../#l03148">SKILL_HERBALISM</a>, <a class="el" href="../../#l03235">SKILL_INSCRIPTION</a>, <a class="el" href="../../#l03208">SKILL_LOCKPICKING</a>, <a class="el" href="../../#l03152">SKILL_MINING</a>, and <a class="el" href="../../#l03097">SKILL_NONE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l09054">Spell::CanOpenLock()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09161">Spell::CanOpenLock()</a>.</p>
 
 </div>
 </div>
@@ -23457,7 +23457,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l09108">Unit::SpellTakenCritChance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09136">Unit::SpellTakenCritChance()</a>.</p>
 
 </div>
 </div>
@@ -23487,7 +23487,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01294">CorpseExplosionCheck::operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01298">CorpseExplosionCheck::operator()()</a>.</p>
 
 </div>
 </div>
@@ -23503,7 +23503,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01299">Map::GetAreaId()</a>, <a class="el" href="../../#l01436">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l01195">Map::GetHeight()</a>, <a class="el" href="../../#l01353">Map::GetLiquidData()</a>, <a class="el" href="../../#l01453">Spell::SelectImplicitCasterDestTargets()</a>, <a class="el" href="../../#l01997">Creature::setDeathState()</a>, and <a class="el" href="../../#l03430">Creature::UpdateMovementFlags()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01299">Map::GetAreaId()</a>, <a class="el" href="../../#l01436">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l01195">Map::GetHeight()</a>, <a class="el" href="../../#l01353">Map::GetLiquidData()</a>, <a class="el" href="../../#l01455">Spell::SelectImplicitCasterDestTargets()</a>, <a class="el" href="../../#l02005">Creature::setDeathState()</a>, and <a class="el" href="../../#l03450">Creature::UpdateMovementFlags()</a>.</p>
 
 </div>
 </div>
@@ -23544,7 +23544,7 @@ Variables</h2></td></tr>
 <div class="line">    (1ULL &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adab01f0d1cee33a302eff7530e77385ee2">MECHANIC_DAZE</a>) |</div>
 <div class="line">    (1ULL &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adad9aacefd364ef80ddcf9f0caaf7bc930">MECHANIC_SAPPED</a>)</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l02283">SpellInfo::_LoadImmunityInfo()</a>, <a class="el" href="../../#l07297">Spell::CheckCasterAuras()</a>, and <a class="el" href="../../#l00259">spell_black_template_free_friend::HandleScriptEffect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02283">SpellInfo::_LoadImmunityInfo()</a>, <a class="el" href="../../#l07396">Spell::CheckCasterAuras()</a>, and <a class="el" href="../../#l00259">spell_black_template_free_friend::HandleScriptEffect()</a>.</p>
 
 </div>
 </div>
@@ -23629,7 +23629,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l07989">Player::_SaveStats()</a>, <a class="el" href="../../#l00177">Player::ApplySpellDamageBonus()</a>, <a class="el" href="../../#l00167">Player::ApplySpellPowerBonus()</a>, <a class="el" href="../../#l00985">ObjectMgr::CheckCreatureTemplate()</a>, <a class="el" href="../../#l00306">GetFirstSchoolInMask()</a>, <a class="el" href="../../#l16318">Unit::GetResistance()</a>, <a class="el" href="../../#l04167">AuraEffect::HandleAuraModBaseResistancePCT()</a>, <a class="el" href="../../#l04149">AuraEffect::HandleAuraModResistance()</a>, <a class="el" href="../../#l04126">AuraEffect::HandleAuraModResistanceExclusive()</a>, <a class="el" href="../../#l04210">AuraEffect::HandleModBaseResistance()</a>, <a class="el" href="../../#l05038">AuraEffect::HandleModDamageDone()</a>, <a class="el" href="../../#l05064">AuraEffect::HandleModDamagePercentDone()</a>, <a class="el" href="../../#l05148">AuraEffect::HandleModPowerCost()</a>, <a class="el" href="../../#l05135">AuraEffect::HandleModPowerCostPCT()</a>, <a class="el" href="../../#l04188">AuraEffect::HandleModResistancePercent()</a>, <a class="el" href="../../#l04754">AuraEffect::HandleModSpellCritChanceShool()</a>, <a class="el" href="../../#l02682">Player::InitStatsForLevel()</a>, <a class="el" href="../../#l01073">Guardian::InitStatsForLevel()</a>, <a class="el" href="../../#l00860">SpellHistory::IsSchoolLocked()</a>, <a class="el" href="../../#l00606">ObjectMgr::LoadCreatureTemplate()</a>, <a class="el" href="../../#l00785">ObjectMgr::LoadCreatureTemplateResistances()</a>, <a class="el" href="../../#l03229">ObjectMgr::LoadItemTemplates()</a>, <a class="el" href="../../#l01448">npc_chesspiece::Reset()</a>, <a class="el" href="../../#l00786">SpellHistory::SetSchoolLockout()</a>, <a class="el" href="../../#l00135">TEST_F()</a>, <a class="el" href="../../#l00243">ThreatManager::ThreatManager()</a>, <a class="el" href="../../#l00054">Unit::UpdateAllResistances()</a>, <a class="el" href="../../#l00915">Player::UpdateAllSpellCritChances()</a>, <a class="el" href="../../#l00928">ThreatManager::UpdateMySpellSchoolModifiers()</a>, and <a class="el" href="../../#l00194">Player::UpdateSpellDamageAndHealingBonus()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07989">Player::_SaveStats()</a>, <a class="el" href="../../#l00177">Player::ApplySpellDamageBonus()</a>, <a class="el" href="../../#l00167">Player::ApplySpellPowerBonus()</a>, <a class="el" href="../../#l00985">ObjectMgr::CheckCreatureTemplate()</a>, <a class="el" href="../../#l00306">GetFirstSchoolInMask()</a>, <a class="el" href="../../#l16380">Unit::GetResistance()</a>, <a class="el" href="../../#l04167">AuraEffect::HandleAuraModBaseResistancePCT()</a>, <a class="el" href="../../#l04149">AuraEffect::HandleAuraModResistance()</a>, <a class="el" href="../../#l04126">AuraEffect::HandleAuraModResistanceExclusive()</a>, <a class="el" href="../../#l04210">AuraEffect::HandleModBaseResistance()</a>, <a class="el" href="../../#l05038">AuraEffect::HandleModDamageDone()</a>, <a class="el" href="../../#l05064">AuraEffect::HandleModDamagePercentDone()</a>, <a class="el" href="../../#l05148">AuraEffect::HandleModPowerCost()</a>, <a class="el" href="../../#l05135">AuraEffect::HandleModPowerCostPCT()</a>, <a class="el" href="../../#l04188">AuraEffect::HandleModResistancePercent()</a>, <a class="el" href="../../#l04754">AuraEffect::HandleModSpellCritChanceShool()</a>, <a class="el" href="../../#l02680">Player::InitStatsForLevel()</a>, <a class="el" href="../../#l01073">Guardian::InitStatsForLevel()</a>, <a class="el" href="../../#l00869">SpellHistory::IsSchoolLocked()</a>, <a class="el" href="../../#l00606">ObjectMgr::LoadCreatureTemplate()</a>, <a class="el" href="../../#l00785">ObjectMgr::LoadCreatureTemplateResistances()</a>, <a class="el" href="../../#l03229">ObjectMgr::LoadItemTemplates()</a>, <a class="el" href="../../#l01448">npc_chesspiece::Reset()</a>, <a class="el" href="../../#l00795">SpellHistory::SetSchoolLockout()</a>, <a class="el" href="../../#l00135">TEST_F()</a>, <a class="el" href="../../#l00243">ThreatManager::ThreatManager()</a>, <a class="el" href="../../#l00054">Unit::UpdateAllResistances()</a>, <a class="el" href="../../#l00915">Player::UpdateAllSpellCritChances()</a>, <a class="el" href="../../#l00928">ThreatManager::UpdateMySpellSchoolModifiers()</a>, and <a class="el" href="../../#l00194">Player::UpdateSpellDamageAndHealingBonus()</a>.</p>
 
 </div>
 </div>
@@ -23653,7 +23653,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00133">BattlegroundQueue::AddGroup()</a>, <a class="el" href="../../#l00039">BattlegroundQueue::BattlegroundQueue()</a>, <a class="el" href="../../#l00795">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l01396">Battleground::BuildPvPLogDataPacket()</a>, <a class="el" href="../../#l00374">BattlefieldWG::CapturePointTaken()</a>, <a class="el" href="../../#l00651">BattlegroundQueue::CheckNormalMatch()</a>, <a class="el" href="../../#l00570">BattlegroundQueue::CheckPremadeMatch()</a>, <a class="el" href="../../#l00411">Battlefield::EndBattle()</a>, <a class="el" href="../../#l00461">Battlefield::ForEachPlayerInQueue()</a>, <a class="el" href="../../#l00470">Battlefield::ForEachPlayerInWar()</a>, <a class="el" href="../../#l00452">Battlefield::ForEachPlayerInZone()</a>, <a class="el" href="../../#l01805">BattlegroundAV::GetMineOwner()</a>, <a class="el" href="../../#l00182">bf_commandscript::HandleBattlefieldQueue()</a>, <a class="el" href="../../#l01380">Battleground::HasFreeSlots()</a>, <a class="el" href="../../#l00455">Battlefield::HasPlayer()</a>, <a class="el" href="../../#l00228">Battlefield::InvitePlayersInQueueToWar()</a>, <a class="el" href="../../#l01804">BattlegroundAV::IsCaptainAlive()</a>, <a class="el" href="../../#l00310">Battlefield::IsPlayerInBattlefield()</a>, <a class="el" href="../../#l00333">Battlefield::KickPlayerFromBattlefield()</a>, <a class="el" href="../../#l00077">Battlefield::RemovePlayerFromTracking()</a>, <a class="el" href="../../#l00348">Battlefield::StartBattle()</a>, <a class="el" href="../../#l00636">Battlefield::TryRejoinAfterLogout()</a>, <a class="el" href="../../#l00978">BfCapturePoint::Update()</a>, and <a class="el" href="../../#l00361">BattlefieldWG::UpdateVehicleCountWG()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00133">BattlegroundQueue::AddGroup()</a>, <a class="el" href="../../#l00039">BattlegroundQueue::BattlegroundQueue()</a>, <a class="el" href="../../#l00795">BattlegroundQueue::BattlegroundQueueUpdate()</a>, <a class="el" href="../../#l01396">Battleground::BuildPvPLogDataPacket()</a>, <a class="el" href="../../#l00374">BattlefieldWG::CapturePointTaken()</a>, <a class="el" href="../../#l00651">BattlegroundQueue::CheckNormalMatch()</a>, <a class="el" href="../../#l00570">BattlegroundQueue::CheckPremadeMatch()</a>, <a class="el" href="../../#l00415">Battlefield::EndBattle()</a>, <a class="el" href="../../#l00464">Battlefield::ForEachPlayerInQueue()</a>, <a class="el" href="../../#l00473">Battlefield::ForEachPlayerInWar()</a>, <a class="el" href="../../#l00455">Battlefield::ForEachPlayerInZone()</a>, <a class="el" href="../../#l01805">BattlegroundAV::GetMineOwner()</a>, <a class="el" href="../../#l00182">bf_commandscript::HandleBattlefieldQueue()</a>, <a class="el" href="../../#l01380">Battleground::HasFreeSlots()</a>, <a class="el" href="../../#l00459">Battlefield::HasPlayer()</a>, <a class="el" href="../../#l00228">Battlefield::InvitePlayersInQueueToWar()</a>, <a class="el" href="../../#l01804">BattlegroundAV::IsCaptainAlive()</a>, <a class="el" href="../../#l00314">Battlefield::IsPlayerInBattlefield()</a>, <a class="el" href="../../#l00337">Battlefield::KickPlayerFromBattlefield()</a>, <a class="el" href="../../#l00077">Battlefield::RemovePlayerFromTracking()</a>, <a class="el" href="../../#l00352">Battlefield::StartBattle()</a>, <a class="el" href="../../#l00675">Battlefield::TryRejoinAfterLogout()</a>, <a class="el" href="../../#l01017">BfCapturePoint::Update()</a>, and <a class="el" href="../../#l00361">BattlefieldWG::UpdateVehicleCountWG()</a>.</p>
 
 </div>
 </div>
@@ -23716,7 +23716,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l03175">WorldObject::GetFloorZ()</a>, <a class="el" href="../../#l03160">WorldObject::GetMapHeight()</a>, <a class="el" href="../../#l03168">WorldObject::GetMapWaterOrGroundLevel()</a>, <a class="el" href="../../#l01147">Map::GetWaterOrGroundLevel()</a>, and <a class="el" href="../../#l01618">WorldObject::UpdateAllowedPositionZ()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03175">WorldObject::GetFloorZ()</a>, <a class="el" href="../../#l03160">WorldObject::GetMapHeight()</a>, <a class="el" href="../../#l03168">WorldObject::GetMapWaterOrGroundLevel()</a>, <a class="el" href="../../#l01147">Map::GetWaterOrGroundLevel()</a>, <a class="el" href="../../#l00491">spell_dk_summon_gargoyle::SetDest()</a>, and <a class="el" href="../../#l01618">WorldObject::UpdateAllowedPositionZ()</a>.</p>
 
 </div>
 </div>
@@ -23726,7 +23726,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_777a9b9a3e1a361a798e834f8fa9f1dc.html">shared</a></li><li class="navelem"><a class="el" href="../../de/d0a/SharedDefines_8h.html">SharedDefines.h</a></li>
-    <li class="footer">Generated on Wed Dec 23 2026 13:01:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 24 2026 13:11:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

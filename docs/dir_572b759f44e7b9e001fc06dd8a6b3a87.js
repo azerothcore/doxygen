@@ -4,6 +4,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "AddonsInfoTest.cpp", "df/d02/AddonsInfoTest_8cpp.html", "df/d02/AddonsInfoTest_8cpp" ],
     [ "AuctionCommandResultTest.cpp", "d6/d33/AuctionCommandResultTest_8cpp.html", "d6/d33/AuctionCommandResultTest_8cpp" ],
     [ "BankItemMoveChecksTest.cpp", "d1/d11/BankItemMoveChecksTest_8cpp.html", "d1/d11/BankItemMoveChecksTest_8cpp" ],
+    [ "BattlefieldPacketsTest.cpp", "da/d9b/BattlefieldPacketsTest_8cpp.html", "da/d9b/BattlefieldPacketsTest_8cpp" ],
     [ "BuiltInChannelTest.cpp", "de/d36/BuiltInChannelTest_8cpp.html", "de/d36/BuiltInChannelTest_8cpp" ],
     [ "CalendarPermissionsTest.cpp", "da/dbd/CalendarPermissionsTest_8cpp.html", "da/dbd/CalendarPermissionsTest_8cpp" ],
     [ "ChannelJoinChecksTest.cpp", "d0/df0/ChannelJoinChecksTest_8cpp.html", "d0/df0/ChannelJoinChecksTest_8cpp" ],

@@ -73,6 +73,7 @@ var classBattlefield =
     [ "RemovePlayerFromTracking", "d6/d26/classBattlefield.html#a543fecaa6503bbe99c08a54668b662a2", null ],
     [ "SendAreaSpiritHealerQueryOpcode", "d6/d26/classBattlefield.html#a52b591dfc52ab42ddf19fbb0fd397d65", null ],
     [ "SendInitWorldStatesToAll", "d6/d26/classBattlefield.html#a3465aabf6b7ee665df523c59b05bed68", null ],
+    [ "SendQueueStatusOnLogin", "d6/d26/classBattlefield.html#a7b884a06229962c31b8ace6e109501c8", null ],
     [ "SendRemoveWorldStates", "d6/d26/classBattlefield.html#a536403dc8cb245f3ef82ccf53f056fed", null ],
     [ "SendUpdateWorldState", "d6/d26/classBattlefield.html#af08665cd919b9d39798cd02c110b3241", null ],
     [ "SendUpdateWorldStates", "d6/d26/classBattlefield.html#a818ddb7c86e77cf2d656a18f0dcae401", null ],

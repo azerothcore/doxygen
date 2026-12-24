@@ -138,8 +138,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a9a1229709b2406953d4627e753a543b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae3925d27fb35d153c03600b6a1802b54" id="r_ae3925d27fb35d153c03600b6a1802b54"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; <a class="el" href="../../d6/d23/structHolidayRule.html">HolidayRule</a> &gt; const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html#ae3925d27fb35d153c03600b6a1802b54">GetHolidayRules</a> ()</td></tr>
 <tr class="separator:ae3925d27fb35d153c03600b6a1802b54"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a787a8a7a5316fee2f488ba60e62ac6ea" id="r_a787a8a7a5316fee2f488ba60e62ac6ea"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html#a787a8a7a5316fee2f488ba60e62ac6ea">GetPackedHolidayDate</a> (uint32_t holidayId, int year)</td></tr>
-<tr class="separator:a787a8a7a5316fee2f488ba60e62ac6ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a884587fdf4987507c93c58eab27d651a" id="r_a884587fdf4987507c93c58eab27d651a"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html#a884587fdf4987507c93c58eab27d651a">GetPackedHolidayDate</a> (uint32_t holidayId, int year, uint32_t packedTime=0)</td></tr>
+<tr class="separator:a884587fdf4987507c93c58eab27d651a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e27a5ec3e65f21f17a9f2a61cc23022" id="r_a6e27a5ec3e65f21f17a9f2a61cc23022"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html#a6e27a5ec3e65f21f17a9f2a61cc23022">GetDarkmoonFaireDates</a> (int locationOffset, int startYear, int numYears, int dayOffset=0)</td></tr>
 <tr class="separator:a6e27a5ec3e65f21f17a9f2a61cc23022"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adb0b9bcaeaa1aab1a11f59e57a08653b" id="r_adb0b9bcaeaa1aab1a11f59e57a08653b"><td class="memItemLeft" align="right" valign="top">static time_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html#adb0b9bcaeaa1aab1a11f59e57a08653b">FindStartTimeForStage</a> (uint32_t const *packedDates, uint8_t numDates, time_t stageOffset, uint32_t stageLengthMinutes, time_t curTime)</td></tr>
@@ -954,7 +954,7 @@ Static Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  697</span>    <span class="keywordflow">return</span> anchor;</div>
 <div class="line"><span class="lineno">  698</span>}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01995">GameEventMgr::SetHolidayEventTime()</a>, <a class="el" href="../../#l01479">TEST_F()</a>, <a class="el" href="../../#l01470">TEST_F()</a>, <a class="el" href="../../#l01494">TEST_F()</a>, <a class="el" href="../../#l01464">TEST_F()</a>, and <a class="el" href="../../#l01507">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02000">GameEventMgr::SetHolidayEventTime()</a>, <a class="el" href="../../#l01479">TEST_F()</a>, <a class="el" href="../../#l01470">TEST_F()</a>, <a class="el" href="../../#l01494">TEST_F()</a>, <a class="el" href="../../#l01464">TEST_F()</a>, and <a class="el" href="../../#l01507">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1031,7 +1031,7 @@ Static Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  672</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  673</span>}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01995">GameEventMgr::SetHolidayEventTime()</a>, <a class="el" href="../../#l01419">TEST_F()</a>, <a class="el" href="../../#l01409">TEST_F()</a>, <a class="el" href="../../#l01351">TEST_F()</a>, <a class="el" href="../../#l01323">TEST_F()</a>, <a class="el" href="../../#l01337">TEST_F()</a>, <a class="el" href="../../#l01393">TEST_F()</a>, and <a class="el" href="../../#l01368">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02000">GameEventMgr::SetHolidayEventTime()</a>, <a class="el" href="../../#l01419">TEST_F()</a>, <a class="el" href="../../#l01516">TEST_F()</a>, <a class="el" href="../../#l01409">TEST_F()</a>, <a class="el" href="../../#l01351">TEST_F()</a>, <a class="el" href="../../#l01323">TEST_F()</a>, <a class="el" href="../../#l01337">TEST_F()</a>, <a class="el" href="../../#l01393">TEST_F()</a>, and <a class="el" href="../../#l01368">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1149,8 +1149,8 @@ Static Private Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a787a8a7a5316fee2f488ba60e62ac6ea" name="a787a8a7a5316fee2f488ba60e62ac6ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a787a8a7a5316fee2f488ba60e62ac6ea">&#9670;&#160;</a></span>GetPackedHolidayDate()</h2>
+<a id="a884587fdf4987507c93c58eab27d651a" name="a884587fdf4987507c93c58eab27d651a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884587fdf4987507c93c58eab27d651a">&#9670;&#160;</a></span>GetPackedHolidayDate()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1168,7 +1168,13 @@ Static Private Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>year</em>&#160;</td>
+          <td class="paramname"><em>year</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>packedTime</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1188,7 +1194,7 @@ Static Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  612</span>        <span class="keywordflow">if</span> (rule.holidayId == holidayId)</div>
 <div class="line"><span class="lineno">  613</span>        {</div>
 <div class="line"><span class="lineno">  614</span>            std::tm <span class="keyword">const</span> date = <a class="code hl_function" href="../../d3/db5/classHolidayDateCalculator.html#a210710c9e3c17b35c4c90a118d6fa8b5">CalculateHolidayDate</a>(rule, year);</div>
-<div class="line"><span class="lineno">  615</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/db5/classHolidayDateCalculator.html#a14e9aaaad7d51ffe047f66ad32739807">PackDate</a>(date);</div>
+<div class="line"><span class="lineno">  615</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../d3/db5/classHolidayDateCalculator.html#a14e9aaaad7d51ffe047f66ad32739807">PackDate</a>(date) | (packedTime &amp; 0x7FF); <span class="comment">// bits 0-10: hour and minute</span></div>
 <div class="line"><span class="lineno">  616</span>        }</div>
 <div class="line"><span class="lineno">  617</span>    }</div>
 <div class="line"><span class="lineno">  618</span>    <span class="keywordflow">return</span> 0; <span class="comment">// Holiday not found</span></div>
@@ -1197,7 +1203,7 @@ Static Private Member Functions</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00482">CalculateHolidayDate()</a>, <a class="el" href="../../#l00097">HolidayRules</a>, and <a class="el" href="../../#l00575">PackDate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01085">GameEventMgr::LoadHolidayDates()</a>, and <a class="el" href="../../#l00757">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01085">GameEventMgr::LoadHolidayDates()</a>, <a class="el" href="../../#l01516">TEST_F()</a>, and <a class="el" href="../../#l00757">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1364,7 +1370,7 @@ Static Private Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/db5/classHolidayDateCalculator.html">HolidayDateCalculator</a></li>
-    <li class="footer">Generated on Wed Dec 23 2026 13:01:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 24 2026 13:11:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

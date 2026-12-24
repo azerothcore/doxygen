@@ -86,10 +86,11 @@ var searchData=
   ['result_83',['Result',['../d1/d59/structWorldSession_1_1RejectedPacketLogLimiter_1_1Result.html',1,'WorldSession::RejectedPacketLogLimiter']]],
   ['resultiterator_84',['ResultIterator',['../dc/d21/structResultIterator.html',1,'']]],
   ['resultset_85',['ResultSet',['../d0/d92/classResultSet.html',1,'']]],
-  ['roll_86',['Roll',['../d5/d0a/classRoll.html',1,'']]],
-  ['rotatemovementgenerator_87',['RotateMovementGenerator',['../d8/d7b/classRotateMovementGenerator.html',1,'']]],
-  ['rotfaceheightcheck_88',['RotfaceHeightCheck',['../d3/d23/structRotfaceHeightCheck.html',1,'']]],
-  ['runeinfo_89',['RuneInfo',['../d0/d80/structRuneInfo.html',1,'']]],
-  ['runes_90',['Runes',['../d5/de7/structRunes.html',1,'']]],
-  ['runnable_91',['Runnable',['../d5/d27/classAcore_1_1Runnable.html',1,'Acore']]]
+  ['resumecastbar_86',['ResumeCastBar',['../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html',1,'WorldPackets::Spells']]],
+  ['roll_87',['Roll',['../d5/d0a/classRoll.html',1,'']]],
+  ['rotatemovementgenerator_88',['RotateMovementGenerator',['../d8/d7b/classRotateMovementGenerator.html',1,'']]],
+  ['rotfaceheightcheck_89',['RotfaceHeightCheck',['../d3/d23/structRotfaceHeightCheck.html',1,'']]],
+  ['runeinfo_90',['RuneInfo',['../d0/d80/structRuneInfo.html',1,'']]],
+  ['runes_91',['Runes',['../d5/de7/structRunes.html',1,'']]],
+  ['runnable_92',['Runnable',['../d5/d27/classAcore_1_1Runnable.html',1,'Acore']]]
 ];

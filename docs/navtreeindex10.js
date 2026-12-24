@@ -1,5 +1,11 @@
 var NAVTREEINDEX10 =
 {
+"d0/d76/classBattlefieldWG.html#a382259ec97a22e3e98b7aad51cd4669c":[7,0,332,24],
+"d0/d76/classBattlefieldWG.html#a3872e0951077b3261ef67b1ac62f8887":[7,0,332,9],
+"d0/d76/classBattlefieldWG.html#a39c084d11ace50dc436f1ea5e423460f":[7,0,332,10],
+"d0/d76/classBattlefieldWG.html#a3dac07b7e6fb5742ba415c02f2352e8b":[7,0,332,52],
+"d0/d76/classBattlefieldWG.html#a3f5d76787eb35ada38ee3dff5a88384c":[7,0,332,27],
+"d0/d76/classBattlefieldWG.html#a420fde7532aecedc5cf5834135635d45":[7,0,332,22],
 "d0/d76/classBattlefieldWG.html#a44ce044371a723e3f504b9148ce28d2f":[7,0,332,42],
 "d0/d76/classBattlefieldWG.html#a468c1c4f6697439951001a0ef1c9934d":[7,0,332,0],
 "d0/d76/classBattlefieldWG.html#a4961d7cf7eeed25b1c74dc33c65d1aa2":[7,0,332,35],
@@ -243,11 +249,5 @@ var NAVTREEINDEX10 =
 "d0/d7d/classBattlegroundRV.html#a450c1d8a9ad4712ab4042256ba7d9d08":[7,0,357,10],
 "d0/d7d/classBattlegroundRV.html#a4cb2e77a45fd02a5db85b6979d622afa":[7,0,357,6],
 "d0/d7d/classBattlegroundRV.html#a4edb8efce09dece515e8b833142d2c55":[7,0,357,4],
-"d0/d7d/classBattlegroundRV.html#a62c7201196fabb6000d2df52b8323e6a":[7,0,357,2],
-"d0/d7d/classBattlegroundRV.html#a67853fccaddfcd946015a96c5b108641":[7,0,357,7],
-"d0/d7d/classBattlegroundRV.html#a76d16c8ab6778a6fc8a4c988a46f0306":[7,0,357,12],
-"d0/d7d/classBattlegroundRV.html#a7c876ff9156f81b168aec7cf673d39b3":[7,0,357,13],
-"d0/d7d/classBattlegroundRV.html#a9707d8805f031c01c14d78fdc1790a64":[7,0,357,8],
-"d0/d7d/classBattlegroundRV.html#aa75f63f77d1f7e8bafffe1d8cb7de9b8":[7,0,357,5],
-"d0/d7d/classBattlegroundRV.html#abbd1a364665655cfc4f059fa63384536":[7,0,357,9]
+"d0/d7d/classBattlegroundRV.html#a62c7201196fabb6000d2df52b8323e6a":[7,0,357,2]
 };

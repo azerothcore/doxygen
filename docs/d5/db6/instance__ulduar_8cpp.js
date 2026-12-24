@@ -6,7 +6,7 @@ var instance__ulduar_8cpp =
     [ "AddSC_instance_ulduar", "d5/db6/instance__ulduar_8cpp.html#a93e6e71a7717be3946c53d3b6093e517", null ],
     [ "AncientGateTriggerPos", "d5/db6/instance__ulduar_8cpp.html#a230a9343df8b59f73ff11f18a201f86b", null ],
     [ "boundaries", "d5/db6/instance__ulduar_8cpp.html#aa75d7d0ffe0cef214f982966c33db1c1", null ],
-    [ "BrannRhydianDialogue", "d5/db6/instance__ulduar_8cpp.html#ad6de820d786ef71d3a9bfbb7b82b5f9a", null ],
+    [ "BrannRhydianDialogue", "d5/db6/instance__ulduar_8cpp.html#abe0308a6213954e913d7076e405410d3", null ],
     [ "creatureData", "d5/db6/instance__ulduar_8cpp.html#a412286b689bd324fedd65ddd8dde8afb", null ],
     [ "DalaranPortalMinX", "d5/db6/instance__ulduar_8cpp.html#a58a900c078795a556fd02913adb038cf", null ],
     [ "doorData", "d5/db6/instance__ulduar_8cpp.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],

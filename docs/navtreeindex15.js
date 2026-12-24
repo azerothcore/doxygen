@@ -1,5 +1,11 @@
 var NAVTREEINDEX15 =
 {
+"d0/d91/BattlegroundIC_8h.html#a5bd342133be8c2137b831460acc9298cae2eb4db3c46b45e80cc2feb9c34f2ada":[8,0,0,0,1,2,8,1,11,21,0],
+"d0/d91/BattlegroundIC_8h.html#a5bd342133be8c2137b831460acc9298cae9eee12dee17985c7a80b8a62aa00a9a":[8,0,0,0,1,2,8,1,11,21,8],
+"d0/d91/BattlegroundIC_8h.html#a5bd342133be8c2137b831460acc9298caea2496d028fa3a9250f348e2a6245e5e":[8,0,0,0,1,2,8,1,11,21,11],
+"d0/d91/BattlegroundIC_8h.html#a5bd342133be8c2137b831460acc9298caf7f25d9255aefd0c8baa2b32e609dae7":[8,0,0,0,1,2,8,1,11,21,3],
+"d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7d":[8,0,0,0,1,2,8,1,11,11],
+"d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da0b87b9d3de9072522e69ab9d8f84db59":[8,0,0,0,1,2,8,1,11,11,2],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da1ea9d456244db636a53ad4aaf49db42e":[8,0,0,0,1,2,8,1,11,11,4],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da316782d4b3ed8d4144138ccff27accda":[8,0,0,0,1,2,8,1,11,11,12],
 "d0/d91/BattlegroundIC_8h.html#a5c6b14d11ee416d833395b5ea912ab7da410d0f03f0042150e05fcbb7e489926c":[8,0,0,0,1,2,8,1,11,11,11],
@@ -243,11 +249,5 @@ var NAVTREEINDEX15 =
 "d0/d94/classgo__pressure__valve.html#a6b81a04a33cd5e1e577fc80a3b1f706c":[7,0,1211,1],
 "d0/d94/classspell__halion__blazing__aura.html":[7,0,3249],
 "d0/d94/classspell__halion__blazing__aura.html#a2dde8402cc4e8552faf3d8a1f4c6e60e":[7,0,3249,1],
-"d0/d94/classspell__halion__blazing__aura.html#a794a59e5fd3bda75f30d559f422895b5":[7,0,3249,2],
-"d0/d94/classspell__halion__blazing__aura.html#a975b69649aba9de341f4e52c82a3c111":[7,0,3249,0],
-"d0/d94/structboss__keleseth.html":[7,0,588],
-"d0/d94/structboss__keleseth.html#a64d14f1b8f169128bbbc507730f4f1eb":[7,0,588,4],
-"d0/d94/structboss__keleseth.html#a731ebf8e9ff4f64582a8f9373ce08a39":[7,0,588,1],
-"d0/d94/structboss__keleseth.html#a7c015c91f51d9e4d90b05b54f096b4d7":[7,0,588,3],
-"d0/d94/structboss__keleseth.html#ad23ede5c869ab12dc1c2f6a783e9b539":[7,0,588,2]
+"d0/d94/classspell__halion__blazing__aura.html#a794a59e5fd3bda75f30d559f422895b5":[7,0,3249,2]
 };

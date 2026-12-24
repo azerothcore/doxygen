@@ -1,5 +1,14 @@
 var NAVTREEINDEX51 =
 {
+"d1/de4/spell__generic_8cpp.html#a8d7c1dd4784fc46db8aaf9834abb8a78":[8,0,0,0,1,3,9,2,196],
+"d1/de4/spell__generic_8cpp.html#a8d7c1dd4784fc46db8aaf9834abb8a78a1fc8eb7d98541d95331b8007fd925ddc":[8,0,0,0,1,3,9,2,196,0],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8d":[8,0,0,0,1,3,9,2,203],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8da28cae31316b1bf12a3a1a0f18c55da42":[8,0,0,0,1,3,9,2,203,0],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8da8f9d6523fe0afa9f2731be57825036f2":[8,0,0,0,1,3,9,2,203,1],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8dabbd024cb4ce4b22bd7f2e3aa89b6d9c0":[8,0,0,0,1,3,9,2,203,5],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8dabe2090e05828a50c7f2dabbca5419f05":[8,0,0,0,1,3,9,2,203,3],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8dad9659f2c1b7d203e357d2bdad19a070b":[8,0,0,0,1,3,9,2,203,4],
+"d1/de4/spell__generic_8cpp.html#a93c21c8622b592019c1bd661d6952d8daff814f44104294d889266b78995356dc":[8,0,0,0,1,3,9,2,203,2],
 "d1/de4/spell__generic_8cpp.html#a94f65ed39fc218eabb369e5dcd415eee":[8,0,0,0,1,3,9,2,226],
 "d1/de4/spell__generic_8cpp.html#a94f65ed39fc218eabb369e5dcd415eeea764a76066ce6d4a4a24d9d5c81b5a35a":[8,0,0,0,1,3,9,2,226,0],
 "d1/de4/spell__generic_8cpp.html#a94f65ed39fc218eabb369e5dcd415eeea79322018cec8d3216c4ededae910b28a":[8,0,0,0,1,3,9,2,226,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX51 =
 "d1/df0/classspell__dk__presence.html#a020c0ae1f74856ae070ab2104232a079":[7,0,2898,1],
 "d1/df0/classspell__dk__presence.html#a262bfd40ee2f2d8ed793f999f660ba28":[7,0,2898,2],
 "d1/df0/classspell__dk__presence.html#a3b43cfcbbfa8fdbf170c76dd12b72074":[7,0,2898,0],
-"d1/df0/classspell__dk__presence.html#a5da86bb3686327787da5f46fc756f0a0":[7,0,2898,3],
-"d1/df0/classspell__dk__presence.html#a6534d2b5bca9a50830d20b08bfc1b84e":[7,0,2898,5],
-"d1/df0/classspell__dk__presence.html#a96453bb078359e46665e0eaa2a6cf6d1":[7,0,2898,4],
-"d1/df0/classspell__dk__presence.html#afc23187a3a6dd48f2ad84ef354e36f3a":[7,0,2898,6],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html":[7,0,2145],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html#a096058710ee0d02583c4402081da9f18":[7,0,2145,1],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html#a539b905da508869adcc7bad601490c9f":[7,0,2145,0],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html#a6faba05e56bdbd4453ee44f9de7dca2d":[7,0,2145,7],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html#a7adbb5b9fa95e7ab73ac5acf81ffefdc":[7,0,2145,5],
-"d1/df0/structnpc__razorscale__dark__rune__guardian.html#aa392619b8e14ec4092e78cfdfe367858":[7,0,2145,8]
+"d1/df0/classspell__dk__presence.html#a5da86bb3686327787da5f46fc756f0a0":[7,0,2898,3]
 };

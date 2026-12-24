@@ -108,6 +108,7 @@ $(document).ready(function(){initNavTree('d5/d76/classPlayerTaxi.html','../../')
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="../../d4/d65/classPlayerTaxi-members.html">List of all members</a>  </div>
@@ -158,6 +159,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2be37f977bdf5dc787e1923b4d1ed12e" id="r_a2be37f977bdf5dc787e1923b4d1ed12e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d76/classPlayerTaxi.html#a2be37f977bdf5dc787e1923b4d1ed12e">SetFlightMasterFactionTemplateId</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> factionTemplateId)</td></tr>
 <tr class="separator:a2be37f977bdf5dc787e1923b4d1ed12e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ac12e09423439b35f656bb691a3833834" id="r_ac12e09423439b35f656bb691a3833834"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d76/classPlayerTaxi.html#ac12e09423439b35f656bb691a3833834">GetDiscountedHopCost</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cost, float discount)</td></tr>
+<tr class="separator:ac12e09423439b35f656bb691a3833834"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:abf0d776badac2d25cf823609d5fec799" id="r_abf0d776badac2d25cf823609d5fec799"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/dbd/DBCStructure_8h.html#a415cc3633225b2cfe241a12bce9aeb9b">TaxiMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a></td></tr>
@@ -197,8 +203,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   28</span>: <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a>(0) { <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>.fill(0); }</div>
-<div class="ttc" id="aclassPlayerTaxi_html_a52ed114d167bcc8079fe37c410b25b31"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">PlayerTaxi::m_flightMasterFactionId</a></div><div class="ttdeci">uint32 m_flightMasterFactionId</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:91</div></div>
-<div class="ttc" id="aclassPlayerTaxi_html_abf0d776badac2d25cf823609d5fec799"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">PlayerTaxi::m_taximask</a></div><div class="ttdeci">TaxiMask m_taximask</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:89</div></div>
+<div class="ttc" id="aclassPlayerTaxi_html_a52ed114d167bcc8079fe37c410b25b31"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">PlayerTaxi::m_flightMasterFactionId</a></div><div class="ttdeci">uint32 m_flightMasterFactionId</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:95</div></div>
+<div class="ttc" id="aclassPlayerTaxi_html_abf0d776badac2d25cf823609d5fec799"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">PlayerTaxi::m_taximask</a></div><div class="ttdeci">TaxiMask m_taximask</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:93</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -252,9 +258,9 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   68</span>{ <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.push_back(dest); }</div>
-<div class="ttc" id="aclassPlayerTaxi_html_a3aff323ba6dfee2f8776efb49e3ebfbf"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">PlayerTaxi::m_TaxiDestinations</a></div><div class="ttdeci">std::deque&lt; uint32 &gt; m_TaxiDestinations</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:90</div></div>
+<div class="ttc" id="aclassPlayerTaxi_html_a3aff323ba6dfee2f8776efb49e3ebfbf"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">PlayerTaxi::m_TaxiDestinations</a></div><div class="ttdeci">std::deque&lt; uint32 &gt; m_TaxiDestinations</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:94</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l10573">Player::ActivateTaxiPathTo()</a>, <a class="el" href="../../#l05062">Player::LoadFromDB()</a>, <a class="el" href="../../#l00130">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l01701">Player::ProcessDelayedOperations()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10595">Player::ActivateTaxiPathTo()</a>, <a class="el" href="../../#l05062">Player::LoadFromDB()</a>, <a class="el" href="../../#l00131">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l01701">Player::ProcessDelayedOperations()</a>.</p>
 
 </div>
 </div>
@@ -283,24 +289,24 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  117</span>{</div>
-<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">if</span> (all)</div>
-<div class="line"><span class="lineno">  119</span>    {</div>
-<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; i++)</div>
-<div class="line"><span class="lineno">  121</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a37eee051ac703abd62ba855ed72c3f69">sTaxiNodesMask</a>[i]);              <span class="comment">// all existed nodes</span></div>
-<div class="line"><span class="lineno">  122</span>    }</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  124</span>    {</div>
-<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; i++)</div>
-<div class="line"><span class="lineno">  126</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[i]);                  <span class="comment">// known nodes</span></div>
-<div class="line"><span class="lineno">  127</span>    }</div>
-<div class="line"><span class="lineno">  128</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  118</span>{</div>
+<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (all)</div>
+<div class="line"><span class="lineno">  120</span>    {</div>
+<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; i++)</div>
+<div class="line"><span class="lineno">  122</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a37eee051ac703abd62ba855ed72c3f69">sTaxiNodesMask</a>[i]);              <span class="comment">// all existed nodes</span></div>
+<div class="line"><span class="lineno">  123</span>    }</div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  125</span>    {</div>
+<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; i++)</div>
+<div class="line"><span class="lineno">  127</span>            data &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[i]);                  <span class="comment">// known nodes</span></div>
+<div class="line"><span class="lineno">  128</span>    }</div>
+<div class="line"><span class="lineno">  129</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a37eee051ac703abd62ba855ed72c3f69"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a37eee051ac703abd62ba855ed72c3f69">sTaxiNodesMask</a></div><div class="ttdeci">TaxiMask sTaxiNodesMask</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:180</div></div>
 <div class="ttc" id="aDBCStructure_8h_html_af55b7730b9b6bf94de4604ce96e812c0"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a></div><div class="ttdeci">static constexpr std::size_t TaxiMaskSize</div><div class="ttdef"><b>Definition</b> DBCStructure.h:2284</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00089">m_taximask</a>, <a class="el" href="../../#l00180">sTaxiNodesMask</a>, and <a class="el" href="../../#l02284">TaxiMaskSize</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00093">m_taximask</a>, <a class="el" href="../../#l00180">sTaxiNodesMask</a>, and <a class="el" href="../../#l02284">TaxiMaskSize</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00085">WorldSession::SendTaxiMenu()</a>.</p>
 
@@ -330,7 +336,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   67</span>{ <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.clear(); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l10573">Player::ActivateTaxiPathTo()</a>, <a class="el" href="../../#l10770">Player::CleanupAfterTaxiFlight()</a>, <a class="el" href="../../#l10783">Player::ContinueTaxiFlight()</a>, <a class="el" href="../../#l00694">FlightPathMovementGenerator::DoFinalize()</a>, <a class="el" href="../../#l05062">Player::LoadFromDB()</a>, <a class="el" href="../../#l00130">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00939">MotionMaster::MoveTaxiFlight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10595">Player::ActivateTaxiPathTo()</a>, <a class="el" href="../../#l10788">Player::CleanupAfterTaxiFlight()</a>, <a class="el" href="../../#l10801">Player::ContinueTaxiFlight()</a>, <a class="el" href="../../#l00695">FlightPathMovementGenerator::DoFinalize()</a>, <a class="el" href="../../#l05062">Player::LoadFromDB()</a>, <a class="el" href="../../#l00131">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00939">MotionMaster::MoveTaxiFlight()</a>.</p>
 
 </div>
 </div>
@@ -358,7 +364,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   82</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty(); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00694">FlightPathMovementGenerator::DoFinalize()</a>, <a class="el" href="../../#l11399">Player::SetEntryPoint()</a>, and <a class="el" href="../../#l01516">Player::UpdatePvPState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00695">FlightPathMovementGenerator::DoFinalize()</a>, <a class="el" href="../../#l11417">Player::SetEntryPoint()</a>, and <a class="el" href="../../#l01517">Player::UpdatePvPState()</a>.</p>
 
 </div>
 </div>
@@ -376,24 +382,65 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
-<div class="line"><span class="lineno">  215</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &lt; 2)</div>
-<div class="line"><span class="lineno">  216</span>    {</div>
-<div class="line"><span class="lineno">  217</span>        <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  218</span>    }</div>
-<div class="line"><span class="lineno">  219</span> </div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> path;</div>
-<div class="line"><span class="lineno">  221</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cost;</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiPath(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[0], <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[1], path, cost);</div>
-<div class="line"><span class="lineno">  224</span> </div>
-<div class="line"><span class="lineno">  225</span>    <span class="keywordflow">return</span> path;</div>
-<div class="line"><span class="lineno">  226</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  215</span>{</div>
+<div class="line"><span class="lineno">  216</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &lt; 2)</div>
+<div class="line"><span class="lineno">  217</span>    {</div>
+<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  219</span>    }</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> path;</div>
+<div class="line"><span class="lineno">  222</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cost;</div>
+<div class="line"><span class="lineno">  223</span> </div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiPath(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[0], <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[1], path, cost);</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="keywordflow">return</span> path;</div>
+<div class="line"><span class="lineno">  227</span>}</div>
 <div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1797</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00090">m_TaxiDestinations</a>, and <a class="el" href="../../#l01797">sObjectMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00094">m_TaxiDestinations</a>, and <a class="el" href="../../#l01797">sObjectMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10783">Player::ContinueTaxiFlight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10801">Player::ContinueTaxiFlight()</a>.</p>
+
+</div>
+</div>
+<a id="ac12e09423439b35f656bb691a3833834" name="ac12e09423439b35f656bb691a3833834"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac12e09423439b35f656bb691a3833834">&#9670;&#160;</a></span>GetDiscountedHopCost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PlayerTaxi::GetDiscountedHopCost </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>cost</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>discount</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  242</span>{</div>
+<div class="line"><span class="lineno">  243</span>    <span class="keywordflow">return</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::nearbyint(<span class="keywordtype">float</span>(cost) * discount));</div>
+<div class="line"><span class="lineno">  244</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l10595">Player::ActivateTaxiPathTo()</a>, <a class="el" href="../../#l00608">FlightPathMovementGenerator::LoadPath()</a>, and <a class="el" href="../../#l00249">TEST()</a>.</p>
 
 </div>
 </div>
@@ -411,12 +458,12 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  236</span>{</div>
-<div class="line"><span class="lineno">  237</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.LookupEntry(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a>);</div>
-<div class="line"><span class="lineno">  238</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  237</span>{</div>
+<div class="line"><span class="lineno">  238</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.LookupEntry(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a>);</div>
+<div class="line"><span class="lineno">  239</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_ab92b42f7bf8dc60a8d0d92aa9b1ca5a1"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a></div><div class="ttdeci">DBCStorage&lt; FactionTemplateEntry &gt; sFactionTemplateStore(FactionTemplateEntryfmt)</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00091">m_flightMasterFactionId</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">m_flightMasterFactionId</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab92b42f7bf8dc60a8d0d92aa9b1ca5a1">sFactionTemplateStore</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00608">FlightPathMovementGenerator::LoadPath()</a>.</p>
 
@@ -474,7 +521,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   70</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &lt; 2 ? 0 : <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[1]; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00204">WorldSession::HandleMoveSplineDoneOpcode()</a>, and <a class="el" href="../../#l11399">Player::SetEntryPoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00204">WorldSession::HandleMoveSplineDoneOpcode()</a>, and <a class="el" href="../../#l11417">Player::SetEntryPoint()</a>.</p>
 
 </div>
 </div>
@@ -502,7 +549,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   69</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty() ? 0 : <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.front(); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l10783">Player::ContinueTaxiFlight()</a>, <a class="el" href="../../#l00130">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l11399">Player::SetEntryPoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10801">Player::ContinueTaxiFlight()</a>, <a class="el" href="../../#l00131">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l11417">Player::SetEntryPoint()</a>.</p>
 
 </div>
 </div>
@@ -537,70 +584,70 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
-<div class="line"><span class="lineno">   25</span>    <span class="comment">// class specific initial known nodes</span></div>
-<div class="line"><span class="lineno">   26</span>    <span class="keywordflow">switch</span> (chrClass)</div>
-<div class="line"><span class="lineno">   27</span>    {</div>
-<div class="line"><span class="lineno">   28</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a>:</div>
-<div class="line"><span class="lineno">   29</span>        {</div>
-<div class="line"><span class="lineno">   30</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; ++i)</div>
-<div class="line"><span class="lineno">   31</span>                <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[i] |= <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a6cc1bb46e69ee6dfbfbc4d71f8ba3004">sOldContinentsNodesMask</a>[i];</div>
-<div class="line"><span class="lineno">   32</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   33</span>        }</div>
-<div class="line"><span class="lineno">   34</span>    }</div>
-<div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>    <span class="comment">// race specific initial known nodes: capital and taxi hub masks</span></div>
-<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">switch</span> (race)</div>
-<div class="line"><span class="lineno">   38</span>    {</div>
-<div class="line"><span class="lineno">   39</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>:</div>
-<div class="line"><span class="lineno">   40</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(2);</div>
-<div class="line"><span class="lineno">   41</span>            <span class="keywordflow">break</span>;     <span class="comment">// Human</span></div>
-<div class="line"><span class="lineno">   42</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>:</div>
-<div class="line"><span class="lineno">   43</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
-<div class="line"><span class="lineno">   44</span>            <span class="keywordflow">break</span>;     <span class="comment">// Orc</span></div>
-<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa205d146ad42dcf361e62da3e2b2afec">RACE_DWARF</a>:</div>
-<div class="line"><span class="lineno">   46</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(6);</div>
-<div class="line"><span class="lineno">   47</span>            <span class="keywordflow">break</span>;     <span class="comment">// Dwarf</span></div>
-<div class="line"><span class="lineno">   48</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a9ef7a57e61b0f05d7d1e50b0de89820c">RACE_NIGHTELF</a>:</div>
-<div class="line"><span class="lineno">   49</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(26);</div>
-<div class="line"><span class="lineno">   50</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(27);</div>
-<div class="line"><span class="lineno">   51</span>            <span class="keywordflow">break</span>;     <span class="comment">// Night Elf</span></div>
-<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167">RACE_UNDEAD_PLAYER</a>:</div>
-<div class="line"><span class="lineno">   53</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(11);</div>
-<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">break</span>;<span class="comment">// Undead</span></div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80af53d3825f30ea6b3545ddc8f8d5e6938">RACE_TAUREN</a>:</div>
-<div class="line"><span class="lineno">   56</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(22);</div>
-<div class="line"><span class="lineno">   57</span>            <span class="keywordflow">break</span>;     <span class="comment">// Tauren</span></div>
-<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa8a1dc88cc120a9a5b25d1f651d08538">RACE_GNOME</a>:</div>
-<div class="line"><span class="lineno">   59</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(6);</div>
-<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">break</span>;     <span class="comment">// Gnome</span></div>
-<div class="line"><span class="lineno">   61</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a101b985cb59bea5d2463ab04e339feaa">RACE_TROLL</a>:</div>
-<div class="line"><span class="lineno">   62</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
-<div class="line"><span class="lineno">   63</span>            <span class="keywordflow">break</span>;     <span class="comment">// Troll</span></div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa1357e803e964cc4737c2820e4ed1c7b">RACE_BLOODELF</a>:</div>
-<div class="line"><span class="lineno">   65</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(82);</div>
-<div class="line"><span class="lineno">   66</span>            <span class="keywordflow">break</span>;     <span class="comment">// Blood Elf</span></div>
-<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a612f7cbe8f6ee425f6de12163d36f08d">RACE_DRAENEI</a>:</div>
-<div class="line"><span class="lineno">   68</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(94);</div>
-<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">break</span>;     <span class="comment">// Draenei</span></div>
-<div class="line"><span class="lineno">   70</span>    }</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>    <span class="comment">// new continent starting masks (It will be accessible only at new map)</span></div>
-<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">switch</span> (<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a076fb952331e730a803764e116a8a03a">Player::TeamIdForRace</a>(race))</div>
-<div class="line"><span class="lineno">   74</span>    {</div>
-<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>:</div>
-<div class="line"><span class="lineno">   76</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(100);</div>
-<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>:</div>
-<div class="line"><span class="lineno">   79</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(99);</div>
-<div class="line"><span class="lineno">   80</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   82</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   83</span>    }</div>
-<div class="line"><span class="lineno">   84</span>    <span class="comment">// level dependent taxi hubs</span></div>
-<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">if</span> (level &gt;= 68)</div>
-<div class="line"><span class="lineno">   86</span>        <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(213);                               <span class="comment">//Shattered Sun Staging Area</span></div>
-<div class="line"><span class="lineno">   87</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
+<div class="line"><span class="lineno">   26</span>    <span class="comment">// class specific initial known nodes</span></div>
+<div class="line"><span class="lineno">   27</span>    <span class="keywordflow">switch</span> (chrClass)</div>
+<div class="line"><span class="lineno">   28</span>    {</div>
+<div class="line"><span class="lineno">   29</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a>:</div>
+<div class="line"><span class="lineno">   30</span>        {</div>
+<div class="line"><span class="lineno">   31</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; ++i)</div>
+<div class="line"><span class="lineno">   32</span>                <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[i] |= <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a6cc1bb46e69ee6dfbfbc4d71f8ba3004">sOldContinentsNodesMask</a>[i];</div>
+<div class="line"><span class="lineno">   33</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   34</span>        }</div>
+<div class="line"><span class="lineno">   35</span>    }</div>
+<div class="line"><span class="lineno">   36</span> </div>
+<div class="line"><span class="lineno">   37</span>    <span class="comment">// race specific initial known nodes: capital and taxi hub masks</span></div>
+<div class="line"><span class="lineno">   38</span>    <span class="keywordflow">switch</span> (race)</div>
+<div class="line"><span class="lineno">   39</span>    {</div>
+<div class="line"><span class="lineno">   40</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>:</div>
+<div class="line"><span class="lineno">   41</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(2);</div>
+<div class="line"><span class="lineno">   42</span>            <span class="keywordflow">break</span>;     <span class="comment">// Human</span></div>
+<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a446767743ece0d95b9bbe498ef1476b5">RACE_ORC</a>:</div>
+<div class="line"><span class="lineno">   44</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
+<div class="line"><span class="lineno">   45</span>            <span class="keywordflow">break</span>;     <span class="comment">// Orc</span></div>
+<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa205d146ad42dcf361e62da3e2b2afec">RACE_DWARF</a>:</div>
+<div class="line"><span class="lineno">   47</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(6);</div>
+<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">break</span>;     <span class="comment">// Dwarf</span></div>
+<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a9ef7a57e61b0f05d7d1e50b0de89820c">RACE_NIGHTELF</a>:</div>
+<div class="line"><span class="lineno">   50</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(26);</div>
+<div class="line"><span class="lineno">   51</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(27);</div>
+<div class="line"><span class="lineno">   52</span>            <span class="keywordflow">break</span>;     <span class="comment">// Night Elf</span></div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167">RACE_UNDEAD_PLAYER</a>:</div>
+<div class="line"><span class="lineno">   54</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(11);</div>
+<div class="line"><span class="lineno">   55</span>            <span class="keywordflow">break</span>;<span class="comment">// Undead</span></div>
+<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80af53d3825f30ea6b3545ddc8f8d5e6938">RACE_TAUREN</a>:</div>
+<div class="line"><span class="lineno">   57</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(22);</div>
+<div class="line"><span class="lineno">   58</span>            <span class="keywordflow">break</span>;     <span class="comment">// Tauren</span></div>
+<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa8a1dc88cc120a9a5b25d1f651d08538">RACE_GNOME</a>:</div>
+<div class="line"><span class="lineno">   60</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(6);</div>
+<div class="line"><span class="lineno">   61</span>            <span class="keywordflow">break</span>;     <span class="comment">// Gnome</span></div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a101b985cb59bea5d2463ab04e339feaa">RACE_TROLL</a>:</div>
+<div class="line"><span class="lineno">   63</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
+<div class="line"><span class="lineno">   64</span>            <span class="keywordflow">break</span>;     <span class="comment">// Troll</span></div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80aa1357e803e964cc4737c2820e4ed1c7b">RACE_BLOODELF</a>:</div>
+<div class="line"><span class="lineno">   66</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(82);</div>
+<div class="line"><span class="lineno">   67</span>            <span class="keywordflow">break</span>;     <span class="comment">// Blood Elf</span></div>
+<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a612f7cbe8f6ee425f6de12163d36f08d">RACE_DRAENEI</a>:</div>
+<div class="line"><span class="lineno">   69</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(94);</div>
+<div class="line"><span class="lineno">   70</span>            <span class="keywordflow">break</span>;     <span class="comment">// Draenei</span></div>
+<div class="line"><span class="lineno">   71</span>    }</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>    <span class="comment">// new continent starting masks (It will be accessible only at new map)</span></div>
+<div class="line"><span class="lineno">   74</span>    <span class="keywordflow">switch</span> (<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a076fb952331e730a803764e116a8a03a">Player::TeamIdForRace</a>(race))</div>
+<div class="line"><span class="lineno">   75</span>    {</div>
+<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>:</div>
+<div class="line"><span class="lineno">   77</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(100);</div>
+<div class="line"><span class="lineno">   78</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>:</div>
+<div class="line"><span class="lineno">   80</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(99);</div>
+<div class="line"><span class="lineno">   81</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">   83</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">   84</span>    }</div>
+<div class="line"><span class="lineno">   85</span>    <span class="comment">// level dependent taxi hubs</span></div>
+<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">if</span> (level &gt;= 68)</div>
+<div class="line"><span class="lineno">   87</span>        <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(213);                               <span class="comment">//Shattered Sun Staging Area</span></div>
+<div class="line"><span class="lineno">   88</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a6cc1bb46e69ee6dfbfbc4d71f8ba3004"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a6cc1bb46e69ee6dfbfbc4d71f8ba3004">sOldContinentsNodesMask</a></div><div class="ttdeci">TaxiMask sOldContinentsNodesMask</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:181</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a></div><div class="ttdeci">@ CLASS_DEATH_KNIGHT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:131</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80a101b985cb59bea5d2463ab04e339feaa"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a101b985cb59bea5d2463ab04e339feaa">RACE_TROLL</a></div><div class="ttdeci">@ RACE_TROLL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:78</div></div>
@@ -616,11 +663,11 @@ Friends</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a></div><div class="ttdeci">@ TEAM_HORDE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:749</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html_a34a9653fbdc2b4a7c86a990fcc080e64"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">PlayerTaxi::SetTaximaskNode</a></div><div class="ttdeci">bool SetTaximaskNode(uint32 nodeidx)</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:45</div></div>
-<div class="ttc" id="aclassPlayer_html_a076fb952331e730a803764e116a8a03a"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a076fb952331e730a803764e116a8a03a">Player::TeamIdForRace</a></div><div class="ttdeci">static TeamId TeamIdForRace(uint8 race)</div><div class="ttdef"><b>Definition</b> Player.cpp:6012</div></div>
+<div class="ttc" id="aclassPlayer_html_a076fb952331e730a803764e116a8a03a"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a076fb952331e730a803764e116a8a03a">Player::TeamIdForRace</a></div><div class="ttdeci">static TeamId TeamIdForRace(uint8 race)</div><div class="ttdef"><b>Definition</b> Player.cpp:6034</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">CLASS_DEATH_KNIGHT</a>, <a class="el" href="../../#l00089">m_taximask</a>, <a class="el" href="../../#l00080">RACE_BLOODELF</a>, <a class="el" href="../../#l00081">RACE_DRAENEI</a>, <a class="el" href="../../#l00073">RACE_DWARF</a>, <a class="el" href="../../#l00077">RACE_GNOME</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00074">RACE_NIGHTELF</a>, <a class="el" href="../../#l00072">RACE_ORC</a>, <a class="el" href="../../#l00076">RACE_TAUREN</a>, <a class="el" href="../../#l00078">RACE_TROLL</a>, <a class="el" href="../../#l00075">RACE_UNDEAD_PLAYER</a>, <a class="el" href="../../#l00045">SetTaximaskNode()</a>, <a class="el" href="../../#l00181">sOldContinentsNodesMask</a>, <a class="el" href="../../#l02284">TaxiMaskSize</a>, <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>, <a class="el" href="../../#l00749">TEAM_HORDE</a>, and <a class="el" href="../../#l06012">Player::TeamIdForRace()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00131">CLASS_DEATH_KNIGHT</a>, <a class="el" href="../../#l00093">m_taximask</a>, <a class="el" href="../../#l00080">RACE_BLOODELF</a>, <a class="el" href="../../#l00081">RACE_DRAENEI</a>, <a class="el" href="../../#l00073">RACE_DWARF</a>, <a class="el" href="../../#l00077">RACE_GNOME</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00074">RACE_NIGHTELF</a>, <a class="el" href="../../#l00072">RACE_ORC</a>, <a class="el" href="../../#l00076">RACE_TAUREN</a>, <a class="el" href="../../#l00078">RACE_TROLL</a>, <a class="el" href="../../#l00075">RACE_UNDEAD_PLAYER</a>, <a class="el" href="../../#l00045">SetTaximaskNode()</a>, <a class="el" href="../../#l00181">sOldContinentsNodesMask</a>, <a class="el" href="../../#l02284">TaxiMaskSize</a>, <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>, <a class="el" href="../../#l00749">TEAM_HORDE</a>, and <a class="el" href="../../#l06034">Player::TeamIdForRace()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02671">Player::InitTaxiNodesForLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02669">Player::InitTaxiNodesForLevel()</a>.</p>
 
 </div>
 </div>
@@ -658,7 +705,7 @@ Friends</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l02284">TaxiMaskSize</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10860">Player::SendTaxiNodeStatusMultiple()</a>, and <a class="el" href="../../#l00035">WorldSession::SendTaxiStatus()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10878">Player::SendTaxiNodeStatusMultiple()</a>, and <a class="el" href="../../#l00035">WorldSession::SendTaxiStatus()</a>.</p>
 
 </div>
 </div>
@@ -687,74 +734,74 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  131</span>{</div>
-<div class="line"><span class="lineno">  132</span>    <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#ab4422be16e69b1f32bce002ab71ab5a5">ClearTaxiDestinations</a>();</div>
-<div class="line"><span class="lineno">  133</span> </div>
-<div class="line"><span class="lineno">  134</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(values, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  135</span>    <span class="keyword">auto</span> itr = tokens.begin();</div>
-<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">if</span> (itr != tokens.end())</div>
-<div class="line"><span class="lineno">  137</span>    {</div>
-<div class="line"><span class="lineno">  138</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> faction = Acore::StringTo&lt;uint32&gt;(*itr))</div>
-<div class="line"><span class="lineno">  139</span>        {</div>
-<div class="line"><span class="lineno">  140</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a> = *faction;</div>
-<div class="line"><span class="lineno">  141</span>        }</div>
-<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  143</span>        {</div>
-<div class="line"><span class="lineno">  144</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  145</span>        }</div>
-<div class="line"><span class="lineno">  146</span>    }</div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">while</span> ((++itr) != tokens.end())</div>
-<div class="line"><span class="lineno">  151</span>    {</div>
-<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> node = Acore::StringTo&lt;uint32&gt;(*itr))</div>
-<div class="line"><span class="lineno">  153</span>        {</div>
-<div class="line"><span class="lineno">  154</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(*node);</div>
-<div class="line"><span class="lineno">  155</span>        }</div>
-<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  157</span>        {</div>
-<div class="line"><span class="lineno">  158</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  159</span>        }</div>
-<div class="line"><span class="lineno">  160</span>    }</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty())</div>
-<div class="line"><span class="lineno">  163</span>    {</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  165</span>    }</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>    <span class="comment">// Check integrity</span></div>
-<div class="line"><span class="lineno">  168</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &lt; 2)</div>
-<div class="line"><span class="lineno">  169</span>    {</div>
-<div class="line"><span class="lineno">  170</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  171</span>    }</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>    <span class="keywordflow">for</span> (std::size_t i = 1; i &lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size(); ++i)</div>
-<div class="line"><span class="lineno">  174</span>    {</div>
-<div class="line"><span class="lineno">  175</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cost;</div>
-<div class="line"><span class="lineno">  176</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> path;</div>
-<div class="line"><span class="lineno">  177</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiPath(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i - 1], <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i], path, cost);</div>
-<div class="line"><span class="lineno">  178</span>        <span class="keywordflow">if</span> (!path)</div>
-<div class="line"><span class="lineno">  179</span>        {</div>
-<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  181</span>        }</div>
-<div class="line"><span class="lineno">  182</span>    }</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    <span class="comment">// can&#39;t load taxi path without mount set (quest taxi path?)</span></div>
-<div class="line"><span class="lineno">  185</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiMountDisplayId(<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a4313e575d9bd2a60852f5e944f79ac71">GetTaxiSource</a>(), teamId, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  186</span>    {</div>
-<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  188</span>    }</div>
-<div class="line"><span class="lineno">  189</span> </div>
-<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  191</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  132</span>{</div>
+<div class="line"><span class="lineno">  133</span>    <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#ab4422be16e69b1f32bce002ab71ab5a5">ClearTaxiDestinations</a>();</div>
+<div class="line"><span class="lineno">  134</span> </div>
+<div class="line"><span class="lineno">  135</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(values, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  136</span>    <span class="keyword">auto</span> itr = tokens.begin();</div>
+<div class="line"><span class="lineno">  137</span>    <span class="keywordflow">if</span> (itr != tokens.end())</div>
+<div class="line"><span class="lineno">  138</span>    {</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> faction = Acore::StringTo&lt;uint32&gt;(*itr))</div>
+<div class="line"><span class="lineno">  140</span>        {</div>
+<div class="line"><span class="lineno">  141</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a> = *faction;</div>
+<div class="line"><span class="lineno">  142</span>        }</div>
+<div class="line"><span class="lineno">  143</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  144</span>        {</div>
+<div class="line"><span class="lineno">  145</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  146</span>        }</div>
+<div class="line"><span class="lineno">  147</span>    }</div>
+<div class="line"><span class="lineno">  148</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  149</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="keywordflow">while</span> ((++itr) != tokens.end())</div>
+<div class="line"><span class="lineno">  152</span>    {</div>
+<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> node = Acore::StringTo&lt;uint32&gt;(*itr))</div>
+<div class="line"><span class="lineno">  154</span>        {</div>
+<div class="line"><span class="lineno">  155</span>            <a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(*node);</div>
+<div class="line"><span class="lineno">  156</span>        }</div>
+<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  158</span>        {</div>
+<div class="line"><span class="lineno">  159</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  160</span>        }</div>
+<div class="line"><span class="lineno">  161</span>    }</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty())</div>
+<div class="line"><span class="lineno">  164</span>    {</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  166</span>    }</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    <span class="comment">// Check integrity</span></div>
+<div class="line"><span class="lineno">  169</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &lt; 2)</div>
+<div class="line"><span class="lineno">  170</span>    {</div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">for</span> (std::size_t i = 1; i &lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size(); ++i)</div>
+<div class="line"><span class="lineno">  175</span>    {</div>
+<div class="line"><span class="lineno">  176</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cost;</div>
+<div class="line"><span class="lineno">  177</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> path;</div>
+<div class="line"><span class="lineno">  178</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiPath(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i - 1], <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i], path, cost);</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">if</span> (!path)</div>
+<div class="line"><span class="lineno">  180</span>        {</div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  182</span>        }</div>
+<div class="line"><span class="lineno">  183</span>    }</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>    <span class="comment">// can&#39;t load taxi path without mount set (quest taxi path?)</span></div>
+<div class="line"><span class="lineno">  186</span>    <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetTaxiMountDisplayId(<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a4313e575d9bd2a60852f5e944f79ac71">GetTaxiSource</a>(), teamId, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  187</span>    {</div>
+<div class="line"><span class="lineno">  188</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  189</span>    }</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  192</span>}</div>
 <div class="ttc" id="aOptional_8h_html_aaf8f4d77efd311ec7818ab421294ef82"><div class="ttname"><a href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a></div><div class="ttdeci">std::optional&lt; T &gt; Optional</div><div class="ttdoc">Optional helper class to wrap optional values within.</div><div class="ttdef"><b>Definition</b> Optional.h:24</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html_a1ecef7f42bb7197ce7c6ca35c7010ec3"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">PlayerTaxi::AddTaxiDestination</a></div><div class="ttdeci">void AddTaxiDestination(uint32 dest)</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:68</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html_a4313e575d9bd2a60852f5e944f79ac71"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a4313e575d9bd2a60852f5e944f79ac71">PlayerTaxi::GetTaxiSource</a></div><div class="ttdeci">uint32 GetTaxiSource() const</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:69</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html_ab4422be16e69b1f32bce002ab71ab5a5"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#ab4422be16e69b1f32bce002ab71ab5a5">PlayerTaxi::ClearTaxiDestinations</a></div><div class="ttdeci">void ClearTaxiDestinations()</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:67</div></div>
 <div class="ttc" id="anamespaceAcore_html_a6b121485ace4118b9006db1fb89f90f2"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a></div><div class="ttdeci">std::vector&lt; std::string_view &gt; Tokenize(std::string_view str, char sep, bool keepEmpty)</div><div class="ttdef"><b>Definition</b> Tokenize.cpp:20</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">AddTaxiDestination()</a>, <a class="el" href="../../#l00067">ClearTaxiDestinations()</a>, <a class="el" href="../../#l00069">GetTaxiSource()</a>, <a class="el" href="../../#l00091">m_flightMasterFactionId</a>, <a class="el" href="../../#l00090">m_TaxiDestinations</a>, <a class="el" href="../../#l01797">sObjectMgr</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00068">AddTaxiDestination()</a>, <a class="el" href="../../#l00067">ClearTaxiDestinations()</a>, <a class="el" href="../../#l00069">GetTaxiSource()</a>, <a class="el" href="../../#l00095">m_flightMasterFactionId</a>, <a class="el" href="../../#l00094">m_TaxiDestinations</a>, <a class="el" href="../../#l01797">sObjectMgr</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l05062">Player::LoadFromDB()</a>.</p>
 
@@ -775,33 +822,33 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
-<div class="line"><span class="lineno">   91</span>    <span class="keywordtype">bool</span> warn = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   92</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(data, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> index = 0; (index &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>) &amp;&amp; (index &lt; tokens.size()); ++index)</div>
-<div class="line"><span class="lineno">   95</span>    {</div>
-<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> mask = Acore::StringTo&lt;uint32&gt;(tokens[index]))</div>
-<div class="line"><span class="lineno">   97</span>        {</div>
-<div class="line"><span class="lineno">   98</span>            <span class="comment">// load and set bits only for existing taxi nodes</span></div>
-<div class="line"><span class="lineno">   99</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a37eee051ac703abd62ba855ed72c3f69">sTaxiNodesMask</a>[index] &amp; *mask;</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] != *mask)</div>
-<div class="line"><span class="lineno">  102</span>            {</div>
-<div class="line"><span class="lineno">  103</span>                warn = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  104</span>            }</div>
-<div class="line"><span class="lineno">  105</span>        }</div>
-<div class="line"><span class="lineno">  106</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  107</span>        {</div>
-<div class="line"><span class="lineno">  108</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] = 0;</div>
-<div class="line"><span class="lineno">  109</span>            warn = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  110</span>        }</div>
-<div class="line"><span class="lineno">  111</span>    }</div>
-<div class="line"><span class="lineno">  112</span> </div>
-<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">return</span> !warn;</div>
-<div class="line"><span class="lineno">  114</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   91</span>{</div>
+<div class="line"><span class="lineno">   92</span>    <span class="keywordtype">bool</span> warn = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   93</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(data, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> index = 0; (index &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>) &amp;&amp; (index &lt; tokens.size()); ++index)</div>
+<div class="line"><span class="lineno">   96</span>    {</div>
+<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint32&gt;</a> mask = Acore::StringTo&lt;uint32&gt;(tokens[index]))</div>
+<div class="line"><span class="lineno">   98</span>        {</div>
+<div class="line"><span class="lineno">   99</span>            <span class="comment">// load and set bits only for existing taxi nodes</span></div>
+<div class="line"><span class="lineno">  100</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a37eee051ac703abd62ba855ed72c3f69">sTaxiNodesMask</a>[index] &amp; *mask;</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] != *mask)</div>
+<div class="line"><span class="lineno">  103</span>            {</div>
+<div class="line"><span class="lineno">  104</span>                warn = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  105</span>            }</div>
+<div class="line"><span class="lineno">  106</span>        }</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  108</span>        {</div>
+<div class="line"><span class="lineno">  109</span>            <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#abf0d776badac2d25cf823609d5fec799">m_taximask</a>[index] = 0;</div>
+<div class="line"><span class="lineno">  110</span>            warn = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  111</span>        }</div>
+<div class="line"><span class="lineno">  112</span>    }</div>
+<div class="line"><span class="lineno">  113</span> </div>
+<div class="line"><span class="lineno">  114</span>    <span class="keywordflow">return</span> !warn;</div>
+<div class="line"><span class="lineno">  115</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00089">m_taximask</a>, <a class="el" href="../../#l00180">sTaxiNodesMask</a>, <a class="el" href="../../#l02284">TaxiMaskSize</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00093">m_taximask</a>, <a class="el" href="../../#l00180">sTaxiNodesMask</a>, <a class="el" href="../../#l02284">TaxiMaskSize</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l05062">Player::LoadFromDB()</a>.</p>
 
@@ -838,7 +885,7 @@ Friends</h2></td></tr>
 <div class="line"><span class="lineno">   79</span>    }</div>
 <div class="ttc" id="aclassPlayerTaxi_html_aa54293e7ea1125b0e7dd2a79f9a7e0a0"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#aa54293e7ea1125b0e7dd2a79f9a7e0a0">PlayerTaxi::GetTaxiDestination</a></div><div class="ttdeci">uint32 GetTaxiDestination() const</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:70</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00749">FlightPathMovementGenerator::DoUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00750">FlightPathMovementGenerator::DoUpdate()</a>.</p>
 
 </div>
 </div>
@@ -856,29 +903,29 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
-<div class="line"><span class="lineno">  195</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty())</div>
-<div class="line"><span class="lineno">  196</span>    {</div>
-<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">  198</span>    }</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &gt;= 2);</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>    std::ostringstream ss;</div>
-<div class="line"><span class="lineno">  203</span>    ss &lt;&lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a> &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
-<div class="line"><span class="lineno">  204</span> </div>
-<div class="line"><span class="lineno">  205</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size(); ++i)</div>
-<div class="line"><span class="lineno">  206</span>    {</div>
-<div class="line"><span class="lineno">  207</span>        ss &lt;&lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i] &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
-<div class="line"><span class="lineno">  208</span>    }</div>
-<div class="line"><span class="lineno">  209</span> </div>
-<div class="line"><span class="lineno">  210</span>    <span class="keywordflow">return</span> ss.str();</div>
-<div class="line"><span class="lineno">  211</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  195</span>{</div>
+<div class="line"><span class="lineno">  196</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.empty())</div>
+<div class="line"><span class="lineno">  197</span>    {</div>
+<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">  199</span>    }</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size() &gt;= 2);</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>    std::ostringstream ss;</div>
+<div class="line"><span class="lineno">  204</span>    ss &lt;&lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a> &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><span class="lineno">  205</span> </div>
+<div class="line"><span class="lineno">  206</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>.size(); ++i)</div>
+<div class="line"><span class="lineno">  207</span>    {</div>
+<div class="line"><span class="lineno">  208</span>        ss &lt;&lt; <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a3aff323ba6dfee2f8776efb49e3ebfbf">m_TaxiDestinations</a>[i] &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><span class="lineno">  209</span>    }</div>
+<div class="line"><span class="lineno">  210</span> </div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">return</span> ss.str();</div>
+<div class="line"><span class="lineno">  212</span>}</div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00091">m_flightMasterFactionId</a>, and <a class="el" href="../../#l00090">m_TaxiDestinations</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00095">m_flightMasterFactionId</a>, and <a class="el" href="../../#l00094">m_TaxiDestinations</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l15367">Player::_SaveCharacter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l15442">Player::_SaveCharacter()</a>.</p>
 
 </div>
 </div>
@@ -907,7 +954,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   84</span>{ <a class="code hl_variable" href="../../d5/d76/classPlayerTaxi.html#a52ed114d167bcc8079fe37c410b25b31">m_flightMasterFactionId</a> = factionTemplateId; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l10573">Player::ActivateTaxiPathTo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10595">Player::ActivateTaxiPathTo()</a>.</p>
 
 </div>
 </div>
@@ -951,7 +998,7 @@ Friends</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l02284">TaxiMaskSize</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00023">InitTaxiNodesForLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00024">InitTaxiNodesForLevel()</a>.</p>
 
 </div>
 </div>
@@ -989,11 +1036,11 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  229</span>{</div>
-<div class="line"><span class="lineno">  230</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; ++i)</div>
-<div class="line"><span class="lineno">  231</span>        ss &lt;&lt; taxi.m_taximask[i] &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
-<div class="line"><span class="lineno">  232</span>    <span class="keywordflow">return</span> ss;</div>
-<div class="line"><span class="lineno">  233</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
+<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_variable" href="../../d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0">TaxiMaskSize</a>; ++i)</div>
+<div class="line"><span class="lineno">  232</span>        ss &lt;&lt; taxi.m_taximask[i] &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><span class="lineno">  233</span>    <span class="keywordflow">return</span> ss;</div>
+<div class="line"><span class="lineno">  234</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1018,7 +1065,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00235">GetFlightMasterFactionTemplate()</a>, <a class="el" href="../../#l00130">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00193">SaveTaxiDestinationsToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00236">GetFlightMasterFactionTemplate()</a>, <a class="el" href="../../#l00131">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00194">SaveTaxiDestinationsToString()</a>.</p>
 
 </div>
 </div>
@@ -1042,7 +1089,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00213">GetCurrentTaxiPath()</a>, <a class="el" href="../../#l00130">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00193">SaveTaxiDestinationsToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00214">GetCurrentTaxiPath()</a>, <a class="el" href="../../#l00131">LoadTaxiDestinationsFromString()</a>, and <a class="el" href="../../#l00194">SaveTaxiDestinationsToString()</a>.</p>
 
 </div>
 </div>
@@ -1066,7 +1113,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00116">AppendTaximaskTo()</a>, <a class="el" href="../../#l00023">InitTaxiNodesForLevel()</a>, and <a class="el" href="../../#l00089">LoadTaxiMask()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00117">AppendTaximaskTo()</a>, <a class="el" href="../../#l00024">InitTaxiNodesForLevel()</a>, and <a class="el" href="../../#l00090">LoadTaxiMask()</a>.</p>
 
 </div>
 </div>
@@ -1080,7 +1127,7 @@ Friends</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d76/classPlayerTaxi.html">PlayerTaxi</a></li>
-    <li class="footer">Generated on Wed Dec 23 2026 13:02:12 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 24 2026 13:11:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -9,6 +9,7 @@ var HolidayDateCalculatorTest_8cpp =
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#ade438a4033e5a59df425ed914a53a311", null ],
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#abbeb6626e8514ddaefc48ae4b34a73d6", null ],
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a16adef8669d17e4aac23d942cf71573e", null ],
+    [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a1cfcbe8ef099a091610c36db83c2e486", null ],
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a5f6cead798a7f7186f2c82d3e55e3dba", null ],
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a79c8e85eb8522e0bf11a7807ddc64da6", null ],
     [ "TEST_F", "dc/d7b/HolidayDateCalculatorTest_8cpp.html#a89806dd9604bf893e1be2c882c38b253", null ],

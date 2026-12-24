@@ -8,7 +8,7 @@ var structSpellNonMeleeDamage =
     [ "damage", "d4/d18/structSpellNonMeleeDamage.html#a47e66924ae869ce34bdf36a5ed50548b", null ],
     [ "HitInfo", "d4/d18/structSpellNonMeleeDamage.html#a3f99854d163cd672f881f721d5bc8a39", null ],
     [ "overkill", "d4/d18/structSpellNonMeleeDamage.html#a0d578181e933091f3ea1c88ce68e857a", null ],
-    [ "physicalLog", "d4/d18/structSpellNonMeleeDamage.html#a34318f4d92685c855972e6fd22089e03", null ],
+    [ "periodicLog", "d4/d18/structSpellNonMeleeDamage.html#a7fb3b482445549f88ea52a5a9808e945", null ],
     [ "resist", "d4/d18/structSpellNonMeleeDamage.html#ade20f4aab4a1945ccd6754cd71101fe2", null ],
     [ "schoolMask", "d4/d18/structSpellNonMeleeDamage.html#a52f5ae6091fe547ed7e282d52c626361", null ],
     [ "skipCombat", "d4/d18/structSpellNonMeleeDamage.html#a88ecac9e1f6cf9661014798ef9dfdb8a", null ],

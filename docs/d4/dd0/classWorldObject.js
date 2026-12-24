@@ -190,6 +190,7 @@ var classWorldObject =
     [ "SendPlayMusic", "d4/dd0/classWorldObject.html#a8533908fbfdf524205c7a30b1e997d19", null ],
     [ "SendSpellMiss", "d4/dd0/classWorldObject.html#a2a34124672aeca1a822ccd515f808a4d", null ],
     [ "SendSpellNonMeleeDamageLog", "d4/dd0/classWorldObject.html#a6aadb2886656e36992143970b29c0961", null ],
+    [ "SendTriggeredSpellMiss", "d4/dd0/classWorldObject.html#a1005817739da81045640455d6f67d618", null ],
     [ "setActive", "d4/dd0/classWorldObject.html#a7182e916128ed9d0942413c0f14315a7", null ],
     [ "SetAllowedLooters", "d4/dd0/classWorldObject.html#a5e752dae0f717a0651c9deeef29f1787", null ],
     [ "SetLocationInstanceId", "d4/dd0/classWorldObject.html#a2fa068bdfada15525672399270537e12", null ],

@@ -1,5 +1,11 @@
 var NAVTREEINDEX12 =
 {
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8ae44c56568f877cd8fe9e5d66c54f550f":[8,0,0,0,1,3,5,6,2,21,20],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8ae5509c77619f26152c1cc8e43af0e607":[8,0,0,0,1,3,5,6,2,21,25],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8aeba1deff5795fe20440bb6e49ec6ebc3":[8,0,0,0,1,3,5,6,2,21,5],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af0b8da8bb02fcb9b7fcb80b0560fac2b":[8,0,0,0,1,3,5,6,2,21,60],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af121e0d174a82163b21ea4f9172327bb":[8,0,0,0,1,3,5,6,2,21,75],
+"d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af22dbbb8f3d9d5f2082b7d4d521c7eb6":[8,0,0,0,1,3,5,6,2,21,22],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af69072bac95f24d036b58654404def94":[8,0,0,0,1,3,5,6,2,21,39],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af6bc24c77d82746d5dac0b19040b3810":[8,0,0,0,1,3,5,6,2,21,49],
 "d0/d80/boss__deathbringer__saurfang_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8af7c3d3deb999996245c61e5d0fc4e0fb":[8,0,0,0,1,3,5,6,2,21,45],
@@ -106,9 +112,9 @@ var NAVTREEINDEX12 =
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88a22cc94ada0c254f3d3848e67f5701588":[8,0,0,0,1,3,7,10,15,2],
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88a74a22ffd9e172700137c4a85ec978333":[8,0,0,0,1,3,7,10,15,1],
 "d0/d80/zone__hellfire__peninsula_8cpp.html#af0944e670cdc4872cb4e1de78159ef88acaf3b07d165603ce6a87d5e137c8bc6c":[8,0,0,0,1,3,7,10,15,0],
-"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html":[8,0,0,0,2,2,0,6,21],
-"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#a2e760c294a80a6c8d384e94983b8d598":[8,0,0,0,2,2,0,6,21,1],
-"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#aa443095c7d1ee6423c16313f9bdbcbf8":[8,0,0,0,2,2,0,6,21,0],
+"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html":[8,0,0,0,2,2,0,7,28],
+"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#a2e760c294a80a6c8d384e94983b8d598":[8,0,0,0,2,2,0,7,28,1],
+"d0/d81/RageWeaponSpeedHitFactorTest_8cpp.html#aa443095c7d1ee6423c16313f9bdbcbf8":[8,0,0,0,2,2,0,7,28,0],
 "d0/d81/ThreatManager_8h.html":[8,0,0,0,1,2,12,3],
 "d0/d81/structGtNPCManaCostScalerEntry.html":[7,0,1283],
 "d0/d81/structGtNPCManaCostScalerEntry.html#a4d2880eb4c15dca8148ee5aa21920e6d":[7,0,1283,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX12 =
 "d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a93238121bcc09ce98a3758d1ace3f1ba":[8,0,0,0,1,3,5,9,2,11,17,12],
 "d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6abd324335b074a422000785db7210c862":[8,0,0,0,1,3,5,9,2,11,17,3],
 "d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6acb62a0c091ddfe2a6c219a086f7ac8ac":[8,0,0,0,1,3,5,9,2,11,17,7],
-"d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ad404914b8458d571527f346ea8667c85":[8,0,0,0,1,3,5,9,2,11,17,9],
-"d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ae2cc5c541d049667556734946bad883e":[8,0,0,0,1,3,5,9,2,11,17,8],
-"d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6af687243a31b8fcec36f477ec259e0a40":[8,0,0,0,1,3,5,9,2,11,17,6],
-"d0/d89/boss__thorim_8cpp.html#a40748663b5ac87efa1a03300b56a5f2f":[8,0,0,0,1,3,5,9,2,11,24],
-"d0/d89/boss__thorim_8cpp.html#a8a8dca95effdef5c526abbf25caebaa3":[8,0,0,0,1,3,5,9,2,11,22],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11e":[8,0,0,0,1,3,5,9,2,11,21],
-"d0/d89/boss__thorim_8cpp.html#a8d65b997d4926d86b092417e5dccc11ea06b5396b00abc82e50b1ce35df90dd09":[8,0,0,0,1,3,5,9,2,11,21,13]
+"d0/d89/boss__thorim_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ad404914b8458d571527f346ea8667c85":[8,0,0,0,1,3,5,9,2,11,17,9]
 };

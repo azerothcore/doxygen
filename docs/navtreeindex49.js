@@ -1,5 +1,13 @@
 var NAVTREEINDEX49 =
 {
+"d1/dd4/classspell__sorlofs__booty__cannon__primer.html#af4a66003ea25b81028c05bcc0bc4dd1d":[7,0,4255,2],
+"d1/dd4/classspell__sorlofs__booty__cannon__primer.html#af67e8d959528633e48e56061b1790841":[7,0,4255,1],
+"d1/dd5/RaceMgr_8h.html":[8,0,0,0,1,2,16,7,17],
+"d1/dd5/RaceMgr_8h.html#a01771033df72a93fd53fc0caecbb5118":[8,0,0,0,1,2,16,7,17,1],
+"d1/dd5/classRandomMovementGenerator.html":[7,0,2557],
+"d1/dd5/classRandomMovementGenerator.html#a10a0a69bc08109087de88171900f3f84":[7,0,2557,19],
+"d1/dd5/classRandomMovementGenerator.html#a18b8596043e93675adf92fe3e1cff71d":[7,0,2557,1],
+"d1/dd5/classRandomMovementGenerator.html#a1934d0e4248932f4afdb2dc228c29910":[7,0,2557,25],
 "d1/dd5/classRandomMovementGenerator.html#a20b49e85e5d6d29ed351a645ac3b71c7":[7,0,2557,13],
 "d1/dd5/classRandomMovementGenerator.html#a275bd5b7b8de9beda8a37d48e48b464f":[7,0,2557,16],
 "d1/dd5/classRandomMovementGenerator.html#a3835858ec9154f759a2cf5ea3863d3c8":[7,0,2557,21],
@@ -190,7 +198,7 @@ var NAVTREEINDEX49 =
 "d1/dda/classspell__festergut__blighted__spores__aura.html#a65b5bc8d053a69325f42a7f23ae4dbdc":[7,0,3025,0],
 "d1/dda/classspell__festergut__blighted__spores__aura.html#a85be360bb15482ff34b7f1d04d949b1d":[7,0,3025,2],
 "d1/dda/classspell__festergut__blighted__spores__aura.html#ab14e7410cf542d9f4043800a3b86c664":[7,0,3025,3],
-"d1/ddb/MovementPackets_8h.html":[8,0,0,0,1,2,39,0,26],
+"d1/ddb/MovementPackets_8h.html":[8,0,0,0,1,2,39,0,28],
 "d1/ddc/classspell__kael__pyroblast.html":[7,0,3590],
 "d1/ddc/classspell__kael__pyroblast.html#a0b0a4e033a1410a5b0def33cf87c853c":[7,0,3590,0],
 "d1/ddc/classspell__kael__pyroblast.html#a14aafc65b554c0ada5684c46ae1f57c8":[7,0,3590,2],
@@ -240,14 +248,6 @@ var NAVTREEINDEX49 =
 "d1/de0/classLootStore.html":[7,0,1505],
 "d1/de0/classLootStore.html#a131a846a8bce5b792a06a130bb1d1599":[7,0,1505,13],
 "d1/de0/classLootStore.html#a172a485f55b00f97248779c3f9f996dd":[7,0,1505,12],
-"d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5":[7,0,1505,21],
-"d1/de0/classLootStore.html#a46e8a8ed43a1e885ade1d5b74d79bb4b":[7,0,1505,6],
-"d1/de0/classLootStore.html#a4d4e1e2c41bb27b914f8146088b37fe2":[7,0,1505,14],
-"d1/de0/classLootStore.html#a4f258b3698a2a0a77a28b3b8a885e579":[7,0,1505,18],
-"d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419":[7,0,1505,5],
-"d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8":[7,0,1505,22],
-"d1/de0/classLootStore.html#a5ed3ef2d00fdcb8edc3c4ddb9cb5a9ca":[7,0,1505,1],
-"d1/de0/classLootStore.html#a63c920be4fc161933c87acad99b35f22":[7,0,1505,16],
-"d1/de0/classLootStore.html#a6506931ec5ce351687bc0c44ef74b435":[7,0,1505,2],
-"d1/de0/classLootStore.html#a6adbdbba33f3c6d55d02f8f94de2e3ab":[7,0,1505,4]
+"d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5":[7,0,1505,22],
+"d1/de0/classLootStore.html#a46e8a8ed43a1e885ade1d5b74d79bb4b":[7,0,1505,6]
 };

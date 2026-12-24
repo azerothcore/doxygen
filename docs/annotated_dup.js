@@ -362,6 +362,10 @@ var annotated_dup =
         [ "BuyBankSlotResult", "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html", "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult" ],
         [ "ShowBank", "d0/d08/classWorldPackets_1_1Bank_1_1ShowBank.html", "d0/d08/classWorldPackets_1_1Bank_1_1ShowBank" ]
       ] ],
+      [ "Battlefield", "d2/df1/namespaceWorldPackets_1_1Battlefield.html", [
+        [ "BFMgrQueueInvite", "d7/dc5/classWorldPackets_1_1Battlefield_1_1BFMgrQueueInvite.html", "d7/dc5/classWorldPackets_1_1Battlefield_1_1BFMgrQueueInvite" ],
+        [ "BFMgrQueueRequestResponse", "de/d24/classWorldPackets_1_1Battlefield_1_1BFMgrQueueRequestResponse.html", "de/d24/classWorldPackets_1_1Battlefield_1_1BFMgrQueueRequestResponse" ]
+      ] ],
       [ "Calendar", "de/dd7/namespaceWorldPackets_1_1Calendar.html", [
         [ "ArenaTeam", "df/da6/classWorldPackets_1_1Calendar_1_1ArenaTeam.html", "df/da6/classWorldPackets_1_1Calendar_1_1ArenaTeam" ],
         [ "CalendarComplain", "d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain.html", "d3/d88/classWorldPackets_1_1Calendar_1_1CalendarComplain" ],
@@ -391,6 +395,7 @@ var annotated_dup =
       ] ],
       [ "CombatLog", "d8/de5/namespaceWorldPackets_1_1CombatLog.html", [
         [ "BrokenAura", "d4/da2/structWorldPackets_1_1CombatLog_1_1BrokenAura.html", "d4/da2/structWorldPackets_1_1CombatLog_1_1BrokenAura" ],
+        [ "DestructibleBuildingDamage", "d5/d2c/classWorldPackets_1_1CombatLog_1_1DestructibleBuildingDamage.html", "d5/d2c/classWorldPackets_1_1CombatLog_1_1DestructibleBuildingDamage" ],
         [ "EnvironmentalDamageLog", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog.html", "d7/d41/classWorldPackets_1_1CombatLog_1_1EnvironmentalDamageLog" ],
         [ "SpellBreakLog", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog.html", "de/d7d/classWorldPackets_1_1CombatLog_1_1SpellBreakLog" ]
       ] ],
@@ -570,6 +575,9 @@ var annotated_dup =
         [ "QuestUpdateAddPvPKill", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill" ],
         [ "QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete" ],
         [ "QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer" ]
+      ] ],
+      [ "Spells", "da/dc7/namespaceWorldPackets_1_1Spells.html", [
+        [ "ResumeCastBar", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar" ]
       ] ],
       [ "Strings", "d3/d0d/namespaceWorldPackets_1_1Strings.html", [
         [ "ByteSize", "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize.html", "d8/d6b/structWorldPackets_1_1Strings_1_1ByteSize" ],

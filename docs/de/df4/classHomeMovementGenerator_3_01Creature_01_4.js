@@ -9,6 +9,7 @@ var classHomeMovementGenerator_3_01Creature_01_4 =
     [ "DoUpdate", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#a4e3c1f79f8115312f22612a4b8c6fede", null ],
     [ "GetMovementGeneratorType", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#aaa203c37c8259c8b54ad5ec70db484f1", null ],
     [ "unitSpeedChanged", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#ac5078f624899e574a7b56b72e2824b9a", null ],
+    [ "_evadeFlagSet", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#a4509ad635527e328654b3a9826a8b008", null ],
     [ "_walk", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#a97f3cd9b1c5919ffe9ab979d8ad4e747", null ],
     [ "arrived", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#aab9cd0057a625afef2d96feebd6428fb", null ],
     [ "i_recalculateTravel", "de/df4/classHomeMovementGenerator_3_01Creature_01_4.html#a77b40bcbada8ea43accae23ceb642628", null ]

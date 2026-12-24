@@ -1,6 +1,7 @@
 var dir_432bda28dad7986d3a1dc3010dcbb57c =
 [
     [ "Accounts", "dir_e09b2498ecb731f0e33a0d4703100d8f.html", "dir_e09b2498ecb731f0e33a0d4703100d8f" ],
+    [ "Battlefield", "dir_9d9a79fe9952d1ec38a05f13a6f0b89b.html", "dir_9d9a79fe9952d1ec38a05f13a6f0b89b" ],
     [ "Battlegrounds", "dir_d68c8764f6b69d1180b66c35742ddf05.html", "dir_d68c8764f6b69d1180b66c35742ddf05" ],
     [ "Combat", "dir_43e7897c178d93c6d8680fe95b52aac8.html", "dir_43e7897c178d93c6d8680fe95b52aac8" ],
     [ "Commands", "dir_3bf2c71940346ae5daa53b7ea4ecf20c.html", "dir_3bf2c71940346ae5daa53b7ea4ecf20c" ],
@@ -11,6 +12,7 @@ var dir_432bda28dad7986d3a1dc3010dcbb57c =
     [ "Globals", "dir_4078a875a6d63902e5ef80a2620acb56.html", "dir_4078a875a6d63902e5ef80a2620acb56" ],
     [ "Guilds", "dir_4e0edd39d86813d38b524dab686fc22d.html", "dir_4e0edd39d86813d38b524dab686fc22d" ],
     [ "Loot", "dir_7e401295d0bf4bbcc69a1b7de0c2c765.html", "dir_7e401295d0bf4bbcc69a1b7de0c2c765" ],
+    [ "Maps", "dir_ba729c567e831664e8077409da158510.html", "dir_ba729c567e831664e8077409da158510" ],
     [ "Miscellaneous", "dir_8303d6c15c2da3f083d7d0da7d55e7c8.html", "dir_8303d6c15c2da3f083d7d0da7d55e7c8" ],
     [ "Modules", "dir_ea4c1b50a572fe0f418ec2f6e29d2b3b.html", "dir_ea4c1b50a572fe0f418ec2f6e29d2b3b" ],
     [ "Movement", "dir_8f096f42f179db04da5af9aebd0ca7a7.html", "dir_8f096f42f179db04da5af9aebd0ca7a7" ],

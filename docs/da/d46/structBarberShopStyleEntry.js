@@ -1,5 +1,6 @@
 var structBarberShopStyleEntry =
 [
+    [ "costModifier", "da/d46/structBarberShopStyleEntry.html#ace56f8e426361e5700f71a8e45980c3d", null ],
     [ "gender", "da/d46/structBarberShopStyleEntry.html#a571684c3aa6f2b0192b545d2a38ab333", null ],
     [ "hair_id", "da/d46/structBarberShopStyleEntry.html#af4646a9adb0a1dc18b34158de2116b84", null ],
     [ "Id", "da/d46/structBarberShopStyleEntry.html#a05de87081cf628e806d6518eef1424e4", null ],

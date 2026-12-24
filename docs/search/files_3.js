@@ -47,13 +47,14 @@ var searchData=
   ['dueldispelsanctuarytest_2ecpp_44',['DuelDispelSanctuaryTest.cpp',['../d6/df2/DuelDispelSanctuaryTest_8cpp.html',1,'']]],
   ['duelendcombattest_2ecpp_45',['DuelEndCombatTest.cpp',['../d6/dc1/DuelEndCombatTest_8cpp.html',1,'']]],
   ['duelhandler_2ecpp_46',['DuelHandler.cpp',['../da/d1c/DuelHandler_8cpp.html',1,'']]],
-  ['duration_2eh_47',['Duration.h',['../d2/d75/Duration_8h.html',1,'']]],
-  ['dynamicobject_2ecpp_48',['DynamicObject.cpp',['../d2/dc2/DynamicObject_8cpp.html',1,'']]],
-  ['dynamicobject_2eh_49',['DynamicObject.h',['../d8/d18/DynamicObject_8h.html',1,'']]],
-  ['dynamicobjectscript_2ecpp_50',['DynamicObjectScript.cpp',['../d7/dbb/DynamicObjectScript_8cpp.html',1,'']]],
-  ['dynamicobjectscript_2eh_51',['DynamicObjectScript.h',['../d6/da3/DynamicObjectScript_8h.html',1,'']]],
-  ['dynamictree_2ecpp_52',['DynamicTree.cpp',['../d1/ddf/DynamicTree_8cpp.html',1,'']]],
-  ['dynamictree_2eh_53',['DynamicTree.h',['../d3/db3/DynamicTree_8h.html',1,'']]],
-  ['dynamicvisibility_2ecpp_54',['DynamicVisibility.cpp',['../d4/d72/DynamicVisibility_8cpp.html',1,'']]],
-  ['dynamicvisibility_2eh_55',['DynamicVisibility.h',['../d4/df7/DynamicVisibility_8h.html',1,'']]]
+  ['duelvalidationtest_2ecpp_47',['DuelValidationTest.cpp',['../dd/d04/DuelValidationTest_8cpp.html',1,'']]],
+  ['duration_2eh_48',['Duration.h',['../d2/d75/Duration_8h.html',1,'']]],
+  ['dynamicobject_2ecpp_49',['DynamicObject.cpp',['../d2/dc2/DynamicObject_8cpp.html',1,'']]],
+  ['dynamicobject_2eh_50',['DynamicObject.h',['../d8/d18/DynamicObject_8h.html',1,'']]],
+  ['dynamicobjectscript_2ecpp_51',['DynamicObjectScript.cpp',['../d7/dbb/DynamicObjectScript_8cpp.html',1,'']]],
+  ['dynamicobjectscript_2eh_52',['DynamicObjectScript.h',['../d6/da3/DynamicObjectScript_8h.html',1,'']]],
+  ['dynamictree_2ecpp_53',['DynamicTree.cpp',['../d1/ddf/DynamicTree_8cpp.html',1,'']]],
+  ['dynamictree_2eh_54',['DynamicTree.h',['../d3/db3/DynamicTree_8h.html',1,'']]],
+  ['dynamicvisibility_2ecpp_55',['DynamicVisibility.cpp',['../d4/d72/DynamicVisibility_8cpp.html',1,'']]],
+  ['dynamicvisibility_2eh_56',['DynamicVisibility.h',['../d4/df7/DynamicVisibility_8h.html',1,'']]]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"d0/d0a/classinstance__the__stockade.html#a533049c10a72da4b94f9807017f28c0d":[7,0,1393,1],
 "d0/d0a/classinstance__the__stockade.html#a7a5a4adcd71ae5d22e6729a2d11d68d3":[7,0,1393,2],
 "d0/d0a/classnpc__hyjal__thrall.html":[7,0,1920],
 "d0/d0a/classnpc__hyjal__thrall.html#a232f085f208a47f7fae08128de1d06b8":[7,0,1920,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "d0/d14/classSpellInfoBuilder.html#ae64bb11a8877c42ed63addc210fae8cc":[7,0,4560,19],
 "d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f":[7,0,4560,7],
 "d0/d15/classspell__dk__improved__frost__presence.html":[7,0,2890],
-"d0/d15/classspell__dk__improved__frost__presence.html#a9517667d1f79557b3ec2ef6fdfd1bc1b":[7,0,2890,2],
-"d0/d15/classspell__dk__improved__frost__presence.html#a9a93b47a1f24554a94e364b07f74ba55":[7,0,2890,0]
+"d0/d15/classspell__dk__improved__frost__presence.html#a9517667d1f79557b3ec2ef6fdfd1bc1b":[7,0,2890,2]
 };

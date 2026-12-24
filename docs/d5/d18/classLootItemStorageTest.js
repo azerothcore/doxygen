@@ -1,6 +1,11 @@
 var classLootItemStorageTest =
 [
+    [ "AddContainerLootTemplate", "d5/d18/classLootItemStorageTest.html#a13fa7cebebc8bba920639b3164eb8476", null ],
+    [ "AutostoreLootItem", "d5/d18/classLootItemStorageTest.html#af189a29352ee46443b0ea53f9eaaeee2", null ],
     [ "GivePersistedContainer", "d5/d18/classLootItemStorageTest.html#a9f47c5346cc73460f8915bc6cfb4cb59", null ],
+    [ "MakeCurrencyToken", "d5/d18/classLootItemStorageTest.html#aad8fe00c94ef00a0d967a659f8813f51", null ],
+    [ "ReloadContainerLoot", "d5/d18/classLootItemStorageTest.html#a1631067a6aa47eb87d09f69e98336cb6", null ],
+    [ "RemoveContainerLootTemplate", "d5/d18/classLootItemStorageTest.html#a6d30e90034e6ba4d34e380eab2c6eed7", null ],
     [ "SetUp", "d5/d18/classLootItemStorageTest.html#a2aaef5218c9bcc5f84495f51483544dd", null ],
     [ "TearDown", "d5/d18/classLootItemStorageTest.html#a33997b1d581e754066f41c1b95d34607", null ],
     [ "_containerTemplate", "d5/d18/classLootItemStorageTest.html#ae001dcc036021ceb68006f439011323d", null ],

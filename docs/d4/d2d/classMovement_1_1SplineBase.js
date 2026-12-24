@@ -40,6 +40,7 @@ var classMovement_1_1SplineBase =
     [ "SegLengthBezier3", "d4/d2d/classMovement_1_1SplineBase.html#a5ca255eb2aace968ba60cbd0eeaa9837", null ],
     [ "SegLengthCatmullRom", "d4/d2d/classMovement_1_1SplineBase.html#a6c4861abaf2e0b2b594bdff0e18eb3b4", null ],
     [ "SegLengthLinear", "d4/d2d/classMovement_1_1SplineBase.html#a17550dfbefd86496ca9adfb69ea79ec7", null ],
+    [ "set_steps_per_segment", "d4/d2d/classMovement_1_1SplineBase.html#aeb1fe58eec386116f68f60125a791b7c", null ],
     [ "ToString", "d4/d2d/classMovement_1_1SplineBase.html#ad6dd181fc2a4b086cf19a4d6df006606", null ],
     [ "UninitializedSplineEvaluationMethod", "d4/d2d/classMovement_1_1SplineBase.html#aec65c172c290e441867312afb9e7369b", null ],
     [ "UninitializedSplineInitMethod", "d4/d2d/classMovement_1_1SplineBase.html#a520721b492690d166fdb6c17a6bffe51", null ],
@@ -53,5 +54,6 @@ var classMovement_1_1SplineBase =
     [ "initialOrientation", "d4/d2d/classMovement_1_1SplineBase.html#a6e67541a6058399015af3742352f1ac3", null ],
     [ "m_mode", "d4/d2d/classMovement_1_1SplineBase.html#acab01ea4c863d0c90c169fc8813ddd4e", null ],
     [ "points", "d4/d2d/classMovement_1_1SplineBase.html#a37192fbc57bfe73c09916ec181860ed7", null ],
-    [ "seglengths", "d4/d2d/classMovement_1_1SplineBase.html#ae755cfd5bbc9e1fae8678be70c82348b", null ]
+    [ "seglengths", "d4/d2d/classMovement_1_1SplineBase.html#ae755cfd5bbc9e1fae8678be70c82348b", null ],
+    [ "stepsPerSegment", "d4/d2d/classMovement_1_1SplineBase.html#ac04ad04aad3b0d8125c6fb674ca3e2b5", null ]
 ];
