@@ -142,6 +142,12 @@ Functions</h2></td></tr>
 <tr class="separator:a25c1a02cae887b857beb4f81f3f42010"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e73d4420355d42d2a102dfbf6578ff7" id="r_a2e73d4420355d42d2a102dfbf6578ff7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#a2e73d4420355d42d2a102dfbf6578ff7">TEST_F</a> (DuelValidationTest, SecondDamageOfDecidingHitDoesNotKillDuelMount)</td></tr>
 <tr class="separator:a2e73d4420355d42d2a102dfbf6578ff7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac68f2b5c28f2037aea97e9db27264800" id="r_ac68f2b5c28f2037aea97e9db27264800"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#ac68f2b5c28f2037aea97e9db27264800">TEST_F</a> (DuelValidationTest, ExtraAttacksStopWithTheDuel)</td></tr>
+<tr class="separator:ac68f2b5c28f2037aea97e9db27264800"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae4c3061f48abd66fd120a5bc14e9344" id="r_aae4c3061f48abd66fd120a5bc14e9344"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#aae4c3061f48abd66fd120a5bc14e9344">TEST_F</a> (DuelValidationTest, ExtraAttacksStopWithTheDuelOfEnemies)</td></tr>
+<tr class="separator:aae4c3061f48abd66fd120a5bc14e9344"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad74822d33e584140b1d6110a5ee2df3b" id="r_ad74822d33e584140b1d6110a5ee2df3b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#ad74822d33e584140b1d6110a5ee2df3b">TEST_F</a> (DuelValidationTest, ExtraAttacksGrantedByTheDecidingHitDoNotKillAnEnemy)</td></tr>
+<tr class="separator:ad74822d33e584140b1d6110a5ee2df3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3f430979aea9a9e5b12bed309da40d04" id="r_a3f430979aea9a9e5b12bed309da40d04"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#a3f430979aea9a9e5b12bed309da40d04">TEST_F</a> (DuelValidationTest, DeathOfMountCancelsDuelAndStopsFight)</td></tr>
 <tr class="separator:a3f430979aea9a9e5b12bed309da40d04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a05a19d05bf099ce65b7f9497f3e2d8a0" id="r_a05a19d05bf099ce65b7f9497f3e2d8a0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html#a05a19d05bf099ce65b7f9497f3e2d8a0">TEST_F</a> (DuelValidationTest, DeathOfRiderCancelsMountedDuel)</td></tr>
@@ -149,7 +155,7 @@ Functions</h2></td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a3f430979aea9a9e5b12bed309da40d04" name="a3f430979aea9a9e5b12bed309da40d04"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f430979aea9a9e5b12bed309da40d04">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f430979aea9a9e5b12bed309da40d04">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -173,29 +179,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
-<div class="line"><span class="lineno">  335</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3">DUEL_STATE_COUNTDOWN</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  336</span>    RideMount();</div>
-<div class="line"><span class="lineno">  337</span>    _opponent-&gt;Attack(_duelist, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  338</span>    ASSERT_EQ(_opponent-&gt;GetVictim(), _duelist);</div>
-<div class="line"><span class="lineno">  339</span> </div>
-<div class="line"><span class="lineno">  340</span>    Hit(_opponent, _mount, TEST_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  341</span> </div>
-<div class="line"><span class="lineno">  342</span>    EXPECT_FALSE(_mount-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(_duelist-&gt;GetVehicle(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  344</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a>);</div>
-<div class="line"><span class="lineno">  345</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  346</span>    EXPECT_EQ(_opponent-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  347</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
+<div class="line"><span class="lineno">  404</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3">DUEL_STATE_COUNTDOWN</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  405</span>    RideMount();</div>
+<div class="line"><span class="lineno">  406</span>    _opponent-&gt;Attack(_duelist, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  407</span>    ASSERT_EQ(_opponent-&gt;GetVictim(), _duelist);</div>
+<div class="line"><span class="lineno">  408</span> </div>
+<div class="line"><span class="lineno">  409</span>    Hit(_opponent, _mount, TEST_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>    EXPECT_FALSE(_mount-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  412</span>    EXPECT_EQ(_duelist-&gt;GetVehicle(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  413</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a>);</div>
+<div class="line"><span class="lineno">  414</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  415</span>    EXPECT_EQ(_opponent-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  416</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3">DUEL_STATE_COUNTDOWN</a></div><div class="ttdeci">@ DUEL_STATE_COUNTDOWN</div><div class="ttdef"><b>Definition</b> Player.h:349</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a></div><div class="ttdeci">@ DUEL_INTERRUPTED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3868</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a></div><div class="ttdeci">@ DUEL_INTERRUPTED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3869</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03868">DUEL_INTERRUPTED</a>, and <a class="el" href="../../#l00349">DUEL_STATE_COUNTDOWN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03869">DUEL_INTERRUPTED</a>, and <a class="el" href="../../#l00349">DUEL_STATE_COUNTDOWN</a>.</p>
 
 </div>
 </div>
 <a id="a05a19d05bf099ce65b7f9497f3e2d8a0" name="a05a19d05bf099ce65b7f9497f3e2d8a0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a05a19d05bf099ce65b7f9497f3e2d8a0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a05a19d05bf099ce65b7f9497f3e2d8a0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,28 +225,170 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  350</span>{</div>
-<div class="line"><span class="lineno">  351</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  352</span>    RideMount();</div>
-<div class="line"><span class="lineno">  353</span> </div>
-<div class="line"><span class="lineno">  354</span>    <span class="comment">// A dying rider is already dead before leaving the mount</span></div>
-<div class="line"><span class="lineno">  355</span>    _duelist-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a>);</div>
-<div class="line"><span class="lineno">  356</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  357</span>    _duelist-&gt;ExitVehicle();</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a>);</div>
-<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  362</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  419</span>{</div>
+<div class="line"><span class="lineno">  420</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  421</span>    RideMount();</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    <span class="comment">// A dying rider is already dead before leaving the mount</span></div>
+<div class="line"><span class="lineno">  424</span>    _duelist-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a>);</div>
+<div class="line"><span class="lineno">  425</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  426</span>    _duelist-&gt;ExitVehicle();</div>
+<div class="line"><span class="lineno">  427</span> </div>
+<div class="line"><span class="lineno">  428</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  429</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a9cb0160ce51487ba7d07e2717ffb5f45">DUEL_INTERRUPTED</a>);</div>
+<div class="line"><span class="lineno">  430</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  431</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a></div><div class="ttdeci">@ DUEL_STATE_IN_PROGRESS</div><div class="ttdef"><b>Definition</b> Player.h:350</div></div>
 <div class="ttc" id="aUnit_8h_html_a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a></div><div class="ttdeci">@ JustDied</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03868">DUEL_INTERRUPTED</a>, <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">JustDied</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03869">DUEL_INTERRUPTED</a>, <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">JustDied</a>.</p>
+
+</div>
+</div>
+<a id="ad74822d33e584140b1d6110a5ee2df3b" name="ad74822d33e584140b1d6110a5ee2df3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad74822d33e584140b1d6110a5ee2df3b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelValidationTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ExtraAttacksGrantedByTheDecidingHitDoNotKillAnEnemy&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  382</span>{</div>
+<div class="line"><span class="lineno">  383</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  384</span>    MakeEnemies();</div>
+<div class="line"><span class="lineno">  385</span>    SetSureHits();</div>
+<div class="line"><span class="lineno">  386</span> </div>
+<div class="line"><span class="lineno">  387</span>    _opponent-&gt;GetMotionMaster()-&gt;MoveIdle();</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <span class="comment">// The attacks are granted after the damage and made in the next update</span></div>
+<div class="line"><span class="lineno">  390</span>    Hit(_opponent, _duelist, TEST_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  391</span>    ASSERT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  392</span>    _opponent-&gt;SetLastDamagedTargetGuid(_duelist-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  393</span>    _opponent-&gt;SetLastExtraAttackSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#acbae0b3833c77496bf4cff9429476408a808f9b7965f5d2344868b2bb70497a8d">SPELL_SWORD_SPECIALIZATION</a>);</div>
+<div class="line"><span class="lineno">  394</span>    _opponent-&gt;AddExtraAttacks(10);</div>
+<div class="line"><span class="lineno">  395</span>    _opponent-&gt;Unit::Update(1);</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>    ASSERT_TRUE(_opponent-&gt;CanFightPlayerUnit(_duelist));</div>
+<div class="line"><span class="lineno">  398</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  399</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  400</span>}</div>
+<div class="ttc" id="aUnit_8h_html_acbae0b3833c77496bf4cff9429476408a808f9b7965f5d2344868b2bb70497a8d"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#acbae0b3833c77496bf4cff9429476408a808f9b7965f5d2344868b2bb70497a8d">SPELL_SWORD_SPECIALIZATION</a></div><div class="ttdeci">@ SPELL_SWORD_SPECIALIZATION</div><div class="ttdef"><b>Definition</b> Unit.h:304</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l00304">SPELL_SWORD_SPECIALIZATION</a>.</p>
+
+</div>
+</div>
+<a id="ac68f2b5c28f2037aea97e9db27264800" name="ac68f2b5c28f2037aea97e9db27264800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac68f2b5c28f2037aea97e9db27264800">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelValidationTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ExtraAttacksStopWithTheDuel&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  351</span>{</div>
+<div class="line"><span class="lineno">  352</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  353</span>    _opponent-&gt;SetStatFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a05da8be3ad8267ee4eff91b7a647286b">UNIT_FIELD_MINDAMAGE</a>, 200.0f);</div>
+<div class="line"><span class="lineno">  354</span>    _opponent-&gt;SetStatFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a41586ce4ac972c8badf015928dfd84c0">UNIT_FIELD_MAXDAMAGE</a>, 200.0f);</div>
+<div class="line"><span class="lineno">  355</span>    _duelist-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a>, 1, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
+<div class="line"><span class="lineno">  356</span>    _duelist-&gt;SetHealth(10);</div>
+<div class="line"><span class="lineno">  357</span> </div>
+<div class="line"><span class="lineno">  358</span>    <span class="comment">// Enough attacks that at least two of them hit</span></div>
+<div class="line"><span class="lineno">  359</span>    _opponent-&gt;HandleProcExtraAttackFor(_duelist, 50);</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  363</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  364</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a></div><div class="ttdeci">@ DUEL_WON</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3870</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a></div><div class="ttdeci">@ CLASS_PRIEST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:130</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a05da8be3ad8267ee4eff91b7a647286b"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a05da8be3ad8267ee4eff91b7a647286b">UNIT_FIELD_MINDAMAGE</a></div><div class="ttdeci">@ UNIT_FIELD_MINDAMAGE</div><div class="ttdef"><b>Definition</b> UpdateFields.h:127</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a41586ce4ac972c8badf015928dfd84c0"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a41586ce4ac972c8badf015928dfd84c0">UNIT_FIELD_MAXDAMAGE</a></div><div class="ttdeci">@ UNIT_FIELD_MAXDAMAGE</div><div class="ttdef"><b>Definition</b> UpdateFields.h:128</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a></div><div class="ttdeci">@ UNIT_FIELD_BYTES_0</div><div class="ttdef"><b>Definition</b> UpdateFields.h:95</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, <a class="el" href="../../#l03870">DUEL_WON</a>, <a class="el" href="../../#l00095">UNIT_FIELD_BYTES_0</a>, <a class="el" href="../../#l00128">UNIT_FIELD_MAXDAMAGE</a>, and <a class="el" href="../../#l00127">UNIT_FIELD_MINDAMAGE</a>.</p>
+
+</div>
+</div>
+<a id="aae4c3061f48abd66fd120a5bc14e9344" name="aae4c3061f48abd66fd120a5bc14e9344"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae4c3061f48abd66fd120a5bc14e9344">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelValidationTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ExtraAttacksStopWithTheDuelOfEnemies&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  367</span>{</div>
+<div class="line"><span class="lineno">  368</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  369</span>    MakeEnemies();</div>
+<div class="line"><span class="lineno">  370</span>    SetSureHits();</div>
+<div class="line"><span class="lineno">  371</span>    _duelist-&gt;SetHealth(10);</div>
+<div class="line"><span class="lineno">  372</span> </div>
+<div class="line"><span class="lineno">  373</span>    _opponent-&gt;HandleProcExtraAttackFor(_duelist, 10);</div>
+<div class="line"><span class="lineno">  374</span> </div>
+<div class="line"><span class="lineno">  375</span>    ASSERT_TRUE(_opponent-&gt;CanFightPlayerUnit(_duelist));</div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  378</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  379</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03870">DUEL_WON</a>.</p>
 
 </div>
 </div>
 <a id="af9e1766989d0dd8adef61ba4377c24a7" name="af9e1766989d0dd8adef61ba4377c24a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af9e1766989d0dd8adef61ba4377c24a7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af9e1766989d0dd8adef61ba4377c24a7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -264,22 +412,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  282</span>{</div>
-<div class="line"><span class="lineno">  283</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0">DuelState</a> state : { <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3">DUEL_STATE_COUNTDOWN</a> })</div>
-<div class="line"><span class="lineno">  284</span>    {</div>
-<div class="line"><span class="lineno">  285</span>        SCOPED_TRACE(state);</div>
-<div class="line"><span class="lineno">  286</span>        _duelist-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306abd9f7c5d6ab4201b138a3e51dab7056f">DeathState::Alive</a>);</div>
-<div class="line"><span class="lineno">  287</span>        _duelist-&gt;SetHealth(TEST_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  288</span>        SetDuel(state);</div>
-<div class="line"><span class="lineno">  289</span> </div>
-<div class="line"><span class="lineno">  290</span>        Hit(_opponent, _duelist, TEST_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  291</span> </div>
-<div class="line"><span class="lineno">  292</span>        EXPECT_FALSE(_duelist-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  293</span>        EXPECT_EQ(_duelist-&gt;GetHealth(), 0u);</div>
-<div class="line"><span class="lineno">  294</span>        EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  295</span>        EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  296</span>    }</div>
-<div class="line"><span class="lineno">  297</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>{</div>
+<div class="line"><span class="lineno">  300</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0">DuelState</a> state : { <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a446ff1504354164ece4fec9ad4ce73f3">DUEL_STATE_COUNTDOWN</a> })</div>
+<div class="line"><span class="lineno">  301</span>    {</div>
+<div class="line"><span class="lineno">  302</span>        SCOPED_TRACE(state);</div>
+<div class="line"><span class="lineno">  303</span>        _duelist-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306abd9f7c5d6ab4201b138a3e51dab7056f">DeathState::Alive</a>);</div>
+<div class="line"><span class="lineno">  304</span>        _duelist-&gt;SetHealth(TEST_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  305</span>        SetDuel(state);</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>        Hit(_opponent, _duelist, TEST_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>        EXPECT_FALSE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  310</span>        EXPECT_EQ(_duelist-&gt;GetHealth(), 0u);</div>
+<div class="line"><span class="lineno">  311</span>        EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  312</span>        EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  313</span>    }</div>
+<div class="line"><span class="lineno">  314</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0">DuelState</a></div><div class="ttdeci">DuelState</div><div class="ttdef"><b>Definition</b> Player.h:347</div></div>
 <div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a></div><div class="ttdeci">@ DUEL_STATE_CHALLENGED</div><div class="ttdef"><b>Definition</b> Player.h:348</div></div>
 <div class="ttc" id="aUnit_8h_html_a40766b10780b3416efddc6acf0f16306abd9f7c5d6ab4201b138a3e51dab7056f"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306abd9f7c5d6ab4201b138a3e51dab7056f">DeathState::Alive</a></div><div class="ttdeci">@ Alive</div></div>
@@ -289,7 +437,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="af211de8fa93ec6c48c95d2c3b064e7fe" name="af211de8fa93ec6c48c95d2c3b064e7fe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af211de8fa93ec6c48c95d2c3b064e7fe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af211de8fa93ec6c48c95d2c3b064e7fe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -313,25 +461,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  269</span>{</div>
-<div class="line"><span class="lineno">  270</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>    Hit(_opponentPet, _mount, TEST_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  273</span> </div>
-<div class="line"><span class="lineno">  274</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  275</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  276</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
-<div class="line"><span class="lineno">  277</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  278</span>    EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  279</span>}</div>
-<div class="ttc" id="aSharedDefines_8h_html_a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a></div><div class="ttdeci">@ DUEL_WON</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3869</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  286</span>{</div>
+<div class="line"><span class="lineno">  287</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    Hit(_opponentPet, _mount, TEST_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  290</span> </div>
+<div class="line"><span class="lineno">  291</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  293</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  294</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  295</span>    EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  296</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03869">DUEL_WON</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03870">DUEL_WON</a>.</p>
 
 </div>
 </div>
 <a id="a7ddd4d174dd9416f5a42c6475d773030" name="a7ddd4d174dd9416f5a42c6475d773030"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7ddd4d174dd9416f5a42c6475d773030">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ddd4d174dd9416f5a42c6475d773030">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -355,22 +502,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  258</span>{</div>
-<div class="line"><span class="lineno">  259</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  260</span> </div>
-<div class="line"><span class="lineno">  261</span>    Hit(_creature, _mount, TEST_MAX_HEALTH - 1);</div>
-<div class="line"><span class="lineno">  262</span> </div>
-<div class="line"><span class="lineno">  263</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  264</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  265</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  266</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  275</span>{</div>
+<div class="line"><span class="lineno">  276</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    Hit(_creature, _mount, TEST_MAX_HEALTH - 1);</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  281</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  282</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  283</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>.</p>
 
 </div>
 </div>
 <a id="a54fec1a83d71a867697fa7a13311a382" name="a54fec1a83d71a867697fa7a13311a382"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a54fec1a83d71a867697fa7a13311a382">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a54fec1a83d71a867697fa7a13311a382">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -394,29 +541,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  229</span>{</div>
-<div class="line"><span class="lineno">  230</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  231</span> </div>
-<div class="line"><span class="lineno">  232</span>    Hit(_creature, _duelist, TEST_MAX_HEALTH - 1);</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  235</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    <span class="comment">// The opponent&#39;s next hit still decides the duel</span></div>
-<div class="line"><span class="lineno">  239</span>    Hit(_opponent, _duelist, 100);</div>
-<div class="line"><span class="lineno">  240</span> </div>
-<div class="line"><span class="lineno">  241</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  243</span>    EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  244</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  246</span>{</div>
+<div class="line"><span class="lineno">  247</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  248</span> </div>
+<div class="line"><span class="lineno">  249</span>    Hit(_creature, _duelist, TEST_MAX_HEALTH - 1);</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  252</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>    <span class="comment">// The opponent&#39;s next hit still decides the duel</span></div>
+<div class="line"><span class="lineno">  256</span>    Hit(_opponent, _duelist, 100);</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  260</span>    EXPECT_EQ(_opponent-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  261</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>.</p>
 
 </div>
 </div>
 <a id="a1614da5db553353dd4be4ad2eb8263d8" name="a1614da5db553353dd4be4ad2eb8263d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1614da5db553353dd4be4ad2eb8263d8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1614da5db553353dd4be4ad2eb8263d8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -440,22 +587,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  247</span>{</div>
-<div class="line"><span class="lineno">  248</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  249</span> </div>
-<div class="line"><span class="lineno">  250</span>    Hit(_duelist, _duelist, TEST_MAX_HEALTH - 1);</div>
-<div class="line"><span class="lineno">  251</span> </div>
-<div class="line"><span class="lineno">  252</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  253</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  254</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  255</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  264</span>{</div>
+<div class="line"><span class="lineno">  265</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>    Hit(_duelist, _duelist, TEST_MAX_HEALTH - 1);</div>
+<div class="line"><span class="lineno">  268</span> </div>
+<div class="line"><span class="lineno">  269</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  270</span>    ASSERT_NE(_duelist-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_EQ(_duelist-&gt;duel-&gt;State, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  272</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>.</p>
 
 </div>
 </div>
 <a id="a2e73d4420355d42d2a102dfbf6578ff7" name="a2e73d4420355d42d2a102dfbf6578ff7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2e73d4420355d42d2a102dfbf6578ff7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e73d4420355d42d2a102dfbf6578ff7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -479,22 +626,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  323</span>{</div>
-<div class="line"><span class="lineno">  324</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  325</span> </div>
-<div class="line"><span class="lineno">  326</span>    HitWithTwoDamages(_mount);</div>
-<div class="line"><span class="lineno">  327</span> </div>
-<div class="line"><span class="lineno">  328</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  331</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  340</span>{</div>
+<div class="line"><span class="lineno">  341</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  342</span> </div>
+<div class="line"><span class="lineno">  343</span>    HitWithTwoDamages(_mount);</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_TRUE(_mount-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_EQ(_mount-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  348</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03869">DUEL_WON</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03870">DUEL_WON</a>.</p>
 
 </div>
 </div>
 <a id="ae17e599414a0217984ce0230d3c88835" name="ae17e599414a0217984ce0230d3c88835"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae17e599414a0217984ce0230d3c88835">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae17e599414a0217984ce0230d3c88835">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -518,22 +665,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  300</span>{</div>
-<div class="line"><span class="lineno">  301</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  302</span> </div>
-<div class="line"><span class="lineno">  303</span>    HitWithTwoDamages(_duelist);</div>
-<div class="line"><span class="lineno">  304</span> </div>
-<div class="line"><span class="lineno">  305</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
-<div class="line"><span class="lineno">  306</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  307</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  308</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  317</span>{</div>
+<div class="line"><span class="lineno">  318</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>    HitWithTwoDamages(_duelist);</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  323</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  324</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  325</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03869">DUEL_WON</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, and <a class="el" href="../../#l03870">DUEL_WON</a>.</p>
 
 </div>
 </div>
 <a id="a25c1a02cae887b857beb4f81f3f42010" name="a25c1a02cae887b857beb4f81f3f42010"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25c1a02cae887b857beb4f81f3f42010">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a25c1a02cae887b857beb4f81f3f42010">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -557,19 +704,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  311</span>{</div>
-<div class="line"><span class="lineno">  312</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
-<div class="line"><span class="lineno">  313</span>    _duelist-&gt;AddUnitTypeMask(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a>);</div>
-<div class="line"><span class="lineno">  314</span> </div>
-<div class="line"><span class="lineno">  315</span>    HitWithTwoDamages(_duelist);</div>
-<div class="line"><span class="lineno">  316</span> </div>
-<div class="line"><span class="lineno">  317</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
-<div class="line"><span class="lineno">  318</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  319</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  320</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  328</span>{</div>
+<div class="line"><span class="lineno">  329</span>    SetDuel(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0af1ad2fe181840deed310e2d47fa46285">DUEL_STATE_IN_PROGRESS</a>);</div>
+<div class="line"><span class="lineno">  330</span>    _duelist-&gt;AddUnitTypeMask(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a>);</div>
+<div class="line"><span class="lineno">  331</span> </div>
+<div class="line"><span class="lineno">  332</span>    HitWithTwoDamages(_duelist);</div>
+<div class="line"><span class="lineno">  333</span> </div>
+<div class="line"><span class="lineno">  334</span>    EXPECT_EQ(DuelResultCapture::Result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7847fd3865d67c4dbaa18b6110b7c395a8936c8bfc123e34f0bb94756cfc5d9c2">DUEL_WON</a>);</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_TRUE(_duelist-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  336</span>    EXPECT_EQ(_duelist-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  337</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a></div><div class="ttdeci">@ UNIT_MASK_VEHICLE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:164</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, <a class="el" href="../../#l03869">DUEL_WON</a>, and <a class="el" href="../../#l00164">UNIT_MASK_VEHICLE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00350">DUEL_STATE_IN_PROGRESS</a>, <a class="el" href="../../#l03870">DUEL_WON</a>, and <a class="el" href="../../#l00164">UNIT_MASK_VEHICLE</a>.</p>
 
 </div>
 </div>
@@ -579,7 +726,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_43e7897c178d93c6d8680fe95b52aac8.html">Combat</a></li><li class="navelem"><a class="el" href="../../dd/d04/DuelValidationTest_8cpp.html">DuelValidationTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:58:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

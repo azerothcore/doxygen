@@ -217,9 +217,10 @@ var searchData=
   ['itemtargetinfo_214',['ItemTargetInfo',['../d4/d56/structSpell_1_1ItemTargetInfo.html',1,'Spell']]],
   ['itemtemplate_215',['ItemTemplate',['../d4/d69/structItemTemplate.html',1,'']]],
   ['itemtemplatevisitor_216',['ItemTemplateVisitor',['../d7/d73/structItemTemplateVisitor.html',1,'']]],
-  ['iterator_217',['iterator',['../df/d94/classDBCFile_1_1Iterator.html',1,'DBCFile::Iterator'],['../d0/dcf/classEnumUtils_1_1Iterator.html',1,'EnumUtils::Iterator&lt; Enum &gt;'],['../d0/d45/classLinkedListHead_1_1Iterator.html',1,'LinkedListHead::Iterator&lt; _Ty &gt;']]],
-  ['iterator_3c_20mapreference_20_3e_218',['Iterator&lt; MapReference &gt;',['../d0/d45/classLinkedListHead_1_1Iterator.html',1,'LinkedListHead']]],
-  ['iteratorpair_219',['IteratorPair',['../d9/ddd/classAcore_1_1IteratorPair.html',1,'Acore']]],
-  ['ivmapmgr_220',['IVMapMgr',['../da/d58/classVMAP_1_1IVMapMgr.html',1,'VMAP']]],
-  ['iworld_221',['IWorld',['../d5/d4d/classIWorld.html',1,'']]]
+  ['itemworldobjectupdatetest_217',['ItemWorldObjectUpdateTest',['../d4/d95/classItemWorldObjectUpdateTest.html',1,'']]],
+  ['iterator_218',['iterator',['../df/d94/classDBCFile_1_1Iterator.html',1,'DBCFile::Iterator'],['../d0/dcf/classEnumUtils_1_1Iterator.html',1,'EnumUtils::Iterator&lt; Enum &gt;'],['../d0/d45/classLinkedListHead_1_1Iterator.html',1,'LinkedListHead::Iterator&lt; _Ty &gt;']]],
+  ['iterator_3c_20mapreference_20_3e_219',['Iterator&lt; MapReference &gt;',['../d0/d45/classLinkedListHead_1_1Iterator.html',1,'LinkedListHead']]],
+  ['iteratorpair_220',['IteratorPair',['../d9/ddd/classAcore_1_1IteratorPair.html',1,'Acore']]],
+  ['ivmapmgr_221',['IVMapMgr',['../da/d58/classVMAP_1_1IVMapMgr.html',1,'VMAP']]],
+  ['iworld_222',['IWorld',['../d5/d4d/classIWorld.html',1,'']]]
 ];

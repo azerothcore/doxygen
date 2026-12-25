@@ -17,9 +17,12 @@ var dir_43e7897c178d93c6d8680fe95b52aac8 =
     [ "SnakeTrapEvadeTest.cpp", "d2/dd9/SnakeTrapEvadeTest_8cpp.html", null ],
     [ "SpellCombatLogTest.cpp", "d7/d60/SpellCombatLogTest_8cpp.html", "d7/d60/SpellCombatLogTest_8cpp" ],
     [ "SpellDamageLogTest.cpp", "d4/d94/SpellDamageLogTest_8cpp.html", "d4/d94/SpellDamageLogTest_8cpp" ],
+    [ "SpellThreatTest.cpp", "d4/d71/SpellThreatTest_8cpp.html", "d4/d71/SpellThreatTest_8cpp" ],
+    [ "SwingErrorTest.cpp", "d9/df0/SwingErrorTest_8cpp.html", "d9/df0/SwingErrorTest_8cpp" ],
     [ "TemporaryThreatModifierTest.cpp", "dc/d4e/TemporaryThreatModifierTest_8cpp.html", "dc/d4e/TemporaryThreatModifierTest_8cpp" ],
     [ "ThreatListPacketTest.cpp", "d6/ddf/ThreatListPacketTest_8cpp.html", "d6/ddf/ThreatListPacketTest_8cpp" ],
     [ "ThreatManagerTest.cpp", "de/da1/ThreatManagerTest_8cpp.html", null ],
     [ "WandCombatIntegrationTest.cpp", "d5/dde/WandCombatIntegrationTest_8cpp.html", "d5/dde/WandCombatIntegrationTest_8cpp" ],
-    [ "WandCombatTest.cpp", "d3/d4c/WandCombatTest_8cpp.html", "d3/d4c/WandCombatTest_8cpp" ]
+    [ "WandCombatTest.cpp", "d3/d4c/WandCombatTest_8cpp.html", "d3/d4c/WandCombatTest_8cpp" ],
+    [ "WeaponSwapTimerTest.cpp", "df/d23/WeaponSwapTimerTest_8cpp.html", "df/d23/WeaponSwapTimerTest_8cpp" ]
 ];

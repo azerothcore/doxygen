@@ -15,6 +15,7 @@ var dir_7ee4929d46277e5eb29eea0f8a31fa60 =
     [ "FrostboltPvPTest.cpp", "d8/d71/FrostboltPvPTest_8cpp.html", "d8/d71/FrostboltPvPTest_8cpp" ],
     [ "GroundingTotemTest.cpp", "da/d9f/GroundingTotemTest_8cpp.html", "da/d9f/GroundingTotemTest_8cpp" ],
     [ "ItemCooldownDurationsTest.cpp", "de/d27/ItemCooldownDurationsTest_8cpp.html", "de/d27/ItemCooldownDurationsTest_8cpp" ],
+    [ "MissileTrajectoryCastSyncTest.cpp", "d5/d64/MissileTrajectoryCastSyncTest_8cpp.html", "d5/d64/MissileTrajectoryCastSyncTest_8cpp" ],
     [ "PeriodicAbsorbStealthProcTest.cpp", "da/d99/PeriodicAbsorbStealthProcTest_8cpp.html", "da/d99/PeriodicAbsorbStealthProcTest_8cpp" ],
     [ "PeriodicHealthLeechTest.cpp", "dd/d08/PeriodicHealthLeechTest_8cpp.html", "dd/d08/PeriodicHealthLeechTest_8cpp" ],
     [ "RangedLeewayTest.cpp", "d8/d9f/RangedLeewayTest_8cpp.html", "d8/d9f/RangedLeewayTest_8cpp" ],

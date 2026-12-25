@@ -261,7 +261,8 @@ var icecrown__citadel_8cpp =
       [ "SPELL_DISEASE_CLOUD", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298caa61e1ada0cfbb3e19124d0d5c4b4b9d4", null ],
       [ "SPELL_LEECHING_ROOT", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298cafab28f408c3607b0d03751134293e346", null ],
       [ "SPELL_SHADOWSTEP", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca06a46fcede8911f2df5a8196db465132", null ],
-      [ "SPELL_BLOOD_SAP", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca2ec94b372d44f9c0c2b591d64ee69188", null ]
+      [ "SPELL_BLOOD_SAP", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca2ec94b372d44f9c0c2b591d64ee69188", null ],
+      [ "SPELL_DARK_MENDING", "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca4dc0b509ffe06922dcec8a51670f63cf", null ]
     ] ],
     [ "SpireFrostwyrm", "db/dd3/icecrown__citadel_8cpp.html#a112547a8fcea6297592796c3d9b6bcc6", [
       [ "SPELL_BLIZZARD", "db/dd3/icecrown__citadel_8cpp.html#a112547a8fcea6297592796c3d9b6bcc6a8271bf723a74d49c9a4cf81f134cf956", null ],

@@ -107,6 +107,7 @@ $(document).ready(function(){initNavTree('d5/d61/classGridTerrainLoader.html','.
 
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
@@ -118,6 +119,11 @@ $(document).ready(function(){initNavTree('d5/d61/classGridTerrainLoader.html','.
 
 <p><code>#include &quot;<a class="el" href="../../">GridTerrainLoader.h</a>&quot;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:abbd1c63b1254bc5fe75e40387789c635" id="r_abbd1c63b1254bc5fe75e40387789c635"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#abbd1c63b1254bc5fe75e40387789c635">GridTileBitset</a> = std::bitset&lt; <a class="el" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> *<a class="el" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> &gt;</td></tr>
+<tr class="separator:abbd1c63b1254bc5fe75e40387789c635"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a9f5094ad19163dc8ac3f3c4bada48ee9" id="r_a9f5094ad19163dc8ac3f3c4bada48ee9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#a9f5094ad19163dc8ac3f3c4bada48ee9">GridTerrainLoader</a> (<a class="el" href="../../d7/d34/GridDefines_8h.html#ae6e326739a8733a22249048253475f90">MapGridType</a> &amp;grid, <a class="el" href="../../d7/db0/classMap.html">Map</a> *map)</td></tr>
@@ -131,6 +137,16 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a980cb9f6537642db8ae0825d14b6bb68"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17bdde445c48738ade280bd1cdda0619" id="r_a17bdde445c48738ade280bd1cdda0619"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#a17bdde445c48738ade280bd1cdda0619">ExistVMap</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> mapid, int gx, int gy)</td></tr>
 <tr class="separator:a17bdde445c48738ade280bd1cdda0619"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb0c99a64c12cda18707230505397012" id="r_aeb0c99a64c12cda18707230505397012"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#aeb0c99a64c12cda18707230505397012">GetAvailableTilesForMap</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> mapId, <a class="el" href="../../d5/d61/classGridTerrainLoader.html#abbd1c63b1254bc5fe75e40387789c635">GridTileBitset</a> &amp;outMask, std::string_view dataPath={})</td></tr>
+<tr class="separator:aeb0c99a64c12cda18707230505397012"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6cc429a4c5acbbf67b3b3873fd2b57d1" id="r_a6cc429a4c5acbbf67b3b3873fd2b57d1"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#a6cc429a4c5acbbf67b3b3873fd2b57d1">HasMapTile</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> mapId, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gx, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gy, std::string_view dataPath={})</td></tr>
+<tr class="separator:a6cc429a4c5acbbf67b3b3873fd2b57d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affef6cbeac37d9437aed5be2ab1b66ad" id="r_affef6cbeac37d9437aed5be2ab1b66ad"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#affef6cbeac37d9437aed5be2ab1b66ad">HasVMapTile</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> mapId, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gx, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gy, std::string_view dataPath={})</td></tr>
+<tr class="separator:affef6cbeac37d9437aed5be2ab1b66ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b79894f038aad8c1f03ce4794ec0818" id="r_a1b79894f038aad8c1f03ce4794ec0818"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#a1b79894f038aad8c1f03ce4794ec0818">HasMMapTile</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> mapId, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gx, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> gy, std::string_view dataPath={})</td></tr>
+<tr class="separator:a1b79894f038aad8c1f03ce4794ec0818"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a273d022f16d4408b9ed55094bfab3a71" id="r_a273d022f16d4408b9ed55094bfab3a71"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">ResetTileCache</a> ()</td></tr>
+<tr class="separator:a273d022f16d4408b9ed55094bfab3a71"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -149,7 +165,22 @@ Private Attributes</h2></td></tr>
 <tr class="separator:a2547ac0b9ee6ae7b760227d5051dea85"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"></div><h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="abbd1c63b1254bc5fe75e40387789c635" name="abbd1c63b1254bc5fe75e40387789c635"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbd1c63b1254bc5fe75e40387789c635">&#9670;&#160;</a></span>GridTileBitset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="../../d5/d61/classGridTerrainLoader.html#abbd1c63b1254bc5fe75e40387789c635">GridTerrainLoader::GridTileBitset</a> =  std::bitset&lt;<a class="el" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> * <a class="el" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9f5094ad19163dc8ac3f3c4bada48ee9" name="a9f5094ad19163dc8ac3f3c4bada48ee9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9f5094ad19163dc8ac3f3c4bada48ee9">&#9670;&#160;</a></span>GridTerrainLoader()</h2>
 
@@ -183,9 +214,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   29</span>        : <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>(grid), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>(map) { }</div>
-<div class="ttc" id="aclassGridTerrainLoader_html_a1ec8202457f9df4fdc3b356e30f1a15d"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">GridTerrainLoader::_grid</a></div><div class="ttdeci">MapGridType &amp; _grid</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.h:41</div></div>
-<div class="ttc" id="aclassGridTerrainLoader_html_a2547ac0b9ee6ae7b760227d5051dea85"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">GridTerrainLoader::_map</a></div><div class="ttdeci">Map * _map</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.h:42</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>        : <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>(grid), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>(map) { }</div>
+<div class="ttc" id="aclassGridTerrainLoader_html_a1ec8202457f9df4fdc3b356e30f1a15d"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">GridTerrainLoader::_grid</a></div><div class="ttdeci">MapGridType &amp; _grid</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.h:53</div></div>
+<div class="ttc" id="aclassGridTerrainLoader_html_a2547ac0b9ee6ae7b760227d5051dea85"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">GridTerrainLoader::_map</a></div><div class="ttdeci">Map * _map</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.h:54</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -229,44 +260,44 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   95</span>{</div>
-<div class="line"><span class="lineno">   96</span>    std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{}maps/{:03}{:02}{:02}.map&quot;</span>, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath(), mapid, gx, gy);</div>
-<div class="line"><span class="lineno">   97</span>    std::ifstream fileStream(mapFileName, std::ios::binary);</div>
-<div class="line"><span class="lineno">   98</span>    <span class="keywordflow">if</span> (fileStream.fail())</div>
-<div class="line"><span class="lineno">   99</span>    {</div>
-<div class="line"><span class="lineno">  100</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39;: error opening file&quot;</span>, mapFileName);</div>
-<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  102</span>    }</div>
-<div class="line"><span class="lineno">  103</span> </div>
-<div class="line"><span class="lineno">  104</span>    <a class="code hl_struct" href="../../df/d52/structmap__fileheader.html">map_fileheader</a> header;</div>
-<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (!fileStream.read(<span class="keyword">reinterpret_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(&amp;header), <span class="keyword">sizeof</span>(header)))</div>
-<div class="line"><span class="lineno">  106</span>    {</div>
-<div class="line"><span class="lineno">  107</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39;: unable to read header&quot;</span>, mapFileName);</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  109</span>    }</div>
-<div class="line"><span class="lineno">  110</span> </div>
-<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">if</span> (header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">mapMagic</a> != <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a>.<a class="code hl_variable" href="../../d0/dcf/unionu__map__magic.html#a87b4e38a5c10dba382bd0761b70c2234">asUInt</a> || header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">versionMagic</a> != <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a>)</div>
-<div class="line"><span class="lineno">  112</span>    {</div>
-<div class="line"><span class="lineno">  113</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39; is from an incompatible map version ({:.4u} v{}), {:.4s} v{} is expected. Please pull your source, recompile tools and recreate maps using the updated mapextractor, then replace your old map files with new files.&quot;</span>,</div>
-<div class="line"><span class="lineno">  114</span>            mapFileName, 4, header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">mapMagic</a>, header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">versionMagic</a>, 4, <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a>.<a class="code hl_variable" href="../../d0/dcf/unionu__map__magic.html#a3c1546425a9287498d23753f51e27de2">asChar</a>, <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a>);</div>
-<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  116</span>    }</div>
-<div class="line"><span class="lineno">  117</span> </div>
-<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  119</span>}</div>
-<div class="ttc" id="aGridTerrainData_8h_html_abc01d27c4557068cbc748b21ff701539"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a></div><div class="ttdeci">const uint32 MapVersionMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:54</div></div>
-<div class="ttc" id="aGridTerrainData_8h_html_af2485144ba91e4d6202d195faaa192d3"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a></div><div class="ttdeci">const u_map_magic MapMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:53</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  400</span>{</div>
+<div class="line"><span class="lineno">  401</span>    std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{}maps/{:03}{:02}{:02}.map&quot;</span>, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath(), mapid, gx, gy);</div>
+<div class="line"><span class="lineno">  402</span>    std::ifstream fileStream(mapFileName, std::ios::binary);</div>
+<div class="line"><span class="lineno">  403</span>    <span class="keywordflow">if</span> (fileStream.fail())</div>
+<div class="line"><span class="lineno">  404</span>    {</div>
+<div class="line"><span class="lineno">  405</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39;: error opening file&quot;</span>, mapFileName);</div>
+<div class="line"><span class="lineno">  406</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  407</span>    }</div>
+<div class="line"><span class="lineno">  408</span> </div>
+<div class="line"><span class="lineno">  409</span>    <a class="code hl_struct" href="../../df/d52/structmap__fileheader.html">map_fileheader</a> header;</div>
+<div class="line"><span class="lineno">  410</span>    <span class="keywordflow">if</span> (!fileStream.read(<span class="keyword">reinterpret_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(&amp;header), <span class="keyword">sizeof</span>(header)))</div>
+<div class="line"><span class="lineno">  411</span>    {</div>
+<div class="line"><span class="lineno">  412</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39;: unable to read header&quot;</span>, mapFileName);</div>
+<div class="line"><span class="lineno">  413</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  414</span>    }</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    <span class="keywordflow">if</span> (header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">mapMagic</a> != <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a>.<a class="code hl_variable" href="../../d0/dcf/unionu__map__magic.html#a87b4e38a5c10dba382bd0761b70c2234">asUInt</a> || header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">versionMagic</a> != <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a>)</div>
+<div class="line"><span class="lineno">  417</span>    {</div>
+<div class="line"><span class="lineno">  418</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39; is from an incompatible map version ({:.4u} v{}), {:.4s} v{} is expected. Please pull your source, recompile tools and recreate maps using the updated mapextractor, then replace your old map files with new files.&quot;</span>,</div>
+<div class="line"><span class="lineno">  419</span>            mapFileName, 4, header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">mapMagic</a>, header.<a class="code hl_variable" href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">versionMagic</a>, 4, <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a>.<a class="code hl_variable" href="../../d0/dcf/unionu__map__magic.html#a3c1546425a9287498d23753f51e27de2">asChar</a>, <a class="code hl_variable" href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a>);</div>
+<div class="line"><span class="lineno">  420</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  421</span>    }</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  424</span>}</div>
+<div class="ttc" id="aGridTerrainData_8h_html_abc01d27c4557068cbc748b21ff701539"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#abc01d27c4557068cbc748b21ff701539">MapVersionMagic</a></div><div class="ttdeci">const uint32 MapVersionMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:57</div></div>
+<div class="ttc" id="aGridTerrainData_8h_html_af2485144ba91e4d6202d195faaa192d3"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af2485144ba91e4d6202d195faaa192d3">MapMagic</a></div><div class="ttdeci">const u_map_magic MapMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:56</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
 <div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:158</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
-<div class="ttc" id="astructmap__fileheader_html"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html">map_fileheader</a></div><div class="ttdef"><b>Definition</b> GridTerrainData.h:60</div></div>
-<div class="ttc" id="astructmap__fileheader_html_a2691fbc981b2ed5e1d748cd9c0859548"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">map_fileheader::mapMagic</a></div><div class="ttdeci">uint32 mapMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:61</div></div>
-<div class="ttc" id="astructmap__fileheader_html_abe722f653ba057fbba84401acbaffbfa"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">map_fileheader::versionMagic</a></div><div class="ttdeci">uint32 versionMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:62</div></div>
-<div class="ttc" id="aunionu__map__magic_html_a3c1546425a9287498d23753f51e27de2"><div class="ttname"><a href="../../d0/dcf/unionu__map__magic.html#a3c1546425a9287498d23753f51e27de2">u_map_magic::asChar</a></div><div class="ttdeci">char asChar[4]</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:49</div></div>
-<div class="ttc" id="aunionu__map__magic_html_a87b4e38a5c10dba382bd0761b70c2234"><div class="ttname"><a href="../../d0/dcf/unionu__map__magic.html#a87b4e38a5c10dba382bd0761b70c2234">u_map_magic::asUInt</a></div><div class="ttdeci">uint32 asUInt</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:50</div></div>
+<div class="ttc" id="astructmap__fileheader_html"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html">map_fileheader</a></div><div class="ttdef"><b>Definition</b> GridTerrainData.h:63</div></div>
+<div class="ttc" id="astructmap__fileheader_html_a2691fbc981b2ed5e1d748cd9c0859548"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548">map_fileheader::mapMagic</a></div><div class="ttdeci">uint32 mapMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:64</div></div>
+<div class="ttc" id="astructmap__fileheader_html_abe722f653ba057fbba84401acbaffbfa"><div class="ttname"><a href="../../df/d52/structmap__fileheader.html#abe722f653ba057fbba84401acbaffbfa">map_fileheader::versionMagic</a></div><div class="ttdeci">uint32 versionMagic</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:65</div></div>
+<div class="ttc" id="aunionu__map__magic_html_a3c1546425a9287498d23753f51e27de2"><div class="ttname"><a href="../../d0/dcf/unionu__map__magic.html#a3c1546425a9287498d23753f51e27de2">u_map_magic::asChar</a></div><div class="ttdeci">char asChar[4]</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:52</div></div>
+<div class="ttc" id="aunionu__map__magic_html_a87b4e38a5c10dba382bd0761b70c2234"><div class="ttname"><a href="../../d0/dcf/unionu__map__magic.html#a87b4e38a5c10dba382bd0761b70c2234">u_map_magic::asUInt</a></div><div class="ttdeci">uint32 asUInt</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:53</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00049">u_map_magic::asChar</a>, <a class="el" href="../../#l00050">u_map_magic::asUInt</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00053">MapMagic</a>, <a class="el" href="../../#l00061">map_fileheader::mapMagic</a>, <a class="el" href="../../#l00054">MapVersionMagic</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00062">map_fileheader::versionMagic</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">u_map_magic::asChar</a>, <a class="el" href="../../#l00053">u_map_magic::asUInt</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00056">MapMagic</a>, <a class="el" href="../../#l00064">map_fileheader::mapMagic</a>, <a class="el" href="../../#l00057">MapVersionMagic</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../#l00065">map_fileheader::versionMagic</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00306">MapMgr::ExistMapAndVMap()</a>, and <a class="el" href="../../#l00572">misc_commandscript::HandleGPSCommand()</a>.</p>
 
@@ -311,31 +342,31 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a>* vmgr = <a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>())</div>
-<div class="line"><span class="lineno">  124</span>    {</div>
-<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">if</span> (vmgr-&gt;isMapLoadingEnabled())</div>
-<div class="line"><span class="lineno">  126</span>        {</div>
-<div class="line"><span class="lineno">  127</span>            <a class="code hl_enumeration" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2">VMAP::LoadResult</a> result = vmgr-&gt;existsMap((<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps&quot;</span>).c_str(), mapid, gx, gy);</div>
-<div class="line"><span class="lineno">  128</span>            std::string name = vmgr-&gt;getDirFileName(mapid, gx, gy);</div>
-<div class="line"><span class="lineno">  129</span>            <span class="keywordflow">switch</span> (result)</div>
-<div class="line"><span class="lineno">  130</span>            {</div>
-<div class="line"><span class="lineno">  131</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a505a83f220c02df2f85c3810cd9ceb38">VMAP::LoadResult::Success</a>:</div>
-<div class="line"><span class="lineno">  132</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  133</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2767828026039e8ba7b38973cbb701f2">VMAP::LoadResult::FileNotFound</a>:</div>
-<div class="line"><span class="lineno">  134</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMap file &#39;{}&#39; does not exist&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span> + name));</div>
-<div class="line"><span class="lineno">  135</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Please place VMAP files (*.vmtree and *.vmtile) in the vmap directory ({}), or correct the DataDir setting in your worldserver.conf file.&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span>));</div>
-<div class="line"><span class="lineno">  136</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2d50084f04994afa70d78b604a22dd31">VMAP::LoadResult::VersionMismatch</a>:</div>
-<div class="line"><span class="lineno">  138</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMap file &#39;{}&#39; couldn&#39;t be loaded&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span> + name));</div>
-<div class="line"><span class="lineno">  139</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;This is because the version of the VMap file and the version of this module are different, please re-extract the maps with the tools compiled with this module.&quot;</span>);</div>
-<div class="line"><span class="lineno">  140</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  141</span>            }</div>
-<div class="line"><span class="lineno">  142</span>        }</div>
-<div class="line"><span class="lineno">  143</span>    }</div>
-<div class="line"><span class="lineno">  144</span> </div>
-<div class="line"><span class="lineno">  145</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  146</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  427</span>{</div>
+<div class="line"><span class="lineno">  428</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a>* vmgr = <a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>())</div>
+<div class="line"><span class="lineno">  429</span>    {</div>
+<div class="line"><span class="lineno">  430</span>        <span class="keywordflow">if</span> (vmgr-&gt;isMapLoadingEnabled())</div>
+<div class="line"><span class="lineno">  431</span>        {</div>
+<div class="line"><span class="lineno">  432</span>            <a class="code hl_enumeration" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2">VMAP::LoadResult</a> result = vmgr-&gt;existsMap((<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps&quot;</span>).c_str(), mapid, gx, gy);</div>
+<div class="line"><span class="lineno">  433</span>            std::string name = vmgr-&gt;getDirFileName(mapid, gx, gy);</div>
+<div class="line"><span class="lineno">  434</span>            <span class="keywordflow">switch</span> (result)</div>
+<div class="line"><span class="lineno">  435</span>            {</div>
+<div class="line"><span class="lineno">  436</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a505a83f220c02df2f85c3810cd9ceb38">VMAP::LoadResult::Success</a>:</div>
+<div class="line"><span class="lineno">  437</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  438</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2767828026039e8ba7b38973cbb701f2">VMAP::LoadResult::FileNotFound</a>:</div>
+<div class="line"><span class="lineno">  439</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMap file &#39;{}&#39; does not exist&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span> + name));</div>
+<div class="line"><span class="lineno">  440</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Please place VMAP files (*.vmtree and *.vmtile) in the vmap directory ({}), or correct the DataDir setting in your worldserver.conf file.&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span>));</div>
+<div class="line"><span class="lineno">  441</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  442</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2d50084f04994afa70d78b604a22dd31">VMAP::LoadResult::VersionMismatch</a>:</div>
+<div class="line"><span class="lineno">  443</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMap file &#39;{}&#39; couldn&#39;t be loaded&quot;</span>, (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps/&quot;</span> + name));</div>
+<div class="line"><span class="lineno">  444</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;This is because the version of the VMap file and the version of this module are different, please re-extract the maps with the tools compiled with this module.&quot;</span>);</div>
+<div class="line"><span class="lineno">  445</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  446</span>            }</div>
+<div class="line"><span class="lineno">  447</span>        }</div>
+<div class="line"><span class="lineno">  448</span>    }</div>
+<div class="line"><span class="lineno">  449</span> </div>
+<div class="line"><span class="lineno">  450</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  451</span>}</div>
 <div class="ttc" id="aclassVMAP_1_1IVMapMgr_html"><div class="ttname"><a href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a></div><div class="ttdef"><b>Definition</b> IVMapMgr.h:83</div></div>
 <div class="ttc" id="aclassVMAP_1_1VMapFactory_html_a80f01f24b27dd7a5a795c193d0816624"><div class="ttname"><a href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a></div><div class="ttdeci">static VMapMgr2 * createOrGetVMapMgr()</div><div class="ttdef"><b>Definition</b> VMapFactory.cpp:27</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a3ca4e45c9be5012fb1af06ea12b759c2"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2">VMAP::LoadResult</a></div><div class="ttdeci">LoadResult</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:44</div></div>
@@ -346,6 +377,212 @@ Private Attributes</h2></td></tr>
 <p class="reference">References <a class="el" href="../../#l00027">VMAP::VMapFactory::createOrGetVMapMgr()</a>, <a class="el" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2767828026039e8ba7b38973cbb701f2">VMAP::FileNotFound</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a505a83f220c02df2f85c3810cd9ceb38">VMAP::Success</a>, <a class="el" href="../../#l00337">sWorld</a>, and <a class="el" href="../../dd/d34/namespaceVMAP.html#a3ca4e45c9be5012fb1af06ea12b759c2a2d50084f04994afa70d78b604a22dd31">VMAP::VersionMismatch</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00306">MapMgr::ExistMapAndVMap()</a>, and <a class="el" href="../../#l00572">misc_commandscript::HandleGPSCommand()</a>.</p>
+
+</div>
+</div>
+<a id="aeb0c99a64c12cda18707230505397012" name="aeb0c99a64c12cda18707230505397012"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb0c99a64c12cda18707230505397012">&#9670;&#160;</a></span>GetAvailableTilesForMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GridTerrainLoader::GetAvailableTilesForMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>mapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d61/classGridTerrainLoader.html#abbd1c63b1254bc5fe75e40387789c635">GridTileBitset</a> &amp;&#160;</td>
+          <td class="paramname"><em>outMask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>dataPath</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  281</span>{</div>
+<div class="line"><span class="lineno">  282</span>    <span class="keywordflow">return</span> TileAvailabilityCache::Instance().GetAvailableTiles(ResolveDataPath(dataPath), mapId, outMask);</div>
+<div class="line"><span class="lineno">  283</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00223">Map::LoadAllGrids()</a>, <a class="el" href="../../#l00471">TEST()</a>, and <a class="el" href="../../#l00401">TEST()</a>.</p>
+
+</div>
+</div>
+<a id="a6cc429a4c5acbbf67b3b3873fd2b57d1" name="a6cc429a4c5acbbf67b3b3873fd2b57d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cc429a4c5acbbf67b3b3873fd2b57d1">&#9670;&#160;</a></span>HasMapTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GridTerrainLoader::HasMapTile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>mapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>dataPath</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  286</span>{</div>
+<div class="line"><span class="lineno">  287</span>    <span class="keywordflow">return</span> TileAvailabilityCache::Instance().HasMapTile(ResolveDataPath(dataPath), mapId, gx, gy);</div>
+<div class="line"><span class="lineno">  288</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00316">LoadMap()</a>, <a class="el" href="../../#l00471">TEST()</a>, and <a class="el" href="../../#l00401">TEST()</a>.</p>
+
+</div>
+</div>
+<a id="a1b79894f038aad8c1f03ce4794ec0818" name="a1b79894f038aad8c1f03ce4794ec0818"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b79894f038aad8c1f03ce4794ec0818">&#9670;&#160;</a></span>HasMMapTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GridTerrainLoader::HasMMapTile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>mapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>dataPath</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  296</span>{</div>
+<div class="line"><span class="lineno">  297</span>    <span class="keywordflow">return</span> TileAvailabilityCache::Instance().HasMMapTile(ResolveDataPath(dataPath), mapId, gx, gy);</div>
+<div class="line"><span class="lineno">  298</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00374">LoadMMap()</a>, and <a class="el" href="../../#l00401">TEST()</a>.</p>
+
+</div>
+</div>
+<a id="affef6cbeac37d9437aed5be2ab1b66ad" name="affef6cbeac37d9437aed5be2ab1b66ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affef6cbeac37d9437aed5be2ab1b66ad">&#9670;&#160;</a></span>HasVMapTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GridTerrainLoader::HasVMapTile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>mapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>gy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>dataPath</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  291</span>{</div>
+<div class="line"><span class="lineno">  292</span>    <span class="keywordflow">return</span> TileAvailabilityCache::Instance().HasVMapTile(ResolveDataPath(dataPath), mapId, gx, gy);</div>
+<div class="line"><span class="lineno">  293</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00349">LoadVMap()</a>, and <a class="el" href="../../#l00401">TEST()</a>.</p>
 
 </div>
 </div>
@@ -371,53 +608,57 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   21</span>{</div>
-<div class="line"><span class="lineno">   22</span>    <span class="comment">// Instances will point to the parent maps terrain data, no need to load anything.</span></div>
-<div class="line"><span class="lineno">   23</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">GetInstanceId</a>() != 0)</div>
-<div class="line"><span class="lineno">   24</span>    {</div>
-<div class="line"><span class="lineno">   25</span>        <a class="code hl_class" href="../../d7/db0/classMap.html">Map</a>* parentMap = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d7/db0/classMap.html">Map</a>*<span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a60889ddef0f3a883ec1542b5e43d6e46">GetParent</a>());</div>
-<div class="line"><span class="lineno">   26</span>        <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">SetTerrainData</a>(parentMap-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#aaee44ddf86b18fce2f095ee28d8e0e1a">GetGridTerrainDataSharedPtr</a>(<a class="code hl_struct" href="../../d4/d6f/structCoordPair.html">GridCoord</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>())));</div>
-<div class="line"><span class="lineno">   27</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   28</span>    }</div>
-<div class="line"><span class="lineno">   29</span> </div>
-<div class="line"><span class="lineno">   30</span>    <span class="comment">// map file name</span></div>
-<div class="line"><span class="lineno">   31</span>    std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{}maps/{:03}{:02}{:02}.map&quot;</span>, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   32</span> </div>
-<div class="line"><span class="lineno">   33</span>    <span class="comment">// loading data</span></div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Loading map {}&quot;</span>, mapFileName);</div>
-<div class="line"><span class="lineno">   35</span>    std::unique_ptr&lt;GridTerrainData&gt; terrainData = std::make_unique&lt;GridTerrainData&gt;();</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumeration" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624c">TerrainMapDataReadResult</a> loadResult = terrainData-&gt;Load(mapFileName);</div>
-<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">if</span> (loadResult == <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38">TerrainMapDataReadResult::Success</a>)</div>
-<div class="line"><span class="lineno">   38</span>        <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">SetTerrainData</a>(std::move(terrainData));</div>
-<div class="line"><span class="lineno">   39</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   40</span>    {</div>
-<div class="line"><span class="lineno">   41</span>        <span class="keywordflow">if</span> (loadResult == <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d">TerrainMapDataReadResult::InvalidMagic</a>)</div>
-<div class="line"><span class="lineno">   42</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39; is from an incompatible clientversion. Please recreate using the mapextractor.&quot;</span>, mapFileName);</div>
-<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   44</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Error (result: {}) loading map file: {}&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(loadResult), mapFileName);</div>
-<div class="line"><span class="lineno">   45</span>    }</div>
-<div class="line"><span class="lineno">   46</span> </div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnLoadGridMap(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>, <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#aa7f59d7fc8495edd56e249db74eff51e">GetTerrainData</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   48</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  317</span>{</div>
+<div class="line"><span class="lineno">  318</span>    <span class="comment">// Instances will point to the parent maps terrain data, no need to load anything.</span></div>
+<div class="line"><span class="lineno">  319</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">GetInstanceId</a>() != 0)</div>
+<div class="line"><span class="lineno">  320</span>    {</div>
+<div class="line"><span class="lineno">  321</span>        <a class="code hl_class" href="../../d7/db0/classMap.html">Map</a>* parentMap = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d7/db0/classMap.html">Map</a>*<span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a60889ddef0f3a883ec1542b5e43d6e46">GetParent</a>());</div>
+<div class="line"><span class="lineno">  322</span>        <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">SetTerrainData</a>(parentMap-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#aaee44ddf86b18fce2f095ee28d8e0e1a">GetGridTerrainDataSharedPtr</a>(<a class="code hl_struct" href="../../d4/d6f/structCoordPair.html">GridCoord</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>())));</div>
+<div class="line"><span class="lineno">  323</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  324</span>    }</div>
+<div class="line"><span class="lineno">  325</span> </div>
+<div class="line"><span class="lineno">  326</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a6cc429a4c5acbbf67b3b3873fd2b57d1">HasMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>()))</div>
+<div class="line"><span class="lineno">  327</span>    {</div>
+<div class="line"><span class="lineno">  328</span>        <span class="comment">// map file name</span></div>
+<div class="line"><span class="lineno">  329</span>        std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(<span class="stringliteral">&quot;{}maps/{:03}{:02}{:02}.map&quot;</span>, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  330</span> </div>
+<div class="line"><span class="lineno">  331</span>        <span class="comment">// loading data</span></div>
+<div class="line"><span class="lineno">  332</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Loading map {}&quot;</span>, mapFileName);</div>
+<div class="line"><span class="lineno">  333</span>        std::shared_ptr&lt;GridTerrainData&gt; terrainData = std::make_shared&lt;GridTerrainData&gt;();</div>
+<div class="line"><span class="lineno">  334</span>        <a class="code hl_enumeration" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624c">TerrainMapDataReadResult</a> loadResult = terrainData-&gt;Load(mapFileName);</div>
+<div class="line"><span class="lineno">  335</span>        <span class="keywordflow">if</span> (loadResult == <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38">TerrainMapDataReadResult::Success</a>)</div>
+<div class="line"><span class="lineno">  336</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">SetTerrainData</a>(std::move(terrainData));</div>
+<div class="line"><span class="lineno">  337</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  338</span>        {</div>
+<div class="line"><span class="lineno">  339</span>            <span class="keywordflow">if</span> (loadResult == <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d">TerrainMapDataReadResult::InvalidMagic</a>)</div>
+<div class="line"><span class="lineno">  340</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Map file &#39;{}&#39; is from an incompatible clientversion. Please recreate using the mapextractor.&quot;</span>, mapFileName);</div>
+<div class="line"><span class="lineno">  341</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  342</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Error (result: {}) loading map file: {}&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(loadResult), mapFileName);</div>
+<div class="line"><span class="lineno">  343</span>        }</div>
+<div class="line"><span class="lineno">  344</span>    }</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnLoadGridMap(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>, <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#aa7f59d7fc8495edd56e249db74eff51e">GetTerrainData</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  347</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aGridTerrainData_8h_html_acc57f2f56e801a11d6614f1c85f2624c"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624c">TerrainMapDataReadResult</a></div><div class="ttdeci">TerrainMapDataReadResult</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:210</div></div>
+<div class="ttc" id="aGridTerrainData_8h_html_acc57f2f56e801a11d6614f1c85f2624c"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624c">TerrainMapDataReadResult</a></div><div class="ttdeci">TerrainMapDataReadResult</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:140</div></div>
 <div class="ttc" id="aGridTerrainData_8h_html_acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d">TerrainMapDataReadResult::InvalidMagic</a></div><div class="ttdeci">@ InvalidMagic</div></div>
 <div class="ttc" id="aGridTerrainData_8h_html_acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38">TerrainMapDataReadResult::Success</a></div><div class="ttdeci">@ Success</div></div>
 <div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:773</div></div>
-<div class="ttc" id="aclassMapGrid_html_a495ff5f4cacec88765f5046c3449920e"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">MapGrid::GetY</a></div><div class="ttdeci">uint16 GetY() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:44</div></div>
-<div class="ttc" id="aclassMapGrid_html_aa7f59d7fc8495edd56e249db74eff51e"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#aa7f59d7fc8495edd56e249db74eff51e">MapGrid::GetTerrainData</a></div><div class="ttdeci">GridTerrainData * GetTerrainData() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:101</div></div>
-<div class="ttc" id="aclassMapGrid_html_ab4cc593ffc908ac1053aeebaa1b24b9f"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">MapGrid::SetTerrainData</a></div><div class="ttdeci">void SetTerrainData(std::shared_ptr&lt; GridTerrainData &gt; terrainData)</div><div class="ttdef"><b>Definition</b> MapGrid.h:103</div></div>
-<div class="ttc" id="aclassMapGrid_html_afb20d5812d84229b9afd77527e111fd0"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">MapGrid::GetX</a></div><div class="ttdeci">uint16 GetX() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:43</div></div>
+<div class="ttc" id="aclassGridTerrainLoader_html_a6cc429a4c5acbbf67b3b3873fd2b57d1"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a6cc429a4c5acbbf67b3b3873fd2b57d1">GridTerrainLoader::HasMapTile</a></div><div class="ttdeci">static bool HasMapTile(uint32 mapId, uint16 gx, uint16 gy, std::string_view dataPath={})</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:285</div></div>
+<div class="ttc" id="aclassMapGrid_html_a495ff5f4cacec88765f5046c3449920e"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">MapGrid::GetY</a></div><div class="ttdeci">uint16 GetY() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:46</div></div>
+<div class="ttc" id="aclassMapGrid_html_aa7f59d7fc8495edd56e249db74eff51e"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#aa7f59d7fc8495edd56e249db74eff51e">MapGrid::GetTerrainData</a></div><div class="ttdeci">GridTerrainData * GetTerrainData() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:103</div></div>
+<div class="ttc" id="aclassMapGrid_html_ab4cc593ffc908ac1053aeebaa1b24b9f"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#ab4cc593ffc908ac1053aeebaa1b24b9f">MapGrid::SetTerrainData</a></div><div class="ttdeci">void SetTerrainData(std::shared_ptr&lt; GridTerrainData &gt; terrainData)</div><div class="ttdef"><b>Definition</b> MapGrid.h:105</div></div>
+<div class="ttc" id="aclassMapGrid_html_afb20d5812d84229b9afd77527e111fd0"><div class="ttname"><a href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">MapGrid::GetX</a></div><div class="ttdeci">uint16 GetX() const</div><div class="ttdef"><b>Definition</b> MapGrid.h:45</div></div>
 <div class="ttc" id="aclassMap_html"><div class="ttname"><a href="../../d7/db0/classMap.html">Map</a></div><div class="ttdef"><b>Definition</b> Map.h:169</div></div>
-<div class="ttc" id="aclassMap_html_a60889ddef0f3a883ec1542b5e43d6e46"><div class="ttname"><a href="../../d7/db0/classMap.html#a60889ddef0f3a883ec1542b5e43d6e46">Map::GetParent</a></div><div class="ttdeci">Map const * GetParent() const</div><div class="ttdef"><b>Definition</b> Map.h:237</div></div>
-<div class="ttc" id="aclassMap_html_aaee44ddf86b18fce2f095ee28d8e0e1a"><div class="ttname"><a href="../../d7/db0/classMap.html#aaee44ddf86b18fce2f095ee28d8e0e1a">Map::GetGridTerrainDataSharedPtr</a></div><div class="ttdeci">std::shared_ptr&lt; GridTerrainData &gt; GetGridTerrainDataSharedPtr(GridCoord const &amp;gridCoord)</div><div class="ttdef"><b>Definition</b> Map.cpp:1124</div></div>
-<div class="ttc" id="aclassMap_html_abea8ed605071226978969647a0246e86"><div class="ttname"><a href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">Map::GetId</a></div><div class="ttdeci">uint32 GetId() const</div><div class="ttdef"><b>Definition</b> Map.h:235</div></div>
-<div class="ttc" id="aclassMap_html_ae0451da49ca7ce3b856f38870c451e44"><div class="ttname"><a href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">Map::GetInstanceId</a></div><div class="ttdeci">uint32 GetInstanceId() const</div><div class="ttdef"><b>Definition</b> Map.h:271</div></div>
+<div class="ttc" id="aclassMap_html_a60889ddef0f3a883ec1542b5e43d6e46"><div class="ttname"><a href="../../d7/db0/classMap.html#a60889ddef0f3a883ec1542b5e43d6e46">Map::GetParent</a></div><div class="ttdeci">Map const * GetParent() const</div><div class="ttdef"><b>Definition</b> Map.h:238</div></div>
+<div class="ttc" id="aclassMap_html_aaee44ddf86b18fce2f095ee28d8e0e1a"><div class="ttname"><a href="../../d7/db0/classMap.html#aaee44ddf86b18fce2f095ee28d8e0e1a">Map::GetGridTerrainDataSharedPtr</a></div><div class="ttdeci">std::shared_ptr&lt; GridTerrainData &gt; GetGridTerrainDataSharedPtr(GridCoord const &amp;gridCoord)</div><div class="ttdef"><b>Definition</b> Map.cpp:1229</div></div>
+<div class="ttc" id="aclassMap_html_abea8ed605071226978969647a0246e86"><div class="ttname"><a href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">Map::GetId</a></div><div class="ttdeci">uint32 GetId() const</div><div class="ttdef"><b>Definition</b> Map.h:236</div></div>
+<div class="ttc" id="aclassMap_html_ae0451da49ca7ce3b856f38870c451e44"><div class="ttname"><a href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">Map::GetInstanceId</a></div><div class="ttdeci">uint32 GetInstanceId() const</div><div class="ttdef"><b>Definition</b> Map.h:272</div></div>
 <div class="ttc" id="astructCoordPair_html"><div class="ttname"><a href="../../d4/d6f/structCoordPair.html">CoordPair</a></div><div class="ttdef"><b>Definition</b> GridDefines.h:88</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00041">_grid</a>, <a class="el" href="../../#l00042">_map</a>, <a class="el" href="../../#l01124">Map::GetGridTerrainDataSharedPtr()</a>, <a class="el" href="../../#l00235">Map::GetId()</a>, <a class="el" href="../../#l00271">Map::GetInstanceId()</a>, <a class="el" href="../../#l00237">Map::GetParent()</a>, <a class="el" href="../../#l00101">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetTerrainData()</a>, <a class="el" href="../../#l00043">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00044">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d">InvalidMagic</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00103">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::SetTerrainData()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38">Success</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_grid</a>, <a class="el" href="../../#l00054">_map</a>, <a class="el" href="../../#l01229">Map::GetGridTerrainDataSharedPtr()</a>, <a class="el" href="../../#l00236">Map::GetId()</a>, <a class="el" href="../../#l00272">Map::GetInstanceId()</a>, <a class="el" href="../../#l00238">Map::GetParent()</a>, <a class="el" href="../../#l00103">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetTerrainData()</a>, <a class="el" href="../../#l00045">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00046">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../#l00285">HasMapTile()</a>, <a class="el" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca180818c6d53193ec0e26551c5eab121d">InvalidMagic</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00105">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::SetTerrainData()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, <a class="el" href="../../#l00044">Acore::StringFormat()</a>, <a class="el" href="../../db/dab/GridTerrainData_8h.html#acc57f2f56e801a11d6614f1c85f2624ca505a83f220c02df2f85c3810cd9ceb38">Success</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00009">LoadTerrain()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00305">LoadTerrain()</a>.</p>
 
 </div>
 </div>
@@ -443,36 +684,40 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   73</span>{</div>
-<div class="line"><span class="lineno">   74</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> mmapLoadResult = <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a661a7c3ee6f24c33b5598db5c87e968c">LoadMMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">switch</span> (mmapLoadResult)</div>
-<div class="line"><span class="lineno">   76</span>    {</div>
-<div class="line"><span class="lineno">   77</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a">MMAP::MMAP_LOAD_RESULT_OK</a>:</div>
-<div class="line"><span class="lineno">   78</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;MMAP loaded name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   79</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44">MMAP::MMAP_LOAD_RESULT_ERROR</a>:</div>
-<div class="line"><span class="lineno">   82</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Could not load MMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   83</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a>:</div>
-<div class="line"><span class="lineno">   86</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Ignored MMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   87</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   89</span>    <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   91</span>    }</div>
-<div class="line"><span class="lineno">   92</span>}</div>
-<div class="ttc" id="aclassMapCollisionData_html_a661a7c3ee6f24c33b5598db5c87e968c"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a661a7c3ee6f24c33b5598db5c87e968c">MapCollisionData::LoadMMapTile</a></div><div class="ttdeci">int LoadMMapTile(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapCollisionData.cpp:63</div></div>
-<div class="ttc" id="aclassMap_html_a500da22e186b2a54c13319a501bc6722"><div class="ttname"><a href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">Map::GetMapCollisionData</a></div><div class="ttdeci">MapCollisionData &amp; GetMapCollisionData()</div><div class="ttdef"><b>Definition</b> Map.h:583</div></div>
-<div class="ttc" id="aclassMap_html_ac6e125affc167d59afd4af38f4791b01"><div class="ttname"><a href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">Map::GetMapName</a></div><div class="ttdeci">char const * GetMapName() const</div><div class="ttdef"><b>Definition</b> Map.cpp:1658</div></div>
-<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44">MMAP::MMAP_LOAD_RESULT_ERROR</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> MMapMgr.h:43</div></div>
-<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_IGNORED</div><div class="ttdef"><b>Definition</b> MMapMgr.h:45</div></div>
-<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a">MMAP::MMAP_LOAD_RESULT_OK</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_OK</div><div class="ttdef"><b>Definition</b> MMapMgr.h:44</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  375</span>{</div>
+<div class="line"><span class="lineno">  376</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a1b79894f038aad8c1f03ce4794ec0818">HasMMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>()))</div>
+<div class="line"><span class="lineno">  377</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  378</span> </div>
+<div class="line"><span class="lineno">  379</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> mmapLoadResult = <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a661a7c3ee6f24c33b5598db5c87e968c">LoadMMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  380</span>    <span class="keywordflow">switch</span> (mmapLoadResult)</div>
+<div class="line"><span class="lineno">  381</span>    {</div>
+<div class="line"><span class="lineno">  382</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a">MMAP::MMAP_LOAD_RESULT_OK</a>:</div>
+<div class="line"><span class="lineno">  383</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;MMAP loaded name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  384</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  385</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  386</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44">MMAP::MMAP_LOAD_RESULT_ERROR</a>:</div>
+<div class="line"><span class="lineno">  387</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Could not load MMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  388</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  389</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  390</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a>:</div>
+<div class="line"><span class="lineno">  391</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Ignored MMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  392</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  393</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  394</span>    <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  395</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  396</span>    }</div>
+<div class="line"><span class="lineno">  397</span>}</div>
+<div class="ttc" id="aclassGridTerrainLoader_html_a1b79894f038aad8c1f03ce4794ec0818"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a1b79894f038aad8c1f03ce4794ec0818">GridTerrainLoader::HasMMapTile</a></div><div class="ttdeci">static bool HasMMapTile(uint32 mapId, uint16 gx, uint16 gy, std::string_view dataPath={})</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:295</div></div>
+<div class="ttc" id="aclassMapCollisionData_html_a661a7c3ee6f24c33b5598db5c87e968c"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a661a7c3ee6f24c33b5598db5c87e968c">MapCollisionData::LoadMMapTile</a></div><div class="ttdeci">int LoadMMapTile(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapCollisionData.cpp:62</div></div>
+<div class="ttc" id="aclassMap_html_a500da22e186b2a54c13319a501bc6722"><div class="ttname"><a href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">Map::GetMapCollisionData</a></div><div class="ttdeci">MapCollisionData &amp; GetMapCollisionData()</div><div class="ttdef"><b>Definition</b> Map.h:594</div></div>
+<div class="ttc" id="aclassMap_html_ac6e125affc167d59afd4af38f4791b01"><div class="ttname"><a href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">Map::GetMapName</a></div><div class="ttdeci">char const * GetMapName() const</div><div class="ttdef"><b>Definition</b> Map.cpp:1763</div></div>
+<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a1725e868fc9dcc9ae0939b0bfcdb9d44">MMAP::MMAP_LOAD_RESULT_ERROR</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> MMapMgr.h:44</div></div>
+<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_IGNORED</div><div class="ttdef"><b>Definition</b> MMapMgr.h:46</div></div>
+<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a9ee52933929b5bdab0f48f9efcbf451a">MMAP::MMAP_LOAD_RESULT_OK</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_OK</div><div class="ttdef"><b>Definition</b> MMapMgr.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00041">_grid</a>, <a class="el" href="../../#l00042">_map</a>, <a class="el" href="../../#l00235">Map::GetId()</a>, <a class="el" href="../../#l00583">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l01658">Map::GetMapName()</a>, <a class="el" href="../../#l00043">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00044">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../#l00063">MapCollisionData::LoadMMapTile()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00043">MMAP::MMAP_LOAD_RESULT_ERROR</a>, <a class="el" href="../../#l00045">MMAP::MMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00044">MMAP::MMAP_LOAD_RESULT_OK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_grid</a>, <a class="el" href="../../#l00054">_map</a>, <a class="el" href="../../#l00236">Map::GetId()</a>, <a class="el" href="../../#l00594">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l01763">Map::GetMapName()</a>, <a class="el" href="../../#l00045">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00046">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../#l00295">HasMMapTile()</a>, <a class="el" href="../../#l00062">MapCollisionData::LoadMMapTile()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00044">MMAP::MMAP_LOAD_RESULT_ERROR</a>, <a class="el" href="../../#l00046">MMAP::MMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00045">MMAP::MMAP_LOAD_RESULT_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00009">LoadTerrain()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00305">LoadTerrain()</a>.</p>
 
 </div>
 </div>
@@ -490,22 +735,22 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   10</span>{</div>
-<div class="line"><span class="lineno">   11</span>    <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#ac220ce61dd0c3e514dcff2465c61af0f">LoadMap</a>();</div>
-<div class="line"><span class="lineno">   12</span> </div>
-<div class="line"><span class="lineno">   13</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">GetInstanceId</a>() == 0)</div>
-<div class="line"><span class="lineno">   14</span>    {</div>
-<div class="line"><span class="lineno">   15</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#ac4e66140ef37fb3dc0f990cc196d106f">LoadVMap</a>();</div>
-<div class="line"><span class="lineno">   16</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a8b3be4eb509393af8a2a927bc15947c9">LoadMMap</a>();</div>
-<div class="line"><span class="lineno">   17</span>    }</div>
-<div class="line"><span class="lineno">   18</span>}</div>
-<div class="ttc" id="aclassGridTerrainLoader_html_a8b3be4eb509393af8a2a927bc15947c9"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a8b3be4eb509393af8a2a927bc15947c9">GridTerrainLoader::LoadMMap</a></div><div class="ttdeci">void LoadMMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:72</div></div>
-<div class="ttc" id="aclassGridTerrainLoader_html_ac220ce61dd0c3e514dcff2465c61af0f"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#ac220ce61dd0c3e514dcff2465c61af0f">GridTerrainLoader::LoadMap</a></div><div class="ttdeci">void LoadMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:20</div></div>
-<div class="ttc" id="aclassGridTerrainLoader_html_ac4e66140ef37fb3dc0f990cc196d106f"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#ac4e66140ef37fb3dc0f990cc196d106f">GridTerrainLoader::LoadVMap</a></div><div class="ttdeci">void LoadVMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:50</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  306</span>{</div>
+<div class="line"><span class="lineno">  307</span>    <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#ac220ce61dd0c3e514dcff2465c61af0f">LoadMap</a>();</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ae0451da49ca7ce3b856f38870c451e44">GetInstanceId</a>() == 0)</div>
+<div class="line"><span class="lineno">  310</span>    {</div>
+<div class="line"><span class="lineno">  311</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#ac4e66140ef37fb3dc0f990cc196d106f">LoadVMap</a>();</div>
+<div class="line"><span class="lineno">  312</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a8b3be4eb509393af8a2a927bc15947c9">LoadMMap</a>();</div>
+<div class="line"><span class="lineno">  313</span>    }</div>
+<div class="line"><span class="lineno">  314</span>}</div>
+<div class="ttc" id="aclassGridTerrainLoader_html_a8b3be4eb509393af8a2a927bc15947c9"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a8b3be4eb509393af8a2a927bc15947c9">GridTerrainLoader::LoadMMap</a></div><div class="ttdeci">void LoadMMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:374</div></div>
+<div class="ttc" id="aclassGridTerrainLoader_html_ac220ce61dd0c3e514dcff2465c61af0f"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#ac220ce61dd0c3e514dcff2465c61af0f">GridTerrainLoader::LoadMap</a></div><div class="ttdeci">void LoadMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:316</div></div>
+<div class="ttc" id="aclassGridTerrainLoader_html_ac4e66140ef37fb3dc0f990cc196d106f"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#ac4e66140ef37fb3dc0f990cc196d106f">GridTerrainLoader::LoadVMap</a></div><div class="ttdeci">void LoadVMap()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:349</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00042">_map</a>, <a class="el" href="../../#l00271">Map::GetInstanceId()</a>, <a class="el" href="../../#l00020">LoadMap()</a>, <a class="el" href="../../#l00072">LoadMMap()</a>, and <a class="el" href="../../#l00050">LoadVMap()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00054">_map</a>, <a class="el" href="../../#l00272">Map::GetInstanceId()</a>, <a class="el" href="../../#l00316">LoadMap()</a>, <a class="el" href="../../#l00374">LoadMMap()</a>, and <a class="el" href="../../#l00349">LoadVMap()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00006">MapGridManager::CreateGrid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00026">MapGridManager::CreateGrid()</a>.</p>
 
 </div>
 </div>
@@ -531,34 +776,68 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
-<div class="line"><span class="lineno">   52</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> vmapLoadResult = <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">LoadVMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   53</span>    <span class="keywordflow">switch</span> (vmapLoadResult)</div>
-<div class="line"><span class="lineno">   54</span>    {</div>
-<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>:</div>
-<div class="line"><span class="lineno">   56</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMAP loaded name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   57</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a>:</div>
-<div class="line"><span class="lineno">   60</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Could not load VMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   61</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   63</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165">VMAP::VMAP_LOAD_RESULT_IGNORED</a>:</div>
-<div class="line"><span class="lineno">   64</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Ignored VMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
-<div class="line"><span class="lineno">   65</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
-<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   67</span>    <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   69</span>    }</div>
-<div class="line"><span class="lineno">   70</span>}</div>
-<div class="ttc" id="aclassMapCollisionData_html_a0a9ed3fdca779f0f8681d6685d295e2d"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">MapCollisionData::LoadVMapTile</a></div><div class="ttdeci">int LoadVMapTile(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapCollisionData.cpp:52</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  350</span>{</div>
+<div class="line"><span class="lineno">  351</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#affef6cbeac37d9437aed5be2ab1b66ad">HasVMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>()))</div>
+<div class="line"><span class="lineno">  352</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  353</span> </div>
+<div class="line"><span class="lineno">  354</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> vmapLoadResult = <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">LoadVMapTile</a>(<a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  355</span>    <span class="keywordflow">switch</span> (vmapLoadResult)</div>
+<div class="line"><span class="lineno">  356</span>    {</div>
+<div class="line"><span class="lineno">  357</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>:</div>
+<div class="line"><span class="lineno">  358</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;VMAP loaded name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  359</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  360</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  361</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a>:</div>
+<div class="line"><span class="lineno">  362</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Could not load VMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  363</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  364</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  365</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165">VMAP::VMAP_LOAD_RESULT_IGNORED</a>:</div>
+<div class="line"><span class="lineno">  366</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;Ignored VMAP name:{}, id:{}, x:{}, y:{} (vmap rep.: x:{}, y:{})&quot;</span>,</div>
+<div class="line"><span class="lineno">  367</span>            <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#ac6e125affc167d59afd4af38f4791b01">GetMapName</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">_map</a>-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#afb20d5812d84229b9afd77527e111fd0">GetX</a>(), <a class="code hl_variable" href="../../d5/d61/classGridTerrainLoader.html#a1ec8202457f9df4fdc3b356e30f1a15d">_grid</a>.<a class="code hl_function" href="../../da/d7e/classMapGrid.html#a495ff5f4cacec88765f5046c3449920e">GetY</a>());</div>
+<div class="line"><span class="lineno">  368</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  369</span>    <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  370</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  371</span>    }</div>
+<div class="line"><span class="lineno">  372</span>}</div>
+<div class="ttc" id="aclassGridTerrainLoader_html_affef6cbeac37d9437aed5be2ab1b66ad"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#affef6cbeac37d9437aed5be2ab1b66ad">GridTerrainLoader::HasVMapTile</a></div><div class="ttdeci">static bool HasVMapTile(uint32 mapId, uint16 gx, uint16 gy, std::string_view dataPath={})</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:290</div></div>
+<div class="ttc" id="aclassMapCollisionData_html_a0a9ed3fdca779f0f8681d6685d295e2d"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">MapCollisionData::LoadVMapTile</a></div><div class="ttdeci">int LoadVMapTile(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapCollisionData.cpp:51</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a></div><div class="ttdeci">@ VMAP_LOAD_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:38</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a></div><div class="ttdeci">@ VMAP_LOAD_RESULT_OK</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:39</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165">VMAP::VMAP_LOAD_RESULT_IGNORED</a></div><div class="ttdeci">@ VMAP_LOAD_RESULT_IGNORED</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:40</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00041">_grid</a>, <a class="el" href="../../#l00042">_map</a>, <a class="el" href="../../#l00235">Map::GetId()</a>, <a class="el" href="../../#l00583">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l01658">Map::GetMapName()</a>, <a class="el" href="../../#l00043">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00044">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../#l00052">MapCollisionData::LoadVMapTile()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00038">VMAP::VMAP_LOAD_RESULT_ERROR</a>, <a class="el" href="../../#l00040">VMAP::VMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00039">VMAP::VMAP_LOAD_RESULT_OK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00053">_grid</a>, <a class="el" href="../../#l00054">_map</a>, <a class="el" href="../../#l00236">Map::GetId()</a>, <a class="el" href="../../#l00594">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l01763">Map::GetMapName()</a>, <a class="el" href="../../#l00045">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetX()</a>, <a class="el" href="../../#l00046">MapGrid&lt; GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES &gt;::GetY()</a>, <a class="el" href="../../#l00290">HasVMapTile()</a>, <a class="el" href="../../#l00051">MapCollisionData::LoadVMapTile()</a>, <a class="el" href="../../#l00158">LOG_DEBUG</a>, <a class="el" href="../../#l00038">VMAP::VMAP_LOAD_RESULT_ERROR</a>, <a class="el" href="../../#l00040">VMAP::VMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00039">VMAP::VMAP_LOAD_RESULT_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00009">LoadTerrain()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00305">LoadTerrain()</a>.</p>
+
+</div>
+</div>
+<a id="a273d022f16d4408b9ed55094bfab3a71" name="a273d022f16d4408b9ed55094bfab3a71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a273d022f16d4408b9ed55094bfab3a71">&#9670;&#160;</a></span>ResetTileCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GridTerrainLoader::ResetTileCache </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  301</span>{</div>
+<div class="line"><span class="lineno">  302</span>    TileAvailabilityCache::Instance().Reset();</div>
+<div class="line"><span class="lineno">  303</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00673">MapGridIntegrationTest::SetDataPath()</a>, <a class="el" href="../../#l00648">MapGridIntegrationTest::SetUp()</a>, <a class="el" href="../../#l00667">MapGridIntegrationTest::TearDown()</a>, <a class="el" href="../../#l00471">TEST()</a>, and <a class="el" href="../../#l00401">TEST()</a>.</p>
 
 </div>
 </div>
@@ -583,7 +862,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00020">LoadMap()</a>, <a class="el" href="../../#l00072">LoadMMap()</a>, and <a class="el" href="../../#l00050">LoadVMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00316">LoadMap()</a>, <a class="el" href="../../#l00374">LoadMMap()</a>, and <a class="el" href="../../#l00349">LoadVMap()</a>.</p>
 
 </div>
 </div>
@@ -607,7 +886,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00020">LoadMap()</a>, <a class="el" href="../../#l00072">LoadMMap()</a>, <a class="el" href="../../#l00009">LoadTerrain()</a>, and <a class="el" href="../../#l00050">LoadVMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00316">LoadMap()</a>, <a class="el" href="../../#l00374">LoadMMap()</a>, <a class="el" href="../../#l00305">LoadTerrain()</a>, and <a class="el" href="../../#l00349">LoadVMap()</a>.</p>
 
 </div>
 </div>
@@ -621,7 +900,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d61/classGridTerrainLoader.html">GridTerrainLoader</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:59:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

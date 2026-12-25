@@ -6,6 +6,8 @@ var MasterLootGiveTest_8cpp =
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a15ee5049dd297b6e78b326c96e188c94", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a7df5e8948a125417a5d49d036837fd2a", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#adbb56dc7d45062e71397b816b564fe9e", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a6f61937e5fee9756f4e0bfc8130da4fd", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a0760cf545f6f04dcd7817eeabc3a2fa9", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a1f4c75b5fe20086f2f9a907ebd3b0ebf", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a2f5a85f7ed7a6b9802e90bfac9506f90", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a2bd3ab82cb2667af1607c6d6f6c34ba4", null ],
@@ -16,6 +18,9 @@ var MasterLootGiveTest_8cpp =
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a11ab3a5cc6d6d3c411b9dc90e97c3788", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a42b3f20aa4c767b1609a17616b72d9fe", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#ae243f1ab234b011b35912ca2284193b3", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a6ac6a73f5f5b62f10039a91293141b81", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#abb23a90762615b10cc0b5f7ab25b3df4", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a9f51c0c9edb922d5b50d9eadcb05b2d4", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a318a21cc02de5443a15dfdaea3476c43", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#ab9fe6337d8701a551faf08ef9f9e7f7b", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#af2770c73678172feb7a37d170922354d", null ],
@@ -29,5 +34,6 @@ var MasterLootGiveTest_8cpp =
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a35008a1854a25c0956f712570c976410", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a7fd063a949687c491b046f2b8c6fae8e", null ],
     [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#adbfcfb8ab81194cc60c41eae2717dc58", null ],
-    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a01398242ad3c6f3a0bc226ab832839de", null ]
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a01398242ad3c6f3a0bc226ab832839de", null ],
+    [ "TEST_F", "d7/d9d/MasterLootGiveTest_8cpp.html#a47cc00704fc81c212fc88bb5efa9c292", null ]
 ];

@@ -19,6 +19,7 @@ var classTestCreature =
     [ "SetTestNativeObjectScale", "dc/d9f/classTestCreature.html#aa504942042cc85ad8dc5c9eedf61ba90", null ],
     [ "SetupForCombatTest", "dc/d9f/classTestCreature.html#a59bbe55e405b1130893bdd981ee67ac3", null ],
     [ "TestGetCombatMgr", "dc/d9f/classTestCreature.html#a077215ab2596e971da9e1164c8767b0d", null ],
+    [ "TestGetCorpseRemoveTime", "dc/d9f/classTestCreature.html#aba7be1ffc0ffccae429862f75a110ea6", null ],
     [ "TestGetThreatMgr", "dc/d9f/classTestCreature.html#ab83a95caba2ba1382dbbf2358207ec4d", null ],
     [ "UpdateObjectVisibility", "dc/d9f/classTestCreature.html#af383075d66f66abd9fa2ae6bca9e1efe", null ],
     [ "_fakeCreatureTemplate", "dc/d9f/classTestCreature.html#a62c771f19a46a99b1d3dbe92e099025f", null ],

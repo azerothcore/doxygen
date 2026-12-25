@@ -2,6 +2,7 @@ var boss__faerlina_8cpp =
 [
     [ "boss_faerlina", "d8/d6d/classboss__faerlina.html", "d8/d6d/classboss__faerlina" ],
     [ "boss_faerlina::boss_faerlinaAI", "d4/d22/structboss__faerlina_1_1boss__faerlinaAI.html", "d4/d22/structboss__faerlina_1_1boss__faerlinaAI" ],
+    [ "at_faerlina_entrance", "d4/dcb/classat__faerlina__entrance.html", "d4/dcb/classat__faerlina__entrance" ],
     [ "Groups", "d5/dab/boss__faerlina_8cpp.html#aab072245ab577ff0e12efe20a536b99a", [
       [ "GROUP_FRENZY", "d5/dab/boss__faerlina_8cpp.html#aab072245ab577ff0e12efe20a536b99aa5a49dee524450f24c68e860b88e86120", null ]
     ] ],

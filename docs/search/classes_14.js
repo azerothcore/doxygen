@@ -14,7 +14,7 @@ var searchData=
   ['talenttabentry_11',['TalentTabEntry',['../da/d93/structTalentTabEntry.html',1,'']]],
   ['targethook_12',['TargetHook',['../d5/ddd/classSpellScript_1_1TargetHook.html',1,'SpellScript']]],
   ['targetinfo_13',['TargetInfo',['../db/de6/structTargetInfo.html',1,'']]],
-  ['task_14',['Task',['../d6/dbf/classTaskScheduler_1_1Task.html',1,'TaskScheduler']]],
+  ['task_14',['task',['../d6/d75/structMapUpdater_1_1Task.html',1,'MapUpdater::Task'],['../d6/dbf/classTaskScheduler_1_1Task.html',1,'TaskScheduler::Task']]],
   ['taskcontext_15',['TaskContext',['../db/ddb/classTaskContext.html',1,'']]],
   ['taskqueue_16',['TaskQueue',['../d3/ddc/classTaskScheduler_1_1TaskQueue.html',1,'TaskScheduler']]],
   ['taskscheduler_17',['TaskScheduler',['../df/ddc/classTaskScheduler.html',1,'']]],

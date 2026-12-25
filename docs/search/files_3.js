@@ -21,8 +21,8 @@ var searchData=
   ['dbcdatabaseloader_2ecpp_18',['DBCDatabaseLoader.cpp',['../db/d7b/DBCDatabaseLoader_8cpp.html',1,'']]],
   ['dbcdatabaseloader_2eh_19',['DBCDatabaseLoader.h',['../d9/d60/DBCDatabaseLoader_8h.html',1,'']]],
   ['dbcenums_2eh_20',['DBCEnums.h',['../d3/dd1/DBCEnums_8h.html',1,'']]],
-  ['dbcfile_2ecpp_21',['dbcfile.cpp',['../d8/d86/map__extractor_2dbcfile_8cpp.html',1,'(Global Namespace)'],['../d4/d3f/vmap4__extractor_2dbcfile_8cpp.html',1,'(Global Namespace)']]],
-  ['dbcfile_2eh_22',['dbcfile.h',['../d0/d80/vmap4__extractor_2dbcfile_8h.html',1,'(Global Namespace)'],['../da/de2/map__extractor_2dbcfile_8h.html',1,'(Global Namespace)']]],
+  ['dbcfile_2ecpp_21',['dbcfile.cpp',['../d4/d3f/vmap4__extractor_2dbcfile_8cpp.html',1,'(Global Namespace)'],['../d8/d86/map__extractor_2dbcfile_8cpp.html',1,'(Global Namespace)']]],
+  ['dbcfile_2eh_22',['dbcfile.h',['../da/de2/map__extractor_2dbcfile_8h.html',1,'(Global Namespace)'],['../d0/d80/vmap4__extractor_2dbcfile_8h.html',1,'(Global Namespace)']]],
   ['dbcfileloader_2ecpp_23',['DBCFileLoader.cpp',['../db/dab/DBCFileLoader_8cpp.html',1,'']]],
   ['dbcfileloader_2eh_24',['DBCFileLoader.h',['../d9/d2c/DBCFileLoader_8h.html',1,'']]],
   ['dbcfmt_2eh_25',['DBCfmt.h',['../d8/dd6/DBCfmt_8h.html',1,'']]],
@@ -51,10 +51,11 @@ var searchData=
   ['duration_2eh_48',['Duration.h',['../d2/d75/Duration_8h.html',1,'']]],
   ['dynamicobject_2ecpp_49',['DynamicObject.cpp',['../d2/dc2/DynamicObject_8cpp.html',1,'']]],
   ['dynamicobject_2eh_50',['DynamicObject.h',['../d8/d18/DynamicObject_8h.html',1,'']]],
-  ['dynamicobjectscript_2ecpp_51',['DynamicObjectScript.cpp',['../d7/dbb/DynamicObjectScript_8cpp.html',1,'']]],
-  ['dynamicobjectscript_2eh_52',['DynamicObjectScript.h',['../d6/da3/DynamicObjectScript_8h.html',1,'']]],
-  ['dynamictree_2ecpp_53',['DynamicTree.cpp',['../d1/ddf/DynamicTree_8cpp.html',1,'']]],
-  ['dynamictree_2eh_54',['DynamicTree.h',['../d3/db3/DynamicTree_8h.html',1,'']]],
-  ['dynamicvisibility_2ecpp_55',['DynamicVisibility.cpp',['../d4/d72/DynamicVisibility_8cpp.html',1,'']]],
-  ['dynamicvisibility_2eh_56',['DynamicVisibility.h',['../d4/df7/DynamicVisibility_8h.html',1,'']]]
+  ['dynamicobjectremovaltest_2ecpp_51',['DynamicObjectRemovalTest.cpp',['../dd/d0e/DynamicObjectRemovalTest_8cpp.html',1,'']]],
+  ['dynamicobjectscript_2ecpp_52',['DynamicObjectScript.cpp',['../d7/dbb/DynamicObjectScript_8cpp.html',1,'']]],
+  ['dynamicobjectscript_2eh_53',['DynamicObjectScript.h',['../d6/da3/DynamicObjectScript_8h.html',1,'']]],
+  ['dynamictree_2ecpp_54',['DynamicTree.cpp',['../d1/ddf/DynamicTree_8cpp.html',1,'']]],
+  ['dynamictree_2eh_55',['DynamicTree.h',['../d3/db3/DynamicTree_8h.html',1,'']]],
+  ['dynamicvisibility_2ecpp_56',['DynamicVisibility.cpp',['../d4/d72/DynamicVisibility_8cpp.html',1,'']]],
+  ['dynamicvisibility_2eh_57',['DynamicVisibility.h',['../d4/df7/DynamicVisibility_8h.html',1,'']]]
 ];

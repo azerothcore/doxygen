@@ -1,5 +1,13 @@
 var classMapUpdater =
 [
+    [ "Task", "d6/d75/structMapUpdater_1_1Task.html", "d6/d75/structMapUpdater_1_1Task" ],
+    [ "TaskType", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80", [
+      [ "None", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80a6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "MapUpdate", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80aafcef1bb6ac5c77e1477a467b539aea7", null ],
+      [ "MapPreload", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80a627034659ca0f2266a20f898c9ebaacc", null ],
+      [ "LFGUpdate", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80af21eb599cc3873b210e611fc32106118", null ],
+      [ "CustomRequest", "d3/db8/classMapUpdater.html#a796b41ed5918e8a614d2d31499079d80ab51504aa3556cb9a27f82d1ff97214fd", null ]
+    ] ],
     [ "MapUpdater", "d3/db8/classMapUpdater.html#a96424fd90677e0f2d0908f9c25b58d04", null ],
     [ "~MapUpdater", "d3/db8/classMapUpdater.html#aadb5781f6ab6ffd1410486399ccaa0ee", null ],
     [ "activate", "d3/db8/classMapUpdater.html#a7a1362a9b916a0919f0fa6fcbf82ff22", null ],
@@ -15,7 +23,7 @@ var classMapUpdater =
     [ "_cancelationToken", "d3/db8/classMapUpdater.html#a96c38c13ce5a71ce63ee0b83e83d5cfd", null ],
     [ "_condition", "d3/db8/classMapUpdater.html#acf5b180bd52ae9244e0eda41bcc7573a", null ],
     [ "_lock", "d3/db8/classMapUpdater.html#a0ed1652ffa76199e1e7d659b5c451549", null ],
-    [ "_queue", "d3/db8/classMapUpdater.html#afba30ac2a8ce0540b73f034b73ce5956", null ],
+    [ "_queue", "d3/db8/classMapUpdater.html#acde232c83aa7598e317c1da9dcf0257e", null ],
     [ "_workerThreads", "d3/db8/classMapUpdater.html#a06a1943fe78ea8a5da2d4b0453748d90", null ],
     [ "pending_requests", "d3/db8/classMapUpdater.html#aa5243a9d4d3753060570cecde9a3a6e7", null ]
 ];

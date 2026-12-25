@@ -181,27 +181,27 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   31</span>                                                                       :</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>(map), <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>(map.GetId())</div>
-<div class="line"><span class="lineno">   33</span>{</div>
-<div class="line"><span class="lineno">   34</span>    <span class="keywordflow">if</span> (parentMap)</div>
-<div class="line"><span class="lineno">   35</span>    {</div>
-<div class="line"><span class="lineno">   36</span>        <span class="comment">// If we have a parent map, point our static tree and mmap nav mesh to the parent maps</span></div>
-<div class="line"><span class="lineno">   37</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a> = parentMap-&gt;GetMapCollisionData().GetStaticTreeSharedPtr();</div>
-<div class="line"><span class="lineno">   38</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a> = parentMap-&gt;GetMapCollisionData().GetMMapNavMeshSharedPtr();</div>
-<div class="line"><span class="lineno">   39</span>    }</div>
-<div class="line"><span class="lineno">   40</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   41</span>    {</div>
-<div class="line"><span class="lineno">   42</span>        <span class="comment">// If we are a base map create a new static tree and mmap nav mesh</span></div>
-<div class="line"><span class="lineno">   43</span>        std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../df/d56/classVMAP_1_1VMapMgr2.html#aecec356ccb3fd3ddb52c7d889bd2c80d">VMAP::VMapMgr2::getMapFileName</a>(map.GetId());</div>
-<div class="line"><span class="lineno">   44</span>        std::shared_ptr&lt;VMAP::StaticMapTree&gt; newTree = std::make_shared&lt;VMAP::StaticMapTree&gt;(map.GetId(), (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps&quot;</span>));</div>
-<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">if</span> (newTree-&gt;InitMap(mapFileName))</div>
-<div class="line"><span class="lineno">   46</span>            <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a> = newTree;</div>
-<div class="line"><span class="lineno">   47</span> </div>
-<div class="line"><span class="lineno">   48</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a> = <a class="code hl_function" href="../../df/d8e/classMMAP_1_1MMapMgr.html#aead5607e8f61161464c388c889ca9938">MMAP::MMapMgr::LoadNavMesh</a>(map.GetId());</div>
-<div class="line"><span class="lineno">   49</span>    }</div>
-<div class="line"><span class="lineno">   50</span>}</div>
-<div class="ttc" id="aclassMMAP_1_1MMapMgr_html_aead5607e8f61161464c388c889ca9938"><div class="ttname"><a href="../../df/d8e/classMMAP_1_1MMapMgr.html#aead5607e8f61161464c388c889ca9938">MMAP::MMapMgr::LoadNavMesh</a></div><div class="ttdeci">static std::shared_ptr&lt; dtNavMesh &gt; LoadNavMesh(uint32 mapId)</div><div class="ttdef"><b>Definition</b> MMapMgr.cpp:27</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>                                                                       :</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>(map), <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>(map.GetId())</div>
+<div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">if</span> (parentMap)</div>
+<div class="line"><span class="lineno">   34</span>    {</div>
+<div class="line"><span class="lineno">   35</span>        <span class="comment">// If we have a parent map, point our static tree and mmap nav mesh to the parent maps</span></div>
+<div class="line"><span class="lineno">   36</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a> = parentMap-&gt;GetMapCollisionData().GetStaticTreeSharedPtr();</div>
+<div class="line"><span class="lineno">   37</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a> = parentMap-&gt;GetMapCollisionData().GetMMapNavMeshSharedPtr();</div>
+<div class="line"><span class="lineno">   38</span>    }</div>
+<div class="line"><span class="lineno">   39</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   40</span>    {</div>
+<div class="line"><span class="lineno">   41</span>        <span class="comment">// If we are a base map create a new static tree and mmap nav mesh</span></div>
+<div class="line"><span class="lineno">   42</span>        std::string <span class="keyword">const</span> mapFileName = <a class="code hl_function" href="../../df/d56/classVMAP_1_1VMapMgr2.html#aecec356ccb3fd3ddb52c7d889bd2c80d">VMAP::VMapMgr2::getMapFileName</a>(map.GetId());</div>
+<div class="line"><span class="lineno">   43</span>        std::shared_ptr&lt;VMAP::StaticMapTree&gt; newTree = std::make_shared&lt;VMAP::StaticMapTree&gt;(map.GetId(), (<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath() + <span class="stringliteral">&quot;vmaps&quot;</span>));</div>
+<div class="line"><span class="lineno">   44</span>        <span class="keywordflow">if</span> (newTree-&gt;InitMap(mapFileName))</div>
+<div class="line"><span class="lineno">   45</span>            <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a> = newTree;</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>        <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a> = <a class="code hl_function" href="../../df/d8e/classMMAP_1_1MMapMgr.html#a64c5cf4b8da5d2db6db54733d19faad4">MMAP::MMapMgr::LoadNavMesh</a>(map.GetId(), <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath());</div>
+<div class="line"><span class="lineno">   48</span>    }</div>
+<div class="line"><span class="lineno">   49</span>}</div>
+<div class="ttc" id="aclassMMAP_1_1MMapMgr_html_a64c5cf4b8da5d2db6db54733d19faad4"><div class="ttname"><a href="../../df/d8e/classMMAP_1_1MMapMgr.html#a64c5cf4b8da5d2db6db54733d19faad4">MMAP::MMapMgr::LoadNavMesh</a></div><div class="ttdeci">static std::shared_ptr&lt; dtNavMesh &gt; LoadNavMesh(uint32 mapId, std::string_view dataPath={})</div><div class="ttdef"><b>Definition</b> MMapMgr.cpp:42</div></div>
 <div class="ttc" id="aclassMMapData_html_ae41a024489dbe5d11ba6dceed6b7442f"><div class="ttname"><a href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">MMapData::_navMesh</a></div><div class="ttdeci">std::shared_ptr&lt; dtNavMesh &gt; _navMesh</div><div class="ttdef"><b>Definition</b> MapCollisionData.h:67</div></div>
 <div class="ttc" id="aclassMapCollisionData_html_a8a417dcd2e8df672602954f5e3bc3153"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">MapCollisionData::_mmapData</a></div><div class="ttdeci">MMapData _mmapData</div><div class="ttdef"><b>Definition</b> MapCollisionData.h:97</div></div>
 <div class="ttc" id="aclassMapCollisionData_html_ab55e6ca04cccbde9d9564194e9392b5c"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">MapCollisionData::_staticVMapData</a></div><div class="ttdeci">StaticVMapCollisionData _staticVMapData</div><div class="ttdef"><b>Definition</b> MapCollisionData.h:96</div></div>
@@ -210,7 +210,7 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassVMAP_1_1VMapMgr2_html_aecec356ccb3fd3ddb52c7d889bd2c80d"><div class="ttname"><a href="../../df/d56/classVMAP_1_1VMapMgr2.html#aecec356ccb3fd3ddb52c7d889bd2c80d">VMAP::VMapMgr2::getMapFileName</a></div><div class="ttdeci">static std::string getMapFileName(unsigned int mapId)</div><div class="ttdef"><b>Definition</b> VMapMgr2.cpp:53</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00097">_mmapData</a>, <a class="el" href="../../#l00067">MMapData::_navMesh</a>, <a class="el" href="../../#l00047">StaticVMapCollisionData::_staticTree</a>, <a class="el" href="../../#l00096">_staticVMapData</a>, <a class="el" href="../../#l00235">Map::GetId()</a>, <a class="el" href="../../#l00583">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l00053">VMAP::VMapMgr2::getMapFileName()</a>, <a class="el" href="../../#l00090">GetMMapNavMeshSharedPtr()</a>, <a class="el" href="../../#l00089">GetStaticTreeSharedPtr()</a>, <a class="el" href="../../#l00027">MMAP::MMapMgr::LoadNavMesh()</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00097">_mmapData</a>, <a class="el" href="../../#l00067">MMapData::_navMesh</a>, <a class="el" href="../../#l00047">StaticVMapCollisionData::_staticTree</a>, <a class="el" href="../../#l00096">_staticVMapData</a>, <a class="el" href="../../#l00236">Map::GetId()</a>, <a class="el" href="../../#l00594">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l00053">VMAP::VMapMgr2::getMapFileName()</a>, <a class="el" href="../../#l00090">GetMMapNavMeshSharedPtr()</a>, <a class="el" href="../../#l00089">GetStaticTreeSharedPtr()</a>, <a class="el" href="../../#l00042">MMAP::MMapMgr::LoadNavMesh()</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
 </div>
 </div>
@@ -267,7 +267,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00095">_dynamicVMapData</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00405">Map::Balance()</a>, <a class="el" href="../../#l03721">Map::CheckCollisionAndGetValidCoords()</a>, <a class="el" href="../../#l00408">Map::ContainsGameObjectModel()</a>, <a class="el" href="../../#l01260">Map::GetAreaInfo()</a>, <a class="el" href="../../#l00409">Map::GetDynamicMapTree()</a>, <a class="el" href="../../#l01436">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l00410">Map::GetGameObjectFloor()</a>, <a class="el" href="../../#l01624">Map::GetHeight()</a>, <a class="el" href="../../#l00407">Map::InsertGameObjectModel()</a>, <a class="el" href="../../#l01584">Map::isInLineOfSight()</a>, <a class="el" href="../../#l00406">Map::RemoveGameObjectModel()</a>, <a class="el" href="../../#l01455">Spell::SelectImplicitCasterDestTargets()</a>, and <a class="el" href="../../#l00443">Map::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00416">Map::Balance()</a>, <a class="el" href="../../#l03829">Map::CheckCollisionAndGetValidCoords()</a>, <a class="el" href="../../#l00419">Map::ContainsGameObjectModel()</a>, <a class="el" href="../../#l01365">Map::GetAreaInfo()</a>, <a class="el" href="../../#l00420">Map::GetDynamicMapTree()</a>, <a class="el" href="../../#l01541">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l00421">Map::GetGameObjectFloor()</a>, <a class="el" href="../../#l01729">Map::GetHeight()</a>, <a class="el" href="../../#l00418">Map::InsertGameObjectModel()</a>, <a class="el" href="../../#l01689">Map::isInLineOfSight()</a>, <a class="el" href="../../#l00417">Map::RemoveGameObjectModel()</a>, <a class="el" href="../../#l01455">Spell::SelectImplicitCasterDestTargets()</a>, and <a class="el" href="../../#l00481">Map::Update()</a>.</p>
 
 </div>
 </div>
@@ -383,7 +383,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00097">_mmapData</a>, and <a class="el" href="../../#l00067">MMapData::_navMesh</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00031">MapCollisionData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00030">MapCollisionData()</a>.</p>
 
 </div>
 </div>
@@ -413,7 +413,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00096">_staticVMapData</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03721">Map::CheckCollisionAndGetValidCoords()</a>, <a class="el" href="../../#l01260">Map::GetAreaInfo()</a>, <a class="el" href="../../#l01436">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l01195">Map::GetHeight()</a>, <a class="el" href="../../#l01353">Map::GetLiquidData()</a>, <a class="el" href="../../#l01584">Map::isInLineOfSight()</a>, <a class="el" href="../../#l00438">spell_entropius_black_hole_effect::RaycastToObstacle()</a>, <a class="el" href="../../#l01455">Spell::SelectImplicitCasterDestTargets()</a>, and <a class="el" href="../../#l00486">boss_gormok::boss_gormokAI::SetGUID()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03829">Map::CheckCollisionAndGetValidCoords()</a>, <a class="el" href="../../#l01365">Map::GetAreaInfo()</a>, <a class="el" href="../../#l01541">Map::GetFullTerrainStatusForPosition()</a>, <a class="el" href="../../#l01300">Map::GetHeight()</a>, <a class="el" href="../../#l01458">Map::GetLiquidData()</a>, <a class="el" href="../../#l01689">Map::isInLineOfSight()</a>, <a class="el" href="../../#l00438">spell_entropius_black_hole_effect::RaycastToObstacle()</a>, <a class="el" href="../../#l01455">Spell::SelectImplicitCasterDestTargets()</a>, and <a class="el" href="../../#l00486">boss_gormok::boss_gormokAI::SetGUID()</a>.</p>
 
 </div>
 </div>
@@ -471,7 +471,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00047">StaticVMapCollisionData::_staticTree</a>, and <a class="el" href="../../#l00096">_staticVMapData</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00031">MapCollisionData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00030">MapCollisionData()</a>.</p>
 
 </div>
 </div>
@@ -500,20 +500,20 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   64</span>{</div>
-<div class="line"><span class="lineno">   65</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/d72/classDisableMgr.html#a8dce4846886ded6ec2b882820abdc517">DisableMgr::IsPathfindingEnabled</a>(&amp;<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>) || !<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a>)</div>
-<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a>;</div>
-<div class="line"><span class="lineno">   67</span> </div>
-<div class="line"><span class="lineno">   68</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../df/d8e/classMMAP_1_1MMapMgr.html#a2b1efdb836189224a7ac1247b6c397e5">MMAP::MMapMgr::LoadTile</a>(<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a>.get(), <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>.<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), tileX, tileY);</div>
-<div class="line"><span class="lineno">   69</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   63</span>{</div>
+<div class="line"><span class="lineno">   64</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/d72/classDisableMgr.html#a8dce4846886ded6ec2b882820abdc517">DisableMgr::IsPathfindingEnabled</a>(&amp;<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>) || !<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a>)</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a>;</div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../df/d8e/classMMAP_1_1MMapMgr.html#aab39b7c75183a819a2bb95acf4455a56">MMAP::MMapMgr::LoadTile</a>(<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#a8a417dcd2e8df672602954f5e3bc3153">_mmapData</a>.<a class="code hl_variable" href="../../d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">_navMesh</a>.get(), <a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">_map</a>.<a class="code hl_function" href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">GetId</a>(), tileX, tileY, <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;GetDataPath());</div>
+<div class="line"><span class="lineno">   68</span>}</div>
 <div class="ttc" id="aclassDisableMgr_html_a8dce4846886ded6ec2b882820abdc517"><div class="ttname"><a href="../../d8/d72/classDisableMgr.html#a8dce4846886ded6ec2b882820abdc517">DisableMgr::IsPathfindingEnabled</a></div><div class="ttdeci">static bool IsPathfindingEnabled(Map const *map)</div><div class="ttdef"><b>Definition</b> DisableMgr.cpp:445</div></div>
-<div class="ttc" id="aclassMMAP_1_1MMapMgr_html_a2b1efdb836189224a7ac1247b6c397e5"><div class="ttname"><a href="../../df/d8e/classMMAP_1_1MMapMgr.html#a2b1efdb836189224a7ac1247b6c397e5">MMAP::MMapMgr::LoadTile</a></div><div class="ttdeci">static bool LoadTile(dtNavMesh *navMesh, uint32 mapId, int32 x, int32 y)</div><div class="ttdef"><b>Definition</b> MMapMgr.cpp:68</div></div>
-<div class="ttc" id="aclassMap_html_abea8ed605071226978969647a0246e86"><div class="ttname"><a href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">Map::GetId</a></div><div class="ttdeci">uint32 GetId() const</div><div class="ttdef"><b>Definition</b> Map.h:235</div></div>
-<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_IGNORED</div><div class="ttdef"><b>Definition</b> MMapMgr.h:45</div></div>
+<div class="ttc" id="aclassMMAP_1_1MMapMgr_html_aab39b7c75183a819a2bb95acf4455a56"><div class="ttname"><a href="../../df/d8e/classMMAP_1_1MMapMgr.html#aab39b7c75183a819a2bb95acf4455a56">MMAP::MMapMgr::LoadTile</a></div><div class="ttdeci">static bool LoadTile(dtNavMesh *navMesh, uint32 mapId, int32 x, int32 y, std::string_view dataPath={})</div><div class="ttdef"><b>Definition</b> MMapMgr.cpp:83</div></div>
+<div class="ttc" id="aclassMap_html_abea8ed605071226978969647a0246e86"><div class="ttname"><a href="../../d7/db0/classMap.html#abea8ed605071226978969647a0246e86">Map::GetId</a></div><div class="ttdeci">uint32 GetId() const</div><div class="ttdef"><b>Definition</b> Map.h:236</div></div>
+<div class="ttc" id="anamespaceMMAP_html_a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a329271d76c3ed7ad6d255d45094b4868a4678f59f424bfc2185fd0e8263e07d88">MMAP::MMAP_LOAD_RESULT_IGNORED</a></div><div class="ttdeci">@ MMAP_LOAD_RESULT_IGNORED</div><div class="ttdef"><b>Definition</b> MMapMgr.h:46</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00093">_map</a>, <a class="el" href="../../#l00097">_mmapData</a>, <a class="el" href="../../#l00067">MMapData::_navMesh</a>, <a class="el" href="../../#l00235">Map::GetId()</a>, <a class="el" href="../../#l00445">DisableMgr::IsPathfindingEnabled()</a>, <a class="el" href="../../#l00068">MMAP::MMapMgr::LoadTile()</a>, and <a class="el" href="../../#l00045">MMAP::MMAP_LOAD_RESULT_IGNORED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00093">_map</a>, <a class="el" href="../../#l00097">_mmapData</a>, <a class="el" href="../../#l00067">MMapData::_navMesh</a>, <a class="el" href="../../#l00236">Map::GetId()</a>, <a class="el" href="../../#l00445">DisableMgr::IsPathfindingEnabled()</a>, <a class="el" href="../../#l00083">MMAP::MMapMgr::LoadTile()</a>, <a class="el" href="../../#l00046">MMAP::MMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00072">GridTerrainLoader::LoadMMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00374">GridTerrainLoader::LoadMMap()</a>.</p>
 
 </div>
 </div>
@@ -542,15 +542,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
-<div class="line"><span class="lineno">   54</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>()-&gt;isMapLoadingEnabled() || !<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a>)</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165">VMAP::VMAP_LOAD_RESULT_IGNORED</a>;</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a>-&gt;LoadMapTile(tileX, tileY))</div>
-<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a>;</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>;</div>
-<div class="line"><span class="lineno">   61</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>{</div>
+<div class="line"><span class="lineno">   53</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>()-&gt;isMapLoadingEnabled() || !<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a>)</div>
+<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165">VMAP::VMAP_LOAD_RESULT_IGNORED</a>;</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d6/db7/classMapCollisionData.html#ab55e6ca04cccbde9d9564194e9392b5c">_staticVMapData</a>.<a class="code hl_variable" href="../../d1/dd0/classStaticVMapCollisionData.html#a4d73d970aa85dbbd9c70633addcdaf13">_staticTree</a>-&gt;LoadMapTile(tileX, tileY))</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a>;</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>;</div>
+<div class="line"><span class="lineno">   60</span>}</div>
 <div class="ttc" id="aclassVMAP_1_1VMapFactory_html_a80f01f24b27dd7a5a795c193d0816624"><div class="ttname"><a href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a></div><div class="ttdeci">static VMapMgr2 * createOrGetVMapMgr()</div><div class="ttdef"><b>Definition</b> VMapFactory.cpp:27</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663">VMAP::VMAP_LOAD_RESULT_ERROR</a></div><div class="ttdeci">@ VMAP_LOAD_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:38</div></div>
 <div class="ttc" id="anamespaceVMAP_html_a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a></div><div class="ttdeci">@ VMAP_LOAD_RESULT_OK</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:39</div></div>
@@ -558,7 +558,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00047">StaticVMapCollisionData::_staticTree</a>, <a class="el" href="../../#l00096">_staticVMapData</a>, <a class="el" href="../../#l00027">VMAP::VMapFactory::createOrGetVMapMgr()</a>, <a class="el" href="../../#l00038">VMAP::VMAP_LOAD_RESULT_ERROR</a>, <a class="el" href="../../#l00040">VMAP::VMAP_LOAD_RESULT_IGNORED</a>, and <a class="el" href="../../#l00039">VMAP::VMAP_LOAD_RESULT_OK</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00050">GridTerrainLoader::LoadVMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00349">GridTerrainLoader::LoadVMap()</a>.</p>
 
 </div>
 </div>
@@ -607,7 +607,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00063">LoadMMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00062">LoadMMapTile()</a>.</p>
 
 </div>
 </div>
@@ -631,7 +631,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00086">GetMMapData()</a>, <a class="el" href="../../#l00087">GetMMapData()</a>, <a class="el" href="../../#l00090">GetMMapNavMeshSharedPtr()</a>, <a class="el" href="../../#l00063">LoadMMapTile()</a>, and <a class="el" href="../../#l00031">MapCollisionData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00086">GetMMapData()</a>, <a class="el" href="../../#l00087">GetMMapData()</a>, <a class="el" href="../../#l00090">GetMMapNavMeshSharedPtr()</a>, <a class="el" href="../../#l00062">LoadMMapTile()</a>, and <a class="el" href="../../#l00030">MapCollisionData()</a>.</p>
 
 </div>
 </div>
@@ -655,7 +655,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00084">GetStaticTree()</a>, <a class="el" href="../../#l00085">GetStaticTree()</a>, <a class="el" href="../../#l00089">GetStaticTreeSharedPtr()</a>, <a class="el" href="../../#l00052">LoadVMapTile()</a>, and <a class="el" href="../../#l00031">MapCollisionData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00084">GetStaticTree()</a>, <a class="el" href="../../#l00085">GetStaticTree()</a>, <a class="el" href="../../#l00089">GetStaticTreeSharedPtr()</a>, <a class="el" href="../../#l00051">LoadVMapTile()</a>, and <a class="el" href="../../#l00030">MapCollisionData()</a>.</p>
 
 </div>
 </div>
@@ -669,7 +669,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/db7/classMapCollisionData.html">MapCollisionData</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:25 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:59:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -224,7 +224,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2527</span>: <a class="code hl_class" href="../../d6/d66/classGameObjectAI.html">GameObjectAI</a>(go) {}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2530</span>: <a class="code hl_class" href="../../d6/d66/classGameObjectAI.html">GameObjectAI</a>(go) {}</div>
 <div class="ttc" id="aclassGameObjectAI_html"><div class="ttname"><a href="../../d6/d66/classGameObjectAI.html">GameObjectAI</a></div><div class="ttdef"><b>Definition</b> GameObjectAI.h:33</div></div>
 </div><!-- fragment -->
 </div>
@@ -255,24 +255,24 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d66/classGameObjectAI.html#a2f4505971257f8a7335b6ca1a7d60b21">GameObjectAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2530</span>    {</div>
-<div class="line"><span class="lineno"> 2531</span>        <span class="keywordflow">if</span> (action != <a class="code hl_enumvalue" href="../../d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a8b91cef8ca616c001fe94d0025f53347">ACTION_START_DEATHWHISPER_ELEVATOR</a>)</div>
-<div class="line"><span class="lineno"> 2532</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 2533</span> </div>
-<div class="line"><span class="lineno"> 2534</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">CancelAll</a>();</div>
-<div class="line"><span class="lineno"> 2535</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> <span class="comment">/*context*/</span>)</div>
-<div class="line"><span class="lineno"> 2536</span>        {</div>
-<div class="line"><span class="lineno"> 2537</span>            <a class="code hl_function" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">ReverseDirection</a>();</div>
-<div class="line"><span class="lineno"> 2538</span>        });</div>
-<div class="line"><span class="lineno"> 2539</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2533</span>    {</div>
+<div class="line"><span class="lineno"> 2534</span>        <span class="keywordflow">if</span> (action != <a class="code hl_enumvalue" href="../../d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a8b91cef8ca616c001fe94d0025f53347">ACTION_START_DEATHWHISPER_ELEVATOR</a>)</div>
+<div class="line"><span class="lineno"> 2535</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 2536</span> </div>
+<div class="line"><span class="lineno"> 2537</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">CancelAll</a>();</div>
+<div class="line"><span class="lineno"> 2538</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(5s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> <span class="comment">/*context*/</span>)</div>
+<div class="line"><span class="lineno"> 2539</span>        {</div>
+<div class="line"><span class="lineno"> 2540</span>            <a class="code hl_function" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">ReverseDirection</a>();</div>
+<div class="line"><span class="lineno"> 2541</span>        });</div>
+<div class="line"><span class="lineno"> 2542</span>    }</div>
 <div class="ttc" id="aclassTaskContext_html"><div class="ttname"><a href="../../db/ddb/classTaskContext.html">TaskContext</a></div><div class="ttdef"><b>Definition</b> TaskScheduler.h:422</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a05da7a474b80d725c991dde9d24df4a4"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a05da7a474b80d725c991dde9d24df4a4">TaskScheduler::CancelAll</a></div><div class="ttdeci">TaskScheduler &amp; CancelAll()</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:45</div></div>
 <div class="ttc" id="aclassTaskScheduler_html_a0e0579d2a2397de5a79c756d5e59a830"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">TaskScheduler::Schedule</a></div><div class="ttdeci">TaskScheduler &amp; Schedule(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;time, task_handler_t const &amp;task)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:233</div></div>
 <div class="ttc" id="aicecrown__citadel_8h_html_a46b9ee4e863cf031f094f63fa573b0a1a8b91cef8ca616c001fe94d0025f53347"><div class="ttname"><a href="../../d9/d6a/icecrown__citadel_8h.html#a46b9ee4e863cf031f094f63fa573b0a1a8b91cef8ca616c001fe94d0025f53347">ACTION_START_DEATHWHISPER_ELEVATOR</a></div><div class="ttdeci">@ ACTION_START_DEATHWHISPER_ELEVATOR</div><div class="ttdef"><b>Definition</b> icecrown_citadel.h:590</div></div>
-<div class="ttc" id="astructgo__lady__deathwhisper__elevator_html_a4d92b5fe2c68d9049143fd00c3c063d2"><div class="ttname"><a href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">go_lady_deathwhisper_elevator::ReverseDirection</a></div><div class="ttdeci">void ReverseDirection()</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2552</div></div>
-<div class="ttc" id="astructgo__lady__deathwhisper__elevator_html_adaa406a943c55a95a079cfdf4df7c349"><div class="ttname"><a href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">go_lady_deathwhisper_elevator::_scheduler</a></div><div class="ttdeci">TaskScheduler _scheduler</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2563</div></div>
+<div class="ttc" id="astructgo__lady__deathwhisper__elevator_html_a4d92b5fe2c68d9049143fd00c3c063d2"><div class="ttname"><a href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">go_lady_deathwhisper_elevator::ReverseDirection</a></div><div class="ttdeci">void ReverseDirection()</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2555</div></div>
+<div class="ttc" id="astructgo__lady__deathwhisper__elevator_html_adaa406a943c55a95a079cfdf4df7c349"><div class="ttname"><a href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">go_lady_deathwhisper_elevator::_scheduler</a></div><div class="ttdeci">TaskScheduler _scheduler</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2566</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02563">_scheduler</a>, <a class="el" href="../../#l00590">ACTION_START_DEATHWHISPER_ELEVATOR</a>, <a class="el" href="../../#l00045">TaskScheduler::CancelAll()</a>, <a class="el" href="../../#l02552">ReverseDirection()</a>, and <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02566">_scheduler</a>, <a class="el" href="../../#l00590">ACTION_START_DEATHWHISPER_ELEVATOR</a>, <a class="el" href="../../#l00045">TaskScheduler::CancelAll()</a>, <a class="el" href="../../#l02555">ReverseDirection()</a>, and <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>.</p>
 
 </div>
 </div>
@@ -300,26 +300,26 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d66/classGameObjectAI.html#a3462086d0ea0be93c2d6fad62be379ed">GameObjectAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2542</span>    {</div>
-<div class="line"><span class="lineno"> 2543</span>        <span class="comment">// Retail reverses every 20 seconds, so each stop lasts what the leg just ridden leaves of that</span></div>
-<div class="line"><span class="lineno"> 2544</span>        <a class="code hl_class" href="../../d8/d57/classStaticTransport.html">StaticTransport</a> <span class="keyword">const</span>* transport = <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#aeddb38924ac9becb945bfeb1e1ec3dde">ToStaticTransport</a>();</div>
-<div class="line"><span class="lineno"> 2545</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> legTime = <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a182d72a123211237f000795a39f5def9">GetGoState</a>() == <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e">GO_STATE_ACTIVE</a> ? transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#a6be1d21626f3749b695413d9a6703823">GetPauseTime</a>() : transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#aedf0413dbd588acf5c8646390f003060">GetPeriod</a>() - transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#a6be1d21626f3749b695413d9a6703823">GetPauseTime</a>();</div>
-<div class="line"><span class="lineno"> 2546</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(20s - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(legTime), [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> <span class="comment">/*context*/</span>)</div>
-<div class="line"><span class="lineno"> 2547</span>        {</div>
-<div class="line"><span class="lineno"> 2548</span>            <a class="code hl_function" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">ReverseDirection</a>();</div>
-<div class="line"><span class="lineno"> 2549</span>        });</div>
-<div class="line"><span class="lineno"> 2550</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2545</span>    {</div>
+<div class="line"><span class="lineno"> 2546</span>        <span class="comment">// Retail reverses every 20 seconds, so each stop lasts what the leg just ridden leaves of that</span></div>
+<div class="line"><span class="lineno"> 2547</span>        <a class="code hl_class" href="../../d8/d57/classStaticTransport.html">StaticTransport</a> <span class="keyword">const</span>* transport = <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#aeddb38924ac9becb945bfeb1e1ec3dde">ToStaticTransport</a>();</div>
+<div class="line"><span class="lineno"> 2548</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> legTime = <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a182d72a123211237f000795a39f5def9">GetGoState</a>() == <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e">GO_STATE_ACTIVE</a> ? transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#a6be1d21626f3749b695413d9a6703823">GetPauseTime</a>() : transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#aedf0413dbd588acf5c8646390f003060">GetPeriod</a>() - transport-&gt;<a class="code hl_function" href="../../d8/d57/classStaticTransport.html#a6be1d21626f3749b695413d9a6703823">GetPauseTime</a>();</div>
+<div class="line"><span class="lineno"> 2549</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(20s - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(legTime), [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> <span class="comment">/*context*/</span>)</div>
+<div class="line"><span class="lineno"> 2550</span>        {</div>
+<div class="line"><span class="lineno"> 2551</span>            <a class="code hl_function" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#a4d92b5fe2c68d9049143fd00c3c063d2">ReverseDirection</a>();</div>
+<div class="line"><span class="lineno"> 2552</span>        });</div>
+<div class="line"><span class="lineno"> 2553</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aDuration_8h_html_a1c3834b9e3853535027d58bf21bec81f"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds Milliseconds</div><div class="ttdoc">Milliseconds shorthand typedef.</div><div class="ttdef"><b>Definition</b> Duration.h:27</div></div>
 <div class="ttc" id="aGameObjectData_8h_html_ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e"><div class="ttname"><a href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e">GO_STATE_ACTIVE</a></div><div class="ttdeci">@ GO_STATE_ACTIVE</div><div class="ttdef"><b>Definition</b> GameObjectData.h:708</div></div>
 <div class="ttc" id="aclassGameObjectAI_html_a22a51a980875ccae8a285d7804967747"><div class="ttname"><a href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">GameObjectAI::me</a></div><div class="ttdeci">GameObject *const me</div><div class="ttdef"><b>Definition</b> GameObjectAI.h:35</div></div>
 <div class="ttc" id="aclassGameObject_html_a182d72a123211237f000795a39f5def9"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a182d72a123211237f000795a39f5def9">GameObject::GetGoState</a></div><div class="ttdeci">GOState GetGoState() const</div><div class="ttdef"><b>Definition</b> GameObject.h:211</div></div>
-<div class="ttc" id="aclassGameObject_html_aeddb38924ac9becb945bfeb1e1ec3dde"><div class="ttname"><a href="../../de/d1c/classGameObject.html#aeddb38924ac9becb945bfeb1e1ec3dde">GameObject::ToStaticTransport</a></div><div class="ttdeci">StaticTransport * ToStaticTransport()</div><div class="ttdef"><b>Definition</b> GameObject.h:346</div></div>
+<div class="ttc" id="aclassGameObject_html_aeddb38924ac9becb945bfeb1e1ec3dde"><div class="ttname"><a href="../../de/d1c/classGameObject.html#aeddb38924ac9becb945bfeb1e1ec3dde">GameObject::ToStaticTransport</a></div><div class="ttdeci">StaticTransport * ToStaticTransport()</div><div class="ttdef"><b>Definition</b> GameObject.h:347</div></div>
 <div class="ttc" id="aclassStaticTransport_html"><div class="ttname"><a href="../../d8/d57/classStaticTransport.html">StaticTransport</a></div><div class="ttdef"><b>Definition</b> Transport.h:120</div></div>
 <div class="ttc" id="aclassStaticTransport_html_a6be1d21626f3749b695413d9a6703823"><div class="ttname"><a href="../../d8/d57/classStaticTransport.html#a6be1d21626f3749b695413d9a6703823">StaticTransport::GetPauseTime</a></div><div class="ttdeci">uint32 GetPauseTime() const</div><div class="ttdef"><b>Definition</b> Transport.h:139</div></div>
 <div class="ttc" id="aclassStaticTransport_html_aedf0413dbd588acf5c8646390f003060"><div class="ttname"><a href="../../d8/d57/classStaticTransport.html#aedf0413dbd588acf5c8646390f003060">StaticTransport::GetPeriod</a></div><div class="ttdeci">uint32 GetPeriod() const</div><div class="ttdef"><b>Definition</b> Transport.h:141</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02563">_scheduler</a>, <a class="el" href="../../#l00211">GameObject::GetGoState()</a>, <a class="el" href="../../#l00139">StaticTransport::GetPauseTime()</a>, <a class="el" href="../../#l00141">StaticTransport::GetPeriod()</a>, <a class="el" href="../../#l00708">GO_STATE_ACTIVE</a>, <a class="el" href="../../#l00035">GameObjectAI::me</a>, <a class="el" href="../../#l02552">ReverseDirection()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, and <a class="el" href="../../#l00346">GameObject::ToStaticTransport()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02566">_scheduler</a>, <a class="el" href="../../#l00211">GameObject::GetGoState()</a>, <a class="el" href="../../#l00139">StaticTransport::GetPauseTime()</a>, <a class="el" href="../../#l00141">StaticTransport::GetPeriod()</a>, <a class="el" href="../../#l00708">GO_STATE_ACTIVE</a>, <a class="el" href="../../#l00035">GameObjectAI::me</a>, <a class="el" href="../../#l02555">ReverseDirection()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, and <a class="el" href="../../#l00347">GameObject::ToStaticTransport()</a>.</p>
 
 </div>
 </div>
@@ -345,15 +345,15 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2553</span>    {</div>
-<div class="line"><span class="lineno"> 2554</span>        <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a076a61c5824ee381e456486af8ceb87d">SetGoState</a>(<a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a182d72a123211237f000795a39f5def9">GetGoState</a>() == <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650">GO_STATE_READY</a> ? <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e">GO_STATE_ACTIVE</a> : <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650">GO_STATE_READY</a>);</div>
-<div class="line"><span class="lineno"> 2555</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2556</span>    {</div>
+<div class="line"><span class="lineno"> 2557</span>        <a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a076a61c5824ee381e456486af8ceb87d">SetGoState</a>(<a class="code hl_variable" href="../../d6/d66/classGameObjectAI.html#a22a51a980875ccae8a285d7804967747">me</a>-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a182d72a123211237f000795a39f5def9">GetGoState</a>() == <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650">GO_STATE_READY</a> ? <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5abaf4f299c1cfc830c90418c4487c567c1e">GO_STATE_ACTIVE</a> : <a class="code hl_enumvalue" href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650">GO_STATE_READY</a>);</div>
+<div class="line"><span class="lineno"> 2558</span>    }</div>
 <div class="ttc" id="aGameObjectData_8h_html_ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650"><div class="ttname"><a href="../../dd/d97/GameObjectData_8h.html#ac17cd142af80da019367bb796b15e5aba8dd2dd7e5c1dda64ff6d0d06d623b650">GO_STATE_READY</a></div><div class="ttdeci">@ GO_STATE_READY</div><div class="ttdef"><b>Definition</b> GameObjectData.h:709</div></div>
-<div class="ttc" id="aclassGameObject_html_a076a61c5824ee381e456486af8ceb87d"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a076a61c5824ee381e456486af8ceb87d">GameObject::SetGoState</a></div><div class="ttdeci">void SetGoState(GOState state)</div><div class="ttdef"><b>Definition</b> GameObject.cpp:2823</div></div>
+<div class="ttc" id="aclassGameObject_html_a076a61c5824ee381e456486af8ceb87d"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a076a61c5824ee381e456486af8ceb87d">GameObject::SetGoState</a></div><div class="ttdeci">void SetGoState(GOState state)</div><div class="ttdef"><b>Definition</b> GameObject.cpp:2830</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00211">GameObject::GetGoState()</a>, <a class="el" href="../../#l00708">GO_STATE_ACTIVE</a>, <a class="el" href="../../#l00709">GO_STATE_READY</a>, <a class="el" href="../../#l00035">GameObjectAI::me</a>, and <a class="el" href="../../#l02823">GameObject::SetGoState()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00211">GameObject::GetGoState()</a>, <a class="el" href="../../#l00708">GO_STATE_ACTIVE</a>, <a class="el" href="../../#l00709">GO_STATE_READY</a>, <a class="el" href="../../#l00035">GameObjectAI::me</a>, and <a class="el" href="../../#l02830">GameObject::SetGoState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02529">DoAction()</a>, and <a class="el" href="../../#l02541">JustReachedStopPoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02532">DoAction()</a>, and <a class="el" href="../../#l02544">JustReachedStopPoint()</a>.</p>
 
 </div>
 </div>
@@ -382,12 +382,12 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d6/d66/classGameObjectAI.html#aa9b59a4ec7d95a0702689fad902d956a">GameObjectAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2558</span>    {</div>
-<div class="line"><span class="lineno"> 2559</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff);</div>
-<div class="line"><span class="lineno"> 2560</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2561</span>    {</div>
+<div class="line"><span class="lineno"> 2562</span>        <a class="code hl_variable" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html#adaa406a943c55a95a079cfdf4df7c349">_scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">Update</a>(diff);</div>
+<div class="line"><span class="lineno"> 2563</span>    }</div>
 <div class="ttc" id="aclassTaskScheduler_html_a35c0891c7aded13c6ae7ecd2e6d480a9"><div class="ttname"><a href="../../df/ddc/classTaskScheduler.html#a35c0891c7aded13c6ae7ecd2e6d480a9">TaskScheduler::Update</a></div><div class="ttdeci">TaskScheduler &amp; Update(success_t const &amp;callback=EmptyCallback)</div><div class="ttdef"><b>Definition</b> TaskScheduler.cpp:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02563">_scheduler</a>, and <a class="el" href="../../#l00027">TaskScheduler::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02566">_scheduler</a>, and <a class="el" href="../../#l00027">TaskScheduler::Update()</a>.</p>
 
 </div>
 </div>
@@ -412,7 +412,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02529">DoAction()</a>, <a class="el" href="../../#l02541">JustReachedStopPoint()</a>, and <a class="el" href="../../#l02557">UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02532">DoAction()</a>, <a class="el" href="../../#l02544">JustReachedStopPoint()</a>, and <a class="el" href="../../#l02560">UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -425,7 +425,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d4/d23/structgo__lady__deathwhisper__elevator.html">go_lady_deathwhisper_elevator</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:59:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

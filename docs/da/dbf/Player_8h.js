@@ -214,6 +214,7 @@ var Player_8h =
     [ "MirrorTimerType", "da/dbf/Player_8h.html#ace7965b06d468750afb8d5bd36ca6103", [
       [ "FATIGUE_TIMER", "da/dbf/Player_8h.html#ace7965b06d468750afb8d5bd36ca6103ac77fdbe212fe2d09fd2f8dea5cec42cf", null ],
       [ "BREATH_TIMER", "da/dbf/Player_8h.html#ace7965b06d468750afb8d5bd36ca6103af02b0882bd022d38de23cdc52e5cd534", null ],
+      [ "FEIGN_DEATH_TIMER", "da/dbf/Player_8h.html#ace7965b06d468750afb8d5bd36ca6103acf6a7b34a8e9d3717aff32608af39e92", null ],
       [ "FIRE_TIMER", "da/dbf/Player_8h.html#ace7965b06d468750afb8d5bd36ca6103a91c9a62241f28714002f84dbbddf768f", null ]
     ] ],
     [ "PlayedTimeIndex", "da/dbf/Player_8h.html#a93382b39331f08de3cbbd53229d1a966", [

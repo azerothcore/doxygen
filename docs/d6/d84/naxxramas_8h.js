@@ -63,7 +63,9 @@ var naxxramas_8h =
       [ "ACTION_SAPPHIRON_BIRTH", "d6/d84/naxxramas_8h.html#a257b73eaf6ce32ddaf03330970aaac11a65a3c87095336e3b73a5af32412b3783", null ]
     ] ],
     [ "NaxxramasCreatureId", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7f", [
+      [ "NPC_ANUBREKHAN", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa151c83b1e77962c0c5652d4d0c414024", null ],
       [ "NPC_CRYPT_GUARD", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa9606cf5470e07e01547dda07eaa3be9f", null ],
+      [ "NPC_FAERLINA", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa7437d9b52355eae1d5a5c6f8ed5428dd", null ],
       [ "NPC_PATCHWERK", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa80c4f0413fc209381982e1e2a987da01", null ],
       [ "NPC_PATCHWORK_GOLEM", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa916d12e90af584021df2ca185438b5bc", null ],
       [ "NPC_BILE_RETCHER", "d6/d84/naxxramas_8h.html#a47060e5981fa834b2a68f3c948d41f7fa80ef63b6404944c262ab57cf227af83d", null ],
@@ -101,6 +103,8 @@ var naxxramas_8h =
       [ "DATA_SAPPHIRON_BOSS", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7ae675e6ca577d957b51db718b32ba0ce4", null ],
       [ "DATA_KELTHUZAD_BOSS", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7ae07178507ddac585448d793bac9913e9", null ],
       [ "DATA_LICH_KING_BOSS", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a80a31624644d0326106520716827007e", null ],
+      [ "DATA_ANUBREKHAN_BOSS", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a14ed2d31cbd87123c0924bd17e341adc", null ],
+      [ "DATA_FAERLINA_BOSS", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a640511f26db3f553a32abe23cb31ee04", null ],
       [ "DATA_LOATHEB_PORTAL", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a1c1d92876ce43d9e23fb4c4e1877c294", null ],
       [ "DATA_MAEXXNA_PORTAL", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a3bdaaa820caa78dbdb9f324abb8e3b21", null ],
       [ "DATA_THADDIUS_PORTAL", "d6/d84/naxxramas_8h.html#a8583d5c31f6e596bafbdc0c20eb41ed7a847faa7be5dee5704402a817149b3250", null ],

@@ -151,6 +151,7 @@ var classGameObject =
     [ "SetWorldRotation", "de/d1c/classGameObject.html#afe8acd30b60884b19aed59bef1ed7c06", null ],
     [ "SetWorldRotationAngles", "de/d1c/classGameObject.html#aaec395de02c61bebf0f8dc141d7dfbce", null ],
     [ "SwitchDoorOrButton", "de/d1c/classGameObject.html#ac20deae424fd637099e731077fc4e353", null ],
+    [ "ToggleGameObjectFlag", "de/d1c/classGameObject.html#af9c25d7fa010d8db9ddf4e9f2e4a4e03", null ],
     [ "ToMotionTransport", "de/d1c/classGameObject.html#a5aae646746017d2cab8aa0f625cb4d42", null ],
     [ "ToMotionTransport", "de/d1c/classGameObject.html#a4041309df4f69a0eb990f6a39cd7ceb7", null ],
     [ "ToStaticTransport", "de/d1c/classGameObject.html#aeddb38924ac9becb945bfeb1e1ec3dde", null ],

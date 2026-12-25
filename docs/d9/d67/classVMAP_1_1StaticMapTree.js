@@ -1,7 +1,5 @@
 var classVMAP_1_1StaticMapTree =
 [
-    [ "loadedSpawnMap", "d9/d67/classVMAP_1_1StaticMapTree.html#a32e00b67b2eb9af3748b6ac2ff79dc38", null ],
-    [ "loadedTileMap", "d9/d67/classVMAP_1_1StaticMapTree.html#a7ddb3247db09697e7c1b299a3220e9f4", null ],
     [ "StaticMapTree", "d9/d67/classVMAP_1_1StaticMapTree.html#a95673d8290781cb651c291ef316bbe0d", null ],
     [ "~StaticMapTree", "d9/d67/classVMAP_1_1StaticMapTree.html#a2ad3c38214b678574af00e92f81a49ed", null ],
     [ "CanLoadMap", "d9/d67/classVMAP_1_1StaticMapTree.html#a3cb92935986c8a46c099afb163bc338d", null ],
@@ -17,14 +15,16 @@ var classVMAP_1_1StaticMapTree =
     [ "LoadMapTile", "d9/d67/classVMAP_1_1StaticMapTree.html#a88edf6fd20f3618746367b85be638c55", null ],
     [ "numLoadedTiles", "d9/d67/classVMAP_1_1StaticMapTree.html#aeb152a7967dcc4b350a8c1ecb3e74a18", null ],
     [ "packTileID", "d9/d67/classVMAP_1_1StaticMapTree.html#a6ebfb44b85eae52a0c346c8c33c52d4f", null ],
+    [ "TileBitIndex", "d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95", null ],
     [ "UnloadMap", "d9/d67/classVMAP_1_1StaticMapTree.html#a5b8861059ed9f86dc57aa6efd3b2300e", null ],
     [ "UnloadMapTile", "d9/d67/classVMAP_1_1StaticMapTree.html#a054c023e998be7fc4ebc9164fd655335", null ],
     [ "unpackTileID", "d9/d67/classVMAP_1_1StaticMapTree.html#ac35d2a2b9ff9940717dc19558ce0a890", null ],
     [ "iBasePath", "d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702", null ],
     [ "iIsTiled", "d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975", null ],
-    [ "iLoadedTiles", "d9/d67/classVMAP_1_1StaticMapTree.html#aab24833a33be21e212103a25b65a2f71", null ],
+    [ "iLoadedTiles", "d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9", null ],
     [ "iMapID", "d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed", null ],
     [ "iNTreeValues", "d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456", null ],
     [ "iTree", "d9/d67/classVMAP_1_1StaticMapTree.html#a2a6d8374af191f9484fe0e73c2e4e6b6", null ],
-    [ "iTreeValues", "d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92", null ]
+    [ "iTreeValues", "d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92", null ],
+    [ "MAX_TILES", "d9/d67/classVMAP_1_1StaticMapTree.html#a909fdc65423f15b9379d679dc9e71210", null ]
 ];

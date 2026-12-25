@@ -18,6 +18,7 @@ var classNetworkThread =
     [ "Wait", "d5/d87/classNetworkThread.html#a59c5558451742998e0e655f44bec2674", null ],
     [ "_acceptSocket", "d5/d87/classNetworkThread.html#aee0721bbc0d593d68e97c31efd40dfef", null ],
     [ "_connections", "d5/d87/classNetworkThread.html#af366d3c6dbae206e0621b51e89aa5dfd", null ],
+    [ "_hasNewSockets", "d5/d87/classNetworkThread.html#a3f7c74200804ed6e49cffca48f14d0a7", null ],
     [ "_ioContext", "d5/d87/classNetworkThread.html#a3304012c15cb2134e85dc97826d27253", null ],
     [ "_newSockets", "d5/d87/classNetworkThread.html#abaa961543f4f330b6f336abdd743e534", null ],
     [ "_newSocketsLock", "d5/d87/classNetworkThread.html#a8429b8f36f17289e562fdfbb1a3b1e49", null ],

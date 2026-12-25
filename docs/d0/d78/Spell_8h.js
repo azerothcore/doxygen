@@ -31,7 +31,7 @@ var Spell_8h =
       [ "CAST_FLAG_UNKNOWN_8", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a269487e18646c34887cd2fd9123caa56", null ],
       [ "CAST_FLAG_UNKNOWN_9", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a3e5d9d38c58f0b071164f170e9e853ec", null ],
       [ "CAST_FLAG_UNKNOWN_10", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a0d0a297a8da35bb77fb59e6d61d783be", null ],
-      [ "CAST_FLAG_UNKNOWN_11", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a550c8883396d29c10d0a5cbfb37ed610", null ],
+      [ "CAST_FLAG_PROCESS_MISSES_FIRST", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a2fb91b03f1c6581e65a33b26a8a1d376", null ],
       [ "CAST_FLAG_POWER_LEFT_SELF", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a9e0b6572c81f21766e219f800344f56a", null ],
       [ "CAST_FLAG_UNKNOWN_13", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5aa4cbe000cd9ede880c3b555b5b45272e", null ],
       [ "CAST_FLAG_UNKNOWN_14", "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5acc1c433523d0fcdb7ef8c33a84f384c3", null ],

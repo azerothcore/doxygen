@@ -6,6 +6,7 @@ var classThreatManager =
     [ "~ThreatManager", "d5/d1b/classThreatManager.html#a8fc668195dc91cb83931e190cc00b510", null ],
     [ "ThreatManager", "d5/d1b/classThreatManager.html#aad853564143121379cc5dfc4bc330a76", null ],
     [ "AddThreat", "d5/d1b/classThreatManager.html#abcc15b5104dba081cc8b5900db53c634", null ],
+    [ "ApplyThreatModifiers", "d5/d1b/classThreatManager.html#ac66aa72f42e44239e2b751e84b4e3ed3", null ],
     [ "CalculateModifiedThreat", "d5/d1b/classThreatManager.html#a0ac9eb8984fa512f63dd577d05845360", null ],
     [ "CanHaveThreatList", "d5/d1b/classThreatManager.html#a04989efc16410d6f29034b5392b27f3f", null ],
     [ "CanHaveThreatList", "d5/d1b/classThreatManager.html#aaf76100f133e2e97db83b7a826a93992", null ],

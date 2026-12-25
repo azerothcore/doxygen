@@ -362,10 +362,10 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassProcEventInfo_html_a759add2c89e786125196eb6bd3b20c6d"><div class="ttname"><a href="../../d0/dde/classProcEventInfo.html#a759add2c89e786125196eb6bd3b20c6d">ProcEventInfo::GetSpellInfo</a></div><div class="ttdeci">SpellInfo const * GetSpellInfo() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:306</div></div>
 <div class="ttc" id="aclassProcEventInfo_html_ad2eb8dffb2a2b91b02ca1b56861c7221"><div class="ttname"><a href="../../d0/dde/classProcEventInfo.html#ad2eb8dffb2a2b91b02ca1b56861c7221">ProcEventInfo::GetDamageInfo</a></div><div class="ttdeci">DamageInfo * GetDamageInfo() const</div><div class="ttdef"><b>Definition</b> Unit.h:477</div></div>
 <div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:299</div></div>
-<div class="ttc" id="aclassUnit_html_a080cb9749e810cdb61c36430b179c26f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a080cb9749e810cdb61c36430b179c26f">Unit::InterruptSpell</a></div><div class="ttdeci">void InterruptSpell(CurrentSpellTypes spellType, bool withDelayed=true, bool withInstant=true, bool bySelf=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:4083</div></div>
+<div class="ttc" id="aclassUnit_html_a080cb9749e810cdb61c36430b179c26f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a080cb9749e810cdb61c36430b179c26f">Unit::InterruptSpell</a></div><div class="ttdeci">void InterruptSpell(CurrentSpellTypes spellType, bool withDelayed=true, bool withInstant=true, bool bySelf=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:4108</div></div>
 <div class="ttc" id="aclassspell__yogg__saron__diminish__power__aura_html_a8e502075ceebf20b6dc51fb1d653cb09"><div class="ttname"><a href="../../d8/d10/classspell__yogg__saron__diminish__power__aura.html#a8e502075ceebf20b6dc51fb1d653cb09">spell_yogg_saron_diminish_power_aura::IsJudgementDamageSpell</a></div><div class="ttdeci">static bool IsJudgementDamageSpell(SpellInfo const *spellInfo)</div><div class="ttdef"><b>Definition</b> boss_yoggsaron.cpp:2439</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00565">CURRENT_CHANNELED_SPELL</a>, <a class="el" href="../../#l00380">DamageInfo::GetDamage()</a>, <a class="el" href="../../#l00477">ProcEventInfo::GetDamageInfo()</a>, <a class="el" href="../../#l00306">ProcEventInfo::GetSpellInfo()</a>, <a class="el" href="../../#l01207">AuraScript::GetTarget()</a>, <a class="el" href="../../#l04083">Unit::InterruptSpell()</a>, <a class="el" href="../../#l02439">IsJudgementDamageSpell()</a>, <a class="el" href="../../#l01020">AuraScript::PreventDefaultAction()</a>, and <a class="el" href="../../#l00239">SPELL_STATE_CASTING</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00565">CURRENT_CHANNELED_SPELL</a>, <a class="el" href="../../#l00380">DamageInfo::GetDamage()</a>, <a class="el" href="../../#l00477">ProcEventInfo::GetDamageInfo()</a>, <a class="el" href="../../#l00306">ProcEventInfo::GetSpellInfo()</a>, <a class="el" href="../../#l01207">AuraScript::GetTarget()</a>, <a class="el" href="../../#l04108">Unit::InterruptSpell()</a>, <a class="el" href="../../#l02439">IsJudgementDamageSpell()</a>, <a class="el" href="../../#l01020">AuraScript::PreventDefaultAction()</a>, and <a class="el" href="../../#l00239">SPELL_STATE_CASTING</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l02462">Register()</a>.</p>
 
@@ -399,9 +399,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno"> 2442</span>            spellInfo-&gt;SpellFamilyName == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba573f9ad8924e7632156291378448e742">SPELLFAMILY_PALADIN</a> &amp;&amp;</div>
 <div class="line"><span class="lineno"> 2443</span>            (spellInfo-&gt;SpellFamilyFlags[0] &amp; 0x800000);</div>
 <div class="line"><span class="lineno"> 2444</span>    }</div>
-<div class="ttc" id="aSharedDefines_8h_html_a9264ae6b0ef1b61a6eeb7fdac9fbab1ba573f9ad8924e7632156291378448e742"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba573f9ad8924e7632156291378448e742">SPELLFAMILY_PALADIN</a></div><div class="ttdeci">@ SPELLFAMILY_PALADIN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3794</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9264ae6b0ef1b61a6eeb7fdac9fbab1ba573f9ad8924e7632156291378448e742"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba573f9ad8924e7632156291378448e742">SPELLFAMILY_PALADIN</a></div><div class="ttdeci">@ SPELLFAMILY_PALADIN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3795</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03794">SPELLFAMILY_PALADIN</a>, <a class="el" href="../../#l00412">SpellInfo::SpellFamilyFlags</a>, and <a class="el" href="../../#l00411">SpellInfo::SpellFamilyName</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03795">SPELLFAMILY_PALADIN</a>, <a class="el" href="../../#l00412">SpellInfo::SpellFamilyFlags</a>, and <a class="el" href="../../#l00411">SpellInfo::SpellFamilyName</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l02449">HandleProc()</a>.</p>
 
@@ -479,7 +479,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d10/classspell__yogg__saron__diminish__power__aura.html">spell_yogg_saron_diminish_power_aura</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:59 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:59:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

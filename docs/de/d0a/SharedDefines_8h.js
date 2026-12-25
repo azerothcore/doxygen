@@ -1383,6 +1383,7 @@ var SharedDefines_8h =
       [ "GO_FLAG_NOT_SELECTABLE", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa923ad52f14738a794626655f6b1109c9", null ],
       [ "GO_FLAG_NODESPAWN", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa81c913c6155220e6b3f1693923fac1f5", null ],
       [ "GO_FLAG_TRIGGERED", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa72783af43c97750ff8890a5f83baea68", null ],
+      [ "GO_FLAG_IMPACT", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133", null ],
       [ "GO_FLAG_DAMAGED", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fafcca11d49ddc50012893b99ba2496c5f", null ],
       [ "GO_FLAG_DESTROYED", "de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fac8cfb199db05e8b20428957b46d394ee", null ]
     ] ],

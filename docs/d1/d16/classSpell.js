@@ -234,6 +234,7 @@ var classSpell =
     [ "InitExplicitTargets", "d1/d16/classSpell.html#abdc134022ad7f84ff75cb80d870d1f76", null ],
     [ "IsAutoActionResetSpell", "d1/d16/classSpell.html#ae725849679772b2ba09107720606bea4", null ],
     [ "IsAutoRepeat", "d1/d16/classSpell.html#a3378c5e643dbbde893606505c42817b5", null ],
+    [ "IsCastInEndedDuel", "d1/d16/classSpell.html#a8bc06a3f9df6f97eab8dd1409438e273", null ],
     [ "IsCastItemUseSpellEnchant", "d1/d16/classSpell.html#a7cedf5594906940f1f381c6a8f54993c", null ],
     [ "IsChannelActive", "d1/d16/classSpell.html#aaf9581e80903c8fb7f96ea3e1d9e0173", null ],
     [ "isDelayableNoMore", "d1/d16/classSpell.html#abe31237cfa9f26394765589cd7c3a58c", null ],
@@ -312,6 +313,7 @@ var classSpell =
     [ "Unit::SetCurrentCastedSpell", "d1/d16/classSpell.html#a61c5e93627b85645d6a3b0a5af13d58a", null ],
     [ "_fromPreDeathAura", "d1/d16/classSpell.html#af1bf1df90e8ad256ee5b6ae224c1085c", null ],
     [ "_missileTrajectoryUpdated", "d1/d16/classSpell.html#a0bacd249ef8e5e4b6a850d028c648288", null ],
+    [ "_missileTrajectoryWaitTimer", "d1/d16/classSpell.html#af9d79dfabd0113ca36585d66fdfd9b1e", null ],
     [ "_projectilePositionUpdated", "d1/d16/classSpell.html#a7700107fb17225fd3bed31ec818d0074", null ],
     [ "_resumedCastBarViewers", "d1/d16/classSpell.html#a19db3ac43acaffd3d8297793f88c8f08", null ],
     [ "_scriptsLoaded", "d1/d16/classSpell.html#a30632e1ecd5e715be350b64e87cc5929", null ],
@@ -320,6 +322,7 @@ var classSpell =
     [ "_triggeredCastFlags", "d1/d16/classSpell.html#a33769199858a923c7875863722c7ac4e", null ],
     [ "damage", "d1/d16/classSpell.html#a33c6addb2f24e2bb07610004409c0686", null ],
     [ "destTarget", "d1/d16/classSpell.html#ac1416a0a835ef97274c9ed0ec045bf10", null ],
+    [ "DuelOpponentGUID", "d1/d16/classSpell.html#a6238944b77804d4f43c5875845aeb41b", null ],
     [ "effectHandleMode", "d1/d16/classSpell.html#a37c2769aa31d3170f39072fbfd8e8397", null ],
     [ "focusObject", "d1/d16/classSpell.html#aeea039859c2f94a60300b6c744e907b9", null ],
     [ "gameObjTarget", "d1/d16/classSpell.html#a0e7f35f88f4bad9f5599c67fde08f98a", null ],
@@ -387,5 +390,6 @@ var classSpell =
     [ "m_UniqueItemInfo", "d1/d16/classSpell.html#aba2bd68bfcd8081ad7e73d9f07e6693a", null ],
     [ "m_UniqueTargetInfo", "d1/d16/classSpell.html#a9dad327981d8ca379abffb59a8120dc3", null ],
     [ "m_weaponItemGUID", "d1/d16/classSpell.html#a87c7efe01b416f47073bebe595afceeb", null ],
+    [ "MISSILE_TRAJECTORY_WAIT_TIMEOUT", "d1/d16/classSpell.html#a72b3d0a11a5209bab79b1c910c620899", null ],
     [ "unitTarget", "d1/d16/classSpell.html#aa160274138dbebf153c189d8f4cdb59c", null ]
 ];

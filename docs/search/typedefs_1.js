@@ -18,7 +18,7 @@ var searchData=
   ['applicationmap_15',['ApplicationMap',['../db/dce/classAura.html#af94996c697b3f790489314b6175ab311',1,'Aura']]],
   ['appliedfilestorage_16',['AppliedFileStorage',['../d6/d7f/classUpdateFetcher.html#a35150c2d5a93caeee6f61369fc1372b8',1,'UpdateFetcher']]],
   ['archiveset_17',['archiveset',['../d5/da0/map__extractor_2mpq__libmpq04_8h.html#a8d76af4bfff910da40b4f93a1c465744',1,'ArchiveSet:&#160;mpq_libmpq04.h'],['../d7/d99/vmap4__extractor_2mpq__libmpq04_8h.html#a8d76af4bfff910da40b4f93a1c465744',1,'ArchiveSet:&#160;mpq_libmpq04.h']]],
-  ['areamaptype_18',['AreaMapType',['../dd/d23/structLoadedAreaData.html#a0ea8ea1ddb694a7e57c816f6b7d33ec6',1,'LoadedAreaData']]],
+  ['areamaptype_18',['AreaMapType',['../de/d5e/classGridTerrainData.html#a2222f6c180aae05c5e9120e6a8228018',1,'GridTerrainData']]],
   ['areatriggercontainer_19',['AreaTriggerContainer',['../d5/dfb/classObjectMgr.html#af80ae24d72e812e5f8fa1b94f0f3b41c',1,'ObjectMgr']]],
   ['areatriggerscriptcontainer_20',['AreaTriggerScriptContainer',['../d5/dfb/classObjectMgr.html#aeaee0ab1dce4fe75b5f54b7b5dc93df6',1,'ObjectMgr']]],
   ['areatriggerteleportcontainer_21',['AreaTriggerTeleportContainer',['../d5/dfb/classObjectMgr.html#a91e1b1e41ace1e1c7d701bebf6e078b0',1,'ObjectMgr']]],

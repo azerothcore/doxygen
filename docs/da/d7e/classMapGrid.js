@@ -23,7 +23,7 @@ var classMapGrid =
     [ "VisitCell", "da/d7e/classMapGrid.html#addd3c1c8a2093380c305d0d22daeb12a", null ],
     [ "_cells", "da/d7e/classMapGrid.html#a16f28e5c9a36112fa3abbad643240a54", null ],
     [ "_gridReference", "da/d7e/classMapGrid.html#ab06fea0242fc3c684fb5cd27ae7f7621", null ],
-    [ "_objectDataLoaded", "da/d7e/classMapGrid.html#a85662647a6c8320ac0f4f4ed64481f79", null ],
+    [ "_objectDataLoaded", "da/d7e/classMapGrid.html#ab6c6c17b1c327a13388b88538d0db8b4", null ],
     [ "_terrainData", "da/d7e/classMapGrid.html#a49b78d8d261ea47413f3000e1df7c4f0", null ],
     [ "_x", "da/d7e/classMapGrid.html#aac6ec5cd9e82da228cb04371dec1872e", null ],
     [ "_y", "da/d7e/classMapGrid.html#a330cfe87c547dcdb9cc8653e0b6ecdaf", null ]

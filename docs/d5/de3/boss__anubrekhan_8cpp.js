@@ -1,6 +1,7 @@
 var boss__anubrekhan_8cpp =
 [
     [ "boss_anubrekhan", "d4/d72/structboss__anubrekhan.html", "d4/d72/structboss__anubrekhan" ],
+    [ "at_anubrekhan_entrance", "de/d2f/classat__anubrekhan__entrance.html", "de/d2f/classat__anubrekhan__entrance" ],
     [ "GuardSays", "d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12", [
       [ "EMOTE_SPAWN", "d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed", null ],
       [ "EMOTE_SCARAB", "d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f", null ]

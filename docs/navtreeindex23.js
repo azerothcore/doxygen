@@ -1,9 +1,5 @@
 var NAVTREEINDEX23 =
 {
-"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a27dc74a7ca72691e25a0d6f5978057fb":[8,0,0,0,1,3,2,1,3,6,6,2],
-"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a28766e4b8f58571a428ba581037d6ed8":[8,0,0,0,1,3,2,1,3,6,6,6],
-"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a50de6b9989b59df9b7ab2dcde0c5592a":[8,0,0,0,1,3,2,1,3,6,6,0],
-"d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a61e900515aec51ba22cfdd63c1082fc7":[8,0,0,0,1,3,2,1,3,6,6,4],
 "d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6ac6009ed4080909bdd62ab6175ce26709":[8,0,0,0,1,3,2,1,3,6,6,3],
 "d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6addfe924b2f0ce0eceb2a811186f83825":[8,0,0,0,1,3,2,1,3,6,6,5],
 "d0/df1/boss__majordomo__executus_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6afb2f70eb1f6da7d3fde623dc94304bcd":[8,0,0,0,1,3,2,1,3,6,6,7],
@@ -65,13 +61,13 @@ var NAVTREEINDEX23 =
 "d0/df1/boss__majordomo__executus_8cpp.html#af60e00b78607064c5be6aa9397ea49c1affd3c84e0ccaed269d8341ed36866de5":[8,0,0,0,1,3,2,1,3,6,5,6],
 "d0/df2/instance__wailing__caverns_8cpp.html":[8,0,0,0,1,3,4,10,0],
 "d0/df2/instance__wailing__caverns_8cpp.html#a67427453c8ec357648c276eaed523225":[8,0,0,0,1,3,4,10,0,2],
-"d0/df2/structSummonPropertiesEntry.html":[7,0,4624],
-"d0/df2/structSummonPropertiesEntry.html#a24449c3e3fd89ae3dbe4be3f64248115":[7,0,4624,4],
-"d0/df2/structSummonPropertiesEntry.html#a4876df0f9a92e10634b7bc0b389ade00":[7,0,4624,1],
-"d0/df2/structSummonPropertiesEntry.html#a8b41ed573eae71196664a61bac83fe3e":[7,0,4624,2],
-"d0/df2/structSummonPropertiesEntry.html#aa1cbad19aaa973e21fdbd74cec5119f6":[7,0,4624,5],
-"d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d":[7,0,4624,0],
-"d0/df2/structSummonPropertiesEntry.html#ae0b89d5ae5f82b4f807a2f8dbbec351a":[7,0,4624,3],
+"d0/df2/structSummonPropertiesEntry.html":[7,0,4621],
+"d0/df2/structSummonPropertiesEntry.html#a24449c3e3fd89ae3dbe4be3f64248115":[7,0,4621,4],
+"d0/df2/structSummonPropertiesEntry.html#a4876df0f9a92e10634b7bc0b389ade00":[7,0,4621,1],
+"d0/df2/structSummonPropertiesEntry.html#a8b41ed573eae71196664a61bac83fe3e":[7,0,4621,2],
+"d0/df2/structSummonPropertiesEntry.html#aa1cbad19aaa973e21fdbd74cec5119f6":[7,0,4621,5],
+"d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d":[7,0,4621,0],
+"d0/df2/structSummonPropertiesEntry.html#ae0b89d5ae5f82b4f807a2f8dbbec351a":[7,0,4621,3],
 "d0/df3/BattlegroundEY_8h.html":[8,0,0,0,1,2,8,1,9],
 "d0/df3/BattlegroundEY_8h.html#a0249cc17563cf762e09fd2bb8edfe050":[8,0,0,0,1,2,8,1,9,6],
 "d0/df3/BattlegroundEY_8h.html#a0249cc17563cf762e09fd2bb8edfe050a0b0cce464621636a1dc97261dd901ca5":[8,0,0,0,1,2,8,1,9,6,4],
@@ -249,5 +245,9 @@ var NAVTREEINDEX23 =
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3a2e43192cc8f08bcd6f434cf032933cdb":[8,0,0,0,1,2,8,1,9,9,1],
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3a32661f0f356194241e2cc27357c5f249":[8,0,0,0,1,2,8,1,9,9,3],
 "d0/df3/BattlegroundEY_8h.html#afe12e9c84415caf455b17f632d6aeba3ae89c96248599408451ba22818a779a72":[8,0,0,0,1,2,8,1,9,9,0],
-"d0/df3/WeatherMgr_8h.html":[4,2,3]
+"d0/df3/WeatherMgr_8h.html":[4,2,3],
+"d0/df3/classspell__item__feast.html":[7,0,3462],
+"d0/df3/classspell__item__feast.html#a1e7e4137712fcaa378d1ac7ff1b0a6c7":[7,0,3462,2],
+"d0/df3/classspell__item__feast.html#a3ad488a1b6115bb1ec8cfe6717d3b4cf":[7,0,3462,0],
+"d0/df3/classspell__item__feast.html#addbe722d9f3727578f817789e3010bab":[7,0,3462,3]
 };

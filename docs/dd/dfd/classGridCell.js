@@ -6,6 +6,6 @@ var classGridCell =
     [ "RemoveFarVisibleObject", "dd/dfd/classGridCell.html#a8f76d2ad6abd96506d084a7e47bb8f6b", null ],
     [ "Visit", "dd/dfd/classGridCell.html#aa0c4e5dac57c41d8fce303fb943585a0", null ],
     [ "Visit", "dd/dfd/classGridCell.html#a8bc3a1bda26adb9a2e752afc0a7d56bd", null ],
-    [ "_farVisibleObjects", "dd/dfd/classGridCell.html#a2a331c36ea678eb0c9ca6d20b820428f", null ],
+    [ "_farVisibleObjects", "dd/dfd/classGridCell.html#a677679e8571d1619a646096fadd58f54", null ],
     [ "_gridObjects", "dd/dfd/classGridCell.html#ac5a741aebc11124aa228e5107e664335", null ]
 ];

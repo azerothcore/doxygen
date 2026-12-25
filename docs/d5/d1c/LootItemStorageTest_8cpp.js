@@ -18,6 +18,7 @@ var LootItemStorageTest_8cpp =
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#aa17b390fc5c419f24d5c27cb201a9558", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a1b0f382290d15aad1a17b5b8e9a5dc34", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#ab295f5d4b9b64a88b5979ba93cd8782a", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a2d5423908372d49f64458dd121cf0e4f", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#af58060bbe8342e53d5d882ab96203421", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a22f8fdf39966b8222f8e4c919ad58e52", null ]
 ];

@@ -114,7 +114,10 @@ $(document).ready(function(){initNavTree('d5/de3/boss__anubrekhan_8cpp.html','..
   <div class="headertitle"><div class="title">boss_anubrekhan.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">AreaTriggerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">naxxramas.h</a>&quot;</code><br />
 </div>
@@ -123,6 +126,8 @@ $(document).ready(function(){initNavTree('d5/de3/boss__anubrekhan_8cpp.html','..
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d72/structboss__anubrekhan.html">boss_anubrekhan</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d2f/classat__anubrekhan__entrance.html">at_anubrekhan_entrance</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -188,12 +193,12 @@ Variables</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed" name="a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed"></a>EMOTE_SPAWN&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f" name="a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f"></a>EMOTE_SCARAB&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed">EMOTE_SPAWN</a>                     = 1,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f">EMOTE_SCARAB</a>                    = 2</div>
-<div class="line"><span class="lineno">   34</span>};</div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f">EMOTE_SCARAB</a></div><div class="ttdeci">@ EMOTE_SCARAB</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:33</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed">EMOTE_SPAWN</a></div><div class="ttdeci">@ EMOTE_SPAWN</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:32</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed">EMOTE_SPAWN</a>                     = 1,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f">EMOTE_SCARAB</a>                    = 2</div>
+<div class="line"><span class="lineno">   37</span>};</div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12a268b84956ae24cf9c5237ba0a2850f8f">EMOTE_SCARAB</a></div><div class="ttdeci">@ EMOTE_SCARAB</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:36</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a36f4d95de326f7b4132b469869110c12ade276b5b81b86907f260bb442ccf97ed">EMOTE_SPAWN</a></div><div class="ttdeci">@ EMOTE_SPAWN</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:35</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -211,10 +216,10 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04" name="a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04"></a>ACHIEV_TIMED_START_EVENT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>{</div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04">ACHIEV_TIMED_START_EVENT</a>        = 9891</div>
-<div class="line"><span class="lineno">   48</span>};</div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04">ACHIEV_TIMED_START_EVENT</a></div><div class="ttdeci">@ ACHIEV_TIMED_START_EVENT</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:47</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   49</span>{</div>
+<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04">ACHIEV_TIMED_START_EVENT</a>        = 9891</div>
+<div class="line"><span class="lineno">   51</span>};</div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6ac3776ff6343c84361329e38055da04">ACHIEV_TIMED_START_EVENT</a></div><div class="ttdeci">@ ACHIEV_TIMED_START_EVENT</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:50</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -235,16 +240,16 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75" name="a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75"></a>SAY_SLAY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7" name="a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7"></a>EMOTE_LOCUST&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>{</div>
-<div class="line"><span class="lineno">   24</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                       = 0,</div>
-<div class="line"><span class="lineno">   25</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e">SAY_GREET</a>                       = 1,</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                        = 2,</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7">EMOTE_LOCUST</a>                    = 3</div>
-<div class="line"><span class="lineno">   28</span>};</div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:24</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e">SAY_GREET</a></div><div class="ttdeci">@ SAY_GREET</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:25</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7">EMOTE_LOCUST</a></div><div class="ttdeci">@ EMOTE_LOCUST</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:27</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:26</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>{</div>
+<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                       = 0,</div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e">SAY_GREET</a>                       = 1,</div>
+<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                        = 2,</div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7">EMOTE_LOCUST</a>                    = 3</div>
+<div class="line"><span class="lineno">   31</span>};</div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:27</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a78569ce7a1386704a7b7389d30d62d8e">SAY_GREET</a></div><div class="ttdeci">@ SAY_GREET</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:28</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a7d02805c6e8da030fdc84d7a5ff82ce7">EMOTE_LOCUST</a></div><div class="ttdeci">@ EMOTE_LOCUST</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:30</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a16774215bba3b38580ea51987d64cff1a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:29</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -266,18 +271,18 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354" name="a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354"></a>SPELL_SUMMON_CORPSE_SCARABS_10&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f" name="a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f"></a>SPELL_BERSERK&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63">SPELL_IMPALE</a>                    = 28783,</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea">SPELL_LOCUST_SWARM</a>              = 28785,</div>
-<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06">SPELL_SUMMON_CORPSE_SCARABS_5</a>   = 29105,</div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354">SPELL_SUMMON_CORPSE_SCARABS_10</a>  = 28864,</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f">SPELL_BERSERK</a>                   = 26662</div>
-<div class="line"><span class="lineno">   43</span>};</div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea">SPELL_LOCUST_SWARM</a></div><div class="ttdeci">@ SPELL_LOCUST_SWARM</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:39</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354">SPELL_SUMMON_CORPSE_SCARABS_10</a></div><div class="ttdeci">@ SPELL_SUMMON_CORPSE_SCARABS_10</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:41</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06">SPELL_SUMMON_CORPSE_SCARABS_5</a></div><div class="ttdeci">@ SPELL_SUMMON_CORPSE_SCARABS_5</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:40</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f">SPELL_BERSERK</a></div><div class="ttdeci">@ SPELL_BERSERK</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:42</div></div>
-<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63">SPELL_IMPALE</a></div><div class="ttdeci">@ SPELL_IMPALE</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:38</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>{</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63">SPELL_IMPALE</a>                    = 28783,</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea">SPELL_LOCUST_SWARM</a>              = 28785,</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06">SPELL_SUMMON_CORPSE_SCARABS_5</a>   = 29105,</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354">SPELL_SUMMON_CORPSE_SCARABS_10</a>  = 28864,</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f">SPELL_BERSERK</a>                   = 26662</div>
+<div class="line"><span class="lineno">   46</span>};</div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298ca7ee0412dfafd5522513ea342f68d55ea">SPELL_LOCUST_SWARM</a></div><div class="ttdeci">@ SPELL_LOCUST_SWARM</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:42</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caaa18a3d2bda4180be891955903884354">SPELL_SUMMON_CORPSE_SCARABS_10</a></div><div class="ttdeci">@ SPELL_SUMMON_CORPSE_SCARABS_10</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:44</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad547d87b58896f0fa2a58a0588a37c06">SPELL_SUMMON_CORPSE_SCARABS_5</a></div><div class="ttdeci">@ SPELL_SUMMON_CORPSE_SCARABS_5</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:43</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298cad7b3e50b45f9949cd0e4030ca19a6b4f">SPELL_BERSERK</a></div><div class="ttdeci">@ SPELL_BERSERK</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:45</div></div>
+<div class="ttc" id="aboss__anubrekhan_8cpp_html_a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63"><div class="ttname"><a href="../../d5/de3/boss__anubrekhan_8cpp.html#a5bd342133be8c2137b831460acc9298caed97c932510c91b6057175b2df166f63">SPELL_IMPALE</a></div><div class="ttdeci">@ SPELL_IMPALE</div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:41</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -296,13 +301,15 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  158</span>{</div>
-<div class="line"><span class="lineno">  159</span>    <a class="code hl_define" href="../../d6/d84/naxxramas_8h.html#ae92a677aa856251611b74f927f367b99">RegisterNaxxramasCreatureAI</a>(<a class="code hl_struct" href="../../d4/d72/structboss__anubrekhan.html">boss_anubrekhan</a>);</div>
-<div class="line"><span class="lineno">  160</span>}</div>
-<div class="ttc" id="anaxxramas_8h_html_ae92a677aa856251611b74f927f367b99"><div class="ttname"><a href="../../d6/d84/naxxramas_8h.html#ae92a677aa856251611b74f927f367b99">RegisterNaxxramasCreatureAI</a></div><div class="ttdeci">#define RegisterNaxxramasCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> naxxramas.h:334</div></div>
-<div class="ttc" id="astructboss__anubrekhan_html"><div class="ttname"><a href="../../d4/d72/structboss__anubrekhan.html">boss_anubrekhan</a></div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:57</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
+<div class="line"><span class="lineno">  167</span>    <a class="code hl_define" href="../../d6/d84/naxxramas_8h.html#ae92a677aa856251611b74f927f367b99">RegisterNaxxramasCreatureAI</a>(<a class="code hl_struct" href="../../d4/d72/structboss__anubrekhan.html">boss_anubrekhan</a>);</div>
+<div class="line"><span class="lineno">  168</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../de/d2f/classat__anubrekhan__entrance.html">at_anubrekhan_entrance</a>();</div>
+<div class="line"><span class="lineno">  169</span>}</div>
+<div class="ttc" id="aclassat__anubrekhan__entrance_html"><div class="ttname"><a href="../../de/d2f/classat__anubrekhan__entrance.html">at_anubrekhan_entrance</a></div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:148</div></div>
+<div class="ttc" id="anaxxramas_8h_html_ae92a677aa856251611b74f927f367b99"><div class="ttname"><a href="../../d6/d84/naxxramas_8h.html#ae92a677aa856251611b74f927f367b99">RegisterNaxxramasCreatureAI</a></div><div class="ttdeci">#define RegisterNaxxramasCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> naxxramas.h:340</div></div>
+<div class="ttc" id="astructboss__anubrekhan_html"><div class="ttname"><a href="../../d4/d72/structboss__anubrekhan.html">boss_anubrekhan</a></div><div class="ttdef"><b>Definition</b> boss_anubrekhan.cpp:60</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00334">RegisterNaxxramasCreatureAI</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00340">RegisterNaxxramasCreatureAI</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00182">AddNorthrendScripts()</a>.</p>
 
@@ -325,13 +332,13 @@ Variables</h2></td></tr>
 <div class="line">    { 3299.086f, -3450.929f, 287.077f, 3.999f },</div>
 <div class="line">    { 3331.217f, -3476.607f, 287.074f, 3.269f }</div>
 <div class="line">}</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   50</span>                                       {</div>
-<div class="line"><span class="lineno">   51</span>    { 3299.732f, -3502.489f, 287.077f, 2.378f },</div>
-<div class="line"><span class="lineno">   52</span>    { 3299.086f, -3450.929f, 287.077f, 3.999f },</div>
-<div class="line"><span class="lineno">   53</span>    { 3331.217f, -3476.607f, 287.074f, 3.269f }</div>
-<div class="line"><span class="lineno">   54</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   53</span>                                       {</div>
+<div class="line"><span class="lineno">   54</span>    { 3299.732f, -3502.489f, 287.077f, 2.378f },</div>
+<div class="line"><span class="lineno">   55</span>    { 3299.086f, -3450.929f, 287.077f, 3.999f },</div>
+<div class="line"><span class="lineno">   56</span>    { 3331.217f, -3476.607f, 287.074f, 3.269f }</div>
+<div class="line"><span class="lineno">   57</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00111">boss_anubrekhan::JustEngagedWith()</a>, and <a class="el" href="../../#l00060">boss_anubrekhan::SummonCryptGuards()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00114">boss_anubrekhan::JustEngagedWith()</a>, and <a class="el" href="../../#l00063">boss_anubrekhan::SummonCryptGuards()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +348,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_d398bc29d4ac2bbbb9d86fcdd4564fe5.html">Naxxramas</a></li><li class="navelem"><a class="el" href="../../d5/de3/boss__anubrekhan_8cpp.html">boss_anubrekhan.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:58:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

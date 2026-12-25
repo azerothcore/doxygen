@@ -156,10 +156,16 @@ Functions</h2></td></tr>
 <tr class="separator:a60a37d6951b32463ccf8a08c36c75c8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8d72ade3964ce88b41b555a5c0a63c4b" id="r_a8d72ade3964ce88b41b555a5c0a63c4b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d90/VehicleSeatChecksTest_8cpp.html#a8d72ade3964ce88b41b555a5c0a63c4b">TEST_F</a> (VehicleSeatChecksTest, DismissKeepsDriverInSeatWithoutExit)</td></tr>
 <tr class="separator:a8d72ade3964ce88b41b555a5c0a63c4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fdc78db2301d98e50693c36d370cea8" id="r_a2fdc78db2301d98e50693c36d370cea8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d90/VehicleSeatChecksTest_8cpp.html#a2fdc78db2301d98e50693c36d370cea8">TEST_F</a> (VehicleSeatChecksTest, DriverEjectsPassengerFromEjectableSeat)</td></tr>
+<tr class="separator:a2fdc78db2301d98e50693c36d370cea8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc1f6901f28226e68b2d4e5e66f7c657" id="r_afc1f6901f28226e68b2d4e5e66f7c657"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d90/VehicleSeatChecksTest_8cpp.html#afc1f6901f28226e68b2d4e5e66f7c657">TEST_F</a> (VehicleSeatChecksTest, DriverEjectsPassengerOfAccessory)</td></tr>
+<tr class="separator:afc1f6901f28226e68b2d4e5e66f7c657"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6f1308b26af5d3dbbbc440d5f42bfa9" id="r_ae6f1308b26af5d3dbbbc440d5f42bfa9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d90/VehicleSeatChecksTest_8cpp.html#ae6f1308b26af5d3dbbbc440d5f42bfa9">TEST_F</a> (VehicleSeatChecksTest, CreatureVehicleHasDbcTurnAndPitchRate)</td></tr>
+<tr class="separator:ae6f1308b26af5d3dbbbc440d5f42bfa9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a2af4e2b9881d76316e8709664360bcec" name="a2af4e2b9881d76316e8709664360bcec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2af4e2b9881d76316e8709664360bcec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2af4e2b9881d76316e8709664360bcec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -183,29 +189,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  430</span>{</div>
-<div class="line"><span class="lineno">  431</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9871, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  432</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  433</span> </div>
-<div class="line"><span class="lineno">  434</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, 1);</div>
-<div class="line"><span class="lineno">  435</span> </div>
-<div class="line"><span class="lineno">  436</span>    EXPECT_FALSE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_function" href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">HasMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
-<div class="line"><span class="lineno">  437</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(0), _player);</div>
-<div class="line"><span class="lineno">  438</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  467</span>{</div>
+<div class="line"><span class="lineno">  468</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9871, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  469</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  470</span> </div>
+<div class="line"><span class="lineno">  471</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, 1);</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>    EXPECT_FALSE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_function" href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">HasMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
+<div class="line"><span class="lineno">  474</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(0), _player);</div>
+<div class="line"><span class="lineno">  475</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ONTRANSPORT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:382</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:123</div></div>
 <div class="ttc" id="aclassTestCreature_html"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html">TestCreature</a></div><div class="ttdef"><b>Definition</b> TestCreature.h:36</div></div>
-<div class="ttc" id="aclassUnit_html_ae54fce65a1c084c982043777288895ec"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">Unit::GetVehicleKit</a></div><div class="ttdeci">Vehicle * GetVehicleKit() const</div><div class="ttdef"><b>Definition</b> Unit.h:1964</div></div>
+<div class="ttc" id="aclassUnit_html_ae54fce65a1c084c982043777288895ec"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">Unit::GetVehicleKit</a></div><div class="ttdeci">Vehicle * GetVehicleKit() const</div><div class="ttdef"><b>Definition</b> Unit.h:1971</div></div>
 <div class="ttc" id="aclassVehicle_html_a250a3ae75407ecbf79d3235a9c56679f"><div class="ttname"><a href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">Vehicle::GetPassenger</a></div><div class="ttdeci">Unit * GetPassenger(int8 seatId) const</div><div class="ttdef"><b>Definition</b> Vehicle.cpp:324</div></div>
-<div class="ttc" id="aclassWorldObject_html_ad7f9a1627d3568f34c381027145f39ee"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">WorldObject::m_movementInfo</a></div><div class="ttdeci">MovementInfo m_movementInfo</div><div class="ttdef"><b>Definition</b> Object.h:713</div></div>
-<div class="ttc" id="astructMovementInfo_html_ad9571cb899d58cc60fbe2412be79116e"><div class="ttname"><a href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">MovementInfo::HasMovementFlag</a></div><div class="ttdeci">bool HasMovementFlag(uint32 flag) const</div><div class="ttdef"><b>Definition</b> Object.h:355</div></div>
+<div class="ttc" id="aclassWorldObject_html_ad7f9a1627d3568f34c381027145f39ee"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">WorldObject::m_movementInfo</a></div><div class="ttdeci">MovementInfo m_movementInfo</div><div class="ttdef"><b>Definition</b> Object.h:712</div></div>
+<div class="ttc" id="astructMovementInfo_html_ad9571cb899d58cc60fbe2412be79116e"><div class="ttname"><a href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">MovementInfo::HasMovementFlag</a></div><div class="ttdeci">bool HasMovementFlag(uint32 flag) const</div><div class="ttdef"><b>Definition</b> Object.h:354</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, <a class="el" href="../../#l01964">Unit::GetVehicleKit()</a>, <a class="el" href="../../#l00355">MovementInfo::HasMovementFlag()</a>, <a class="el" href="../../#l00713">WorldObject::m_movementInfo</a>, and <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, <a class="el" href="../../#l01971">Unit::GetVehicleKit()</a>, <a class="el" href="../../#l00354">MovementInfo::HasMovementFlag()</a>, <a class="el" href="../../#l00712">WorldObject::m_movementInfo</a>, and <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>.</p>
 
 </div>
 </div>
 <a id="acc2cf56f1a9b577ae27ee635b511c054" name="acc2cf56f1a9b577ae27ee635b511c054"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acc2cf56f1a9b577ae27ee635b511c054">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acc2cf56f1a9b577ae27ee635b511c054">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -229,26 +235,71 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  443</span>{</div>
-<div class="line"><span class="lineno">  444</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9872, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  445</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  446</span>    Drive(vehicle);</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, 1);</div>
-<div class="line"><span class="lineno">  449</span> </div>
-<div class="line"><span class="lineno">  450</span>    EXPECT_FALSE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_function" href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">HasMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
-<div class="line"><span class="lineno">  451</span>    EXPECT_TRUE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">transport</a>.<a class="code hl_variable" href="../../d2/d70/structMovementInfo_1_1TransportInfo.html#ac115013e34f67bc1444fef4fc96c843e">guid</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>());</div>
-<div class="line"><span class="lineno">  452</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  480</span>{</div>
+<div class="line"><span class="lineno">  481</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9872, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  482</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  483</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  484</span> </div>
+<div class="line"><span class="lineno">  485</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, 1);</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    EXPECT_FALSE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_function" href="../../d2/dd1/structMovementInfo.html#ad9571cb899d58cc60fbe2412be79116e">HasMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_TRUE(vehicle-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ad7f9a1627d3568f34c381027145f39ee">m_movementInfo</a>.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">transport</a>.<a class="code hl_variable" href="../../d2/d70/structMovementInfo_1_1TransportInfo.html#ac115013e34f67bc1444fef4fc96c843e">guid</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>());</div>
+<div class="line"><span class="lineno">  489</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html_a32695a11f47a244236e7bce277fcf3a8"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">ObjectGuid::IsEmpty</a></div><div class="ttdeci">bool IsEmpty() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:165</div></div>
-<div class="ttc" id="astructMovementInfo_1_1TransportInfo_html_ac115013e34f67bc1444fef4fc96c843e"><div class="ttname"><a href="../../d2/d70/structMovementInfo_1_1TransportInfo.html#ac115013e34f67bc1444fef4fc96c843e">MovementInfo::TransportInfo::guid</a></div><div class="ttdeci">ObjectGuid guid</div><div class="ttdef"><b>Definition</b> Object.h:317</div></div>
+<div class="ttc" id="astructMovementInfo_1_1TransportInfo_html_ac115013e34f67bc1444fef4fc96c843e"><div class="ttname"><a href="../../d2/d70/structMovementInfo_1_1TransportInfo.html#ac115013e34f67bc1444fef4fc96c843e">MovementInfo::TransportInfo::guid</a></div><div class="ttdeci">ObjectGuid guid</div><div class="ttdef"><b>Definition</b> Object.h:316</div></div>
 <div class="ttc" id="astructMovementInfo_html_ac2b0f738ec695f4c9f032daad3e1f041"><div class="ttname"><a href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">MovementInfo::transport</a></div><div class="ttdeci">struct MovementInfo::TransportInfo transport</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00317">MovementInfo::TransportInfo::guid</a>, <a class="el" href="../../#l00355">MovementInfo::HasMovementFlag()</a>, <a class="el" href="../../#l00165">ObjectGuid::IsEmpty()</a>, <a class="el" href="../../#l00713">WorldObject::m_movementInfo</a>, <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>, and <a class="el" href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">MovementInfo::transport</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, <a class="el" href="../../#l00316">MovementInfo::TransportInfo::guid</a>, <a class="el" href="../../#l00354">MovementInfo::HasMovementFlag()</a>, <a class="el" href="../../#l00165">ObjectGuid::IsEmpty()</a>, <a class="el" href="../../#l00712">WorldObject::m_movementInfo</a>, <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>, and <a class="el" href="../../d2/dd1/structMovementInfo.html#ac2b0f738ec695f4c9f032daad3e1f041">MovementInfo::transport</a>.</p>
+
+</div>
+</div>
+<a id="ae6f1308b26af5d3dbbbc440d5f42bfa9" name="ae6f1308b26af5d3dbbbc440d5f42bfa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6f1308b26af5d3dbbbc440d5f42bfa9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">VehicleSeatChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CreatureVehicleHasDbcTurnAndPitchRate&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  577</span>{</div>
+<div class="line"><span class="lineno">  578</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9880, TEST_EJECT_CARRIER_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  579</span> </div>
+<div class="line"><span class="lineno">  580</span>    EXPECT_FLOAT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">GetSpeed</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4a6b955cd0b06dc21205ec64d584ef8030">MOVE_TURN_RATE</a>), 1.309f);</div>
+<div class="line"><span class="lineno">  581</span>    EXPECT_FLOAT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">GetSpeed</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4ad9dd31fe1378cb19effdebc3b51bbe08">MOVE_PITCH_RATE</a>), 1.047f);</div>
+<div class="line"><span class="lineno">  582</span> </div>
+<div class="line"><span class="lineno">  583</span>    <span class="comment">// A player that becomes a vehicle keeps the rates of a player</span></div>
+<div class="line"><span class="lineno">  584</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> playerTurnRate = _player-&gt;GetSpeed(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4a6b955cd0b06dc21205ec64d584ef8030">MOVE_TURN_RATE</a>);</div>
+<div class="line"><span class="lineno">  585</span>    ASSERT_TRUE(_player-&gt;CreateVehicleKit(TEST_EJECT_CARRIER_ID, 0));</div>
+<div class="line"><span class="lineno">  586</span>    EXPECT_FLOAT_EQ(_player-&gt;GetSpeed(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4a6b955cd0b06dc21205ec64d584ef8030">MOVE_TURN_RATE</a>), playerTurnRate);</div>
+<div class="line"><span class="lineno">  587</span>    _player-&gt;RemoveVehicleKit();</div>
+<div class="line"><span class="lineno">  588</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_af91f7580a89722b7dc45a018bb46fce4a6b955cd0b06dc21205ec64d584ef8030"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4a6b955cd0b06dc21205ec64d584ef8030">MOVE_TURN_RATE</a></div><div class="ttdeci">@ MOVE_TURN_RATE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:362</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_af91f7580a89722b7dc45a018bb46fce4ad9dd31fe1378cb19effdebc3b51bbe08"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#af91f7580a89722b7dc45a018bb46fce4ad9dd31fe1378cb19effdebc3b51bbe08">MOVE_PITCH_RATE</a></div><div class="ttdeci">@ MOVE_PITCH_RATE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:365</div></div>
+<div class="ttc" id="aclassUnit_html_a1aa013dc05741dbd3bc5a13aca1f54df"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1aa013dc05741dbd3bc5a13aca1f54df">Unit::GetSpeed</a></div><div class="ttdeci">float GetSpeed(UnitMoveType mtype) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:11335</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l11335">Unit::GetSpeed()</a>, <a class="el" href="../../#l00365">MOVE_PITCH_RATE</a>, and <a class="el" href="../../#l00362">MOVE_TURN_RATE</a>.</p>
 
 </div>
 </div>
 <a id="a8d72ade3964ce88b41b555a5c0a63c4b" name="a8d72ade3964ce88b41b555a5c0a63c4b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d72ade3964ce88b41b555a5c0a63c4b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d72ade3964ce88b41b555a5c0a63c4b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -272,23 +323,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  485</span>{</div>
-<div class="line"><span class="lineno">  486</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9874, TEST_NO_EXIT_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  487</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  488</span>    Drive(vehicle);</div>
-<div class="line"><span class="lineno">  489</span> </div>
-<div class="line"><span class="lineno">  490</span>    SendDismiss(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), vehicle);</div>
-<div class="line"><span class="lineno">  491</span> </div>
-<div class="line"><span class="lineno">  492</span>    EXPECT_EQ(_player-&gt;GetVehicleBase(), vehicle);</div>
-<div class="line"><span class="lineno">  493</span>}</div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:121</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  522</span>{</div>
+<div class="line"><span class="lineno">  523</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9874, TEST_NO_EXIT_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  524</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  525</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  526</span> </div>
+<div class="line"><span class="lineno">  527</span>    SendDismiss(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), vehicle);</div>
+<div class="line"><span class="lineno">  528</span> </div>
+<div class="line"><span class="lineno">  529</span>    EXPECT_EQ(_player-&gt;GetVehicleBase(), vehicle);</div>
+<div class="line"><span class="lineno">  530</span>}</div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
 
 </div>
 </div>
 <a id="a60a37d6951b32463ccf8a08c36c75c8e" name="a60a37d6951b32463ccf8a08c36c75c8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a60a37d6951b32463ccf8a08c36c75c8e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a60a37d6951b32463ccf8a08c36c75c8e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -312,24 +363,120 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  470</span>{</div>
-<div class="line"><span class="lineno">  471</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9873, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  472</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  473</span>    Drive(vehicle);</div>
-<div class="line"><span class="lineno">  474</span> </div>
-<div class="line"><span class="lineno">  475</span>    SendDismiss(_player-&gt;GetGUID(), vehicle);</div>
-<div class="line"><span class="lineno">  476</span>    EXPECT_EQ(_player-&gt;GetVehicleBase(), vehicle);</div>
-<div class="line"><span class="lineno">  477</span> </div>
-<div class="line"><span class="lineno">  478</span>    SendDismiss(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), vehicle);</div>
-<div class="line"><span class="lineno">  479</span>    EXPECT_EQ(_player-&gt;GetVehicle(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  480</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  507</span>{</div>
+<div class="line"><span class="lineno">  508</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9873, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  509</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  510</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  511</span> </div>
+<div class="line"><span class="lineno">  512</span>    SendDismiss(_player-&gt;GetGUID(), vehicle);</div>
+<div class="line"><span class="lineno">  513</span>    EXPECT_EQ(_player-&gt;GetVehicleBase(), vehicle);</div>
+<div class="line"><span class="lineno">  514</span> </div>
+<div class="line"><span class="lineno">  515</span>    SendDismiss(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), vehicle);</div>
+<div class="line"><span class="lineno">  516</span>    EXPECT_EQ(_player-&gt;GetVehicle(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  517</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
+
+</div>
+</div>
+<a id="a2fdc78db2301d98e50693c36d370cea8" name="a2fdc78db2301d98e50693c36d370cea8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fdc78db2301d98e50693c36d370cea8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">VehicleSeatChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DriverEjectsPassengerFromEjectableSeat&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  535</span>{</div>
+<div class="line"><span class="lineno">  536</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9875, TEST_EJECT_CARRIER_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  537</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* passenger = Spawn(9876, TEST_CLICK_ENTRY, VehiclePos);</div>
+<div class="line"><span class="lineno">  538</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  539</span>    Board(passenger, vehicle, 1);</div>
+<div class="line"><span class="lineno">  540</span> </div>
+<div class="line"><span class="lineno">  541</span>    <span class="comment">// Seated on the vehicle without moving it</span></div>
+<div class="line"><span class="lineno">  542</span>    SendEject(passenger);</div>
+<div class="line"><span class="lineno">  543</span>    EXPECT_EQ(passenger-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a49c625cae45ad90bb1bcddec39b5b388">GetVehicleBase</a>(), vehicle);</div>
+<div class="line"><span class="lineno">  544</span> </div>
+<div class="line"><span class="lineno">  545</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  546</span>    SendEject(_player);</div>
+<div class="line"><span class="lineno">  547</span>    EXPECT_EQ(_player-&gt;GetVehicleBase(), vehicle);</div>
+<div class="line"><span class="lineno">  548</span> </div>
+<div class="line"><span class="lineno">  549</span>    SendEject(passenger);</div>
+<div class="line"><span class="lineno">  550</span>    EXPECT_EQ(passenger-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0839378167049038c2857252d3b14738">GetVehicle</a>(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  551</span>}</div>
+<div class="ttc" id="aclassUnit_html_a0839378167049038c2857252d3b14738"><div class="ttname"><a href="../../df/dd9/classUnit.html#a0839378167049038c2857252d3b14738">Unit::GetVehicle</a></div><div class="ttdeci">Vehicle * GetVehicle() const</div><div class="ttdef"><b>Definition</b> Unit.h:1972</div></div>
+<div class="ttc" id="aclassUnit_html_a49c625cae45ad90bb1bcddec39b5b388"><div class="ttname"><a href="../../df/dd9/classUnit.html#a49c625cae45ad90bb1bcddec39b5b388">Unit::GetVehicleBase</a></div><div class="ttdeci">Unit * GetVehicleBase() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:15137</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01972">Unit::GetVehicle()</a>, and <a class="el" href="../../#l15137">Unit::GetVehicleBase()</a>.</p>
+
+</div>
+</div>
+<a id="afc1f6901f28226e68b2d4e5e66f7c657" name="afc1f6901f28226e68b2d4e5e66f7c657"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc1f6901f28226e68b2d4e5e66f7c657">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">VehicleSeatChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DriverEjectsPassengerOfAccessory&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  556</span>{</div>
+<div class="line"><span class="lineno">  557</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9877, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  558</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  559</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  560</span> </div>
+<div class="line"><span class="lineno">  561</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* accessory = SpawnVehicle(9878, TEST_EJECT_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* passenger = Spawn(9879, TEST_CLICK_ENTRY, VehiclePos);</div>
+<div class="line"><span class="lineno">  563</span>    Board(passenger, accessory, 0);</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    SendEject(passenger);</div>
+<div class="line"><span class="lineno">  566</span>    EXPECT_EQ(passenger-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a49c625cae45ad90bb1bcddec39b5b388">GetVehicleBase</a>(), accessory);</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    Board(accessory, vehicle, 1);</div>
+<div class="line"><span class="lineno">  569</span>    SendEject(passenger);</div>
+<div class="line"><span class="lineno">  570</span>    EXPECT_EQ(passenger-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0839378167049038c2857252d3b14738">GetVehicle</a>(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  571</span>    EXPECT_EQ(accessory-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a49c625cae45ad90bb1bcddec39b5b388">GetVehicleBase</a>(), vehicle);</div>
+<div class="line"><span class="lineno">  572</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01972">Unit::GetVehicle()</a>, and <a class="el" href="../../#l15137">Unit::GetVehicleBase()</a>.</p>
 
 </div>
 </div>
 <a id="a196eb8892718d38dc9b23ab56d15212e" name="a196eb8892718d38dc9b23ab56d15212e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a196eb8892718d38dc9b23ab56d15212e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a196eb8892718d38dc9b23ab56d15212e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -353,23 +500,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  378</span>{</div>
-<div class="line"><span class="lineno">  379</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9866, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  380</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  381</span>    Drive(vehicle);</div>
-<div class="line"><span class="lineno">  382</span> </div>
-<div class="line"><span class="lineno">  383</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>, vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 1);</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(1), _player);</div>
-<div class="line"><span class="lineno">  386</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  415</span>{</div>
+<div class="line"><span class="lineno">  416</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9866, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  417</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  418</span>    Drive(vehicle);</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    SendChangeSeats(vehicle, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>, vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 1);</div>
+<div class="line"><span class="lineno">  421</span> </div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(1), _player);</div>
+<div class="line"><span class="lineno">  423</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a></div><div class="ttdeci">@ MOVEMENTFLAG_NONE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:372</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, <a class="el" href="../../#l01964">Unit::GetVehicleKit()</a>, and <a class="el" href="../../#l00372">MOVEMENTFLAG_NONE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, <a class="el" href="../../#l01971">Unit::GetVehicleKit()</a>, and <a class="el" href="../../#l00372">MOVEMENTFLAG_NONE</a>.</p>
 
 </div>
 </div>
 <a id="a512b7e279a18789e8363f20cfbfd55a1" name="a512b7e279a18789e8363f20cfbfd55a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a512b7e279a18789e8363f20cfbfd55a1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a512b7e279a18789e8363f20cfbfd55a1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -393,25 +540,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  457</span>{</div>
-<div class="line"><span class="lineno">  458</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(_player, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>);</div>
-<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba852f3bae098bf63de6ab9a8ffdb82c1d">CMSG_MOVE_NOT_ACTIVE_MOVER</a>, 64);</div>
-<div class="line"><span class="lineno">  460</span>    _player-&gt;GetSession()-&gt;WriteMovementInfo(&amp;packet, &amp;mi);</div>
-<div class="line"><span class="lineno">  461</span>    _player-&gt;GetSession()-&gt;HandleMoveNotActiveMover(packet);</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>    EXPECT_FALSE(_player-&gt;m_movementInfo.HasMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
-<div class="line"><span class="lineno">  464</span>    EXPECT_TRUE(_player-&gt;m_movementInfo.transport.guid.IsEmpty());</div>
-<div class="line"><span class="lineno">  465</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  494</span>{</div>
+<div class="line"><span class="lineno">  495</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(_player, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>);</div>
+<div class="line"><span class="lineno">  496</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba852f3bae098bf63de6ab9a8ffdb82c1d">CMSG_MOVE_NOT_ACTIVE_MOVER</a>, 64);</div>
+<div class="line"><span class="lineno">  497</span>    _player-&gt;GetSession()-&gt;WriteMovementInfo(&amp;packet, &amp;mi);</div>
+<div class="line"><span class="lineno">  498</span>    _player-&gt;GetSession()-&gt;HandleMoveNotActiveMover(packet);</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    EXPECT_FALSE(_player-&gt;m_movementInfo.HasMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4e14e61d036d1d8edeb90a5bae80c7e1">MOVEMENTFLAG_ONTRANSPORT</a>));</div>
+<div class="line"><span class="lineno">  501</span>    EXPECT_TRUE(_player-&gt;m_movementInfo.transport.guid.IsEmpty());</div>
+<div class="line"><span class="lineno">  502</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba852f3bae098bf63de6ab9a8ffdb82c1d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba852f3bae098bf63de6ab9a8ffdb82c1d">CMSG_MOVE_NOT_ACTIVE_MOVER</a></div><div class="ttdeci">@ CMSG_MOVE_NOT_ACTIVE_MOVER</div><div class="ttdef"><b>Definition</b> Opcodes.h:751</div></div>
-<div class="ttc" id="astructMovementInfo_html"><div class="ttname"><a href="../../d2/dd1/structMovementInfo.html">MovementInfo</a></div><div class="ttdef"><b>Definition</b> Object.h:297</div></div>
+<div class="ttc" id="astructMovementInfo_html"><div class="ttname"><a href="../../d2/dd1/structMovementInfo.html">MovementInfo</a></div><div class="ttdef"><b>Definition</b> Object.h:296</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00751">CMSG_MOVE_NOT_ACTIVE_MOVER</a>, and <a class="el" href="../../#l00382">MOVEMENTFLAG_ONTRANSPORT</a>.</p>
 
 </div>
 </div>
 <a id="a135c2e45ca46a77544ec1ca3e321bf3c" name="a135c2e45ca46a77544ec1ca3e321bf3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a135c2e45ca46a77544ec1ca3e321bf3c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a135c2e45ca46a77544ec1ca3e321bf3c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -435,24 +582,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  391</span>{</div>
-<div class="line"><span class="lineno">  392</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9867, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  393</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  394</span> </div>
-<div class="line"><span class="lineno">  395</span>    SendSwitchSeat(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 2);</div>
-<div class="line"><span class="lineno">  396</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(0), _player);</div>
-<div class="line"><span class="lineno">  397</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(2), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  398</span> </div>
-<div class="line"><span class="lineno">  399</span>    SendSwitchSeat(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 1);</div>
-<div class="line"><span class="lineno">  400</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(1), _player);</div>
-<div class="line"><span class="lineno">  401</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  428</span>{</div>
+<div class="line"><span class="lineno">  429</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9867, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  430</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  431</span> </div>
+<div class="line"><span class="lineno">  432</span>    SendSwitchSeat(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 2);</div>
+<div class="line"><span class="lineno">  433</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(0), _player);</div>
+<div class="line"><span class="lineno">  434</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(2), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>    SendSwitchSeat(vehicle-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 1);</div>
+<div class="line"><span class="lineno">  437</span>    EXPECT_EQ(vehicle-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae54fce65a1c084c982043777288895ec">GetVehicleKit</a>()-&gt;<a class="code hl_function" href="../../dc/d23/classVehicle.html#a250a3ae75407ecbf79d3235a9c56679f">GetPassenger</a>(1), _player);</div>
+<div class="line"><span class="lineno">  438</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, and <a class="el" href="../../#l01964">Unit::GetVehicleKit()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00324">Vehicle::GetPassenger()</a>, and <a class="el" href="../../#l01971">Unit::GetVehicleKit()</a>.</p>
 
 </div>
 </div>
 <a id="a2edf51fd48996211cd9db39be6eb4754" name="a2edf51fd48996211cd9db39be6eb4754"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2edf51fd48996211cd9db39be6eb4754">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2edf51fd48996211cd9db39be6eb4754">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -476,36 +623,36 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  406</span>{</div>
-<div class="line"><span class="lineno">  407</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9868, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  408</span>    Board(_player, vehicle, 0);</div>
-<div class="line"><span class="lineno">  409</span> </div>
-<div class="line"><span class="lineno">  410</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* other = SpawnVehicle(9869, TEST_VEHICLE_ID, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(VehiclePos.GetPositionX() + 100.0f,</div>
-<div class="line"><span class="lineno">  411</span>        VehiclePos.GetPositionY(), VehiclePos.GetPositionZ()));</div>
-<div class="line"><span class="lineno">  412</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> otherClicks = 0;</div>
-<div class="line"><span class="lineno">  413</span>    other-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a46f2520f25c51c18ee7ff7d4eed4c7dc">AIM_Initialize</a>(<span class="keyword">new</span> SpellClickSpyAI(other, otherClicks));</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    SendSwitchSeat(other-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 0);</div>
-<div class="line"><span class="lineno">  416</span>    EXPECT_EQ(otherClicks, 0u);</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    <span class="comment">// A turret riding on the player&#39;s vehicle</span></div>
-<div class="line"><span class="lineno">  419</span>    _accessory = SpawnVehicle(9870, TEST_VEHICLE_ID, VehiclePos);</div>
-<div class="line"><span class="lineno">  420</span>    _accessory-&gt;AIM_Initialize(<span class="keyword">new</span> SpellClickSpyAI(_accessory, _clicks));</div>
-<div class="line"><span class="lineno">  421</span>    Board(_accessory, vehicle, 1);</div>
-<div class="line"><span class="lineno">  422</span> </div>
-<div class="line"><span class="lineno">  423</span>    SendSwitchSeat(_accessory-&gt;GetGUID(), 0);</div>
-<div class="line"><span class="lineno">  424</span>    EXPECT_EQ(_clicks, 1u);</div>
-<div class="line"><span class="lineno">  425</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  443</span>{</div>
+<div class="line"><span class="lineno">  444</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* vehicle = SpawnVehicle(9868, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  445</span>    Board(_player, vehicle, 0);</div>
+<div class="line"><span class="lineno">  446</span> </div>
+<div class="line"><span class="lineno">  447</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* other = SpawnVehicle(9869, TEST_VEHICLE_ID, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(VehiclePos.GetPositionX() + 100.0f,</div>
+<div class="line"><span class="lineno">  448</span>        VehiclePos.GetPositionY(), VehiclePos.GetPositionZ()));</div>
+<div class="line"><span class="lineno">  449</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> otherClicks = 0;</div>
+<div class="line"><span class="lineno">  450</span>    other-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a46f2520f25c51c18ee7ff7d4eed4c7dc">AIM_Initialize</a>(<span class="keyword">new</span> SpellClickSpyAI(other, otherClicks));</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    SendSwitchSeat(other-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 0);</div>
+<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(otherClicks, 0u);</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>    <span class="comment">// A turret riding on the player&#39;s vehicle</span></div>
+<div class="line"><span class="lineno">  456</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* accessory = SpawnVehicle(9870, TEST_VEHICLE_ID, VehiclePos);</div>
+<div class="line"><span class="lineno">  457</span>    accessory-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a46f2520f25c51c18ee7ff7d4eed4c7dc">AIM_Initialize</a>(<span class="keyword">new</span> SpellClickSpyAI(accessory, _clicks));</div>
+<div class="line"><span class="lineno">  458</span>    Board(accessory, vehicle, 1);</div>
+<div class="line"><span class="lineno">  459</span> </div>
+<div class="line"><span class="lineno">  460</span>    SendSwitchSeat(accessory-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), 0);</div>
+<div class="line"><span class="lineno">  461</span>    EXPECT_EQ(_clicks, 1u);</div>
+<div class="line"><span class="lineno">  462</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aclassCreature_html_a46f2520f25c51c18ee7ff7d4eed4c7dc"><div class="ttname"><a href="../../db/dd5/classCreature.html#a46f2520f25c51c18ee7ff7d4eed4c7dc">Creature::AIM_Initialize</a></div><div class="ttdeci">bool AIM_Initialize(CreatureAI *ai=nullptr)</div><div class="ttdef"><b>Definition</b> Creature.cpp:1126</div></div>
+<div class="ttc" id="aclassCreature_html_a46f2520f25c51c18ee7ff7d4eed4c7dc"><div class="ttname"><a href="../../db/dd5/classCreature.html#a46f2520f25c51c18ee7ff7d4eed4c7dc">Creature::AIM_Initialize</a></div><div class="ttdeci">bool AIM_Initialize(CreatureAI *ai=nullptr)</div><div class="ttdef"><b>Definition</b> Creature.cpp:1129</div></div>
 <div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01126">Creature::AIM_Initialize()</a>, and <a class="el" href="../../#l00121">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01129">Creature::AIM_Initialize()</a>, and <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
 
 </div>
 </div>
 <a id="aa4fb782e5bcebe8a201dfdab59cb9b89" name="aa4fb782e5bcebe8a201dfdab59cb9b89"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa4fb782e5bcebe8a201dfdab59cb9b89">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4fb782e5bcebe8a201dfdab59cb9b89">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -529,27 +676,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  348</span>{</div>
-<div class="line"><span class="lineno">  349</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* drake = SpawnClickable(9864, VehiclePos);</div>
-<div class="line"><span class="lineno">  350</span>    drake-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a585c0587bf93911ef964892c82b82172">SetUnitFlag2</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>);</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>    SendSpellClick(drake-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  353</span>    EXPECT_EQ(_clicks, 0u);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    drake-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a999bdc0f7dfd67915713460cf0e451bd">RemoveUnitFlag2</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>);</div>
-<div class="line"><span class="lineno">  356</span>    SendSpellClick(drake-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  357</span>    EXPECT_EQ(_clicks, 1u);</div>
-<div class="line"><span class="lineno">  358</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  385</span>{</div>
+<div class="line"><span class="lineno">  386</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* drake = SpawnClickable(9864, VehiclePos);</div>
+<div class="line"><span class="lineno">  387</span>    drake-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a585c0587bf93911ef964892c82b82172">SetUnitFlag2</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>);</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    SendSpellClick(drake-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  390</span>    EXPECT_EQ(_clicks, 0u);</div>
+<div class="line"><span class="lineno">  391</span> </div>
+<div class="line"><span class="lineno">  392</span>    drake-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a999bdc0f7dfd67915713460cf0e451bd">RemoveUnitFlag2</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>);</div>
+<div class="line"><span class="lineno">  393</span>    SendSpellClick(drake-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(_clicks, 1u);</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a3320fdc05dc07c396f8943de4018e682a4e420ebc47cfe59cd7154e393bbf48a8">UNIT_FLAG2_PREVENT_SPELL_CLICK</a></div><div class="ttdeci">@ UNIT_FLAG2_PREVENT_SPELL_CLICK</div><div class="ttdef"><b>Definition</b> UnitDefines.h:309</div></div>
 <div class="ttc" id="aclassUnit_html_a585c0587bf93911ef964892c82b82172"><div class="ttname"><a href="../../df/dd9/classUnit.html#a585c0587bf93911ef964892c82b82172">Unit::SetUnitFlag2</a></div><div class="ttdeci">void SetUnitFlag2(UnitFlags2 flags)</div><div class="ttdef"><b>Definition</b> Unit.h:761</div></div>
 <div class="ttc" id="aclassUnit_html_a999bdc0f7dfd67915713460cf0e451bd"><div class="ttname"><a href="../../df/dd9/classUnit.html#a999bdc0f7dfd67915713460cf0e451bd">Unit::RemoveUnitFlag2</a></div><div class="ttdeci">void RemoveUnitFlag2(UnitFlags2 flags)</div><div class="ttdef"><b>Definition</b> Unit.h:762</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00762">Unit::RemoveUnitFlag2()</a>, <a class="el" href="../../#l00761">Unit::SetUnitFlag2()</a>, and <a class="el" href="../../#l00309">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00762">Unit::RemoveUnitFlag2()</a>, <a class="el" href="../../#l00761">Unit::SetUnitFlag2()</a>, and <a class="el" href="../../#l00309">UNIT_FLAG2_PREVENT_SPELL_CLICK</a>.</p>
 
 </div>
 </div>
 <a id="acd523e38763b421428dfbc6ba05781ab" name="acd523e38763b421428dfbc6ba05781ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd523e38763b421428dfbc6ba05781ab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acd523e38763b421428dfbc6ba05781ab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -573,25 +720,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
-<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9862, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(VehiclePos.GetPositionX() + 60.0f, VehiclePos.GetPositionY(),</div>
-<div class="line"><span class="lineno">  320</span>        VehiclePos.GetPositionZ()));</div>
-<div class="line"><span class="lineno">  321</span> </div>
-<div class="line"><span class="lineno">  322</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  323</span>    EXPECT_EQ(_clicks, 0u);</div>
-<div class="line"><span class="lineno">  324</span> </div>
-<div class="line"><span class="lineno">  325</span>    steed-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(VehiclePos.GetPositionX() + 2.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  326</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  327</span>    EXPECT_EQ(_clicks, 1u);</div>
-<div class="line"><span class="lineno">  328</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  355</span>{</div>
+<div class="line"><span class="lineno">  356</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9862, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(VehiclePos.GetPositionX() + 60.0f, VehiclePos.GetPositionY(),</div>
+<div class="line"><span class="lineno">  357</span>        VehiclePos.GetPositionZ()));</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(_clicks, 0u);</div>
+<div class="line"><span class="lineno">  361</span> </div>
+<div class="line"><span class="lineno">  362</span>    steed-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(VehiclePos.GetPositionX() + 2.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  363</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  364</span>    EXPECT_EQ(_clicks, 1u);</div>
+<div class="line"><span class="lineno">  365</span>}</div>
 <div class="ttc" id="astructPosition_html_afdbf0a257fcd7a48066fd92c4eacae3b"><div class="ttname"><a href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Position::Relocate</a></div><div class="ttdeci">void Relocate(float x, float y)</div><div class="ttdef"><b>Definition</b> Position.h:77</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, and <a class="el" href="../../#l00077">Position::Relocate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00077">Position::Relocate()</a>.</p>
 
 </div>
 </div>
 <a id="a8cb1c30fe7fe7f850a589527eb0ff7cc" name="a8cb1c30fe7fe7f850a589527eb0ff7cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8cb1c30fe7fe7f850a589527eb0ff7cc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cb1c30fe7fe7f850a589527eb0ff7cc">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -615,25 +762,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  363</span>{</div>
-<div class="line"><span class="lineno">  364</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9865, VehiclePos);</div>
-<div class="line"><span class="lineno">  365</span>    steed-&gt;<a class="code hl_function" href="../../dc/d9f/classTestCreature.html#ae507367aae1e5df5ae4b2b361fa01292">SetPhase</a>(2);</div>
-<div class="line"><span class="lineno">  366</span> </div>
-<div class="line"><span class="lineno">  367</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  368</span>    EXPECT_EQ(_clicks, 0u);</div>
-<div class="line"><span class="lineno">  369</span> </div>
-<div class="line"><span class="lineno">  370</span>    steed-&gt;<a class="code hl_function" href="../../dc/d9f/classTestCreature.html#ae507367aae1e5df5ae4b2b361fa01292">SetPhase</a>(1);</div>
-<div class="line"><span class="lineno">  371</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  372</span>    EXPECT_EQ(_clicks, 1u);</div>
-<div class="line"><span class="lineno">  373</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  400</span>{</div>
+<div class="line"><span class="lineno">  401</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9865, VehiclePos);</div>
+<div class="line"><span class="lineno">  402</span>    steed-&gt;<a class="code hl_function" href="../../dc/d9f/classTestCreature.html#ae507367aae1e5df5ae4b2b361fa01292">SetPhase</a>(2);</div>
+<div class="line"><span class="lineno">  403</span> </div>
+<div class="line"><span class="lineno">  404</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(_clicks, 0u);</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    steed-&gt;<a class="code hl_function" href="../../dc/d9f/classTestCreature.html#ae507367aae1e5df5ae4b2b361fa01292">SetPhase</a>(1);</div>
+<div class="line"><span class="lineno">  408</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  409</span>    EXPECT_EQ(_clicks, 1u);</div>
+<div class="line"><span class="lineno">  410</span>}</div>
 <div class="ttc" id="aclassTestCreature_html_ae507367aae1e5df5ae4b2b361fa01292"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html#ae507367aae1e5df5ae4b2b361fa01292">TestCreature::SetPhase</a></div><div class="ttdeci">void SetPhase(uint32 phase)</div><div class="ttdef"><b>Definition</b> TestCreature.cpp:109</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, and <a class="el" href="../../#l00109">TestCreature::SetPhase()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00109">TestCreature::SetPhase()</a>.</p>
 
 </div>
 </div>
 <a id="a3e1e7555a05ade619dfae0b866fac20f" name="a3e1e7555a05ade619dfae0b866fac20f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3e1e7555a05ade619dfae0b866fac20f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e1e7555a05ade619dfae0b866fac20f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[15/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -657,22 +804,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  333</span>{</div>
-<div class="line"><span class="lineno">  334</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9863, VehiclePos);</div>
-<div class="line"><span class="lineno">  335</span>    steed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a629e9a4f8c5987b034e409c9c74297b9">RemoveNpcFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e">UNIT_NPC_FLAG_SPELLCLICK</a>);</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  338</span>    EXPECT_EQ(_clicks, 0u);</div>
-<div class="line"><span class="lineno">  339</span> </div>
-<div class="line"><span class="lineno">  340</span>    steed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a9c5739d268705d03fc40799b7c3d3239">SetNpcFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e">UNIT_NPC_FLAG_SPELLCLICK</a>);</div>
-<div class="line"><span class="lineno">  341</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(_clicks, 1u);</div>
-<div class="line"><span class="lineno">  343</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  370</span>{</div>
+<div class="line"><span class="lineno">  371</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* steed = SpawnClickable(9863, VehiclePos);</div>
+<div class="line"><span class="lineno">  372</span>    steed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a629e9a4f8c5987b034e409c9c74297b9">RemoveNpcFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e">UNIT_NPC_FLAG_SPELLCLICK</a>);</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  375</span>    EXPECT_EQ(_clicks, 0u);</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>    steed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a9c5739d268705d03fc40799b7c3d3239">SetNpcFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e">UNIT_NPC_FLAG_SPELLCLICK</a>);</div>
+<div class="line"><span class="lineno">  378</span>    SendSpellClick(steed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  379</span>    EXPECT_EQ(_clicks, 1u);</div>
+<div class="line"><span class="lineno">  380</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2ab12179bddd93a8ab4889165d2be55c8e">UNIT_NPC_FLAG_SPELLCLICK</a></div><div class="ttdeci">@ UNIT_NPC_FLAG_SPELLCLICK</div><div class="ttdef"><b>Definition</b> UnitDefines.h:347</div></div>
 <div class="ttc" id="aclassUnit_html_a629e9a4f8c5987b034e409c9c74297b9"><div class="ttname"><a href="../../df/dd9/classUnit.html#a629e9a4f8c5987b034e409c9c74297b9">Unit::RemoveNpcFlag</a></div><div class="ttdeci">void RemoveNpcFlag(NPCFlags flags)</div><div class="ttdef"><b>Definition</b> Unit.h:772</div></div>
 <div class="ttc" id="aclassUnit_html_a9c5739d268705d03fc40799b7c3d3239"><div class="ttname"><a href="../../df/dd9/classUnit.html#a9c5739d268705d03fc40799b7c3d3239">Unit::SetNpcFlag</a></div><div class="ttdeci">void SetNpcFlag(NPCFlags flags)</div><div class="ttdef"><b>Definition</b> Unit.h:771</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00772">Unit::RemoveNpcFlag()</a>, <a class="el" href="../../#l00771">Unit::SetNpcFlag()</a>, and <a class="el" href="../../#l00347">UNIT_NPC_FLAG_SPELLCLICK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00772">Unit::RemoveNpcFlag()</a>, <a class="el" href="../../#l00771">Unit::SetNpcFlag()</a>, and <a class="el" href="../../#l00347">UNIT_NPC_FLAG_SPELLCLICK</a>.</p>
 
 </div>
 </div>
@@ -682,7 +829,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../d7/d90/VehicleSeatChecksTest_8cpp.html">VehicleSeatChecksTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:58:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

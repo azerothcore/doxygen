@@ -136,10 +136,14 @@ Functions</h2></td></tr>
 <tr class="separator:a673d71e1475a56fd647c822ba9874b75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6c15c535a242872b2770e818838309e" id="r_ae6c15c535a242872b2770e818838309e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/GameObjectBuildingDamageTest_8cpp.html#ae6c15c535a242872b2770e818838309e">TEST_F</a> (GameObjectBuildingDamageTest, DamageWithoutAttackerChangesHealth)</td></tr>
 <tr class="separator:ae6c15c535a242872b2770e818838309e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f2f02e0d97dcafd61ca66a805aea190" id="r_a3f2f02e0d97dcafd61ca66a805aea190"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/GameObjectBuildingDamageTest_8cpp.html#a3f2f02e0d97dcafd61ca66a805aea190">TEST_F</a> (GameObjectBuildingDamageTest, EveryHitChangesTheImpactFlag)</td></tr>
+<tr class="separator:a3f2f02e0d97dcafd61ca66a805aea190"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad798d4445f55c241f66b5a2fb782c0f1" id="r_ad798d4445f55c241f66b5a2fb782c0f1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/GameObjectBuildingDamageTest_8cpp.html#ad798d4445f55c241f66b5a2fb782c0f1">TEST_F</a> (GameObjectBuildingDamageTest, StateChangeClearsTheImpactFlag)</td></tr>
+<tr class="separator:ad798d4445f55c241f66b5a2fb782c0f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="abe0edccde0d67069675abe54c1249047" name="abe0edccde0d67069675abe54c1249047"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abe0edccde0d67069675abe54c1249047">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abe0edccde0d67069675abe54c1249047">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -179,12 +183,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  180</span>}</div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00537">WorldObject::GetName()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00536">WorldObject::GetName()</a>.</p>
 
 </div>
 </div>
 <a id="ae6c15c535a242872b2770e818838309e" name="ae6c15c535a242872b2770e818838309e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6c15c535a242872b2770e818838309e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6c15c535a242872b2770e818838309e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -217,8 +221,49 @@ Functions</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="a3f2f02e0d97dcafd61ca66a805aea190" name="a3f2f02e0d97dcafd61ca66a805aea190"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f2f02e0d97dcafd61ca66a805aea190">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GameObjectBuildingDamageTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EveryHitChangesTheImpactFlag&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  218</span>{</div>
+<div class="line"><span class="lineno">  219</span>    Building-&gt;ModifyHealth(-500, Attacker, TEST_SIEGE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_TRUE(Building-&gt;HasGameObjectFlag(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a>));</div>
+<div class="line"><span class="lineno">  221</span> </div>
+<div class="line"><span class="lineno">  222</span>    Building-&gt;ModifyHealth(500, Attacker, TEST_REPAIR_SPELL_ID);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_TRUE(Building-&gt;HasGameObjectFlag(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a>));</div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>    Building-&gt;ModifyHealth(-500, Attacker, TEST_SIEGE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  226</span>    EXPECT_FALSE(Building-&gt;HasGameObjectFlag(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a>));</div>
+<div class="line"><span class="lineno">  227</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a></div><div class="ttdeci">@ GO_FLAG_IMPACT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1614</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01614">GO_FLAG_IMPACT</a>.</p>
+
+</div>
+</div>
 <a id="ad24e4ecf818bdc14ef7e07fb9837ec9e" name="ad24e4ecf818bdc14ef7e07fb9837ec9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad24e4ecf818bdc14ef7e07fb9837ec9e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad24e4ecf818bdc14ef7e07fb9837ec9e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254,7 +299,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a673d71e1475a56fd647c822ba9874b75" name="a673d71e1475a56fd647c822ba9874b75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a673d71e1475a56fd647c822ba9874b75">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a673d71e1475a56fd647c822ba9874b75">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -305,13 +350,60 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ad798d4445f55c241f66b5a2fb782c0f1" name="ad798d4445f55c241f66b5a2fb782c0f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad798d4445f55c241f66b5a2fb782c0f1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GameObjectBuildingDamageTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">StateChangeClearsTheImpactFlag&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
+<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6c">GameObjectDestructibleState</a> state : { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6caded80134e509269a3494910283d7c3ed">GO_DESTRUCTIBLE_DAMAGED</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6ca047b3384e58a53a74eabdd78cee53eb1">GO_DESTRUCTIBLE_DESTROYED</a>,</div>
+<div class="line"><span class="lineno">  232</span>        <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6ca378b91746e7f2663b34795a32806e595">GO_DESTRUCTIBLE_REBUILDING</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6cad235b22753e1b2ea6bf6316de823e4eb">GO_DESTRUCTIBLE_INTACT</a> })</div>
+<div class="line"><span class="lineno">  233</span>    {</div>
+<div class="line"><span class="lineno">  234</span>        Building-&gt;SetGameObjectFlag(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a>);</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>        Building-&gt;SetDestructibleState(state);</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>        EXPECT_FALSE(Building-&gt;HasGameObjectFlag(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7716f26c46ee49831358c2993e79582fa60c3e65553b35f3326c875ad0dfa3133">GO_FLAG_IMPACT</a>)) &lt;&lt; <span class="stringliteral">&quot;state &quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(state);</div>
+<div class="line"><span class="lineno">  239</span>    }</div>
+<div class="line"><span class="lineno">  240</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9730a362f8088d9f7e20cc44fc672c6c"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6c">GameObjectDestructibleState</a></div><div class="ttdeci">GameObjectDestructibleState</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1631</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9730a362f8088d9f7e20cc44fc672c6ca047b3384e58a53a74eabdd78cee53eb1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6ca047b3384e58a53a74eabdd78cee53eb1">GO_DESTRUCTIBLE_DESTROYED</a></div><div class="ttdeci">@ GO_DESTRUCTIBLE_DESTROYED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1634</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9730a362f8088d9f7e20cc44fc672c6ca378b91746e7f2663b34795a32806e595"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6ca378b91746e7f2663b34795a32806e595">GO_DESTRUCTIBLE_REBUILDING</a></div><div class="ttdeci">@ GO_DESTRUCTIBLE_REBUILDING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1635</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9730a362f8088d9f7e20cc44fc672c6cad235b22753e1b2ea6bf6316de823e4eb"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6cad235b22753e1b2ea6bf6316de823e4eb">GO_DESTRUCTIBLE_INTACT</a></div><div class="ttdeci">@ GO_DESTRUCTIBLE_INTACT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1632</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9730a362f8088d9f7e20cc44fc672c6caded80134e509269a3494910283d7c3ed"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9730a362f8088d9f7e20cc44fc672c6caded80134e509269a3494910283d7c3ed">GO_DESTRUCTIBLE_DAMAGED</a></div><div class="ttdeci">@ GO_DESTRUCTIBLE_DAMAGED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1633</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01633">GO_DESTRUCTIBLE_DAMAGED</a>, <a class="el" href="../../#l01634">GO_DESTRUCTIBLE_DESTROYED</a>, <a class="el" href="../../#l01632">GO_DESTRUCTIBLE_INTACT</a>, <a class="el" href="../../#l01635">GO_DESTRUCTIBLE_REBUILDING</a>, and <a class="el" href="../../#l01614">GO_FLAG_IMPACT</a>.</p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../da/daa/GameObjectBuildingDamageTest_8cpp.html">GameObjectBuildingDamageTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:58:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

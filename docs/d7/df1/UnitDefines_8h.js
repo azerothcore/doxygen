@@ -57,6 +57,7 @@ var UnitDefines_8h =
       [ "MOVEMENTFLAG_FALLING_SLOW", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a", null ],
       [ "MOVEMENTFLAG_HOVER", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9", null ],
       [ "MOVEMENTFLAG_MASK_MOVING", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5f6f8bf1403590eeec62be5985a456c0", null ],
+      [ "MOVEMENTFLAG_MASK_CHANGING_POSITION", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5ddb3ca4cb6a4fcaa72951a113bc55e3", null ],
       [ "MOVEMENTFLAG_MASK_TURNING", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9daa2e9ddee8dbec3c72868b748635f090d", null ],
       [ "MOVEMENTFLAG_MASK_MOVING_FLY", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dabe2f5551fe3132011452e1fb1ab3a6f8", null ],
       [ "MOVEMENTFLAG_MASK_PLAYER_ONLY", "d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da025fc8349887310b1f1e564e7be468c2", null ],

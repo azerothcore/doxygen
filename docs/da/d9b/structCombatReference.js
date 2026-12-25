@@ -7,6 +7,7 @@ var structCombatReference =
     [ "IsSuppressedFor", "da/d9b/structCombatReference.html#a5f0ae30ffd9015cded12c487ccaacbda", null ],
     [ "operator=", "da/d9b/structCombatReference.html#a51bdb6b52ff1ff0e0bd64e2aab68528e", null ],
     [ "Refresh", "da/d9b/structCombatReference.html#aa5b1b591d371ff34bea9ffecbf76842f", null ],
+    [ "RefreshFor", "da/d9b/structCombatReference.html#a0ab63463b1fac58d95a7af4d9d95fa8c", null ],
     [ "Suppress", "da/d9b/structCombatReference.html#a923ecc13bec9370a226d2052a8098c8d", null ],
     [ "SuppressFor", "da/d9b/structCombatReference.html#a3e90cc2c7cc3edddadd4d8d8a712b4be", null ],
     [ "CombatManager", "da/d9b/structCombatReference.html#ae013513b37e5f4a92a90f8c59f9291c1", null ],

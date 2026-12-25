@@ -112,16 +112,23 @@ $(document).ready(function(){initNavTree('d6/dc1/DuelEndCombatTest_8cpp.html','.
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CombatManager.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Spell.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellAuras.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfoTestHelper.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ThreatManager.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;gtest/gtest.h&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -143,10 +150,533 @@ Functions</h2></td></tr>
 <tr class="separator:abc28a3d9d337d2758e96291661be3897"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a46014113848e89b16e0adb454c1b11ba" id="r_a46014113848e89b16e0adb454c1b11ba"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a46014113848e89b16e0adb454c1b11ba">TEST_F</a> (DuelEndCombatTest, DuelForfeit_InterruptsOpponentAutoRepeatButKeepsPvEAutoRepeat)</td></tr>
 <tr class="separator:a46014113848e89b16e0adb454c1b11ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49a02832cd75241b68c8b5616e1dc744" id="r_a49a02832cd75241b68c8b5616e1dc744"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a49a02832cd75241b68c8b5616e1dc744">TEST_F</a> (DuelEndCombatTest, DuelFled_EndsDuelCombatOnly)</td></tr>
+<tr class="separator:a49a02832cd75241b68c8b5616e1dc744"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8382e1bc01d744f2b94e18d5b8bf1b97" id="r_a8382e1bc01d744f2b94e18d5b8bf1b97"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a8382e1bc01d744f2b94e18d5b8bf1b97">TEST_F</a> (DuelEndCombatTest, DuelEnd_RemovesDebuffsOfAndOnPets)</td></tr>
+<tr class="separator:a8382e1bc01d744f2b94e18d5b8bf1b97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5363e4ba6b5f6a750e06139ac5b302cf" id="r_a5363e4ba6b5f6a750e06139ac5b302cf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a5363e4ba6b5f6a750e06139ac5b302cf">TEST_F</a> (DuelEndCombatTest, DeclinedDuel_KeepsDebuffs)</td></tr>
+<tr class="separator:a5363e4ba6b5f6a750e06139ac5b302cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c69f3b47d84c316c94994041b5fb284" id="r_a4c69f3b47d84c316c94994041b5fb284"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a4c69f3b47d84c316c94994041b5fb284">TEST_F</a> (DuelEndCombatTest, DuelEnd_MissileInFlightDoesNotHitPlayer)</td></tr>
+<tr class="separator:a4c69f3b47d84c316c94994041b5fb284"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a943840e7d21e53f82329378fa0c58535" id="r_a943840e7d21e53f82329378fa0c58535"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a943840e7d21e53f82329378fa0c58535">TEST_F</a> (DuelEndCombatTest, DuelEnd_MissileInFlightDoesNotHitPet)</td></tr>
+<tr class="separator:a943840e7d21e53f82329378fa0c58535"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8b2c34c297b8c3d3b819eba78256daf" id="r_ab8b2c34c297b8c3d3b819eba78256daf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#ab8b2c34c297b8c3d3b819eba78256daf">TEST_F</a> (DuelEndCombatTest, DuelEnd_DamageShieldStopsWithTheDuel)</td></tr>
+<tr class="separator:ab8b2c34c297b8c3d3b819eba78256daf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2f4f736b9d67f11b05c4c4e54a11537" id="r_ab2f4f736b9d67f11b05c4c4e54a11537"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#ab2f4f736b9d67f11b05c4c4e54a11537">TEST_F</a> (DuelEndCombatTest, DuelEnd_SecondDamageShieldStopsWithTheDuel)</td></tr>
+<tr class="separator:ab2f4f736b9d67f11b05c4c4e54a11537"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d8fc52ede8b02f84047817dbec2d501" id="r_a5d8fc52ede8b02f84047817dbec2d501"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a5d8fc52ede8b02f84047817dbec2d501">TEST_F</a> (DuelEndCombatTest, DuelEnd_MeleeSpellStopsWithTheDuel)</td></tr>
+<tr class="separator:a5d8fc52ede8b02f84047817dbec2d501"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a981668b324a60979c8e4af3f3a54d74b" id="r_a981668b324a60979c8e4af3f3a54d74b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a981668b324a60979c8e4af3f3a54d74b">TEST_F</a> (DuelEndCombatTest, DuelEnd_RemovesDebuffsOfDespawnedPets)</td></tr>
+<tr class="separator:a981668b324a60979c8e4af3f3a54d74b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37ed138b3687ce52c42d1a179215d11a" id="r_a37ed138b3687ce52c42d1a179215d11a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a37ed138b3687ce52c42d1a179215d11a">TEST_F</a> (DuelEndCombatTest, DuelEnd_LastSpellBetweenEnemiesStartsNoCombat)</td></tr>
+<tr class="separator:a37ed138b3687ce52c42d1a179215d11a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82332840295e7e68f13b3c0a91cf729e" id="r_a82332840295e7e68f13b3c0a91cf729e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#a82332840295e7e68f13b3c0a91cf729e">TEST_F</a> (DuelEndCombatTest, DuelEnd_ProcOfTheDecidingHitDoesNotKillAnEnemy)</td></tr>
+<tr class="separator:a82332840295e7e68f13b3c0a91cf729e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abeeda55b60e9840bf6a25d9d98bc7806" id="r_abeeda55b60e9840bf6a25d9d98bc7806"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#abeeda55b60e9840bf6a25d9d98bc7806">TEST_F</a> (DuelEndCombatTest, DuelEnd_AreaSpellDoesNotHitNextTarget)</td></tr>
+<tr class="separator:abeeda55b60e9840bf6a25d9d98bc7806"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc0c43055c9aed46d2060c1daa065bb7" id="r_acc0c43055c9aed46d2060c1daa065bb7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html#acc0c43055c9aed46d2060c1daa065bb7">TEST_F</a> (DuelEndCombatTest, DuelInNoDuelAreaFailsBeforeTheCast)</td></tr>
+<tr class="separator:acc0c43055c9aed46d2060c1daa065bb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a5363e4ba6b5f6a750e06139ac5b302cf" name="a5363e4ba6b5f6a750e06139ac5b302cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5363e4ba6b5f6a750e06139ac5b302cf">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DeclinedDuel_KeepsDebuffs&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  554</span>{</div>
+<div class="line"><span class="lineno">  555</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* debuff = GetDebuff();</div>
+<div class="line"><span class="lineno">  556</span>    ASSERT_NE(_playerA-&gt;AddAura(debuff, 0x1, _playerB), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  557</span>    _playerA-&gt;duel = std::make_unique&lt;DuelInfo&gt;(_playerB, _playerA, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  558</span>    _playerB-&gt;duel = std::make_unique&lt;DuelInfo&gt;(_playerA, _playerA, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  559</span> </div>
+<div class="line"><span class="lineno">  560</span>    SendDuelCancel(_playerB);</div>
+<div class="line"><span class="lineno">  561</span> </div>
+<div class="line"><span class="lineno">  562</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  563</span>    EXPECT_TRUE(_playerB-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  564</span>}</div>
+<div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:340</div></div>
+<div class="ttc" id="aclassSpellInfo_html_a49bc14059c2bd3785231c52e0d54d382"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">SpellInfo::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> SpellInfo.h:344</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00344">SpellInfo::Id</a>.</p>
+
+</div>
+</div>
+<a id="abeeda55b60e9840bf6a25d9d98bc7806" name="abeeda55b60e9840bf6a25d9d98bc7806"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abeeda55b60e9840bf6a25d9d98bc7806">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_AreaSpellDoesNotHitNextTarget&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  698</span>{</div>
+<div class="line"><span class="lineno">  699</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  700</span>    _playerA-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  701</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> petHealth = _petA-&gt;GetHealth();</div>
+<div class="line"><span class="lineno">  702</span> </div>
+<div class="line"><span class="lineno">  703</span>    CastDamageSpell(_playerB, _playerA, 0.0f, { _petA });</div>
+<div class="line"><span class="lineno">  704</span> </div>
+<div class="line"><span class="lineno">  705</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  706</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  707</span>    EXPECT_EQ(_petA-&gt;GetHealth(), petHealth);</div>
+<div class="line"><span class="lineno">  708</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01136">Unit::GetHealth()</a>.</p>
+
+</div>
+</div>
+<a id="ab8b2c34c297b8c3d3b819eba78256daf" name="ab8b2c34c297b8c3d3b819eba78256daf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8b2c34c297b8c3d3b819eba78256daf">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_DamageShieldStopsWithTheDuel&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  591</span>{</div>
+<div class="line"><span class="lineno">  592</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  593</span>    AddDamageShield(_playerA, 900105, 100);</div>
+<div class="line"><span class="lineno">  594</span>    _playerB-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  595</span> </div>
+<div class="line"><span class="lineno">  596</span>    <a class="code hl_struct" href="../../d9/de2/structCalcDamageInfo.html">CalcDamageInfo</a> hit{};</div>
+<div class="line"><span class="lineno">  597</span>    hit.<a class="code hl_variable" href="../../d9/de2/structCalcDamageInfo.html#aebe14d91f54da0b25a07ff3d59df6ec2">attacker</a> = _playerB;</div>
+<div class="line"><span class="lineno">  598</span>    hit.target = _playerA;</div>
+<div class="line"><span class="lineno">  599</span>    hit.damages[0].damageSchoolMask = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>;</div>
+<div class="line"><span class="lineno">  600</span>    hit.damages[0].damage = PlayerMaxHealth;</div>
+<div class="line"><span class="lineno">  601</span>    hit.attackType = <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>;</div>
+<div class="line"><span class="lineno">  602</span>    hit.TargetState = <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a>;</div>
+<div class="line"><span class="lineno">  603</span>    hit.hitOutCome = <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aba4a9525e87c7e76c6c005bc3c3f53a5a9c5d76fbca1fce33b08a1655b9017272">MELEE_HIT_NORMAL</a>;</div>
+<div class="line"><span class="lineno">  604</span>    _playerB-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab5df9e5817c19d90be4456ae28f9f921">DealMeleeDamage</a>(&amp;hit, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  605</span> </div>
+<div class="line"><span class="lineno">  606</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  607</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  608</span>    EXPECT_EQ(_playerB-&gt;GetHealth(), 50u);</div>
+<div class="line"><span class="lineno">  609</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a></div><div class="ttdeci">@ SPELL_SCHOOL_MASK_NORMAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:285</div></div>
+<div class="ttc" id="aUnit_8h_html_a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a></div><div class="ttdeci">@ VICTIMSTATE_HIT</div><div class="ttdef"><b>Definition</b> Unit.h:86</div></div>
+<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a></div><div class="ttdeci">@ BASE_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:222</div></div>
+<div class="ttc" id="aUnit_8h_html_aba4a9525e87c7e76c6c005bc3c3f53a5a9c5d76fbca1fce33b08a1655b9017272"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#aba4a9525e87c7e76c6c005bc3c3f53a5a9c5d76fbca1fce33b08a1655b9017272">MELEE_HIT_NORMAL</a></div><div class="ttdeci">@ MELEE_HIT_NORMAL</div><div class="ttdef"><b>Definition</b> Unit.h:299</div></div>
+<div class="ttc" id="aclassUnit_html_ab5df9e5817c19d90be4456ae28f9f921"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab5df9e5817c19d90be4456ae28f9f921">Unit::DealMeleeDamage</a></div><div class="ttdeci">void DealMeleeDamage(CalcDamageInfo *damageInfo, bool durabilityLoss)</div><div class="ttdef"><b>Definition</b> Unit.cpp:2126</div></div>
+<div class="ttc" id="astructCalcDamageInfo_html"><div class="ttname"><a href="../../d9/de2/structCalcDamageInfo.html">CalcDamageInfo</a></div><div class="ttdef"><b>Definition</b> Unit.h:488</div></div>
+<div class="ttc" id="astructCalcDamageInfo_html_aebe14d91f54da0b25a07ff3d59df6ec2"><div class="ttname"><a href="../../d9/de2/structCalcDamageInfo.html#aebe14d91f54da0b25a07ff3d59df6ec2">CalcDamageInfo::attacker</a></div><div class="ttdeci">Unit * attacker</div><div class="ttdef"><b>Definition</b> Unit.h:489</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00489">CalcDamageInfo::attacker</a>, <a class="el" href="../../#l00222">BASE_ATTACK</a>, <a class="el" href="../../#l02126">Unit::DealMeleeDamage()</a>, <a class="el" href="../../#l00299">MELEE_HIT_NORMAL</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, and <a class="el" href="../../#l00086">VICTIMSTATE_HIT</a>.</p>
+
+</div>
+</div>
+<a id="a37ed138b3687ce52c42d1a179215d11a" name="a37ed138b3687ce52c42d1a179215d11a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37ed138b3687ce52c42d1a179215d11a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_LastSpellBetweenEnemiesStartsNoCombat&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  663</span>{</div>
+<div class="line"><span class="lineno">  664</span>    _playerA-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
+<div class="line"><span class="lineno">  665</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  666</span>    ASSERT_FALSE(_playerB-&gt;IsFriendlyTo(_playerA));</div>
+<div class="line"><span class="lineno">  667</span>    _playerA-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  668</span>    LaunchMissile(_playerB, _playerA);</div>
+<div class="line"><span class="lineno">  669</span> </div>
+<div class="line"><span class="lineno">  670</span>    LandMissile(_playerB);</div>
+<div class="line"><span class="lineno">  671</span> </div>
+<div class="line"><span class="lineno">  672</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  673</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  674</span>    EXPECT_FALSE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  675</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  676</span>    EXPECT_FALSE(_playerB-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  677</span>}</div>
+<div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:38</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l07043">Unit::SetFaction()</a>, and <a class="el" href="../../#l00038">TEST_FACTION_HOSTILE_TO_ALL</a>.</p>
+
+</div>
+</div>
+<a id="a5d8fc52ede8b02f84047817dbec2d501" name="a5d8fc52ede8b02f84047817dbec2d501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d8fc52ede8b02f84047817dbec2d501">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_MeleeSpellStopsWithTheDuel&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  626</span>{</div>
+<div class="line"><span class="lineno">  627</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  628</span>    AddDamageShield(_playerA, 900105, 100);</div>
+<div class="line"><span class="lineno">  629</span>    _playerA-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  630</span>    _playerB-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  631</span> </div>
+<div class="line"><span class="lineno">  632</span>    _castSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  633</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900107)</div>
+<div class="line"><span class="lineno">  634</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">WithSchoolMask</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>)</div>
+<div class="line"><span class="lineno">  635</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">WithDmgClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3">SPELL_DAMAGE_CLASS_MELEE</a>)</div>
+<div class="line"><span class="lineno">  636</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>)</div>
+<div class="line"><span class="lineno">  637</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
+<div class="line"><span class="lineno">  638</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a>(_playerB, _playerA, 100, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a9308d3cdd6446af40814a12302809f54">SPELL_DIRECT_DAMAGE</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>,</div>
+<div class="line"><span class="lineno">  639</span>        _castSpellInfo.get(), <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  640</span> </div>
+<div class="line"><span class="lineno">  641</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  642</span>    EXPECT_EQ(_playerB-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  643</span>    EXPECT_TRUE(_playerA-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  644</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 50u);</div>
+<div class="line"><span class="lineno">  645</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a></div><div class="ttdeci">@ SPELL_EFFECT_SCHOOL_DAMAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:768</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3">SPELL_DAMAGE_CLASS_MELEE</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_MELEE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1551</div></div>
+<div class="ttc" id="aUnit_8h_html_ab0b8a9de485ea928c497ac0b5f9040b1a9308d3cdd6446af40814a12302809f54"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a9308d3cdd6446af40814a12302809f54">SPELL_DIRECT_DAMAGE</a></div><div class="ttdeci">@ SPELL_DIRECT_DAMAGE</div><div class="ttdef"><b>Definition</b> Unit.h:262</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a></div><div class="ttdoc">Builder class for creating SpellInfo test instances.</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:180</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_a1f23f2372b8fd2e7ce8e6aad99868892"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">SpellInfoBuilder::WithId</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithId(uint32 id)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:184</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_a96bd1eea56970fdc051fe3c494ee6396"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">SpellInfoBuilder::BuildUnique</a></div><div class="ttdeci">std::unique_ptr&lt; SpellInfo &gt; BuildUnique()</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:294</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_aae876b0fda0da198b04bb43cf9b8851e"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">SpellInfoBuilder::WithDmgClass</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithDmgClass(uint32 dmgClass)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:226</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_adbc655e188cade9675943e2f57a4a242"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">SpellInfoBuilder::WithSchoolMask</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithSchoolMask(uint32 schoolMask)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:202</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_aec11a1d4ff5ce438e052d58bd6dbbd1f"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">SpellInfoBuilder::WithEffect</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithEffect(uint8 effIndex, uint32 effect, uint32 auraType=0)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:244</div></div>
+<div class="ttc" id="aclassUnit_html_aa084f7fbfd47896ee098bb288b4247af"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a></div><div class="ttdeci">static uint32 DealDamage(Unit *attacker, Unit *victim, uint32 damage, CleanDamage const *cleanDamage=nullptr, DamageEffectType damagetype=DIRECT_DAMAGE, SpellSchoolMask damageSchoolMask=SPELL_SCHOOL_MASK_NORMAL, SpellInfo const *spellProto=nullptr, bool durabilityLoss=true, bool allowGM=false, Spell const *spell=nullptr, bool skipCombat=false, bool isPeriodicTransfer=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:1055</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00294">SpellInfoBuilder::BuildUnique()</a>, <a class="el" href="../../#l01055">Unit::DealDamage()</a>, <a class="el" href="../../#l01551">SPELL_DAMAGE_CLASS_MELEE</a>, <a class="el" href="../../#l00262">SPELL_DIRECT_DAMAGE</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="el" href="../../#l00226">SpellInfoBuilder::WithDmgClass()</a>, <a class="el" href="../../#l00244">SpellInfoBuilder::WithEffect()</a>, <a class="el" href="../../#l00184">SpellInfoBuilder::WithId()</a>, and <a class="el" href="../../#l00202">SpellInfoBuilder::WithSchoolMask()</a>.</p>
+
+</div>
+</div>
+<a id="a943840e7d21e53f82329378fa0c58535" name="a943840e7d21e53f82329378fa0c58535"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a943840e7d21e53f82329378fa0c58535">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_MissileInFlightDoesNotHitPet&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  579</span>{</div>
+<div class="line"><span class="lineno">  580</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  581</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> health = _petA-&gt;GetHealth();</div>
+<div class="line"><span class="lineno">  582</span>    LaunchMissile(_playerB, _petA);</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  585</span>    LandMissile(_playerB);</div>
+<div class="line"><span class="lineno">  586</span> </div>
+<div class="line"><span class="lineno">  587</span>    EXPECT_EQ(_petA-&gt;GetHealth(), health);</div>
+<div class="line"><span class="lineno">  588</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01136">Unit::GetHealth()</a>.</p>
+
+</div>
+</div>
+<a id="a4c69f3b47d84c316c94994041b5fb284" name="a4c69f3b47d84c316c94994041b5fb284"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c69f3b47d84c316c94994041b5fb284">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_MissileInFlightDoesNotHitPlayer&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  567</span>{</div>
+<div class="line"><span class="lineno">  568</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  569</span>    LaunchMissile(_playerB, _playerA);</div>
+<div class="line"><span class="lineno">  570</span> </div>
+<div class="line"><span class="lineno">  571</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  572</span>    LandMissile(_playerB);</div>
+<div class="line"><span class="lineno">  573</span> </div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), PlayerMaxHealth);</div>
+<div class="line"><span class="lineno">  575</span>    EXPECT_FALSE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  576</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a82332840295e7e68f13b3c0a91cf729e" name="a82332840295e7e68f13b3c0a91cf729e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82332840295e7e68f13b3c0a91cf729e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_ProcOfTheDecidingHitDoesNotKillAnEnemy&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  681</span>{</div>
+<div class="line"><span class="lineno">  682</span>    _playerA-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
+<div class="line"><span class="lineno">  683</span>    _playerA-&gt;SetPvP(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  684</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  685</span> </div>
+<div class="line"><span class="lineno">  686</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a>(_playerB, _playerA, PlayerMaxHealth, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <span class="keyword">nullptr</span>,</div>
+<div class="line"><span class="lineno">  687</span>        <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  688</span>    ASSERT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  689</span>    CastDamageSpell(_playerB, _playerA, 0.0f);</div>
+<div class="line"><span class="lineno">  690</span> </div>
+<div class="line"><span class="lineno">  691</span>    ASSERT_TRUE(_playerB-&gt;CanFightPlayerUnit(_playerA));</div>
+<div class="line"><span class="lineno">  692</span>    EXPECT_TRUE(_playerA-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  693</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  694</span>}</div>
+<div class="ttc" id="aUnit_8h_html_ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a></div><div class="ttdeci">@ DIRECT_DAMAGE</div><div class="ttdef"><b>Definition</b> Unit.h:261</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01055">Unit::DealDamage()</a>, <a class="el" href="../../#l00261">DIRECT_DAMAGE</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, and <a class="el" href="../../#l00038">TEST_FACTION_HOSTILE_TO_ALL</a>.</p>
+
+</div>
+</div>
+<a id="a8382e1bc01d744f2b94e18d5b8bf1b97" name="a8382e1bc01d744f2b94e18d5b8bf1b97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8382e1bc01d744f2b94e18d5b8bf1b97">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_RemovesDebuffsOfAndOnPets&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  537</span>{</div>
+<div class="line"><span class="lineno">  538</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  539</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* debuff = GetDebuff();</div>
+<div class="line"><span class="lineno">  540</span>    ASSERT_NE(_petA-&gt;AddAura(debuff, 0x1, _playerB), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  541</span>    ASSERT_NE(_playerB-&gt;AddAura(debuff, 0x1, _petA), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  542</span>    ASSERT_NE(_petA-&gt;AddAura(debuff, 0x1, _petB), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  543</span>    ASSERT_NE(_creature-&gt;AddAura(debuff, 0x1, _petB), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  544</span> </div>
+<div class="line"><span class="lineno">  545</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  546</span> </div>
+<div class="line"><span class="lineno">  547</span>    EXPECT_FALSE(_playerB-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  548</span>    EXPECT_FALSE(_petA-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  549</span>    EXPECT_FALSE(_petB-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, _petA-&gt;GetGUID()));</div>
+<div class="line"><span class="lineno">  550</span>    EXPECT_TRUE(_petB-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, _creature-&gt;GetGUID()));</div>
+<div class="line"><span class="lineno">  551</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l15258">Unit::AddAura()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l05963">Unit::HasAura()</a>, and <a class="el" href="../../#l00344">SpellInfo::Id</a>.</p>
+
+</div>
+</div>
+<a id="a981668b324a60979c8e4af3f3a54d74b" name="a981668b324a60979c8e4af3f3a54d74b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a981668b324a60979c8e4af3f3a54d74b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_RemovesDebuffsOfDespawnedPets&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  649</span>{</div>
+<div class="line"><span class="lineno">  650</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  651</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* debuff = GetDebuff();</div>
+<div class="line"><span class="lineno">  652</span>    ASSERT_NE(_petB-&gt;AddAura(debuff, 0x1, _playerA), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  653</span>    GetTestMap()-&gt;GetObjectsStore().Remove&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(_petB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  654</span> </div>
+<div class="line"><span class="lineno">  655</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  656</span> </div>
+<div class="line"><span class="lineno">  657</span>    EXPECT_FALSE(_playerA-&gt;HasAura(debuff-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  658</span>    GetTestMap()-&gt;GetObjectsStore().Insert&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(_petB-&gt;GetGUID(), _petB);</div>
+<div class="line"><span class="lineno">  659</span>}</div>
+<div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l15258">Unit::AddAura()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00344">SpellInfo::Id</a>.</p>
+
+</div>
+</div>
+<a id="ab2f4f736b9d67f11b05c4c4e54a11537" name="ab2f4f736b9d67f11b05c4c4e54a11537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2f4f736b9d67f11b05c4c4e54a11537">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelEnd_SecondDamageShieldStopsWithTheDuel&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  612</span>{</div>
+<div class="line"><span class="lineno">  613</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  614</span>    AddDamageShield(_playerA, 900105, 100);</div>
+<div class="line"><span class="lineno">  615</span>    AddDamageShield(_playerA, 900106, 100);</div>
+<div class="line"><span class="lineno">  616</span>    _playerB-&gt;SetHealth(50);</div>
+<div class="line"><span class="lineno">  617</span> </div>
+<div class="line"><span class="lineno">  618</span>    _playerB-&gt;DealDamageShieldDamage(_playerA);</div>
+<div class="line"><span class="lineno">  619</span> </div>
+<div class="line"><span class="lineno">  620</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  621</span>    EXPECT_TRUE(_playerB-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  622</span>    EXPECT_EQ(_playerB-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  623</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="a141ca23f44438d95f11578595933ce98" name="a141ca23f44438d95f11578595933ce98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a141ca23f44438d95f11578595933ce98">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a141ca23f44438d95f11578595933ce98">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,38 +700,86 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
-<div class="line"><span class="lineno">  211</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  212</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 350.0f);</div>
-<div class="line"><span class="lineno">  215</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  216</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a>(_playerB, _playerA, PlayerMaxHealth, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <span class="keyword">nullptr</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  219</span> </div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  223</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  224</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  225</span> </div>
-<div class="line"><span class="lineno">  226</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  227</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  228</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
-<div class="line"><span class="lineno">  229</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerA), 350.0f);</div>
-<div class="line"><span class="lineno">  230</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerA);</div>
-<div class="line"><span class="lineno">  231</span>}</div>
-<div class="ttc" id="aSharedDefines_8h_html_aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a></div><div class="ttdeci">@ SPELL_SCHOOL_MASK_NORMAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:285</div></div>
-<div class="ttc" id="aUnit_8h_html_ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a></div><div class="ttdeci">@ DIRECT_DAMAGE</div><div class="ttdef"><b>Definition</b> Unit.h:261</div></div>
-<div class="ttc" id="aclassUnit_html_aa084f7fbfd47896ee098bb288b4247af"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a></div><div class="ttdeci">static uint32 DealDamage(Unit *attacker, Unit *victim, uint32 damage, CleanDamage const *cleanDamage=nullptr, DamageEffectType damagetype=DIRECT_DAMAGE, SpellSchoolMask damageSchoolMask=SPELL_SCHOOL_MASK_NORMAL, SpellInfo const *spellProto=nullptr, bool durabilityLoss=true, bool allowGM=false, Spell const *spell=nullptr, bool skipCombat=false, bool isPeriodicTransfer=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:1047</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  343</span>{</div>
+<div class="line"><span class="lineno">  344</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  345</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  346</span> </div>
+<div class="line"><span class="lineno">  347</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 350.0f);</div>
+<div class="line"><span class="lineno">  348</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  349</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  350</span> </div>
+<div class="line"><span class="lineno">  351</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#aa084f7fbfd47896ee098bb288b4247af">Unit::DealDamage</a>(_playerB, _playerA, PlayerMaxHealth, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <span class="keyword">nullptr</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    EXPECT_EQ(_playerA-&gt;GetHealth(), 1u);</div>
+<div class="line"><span class="lineno">  354</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  355</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  356</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  357</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  361</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerA), 350.0f);</div>
+<div class="line"><span class="lineno">  363</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerA);</div>
+<div class="line"><span class="lineno">  364</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01047">Unit::DealDamage()</a>, <a class="el" href="../../#l00261">DIRECT_DAMAGE</a>, and <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01055">Unit::DealDamage()</a>, <a class="el" href="../../#l00261">DIRECT_DAMAGE</a>, and <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>.</p>
+
+</div>
+</div>
+<a id="a49a02832cd75241b68c8b5616e1dc744" name="a49a02832cd75241b68c8b5616e1dc744"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49a02832cd75241b68c8b5616e1dc744">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelFled_EndsDuelCombatOnly&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  515</span>{</div>
+<div class="line"><span class="lineno">  516</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  517</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  518</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  519</span>    ASSERT_TRUE(_petA-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  520</span>    ASSERT_TRUE(_playerB-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  521</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 100.0f);</div>
+<div class="line"><span class="lineno">  522</span>    ASSERT_TRUE(_playerA-&gt;Attack(_creature, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  523</span> </div>
+<div class="line"><span class="lineno">  524</span>    Flee(_playerA);</div>
+<div class="line"><span class="lineno">  525</span> </div>
+<div class="line"><span class="lineno">  526</span>    EXPECT_EQ(_playerB-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  527</span>    EXPECT_TRUE(DuelPacketCapture::HasSent(_playerB, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4dc1be4abebf4ab3d5689ba8c66bae20">SMSG_CANCEL_COMBAT</a>));</div>
+<div class="line"><span class="lineno">  528</span>    EXPECT_EQ(_petA-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  529</span>    EXPECT_FALSE(_petA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  530</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  531</span> </div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_EQ(_playerA-&gt;GetVictim(), _creature);</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  534</span>}</div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4dc1be4abebf4ab3d5689ba8c66bae20"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4dc1be4abebf4ab3d5689ba8c66bae20">SMSG_CANCEL_COMBAT</a></div><div class="ttdeci">@ SMSG_CANCEL_COMBAT</div><div class="ttdef"><b>Definition</b> Opcodes.h:364</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l07281">Unit::Attack()</a>, <a class="el" href="../../#l00911">Unit::GetVictim()</a>, <a class="el" href="../../#l00950">Unit::IsInCombat()</a>, <a class="el" href="../../#l00954">Unit::SetInCombatWith()</a>, and <a class="el" href="../../#l00364">SMSG_CANCEL_COMBAT</a>.</p>
 
 </div>
 </div>
 <a id="ae6457b25d8a37ccf255d163b1f94edf1" name="ae6457b25d8a37ccf255d163b1f94edf1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6457b25d8a37ccf255d163b1f94edf1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6457b25d8a37ccf255d163b1f94edf1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,36 +803,36 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  273</span>{</div>
-<div class="line"><span class="lineno">  274</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  275</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  276</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().SetInCombatWith(_petB));</div>
-<div class="line"><span class="lineno">  277</span>    ASSERT_TRUE(_petA-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_petA, 250.0f);</div>
-<div class="line"><span class="lineno">  280</span>    ASSERT_TRUE(_creature-&gt;Attack(_petA, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  281</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  282</span> </div>
-<div class="line"><span class="lineno">  283</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    EXPECT_FALSE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  286</span>    EXPECT_FALSE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_petB));</div>
-<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(_petA-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  288</span>    EXPECT_FALSE(_petB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  289</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  290</span> </div>
-<div class="line"><span class="lineno">  291</span>    EXPECT_TRUE(_petA-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  292</span>    EXPECT_TRUE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  293</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_petA));</div>
-<div class="line"><span class="lineno">  294</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_petA), 250.0f);</div>
-<div class="line"><span class="lineno">  295</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  406</span>{</div>
+<div class="line"><span class="lineno">  407</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  408</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  409</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().SetInCombatWith(_petB));</div>
+<div class="line"><span class="lineno">  410</span>    ASSERT_TRUE(_petA-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  411</span> </div>
+<div class="line"><span class="lineno">  412</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_petA, 250.0f);</div>
+<div class="line"><span class="lineno">  413</span>    ASSERT_TRUE(_creature-&gt;Attack(_petA, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  414</span>    ASSERT_TRUE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  417</span> </div>
+<div class="line"><span class="lineno">  418</span>    EXPECT_FALSE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  419</span>    EXPECT_FALSE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_petB));</div>
+<div class="line"><span class="lineno">  420</span>    EXPECT_EQ(_petA-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  421</span>    EXPECT_FALSE(_petB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>    EXPECT_TRUE(_petA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  425</span>    EXPECT_TRUE(_petA-&gt;TestGetCombatMgr().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  426</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_petA));</div>
+<div class="line"><span class="lineno">  427</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_petA), 250.0f);</div>
+<div class="line"><span class="lineno">  428</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l07256">Unit::Attack()</a>, <a class="el" href="../../#l00911">Unit::GetVictim()</a>, <a class="el" href="../../#l00950">Unit::IsInCombat()</a>, <a class="el" href="../../#l17227">Unit::IsInCombatWith()</a>, and <a class="el" href="../../#l00954">Unit::SetInCombatWith()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l07281">Unit::Attack()</a>, <a class="el" href="../../#l00911">Unit::GetVictim()</a>, <a class="el" href="../../#l00950">Unit::IsInCombat()</a>, <a class="el" href="../../#l17325">Unit::IsInCombatWith()</a>, and <a class="el" href="../../#l00954">Unit::SetInCombatWith()</a>.</p>
 
 </div>
 </div>
 <a id="a46014113848e89b16e0adb454c1b11ba" name="a46014113848e89b16e0adb454c1b11ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46014113848e89b16e0adb454c1b11ba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a46014113848e89b16e0adb454c1b11ba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[15/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -278,47 +856,46 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  340</span>{</div>
-<div class="line"><span class="lineno">  341</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  342</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  343</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 100.0f);</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>    _spellRange.RangeMax[0] = 40.0f;</div>
-<div class="line"><span class="lineno">  346</span>    _spellRange.RangeMax[1] = 40.0f;</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    _autoRepeatSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  349</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900102)</div>
-<div class="line"><span class="lineno">  350</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">WithSchoolMask</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>)</div>
-<div class="line"><span class="lineno">  351</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">WithDmgClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956">SPELL_DAMAGE_CLASS_RANGED</a>)</div>
-<div class="line"><span class="lineno">  352</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>)</div>
-<div class="line"><span class="lineno">  353</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
-<div class="line"><span class="lineno">  354</span>    _autoRepeatSpellInfo-&gt;AttributesEx2 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a> | <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>;</div>
-<div class="line"><span class="lineno">  355</span>    _autoRepeatSpellInfo-&gt;RangeEntry = &amp;_spellRange;</div>
-<div class="line"><span class="lineno">  356</span>    _autoRepeatSpellInfo-&gt;Effects[0].TargetA = <a class="code hl_class" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3">TARGET_UNIT_TARGET_ENEMY</a>);</div>
-<div class="line"><span class="lineno">  357</span>    _autoRepeatSpellInfo-&gt;ExplicitTargetMask = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa3325fba850592588fce959a992007a87">TARGET_FLAG_UNIT_ENEMY</a>;</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> pveTargets;</div>
-<div class="line"><span class="lineno">  360</span>    pveTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_creature);</div>
-<div class="line"><span class="lineno">  361</span>    <span class="keyword">auto</span>* pveAutoSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerA, _autoRepeatSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  362</span>    ASSERT_EQ(pveAutoSpell-&gt;prepare(&amp;pveTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  363</span>    ASSERT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), pveAutoSpell);</div>
-<div class="line"><span class="lineno">  364</span>    ASSERT_EQ(pveAutoSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
-<div class="line"><span class="lineno">  365</span>    ASSERT_EQ(pveAutoSpell-&gt;GetCastTime(), 0);</div>
-<div class="line"><span class="lineno">  366</span> </div>
-<div class="line"><span class="lineno">  367</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> duelTargets;</div>
-<div class="line"><span class="lineno">  368</span>    duelTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_playerA);</div>
-<div class="line"><span class="lineno">  369</span>    <span class="keyword">auto</span>* duelAutoSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerB, _autoRepeatSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  370</span>    ASSERT_EQ(duelAutoSpell-&gt;prepare(&amp;duelTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  371</span>    ASSERT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), duelAutoSpell);</div>
-<div class="line"><span class="lineno">  372</span>    ASSERT_EQ(duelAutoSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
-<div class="line"><span class="lineno">  373</span>    ASSERT_EQ(duelAutoSpell-&gt;GetCastTime(), 0);</div>
-<div class="line"><span class="lineno">  374</span> </div>
-<div class="line"><span class="lineno">  375</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  376</span> </div>
-<div class="line"><span class="lineno">  377</span>    EXPECT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  378</span>    EXPECT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), pveAutoSpell);</div>
-<div class="line"><span class="lineno">  379</span>}</div>
-<div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a></div><div class="ttdeci">@ SPELL_EFFECT_SCHOOL_DAMAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:768</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  473</span>{</div>
+<div class="line"><span class="lineno">  474</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  475</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  476</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 100.0f);</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    _spellRange.RangeMax[0] = 40.0f;</div>
+<div class="line"><span class="lineno">  479</span>    _spellRange.RangeMax[1] = 40.0f;</div>
+<div class="line"><span class="lineno">  480</span> </div>
+<div class="line"><span class="lineno">  481</span>    _autoRepeatSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  482</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900102)</div>
+<div class="line"><span class="lineno">  483</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">WithSchoolMask</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>)</div>
+<div class="line"><span class="lineno">  484</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">WithDmgClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956">SPELL_DAMAGE_CLASS_RANGED</a>)</div>
+<div class="line"><span class="lineno">  485</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>)</div>
+<div class="line"><span class="lineno">  486</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
+<div class="line"><span class="lineno">  487</span>    _autoRepeatSpellInfo-&gt;AttributesEx2 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a> | <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>;</div>
+<div class="line"><span class="lineno">  488</span>    _autoRepeatSpellInfo-&gt;RangeEntry = &amp;_spellRange;</div>
+<div class="line"><span class="lineno">  489</span>    _autoRepeatSpellInfo-&gt;Effects[0].TargetA = <a class="code hl_class" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3">TARGET_UNIT_TARGET_ENEMY</a>);</div>
+<div class="line"><span class="lineno">  490</span>    _autoRepeatSpellInfo-&gt;ExplicitTargetMask = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa3325fba850592588fce959a992007a87">TARGET_FLAG_UNIT_ENEMY</a>;</div>
+<div class="line"><span class="lineno">  491</span> </div>
+<div class="line"><span class="lineno">  492</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> pveTargets;</div>
+<div class="line"><span class="lineno">  493</span>    pveTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_creature);</div>
+<div class="line"><span class="lineno">  494</span>    <span class="keyword">auto</span>* pveAutoSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerA, _autoRepeatSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  495</span>    ASSERT_EQ(pveAutoSpell-&gt;prepare(&amp;pveTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  496</span>    ASSERT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), pveAutoSpell);</div>
+<div class="line"><span class="lineno">  497</span>    ASSERT_EQ(pveAutoSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
+<div class="line"><span class="lineno">  498</span>    ASSERT_EQ(pveAutoSpell-&gt;GetCastTime(), 0);</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> duelTargets;</div>
+<div class="line"><span class="lineno">  501</span>    duelTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_playerA);</div>
+<div class="line"><span class="lineno">  502</span>    <span class="keyword">auto</span>* duelAutoSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerB, _autoRepeatSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  503</span>    ASSERT_EQ(duelAutoSpell-&gt;prepare(&amp;duelTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  504</span>    ASSERT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), duelAutoSpell);</div>
+<div class="line"><span class="lineno">  505</span>    ASSERT_EQ(duelAutoSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
+<div class="line"><span class="lineno">  506</span>    ASSERT_EQ(duelAutoSpell-&gt;GetCastTime(), 0);</div>
+<div class="line"><span class="lineno">  507</span> </div>
+<div class="line"><span class="lineno">  508</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  509</span> </div>
+<div class="line"><span class="lineno">  510</span>    EXPECT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  511</span>    EXPECT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), pveAutoSpell);</div>
+<div class="line"><span class="lineno">  512</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3">TARGET_UNIT_TARGET_ENEMY</a></div><div class="ttdeci">@ TARGET_UNIT_TARGET_ENEMY</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1419</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a></div><div class="ttdeci">@ SPELL_ATTR2_AUTO_REPEAT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:449</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a></div><div class="ttdeci">@ SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:446</div></div>
@@ -331,12 +908,6 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassSpellCastTargets_html"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a></div><div class="ttdef"><b>Definition</b> Spell.h:121</div></div>
 <div class="ttc" id="aclassSpellCastTargets_html_a981f7520eed4002d70d7b15eb5e710a7"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SpellCastTargets::SetUnitTarget</a></div><div class="ttdeci">void SetUnitTarget(Unit *target)</div><div class="ttdef"><b>Definition</b> Spell.cpp:280</div></div>
 <div class="ttc" id="aclassSpellImplicitTargetInfo_html"><div class="ttname"><a href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:238</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a></div><div class="ttdoc">Builder class for creating SpellInfo test instances.</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:180</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_a1f23f2372b8fd2e7ce8e6aad99868892"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">SpellInfoBuilder::WithId</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithId(uint32 id)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:184</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_a96bd1eea56970fdc051fe3c494ee6396"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">SpellInfoBuilder::BuildUnique</a></div><div class="ttdeci">std::unique_ptr&lt; SpellInfo &gt; BuildUnique()</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:294</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_aae876b0fda0da198b04bb43cf9b8851e"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">SpellInfoBuilder::WithDmgClass</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithDmgClass(uint32 dmgClass)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:226</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_adbc655e188cade9675943e2f57a4a242"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">SpellInfoBuilder::WithSchoolMask</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithSchoolMask(uint32 schoolMask)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:202</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_aec11a1d4ff5ce438e052d58bd6dbbd1f"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">SpellInfoBuilder::WithEffect</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithEffect(uint8 effIndex, uint32 effect, uint32 auraType=0)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:244</div></div>
 <div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:299</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00294">SpellInfoBuilder::BuildUnique()</a>, <a class="el" href="../../#l00566">CURRENT_AUTOREPEAT_SPELL</a>, <a class="el" href="../../#l00280">SpellCastTargets::SetUnitTarget()</a>, <a class="el" href="../../#l00449">SPELL_ATTR2_AUTO_REPEAT</a>, <a class="el" href="../../#l00446">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, <a class="el" href="../../#l01552">SPELL_DAMAGE_CLASS_RANGED</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="el" href="../../#l00238">SPELL_STATE_PREPARING</a>, <a class="el" href="../../#l00054">TARGET_FLAG_UNIT_ENEMY</a>, <a class="el" href="../../#l01419">TARGET_UNIT_TARGET_ENEMY</a>, <a class="el" href="../../#l00141">TRIGGERED_NONE</a>, <a class="el" href="../../#l00226">SpellInfoBuilder::WithDmgClass()</a>, <a class="el" href="../../#l00244">SpellInfoBuilder::WithEffect()</a>, <a class="el" href="../../#l00184">SpellInfoBuilder::WithId()</a>, and <a class="el" href="../../#l00202">SpellInfoBuilder::WithSchoolMask()</a>.</p>
@@ -344,7 +915,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="abc28a3d9d337d2758e96291661be3897" name="abc28a3d9d337d2758e96291661be3897"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc28a3d9d337d2758e96291661be3897">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abc28a3d9d337d2758e96291661be3897">&#9670;&#160;</a></span>TEST_F() <span class="overload">[16/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -368,46 +939,46 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
-<div class="line"><span class="lineno">  299</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  300</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  301</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 100.0f);</div>
-<div class="line"><span class="lineno">  302</span> </div>
-<div class="line"><span class="lineno">  303</span>    _castTime.CastTime = 2000;</div>
-<div class="line"><span class="lineno">  304</span>    _spellRange.RangeMax[0] = 40.0f;</div>
-<div class="line"><span class="lineno">  305</span>    _spellRange.RangeMax[1] = 40.0f;</div>
-<div class="line"><span class="lineno">  306</span> </div>
-<div class="line"><span class="lineno">  307</span>    _castSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  308</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900101)</div>
-<div class="line"><span class="lineno">  309</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">WithSchoolMask</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8faefa51c7b6eae284cc0c22d935bd5fc03">SPELL_SCHOOL_MASK_FIRE</a>)</div>
-<div class="line"><span class="lineno">  310</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">WithDmgClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a>)</div>
-<div class="line"><span class="lineno">  311</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>)</div>
-<div class="line"><span class="lineno">  312</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
-<div class="line"><span class="lineno">  313</span>    _castSpellInfo-&gt;AttributesEx2 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>;</div>
-<div class="line"><span class="lineno">  314</span>    _castSpellInfo-&gt;CastTimeEntry = &amp;_castTime;</div>
-<div class="line"><span class="lineno">  315</span>    _castSpellInfo-&gt;RangeEntry = &amp;_spellRange;</div>
-<div class="line"><span class="lineno">  316</span>    _castSpellInfo-&gt;Effects[0].TargetA = <a class="code hl_class" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3">TARGET_UNIT_TARGET_ENEMY</a>);</div>
-<div class="line"><span class="lineno">  317</span>    _castSpellInfo-&gt;ExplicitTargetMask = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa3325fba850592588fce959a992007a87">TARGET_FLAG_UNIT_ENEMY</a>;</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> pveTargets;</div>
-<div class="line"><span class="lineno">  320</span>    pveTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_creature);</div>
-<div class="line"><span class="lineno">  321</span>    <span class="keyword">auto</span>* pveSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerA, _castSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  322</span>    ASSERT_EQ(pveSpell-&gt;prepare(&amp;pveTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  323</span>    ASSERT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), pveSpell);</div>
-<div class="line"><span class="lineno">  324</span>    ASSERT_EQ(pveSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
-<div class="line"><span class="lineno">  325</span> </div>
-<div class="line"><span class="lineno">  326</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> duelTargets;</div>
-<div class="line"><span class="lineno">  327</span>    duelTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_playerA);</div>
-<div class="line"><span class="lineno">  328</span>    <span class="keyword">auto</span>* duelSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerB, _castSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  329</span>    ASSERT_EQ(duelSpell-&gt;prepare(&amp;duelTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  330</span>    ASSERT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), duelSpell);</div>
-<div class="line"><span class="lineno">  331</span>    ASSERT_EQ(duelSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
-<div class="line"><span class="lineno">  332</span> </div>
-<div class="line"><span class="lineno">  333</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  334</span> </div>
-<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  336</span>    EXPECT_NE(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  337</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  431</span>{</div>
+<div class="line"><span class="lineno">  432</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  433</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  434</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 100.0f);</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>    _castTime.CastTime = 2000;</div>
+<div class="line"><span class="lineno">  437</span>    _spellRange.RangeMax[0] = 40.0f;</div>
+<div class="line"><span class="lineno">  438</span>    _spellRange.RangeMax[1] = 40.0f;</div>
+<div class="line"><span class="lineno">  439</span> </div>
+<div class="line"><span class="lineno">  440</span>    _castSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  441</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900101)</div>
+<div class="line"><span class="lineno">  442</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242">WithSchoolMask</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8faefa51c7b6eae284cc0c22d935bd5fc03">SPELL_SCHOOL_MASK_FIRE</a>)</div>
+<div class="line"><span class="lineno">  443</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aae876b0fda0da198b04bb43cf9b8851e">WithDmgClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a>)</div>
+<div class="line"><span class="lineno">  444</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>)</div>
+<div class="line"><span class="lineno">  445</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
+<div class="line"><span class="lineno">  446</span>    _castSpellInfo-&gt;AttributesEx2 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>;</div>
+<div class="line"><span class="lineno">  447</span>    _castSpellInfo-&gt;CastTimeEntry = &amp;_castTime;</div>
+<div class="line"><span class="lineno">  448</span>    _castSpellInfo-&gt;RangeEntry = &amp;_spellRange;</div>
+<div class="line"><span class="lineno">  449</span>    _castSpellInfo-&gt;Effects[0].TargetA = <a class="code hl_class" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a8b2344cd954d6b4c61d99cd3ec1599f3">TARGET_UNIT_TARGET_ENEMY</a>);</div>
+<div class="line"><span class="lineno">  450</span>    _castSpellInfo-&gt;ExplicitTargetMask = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa3325fba850592588fce959a992007a87">TARGET_FLAG_UNIT_ENEMY</a>;</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> pveTargets;</div>
+<div class="line"><span class="lineno">  453</span>    pveTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_creature);</div>
+<div class="line"><span class="lineno">  454</span>    <span class="keyword">auto</span>* pveSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerA, _castSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  455</span>    ASSERT_EQ(pveSpell-&gt;prepare(&amp;pveTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  456</span>    ASSERT_EQ(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), pveSpell);</div>
+<div class="line"><span class="lineno">  457</span>    ASSERT_EQ(pveSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> duelTargets;</div>
+<div class="line"><span class="lineno">  460</span>    duelTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_playerA);</div>
+<div class="line"><span class="lineno">  461</span>    <span class="keyword">auto</span>* duelSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerB, _castSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  462</span>    ASSERT_EQ(duelSpell-&gt;prepare(&amp;duelTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  463</span>    ASSERT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), duelSpell);</div>
+<div class="line"><span class="lineno">  464</span>    ASSERT_EQ(duelSpell-&gt;getState(), <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>);</div>
+<div class="line"><span class="lineno">  465</span> </div>
+<div class="line"><span class="lineno">  466</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  467</span> </div>
+<div class="line"><span class="lineno">  468</span>    EXPECT_EQ(_playerB-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  469</span>    EXPECT_NE(_playerA-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  470</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_MAGIC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1550</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aff6913cfd69489c107a071be9ec2ec8faefa51c7b6eae284cc0c22d935bd5fc03"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8faefa51c7b6eae284cc0c22d935bd5fc03">SPELL_SCHOOL_MASK_FIRE</a></div><div class="ttdeci">@ SPELL_SCHOOL_MASK_FIRE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:287</div></div>
 <div class="ttc" id="aUnit_8h_html_ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a></div><div class="ttdeci">@ CURRENT_GENERIC_SPELL</div><div class="ttdef"><b>Definition</b> Unit.h:564</div></div>
@@ -417,7 +988,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a6437093969e97ef3d48a91105b3c897f" name="a6437093969e97ef3d48a91105b3c897f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6437093969e97ef3d48a91105b3c897f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6437093969e97ef3d48a91105b3c897f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[17/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -441,37 +1012,37 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
-<div class="line"><span class="lineno">  165</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  166</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  167</span> </div>
-<div class="line"><span class="lineno">  168</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 500.0f);</div>
-<div class="line"><span class="lineno">  169</span>    ASSERT_TRUE(_playerA-&gt;Attack(_creature, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  170</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  171</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  172</span>    ASSERT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
-<div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  175</span> </div>
-<div class="line"><span class="lineno">  176</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  178</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  179</span>    EXPECT_FALSE(_playerB-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  181</span> </div>
-<div class="line"><span class="lineno">  182</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_TRUE(_creature-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
-<div class="line"><span class="lineno">  185</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
-<div class="line"><span class="lineno">  186</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerA), 500.0f);</div>
-<div class="line"><span class="lineno">  187</span>    EXPECT_EQ(_playerA-&gt;GetVictim(), _creature);</div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerA);</div>
-<div class="line"><span class="lineno">  189</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  297</span>{</div>
+<div class="line"><span class="lineno">  298</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  299</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerA, 500.0f);</div>
+<div class="line"><span class="lineno">  302</span>    ASSERT_TRUE(_playerA-&gt;Attack(_creature, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  303</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  304</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  305</span>    ASSERT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  310</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  311</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  312</span>    EXPECT_FALSE(_playerB-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  314</span> </div>
+<div class="line"><span class="lineno">  315</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  316</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  317</span>    EXPECT_TRUE(_creature-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
+<div class="line"><span class="lineno">  318</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerA));</div>
+<div class="line"><span class="lineno">  319</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerA), 500.0f);</div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_EQ(_playerA-&gt;GetVictim(), _creature);</div>
+<div class="line"><span class="lineno">  321</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerA);</div>
+<div class="line"><span class="lineno">  322</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a9e4e356e50e17ba7e3486b7705c70fc8" name="a9e4e356e50e17ba7e3486b7705c70fc8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e4e356e50e17ba7e3486b7705c70fc8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e4e356e50e17ba7e3486b7705c70fc8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[18/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -495,28 +1066,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  257</span>{</div>
-<div class="line"><span class="lineno">  258</span>    _playerC-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
-<div class="line"><span class="lineno">  259</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  260</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  261</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerC));</div>
-<div class="line"><span class="lineno">  262</span> </div>
-<div class="line"><span class="lineno">  263</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  264</span> </div>
-<div class="line"><span class="lineno">  265</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  266</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  267</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  268</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerC));</div>
-<div class="line"><span class="lineno">  269</span>    EXPECT_TRUE(_playerC-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
-<div class="line"><span class="lineno">  270</span>}</div>
-<div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:38</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  390</span>{</div>
+<div class="line"><span class="lineno">  391</span>    _playerC-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
+<div class="line"><span class="lineno">  392</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  393</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  394</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerC));</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  397</span> </div>
+<div class="line"><span class="lineno">  398</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  399</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  400</span>    EXPECT_TRUE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  401</span>    EXPECT_TRUE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerC));</div>
+<div class="line"><span class="lineno">  402</span>    EXPECT_TRUE(_playerC-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
+<div class="line"><span class="lineno">  403</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00038">TEST_FACTION_HOSTILE_TO_ALL</a>.</p>
 
 </div>
 </div>
 <a id="a46348e1b6dd7c51eaea501840ef27776" name="a46348e1b6dd7c51eaea501840ef27776"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46348e1b6dd7c51eaea501840ef27776">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a46348e1b6dd7c51eaea501840ef27776">&#9670;&#160;</a></span>TEST_F() <span class="overload">[19/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -540,27 +1110,100 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  192</span>{</div>
-<div class="line"><span class="lineno">  193</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  194</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  195</span>    ASSERT_TRUE(_playerA-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  196</span>    ASSERT_TRUE(_playerB-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  197</span> </div>
-<div class="line"><span class="lineno">  198</span>    SendDuelCancel(_playerA);</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  202</span>    EXPECT_EQ(_playerA-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(_playerB-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(_playerA-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  207</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  325</span>{</div>
+<div class="line"><span class="lineno">  326</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  327</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  328</span>    ASSERT_TRUE(_playerA-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  329</span>    ASSERT_TRUE(_playerB-&gt;Attack(_playerA, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  330</span> </div>
+<div class="line"><span class="lineno">  331</span>    SendDuelCancel(_playerA);</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  334</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(_playerA-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  336</span>    EXPECT_EQ(_playerB-&gt;GetVictim(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  337</span>    EXPECT_FALSE(_playerA-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  338</span>    EXPECT_FALSE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  339</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  340</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="acc0c43055c9aed46d2060c1daa065bb7" name="acc0c43055c9aed46d2060c1daa065bb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc0c43055c9aed46d2060c1daa065bb7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[20/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">DuelEndCombatTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DuelInNoDuelAreaFailsBeforeTheCast&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  711</span>{</div>
+<div class="line"><span class="lineno">  712</span>    <span class="keyword">auto</span>* area = <span class="keyword">new</span> <a class="code hl_struct" href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a>{};</div>
+<div class="line"><span class="lineno">  713</span>    area-&gt;<a class="code hl_variable" href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">ID</a> = TEST_AREA_NO_DUELS;</div>
+<div class="line"><span class="lineno">  714</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_NO_DUELS, area);</div>
+<div class="line"><span class="lineno">  715</span> </div>
+<div class="line"><span class="lineno">  716</span>    _spellRange.RangeMax[0] = _spellRange.RangeMax[1] = 40.0f;</div>
+<div class="line"><span class="lineno">  717</span>    _castSpellInfo = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  718</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(900108)</div>
+<div class="line"><span class="lineno">  719</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#aec11a1d4ff5ce438e052d58bd6dbbd1f">WithEffect</a>(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97a6f715975e17efab5d02a1616e851bea8">SPELL_EFFECT_DUEL</a>)</div>
+<div class="line"><span class="lineno">  720</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a96bd1eea56970fdc051fe3c494ee6396">BuildUnique</a>();</div>
+<div class="line"><span class="lineno">  721</span>    _castSpellInfo-&gt;AttributesEx2 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668ae6f285b2042f990335ebcc501c5f2c82">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>;</div>
+<div class="line"><span class="lineno">  722</span>    _castSpellInfo-&gt;CastTimeEntry = &amp;_castTime;</div>
+<div class="line"><span class="lineno">  723</span>    _castSpellInfo-&gt;RangeEntry = &amp;_spellRange;</div>
+<div class="line"><span class="lineno">  724</span>    _castSpellInfo-&gt;Effects[0].TargetA = <a class="code hl_class" href="../../d0/da4/classSpellImplicitTargetInfo.html">SpellImplicitTargetInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a729f00adeb97c1bbe5cf6eb5e8d1c2cd">TARGET_UNIT_TARGET_ANY</a>);</div>
+<div class="line"><span class="lineno">  725</span>    _castSpellInfo-&gt;ExplicitTargetMask = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a>;</div>
+<div class="line"><span class="lineno">  726</span> </div>
+<div class="line"><span class="lineno">  727</span>    <span class="comment">// Either player can be the one in the area</span></div>
+<div class="line"><span class="lineno">  728</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player : { _playerA, _playerB })</div>
+<div class="line"><span class="lineno">  729</span>    {</div>
+<div class="line"><span class="lineno">  730</span>        SCOPED_TRACE(player-&gt;GetName());</div>
+<div class="line"><span class="lineno">  731</span>        player-&gt;SetZoneAndAreaForTest(TEST_AREA_NO_DUELS, TEST_AREA_NO_DUELS);</div>
+<div class="line"><span class="lineno">  732</span> </div>
+<div class="line"><span class="lineno">  733</span>        <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> targets;</div>
+<div class="line"><span class="lineno">  734</span>        targets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(_playerB);</div>
+<div class="line"><span class="lineno">  735</span>        <span class="keyword">auto</span>* spell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(_playerA, _castSpellInfo.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  736</span>        EXPECT_EQ(spell-&gt;prepare(&amp;targets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daab6457427ffd2e65dd80eded51a2b8b1d">SPELL_FAILED_NO_DUELING</a>);</div>
+<div class="line"><span class="lineno">  737</span>        EXPECT_FALSE(DuelPacketCapture::HasSent(_playerA, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8c842ffb79613ffdbd170f8022690027">SMSG_SPELL_GO</a>));</div>
+<div class="line"><span class="lineno">  738</span>        EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  739</span> </div>
+<div class="line"><span class="lineno">  740</span>        player-&gt;SetZoneAndAreaForTest(0, 0);</div>
+<div class="line"><span class="lineno">  741</span>    }</div>
+<div class="line"><span class="lineno">  742</span> </div>
+<div class="line"><span class="lineno">  743</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_NO_DUELS, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  744</span>}</div>
+<div class="ttc" id="aDBCStores_8cpp_html_aedcdbef7c215330459e17b2f224ff0e3"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a></div><div class="ttdeci">DBCStorage&lt; AreaTableEntry &gt; sAreaTableStore(AreaTableEntryfmt)</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97a6f715975e17efab5d02a1616e851bea8"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97a6f715975e17efab5d02a1616e851bea8">SPELL_EFFECT_DUEL</a></div><div class="ttdeci">@ SPELL_EFFECT_DUEL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:849</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a418aed4e4066eb09ab979b5d78dc9152a729f00adeb97c1bbe5cf6eb5e8d1c2cd"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a418aed4e4066eb09ab979b5d78dc9152a729f00adeb97c1bbe5cf6eb5e8d1c2cd">TARGET_UNIT_TARGET_ANY</a></div><div class="ttdeci">@ TARGET_UNIT_TARGET_ANY</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1433</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daab6457427ffd2e65dd80eded51a2b8b1d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daab6457427ffd2e65dd80eded51a2b8b1d">SPELL_FAILED_NO_DUELING</a></div><div class="ttdeci">@ SPELL_FAILED_NO_DUELING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1016</div></div>
+<div class="ttc" id="aSpellInfo_8h_html_a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e"><div class="ttname"><a href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a></div><div class="ttdeci">@ TARGET_FLAG_UNIT</div><div class="ttdef"><b>Definition</b> SpellInfo.h:48</div></div>
+<div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba8c842ffb79613ffdbd170f8022690027"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8c842ffb79613ffdbd170f8022690027">SMSG_SPELL_GO</a></div><div class="ttdeci">@ SMSG_SPELL_GO</div><div class="ttdef"><b>Definition</b> Opcodes.h:336</div></div>
+<div class="ttc" id="astructAreaTableEntry_html"><div class="ttname"><a href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:519</div></div>
+<div class="ttc" id="astructAreaTableEntry_html_ad02bb9fce21f464e38223581074a9e21"><div class="ttname"><a href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">AreaTableEntry::ID</a></div><div class="ttdeci">uint32 ID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:520</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00294">SpellInfoBuilder::BuildUnique()</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l00520">AreaTableEntry::ID</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>, <a class="el" href="../../#l00280">SpellCastTargets::SetUnitTarget()</a>, <a class="el" href="../../#l00058">TestPlayer::SetZoneAndAreaForTest()</a>, <a class="el" href="../../#l00336">SMSG_SPELL_GO</a>, <a class="el" href="../../#l00446">SPELL_ATTR2_IGNORE_LINE_OF_SIGHT</a>, <a class="el" href="../../#l00849">SPELL_EFFECT_DUEL</a>, <a class="el" href="../../#l01016">SPELL_FAILED_NO_DUELING</a>, <a class="el" href="../../#l00048">TARGET_FLAG_UNIT</a>, <a class="el" href="../../#l01433">TARGET_UNIT_TARGET_ANY</a>, <a class="el" href="../../#l00141">TRIGGERED_NONE</a>, <a class="el" href="../../#l00244">SpellInfoBuilder::WithEffect()</a>, and <a class="el" href="../../#l00184">SpellInfoBuilder::WithId()</a>.</p>
+
+</div>
+</div>
 <a id="a1eeafc44df2528e80c4e8090bc861b16" name="a1eeafc44df2528e80c4e8090bc861b16"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1eeafc44df2528e80c4e8090bc861b16">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eeafc44df2528e80c4e8090bc861b16">&#9670;&#160;</a></span>TEST_F() <span class="overload">[21/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -584,30 +1227,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  234</span>{</div>
-<div class="line"><span class="lineno">  235</span>    StartActiveDuel(_playerA, _playerB);</div>
-<div class="line"><span class="lineno">  236</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerB, 420.0f);</div>
-<div class="line"><span class="lineno">  239</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  240</span>    ASSERT_TRUE(_playerB-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  241</span> </div>
-<div class="line"><span class="lineno">  242</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a>(_creature, _playerA, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  245</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  246</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
-<div class="line"><span class="lineno">  247</span>    EXPECT_FALSE(_playerB-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
-<div class="line"><span class="lineno">  248</span> </div>
-<div class="line"><span class="lineno">  249</span>    EXPECT_TRUE(_playerB-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  250</span>    EXPECT_TRUE(_playerB-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
-<div class="line"><span class="lineno">  251</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerB));</div>
-<div class="line"><span class="lineno">  252</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerB), 420.0f);</div>
-<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerB);</div>
-<div class="line"><span class="lineno">  254</span>}</div>
-<div class="ttc" id="aclassUnit_html_a413f3a85a1e57ce8c13b8870347830f5"><div class="ttname"><a href="../../df/dd9/classUnit.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a></div><div class="ttdeci">static void Kill(Unit *killer, Unit *victim, bool durabilityLoss=true, WeaponAttackType attackType=BASE_ATTACK, SpellInfo const *spellProto=nullptr, Spell const *spell=nullptr)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13921</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  367</span>{</div>
+<div class="line"><span class="lineno">  368</span>    StartActiveDuel(_playerA, _playerB);</div>
+<div class="line"><span class="lineno">  369</span>    ASSERT_TRUE(_playerA-&gt;GetCombatManager().SetInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    _creature-&gt;TestGetThreatMgr().AddThreat(_playerB, 420.0f);</div>
+<div class="line"><span class="lineno">  372</span>    ASSERT_TRUE(_creature-&gt;Attack(_playerB, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  373</span>    ASSERT_TRUE(_playerB-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  374</span> </div>
+<div class="line"><span class="lineno">  375</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a>(_creature, _playerA, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_EQ(_playerA-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  378</span>    EXPECT_EQ(_playerB-&gt;duel, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  379</span>    EXPECT_FALSE(_playerA-&gt;GetCombatManager().IsInCombatWith(_playerB));</div>
+<div class="line"><span class="lineno">  380</span>    EXPECT_FALSE(_playerB-&gt;GetCombatManager().IsInCombatWith(_playerA));</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>    EXPECT_TRUE(_playerB-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  383</span>    EXPECT_TRUE(_playerB-&gt;GetCombatManager().IsInCombatWith(_creature));</div>
+<div class="line"><span class="lineno">  384</span>    EXPECT_TRUE(_creature-&gt;TestGetThreatMgr().IsThreatenedBy(_playerB));</div>
+<div class="line"><span class="lineno">  385</span>    EXPECT_FLOAT_EQ(_creature-&gt;TestGetThreatMgr().GetThreat(_playerB), 420.0f);</div>
+<div class="line"><span class="lineno">  386</span>    EXPECT_EQ(_creature-&gt;GetVictim(), _playerB);</div>
+<div class="line"><span class="lineno">  387</span>}</div>
+<div class="ttc" id="aclassUnit_html_a413f3a85a1e57ce8c13b8870347830f5"><div class="ttname"><a href="../../df/dd9/classUnit.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a></div><div class="ttdeci">static void Kill(Unit *killer, Unit *victim, bool durabilityLoss=true, WeaponAttackType attackType=BASE_ATTACK, SpellInfo const *spellProto=nullptr, Spell const *spell=nullptr)</div><div class="ttdef"><b>Definition</b> Unit.cpp:14000</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l13921">Unit::Kill()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l14000">Unit::Kill()</a>.</p>
 
 </div>
 </div>
@@ -617,7 +1260,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_43e7897c178d93c6d8680fe95b52aac8.html">Combat</a></li><li class="navelem"><a class="el" href="../../d6/dc1/DuelEndCombatTest_8cpp.html">DuelEndCombatTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:58:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

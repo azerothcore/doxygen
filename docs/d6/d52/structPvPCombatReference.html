@@ -178,6 +178,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a7872f44776ee0bc2716ca1406597bf58 inherit pro_methods_structCombatReference"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa5b1b591d371ff34bea9ffecbf76842f inherit pro_methods_structCombatReference" id="r_aa5b1b591d371ff34bea9ffecbf76842f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9b/structCombatReference.html#aa5b1b591d371ff34bea9ffecbf76842f">Refresh</a> ()</td></tr>
 <tr class="separator:aa5b1b591d371ff34bea9ffecbf76842f inherit pro_methods_structCombatReference"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ab63463b1fac58d95a7af4d9d95fa8c inherit pro_methods_structCombatReference" id="r_a0ab63463b1fac58d95a7af4d9d95fa8c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9b/structCombatReference.html#a0ab63463b1fac58d95a7af4d9d95fa8c">RefreshFor</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *who)</td></tr>
+<tr class="separator:a0ab63463b1fac58d95a7af4d9d95fa8c inherit pro_methods_structCombatReference"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a923ecc13bec9370a226d2052a8098c8d inherit pro_methods_structCombatReference" id="r_a923ecc13bec9370a226d2052a8098c8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9b/structCombatReference.html#a923ecc13bec9370a226d2052a8098c8d">Suppress</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *who)</td></tr>
 <tr class="separator:a923ecc13bec9370a226d2052a8098c8d inherit pro_methods_structCombatReference"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_structCombatReference"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_structCombatReference')"><img src="../../closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="../../da/d9b/structCombatReference.html">CombatReference</a></td></tr>
@@ -221,7 +223,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   99</span>: <a class="code hl_struct" href="../../da/d9b/structCombatReference.html">CombatReference</a>(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>, <a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">second</a>, <span class="keyword">true</span>) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>: <a class="code hl_struct" href="../../da/d9b/structCombatReference.html">CombatReference</a>(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>, <a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">second</a>, <span class="keyword">true</span>) { }</div>
 <div class="ttc" id="astructCombatReference_html"><div class="ttname"><a href="../../da/d9b/structCombatReference.html">CombatReference</a></div><div class="ttdef"><b>Definition</b> CombatManager.h:66</div></div>
 <div class="ttc" id="astructCombatReference_html_a226199d73dab2ac6b939a1900b338e09"><div class="ttname"><a href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">CombatReference::second</a></div><div class="ttdeci">Unit *const second</div><div class="ttdef"><b>Definition</b> CombatManager.h:68</div></div>
 <div class="ttc" id="astructCombatReference_html_a353dd1fb9729fadb3dc6f3356f27373b"><div class="ttname"><a href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">CombatReference::first</a></div><div class="ttdeci">Unit *const first</div><div class="ttdef"><b>Definition</b> CombatManager.h:67</div></div>
@@ -251,13 +253,15 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  142</span>{</div>
-<div class="line"><span class="lineno">  143</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> = <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PVP_COMBAT_TIMEOUT</a>;</div>
-<div class="line"><span class="lineno">  144</span>}</div>
-<div class="ttc" id="astructPvPCombatReference_html_accd9e37fa63f110daebb0086027f8ab6"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">PvPCombatReference::_combatTimer</a></div><div class="ttdeci">uint32 _combatTimer</div><div class="ttdef"><b>Definition</b> CombatManager.h:104</div></div>
-<div class="ttc" id="astructPvPCombatReference_html_ae7026b02e2701be7a84d6da26bd3a432"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PvPCombatReference::PVP_COMBAT_TIMEOUT</a></div><div class="ttdeci">static const uint32 PVP_COMBAT_TIMEOUT</div><div class="ttdef"><b>Definition</b> CombatManager.h:96</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
+<div class="line"><span class="lineno">  155</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> = <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PVP_COMBAT_TIMEOUT</a>;</div>
+<div class="line"><span class="lineno">  156</span>}</div>
+<div class="ttc" id="astructPvPCombatReference_html_accd9e37fa63f110daebb0086027f8ab6"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">PvPCombatReference::_combatTimer</a></div><div class="ttdeci">uint32 _combatTimer</div><div class="ttdef"><b>Definition</b> CombatManager.h:105</div></div>
+<div class="ttc" id="astructPvPCombatReference_html_ae7026b02e2701be7a84d6da26bd3a432"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PvPCombatReference::PVP_COMBAT_TIMEOUT</a></div><div class="ttdeci">static const uint32 PVP_COMBAT_TIMEOUT</div><div class="ttdef"><b>Definition</b> CombatManager.h:97</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00104">_combatTimer</a>, and <a class="el" href="../../#l00096">PVP_COMBAT_TIMEOUT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00105">_combatTimer</a>, and <a class="el" href="../../#l00097">PVP_COMBAT_TIMEOUT</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00289">CombatManager::InheritCombatStatesFrom()</a>.</p>
 
 </div>
 </div>
@@ -284,16 +288,16 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{</div>
-<div class="line"><span class="lineno">  135</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> &lt;= tdiff)</div>
-<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  137</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> -= tdiff;</div>
-<div class="line"><span class="lineno">  138</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  139</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  146</span>{</div>
+<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> &lt;= tdiff)</div>
+<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  149</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> -= tdiff;</div>
+<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  151</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00104">_combatTimer</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00105">_combatTimer</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00152">CombatManager::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00164">CombatManager::Update()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +345,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00141">RefreshTimer()</a>, and <a class="el" href="../../#l00133">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00153">RefreshTimer()</a>, and <a class="el" href="../../#l00145">Update()</a>.</p>
 
 </div>
 </div>
@@ -365,7 +369,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00141">RefreshTimer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00153">RefreshTimer()</a>.</p>
 
 </div>
 </div>
@@ -379,7 +383,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/d52/structPvPCombatReference.html">PvPCombatReference</a></li>
-    <li class="footer">Generated on Thu Dec 24 2026 13:11:42 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 12:59:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
