@@ -203,13 +203,13 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  460</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:131</div></div>
-<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ SOCK_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:171</div></div>
-<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:220</div></div>
-<div class="ttc" id="aclassItem_html_a74aacf543eefc8a1423c31a4e8a3d5ce"><div class="ttname"><a href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">Item::IsEquipped</a></div><div class="ttdeci">bool IsEquipped() const</div><div class="ttdef"><b>Definition</b> Item.cpp:793</div></div>
-<div class="ttc" id="aclassItem_html_ae8d2fbf34ec3de7d993129bfd06ba6be"><div class="ttname"><a href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">Item::SetEnchantment</a></div><div class="ttdeci">void SetEnchantment(EnchantmentSlot slot, uint32 id, uint32 duration, uint32 charges, ObjectGuid caster=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> Item.cpp:936</div></div>
+<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ SOCK_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:172</div></div>
+<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
+<div class="ttc" id="aclassItem_html_a74aacf543eefc8a1423c31a4e8a3d5ce"><div class="ttname"><a href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">Item::IsEquipped</a></div><div class="ttdeci">bool IsEquipped() const</div><div class="ttdef"><b>Definition</b> Item.cpp:794</div></div>
+<div class="ttc" id="aclassItem_html_ae8d2fbf34ec3de7d993129bfd06ba6be"><div class="ttname"><a href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">Item::SetEnchantment</a></div><div class="ttdeci">void SetEnchantment(EnchantmentSlot slot, uint32 id, uint32 duration, uint32 charges, ObjectGuid caster=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> Item.cpp:959</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00793">Item::IsEquipped()</a>, <a class="el" href="../../#l00936">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00171">SOCK_ENCHANTMENT_SLOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00794">Item::IsEquipped()</a>, <a class="el" href="../../#l00959">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00172">SOCK_ENCHANTMENT_SLOT</a>.</p>
 
 </div>
 </div>
@@ -257,7 +257,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  425</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_TRINKET_LIMITCAT_ID);</div>
 <div class="line"><span class="lineno">  426</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00793">Item::IsEquipped()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00794">Item::IsEquipped()</a>.</p>
 
 </div>
 </div>
@@ -317,7 +317,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:130</div></div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:135</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00130">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l00135">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>, <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l04160">Player::SendEquipError()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00130">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l00135">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>, <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l04172">Player::SendEquipError()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +424,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  493</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_LIMITCAT_ID);</div>
 <div class="line"><span class="lineno">  494</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00793">Item::IsEquipped()</a>, <a class="el" href="../../#l00936">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00171">SOCK_ENCHANTMENT_SLOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00794">Item::IsEquipped()</a>, <a class="el" href="../../#l00959">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00172">SOCK_ENCHANTMENT_SLOT</a>.</p>
 
 </div>
 </div>
@@ -512,7 +512,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a></div><div class="ttdeci">@ EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</div><div class="ttdef"><b>Definition</b> Item.h:126</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281">PLAYER_FIELD_ARENA_CURRENCY</a></div><div class="ttdeci">@ PLAYER_FIELD_ARENA_CURRENCY</div><div class="ttdef"><b>Definition</b> UpdateFields.h:383</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00126">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>, <a class="el" href="../../#l00383">PLAYER_FIELD_ARENA_CURRENCY</a>, and <a class="el" href="../../#l17599">Unit::SetUInt32Value()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>, <a class="el" href="../../#l00383">PLAYER_FIELD_ARENA_CURRENCY</a>, and <a class="el" href="../../#l17842">Unit::SetUInt32Value()</a>.</p>
 
 </div>
 </div>
@@ -522,7 +522,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html">ItemLimitErrorCodesTest.cpp</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:58:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

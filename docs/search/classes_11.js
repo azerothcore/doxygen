@@ -41,8 +41,9 @@ var searchData=
   ['questupdateaddkill_38',['QuestUpdateAddKill',['../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html',1,'WorldPackets::Quest']]],
   ['questupdateaddpvpkill_39',['QuestUpdateAddPvPKill',['../d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html',1,'WorldPackets::Quest']]],
   ['questupdatecomplete_40',['QuestUpdateComplete',['../d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html',1,'WorldPackets::Quest']]],
-  ['questupdatefailedtimer_41',['QuestUpdateFailedTimer',['../d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html',1,'WorldPackets::Quest']]],
-  ['questvisitor_42',['QuestVisitor',['../df/d5b/structQuestVisitor.html',1,'']]],
-  ['questxpentry_43',['QuestXPEntry',['../d4/d74/structQuestXPEntry.html',1,'']]],
-  ['quotedstring_44',['QuotedString',['../d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html',1,'Acore::ChatCommands']]]
+  ['questupdatefailed_41',['QuestUpdateFailed',['../d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed.html',1,'WorldPackets::Quest']]],
+  ['questupdatefailedtimer_42',['QuestUpdateFailedTimer',['../d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html',1,'WorldPackets::Quest']]],
+  ['questvisitor_43',['QuestVisitor',['../df/d5b/structQuestVisitor.html',1,'']]],
+  ['questxpentry_44',['QuestXPEntry',['../d4/d74/structQuestXPEntry.html',1,'']]],
+  ['quotedstring_45',['QuotedString',['../d7/d1f/structAcore_1_1ChatCommands_1_1QuotedString.html',1,'Acore::ChatCommands']]]
 ];

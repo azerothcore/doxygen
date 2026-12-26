@@ -18,6 +18,7 @@ var classAchievementMgr =
     [ "GetCompletedAchievements", "d8/d77/classAchievementMgr.html#a1109568e8827ce48ff850917bd98f94f", null ],
     [ "GetCriteriaProgress", "d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6", null ],
     [ "GetPlayer", "d8/d77/classAchievementMgr.html#a04cee87ace60bf198d23e0bedca1b109", null ],
+    [ "GetRewardTitleId", "d8/d77/classAchievementMgr.html#a2fd239a12ee5931666e5f9687f831c27", null ],
     [ "HasAchieved", "d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c", null ],
     [ "IsCompletedAchievement", "d8/d77/classAchievementMgr.html#a97497cdbab59c41b5f6e79639750ed68", null ],
     [ "IsCompletedCriteria", "d8/d77/classAchievementMgr.html#a8700a8f83cca4a1d70a18d6c1bc78807", null ],

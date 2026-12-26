@@ -244,21 +244,21 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1859</span>{</div>
-<div class="line"><span class="lineno"> 1860</span>    <span class="keywordflow">while</span> (!<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.empty())</div>
-<div class="line"><span class="lineno"> 1861</span>    {</div>
-<div class="line"><span class="lineno"> 1862</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.back();</div>
-<div class="line"><span class="lineno"> 1863</span>        <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.pop_back();</div>
-<div class="line"><span class="lineno"> 1864</span>    }</div>
-<div class="line"><span class="lineno"> 1865</span> </div>
-<div class="line"><span class="lineno"> 1866</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size(); ++i)</div>
-<div class="line"><span class="lineno"> 1867</span>        <span class="keyword">delete</span> <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i];</div>
-<div class="line"><span class="lineno"> 1868</span>    <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.clear();</div>
-<div class="line"><span class="lineno"> 1869</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1878</span>{</div>
+<div class="line"><span class="lineno"> 1879</span>    <span class="keywordflow">while</span> (!<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.empty())</div>
+<div class="line"><span class="lineno"> 1880</span>    {</div>
+<div class="line"><span class="lineno"> 1881</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.back();</div>
+<div class="line"><span class="lineno"> 1882</span>        <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.pop_back();</div>
+<div class="line"><span class="lineno"> 1883</span>    }</div>
+<div class="line"><span class="lineno"> 1884</span> </div>
+<div class="line"><span class="lineno"> 1885</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size(); ++i)</div>
+<div class="line"><span class="lineno"> 1886</span>        <span class="keyword">delete</span> <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i];</div>
+<div class="line"><span class="lineno"> 1887</span>    <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.clear();</div>
+<div class="line"><span class="lineno"> 1888</span>}</div>
 <div class="ttc" id="aboss__moroes_8cpp_html_aab072245ab577ff0e12efe20a536b99a"><div class="ttname"><a href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a></div><div class="ttdeci">Groups</div><div class="ttdef"><b>Definition</b> boss_moroes.cpp:56</div></div>
-<div class="ttc" id="aclassLootTemplate_html_aba1fdfb69c34a9d4a09428114d385621"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">LootTemplate::Entries</a></div><div class="ttdeci">LootStoreItemList Entries</div><div class="ttdef"><b>Definition</b> LootMgr.h:288</div></div>
+<div class="ttc" id="aclassLootTemplate_html_aba1fdfb69c34a9d4a09428114d385621"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">LootTemplate::Entries</a></div><div class="ttdeci">LootStoreItemList Entries</div><div class="ttdef"><b>Definition</b> LootMgr.h:290</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>.</p>
 
 </div>
 </div>
@@ -304,69 +304,69 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2224</span>{</div>
-<div class="line"><span class="lineno"> 2225</span>    <span class="keywordflow">if</span> (!cond || !cond-&gt;<a class="code hl_function" href="../../d6/d9f/structCondition.html#a4296c140947f7b0abf41e29b36f1bbdf">isLoaded</a>())<span class="comment">//should never happen, checked at loading</span></div>
-<div class="line"><span class="lineno"> 2226</span>    {</div>
-<div class="line"><span class="lineno"> 2227</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;condition&quot;</span>, <span class="stringliteral">&quot;LootTemplate::addConditionItem: condition is null&quot;</span>);</div>
-<div class="line"><span class="lineno"> 2228</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2229</span>    }</div>
-<div class="line"><span class="lineno"> 2230</span> </div>
-<div class="line"><span class="lineno"> 2231</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.empty())</div>
-<div class="line"><span class="lineno"> 2232</span>    {</div>
-<div class="line"><span class="lineno"> 2233</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2234</span>        {</div>
-<div class="line"><span class="lineno"> 2235</span>            <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
-<div class="line"><span class="lineno"> 2236</span>            {</div>
-<div class="line"><span class="lineno"> 2237</span>                (*i)-&gt;conditions.push_back(cond);</div>
-<div class="line"><span class="lineno"> 2238</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2239</span>            }</div>
-<div class="line"><span class="lineno"> 2240</span>        }</div>
-<div class="line"><span class="lineno"> 2241</span>    }</div>
-<div class="line"><span class="lineno"> 2242</span> </div>
-<div class="line"><span class="lineno"> 2243</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.empty())</div>
-<div class="line"><span class="lineno"> 2244</span>    {</div>
-<div class="line"><span class="lineno"> 2245</span>        <span class="keywordflow">for</span> (LootGroups::iterator groupItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); groupItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++groupItr)</div>
-<div class="line"><span class="lineno"> 2246</span>        {</div>
-<div class="line"><span class="lineno"> 2247</span>            LootGroup* group = *groupItr;</div>
-<div class="line"><span class="lineno"> 2248</span>            <span class="keywordflow">if</span> (!group)</div>
-<div class="line"><span class="lineno"> 2249</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2250</span> </div>
-<div class="line"><span class="lineno"> 2251</span>            <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a>* itemList = group-&gt;GetExplicitlyChancedItemList();</div>
-<div class="line"><span class="lineno"> 2252</span>            <span class="keywordflow">if</span> (!itemList-&gt;empty())</div>
-<div class="line"><span class="lineno"> 2253</span>            {</div>
-<div class="line"><span class="lineno"> 2254</span>                <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
-<div class="line"><span class="lineno"> 2255</span>                {</div>
-<div class="line"><span class="lineno"> 2256</span>                    <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
-<div class="line"><span class="lineno"> 2257</span>                    {</div>
-<div class="line"><span class="lineno"> 2258</span>                        (*i)-&gt;conditions.push_back(cond);</div>
-<div class="line"><span class="lineno"> 2259</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2260</span>                    }</div>
-<div class="line"><span class="lineno"> 2261</span>                }</div>
-<div class="line"><span class="lineno"> 2262</span>            }</div>
-<div class="line"><span class="lineno"> 2263</span> </div>
-<div class="line"><span class="lineno"> 2264</span>            itemList = group-&gt;GetEqualChancedItemList();</div>
-<div class="line"><span class="lineno"> 2265</span>            <span class="keywordflow">if</span> (!itemList-&gt;empty())</div>
-<div class="line"><span class="lineno"> 2266</span>            {</div>
-<div class="line"><span class="lineno"> 2267</span>                <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
-<div class="line"><span class="lineno"> 2268</span>                {</div>
-<div class="line"><span class="lineno"> 2269</span>                    <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
-<div class="line"><span class="lineno"> 2270</span>                    {</div>
-<div class="line"><span class="lineno"> 2271</span>                        (*i)-&gt;conditions.push_back(cond);</div>
-<div class="line"><span class="lineno"> 2272</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2273</span>                    }</div>
-<div class="line"><span class="lineno"> 2274</span>                }</div>
-<div class="line"><span class="lineno"> 2275</span>            }</div>
-<div class="line"><span class="lineno"> 2276</span>        }</div>
-<div class="line"><span class="lineno"> 2277</span>    }</div>
-<div class="line"><span class="lineno"> 2278</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2279</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2243</span>{</div>
+<div class="line"><span class="lineno"> 2244</span>    <span class="keywordflow">if</span> (!cond || !cond-&gt;<a class="code hl_function" href="../../d6/d9f/structCondition.html#a4296c140947f7b0abf41e29b36f1bbdf">isLoaded</a>())<span class="comment">//should never happen, checked at loading</span></div>
+<div class="line"><span class="lineno"> 2245</span>    {</div>
+<div class="line"><span class="lineno"> 2246</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;condition&quot;</span>, <span class="stringliteral">&quot;LootTemplate::addConditionItem: condition is null&quot;</span>);</div>
+<div class="line"><span class="lineno"> 2247</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2248</span>    }</div>
+<div class="line"><span class="lineno"> 2249</span> </div>
+<div class="line"><span class="lineno"> 2250</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.empty())</div>
+<div class="line"><span class="lineno"> 2251</span>    {</div>
+<div class="line"><span class="lineno"> 2252</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2253</span>        {</div>
+<div class="line"><span class="lineno"> 2254</span>            <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
+<div class="line"><span class="lineno"> 2255</span>            {</div>
+<div class="line"><span class="lineno"> 2256</span>                (*i)-&gt;conditions.push_back(cond);</div>
+<div class="line"><span class="lineno"> 2257</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2258</span>            }</div>
+<div class="line"><span class="lineno"> 2259</span>        }</div>
+<div class="line"><span class="lineno"> 2260</span>    }</div>
+<div class="line"><span class="lineno"> 2261</span> </div>
+<div class="line"><span class="lineno"> 2262</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.empty())</div>
+<div class="line"><span class="lineno"> 2263</span>    {</div>
+<div class="line"><span class="lineno"> 2264</span>        <span class="keywordflow">for</span> (LootGroups::iterator groupItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); groupItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++groupItr)</div>
+<div class="line"><span class="lineno"> 2265</span>        {</div>
+<div class="line"><span class="lineno"> 2266</span>            LootGroup* group = *groupItr;</div>
+<div class="line"><span class="lineno"> 2267</span>            <span class="keywordflow">if</span> (!group)</div>
+<div class="line"><span class="lineno"> 2268</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2269</span> </div>
+<div class="line"><span class="lineno"> 2270</span>            <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a>* itemList = group-&gt;GetExplicitlyChancedItemList();</div>
+<div class="line"><span class="lineno"> 2271</span>            <span class="keywordflow">if</span> (!itemList-&gt;empty())</div>
+<div class="line"><span class="lineno"> 2272</span>            {</div>
+<div class="line"><span class="lineno"> 2273</span>                <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
+<div class="line"><span class="lineno"> 2274</span>                {</div>
+<div class="line"><span class="lineno"> 2275</span>                    <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
+<div class="line"><span class="lineno"> 2276</span>                    {</div>
+<div class="line"><span class="lineno"> 2277</span>                        (*i)-&gt;conditions.push_back(cond);</div>
+<div class="line"><span class="lineno"> 2278</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2279</span>                    }</div>
+<div class="line"><span class="lineno"> 2280</span>                }</div>
+<div class="line"><span class="lineno"> 2281</span>            }</div>
+<div class="line"><span class="lineno"> 2282</span> </div>
+<div class="line"><span class="lineno"> 2283</span>            itemList = group-&gt;GetEqualChancedItemList();</div>
+<div class="line"><span class="lineno"> 2284</span>            <span class="keywordflow">if</span> (!itemList-&gt;empty())</div>
+<div class="line"><span class="lineno"> 2285</span>            {</div>
+<div class="line"><span class="lineno"> 2286</span>                <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
+<div class="line"><span class="lineno"> 2287</span>                {</div>
+<div class="line"><span class="lineno"> 2288</span>                    <span class="keywordflow">if</span> ((*i)-&gt;itemid == <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(cond-&gt;<a class="code hl_variable" href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">SourceEntry</a>))</div>
+<div class="line"><span class="lineno"> 2289</span>                    {</div>
+<div class="line"><span class="lineno"> 2290</span>                        (*i)-&gt;conditions.push_back(cond);</div>
+<div class="line"><span class="lineno"> 2291</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2292</span>                    }</div>
+<div class="line"><span class="lineno"> 2293</span>                }</div>
+<div class="line"><span class="lineno"> 2294</span>            }</div>
+<div class="line"><span class="lineno"> 2295</span>        }</div>
+<div class="line"><span class="lineno"> 2296</span>    }</div>
+<div class="line"><span class="lineno"> 2297</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2298</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
-<div class="ttc" id="aLootMgr_8h_html_ac9e46e174fc099adcec7130517afc524"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a></div><div class="ttdeci">std::list&lt; LootStoreItem * &gt; LootStoreItemList</div><div class="ttdef"><b>Definition</b> LootMgr.h:203</div></div>
+<div class="ttc" id="aLootMgr_8h_html_ac9e46e174fc099adcec7130517afc524"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a></div><div class="ttdeci">std::list&lt; LootStoreItem * &gt; LootStoreItemList</div><div class="ttdef"><b>Definition</b> LootMgr.h:204</div></div>
 <div class="ttc" id="astructCondition_html_a4296c140947f7b0abf41e29b36f1bbdf"><div class="ttname"><a href="../../d6/d9f/structCondition.html#a4296c140947f7b0abf41e29b36f1bbdf">Condition::isLoaded</a></div><div class="ttdeci">bool isLoaded() const</div><div class="ttdef"><b>Definition</b> ConditionMgr.h:237</div></div>
 <div class="ttc" id="astructCondition_html_a5f9bc9d54f83d118606ed79d9ac0dedf"><div class="ttname"><a href="../../d6/d9f/structCondition.html#a5f9bc9d54f83d118606ed79d9ac0dedf">Condition::SourceEntry</a></div><div class="ttdeci">int32 SourceEntry</div><div class="ttdef"><b>Definition</b> ConditionMgr.h:202</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l00133">LootTemplate::LootGroup::GetEqualChancedItemList()</a>, <a class="el" href="../../#l00132">LootTemplate::LootGroup::GetExplicitlyChancedItemList()</a>, <a class="el" href="../../#l00237">Condition::isLoaded()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00202">Condition::SourceEntry</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l00133">LootTemplate::LootGroup::GetEqualChancedItemList()</a>, <a class="el" href="../../#l00132">LootTemplate::LootGroup::GetExplicitlyChancedItemList()</a>, <a class="el" href="../../#l00237">Condition::isLoaded()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../#l00202">Condition::SourceEntry</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l01425">ConditionMgr::addToLootTemplate()</a>.</p>
 
@@ -387,27 +387,27 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1873</span>{</div>
-<div class="line"><span class="lineno"> 1874</span>    <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> &gt; 0)  <span class="comment">// Group and grouped reference</span></div>
-<div class="line"><span class="lineno"> 1875</span>    {</div>
-<div class="line"><span class="lineno"> 1876</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> &gt;= <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size())</div>
-<div class="line"><span class="lineno"> 1877</span>        {</div>
-<div class="line"><span class="lineno"> 1878</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.resize(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a>, <span class="keyword">nullptr</span>);  <span class="comment">// Adds new group the the loot template if needed</span></div>
-<div class="line"><span class="lineno"> 1879</span>        }</div>
-<div class="line"><span class="lineno"> 1880</span> </div>
-<div class="line"><span class="lineno"> 1881</span>        <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1])</div>
-<div class="line"><span class="lineno"> 1882</span>        {</div>
-<div class="line"><span class="lineno"> 1883</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1] = <span class="keyword">new</span> LootGroup();</div>
-<div class="line"><span class="lineno"> 1884</span>        }</div>
-<div class="line"><span class="lineno"> 1885</span> </div>
-<div class="line"><span class="lineno"> 1886</span>        <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1]-&gt;AddEntry(item);  <span class="comment">// Adds new entry to the group</span></div>
-<div class="line"><span class="lineno"> 1887</span>    }</div>
-<div class="line"><span class="lineno"> 1888</span>    <span class="keywordflow">else</span>                                            <span class="comment">// Non-grouped entries</span></div>
-<div class="line"><span class="lineno"> 1889</span>        <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.push_back(item);</div>
-<div class="line"><span class="lineno"> 1890</span>}</div>
-<div class="ttc" id="astructLootStoreItem_html_abc6df381782d25490dff0e54bec63b3a"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">LootStoreItem::groupid</a></div><div class="ttdeci">uint8 groupid</div><div class="ttdef"><b>Definition</b> LootMgr.h:136</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1892</span>{</div>
+<div class="line"><span class="lineno"> 1893</span>    <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> &gt; 0)  <span class="comment">// Group and grouped reference</span></div>
+<div class="line"><span class="lineno"> 1894</span>    {</div>
+<div class="line"><span class="lineno"> 1895</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> &gt;= <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size())</div>
+<div class="line"><span class="lineno"> 1896</span>        {</div>
+<div class="line"><span class="lineno"> 1897</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.resize(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a>, <span class="keyword">nullptr</span>);  <span class="comment">// Adds new group the the loot template if needed</span></div>
+<div class="line"><span class="lineno"> 1898</span>        }</div>
+<div class="line"><span class="lineno"> 1899</span> </div>
+<div class="line"><span class="lineno"> 1900</span>        <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1])</div>
+<div class="line"><span class="lineno"> 1901</span>        {</div>
+<div class="line"><span class="lineno"> 1902</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1] = <span class="keyword">new</span> LootGroup();</div>
+<div class="line"><span class="lineno"> 1903</span>        }</div>
+<div class="line"><span class="lineno"> 1904</span> </div>
+<div class="line"><span class="lineno"> 1905</span>        <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a> - 1]-&gt;AddEntry(item);  <span class="comment">// Adds new entry to the group</span></div>
+<div class="line"><span class="lineno"> 1906</span>    }</div>
+<div class="line"><span class="lineno"> 1907</span>    <span class="keywordflow">else</span>                                            <span class="comment">// Non-grouped entries</span></div>
+<div class="line"><span class="lineno"> 1908</span>        <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.push_back(item);</div>
+<div class="line"><span class="lineno"> 1909</span>}</div>
+<div class="ttc" id="astructLootStoreItem_html_abc6df381782d25490dff0e54bec63b3a"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">LootStoreItem::groupid</a></div><div class="ttdeci">uint8 groupid</div><div class="ttdef"><b>Definition</b> LootMgr.h:137</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>, and <a class="el" href="../../#l00136">LootStoreItem::groupid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>, and <a class="el" href="../../#l00137">LootStoreItem::groupid</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00034">LootTemplateCollectItemIdsTest::SetUp()</a>, <a class="el" href="../../#l00081">TEST_F()</a>, <a class="el" href="../../#l00065">TEST_F()</a>, <a class="el" href="../../#l00092">TEST_F()</a>, <a class="el" href="../../#l00114">TEST_F()</a>, and <a class="el" href="../../#l00128">TEST_F()</a>.</p>
 
@@ -444,37 +444,37 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2202</span>{</div>
-<div class="line"><span class="lineno"> 2203</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator ieItr = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); ieItr != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++ieItr)</div>
-<div class="line"><span class="lineno"> 2204</span>    {</div>
-<div class="line"><span class="lineno"> 2205</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *ieItr;</div>
-<div class="line"><span class="lineno"> 2206</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
-<div class="line"><span class="lineno"> 2207</span>        {</div>
-<div class="line"><span class="lineno"> 2208</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">mincount</a> != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>)</div>
-<div class="line"><span class="lineno"> 2209</span>                <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a4d4e1e2c41bb27b914f8146088b37fe2">ReportInvalidCount</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>), lootstore.GetName(), Id, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">mincount</a>, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>);</div>
-<div class="line"><span class="lineno"> 2210</span> </div>
-<div class="line"><span class="lineno"> 2211</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
-<div class="line"><span class="lineno"> 2212</span>                <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#ab34193850f17f42ec65a466eefe4ff76">ReportNonExistingId</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>), lootstore.GetName(), item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>);</div>
-<div class="line"><span class="lineno"> 2213</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (ref_set)</div>
-<div class="line"><span class="lineno"> 2214</span>                ref_set-&gt;erase(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
-<div class="line"><span class="lineno"> 2215</span>        }</div>
-<div class="line"><span class="lineno"> 2216</span>    }</div>
-<div class="line"><span class="lineno"> 2217</span> </div>
-<div class="line"><span class="lineno"> 2218</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator grItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); grItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++grItr)</div>
-<div class="line"><span class="lineno"> 2219</span>        <span class="keywordflow">if</span> (LootGroup* group = *grItr)</div>
-<div class="line"><span class="lineno"> 2220</span>            group-&gt;CheckLootRefs(lootstore, Id, ref_set);</div>
-<div class="line"><span class="lineno"> 2221</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2221</span>{</div>
+<div class="line"><span class="lineno"> 2222</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator ieItr = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); ieItr != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++ieItr)</div>
+<div class="line"><span class="lineno"> 2223</span>    {</div>
+<div class="line"><span class="lineno"> 2224</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *ieItr;</div>
+<div class="line"><span class="lineno"> 2225</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
+<div class="line"><span class="lineno"> 2226</span>        {</div>
+<div class="line"><span class="lineno"> 2227</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">mincount</a> != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>)</div>
+<div class="line"><span class="lineno"> 2228</span>                <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a4d4e1e2c41bb27b914f8146088b37fe2">ReportInvalidCount</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>), lootstore.GetName(), Id, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">mincount</a>, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>);</div>
+<div class="line"><span class="lineno"> 2229</span> </div>
+<div class="line"><span class="lineno"> 2230</span>            <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
+<div class="line"><span class="lineno"> 2231</span>                <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#ab34193850f17f42ec65a466eefe4ff76">ReportNonExistingId</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>), lootstore.GetName(), item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>);</div>
+<div class="line"><span class="lineno"> 2232</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (ref_set)</div>
+<div class="line"><span class="lineno"> 2233</span>                ref_set-&gt;erase(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
+<div class="line"><span class="lineno"> 2234</span>        }</div>
+<div class="line"><span class="lineno"> 2235</span>    }</div>
+<div class="line"><span class="lineno"> 2236</span> </div>
+<div class="line"><span class="lineno"> 2237</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator grItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); grItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++grItr)</div>
+<div class="line"><span class="lineno"> 2238</span>        <span class="keywordflow">if</span> (LootGroup* group = *grItr)</div>
+<div class="line"><span class="lineno"> 2239</span>            group-&gt;CheckLootRefs(lootstore, Id, ref_set);</div>
+<div class="line"><span class="lineno"> 2240</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_a2d34d3171cf6ee7b6e118d5b12be319e"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a></div><div class="ttdeci">LootStore LootTemplates_Reference</div></div>
 <div class="ttc" id="aclassLootStore_html_a4d4e1e2c41bb27b914f8146088b37fe2"><div class="ttname"><a href="../../d1/de0/classLootStore.html#a4d4e1e2c41bb27b914f8146088b37fe2">LootStore::ReportInvalidCount</a></div><div class="ttdeci">void ReportInvalidCount(uint32 lootId, char const *ownerType, uint32 ownerId, uint32 itemId, uint8 minCount, uint8 maxCount) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:323</div></div>
 <div class="ttc" id="aclassLootStore_html_a541edad9042f950ba2545c6e1126c419"><div class="ttname"><a href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">LootStore::GetLootFor</a></div><div class="ttdeci">LootTemplate const * GetLootFor(uint32 loot_id) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:270</div></div>
 <div class="ttc" id="aclassLootStore_html_ab34193850f17f42ec65a466eefe4ff76"><div class="ttname"><a href="../../d1/de0/classLootStore.html#ab34193850f17f42ec65a466eefe4ff76">LootStore::ReportNonExistingId</a></div><div class="ttdeci">void ReportNonExistingId(uint32 lootId) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:313</div></div>
-<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:130</div></div>
-<div class="ttc" id="astructLootStoreItem_html_a374a94e34095a1beb38abca43069d0b6"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">LootStoreItem::reference</a></div><div class="ttdeci">int32 reference</div><div class="ttdef"><b>Definition</b> LootMgr.h:132</div></div>
-<div class="ttc" id="astructLootStoreItem_html_a5df1d4fde5f3358470bd16f7ad9154c1"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">LootStoreItem::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> LootMgr.h:131</div></div>
-<div class="ttc" id="astructLootStoreItem_html_a96012059cc6affa8120ef544682781d2"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">LootStoreItem::maxcount</a></div><div class="ttdeci">uint8 maxcount</div><div class="ttdef"><b>Definition</b> LootMgr.h:138</div></div>
-<div class="ttc" id="astructLootStoreItem_html_ada6a4d427187361c6bc33bdde789e809"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">LootStoreItem::mincount</a></div><div class="ttdeci">uint8 mincount</div><div class="ttdef"><b>Definition</b> LootMgr.h:137</div></div>
+<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:131</div></div>
+<div class="ttc" id="astructLootStoreItem_html_a374a94e34095a1beb38abca43069d0b6"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">LootStoreItem::reference</a></div><div class="ttdeci">int32 reference</div><div class="ttdef"><b>Definition</b> LootMgr.h:133</div></div>
+<div class="ttc" id="astructLootStoreItem_html_a5df1d4fde5f3358470bd16f7ad9154c1"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">LootStoreItem::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> LootMgr.h:132</div></div>
+<div class="ttc" id="astructLootStoreItem_html_a96012059cc6affa8120ef544682781d2"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">LootStoreItem::maxcount</a></div><div class="ttdeci">uint8 maxcount</div><div class="ttdef"><b>Definition</b> LootMgr.h:139</div></div>
+<div class="ttc" id="astructLootStoreItem_html_ada6a4d427187361c6bc33bdde789e809"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#ada6a4d427187361c6bc33bdde789e809">LootStoreItem::mincount</a></div><div class="ttdeci">uint8 mincount</div><div class="ttdef"><b>Definition</b> LootMgr.h:138</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00233">LootStore::GetName()</a>, <a class="el" href="../../#l00131">LootStoreItem::itemid</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, <a class="el" href="../../#l00138">LootStoreItem::maxcount</a>, <a class="el" href="../../#l00137">LootStoreItem::mincount</a>, <a class="el" href="../../#l00132">LootStoreItem::reference</a>, <a class="el" href="../../#l00323">LootStore::ReportInvalidCount()</a>, and <a class="el" href="../../#l00313">LootStore::ReportNonExistingId()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00234">LootStore::GetName()</a>, <a class="el" href="../../#l00132">LootStoreItem::itemid</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, <a class="el" href="../../#l00139">LootStoreItem::maxcount</a>, <a class="el" href="../../#l00138">LootStoreItem::mincount</a>, <a class="el" href="../../#l00133">LootStoreItem::reference</a>, <a class="el" href="../../#l00323">LootStore::ReportInvalidCount()</a>, and <a class="el" href="../../#l00313">LootStore::ReportNonExistingId()</a>.</p>
 
 </div>
 </div>
@@ -493,15 +493,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1893</span>{</div>
-<div class="line"><span class="lineno"> 1894</span>    std::set&lt;LootTemplate const*&gt; visited;</div>
-<div class="line"><span class="lineno"> 1895</span>    <a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds, visited);</div>
-<div class="line"><span class="lineno"> 1896</span>}</div>
-<div class="ttc" id="aclassLootTemplate_html_a6f4778cbfca17cf846afb6f255a827cf"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">LootTemplate::CollectItemIds</a></div><div class="ttdeci">void CollectItemIds(std::set&lt; uint32 &gt; &amp;itemIds) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1892</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1912</span>{</div>
+<div class="line"><span class="lineno"> 1913</span>    std::set&lt;LootTemplate const*&gt; visited;</div>
+<div class="line"><span class="lineno"> 1914</span>    <a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds, visited);</div>
+<div class="line"><span class="lineno"> 1915</span>}</div>
+<div class="ttc" id="aclassLootTemplate_html_a6f4778cbfca17cf846afb6f255a827cf"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">LootTemplate::CollectItemIds</a></div><div class="ttdeci">void CollectItemIds(std::set&lt; uint32 &gt; &amp;itemIds) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1911</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01892">CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01911">CollectItemIds()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01892">CollectItemIds()</a>, <a class="el" href="../../#l00081">TEST_F()</a>, <a class="el" href="../../#l00065">TEST_F()</a>, <a class="el" href="../../#l00092">TEST_F()</a>, <a class="el" href="../../#l00104">TEST_F()</a>, <a class="el" href="../../#l00114">TEST_F()</a>, and <a class="el" href="../../#l00128">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01911">CollectItemIds()</a>, <a class="el" href="../../#l00081">TEST_F()</a>, <a class="el" href="../../#l00065">TEST_F()</a>, <a class="el" href="../../#l00092">TEST_F()</a>, <a class="el" href="../../#l00104">TEST_F()</a>, <a class="el" href="../../#l00114">TEST_F()</a>, and <a class="el" href="../../#l00128">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -538,21 +538,21 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1899</span>{</div>
-<div class="line"><span class="lineno"> 1900</span>    <span class="keywordflow">if</span> (!visited.insert(<span class="keyword">this</span>).second)</div>
-<div class="line"><span class="lineno"> 1901</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1902</span> </div>
-<div class="line"><span class="lineno"> 1903</span>    <a class="code hl_function" href="../../db/d14/classLootTemplate.html#ad7d8000ccfaf0de07896afe535fc859b">CollectItemIdsFromList</a>(<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>, itemIds, visited);</div>
-<div class="line"><span class="lineno"> 1904</span> </div>
-<div class="line"><span class="lineno"> 1905</span>    <span class="keywordflow">for</span> (LootGroup* group : <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>)</div>
-<div class="line"><span class="lineno"> 1906</span>    {</div>
-<div class="line"><span class="lineno"> 1907</span>        <span class="keywordflow">if</span> (group)</div>
-<div class="line"><span class="lineno"> 1908</span>            group-&gt;CollectItemIds(itemIds, visited);</div>
-<div class="line"><span class="lineno"> 1909</span>    }</div>
-<div class="line"><span class="lineno"> 1910</span>}</div>
-<div class="ttc" id="aclassLootTemplate_html_ad7d8000ccfaf0de07896afe535fc859b"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#ad7d8000ccfaf0de07896afe535fc859b">LootTemplate::CollectItemIdsFromList</a></div><div class="ttdeci">static void CollectItemIdsFromList(LootStoreItemList const &amp;list, std::set&lt; uint32 &gt; &amp;itemIds, std::set&lt; LootTemplate const * &gt; &amp;visited)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1912</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1918</span>{</div>
+<div class="line"><span class="lineno"> 1919</span>    <span class="keywordflow">if</span> (!visited.insert(<span class="keyword">this</span>).second)</div>
+<div class="line"><span class="lineno"> 1920</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1921</span> </div>
+<div class="line"><span class="lineno"> 1922</span>    <a class="code hl_function" href="../../db/d14/classLootTemplate.html#ad7d8000ccfaf0de07896afe535fc859b">CollectItemIdsFromList</a>(<a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>, itemIds, visited);</div>
+<div class="line"><span class="lineno"> 1923</span> </div>
+<div class="line"><span class="lineno"> 1924</span>    <span class="keywordflow">for</span> (LootGroup* group : <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>)</div>
+<div class="line"><span class="lineno"> 1925</span>    {</div>
+<div class="line"><span class="lineno"> 1926</span>        <span class="keywordflow">if</span> (group)</div>
+<div class="line"><span class="lineno"> 1927</span>            group-&gt;CollectItemIds(itemIds, visited);</div>
+<div class="line"><span class="lineno"> 1928</span>    }</div>
+<div class="line"><span class="lineno"> 1929</span>}</div>
+<div class="ttc" id="aclassLootTemplate_html_ad7d8000ccfaf0de07896afe535fc859b"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#ad7d8000ccfaf0de07896afe535fc859b">LootTemplate::CollectItemIdsFromList</a></div><div class="ttdeci">static void CollectItemIdsFromList(LootStoreItemList const &amp;list, std::set&lt; uint32 &gt; &amp;itemIds, std::set&lt; LootTemplate const * &gt; &amp;visited)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1931</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01912">CollectItemIdsFromList()</a>, <a class="el" href="../../#l00288">Entries</a>, and <a class="el" href="../../#l00289">Groups</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01931">CollectItemIdsFromList()</a>, <a class="el" href="../../#l00290">Entries</a>, and <a class="el" href="../../#l00291">Groups</a>.</p>
 
 </div>
 </div>
@@ -595,23 +595,23 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1914</span>{</div>
-<div class="line"><span class="lineno"> 1915</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item : list)</div>
-<div class="line"><span class="lineno"> 1916</span>    {</div>
-<div class="line"><span class="lineno"> 1917</span>        <span class="keywordflow">if</span> (item-&gt;reference)</div>
-<div class="line"><span class="lineno"> 1918</span>        {</div>
-<div class="line"><span class="lineno"> 1919</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;reference)))</div>
-<div class="line"><span class="lineno"> 1920</span>                referenced-&gt;CollectItemIds(itemIds, visited);</div>
-<div class="line"><span class="lineno"> 1921</span>        }</div>
-<div class="line"><span class="lineno"> 1922</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (item-&gt;itemid)</div>
-<div class="line"><span class="lineno"> 1923</span>            itemIds.insert(item-&gt;itemid);</div>
-<div class="line"><span class="lineno"> 1924</span>    }</div>
-<div class="line"><span class="lineno"> 1925</span>}</div>
-<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:250</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1933</span>{</div>
+<div class="line"><span class="lineno"> 1934</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item : list)</div>
+<div class="line"><span class="lineno"> 1935</span>    {</div>
+<div class="line"><span class="lineno"> 1936</span>        <span class="keywordflow">if</span> (item-&gt;reference)</div>
+<div class="line"><span class="lineno"> 1937</span>        {</div>
+<div class="line"><span class="lineno"> 1938</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;reference)))</div>
+<div class="line"><span class="lineno"> 1939</span>                referenced-&gt;CollectItemIds(itemIds, visited);</div>
+<div class="line"><span class="lineno"> 1940</span>        }</div>
+<div class="line"><span class="lineno"> 1941</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (item-&gt;itemid)</div>
+<div class="line"><span class="lineno"> 1942</span>            itemIds.insert(item-&gt;itemid);</div>
+<div class="line"><span class="lineno"> 1943</span>    }</div>
+<div class="line"><span class="lineno"> 1944</span>}</div>
+<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:252</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, and <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01927">LootTemplate::LootGroup::CollectItemIds()</a>, and <a class="el" href="../../#l01898">CollectItemIds()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01946">LootTemplate::LootGroup::CollectItemIds()</a>, and <a class="el" href="../../#l01917">CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -630,16 +630,16 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1935</span>{</div>
-<div class="line"><span class="lineno"> 1936</span>    <span class="keywordflow">for</span> (LootStoreItemList::iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 1937</span>        (*i)-&gt;conditions.clear();</div>
-<div class="line"><span class="lineno"> 1938</span> </div>
-<div class="line"><span class="lineno"> 1939</span>    <span class="keywordflow">for</span> (LootGroups::iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 1940</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
-<div class="line"><span class="lineno"> 1941</span>            group-&gt;CopyConditions(conditions);</div>
-<div class="line"><span class="lineno"> 1942</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1954</span>{</div>
+<div class="line"><span class="lineno"> 1955</span>    <span class="keywordflow">for</span> (LootStoreItemList::iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 1956</span>        (*i)-&gt;conditions.clear();</div>
+<div class="line"><span class="lineno"> 1957</span> </div>
+<div class="line"><span class="lineno"> 1958</span>    <span class="keywordflow">for</span> (LootGroups::iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 1959</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
+<div class="line"><span class="lineno"> 1960</span>            group-&gt;CopyConditions(conditions);</div>
+<div class="line"><span class="lineno"> 1961</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>.</p>
 
 </div>
 </div>
@@ -668,113 +668,113 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1945</span>{</div>
-<div class="line"><span class="lineno"> 1946</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator _iter = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); _iter != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++_iter)</div>
-<div class="line"><span class="lineno"> 1947</span>    {</div>
-<div class="line"><span class="lineno"> 1948</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *_iter;</div>
-<div class="line"><span class="lineno"> 1949</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
-<div class="line"><span class="lineno"> 1950</span>        {</div>
-<div class="line"><span class="lineno"> 1951</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
-<div class="line"><span class="lineno"> 1952</span>            {</div>
-<div class="line"><span class="lineno"> 1953</span>                <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
-<div class="line"><span class="lineno"> 1954</span>                {</div>
-<div class="line"><span class="lineno"> 1955</span>                    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1956</span>                }</div>
-<div class="line"><span class="lineno"> 1957</span>            }</div>
-<div class="line"><span class="lineno"> 1958</span>        }</div>
-<div class="line"><span class="lineno"> 1959</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1960</span>        {</div>
-<div class="line"><span class="lineno"> 1961</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
-<div class="line"><span class="lineno"> 1962</span>            {</div>
-<div class="line"><span class="lineno"> 1963</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1964</span>            }</div>
-<div class="line"><span class="lineno"> 1965</span> </div>
-<div class="line"><span class="lineno"> 1966</span>            <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
-<div class="line"><span class="lineno"> 1967</span>            {</div>
-<div class="line"><span class="lineno"> 1968</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1969</span>            }</div>
-<div class="line"><span class="lineno"> 1970</span> </div>
-<div class="line"><span class="lineno"> 1971</span>            li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
-<div class="line"><span class="lineno"> 1972</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1973</span>        }</div>
-<div class="line"><span class="lineno"> 1974</span>    }</div>
-<div class="line"><span class="lineno"> 1975</span> </div>
-<div class="line"><span class="lineno"> 1976</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator groupItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); groupItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++groupItr)</div>
-<div class="line"><span class="lineno"> 1977</span>    {</div>
-<div class="line"><span class="lineno"> 1978</span>        LootGroup* group = *groupItr;</div>
-<div class="line"><span class="lineno"> 1979</span>        <span class="keywordflow">if</span> (!group)</div>
-<div class="line"><span class="lineno"> 1980</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1981</span> </div>
-<div class="line"><span class="lineno"> 1982</span>        <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a>* itemList = group-&gt;GetExplicitlyChancedItemList();</div>
-<div class="line"><span class="lineno"> 1983</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
-<div class="line"><span class="lineno"> 1984</span>        {</div>
-<div class="line"><span class="lineno"> 1985</span>            <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
-<div class="line"><span class="lineno"> 1986</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
-<div class="line"><span class="lineno"> 1987</span>            {</div>
-<div class="line"><span class="lineno"> 1988</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
-<div class="line"><span class="lineno"> 1989</span>                {</div>
-<div class="line"><span class="lineno"> 1990</span>                    <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
-<div class="line"><span class="lineno"> 1991</span>                    {</div>
-<div class="line"><span class="lineno"> 1992</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1993</span>                    }</div>
-<div class="line"><span class="lineno"> 1994</span>                }</div>
-<div class="line"><span class="lineno"> 1995</span>            }</div>
-<div class="line"><span class="lineno"> 1996</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1997</span>            {</div>
-<div class="line"><span class="lineno"> 1998</span>                <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
-<div class="line"><span class="lineno"> 1999</span>                {</div>
-<div class="line"><span class="lineno"> 2000</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2001</span>                }</div>
-<div class="line"><span class="lineno"> 2002</span> </div>
-<div class="line"><span class="lineno"> 2003</span>                <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
-<div class="line"><span class="lineno"> 2004</span>                {</div>
-<div class="line"><span class="lineno"> 2005</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2006</span>                }</div>
-<div class="line"><span class="lineno"> 2007</span> </div>
-<div class="line"><span class="lineno"> 2008</span>                li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
-<div class="line"><span class="lineno"> 2009</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2010</span>            }</div>
-<div class="line"><span class="lineno"> 2011</span>        }</div>
-<div class="line"><span class="lineno"> 2012</span> </div>
-<div class="line"><span class="lineno"> 2013</span>        itemList = group-&gt;GetEqualChancedItemList();</div>
-<div class="line"><span class="lineno"> 2014</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
-<div class="line"><span class="lineno"> 2015</span>        {</div>
-<div class="line"><span class="lineno"> 2016</span>            <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
-<div class="line"><span class="lineno"> 2017</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
-<div class="line"><span class="lineno"> 2018</span>            {</div>
-<div class="line"><span class="lineno"> 2019</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
-<div class="line"><span class="lineno"> 2020</span>                {</div>
-<div class="line"><span class="lineno"> 2021</span>                    <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
-<div class="line"><span class="lineno"> 2022</span>                    {</div>
-<div class="line"><span class="lineno"> 2023</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2024</span>                    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1964</span>{</div>
+<div class="line"><span class="lineno"> 1965</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator _iter = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); _iter != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++_iter)</div>
+<div class="line"><span class="lineno"> 1966</span>    {</div>
+<div class="line"><span class="lineno"> 1967</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *_iter;</div>
+<div class="line"><span class="lineno"> 1968</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
+<div class="line"><span class="lineno"> 1969</span>        {</div>
+<div class="line"><span class="lineno"> 1970</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
+<div class="line"><span class="lineno"> 1971</span>            {</div>
+<div class="line"><span class="lineno"> 1972</span>                <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
+<div class="line"><span class="lineno"> 1973</span>                {</div>
+<div class="line"><span class="lineno"> 1974</span>                    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1975</span>                }</div>
+<div class="line"><span class="lineno"> 1976</span>            }</div>
+<div class="line"><span class="lineno"> 1977</span>        }</div>
+<div class="line"><span class="lineno"> 1978</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1979</span>        {</div>
+<div class="line"><span class="lineno"> 1980</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
+<div class="line"><span class="lineno"> 1981</span>            {</div>
+<div class="line"><span class="lineno"> 1982</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1983</span>            }</div>
+<div class="line"><span class="lineno"> 1984</span> </div>
+<div class="line"><span class="lineno"> 1985</span>            <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
+<div class="line"><span class="lineno"> 1986</span>            {</div>
+<div class="line"><span class="lineno"> 1987</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1988</span>            }</div>
+<div class="line"><span class="lineno"> 1989</span> </div>
+<div class="line"><span class="lineno"> 1990</span>            li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
+<div class="line"><span class="lineno"> 1991</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1992</span>        }</div>
+<div class="line"><span class="lineno"> 1993</span>    }</div>
+<div class="line"><span class="lineno"> 1994</span> </div>
+<div class="line"><span class="lineno"> 1995</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator groupItr = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); groupItr != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++groupItr)</div>
+<div class="line"><span class="lineno"> 1996</span>    {</div>
+<div class="line"><span class="lineno"> 1997</span>        LootGroup* group = *groupItr;</div>
+<div class="line"><span class="lineno"> 1998</span>        <span class="keywordflow">if</span> (!group)</div>
+<div class="line"><span class="lineno"> 1999</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2000</span> </div>
+<div class="line"><span class="lineno"> 2001</span>        <a class="code hl_typedef" href="../../d9/d84/LootMgr_8h.html#ac9e46e174fc099adcec7130517afc524">LootStoreItemList</a>* itemList = group-&gt;GetExplicitlyChancedItemList();</div>
+<div class="line"><span class="lineno"> 2002</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
+<div class="line"><span class="lineno"> 2003</span>        {</div>
+<div class="line"><span class="lineno"> 2004</span>            <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
+<div class="line"><span class="lineno"> 2005</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
+<div class="line"><span class="lineno"> 2006</span>            {</div>
+<div class="line"><span class="lineno"> 2007</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
+<div class="line"><span class="lineno"> 2008</span>                {</div>
+<div class="line"><span class="lineno"> 2009</span>                    <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
+<div class="line"><span class="lineno"> 2010</span>                    {</div>
+<div class="line"><span class="lineno"> 2011</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2012</span>                    }</div>
+<div class="line"><span class="lineno"> 2013</span>                }</div>
+<div class="line"><span class="lineno"> 2014</span>            }</div>
+<div class="line"><span class="lineno"> 2015</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 2016</span>            {</div>
+<div class="line"><span class="lineno"> 2017</span>                <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
+<div class="line"><span class="lineno"> 2018</span>                {</div>
+<div class="line"><span class="lineno"> 2019</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2020</span>                }</div>
+<div class="line"><span class="lineno"> 2021</span> </div>
+<div class="line"><span class="lineno"> 2022</span>                <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
+<div class="line"><span class="lineno"> 2023</span>                {</div>
+<div class="line"><span class="lineno"> 2024</span>                    <span class="keywordflow">continue</span>;</div>
 <div class="line"><span class="lineno"> 2025</span>                }</div>
-<div class="line"><span class="lineno"> 2026</span>            }</div>
-<div class="line"><span class="lineno"> 2027</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 2028</span>            {</div>
-<div class="line"><span class="lineno"> 2029</span>                <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
-<div class="line"><span class="lineno"> 2030</span>                {</div>
-<div class="line"><span class="lineno"> 2031</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2032</span>                }</div>
-<div class="line"><span class="lineno"> 2033</span> </div>
-<div class="line"><span class="lineno"> 2034</span>                <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
-<div class="line"><span class="lineno"> 2035</span>                {</div>
-<div class="line"><span class="lineno"> 2036</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2037</span>                }</div>
-<div class="line"><span class="lineno"> 2038</span> </div>
-<div class="line"><span class="lineno"> 2039</span>                li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
-<div class="line"><span class="lineno"> 2040</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2041</span>            }</div>
-<div class="line"><span class="lineno"> 2042</span>        }</div>
-<div class="line"><span class="lineno"> 2043</span>    }</div>
-<div class="line"><span class="lineno"> 2044</span> </div>
-<div class="line"><span class="lineno"> 2045</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2046</span>}</div>
-<div class="ttc" id="astructLootItem_html_a03aad2576badecebacfb0f4658fdbf4c"><div class="ttname"><a href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">LootItem::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> LootMgr.h:157</div></div>
-<div class="ttc" id="astructLootItem_html_ac89b265105cce50b87fae1e75cf23b4f"><div class="ttname"><a href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">LootItem::conditions</a></div><div class="ttdeci">ConditionList conditions</div><div class="ttdef"><b>Definition</b> LootMgr.h:161</div></div>
-<div class="ttc" id="astructLootStoreItem_html_a88812a51fb467a189f2824ad8b3198e8"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">LootStoreItem::conditions</a></div><div class="ttdeci">ConditionList conditions</div><div class="ttdef"><b>Definition</b> LootMgr.h:139</div></div>
+<div class="line"><span class="lineno"> 2026</span> </div>
+<div class="line"><span class="lineno"> 2027</span>                li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
+<div class="line"><span class="lineno"> 2028</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2029</span>            }</div>
+<div class="line"><span class="lineno"> 2030</span>        }</div>
+<div class="line"><span class="lineno"> 2031</span> </div>
+<div class="line"><span class="lineno"> 2032</span>        itemList = group-&gt;GetEqualChancedItemList();</div>
+<div class="line"><span class="lineno"> 2033</span>        <span class="keywordflow">for</span> (LootStoreItemList::iterator i = itemList-&gt;begin(); i != itemList-&gt;end(); ++i)</div>
+<div class="line"><span class="lineno"> 2034</span>        {</div>
+<div class="line"><span class="lineno"> 2035</span>            <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
+<div class="line"><span class="lineno"> 2036</span>            <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)</div>
+<div class="line"><span class="lineno"> 2037</span>            {</div>
+<div class="line"><span class="lineno"> 2038</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)))</div>
+<div class="line"><span class="lineno"> 2039</span>                {</div>
+<div class="line"><span class="lineno"> 2040</span>                    <span class="keywordflow">if</span> (Referenced-&gt;CopyConditions(li, conditionLootId))</div>
+<div class="line"><span class="lineno"> 2041</span>                    {</div>
+<div class="line"><span class="lineno"> 2042</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2043</span>                    }</div>
+<div class="line"><span class="lineno"> 2044</span>                }</div>
+<div class="line"><span class="lineno"> 2045</span>            }</div>
+<div class="line"><span class="lineno"> 2046</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 2047</span>            {</div>
+<div class="line"><span class="lineno"> 2048</span>                <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a> != li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">itemid</a>)</div>
+<div class="line"><span class="lineno"> 2049</span>                {</div>
+<div class="line"><span class="lineno"> 2050</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2051</span>                }</div>
+<div class="line"><span class="lineno"> 2052</span> </div>
+<div class="line"><span class="lineno"> 2053</span>                <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.empty() &amp;&amp; conditionLootId &amp;&amp; conditionLootId != item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>.front()-&gt;SourceGroup)</div>
+<div class="line"><span class="lineno"> 2054</span>                {</div>
+<div class="line"><span class="lineno"> 2055</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2056</span>                }</div>
+<div class="line"><span class="lineno"> 2057</span> </div>
+<div class="line"><span class="lineno"> 2058</span>                li-&gt;<a class="code hl_variable" href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">conditions</a> = item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">conditions</a>;</div>
+<div class="line"><span class="lineno"> 2059</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2060</span>            }</div>
+<div class="line"><span class="lineno"> 2061</span>        }</div>
+<div class="line"><span class="lineno"> 2062</span>    }</div>
+<div class="line"><span class="lineno"> 2063</span> </div>
+<div class="line"><span class="lineno"> 2064</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2065</span>}</div>
+<div class="ttc" id="astructLootItem_html_a03aad2576badecebacfb0f4658fdbf4c"><div class="ttname"><a href="../../db/d72/structLootItem.html#a03aad2576badecebacfb0f4658fdbf4c">LootItem::itemid</a></div><div class="ttdeci">uint32 itemid</div><div class="ttdef"><b>Definition</b> LootMgr.h:158</div></div>
+<div class="ttc" id="astructLootItem_html_ac89b265105cce50b87fae1e75cf23b4f"><div class="ttname"><a href="../../db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f">LootItem::conditions</a></div><div class="ttdeci">ConditionList conditions</div><div class="ttdef"><b>Definition</b> LootMgr.h:162</div></div>
+<div class="ttc" id="astructLootStoreItem_html_a88812a51fb467a189f2824ad8b3198e8"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8">LootStoreItem::conditions</a></div><div class="ttdeci">ConditionList conditions</div><div class="ttdef"><b>Definition</b> LootMgr.h:140</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00139">LootStoreItem::conditions</a>, <a class="el" href="../../#l00161">LootItem::conditions</a>, <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l00133">LootTemplate::LootGroup::GetEqualChancedItemList()</a>, <a class="el" href="../../#l00132">LootTemplate::LootGroup::GetExplicitlyChancedItemList()</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00131">LootStoreItem::itemid</a>, <a class="el" href="../../#l00157">LootItem::itemid</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, and <a class="el" href="../../#l00132">LootStoreItem::reference</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00140">LootStoreItem::conditions</a>, <a class="el" href="../../#l00162">LootItem::conditions</a>, <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l00133">LootTemplate::LootGroup::GetEqualChancedItemList()</a>, <a class="el" href="../../#l00132">LootTemplate::LootGroup::GetExplicitlyChancedItemList()</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00132">LootStoreItem::itemid</a>, <a class="el" href="../../#l00158">LootItem::itemid</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, and <a class="el" href="../../#l00133">LootStoreItem::reference</a>.</p>
 
 </div>
 </div>
@@ -793,40 +793,40 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2124</span>{</div>
-<div class="line"><span class="lineno"> 2125</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2126</span>    {</div>
-<div class="line"><span class="lineno"> 2127</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
-<div class="line"><span class="lineno"> 2128</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                <span class="comment">// References</span></div>
-<div class="line"><span class="lineno"> 2129</span>        {</div>
-<div class="line"><span class="lineno"> 2130</span>            LootTemplateMap::const_iterator Referenced = store.find(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
-<div class="line"><span class="lineno"> 2131</span>            <span class="keywordflow">if</span> (Referenced == store.end())</div>
-<div class="line"><span class="lineno"> 2132</span>                <span class="keywordflow">continue</span>;                                   <span class="comment">// Error message [should be] already printed at loading stage</span></div>
-<div class="line"><span class="lineno"> 2133</span> </div>
-<div class="line"><span class="lineno"> 2134</span>            <span class="keywordflow">if</span> (Referenced-&gt;second-&gt;HasQuestDrop(store))</div>
-<div class="line"><span class="lineno"> 2135</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2136</span>        }</div>
-<div class="line"><span class="lineno"> 2137</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5a2fe7ae48508b88bbdfc70fc4035f31">needs_quest</a>)</div>
-<div class="line"><span class="lineno"> 2138</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;                                    <span class="comment">// quest drop found</span></div>
-<div class="line"><span class="lineno"> 2139</span>    }</div>
-<div class="line"><span class="lineno"> 2140</span> </div>
-<div class="line"><span class="lineno"> 2141</span>    <span class="comment">// Now processing groups</span></div>
-<div class="line"><span class="lineno"> 2142</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2143</span>    {</div>
-<div class="line"><span class="lineno"> 2144</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
-<div class="line"><span class="lineno"> 2145</span>        {</div>
-<div class="line"><span class="lineno"> 2146</span>            <span class="keywordflow">if</span> (group-&gt;HasQuestDrop(store))</div>
-<div class="line"><span class="lineno"> 2147</span>            {</div>
-<div class="line"><span class="lineno"> 2148</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2149</span>            }</div>
-<div class="line"><span class="lineno"> 2150</span>        }</div>
-<div class="line"><span class="lineno"> 2151</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2143</span>{</div>
+<div class="line"><span class="lineno"> 2144</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2145</span>    {</div>
+<div class="line"><span class="lineno"> 2146</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
+<div class="line"><span class="lineno"> 2147</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                <span class="comment">// References</span></div>
+<div class="line"><span class="lineno"> 2148</span>        {</div>
+<div class="line"><span class="lineno"> 2149</span>            LootTemplateMap::const_iterator Referenced = store.find(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
+<div class="line"><span class="lineno"> 2150</span>            <span class="keywordflow">if</span> (Referenced == store.end())</div>
+<div class="line"><span class="lineno"> 2151</span>                <span class="keywordflow">continue</span>;                                   <span class="comment">// Error message [should be] already printed at loading stage</span></div>
 <div class="line"><span class="lineno"> 2152</span> </div>
-<div class="line"><span class="lineno"> 2153</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2154</span>}</div>
-<div class="ttc" id="astructLootStoreItem_html_a5a2fe7ae48508b88bbdfc70fc4035f31"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a5a2fe7ae48508b88bbdfc70fc4035f31">LootStoreItem::needs_quest</a></div><div class="ttdeci">bool needs_quest</div><div class="ttdef"><b>Definition</b> LootMgr.h:134</div></div>
+<div class="line"><span class="lineno"> 2153</span>            <span class="keywordflow">if</span> (Referenced-&gt;second-&gt;HasQuestDrop(store))</div>
+<div class="line"><span class="lineno"> 2154</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2155</span>        }</div>
+<div class="line"><span class="lineno"> 2156</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5a2fe7ae48508b88bbdfc70fc4035f31">needs_quest</a>)</div>
+<div class="line"><span class="lineno"> 2157</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;                                    <span class="comment">// quest drop found</span></div>
+<div class="line"><span class="lineno"> 2158</span>    }</div>
+<div class="line"><span class="lineno"> 2159</span> </div>
+<div class="line"><span class="lineno"> 2160</span>    <span class="comment">// Now processing groups</span></div>
+<div class="line"><span class="lineno"> 2161</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2162</span>    {</div>
+<div class="line"><span class="lineno"> 2163</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
+<div class="line"><span class="lineno"> 2164</span>        {</div>
+<div class="line"><span class="lineno"> 2165</span>            <span class="keywordflow">if</span> (group-&gt;HasQuestDrop(store))</div>
+<div class="line"><span class="lineno"> 2166</span>            {</div>
+<div class="line"><span class="lineno"> 2167</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2168</span>            }</div>
+<div class="line"><span class="lineno"> 2169</span>        }</div>
+<div class="line"><span class="lineno"> 2170</span>    }</div>
+<div class="line"><span class="lineno"> 2171</span> </div>
+<div class="line"><span class="lineno"> 2172</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2173</span>}</div>
+<div class="ttc" id="astructLootStoreItem_html_a5a2fe7ae48508b88bbdfc70fc4035f31"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a5a2fe7ae48508b88bbdfc70fc4035f31">LootStoreItem::needs_quest</a></div><div class="ttdeci">bool needs_quest</div><div class="ttdef"><b>Definition</b> LootMgr.h:135</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l00134">LootStoreItem::needs_quest</a>, and <a class="el" href="../../#l00132">LootStoreItem::reference</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l00135">LootStoreItem::needs_quest</a>, and <a class="el" href="../../#l00133">LootStoreItem::reference</a>.</p>
 
 </div>
 </div>
@@ -855,39 +855,39 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2158</span>{</div>
-<div class="line"><span class="lineno"> 2159</span>    <span class="comment">// Checking non-grouped entries</span></div>
-<div class="line"><span class="lineno"> 2160</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2161</span>    {</div>
-<div class="line"><span class="lineno"> 2162</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
-<div class="line"><span class="lineno"> 2163</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                <span class="comment">// References processing</span></div>
-<div class="line"><span class="lineno"> 2164</span>        {</div>
-<div class="line"><span class="lineno"> 2165</span>            LootTemplateMap::const_iterator Referenced = store.find(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
-<div class="line"><span class="lineno"> 2166</span>            <span class="keywordflow">if</span> (Referenced == store.end())</div>
-<div class="line"><span class="lineno"> 2167</span>                <span class="keywordflow">continue</span>;                                   <span class="comment">// Error message already printed at loading stage</span></div>
-<div class="line"><span class="lineno"> 2168</span>            <span class="keywordflow">if</span> (Referenced-&gt;second-&gt;HasQuestDropForPlayer(store, player))</div>
-<div class="line"><span class="lineno"> 2169</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2170</span>        }</div>
-<div class="line"><span class="lineno"> 2171</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;HasQuestForItem(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>))</div>
-<div class="line"><span class="lineno"> 2172</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;                                    <span class="comment">// active quest drop found</span></div>
-<div class="line"><span class="lineno"> 2173</span>    }</div>
-<div class="line"><span class="lineno"> 2174</span> </div>
-<div class="line"><span class="lineno"> 2175</span>    <span class="comment">// Now checking groups</span></div>
-<div class="line"><span class="lineno"> 2176</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2177</span>    {</div>
-<div class="line"><span class="lineno"> 2178</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
-<div class="line"><span class="lineno"> 2179</span>        {</div>
-<div class="line"><span class="lineno"> 2180</span>            <span class="keywordflow">if</span> (group-&gt;HasQuestDropForPlayer(player, store))</div>
-<div class="line"><span class="lineno"> 2181</span>            {</div>
-<div class="line"><span class="lineno"> 2182</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2183</span>            }</div>
-<div class="line"><span class="lineno"> 2184</span>        }</div>
-<div class="line"><span class="lineno"> 2185</span>    }</div>
-<div class="line"><span class="lineno"> 2186</span> </div>
-<div class="line"><span class="lineno"> 2187</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 2188</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2177</span>{</div>
+<div class="line"><span class="lineno"> 2178</span>    <span class="comment">// Checking non-grouped entries</span></div>
+<div class="line"><span class="lineno"> 2179</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2180</span>    {</div>
+<div class="line"><span class="lineno"> 2181</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
+<div class="line"><span class="lineno"> 2182</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                <span class="comment">// References processing</span></div>
+<div class="line"><span class="lineno"> 2183</span>        {</div>
+<div class="line"><span class="lineno"> 2184</span>            LootTemplateMap::const_iterator Referenced = store.find(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
+<div class="line"><span class="lineno"> 2185</span>            <span class="keywordflow">if</span> (Referenced == store.end())</div>
+<div class="line"><span class="lineno"> 2186</span>                <span class="keywordflow">continue</span>;                                   <span class="comment">// Error message already printed at loading stage</span></div>
+<div class="line"><span class="lineno"> 2187</span>            <span class="keywordflow">if</span> (Referenced-&gt;second-&gt;HasQuestDropForPlayer(store, player))</div>
+<div class="line"><span class="lineno"> 2188</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2189</span>        }</div>
+<div class="line"><span class="lineno"> 2190</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;HasQuestForItem(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1">itemid</a>))</div>
+<div class="line"><span class="lineno"> 2191</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;                                    <span class="comment">// active quest drop found</span></div>
+<div class="line"><span class="lineno"> 2192</span>    }</div>
+<div class="line"><span class="lineno"> 2193</span> </div>
+<div class="line"><span class="lineno"> 2194</span>    <span class="comment">// Now checking groups</span></div>
+<div class="line"><span class="lineno"> 2195</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2196</span>    {</div>
+<div class="line"><span class="lineno"> 2197</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
+<div class="line"><span class="lineno"> 2198</span>        {</div>
+<div class="line"><span class="lineno"> 2199</span>            <span class="keywordflow">if</span> (group-&gt;HasQuestDropForPlayer(player, store))</div>
+<div class="line"><span class="lineno"> 2200</span>            {</div>
+<div class="line"><span class="lineno"> 2201</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2202</span>            }</div>
+<div class="line"><span class="lineno"> 2203</span>        }</div>
+<div class="line"><span class="lineno"> 2204</span>    }</div>
+<div class="line"><span class="lineno"> 2205</span> </div>
+<div class="line"><span class="lineno"> 2206</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 2207</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l02399">Player::HasQuestForItem()</a>, <a class="el" href="../../#l00131">LootStoreItem::itemid</a>, and <a class="el" href="../../#l00132">LootStoreItem::reference</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l02402">Player::HasQuestForItem()</a>, <a class="el" href="../../#l00132">LootStoreItem::itemid</a>, and <a class="el" href="../../#l00133">LootStoreItem::reference</a>.</p>
 
 </div>
 </div>
@@ -906,19 +906,19 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2282</span>{</div>
-<div class="line"><span class="lineno"> 2283</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator ieItr = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); ieItr != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++ieItr)</div>
-<div class="line"><span class="lineno"> 2284</span>    {</div>
-<div class="line"><span class="lineno"> 2285</span>        <span class="keywordflow">if</span> ((*ieItr)-&gt;itemid == <span class="keywordtype">id</span> &amp;&amp; (*ieItr)-&gt;reference)</div>
-<div class="line"><span class="lineno"> 2286</span>        {</div>
-<div class="line"><span class="lineno"> 2287</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 2288</span>        }</div>
-<div class="line"><span class="lineno"> 2289</span>    }</div>
-<div class="line"><span class="lineno"> 2290</span> </div>
-<div class="line"><span class="lineno"> 2291</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;<span class="comment">//not found or not reference</span></div>
-<div class="line"><span class="lineno"> 2292</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2301</span>{</div>
+<div class="line"><span class="lineno"> 2302</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator ieItr = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); ieItr != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++ieItr)</div>
+<div class="line"><span class="lineno"> 2303</span>    {</div>
+<div class="line"><span class="lineno"> 2304</span>        <span class="keywordflow">if</span> ((*ieItr)-&gt;itemid == <span class="keywordtype">id</span> &amp;&amp; (*ieItr)-&gt;reference)</div>
+<div class="line"><span class="lineno"> 2305</span>        {</div>
+<div class="line"><span class="lineno"> 2306</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 2307</span>        }</div>
+<div class="line"><span class="lineno"> 2308</span>    }</div>
+<div class="line"><span class="lineno"> 2309</span> </div>
+<div class="line"><span class="lineno"> 2310</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;<span class="comment">//not found or not reference</span></div>
+<div class="line"><span class="lineno"> 2311</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00288">Entries</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00290">Entries</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l01565">ConditionMgr::isSourceTypeValid()</a>.</p>
 
@@ -1005,88 +1005,88 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2051</span>{</div>
-<div class="line"><span class="lineno"> 2052</span>    <span class="keywordtype">bool</span> rate = store.IsRatesAllowed();</div>
-<div class="line"><span class="lineno"> 2053</span> </div>
-<div class="line"><span class="lineno"> 2054</span>    <span class="keywordflow">if</span> (groupId)                                            <span class="comment">// Group reference uses own processing of the group</span></div>
-<div class="line"><span class="lineno"> 2055</span>    {</div>
-<div class="line"><span class="lineno"> 2056</span>        <span class="keywordflow">if</span> (groupId &gt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size())</div>
-<div class="line"><span class="lineno"> 2057</span>            <span class="keywordflow">return</span>;                                         <span class="comment">// Error message already printed at loading stage</span></div>
-<div class="line"><span class="lineno"> 2058</span> </div>
-<div class="line"><span class="lineno"> 2059</span>        <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1])</div>
-<div class="line"><span class="lineno"> 2060</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 2061</span> </div>
-<div class="line"><span class="lineno"> 2062</span>        <span class="comment">// Rate.Drop.Item.GroupAmount is only in effect for the top loot template level</span></div>
-<div class="line"><span class="lineno"> 2063</span>        <span class="keywordflow">if</span> (isTopLevel)</div>
-<div class="line"><span class="lineno"> 2064</span>        {</div>
-<div class="line"><span class="lineno"> 2065</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1]-&gt;Process(loot, player, store, lootMode,</div>
-<div class="line"><span class="lineno"> 2066</span>                <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c">RATE_DROP_ITEM_GROUP_AMOUNT</a>), personal);</div>
-<div class="line"><span class="lineno"> 2067</span>        }</div>
-<div class="line"><span class="lineno"> 2068</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 2069</span>        {</div>
-<div class="line"><span class="lineno"> 2070</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1]-&gt;Process(loot, player, store, lootMode, 0, personal);</div>
-<div class="line"><span class="lineno"> 2071</span>        }</div>
-<div class="line"><span class="lineno"> 2072</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 2073</span>    }</div>
-<div class="line"><span class="lineno"> 2074</span> </div>
-<div class="line"><span class="lineno"> 2075</span>    <span class="comment">// Rolling non-grouped items</span></div>
-<div class="line"><span class="lineno"> 2076</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2077</span>    {</div>
-<div class="line"><span class="lineno"> 2078</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
-<div class="line"><span class="lineno"> 2079</span>        <span class="keywordflow">if</span> (!(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ab5f7b258bd5cfe4263acd9e0b253b166">lootmode</a> &amp; lootMode))                         <span class="comment">// Do not add if mode mismatch</span></div>
-<div class="line"><span class="lineno"> 2080</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 2081</span>        <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_function" href="../../d6/d79/structLootStoreItem.html#a87cc7956b131a16aee7bd5d4808193df">Roll</a>(rate, player, loot, store))</div>
-<div class="line"><span class="lineno"> 2082</span>            <span class="keywordflow">continue</span>;                                           <span class="comment">// Bad luck for the entry</span></div>
-<div class="line"><span class="lineno"> 2083</span> </div>
-<div class="line"><span class="lineno"> 2084</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                    <span class="comment">// References processing</span></div>
-<div class="line"><span class="lineno"> 2085</span>        {</div>
-<div class="line"><span class="lineno"> 2086</span>            <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
-<div class="line"><span class="lineno"> 2087</span>            <span class="keywordflow">if</span> (!Referenced)</div>
-<div class="line"><span class="lineno"> 2088</span>                <span class="keywordflow">continue</span>;                                       <span class="comment">// Error message already printed at loading stage</span></div>
-<div class="line"><span class="lineno"> 2089</span> </div>
-<div class="line"><span class="lineno"> 2090</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxcount = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<span class="keywordtype">float</span>(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>) * <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a198425b95cf4d6d365b9c9029ced406d">RATE_DROP_ITEM_REFERENCED_AMOUNT</a>));</div>
-<div class="line"><span class="lineno"> 2091</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAfterRefCount(player, loot, rate, lootMode, item, maxcount, store);</div>
-<div class="line"><span class="lineno"> 2092</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> loop = 0; loop &lt; maxcount; ++loop)      <span class="comment">// Ref multiplicator</span></div>
-<div class="line"><span class="lineno"> 2093</span>                <span class="comment">// we&#39;re no longer in the top level, so isTopLevel is false</span></div>
-<div class="line"><span class="lineno"> 2094</span>                Referenced-&gt;<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451">Process</a>(loot, store, lootMode, player, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a>, <span class="keyword">false</span>, personal);</div>
-<div class="line"><span class="lineno"> 2095</span>        }</div>
-<div class="line"><span class="lineno"> 2096</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 2097</span>        {</div>
-<div class="line"><span class="lineno"> 2098</span>            <span class="comment">// Plain entries (not a reference, not grouped)</span></div>
-<div class="line"><span class="lineno"> 2099</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeDropAddItem(player, loot, rate, lootMode, item, store);</div>
-<div class="line"><span class="lineno"> 2100</span>            loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a5ff6dfc6c4a7e9f00386eb68339c00cb">AddItem</a>(*item);                                <span class="comment">// Chance is already checked, just add</span></div>
-<div class="line"><span class="lineno"> 2101</span>        }</div>
-<div class="line"><span class="lineno"> 2102</span>    }</div>
-<div class="line"><span class="lineno"> 2103</span> </div>
-<div class="line"><span class="lineno"> 2104</span>    <span class="comment">// Now processing groups</span></div>
-<div class="line"><span class="lineno"> 2105</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
-<div class="line"><span class="lineno"> 2106</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
-<div class="line"><span class="lineno"> 2107</span>        {</div>
-<div class="line"><span class="lineno"> 2108</span>            <span class="comment">// Rate.Drop.Item.GroupAmount is only in effect for the top loot template level</span></div>
-<div class="line"><span class="lineno"> 2109</span>            <span class="keywordflow">if</span> (isTopLevel)</div>
-<div class="line"><span class="lineno"> 2110</span>            {</div>
-<div class="line"><span class="lineno"> 2111</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> groupAmount = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c">RATE_DROP_ITEM_GROUP_AMOUNT</a>);</div>
-<div class="line"><span class="lineno"> 2112</span>                <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAfterCalculateLootGroupAmount(player, loot, lootMode, groupAmount, store);</div>
-<div class="line"><span class="lineno"> 2113</span>                group-&gt;Process(loot, player, store, lootMode, groupAmount, personal);</div>
-<div class="line"><span class="lineno"> 2114</span>            }</div>
-<div class="line"><span class="lineno"> 2115</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 2116</span>            {</div>
-<div class="line"><span class="lineno"> 2117</span>                group-&gt;Process(loot, player, store, lootMode, 0, personal);</div>
-<div class="line"><span class="lineno"> 2118</span>            }</div>
-<div class="line"><span class="lineno"> 2119</span>        }</div>
-<div class="line"><span class="lineno"> 2120</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2070</span>{</div>
+<div class="line"><span class="lineno"> 2071</span>    <span class="keywordtype">bool</span> rate = store.IsRatesAllowed();</div>
+<div class="line"><span class="lineno"> 2072</span> </div>
+<div class="line"><span class="lineno"> 2073</span>    <span class="keywordflow">if</span> (groupId)                                            <span class="comment">// Group reference uses own processing of the group</span></div>
+<div class="line"><span class="lineno"> 2074</span>    {</div>
+<div class="line"><span class="lineno"> 2075</span>        <span class="keywordflow">if</span> (groupId &gt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size())</div>
+<div class="line"><span class="lineno"> 2076</span>            <span class="keywordflow">return</span>;                                         <span class="comment">// Error message already printed at loading stage</span></div>
+<div class="line"><span class="lineno"> 2077</span> </div>
+<div class="line"><span class="lineno"> 2078</span>        <span class="keywordflow">if</span> (!<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1])</div>
+<div class="line"><span class="lineno"> 2079</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 2080</span> </div>
+<div class="line"><span class="lineno"> 2081</span>        <span class="comment">// Rate.Drop.Item.GroupAmount is only in effect for the top loot template level</span></div>
+<div class="line"><span class="lineno"> 2082</span>        <span class="keywordflow">if</span> (isTopLevel)</div>
+<div class="line"><span class="lineno"> 2083</span>        {</div>
+<div class="line"><span class="lineno"> 2084</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1]-&gt;Process(loot, player, store, lootMode,</div>
+<div class="line"><span class="lineno"> 2085</span>                <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c">RATE_DROP_ITEM_GROUP_AMOUNT</a>), personal);</div>
+<div class="line"><span class="lineno"> 2086</span>        }</div>
+<div class="line"><span class="lineno"> 2087</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 2088</span>        {</div>
+<div class="line"><span class="lineno"> 2089</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[groupId - 1]-&gt;Process(loot, player, store, lootMode, 0, personal);</div>
+<div class="line"><span class="lineno"> 2090</span>        }</div>
+<div class="line"><span class="lineno"> 2091</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 2092</span>    }</div>
+<div class="line"><span class="lineno"> 2093</span> </div>
+<div class="line"><span class="lineno"> 2094</span>    <span class="comment">// Rolling non-grouped items</span></div>
+<div class="line"><span class="lineno"> 2095</span>    <span class="keywordflow">for</span> (LootStoreItemList::const_iterator i = <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.begin(); i != <a class="code hl_variable" href="../../db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621">Entries</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2096</span>    {</div>
+<div class="line"><span class="lineno"> 2097</span>        <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>* item = *i;</div>
+<div class="line"><span class="lineno"> 2098</span>        <span class="keywordflow">if</span> (!(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#ab5f7b258bd5cfe4263acd9e0b253b166">lootmode</a> &amp; lootMode))                         <span class="comment">// Do not add if mode mismatch</span></div>
+<div class="line"><span class="lineno"> 2099</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 2100</span>        <span class="keywordflow">if</span> (!item-&gt;<a class="code hl_function" href="../../d6/d79/structLootStoreItem.html#a87cc7956b131a16aee7bd5d4808193df">Roll</a>(rate, player, loot, store))</div>
+<div class="line"><span class="lineno"> 2101</span>            <span class="keywordflow">continue</span>;                                           <span class="comment">// Bad luck for the entry</span></div>
+<div class="line"><span class="lineno"> 2102</span> </div>
+<div class="line"><span class="lineno"> 2103</span>        <span class="keywordflow">if</span> (item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>)                                    <span class="comment">// References processing</span></div>
+<div class="line"><span class="lineno"> 2104</span>        {</div>
+<div class="line"><span class="lineno"> 2105</span>            <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> <span class="keyword">const</span>* Referenced = <a class="code hl_variable" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>.<a class="code hl_function" href="../../d1/de0/classLootStore.html#a541edad9042f950ba2545c6e1126c419">GetLootFor</a>(std::abs(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a374a94e34095a1beb38abca43069d0b6">reference</a>));</div>
+<div class="line"><span class="lineno"> 2106</span>            <span class="keywordflow">if</span> (!Referenced)</div>
+<div class="line"><span class="lineno"> 2107</span>                <span class="keywordflow">continue</span>;                                       <span class="comment">// Error message already printed at loading stage</span></div>
+<div class="line"><span class="lineno"> 2108</span> </div>
+<div class="line"><span class="lineno"> 2109</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxcount = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<span class="keywordtype">float</span>(item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#a96012059cc6affa8120ef544682781d2">maxcount</a>) * <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a198425b95cf4d6d365b9c9029ced406d">RATE_DROP_ITEM_REFERENCED_AMOUNT</a>));</div>
+<div class="line"><span class="lineno"> 2110</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAfterRefCount(player, loot, rate, lootMode, item, maxcount, store);</div>
+<div class="line"><span class="lineno"> 2111</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> loop = 0; loop &lt; maxcount; ++loop)      <span class="comment">// Ref multiplicator</span></div>
+<div class="line"><span class="lineno"> 2112</span>                <span class="comment">// we&#39;re no longer in the top level, so isTopLevel is false</span></div>
+<div class="line"><span class="lineno"> 2113</span>                Referenced-&gt;<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451">Process</a>(loot, store, lootMode, player, item-&gt;<a class="code hl_variable" href="../../d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a">groupid</a>, <span class="keyword">false</span>, personal);</div>
+<div class="line"><span class="lineno"> 2114</span>        }</div>
+<div class="line"><span class="lineno"> 2115</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 2116</span>        {</div>
+<div class="line"><span class="lineno"> 2117</span>            <span class="comment">// Plain entries (not a reference, not grouped)</span></div>
+<div class="line"><span class="lineno"> 2118</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeDropAddItem(player, loot, rate, lootMode, item, store);</div>
+<div class="line"><span class="lineno"> 2119</span>            loot.<a class="code hl_function" href="../../d8/d62/structLoot.html#a5ff6dfc6c4a7e9f00386eb68339c00cb">AddItem</a>(*item);                                <span class="comment">// Chance is already checked, just add</span></div>
+<div class="line"><span class="lineno"> 2120</span>        }</div>
+<div class="line"><span class="lineno"> 2121</span>    }</div>
+<div class="line"><span class="lineno"> 2122</span> </div>
+<div class="line"><span class="lineno"> 2123</span>    <span class="comment">// Now processing groups</span></div>
+<div class="line"><span class="lineno"> 2124</span>    <span class="keywordflow">for</span> (LootGroups::const_iterator i = <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.begin(); i != <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.end(); ++i)</div>
+<div class="line"><span class="lineno"> 2125</span>        <span class="keywordflow">if</span> (LootGroup* group = *i)</div>
+<div class="line"><span class="lineno"> 2126</span>        {</div>
+<div class="line"><span class="lineno"> 2127</span>            <span class="comment">// Rate.Drop.Item.GroupAmount is only in effect for the top loot template level</span></div>
+<div class="line"><span class="lineno"> 2128</span>            <span class="keywordflow">if</span> (isTopLevel)</div>
+<div class="line"><span class="lineno"> 2129</span>            {</div>
+<div class="line"><span class="lineno"> 2130</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> groupAmount = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getRate(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c">RATE_DROP_ITEM_GROUP_AMOUNT</a>);</div>
+<div class="line"><span class="lineno"> 2131</span>                <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAfterCalculateLootGroupAmount(player, loot, lootMode, groupAmount, store);</div>
+<div class="line"><span class="lineno"> 2132</span>                group-&gt;Process(loot, player, store, lootMode, groupAmount, personal);</div>
+<div class="line"><span class="lineno"> 2133</span>            }</div>
+<div class="line"><span class="lineno"> 2134</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 2135</span>            {</div>
+<div class="line"><span class="lineno"> 2136</span>                group-&gt;Process(loot, player, store, lootMode, 0, personal);</div>
+<div class="line"><span class="lineno"> 2137</span>            }</div>
+<div class="line"><span class="lineno"> 2138</span>        }</div>
+<div class="line"><span class="lineno"> 2139</span>}</div>
 <div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:773</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a198425b95cf4d6d365b9c9029ced406d"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a198425b95cf4d6d365b9c9029ced406d">RATE_DROP_ITEM_REFERENCED_AMOUNT</a></div><div class="ttdeci">@ RATE_DROP_ITEM_REFERENCED_AMOUNT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:428</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ae3ffb86665168e80bdee28d1f7b3354c">RATE_DROP_ITEM_GROUP_AMOUNT</a></div><div class="ttdeci">@ RATE_DROP_ITEM_GROUP_AMOUNT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:429</div></div>
-<div class="ttc" id="aclassLootTemplate_html_a115f93392db3f2fa4d8a0d5ae44c0451"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451">LootTemplate::Process</a></div><div class="ttdeci">void Process(Loot &amp;loot, LootStore const &amp;store, uint16 lootMode, Player const *player, uint8 groupId=0, bool isTopLevel=true, bool personal=false) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:2049</div></div>
+<div class="ttc" id="aclassLootTemplate_html_a115f93392db3f2fa4d8a0d5ae44c0451"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451">LootTemplate::Process</a></div><div class="ttdeci">void Process(Loot &amp;loot, LootStore const &amp;store, uint16 lootMode, Player const *player, uint8 groupId=0, bool isTopLevel=true, bool personal=false) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:2068</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
 <div class="ttc" id="astructLootStoreItem_html_a87cc7956b131a16aee7bd5d4808193df"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#a87cc7956b131a16aee7bd5d4808193df">LootStoreItem::Roll</a></div><div class="ttdeci">bool Roll(bool rate, Player const *player, Loot &amp;loot, LootStore const &amp;store) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:334</div></div>
-<div class="ttc" id="astructLootStoreItem_html_ab5f7b258bd5cfe4263acd9e0b253b166"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#ab5f7b258bd5cfe4263acd9e0b253b166">LootStoreItem::lootmode</a></div><div class="ttdeci">uint16 lootmode</div><div class="ttdef"><b>Definition</b> LootMgr.h:135</div></div>
+<div class="ttc" id="astructLootStoreItem_html_ab5f7b258bd5cfe4263acd9e0b253b166"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html#ab5f7b258bd5cfe4263acd9e0b253b166">LootStoreItem::lootmode</a></div><div class="ttdeci">uint16 lootmode</div><div class="ttdef"><b>Definition</b> LootMgr.h:136</div></div>
 <div class="ttc" id="astructLoot_html_a5ff6dfc6c4a7e9f00386eb68339c00cb"><div class="ttname"><a href="../../d8/d62/structLoot.html#a5ff6dfc6c4a7e9f00386eb68339c00cb">Loot::AddItem</a></div><div class="ttdeci">void AddItem(LootStoreItem const &amp;item)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:593</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00593">Loot::AddItem()</a>, <a class="el" href="../../#l00288">Entries</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00136">LootStoreItem::groupid</a>, <a class="el" href="../../#l00235">LootStore::IsRatesAllowed()</a>, <a class="el" href="../../#l00135">LootStoreItem::lootmode</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, <a class="el" href="../../#l00138">LootStoreItem::maxcount</a>, <a class="el" href="../../#l02049">Process()</a>, <a class="el" href="../../#l00429">RATE_DROP_ITEM_GROUP_AMOUNT</a>, <a class="el" href="../../#l00428">RATE_DROP_ITEM_REFERENCED_AMOUNT</a>, <a class="el" href="../../#l00132">LootStoreItem::reference</a>, <a class="el" href="../../#l00334">LootStoreItem::Roll()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00593">Loot::AddItem()</a>, <a class="el" href="../../#l00290">Entries</a>, <a class="el" href="../../#l00270">LootStore::GetLootFor()</a>, <a class="el" href="../../#l00137">LootStoreItem::groupid</a>, <a class="el" href="../../#l00236">LootStore::IsRatesAllowed()</a>, <a class="el" href="../../#l00136">LootStoreItem::lootmode</a>, <a class="el" href="../../d9/d84/LootMgr_8h.html#a2d34d3171cf6ee7b6e118d5b12be319e">LootTemplates_Reference</a>, <a class="el" href="../../#l00139">LootStoreItem::maxcount</a>, <a class="el" href="../../#l02068">Process()</a>, <a class="el" href="../../#l00429">RATE_DROP_ITEM_GROUP_AMOUNT</a>, <a class="el" href="../../#l00428">RATE_DROP_ITEM_REFERENCED_AMOUNT</a>, <a class="el" href="../../#l00133">LootStoreItem::reference</a>, <a class="el" href="../../#l00334">LootStoreItem::Roll()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00672">Loot::FillLoot()</a>, <a class="el" href="../../#l01701">debug_commandscript::GenerateLoot()</a>, <a class="el" href="../../#l02049">Process()</a>, and <a class="el" href="../../#l01748">LootTemplate::LootGroup::Process()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00674">Loot::FillLoot()</a>, <a class="el" href="../../#l01701">debug_commandscript::GenerateLoot()</a>, <a class="el" href="../../#l02068">Process()</a>, and <a class="el" href="../../#l01767">LootTemplate::LootGroup::Process()</a>.</p>
 
 </div>
 </div>
@@ -1115,14 +1115,14 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000088">Todo:</a></b></dt><dd>: References validity checks </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno"> 2192</span>{</div>
-<div class="line"><span class="lineno"> 2193</span>    <span class="comment">// Checking group chances</span></div>
-<div class="line"><span class="lineno"> 2194</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size(); ++i)</div>
-<div class="line"><span class="lineno"> 2195</span>        <span class="keywordflow">if</span> (<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i])</div>
-<div class="line"><span class="lineno"> 2196</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i]-&gt;Verify(lootstore, <span class="keywordtype">id</span>, i + 1);</div>
-<div class="line"><span class="lineno"> 2197</span> </div>
-<div class="line"><span class="lineno"> 2199</span>}</div>
+<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000087">Todo:</a></b></dt><dd>: References validity checks </dd></dl>
+<div class="fragment"><div class="line"><span class="lineno"> 2211</span>{</div>
+<div class="line"><span class="lineno"> 2212</span>    <span class="comment">// Checking group chances</span></div>
+<div class="line"><span class="lineno"> 2213</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>.size(); ++i)</div>
+<div class="line"><span class="lineno"> 2214</span>        <span class="keywordflow">if</span> (<a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i])</div>
+<div class="line"><span class="lineno"> 2215</span>            <a class="code hl_enumeration" href="../../dd/dca/boss__moroes_8cpp.html#aab072245ab577ff0e12efe20a536b99a">Groups</a>[i]-&gt;Verify(lootstore, <span class="keywordtype">id</span>, i + 1);</div>
+<div class="line"><span class="lineno"> 2216</span> </div>
+<div class="line"><span class="lineno"> 2218</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1147,7 +1147,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02223">addConditionItem()</a>, <a class="el" href="../../#l01872">AddEntry()</a>, <a class="el" href="../../#l02201">CheckLootRefs()</a>, <a class="el" href="../../#l01898">CollectItemIds()</a>, <a class="el" href="../../#l01934">CopyConditions()</a>, <a class="el" href="../../#l01944">CopyConditions()</a>, <a class="el" href="../../#l02123">HasQuestDrop()</a>, <a class="el" href="../../#l02157">HasQuestDropForPlayer()</a>, <a class="el" href="../../#l02281">isReference()</a>, <a class="el" href="../../#l02049">Process()</a>, and <a class="el" href="../../#l01858">~LootTemplate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02242">addConditionItem()</a>, <a class="el" href="../../#l01891">AddEntry()</a>, <a class="el" href="../../#l02220">CheckLootRefs()</a>, <a class="el" href="../../#l01917">CollectItemIds()</a>, <a class="el" href="../../#l01953">CopyConditions()</a>, <a class="el" href="../../#l01963">CopyConditions()</a>, <a class="el" href="../../#l02142">HasQuestDrop()</a>, <a class="el" href="../../#l02176">HasQuestDropForPlayer()</a>, <a class="el" href="../../#l02300">isReference()</a>, <a class="el" href="../../#l02068">Process()</a>, and <a class="el" href="../../#l01877">~LootTemplate()</a>.</p>
 
 </div>
 </div>
@@ -1171,7 +1171,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01898">CollectItemIds()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01917">CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -1185,7 +1185,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d14/classLootTemplate.html">LootTemplate</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:59:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:27:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

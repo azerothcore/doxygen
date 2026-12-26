@@ -3,6 +3,8 @@ var dir_ac8643af82ea53313fd6af4324ac5b57 =
     [ "CharmInfo.cpp", "d9/d47/CharmInfo_8cpp.html", null ],
     [ "CharmInfo.h", "da/d1e/CharmInfo_8h.html", "da/d1e/CharmInfo_8h" ],
     [ "enuminfo_Unit.cpp", "db/da1/enuminfo__Unit_8cpp.html", null ],
+    [ "ModAuraStorage.cpp", "dc/d47/ModAuraStorage_8cpp.html", null ],
+    [ "ModAuraStorage.h", "d1/d24/ModAuraStorage_8h.html", "d1/d24/ModAuraStorage_8h" ],
     [ "StatSystem.cpp", "d1/db0/StatSystem_8cpp.html", "d1/db0/StatSystem_8cpp" ],
     [ "Unit.cpp", "d1/deb/Unit_8cpp.html", "d1/deb/Unit_8cpp" ],
     [ "Unit.h", "d1/daf/Unit_8h.html", "d1/daf/Unit_8h" ],

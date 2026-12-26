@@ -3152,6 +3152,7 @@ var hierarchy =
     [ "MMapTargetData", "d8/d7d/classMMapTargetData.html", null ],
     [ "MmapTileHeader", "d1/d1b/structMmapTileHeader.html", null ],
     [ "MmapTileRecastConfig", "d1/d05/structMmapTileRecastConfig.html", null ],
+    [ "ModAuraStorage", "d8/d86/classModAuraStorage.html", null ],
     [ "WMO::MODD", "de/d24/structWMO_1_1MODD.html", null ],
     [ "Model", "d6/d18/classModel.html", null ],
     [ "ModelEquip", "dd/dac/structModelEquip.html", null ],
@@ -3521,10 +3522,13 @@ var hierarchy =
         [ "WorldPackets::NPC::TrainerBuyFailed", "db/dc7/classWorldPackets_1_1NPC_1_1TrainerBuyFailed.html", null ],
         [ "WorldPackets::NPC::TrainerBuySucceeded", "d9/de4/classWorldPackets_1_1NPC_1_1TrainerBuySucceeded.html", null ],
         [ "WorldPackets::NPC::TrainerList", "d6/d9d/classWorldPackets_1_1NPC_1_1TrainerList.html", null ],
+        [ "WorldPackets::Pet::PetActionFeedback", "de/d4e/classWorldPackets_1_1Pet_1_1PetActionFeedback.html", null ],
         [ "WorldPackets::Pet::PetActionSound", "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html", null ],
         [ "WorldPackets::Pet::PetDismissSound", "d7/d33/classWorldPackets_1_1Pet_1_1PetDismissSound.html", null ],
+        [ "WorldPackets::Pet::PetGUIDs", "d8/dd4/classWorldPackets_1_1Pet_1_1PetGUIDs.html", null ],
         [ "WorldPackets::Pet::PetLearnedSpell", "dd/dee/classWorldPackets_1_1Pet_1_1PetLearnedSpell.html", null ],
         [ "WorldPackets::Pet::PetMode", "d9/da9/classWorldPackets_1_1Pet_1_1PetMode.html", null ],
+        [ "WorldPackets::Pet::PetRenameable", "d3/d02/classWorldPackets_1_1Pet_1_1PetRenameable.html", null ],
         [ "WorldPackets::Pet::PetUnlearnedSpell", "d7/d94/classWorldPackets_1_1Pet_1_1PetUnlearnedSpell.html", null ],
         [ "WorldPackets::Query::NameQueryResponse", "d0/d66/classWorldPackets_1_1Query_1_1NameQueryResponse.html", null ],
         [ "WorldPackets::Query::TimeQueryResponse", "d3/d25/classWorldPackets_1_1Query_1_1TimeQueryResponse.html", null ],
@@ -3538,7 +3542,9 @@ var hierarchy =
         [ "WorldPackets::Quest::QuestUpdateAddKill", "d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html", null ],
         [ "WorldPackets::Quest::QuestUpdateAddPvPKill", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html", null ],
         [ "WorldPackets::Quest::QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", null ],
+        [ "WorldPackets::Quest::QuestUpdateFailed", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed.html", null ],
         [ "WorldPackets::Quest::QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", null ],
+        [ "WorldPackets::Spells::NotifyDestLocSpellCast", "d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html", null ],
         [ "WorldPackets::Spells::ResumeCastBar", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html", null ],
         [ "WorldPackets::Totem::TotemCreated", "d1/d48/classWorldPackets_1_1Totem_1_1TotemCreated.html", null ],
         [ "WorldPackets::WorldState::InitWorldStates", "d6/dd8/classWorldPackets_1_1WorldState_1_1InitWorldStates.html", null ],
@@ -4798,6 +4804,7 @@ var hierarchy =
     [ "SpellImplicitTargetInfo::StaticData", "d9/d74/structSpellImplicitTargetInfo_1_1StaticData.html", null ],
     [ "VMAP::StaticMapTree", "d9/d67/classVMAP_1_1StaticMapTree.html", null ],
     [ "StaticVMapCollisionData", "d1/dd0/classStaticVMapCollisionData.html", null ],
+    [ "UpdateMask::Storage", "d8/dc3/unionUpdateMask_1_1Storage.html", null ],
     [ "StoredLootItem", "dc/d56/structStoredLootItem.html", null ],
     [ "IoContextBaseNamespace::IoContextBase::strand", null, [
       [ "Acore::Asio::Strand", "dd/d27/classAcore_1_1Asio_1_1Strand.html", null ]
@@ -4870,6 +4877,7 @@ var hierarchy =
         [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
         [ "PlayerSpecActivationTest", "df/d42/classPlayerSpecActivationTest.html", null ],
         [ "SkillConditionEvaluationTest", "db/d4b/classSkillConditionEvaluationTest.html", null ],
+        [ "SpellExecuteLogTest", "db/dcc/classSpellExecuteLogTest.html", null ],
         [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ],
         [ "lfg::LFGQueueJoinTest", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html", null ]
       ] ],
@@ -5778,6 +5786,10 @@ var hierarchy =
           [ "npc_erekem_guard", "de/dc7/structnpc__erekem__guard.html", null ],
           [ "npc_eris_hevenfire::npc_eris_hevenfireAI", "d1/d09/structnpc__eris__hevenfire_1_1npc__eris__hevenfireAI.html", null ],
           [ "npc_escortAI", "d2/ddc/structnpc__escortAI.html", [
+            [ "UndercityBattleLeaderAI", "df/d9a/structUndercityBattleLeaderAI.html", [
+              [ "npc_thrall_bfu::npc_thrall_bfuAI", "de/d3b/structnpc__thrall__bfu_1_1npc__thrall__bfuAI.html", null ],
+              [ "npc_varian_wrynn::npc_varian_wrynnAI", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html", null ]
+            ] ],
             [ "boss_bjarngrim", "df/dda/structboss__bjarngrim.html", null ],
             [ "boss_grand_champion", "de/d67/structboss__grand__champion.html", null ],
             [ "boss_thorim_lightning_orb", "d5/d1e/structboss__thorim__lightning__orb.html", null ],
@@ -5829,11 +5841,9 @@ var hierarchy =
             [ "npc_rocknot", "dd/d4c/structnpc__rocknot.html", null ],
             [ "npc_tapoke_slim_jahn::npc_tapoke_slim_jahnAI", "de/d80/structnpc__tapoke__slim__jahn_1_1npc__tapoke__slim__jahnAI.html", null ],
             [ "npc_taretha::npc_tarethaAI", "d0/d02/structnpc__taretha_1_1npc__tarethaAI.html", null ],
-            [ "npc_thrall_bfu::npc_thrall_bfuAI", "de/d3b/structnpc__thrall__bfu_1_1npc__thrall__bfuAI.html", null ],
             [ "npc_thrall_old_hillsbrad::npc_thrall_old_hillsbradAI", "db/dd4/structnpc__thrall__old__hillsbrad_1_1npc__thrall__old__hillsbradAI.html", null ],
             [ "npc_tirions_gambit_tirion::npc_tirions_gambit_tirionAI", "d5/de5/structnpc__tirions__gambit__tirion_1_1npc__tirions__gambit__tirionAI.html", null ],
             [ "npc_tyrion_spybot::npc_tyrion_spybotAI", "de/d42/structnpc__tyrion__spybot_1_1npc__tyrion__spybotAI.html", null ],
-            [ "npc_varian_wrynn::npc_varian_wrynnAI", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html", null ],
             [ "npc_wizzlecrank_shredder::npc_wizzlecrank_shredderAI", "de/dcc/structnpc__wizzlecrank__shredder_1_1npc__wizzlecrank__shredderAI.html", null ],
             [ "npc_wounded_blood_elf::npc_wounded_blood_elfAI", "d0/d1e/structnpc__wounded__blood__elf_1_1npc__wounded__blood__elfAI.html", null ],
             [ "violet_hold_trashAI", "df/ddb/structviolet__hold__trashAI.html", [

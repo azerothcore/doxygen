@@ -10,6 +10,7 @@ var structCalcDamageInfo =
     [ "damageSchoolMask", "d9/de2/structCalcDamageInfo.html#a01f1cc6661ef5f4e7d657ba59d06108f", null ],
     [ "HitInfo", "d9/de2/structCalcDamageInfo.html#ae42a8a3750633d94e661ac9d5a9aa8df", null ],
     [ "hitOutCome", "d9/de2/structCalcDamageInfo.html#a114dcabcb8bff10c2452cb27e75da115", null ],
+    [ "meleeSpellId", "d9/de2/structCalcDamageInfo.html#adce60b2f7013667ae3b424ba0b7efe07", null ],
     [ "procAttacker", "d9/de2/structCalcDamageInfo.html#a21bed657c7e3d2338f30fb5237884d5f", null ],
     [ "procVictim", "d9/de2/structCalcDamageInfo.html#a236b06649e715fab9dbddb074ef2f075", null ],
     [ "rageGained", "d9/de2/structCalcDamageInfo.html#ac4e0955f7dc3e8a03d6d02c97d50ad3d", null ],

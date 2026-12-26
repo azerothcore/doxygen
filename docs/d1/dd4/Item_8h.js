@@ -132,7 +132,8 @@ var Item_8h =
       [ "EQUIP_ERR_SCALING_STAT_ITEM_LEVEL_EXCEEDED", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf8155d8cee546f524eedc4a43ec61767", null ],
       [ "EQUIP_ERR_PURCHASE_LEVEL_TOO_LOW", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa82fa7a28040b6cf50ae223a38b69e064", null ],
       [ "EQUIP_ERR_CANT_EQUIP_NEED_TALENT", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa7b8f2c491d7cee98e122b36b53a07c57", null ],
-      [ "EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069", null ]
+      [ "EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069", null ],
+      [ "EQUIP_ERR_SHAPESHIFT_FORM_CANNOT_EQUIP", "d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5fedfa94b7b526fd04d0cef544c3deb3", null ]
     ] ],
     [ "InventorySlot", "d1/dd4/Item_8h.html#aadcc1e3338f8cbbe511ad060db42dfb5", [
       [ "NULL_BAG", "d1/dd4/Item_8h.html#aadcc1e3338f8cbbe511ad060db42dfb5a843659af0a40139bfa505d7e7982477b", null ],

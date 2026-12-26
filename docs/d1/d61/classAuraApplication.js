@@ -5,6 +5,7 @@ var classAuraApplication =
     [ "_InitFlags", "d1/d61/classAuraApplication.html#a6beb5bdaa8621586c7ff7ca0b436a30c", null ],
     [ "_Remove", "d1/d61/classAuraApplication.html#a99ef59ad583a7802b21f6799d58d2017", null ],
     [ "BuildUpdatePacket", "d1/d61/classAuraApplication.html#a4af52f837bff39572c28eea21ccb6b80", null ],
+    [ "CanBeDispelled", "d1/d61/classAuraApplication.html#a0cdef976bb97a581325fb2e7fa01d846", null ],
     [ "ClientUpdate", "d1/d61/classAuraApplication.html#a45c36a5104886209be9fb1819924f106", null ],
     [ "GetBase", "d1/d61/classAuraApplication.html#a9b6b06314c8c0314cfb8e19ec4e27bfd", null ],
     [ "GetClientFlags", "d1/d61/classAuraApplication.html#a11c3cf0cfd33d503437607954775641d", null ],

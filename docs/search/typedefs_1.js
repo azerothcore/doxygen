@@ -40,7 +40,7 @@ var searchData=
   ['auraapplicationmapbounds_37',['AuraApplicationMapBounds',['../df/dd9/classUnit.html#a61fb41b9dd83f23d22a18b410329339a',1,'Unit']]],
   ['auraapplicationmapboundsnonconst_38',['AuraApplicationMapBoundsNonConst',['../df/dd9/classUnit.html#a04a66c0ec19dafbd2c85574bc2e75100',1,'Unit']]],
   ['auraapplicationproccontainer_39',['AuraApplicationProcContainer',['../df/dd9/classUnit.html#a282974c3ba773a48b8ff5da2354990ae',1,'Unit']]],
-  ['auraeffectlist_40',['AuraEffectList',['../df/dd9/classUnit.html#a11a2ba8f1d241167acab52b186c3fe43',1,'Unit']]],
+  ['auraeffectlist_40',['auraeffectlist',['../df/dd9/classUnit.html#a11a2ba8f1d241167acab52b186c3fe43',1,'Unit::AuraEffectList'],['../d8/d86/classModAuraStorage.html#a0aee673625b57ea30cc9db0248cedde3',1,'ModAuraStorage::AuraEffectList']]],
   ['auralist_41',['AuraList',['../df/dd9/classUnit.html#a2b5b1c6d16de917e5356d9f1708178b4',1,'Unit']]],
   ['auramap_42',['auramap',['../d8/d01/FlatMultimapAuraPatternTest_8cpp.html#a73555934eb70bd47712b17961d4b9dcb',1,'AuraMap:&#160;FlatMultimapAuraPatternTest.cpp'],['../df/dd9/classUnit.html#a637b743d92af920509502c97af8b304e',1,'Unit::AuraMap']]],
   ['auramapbounds_43',['AuraMapBounds',['../df/dd9/classUnit.html#a58b520d84538402110299024c363df4a',1,'Unit']]],

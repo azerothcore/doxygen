@@ -542,10 +542,13 @@ var annotated_dup =
       [ "Pet", "df/dd1/namespaceWorldPackets_1_1Pet.html", [
         [ "DismissCritter", "d6/d2d/classWorldPackets_1_1Pet_1_1DismissCritter.html", "d6/d2d/classWorldPackets_1_1Pet_1_1DismissCritter" ],
         [ "PetAbandon", "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html", "db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon" ],
+        [ "PetActionFeedback", "de/d4e/classWorldPackets_1_1Pet_1_1PetActionFeedback.html", "de/d4e/classWorldPackets_1_1Pet_1_1PetActionFeedback" ],
         [ "PetActionSound", "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound.html", "d2/d0b/classWorldPackets_1_1Pet_1_1PetActionSound" ],
         [ "PetDismissSound", "d7/d33/classWorldPackets_1_1Pet_1_1PetDismissSound.html", "d7/d33/classWorldPackets_1_1Pet_1_1PetDismissSound" ],
+        [ "PetGUIDs", "d8/dd4/classWorldPackets_1_1Pet_1_1PetGUIDs.html", "d8/dd4/classWorldPackets_1_1Pet_1_1PetGUIDs" ],
         [ "PetLearnedSpell", "dd/dee/classWorldPackets_1_1Pet_1_1PetLearnedSpell.html", "dd/dee/classWorldPackets_1_1Pet_1_1PetLearnedSpell" ],
         [ "PetMode", "d9/da9/classWorldPackets_1_1Pet_1_1PetMode.html", "d9/da9/classWorldPackets_1_1Pet_1_1PetMode" ],
+        [ "PetRenameable", "d3/d02/classWorldPackets_1_1Pet_1_1PetRenameable.html", "d3/d02/classWorldPackets_1_1Pet_1_1PetRenameable" ],
         [ "PetSpellAutocast", "d5/da9/classWorldPackets_1_1Pet_1_1PetSpellAutocast.html", "d5/da9/classWorldPackets_1_1Pet_1_1PetSpellAutocast" ],
         [ "PetStopAttack", "d6/d8a/classWorldPackets_1_1Pet_1_1PetStopAttack.html", "d6/d8a/classWorldPackets_1_1Pet_1_1PetStopAttack" ],
         [ "PetUnlearnedSpell", "d7/d94/classWorldPackets_1_1Pet_1_1PetUnlearnedSpell.html", "d7/d94/classWorldPackets_1_1Pet_1_1PetUnlearnedSpell" ],
@@ -575,9 +578,11 @@ var annotated_dup =
         [ "QuestUpdateAddKill", "d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html", "d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill" ],
         [ "QuestUpdateAddPvPKill", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill" ],
         [ "QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete" ],
+        [ "QuestUpdateFailed", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed.html", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed" ],
         [ "QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer" ]
       ] ],
       [ "Spells", "da/dc7/namespaceWorldPackets_1_1Spells.html", [
+        [ "NotifyDestLocSpellCast", "d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html", "d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast" ],
         [ "ResumeCastBar", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar" ]
       ] ],
       [ "Strings", "d3/d0d/namespaceWorldPackets_1_1Strings.html", [
@@ -2167,6 +2172,7 @@ var annotated_dup =
     [ "MockArenaSeasonTeamRewarder", "d8/d8b/classMockArenaSeasonTeamRewarder.html", "d8/d8b/classMockArenaSeasonTeamRewarder" ],
     [ "MockAuraStub", "d0/d70/classMockAuraStub.html", "d0/d70/classMockAuraStub" ],
     [ "MockUnitStub", "db/ded/classMockUnitStub.html", "db/ded/classMockUnitStub" ],
+    [ "ModAuraStorage", "d8/d86/classModAuraStorage.html", "d8/d86/classModAuraStorage" ],
     [ "Model", "d6/d18/classModel.html", "d6/d18/classModel" ],
     [ "ModelEquip", "dd/dac/structModelEquip.html", "dd/dac/structModelEquip" ],
     [ "ModelHeader", "d9/d03/structModelHeader.html", "d9/d03/structModelHeader" ],
@@ -5146,6 +5152,7 @@ var annotated_dup =
     [ "SpellEnchantProcEntry", "d0/d58/structSpellEnchantProcEntry.html", "d0/d58/structSpellEnchantProcEntry" ],
     [ "SpellEntry", "d5/dc7/structSpellEntry.html", "d5/dc7/structSpellEntry" ],
     [ "SpellEvent", "d7/d52/classSpellEvent.html", "d7/d52/classSpellEvent" ],
+    [ "SpellExecuteLogTest", "db/dcc/classSpellExecuteLogTest.html", "db/dcc/classSpellExecuteLogTest" ],
     [ "SpellFocusObjectEntry", "d9/df1/structSpellFocusObjectEntry.html", "d9/df1/structSpellFocusObjectEntry" ],
     [ "SpellHistory", "de/d60/classSpellHistory.html", "de/d60/classSpellHistory" ],
     [ "SpellImplicitTargetInfo", "d0/da4/classSpellImplicitTargetInfo.html", "d0/da4/classSpellImplicitTargetInfo" ],
@@ -5296,6 +5303,7 @@ var annotated_dup =
     [ "UlduarVehicleScaleTest", "df/dd5/classUlduarVehicleScaleTest.html", null ],
     [ "UnboundPlagueTargetSelector", "de/df4/classUnboundPlagueTargetSelector.html", "de/df4/classUnboundPlagueTargetSelector" ],
     [ "UnchainedMagicTargetSelector", "d1/dfb/classUnchainedMagicTargetSelector.html", "d1/dfb/classUnchainedMagicTargetSelector" ],
+    [ "UndercityBattleLeaderAI", "df/d9a/structUndercityBattleLeaderAI.html", "df/d9a/structUndercityBattleLeaderAI" ],
     [ "Unit", "df/dd9/classUnit.html", "df/dd9/classUnit" ],
     [ "UnitActionBarEntry", "dd/d00/structUnitActionBarEntry.html", "dd/d00/structUnitActionBarEntry" ],
     [ "UnitAI", "d0/ddd/classUnitAI.html", "d0/ddd/classUnitAI" ],

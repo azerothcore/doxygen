@@ -11,7 +11,7 @@ var searchData=
   ['mapmaptype_8',['MapMapType',['../d8/d58/classMapMgr.html#a93c5098375d2839e2377845fcbcf9bd1',1,'MapMgr']]],
   ['mapobjectguids_9',['MapObjectGuids',['../de/d25/ObjectMgr_8h.html#afa0666fc9b624916246a36dd84dda7a8',1,'ObjectMgr.h']]],
   ['mapstoredobjecttypescontainer_10',['MapStoredObjectTypesContainer',['../d7/d34/GridDefines_8h.html#ad13d154e097273b41f91b7a7e6cccac0',1,'GridDefines.h']]],
-  ['maptype_11',['maptype',['../d6/dba/namespacePlayerNameMapHolder.html#a2a540ae6cb73c9914f0253464b155227',1,'PlayerNameMapHolder::MapType'],['../da/dd8/classHashMapHolder.html#a8fa5f0aca9316901f42b2df8251c5a5d',1,'HashMapHolder::MapType']]],
+  ['maptype_11',['maptype',['../d6/dba/namespacePlayerNameMapHolder.html#a2a540ae6cb73c9914f0253464b155227',1,'PlayerNameMapHolder::MapType'],['../d8/d86/classModAuraStorage.html#af763eb5904c99c3278331fb316014987',1,'ModAuraStorage::MapType'],['../da/dd8/classHashMapHolder.html#a8fa5f0aca9316901f42b2df8251c5a5d',1,'HashMapHolder::MapType']]],
   ['markedcellsbitset_12',['MarkedCellsBitset',['../d7/db0/classMap.html#a84468baee749d0f0ac710e80363e061a',1,'Map']]],
   ['md5_13',['MD5',['../d7/dcd/namespaceAcore_1_1Crypto.html#a0e8f523857a8cf977c3aa63b40112a4d',1,'Acore::Crypto']]],
   ['member_5fciterator_14',['member_citerator',['../d0/db7/classGroup.html#acf674ef40632cc826df77bc2e0d4896f',1,'Group']]],

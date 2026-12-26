@@ -22,6 +22,7 @@ var classLootStore =
     [ "Verify", "d1/de0/classLootStore.html#afd0762a7391f530009b44bf6b4a3a3be", null ],
     [ "LootItemStorageTest", "d1/de0/classLootStore.html#aabb4ab67356b88211bccb462ff5bbb50", null ],
     [ "LootTemplateCollectItemIdsTest", "d1/de0/classLootStore.html#aa4842b8d406d71295c5bff2aaf0ab6dd", null ],
+    [ "SpellExecuteLogTest", "d1/de0/classLootStore.html#a47f9f1a42ad71c3d43abff4c56cba90d", null ],
     [ "m_entryName", "d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5", null ],
     [ "m_LootTemplates", "d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8", null ],
     [ "m_name", "d1/de0/classLootStore.html#aaae57f6cacb66f1024fa572cd6ba8003", null ],

@@ -9,6 +9,7 @@ var classTestPlayer =
     [ "SaveToDB", "d6/d8b/classTestPlayer.html#a74818d35eddf0c5ccea7693ba455cff2", null ],
     [ "SetGuidForTest", "d6/d8b/classTestPlayer.html#ac6ef6f155be6be93a8e609d6d0bc6576", null ],
     [ "SetRaceForTest", "d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964", null ],
+    [ "SetRegenTimerForTest", "d6/d8b/classTestPlayer.html#a1588f37071bf0f644433e36dec813dbb", null ],
     [ "SetSocialForTest", "d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644", null ],
     [ "SetZoneAndAreaForTest", "d6/d8b/classTestPlayer.html#a9d44e2c31835e2709ca16a76d7d83e4a", null ],
     [ "TestSelectCharmedAIGroupTarget", "d6/d8b/classTestPlayer.html#a31b19bcaa3a3006da6f7b8074c23500d", null ],

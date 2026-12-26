@@ -43,6 +43,7 @@ var classItem =
     [ "GetQueuePos", "d0/dae/classItem.html#ac2584b8ee53462d25ebdaa1b17e43997", null ],
     [ "GetRefundRecipient", "d0/dae/classItem.html#a4454e7cb77e679715735c37286c529f9", null ],
     [ "GetScriptId", "d0/dae/classItem.html#a0ae96da9ab054f0664bd3e7db0b2a06e", null ],
+    [ "GetSellPrice", "d0/dae/classItem.html#a7de7f91ec741c2ef7189de390b28a966", null ],
     [ "GetSkill", "d0/dae/classItem.html#a9287453495e250d441f16cb12f9f77f5", null ],
     [ "GetSlot", "d0/dae/classItem.html#a04019a011a5f4df849f39b413df68295", null ],
     [ "GetSpell", "d0/dae/classItem.html#a7c1091dd06ec9ad452bcd0c8eba4c025", null ],

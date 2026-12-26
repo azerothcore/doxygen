@@ -202,7 +202,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  128</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d2eb06053041c2a960482f43020c855">SMSG_QUESTUPDATE_ADD_KILL</a>, 4 * 4 + 8) {}</div>
+<div class="fragment"><div class="line"><span class="lineno">  138</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d2eb06053041c2a960482f43020c855">SMSG_QUESTUPDATE_ADD_KILL</a>, 4 * 4 + 8) {}</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba5d2eb06053041c2a960482f43020c855"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d2eb06053041c2a960482f43020c855">SMSG_QUESTUPDATE_ADD_KILL</a></div><div class="ttdeci">@ SMSG_QUESTUPDATE_ADD_KILL</div><div class="ttdef"><b>Definition</b> Opcodes.h:439</div></div>
 </div><!-- fragment -->
@@ -233,23 +233,23 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   79</span>{</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a9f7eccb75e106acd2d8a1372aa85fd4f">QuestId</a>;</div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#abc41116b77ad21277dbf88b7c904bfe7">CreatureEntry</a>;</div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a6427713c318210153964d9ee29df155b">CurrentCount</a>;</div>
-<div class="line"><span class="lineno">   83</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a0a1a4435755f778bb263ad65d305a5e9">RequiredCount</a>;</div>
-<div class="line"><span class="lineno">   84</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a00e241b298e0351d26c59ac59df3ad62">ObjectiveGuid</a>;</div>
-<div class="line"><span class="lineno">   85</span> </div>
-<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">   87</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>{</div>
+<div class="line"><span class="lineno">   87</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a9f7eccb75e106acd2d8a1372aa85fd4f">QuestId</a>;</div>
+<div class="line"><span class="lineno">   88</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#abc41116b77ad21277dbf88b7c904bfe7">CreatureEntry</a>;</div>
+<div class="line"><span class="lineno">   89</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a6427713c318210153964d9ee29df155b">CurrentCount</a>;</div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a0a1a4435755f778bb263ad65d305a5e9">RequiredCount</a>;</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a00e241b298e0351d26c59ac59df3ad62">ObjectiveGuid</a>;</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">   94</span>}</div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a00e241b298e0351d26c59ac59df3ad62"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a00e241b298e0351d26c59ac59df3ad62">WorldPackets::Quest::QuestUpdateAddKill::ObjectiveGuid</a></div><div class="ttdeci">ObjectGuid ObjectiveGuid</div><div class="ttdef"><b>Definition</b> QuestPackets.h:136</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a0a1a4435755f778bb263ad65d305a5e9"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a0a1a4435755f778bb263ad65d305a5e9">WorldPackets::Quest::QuestUpdateAddKill::RequiredCount</a></div><div class="ttdeci">uint32 RequiredCount</div><div class="ttdef"><b>Definition</b> QuestPackets.h:135</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a6427713c318210153964d9ee29df155b"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a6427713c318210153964d9ee29df155b">WorldPackets::Quest::QuestUpdateAddKill::CurrentCount</a></div><div class="ttdeci">uint32 CurrentCount</div><div class="ttdef"><b>Definition</b> QuestPackets.h:134</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a9f7eccb75e106acd2d8a1372aa85fd4f"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a9f7eccb75e106acd2d8a1372aa85fd4f">WorldPackets::Quest::QuestUpdateAddKill::QuestId</a></div><div class="ttdeci">uint32 QuestId</div><div class="ttdef"><b>Definition</b> QuestPackets.h:132</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_abc41116b77ad21277dbf88b7c904bfe7"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#abc41116b77ad21277dbf88b7c904bfe7">WorldPackets::Quest::QuestUpdateAddKill::CreatureEntry</a></div><div class="ttdeci">uint32 CreatureEntry</div><div class="ttdef"><b>Definition</b> QuestPackets.h:133</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a00e241b298e0351d26c59ac59df3ad62"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a00e241b298e0351d26c59ac59df3ad62">WorldPackets::Quest::QuestUpdateAddKill::ObjectiveGuid</a></div><div class="ttdeci">ObjectGuid ObjectiveGuid</div><div class="ttdef"><b>Definition</b> QuestPackets.h:146</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a0a1a4435755f778bb263ad65d305a5e9"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a0a1a4435755f778bb263ad65d305a5e9">WorldPackets::Quest::QuestUpdateAddKill::RequiredCount</a></div><div class="ttdeci">uint32 RequiredCount</div><div class="ttdef"><b>Definition</b> QuestPackets.h:145</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a6427713c318210153964d9ee29df155b"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a6427713c318210153964d9ee29df155b">WorldPackets::Quest::QuestUpdateAddKill::CurrentCount</a></div><div class="ttdeci">uint32 CurrentCount</div><div class="ttdef"><b>Definition</b> QuestPackets.h:144</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_a9f7eccb75e106acd2d8a1372aa85fd4f"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#a9f7eccb75e106acd2d8a1372aa85fd4f">WorldPackets::Quest::QuestUpdateAddKill::QuestId</a></div><div class="ttdeci">uint32 QuestId</div><div class="ttdef"><b>Definition</b> QuestPackets.h:142</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestUpdateAddKill_html_abc41116b77ad21277dbf88b7c904bfe7"><div class="ttname"><a href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html#abc41116b77ad21277dbf88b7c904bfe7">WorldPackets::Quest::QuestUpdateAddKill::CreatureEntry</a></div><div class="ttdeci">uint32 CreatureEntry</div><div class="ttdef"><b>Definition</b> QuestPackets.h:143</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -266,7 +266,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -282,7 +282,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -298,7 +298,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -314,7 +314,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -330,7 +330,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l02582">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02584">Player::SendQuestUpdateAddCreatureOrGo()</a>.</p>
 
 </div>
 </div>
@@ -344,7 +344,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../d4/d51/namespaceWorldPackets_1_1Quest.html">Quest</a></li><li class="navelem"><a class="el" href="../../d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html">QuestUpdateAddKill</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:59:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:28:10 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

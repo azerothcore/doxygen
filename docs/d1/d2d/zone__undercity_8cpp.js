@@ -5,6 +5,7 @@ var zone__undercity_8cpp =
     [ "npc_highborne_lamenter", "dc/d5b/classnpc__highborne__lamenter.html", "dc/d5b/classnpc__highborne__lamenter" ],
     [ "npc_highborne_lamenter::npc_highborne_lamenterAI", "dd/df4/structnpc__highborne__lamenter_1_1npc__highborne__lamenterAI.html", "dd/df4/structnpc__highborne__lamenter_1_1npc__highborne__lamenterAI" ],
     [ "LocationXYZO", "d5/d59/structLocationXYZO.html", "d5/d59/structLocationXYZO" ],
+    [ "UndercityBattleLeaderAI", "df/d9a/structUndercityBattleLeaderAI.html", "df/d9a/structUndercityBattleLeaderAI" ],
     [ "npc_varian_wrynn", "da/d2e/classnpc__varian__wrynn.html", "da/d2e/classnpc__varian__wrynn" ],
     [ "npc_varian_wrynn::npc_varian_wrynnAI", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI" ],
     [ "npc_jaina_proudmoore_bfu", "df/dde/classnpc__jaina__proudmoore__bfu.html", "df/dde/classnpc__jaina__proudmoore__bfu" ],

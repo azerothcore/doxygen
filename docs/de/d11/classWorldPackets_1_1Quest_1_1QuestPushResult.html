@@ -196,7 +196,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  109</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba74baedb07a0701b4ce635b21591bd3b0">MSG_QUEST_PUSH_RESULT</a>, 8 + 1) {}</div>
+<div class="fragment"><div class="line"><span class="lineno">  119</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba74baedb07a0701b4ce635b21591bd3b0">MSG_QUEST_PUSH_RESULT</a>, 8 + 1) {}</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba74baedb07a0701b4ce635b21591bd3b0"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba74baedb07a0701b4ce635b21591bd3b0">MSG_QUEST_PUSH_RESULT</a></div><div class="ttdeci">@ MSG_QUEST_PUSH_RESULT</div><div class="ttdef"><b>Definition</b> Opcodes.h:660</div></div>
 </div><!-- fragment -->
@@ -227,17 +227,17 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   71</span>{</div>
-<div class="line"><span class="lineno">   72</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#a449c6537a692edae94f173236d0d449e">PlayerGuid</a>;</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#af80f4138f3689721f44059a9250246f0">QuestShareMessage</a>;</div>
-<div class="line"><span class="lineno">   74</span> </div>
-<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">   76</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   78</span>{</div>
+<div class="line"><span class="lineno">   79</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#a449c6537a692edae94f173236d0d449e">PlayerGuid</a>;</div>
+<div class="line"><span class="lineno">   80</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#af80f4138f3689721f44059a9250246f0">QuestShareMessage</a>;</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">   83</span>}</div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestPushResult_html_a449c6537a692edae94f173236d0d449e"><div class="ttname"><a href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#a449c6537a692edae94f173236d0d449e">WorldPackets::Quest::QuestPushResult::PlayerGuid</a></div><div class="ttdeci">ObjectGuid PlayerGuid</div><div class="ttdef"><b>Definition</b> QuestPackets.h:113</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestPushResult_html_af80f4138f3689721f44059a9250246f0"><div class="ttname"><a href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#af80f4138f3689721f44059a9250246f0">WorldPackets::Quest::QuestPushResult::QuestShareMessage</a></div><div class="ttdeci">QuestShareMessages QuestShareMessage</div><div class="ttdef"><b>Definition</b> QuestPackets.h:114</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestPushResult_html_a449c6537a692edae94f173236d0d449e"><div class="ttname"><a href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#a449c6537a692edae94f173236d0d449e">WorldPackets::Quest::QuestPushResult::PlayerGuid</a></div><div class="ttdeci">ObjectGuid PlayerGuid</div><div class="ttdef"><b>Definition</b> QuestPackets.h:123</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Quest_1_1QuestPushResult_html_af80f4138f3689721f44059a9250246f0"><div class="ttname"><a href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html#af80f4138f3689721f44059a9250246f0">WorldPackets::Quest::QuestPushResult::QuestShareMessage</a></div><div class="ttdeci">QuestShareMessages QuestShareMessage</div><div class="ttdef"><b>Definition</b> QuestPackets.h:124</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00605">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02560">Player::SendPushToPartyResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00615">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02562">Player::SendPushToPartyResponse()</a>.</p>
 
 </div>
 </div>
@@ -254,7 +254,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00605">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02560">Player::SendPushToPartyResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00615">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02562">Player::SendPushToPartyResponse()</a>.</p>
 
 </div>
 </div>
@@ -270,7 +270,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00605">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02560">Player::SendPushToPartyResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00615">WorldSession::HandleQuestPushResult()</a>, and <a class="el" href="../../#l02562">Player::SendPushToPartyResponse()</a>.</p>
 
 </div>
 </div>
@@ -284,7 +284,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../d4/d51/namespaceWorldPackets_1_1Quest.html">Quest</a></li><li class="navelem"><a class="el" href="../../de/d11/classWorldPackets_1_1Quest_1_1QuestPushResult.html">QuestPushResult</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:59:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:28:10 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

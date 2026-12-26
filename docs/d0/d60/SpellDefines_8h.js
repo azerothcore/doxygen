@@ -124,5 +124,6 @@ var SpellDefines_8h =
       [ "TRIGGERED_IGNORE_EFFECTS", "d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967a9b41f97133cb0567e7172389d180802a", null ],
       [ "TRIGGERED_DONT_ENTER_COMBAT", "d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967aa73760f10887e269452a3b2b83b4942f", null ],
       [ "TRIGGERED_FULL_DEBUG_MASK", "d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ae56afe6cdde091634a44db41be4e621f", null ]
-    ] ]
+    ] ],
+    [ "CLIENT_PERIODIC_TRIGGER_CAST_FLAGS", "d0/d60/SpellDefines_8h.html#a8d57efa1d05fa06a93458807585c8ac5", null ]
 ];

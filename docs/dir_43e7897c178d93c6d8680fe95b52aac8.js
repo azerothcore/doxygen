@@ -1,6 +1,7 @@
 var dir_43e7897c178d93c6d8680fe95b52aac8 =
 [
     [ "AttackerStatePacketTest.cpp", "dd/df0/AttackerStatePacketTest_8cpp.html", "dd/df0/AttackerStatePacketTest_8cpp" ],
+    [ "AutoRepeatCancelTest.cpp", "d3/d39/AutoRepeatCancelTest_8cpp.html", "d3/d39/AutoRepeatCancelTest_8cpp" ],
     [ "CombatManagerTest.cpp", "d4/dad/CombatManagerTest_8cpp.html", null ],
     [ "CombatStateSignalsTest.cpp", "d9/d40/CombatStateSignalsTest_8cpp.html", "d9/d40/CombatStateSignalsTest_8cpp" ],
     [ "CreatureAttackingFlagTest.cpp", "de/d7d/CreatureAttackingFlagTest_8cpp.html", "de/d7d/CreatureAttackingFlagTest_8cpp" ],
@@ -11,6 +12,7 @@ var dir_43e7897c178d93c6d8680fe95b52aac8 =
     [ "DuelEndCombatTest.cpp", "d6/dc1/DuelEndCombatTest_8cpp.html", "d6/dc1/DuelEndCombatTest_8cpp" ],
     [ "DuelValidationTest.cpp", "dd/d04/DuelValidationTest_8cpp.html", "dd/d04/DuelValidationTest_8cpp" ],
     [ "MeleeRageGainTest.cpp", "d7/da8/MeleeRageGainTest_8cpp.html", "d7/da8/MeleeRageGainTest_8cpp" ],
+    [ "NextMeleeSwingTest.cpp", "df/ddf/NextMeleeSwingTest_8cpp.html", "df/ddf/NextMeleeSwingTest_8cpp" ],
     [ "OffhandSwingFacingTest.cpp", "d8/df6/OffhandSwingFacingTest_8cpp.html", "d8/df6/OffhandSwingFacingTest_8cpp" ],
     [ "PartyKillLogTest.cpp", "d0/d5b/PartyKillLogTest_8cpp.html", "d0/d5b/PartyKillLogTest_8cpp" ],
     [ "PeriodicEnergizeThreatTest.cpp", "d6/d24/PeriodicEnergizeThreatTest_8cpp.html", "d6/d24/PeriodicEnergizeThreatTest_8cpp" ],

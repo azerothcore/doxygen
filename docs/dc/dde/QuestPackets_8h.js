@@ -4,6 +4,7 @@ var QuestPackets_8h =
     [ "WorldPackets::Quest::QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete" ],
     [ "WorldPackets::Quest::QuestGiverQuestComplete", "dc/dae/classWorldPackets_1_1Quest_1_1QuestGiverQuestComplete.html", "dc/dae/classWorldPackets_1_1Quest_1_1QuestGiverQuestComplete" ],
     [ "WorldPackets::Quest::QuestGiverQuestFailed", "d3/df2/classWorldPackets_1_1Quest_1_1QuestGiverQuestFailed.html", "d3/df2/classWorldPackets_1_1Quest_1_1QuestGiverQuestFailed" ],
+    [ "WorldPackets::Quest::QuestUpdateFailed", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed.html", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed" ],
     [ "WorldPackets::Quest::QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer" ],
     [ "WorldPackets::Quest::QuestGiverQuestInvalid", "d6/da9/classWorldPackets_1_1Quest_1_1QuestGiverQuestInvalid.html", "d6/da9/classWorldPackets_1_1Quest_1_1QuestGiverQuestInvalid" ],
     [ "WorldPackets::Quest::QuestConfirmAccept", "d8/ddc/classWorldPackets_1_1Quest_1_1QuestConfirmAccept.html", "d8/ddc/classWorldPackets_1_1Quest_1_1QuestConfirmAccept" ],

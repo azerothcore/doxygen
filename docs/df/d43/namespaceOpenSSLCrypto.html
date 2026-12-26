@@ -140,15 +140,12 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Needs to be called after threads using openssl are despawned. </p>
-<div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
-<div class="line"><span class="lineno">   52</span>    OSSL_PROVIDER_unload(<a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#a81b4206923925a193dca5c3acd946bc2">LegacyProvider</a>);</div>
-<div class="line"><span class="lineno">   53</span>    OSSL_PROVIDER_unload(<a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a>);</div>
-<div class="line"><span class="lineno">   54</span>    OSSL_PROVIDER_set_default_search_path(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">   55</span>}</div>
-<div class="ttc" id="aOpenSSLCrypto_8cpp_html_a81b4206923925a193dca5c3acd946bc2"><div class="ttname"><a href="../../d7/d38/OpenSSLCrypto_8cpp.html#a81b4206923925a193dca5c3acd946bc2">LegacyProvider</a></div><div class="ttdeci">OSSL_PROVIDER * LegacyProvider</div><div class="ttdef"><b>Definition</b> OpenSSLCrypto.cpp:22</div></div>
-<div class="ttc" id="aOpenSSLCrypto_8cpp_html_ab217c6bb86b0f962ea820f3ffe079708"><div class="ttname"><a href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a></div><div class="ttdeci">OSSL_PROVIDER * DefaultProvider</div><div class="ttdef"><b>Definition</b> OpenSSLCrypto.cpp:23</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>{</div>
+<div class="line"><span class="lineno">   31</span>    OSSL_PROVIDER_unload(<a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a>);</div>
+<div class="line"><span class="lineno">   32</span>}</div>
+<div class="ttc" id="aOpenSSLCrypto_8cpp_html_ab217c6bb86b0f962ea820f3ffe079708"><div class="ttname"><a href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a></div><div class="ttdeci">OSSL_PROVIDER * DefaultProvider</div><div class="ttdef"><b>Definition</b> OpenSSLCrypto.cpp:22</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00023">DefaultProvider</a>, and <a class="el" href="../../#l00022">LegacyProvider</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00022">DefaultProvider</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00070">main()</a>.</p>
 
@@ -170,16 +167,11 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Needs to be called before threads using openssl are spawned. </p>
-<div class="fragment"><div class="line"><span class="lineno">   42</span>{</div>
-<div class="line"><span class="lineno">   43</span><span class="preprocessor">#if AC_PLATFORM == AC_PLATFORM_WINDOWS</span></div>
-<div class="line"><span class="lineno">   44</span>    <a class="code hl_function" href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab801d0877d7ea0652bb6f94fb17842e4">SetupLibrariesForWindows</a>();</div>
-<div class="line"><span class="lineno">   45</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">   46</span>    <a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#a81b4206923925a193dca5c3acd946bc2">LegacyProvider</a> = OSSL_PROVIDER_load(<span class="keyword">nullptr</span>, <span class="stringliteral">&quot;legacy&quot;</span>);</div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a> = OSSL_PROVIDER_load(<span class="keyword">nullptr</span>, <span class="stringliteral">&quot;default&quot;</span>);</div>
-<div class="line"><span class="lineno">   48</span>}</div>
-<div class="ttc" id="aOpenSSLCrypto_8cpp_html_ab801d0877d7ea0652bb6f94fb17842e4"><div class="ttname"><a href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab801d0877d7ea0652bb6f94fb17842e4">SetupLibrariesForWindows</a></div><div class="ttdeci">void SetupLibrariesForWindows()</div><div class="ttdef"><b>Definition</b> OpenSSLCrypto.cpp:29</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
+<div class="line"><span class="lineno">   26</span>    <a class="code hl_variable" href="../../d7/d38/OpenSSLCrypto_8cpp.html#ab217c6bb86b0f962ea820f3ffe079708">DefaultProvider</a> = OSSL_PROVIDER_load(<span class="keyword">nullptr</span>, <span class="stringliteral">&quot;default&quot;</span>);</div>
+<div class="line"><span class="lineno">   27</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00023">DefaultProvider</a>, <a class="el" href="../../#l00022">LegacyProvider</a>, and <a class="el" href="../../#l00029">SetupLibrariesForWindows()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00022">DefaultProvider</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00070">main()</a>.</p>
 
@@ -191,7 +183,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../df/d43/namespaceOpenSSLCrypto.html">OpenSSLCrypto</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:59:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:28:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

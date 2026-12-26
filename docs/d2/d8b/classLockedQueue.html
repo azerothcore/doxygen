@@ -108,6 +108,7 @@ $(document).ready(function(){initNavTree('d2/d8b/classLockedQueue.html','../../'
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="../../d5/dd8/classLockedQueue-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">LockedQueue&lt; T, StorageType &gt; Class Template Reference</div></div>
@@ -154,6 +155,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa57d3a3964071fd3e0ba6b7840041c65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the item at the front of the queue.  <br /></td></tr>
 <tr class="separator:aa57d3a3964071fd3e0ba6b7840041c65"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a50bbb61f7db633cfd54672404d985d45" id="r_a50bbb61f7db633cfd54672404d985d45"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a50bbb61f7db633cfd54672404d985d45">nextLocked</a> (T &amp;result)</td></tr>
+<tr class="separator:a50bbb61f7db633cfd54672404d985d45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a407fce2b7270c4ea3b8e22018bc70221" id="r_a407fce2b7270c4ea3b8e22018bc70221"><td class="memTemplParams" colspan="2">template&lt;class Checker &gt; </td></tr>
+<tr class="memitem:a407fce2b7270c4ea3b8e22018bc70221"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a407fce2b7270c4ea3b8e22018bc70221">nextLocked</a> (T &amp;result, Checker &amp;check)</td></tr>
+<tr class="separator:a407fce2b7270c4ea3b8e22018bc70221"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a64be27c5d4ab7cc4a8c559dd6e1d4ebb" id="r_a64be27c5d4ab7cc4a8c559dd6e1d4ebb"><td class="memItemLeft" align="right" valign="top">std::mutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a></td></tr>
@@ -162,6 +171,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a175454f5bf20f3a312d83e2dd5fc5d7c" id="r_a175454f5bf20f3a312d83e2dd5fc5d7c"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">_canceled</a> {false}</td></tr>
 <tr class="memdesc:a175454f5bf20f3a312d83e2dd5fc5d7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag indicating if the queue is canceled.  <br /></td></tr>
 <tr class="separator:a175454f5bf20f3a312d83e2dd5fc5d7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a315121b07de0eec5250777b2d95a5782" id="r_a315121b07de0eec5250777b2d95a5782"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a> {false}</td></tr>
+<tr class="memdesc:a315121b07de0eec5250777b2d95a5782"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fast-path flag mirroring !_queue.<a class="el" href="../../d2/d8b/classLockedQueue.html#a8d62ae6a4bb93f89816714ccbb519753" title="Checks if the queue is empty.">empty()</a>  <br /></td></tr>
+<tr class="separator:a315121b07de0eec5250777b2d95a5782"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a55ced2abb0a6dd64554597347b61ebf1" id="r_a55ced2abb0a6dd64554597347b61ebf1"><td class="memItemLeft" align="right" valign="top">StorageType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a></td></tr>
 <tr class="memdesc:a55ced2abb0a6dd64554597347b61ebf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Storage container for the queue.  <br /></td></tr>
 <tr class="separator:a55ced2abb0a6dd64554597347b61ebf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -261,16 +273,18 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><span class="lineno">   53</span>    {</div>
-<div class="line"><span class="lineno">   54</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">   55</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.push_back(std::move(item));</div>
-<div class="line"><span class="lineno">   56</span>    }</div>
-<div class="ttc" id="aclassLockedQueue_html_a55ced2abb0a6dd64554597347b61ebf1"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">LockedQueue::_queue</a></div><div class="ttdeci">StorageType _queue</div><div class="ttdoc">Storage container for the queue.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:33</div></div>
-<div class="ttc" id="aclassLockedQueue_html_a64be27c5d4ab7cc4a8c559dd6e1d4ebb"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">LockedQueue::_lock</a></div><div class="ttdeci">std::mutex _lock</div><div class="ttdoc">Mutex to protect access to the queue.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:29</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   87</span>    {</div>
+<div class="line"><span class="lineno">   88</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">   89</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.push_back(std::move(item));</div>
+<div class="line"><span class="lineno">   90</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(<span class="keyword">true</span>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">   91</span>    }</div>
+<div class="ttc" id="aclassLockedQueue_html_a315121b07de0eec5250777b2d95a5782"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">LockedQueue::_hasItems</a></div><div class="ttdeci">std::atomic&lt; bool &gt; _hasItems</div><div class="ttdoc">Fast-path flag mirroring !_queue.empty()</div><div class="ttdef"><b>Definition</b> LockedQueue.h:33</div></div>
+<div class="ttc" id="aclassLockedQueue_html_a55ced2abb0a6dd64554597347b61ebf1"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">LockedQueue::_queue</a></div><div class="ttdeci">StorageType _queue</div><div class="ttdoc">Storage container for the queue.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:35</div></div>
+<div class="ttc" id="aclassLockedQueue_html_a64be27c5d4ab7cc4a8c559dd6e1d4ebb"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">LockedQueue::_lock</a></div><div class="ttdeci">std::mutex _lock</div><div class="ttdoc">Mutex to protect access to the queue.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:30</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00040">AuctionHouseWorkerThread::AddAuctionSearchUpdateToQueue()</a>, <a class="el" href="../../#l00259">WorldSessionMgr::AddSession()</a>, <a class="el" href="../../#l00233">World::QueueCliCommand()</a>, and <a class="el" href="../../#l00375">WorldSession::QueuePacket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00040">AuctionHouseWorkerThread::AddAuctionSearchUpdateToQueue()</a>, <a class="el" href="../../#l00259">WorldSessionMgr::AddSession()</a>, <a class="el" href="../../#l00233">World::QueueCliCommand()</a>, <a class="el" href="../../#l00375">WorldSession::QueuePacket()</a>, <a class="el" href="../../#l00264">TEST()</a>, <a class="el" href="../../#l00133">TEST()</a>, <a class="el" href="../../#l00349">TEST()</a>, <a class="el" href="../../#l00280">TEST()</a>, <a class="el" href="../../#l00219">TEST()</a>, <a class="el" href="../../#l00245">TEST()</a>, and <a class="el" href="../../#l00163">TEST()</a>.</p>
 
 </div>
 </div>
@@ -300,12 +314,14 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 </div><div class="memdoc">
 
 <p>Cancels the queue, preventing further processing of items. </p>
-<div class="fragment"><div class="line"><span class="lineno">  131</span>    {</div>
-<div class="line"><span class="lineno">  132</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">_canceled</a>.store(<span class="keyword">true</span>, std::memory_order_release);</div>
-<div class="line"><span class="lineno">  133</span>    }</div>
-<div class="ttc" id="aclassLockedQueue_html_a175454f5bf20f3a312d83e2dd5fc5d7c"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">LockedQueue::_canceled</a></div><div class="ttdeci">std::atomic&lt; bool &gt; _canceled</div><div class="ttdoc">Flag indicating if the queue is canceled.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:31</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  164</span>    {</div>
+<div class="line"><span class="lineno">  165</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">_canceled</a>.store(<span class="keyword">true</span>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">  166</span>    }</div>
+<div class="ttc" id="aclassLockedQueue_html_a175454f5bf20f3a312d83e2dd5fc5d7c"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">LockedQueue::_canceled</a></div><div class="ttdeci">std::atomic&lt; bool &gt; _canceled</div><div class="ttdoc">Flag indicating if the queue is canceled.</div><div class="ttdef"><b>Definition</b> LockedQueue.h:32</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00031">LockedQueue&lt; T, StorageType &gt;::_canceled</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">LockedQueue&lt; T, StorageType &gt;::_canceled</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00264">TEST()</a>.</p>
 
 </div>
 </div>
@@ -336,11 +352,13 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 
 <p>Checks if the queue has been canceled. </p>
 <dl class="section return"><dt>Returns</dt><dd>true if the queue is canceled, false otherwise. </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
-<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">_canceled</a>.load(std::memory_order_acquire);</div>
-<div class="line"><span class="lineno">  143</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  174</span>    {</div>
+<div class="line"><span class="lineno">  175</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a175454f5bf20f3a312d83e2dd5fc5d7c">_canceled</a>.load(std::memory_order_acquire);</div>
+<div class="line"><span class="lineno">  176</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00031">LockedQueue&lt; T, StorageType &gt;::_canceled</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">LockedQueue&lt; T, StorageType &gt;::_canceled</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00264">TEST()</a>, and <a class="el" href="../../#l00119">TEST()</a>.</p>
 
 </div>
 </div>
@@ -371,12 +389,13 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 
 <p>Checks if the queue is empty. </p>
 <dl class="section return"><dt>Returns</dt><dd>true if the queue is empty, false otherwise. </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno">  151</span>    {</div>
-<div class="line"><span class="lineno">  152</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty();</div>
-<div class="line"><span class="lineno">  154</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>    {</div>
+<div class="line"><span class="lineno">  185</span>        <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.load(std::memory_order_acquire);</div>
+<div class="line"><span class="lineno">  186</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00264">TEST()</a>, <a class="el" href="../../#l00133">TEST()</a>, <a class="el" href="../../#l00119">TEST()</a>, <a class="el" href="../../#l00349">TEST()</a>, <a class="el" href="../../#l00280">TEST()</a>, <a class="el" href="../../#l00219">TEST()</a>, <a class="el" href="../../#l00245">TEST()</a>, <a class="el" href="../../#l00163">TEST()</a>, and <a class="el" href="../../#l00193">TEST()</a>.</p>
 
 </div>
 </div>
@@ -414,21 +433,17 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if an item was retrieved and removed, false if the queue is empty. </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
-<div class="line"><span class="lineno">   79</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
-<div class="line"><span class="lineno">   81</span>        {</div>
-<div class="line"><span class="lineno">   82</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   83</span>        }</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>        result = std::move(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front());</div>
-<div class="line"><span class="lineno">   86</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   88</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>    {</div>
+<div class="line"><span class="lineno">  127</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.load(std::memory_order_acquire))</div>
+<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  129</span> </div>
+<div class="line"><span class="lineno">  130</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d2/d8b/classLockedQueue.html#a50bbb61f7db633cfd54672404d985d45">nextLocked</a>(result);</div>
+<div class="line"><span class="lineno">  131</span>    }</div>
+<div class="ttc" id="aclassLockedQueue_html_a50bbb61f7db633cfd54672404d985d45"><div class="ttname"><a href="../../d2/d8b/classLockedQueue.html#a50bbb61f7db633cfd54672404d985d45">LockedQueue::nextLocked</a></div><div class="ttdeci">bool nextLocked(T &amp;result)</div><div class="ttdef"><b>Definition</b> LockedQueue.h:37</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, and <a class="el" href="../../#l00037">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01922">WorldSession::NextQueuedPacket()</a>, <a class="el" href="../../#l01736">World::ProcessCliCommands()</a>, <a class="el" href="../../#l00056">AuctionHouseWorkerThread::ProcessSearchUpdates()</a>, <a class="el" href="../../#l00562">WorldSession::Update()</a>, <a class="el" href="../../#l00094">WorldSessionMgr::UpdateSessions()</a>, <a class="el" href="../../#l00142">World::~World()</a>, and <a class="el" href="../../#l00171">WorldSession::~WorldSession()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01921">WorldSession::NextQueuedPacket()</a>, <a class="el" href="../../#l01736">World::ProcessCliCommands()</a>, <a class="el" href="../../#l00056">AuctionHouseWorkerThread::ProcessSearchUpdates()</a>, <a class="el" href="../../#l00264">TEST()</a>, <a class="el" href="../../#l00133">TEST()</a>, <a class="el" href="../../#l00119">TEST()</a>, <a class="el" href="../../#l00349">TEST()</a>, <a class="el" href="../../#l00280">TEST()</a>, <a class="el" href="../../#l00219">TEST()</a>, <a class="el" href="../../#l00245">TEST()</a>, <a class="el" href="../../#l00163">TEST()</a>, <a class="el" href="../../#l00193">TEST()</a>, <a class="el" href="../../#l00562">WorldSession::Update()</a>, <a class="el" href="../../#l00094">WorldSessionMgr::UpdateSessions()</a>, <a class="el" href="../../#l00142">World::~World()</a>, and <a class="el" href="../../#l00171">WorldSession::~WorldSession()</a>.</p>
 
 </div>
 </div>
@@ -479,24 +494,115 @@ template&lt;class Checker &gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if an item was retrieved, checked, and removed; false otherwise. </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno">   99</span>    {</div>
-<div class="line"><span class="lineno">  100</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
-<div class="line"><span class="lineno">  102</span>        {</div>
-<div class="line"><span class="lineno">  103</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  104</span>        }</div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>        result = std::move(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front());</div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (!check.Process(result))</div>
-<div class="line"><span class="lineno">  108</span>        {</div>
-<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  110</span>        }</div>
-<div class="line"><span class="lineno">  111</span> </div>
-<div class="line"><span class="lineno">  112</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
-<div class="line"><span class="lineno">  113</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  114</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  142</span>    {</div>
+<div class="line"><span class="lineno">  143</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.load(std::memory_order_acquire))</div>
+<div class="line"><span class="lineno">  144</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d2/d8b/classLockedQueue.html#a50bbb61f7db633cfd54672404d985d45">nextLocked</a>(result, check);</div>
+<div class="line"><span class="lineno">  147</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, and <a class="el" href="../../#l00037">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>.</p>
+
+</div>
+</div>
+<a id="a50bbb61f7db633cfd54672404d985d45" name="a50bbb61f7db633cfd54672404d985d45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50bbb61f7db633cfd54672404d985d45">&#9670;&#160;</a></span>nextLocked() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d2/d8b/classLockedQueue.html">LockedQueue</a>&lt; T, StorageType &gt;::nextLocked </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&#160;</td>
+          <td class="paramname"><em>result</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   38</span>    {</div>
+<div class="line"><span class="lineno">   39</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">   40</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
+<div class="line"><span class="lineno">   41</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>        result = std::move(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front());</div>
+<div class="line"><span class="lineno">   44</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
+<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
+<div class="line"><span class="lineno">   46</span>            <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(<span class="keyword">false</span>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   49</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00125">LockedQueue&lt; T, StorageType &gt;::next()</a>, and <a class="el" href="../../#l00141">LockedQueue&lt; T, StorageType &gt;::next()</a>.</p>
+
+</div>
+</div>
+<a id="a407fce2b7270c4ea3b8e22018bc70221" name="a407fce2b7270c4ea3b8e22018bc70221"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a407fce2b7270c4ea3b8e22018bc70221">&#9670;&#160;</a></span>nextLocked() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
+<div class="memtemplate">
+template&lt;class Checker &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d2/d8b/classLockedQueue.html">LockedQueue</a>&lt; T, StorageType &gt;::nextLocked </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&#160;</td>
+          <td class="paramname"><em>result</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Checker &amp;&#160;</td>
+          <td class="paramname"><em>check</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   53</span>    {</div>
+<div class="line"><span class="lineno">   54</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
+<div class="line"><span class="lineno">   56</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>        result = std::move(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front());</div>
+<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">if</span> (!check.Process(result))</div>
+<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
+<div class="line"><span class="lineno">   64</span>            <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(<span class="keyword">false</span>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   67</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
 
 </div>
 </div>
@@ -527,12 +633,14 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 
 <p>Peeks at the top of the queue without removing it. </p>
 <dl class="section return"><dt>Returns</dt><dd>A reference to the item at the front of the queue, assuming there's an item in the queue (as per previous implementation) </dd></dl>
-<div class="fragment"><div class="line"><span class="lineno">  122</span>    {</div>
-<div class="line"><span class="lineno">  123</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front();</div>
-<div class="line"><span class="lineno">  125</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  155</span>    {</div>
+<div class="line"><span class="lineno">  156</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.front();</div>
+<div class="line"><span class="lineno">  158</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00133">TEST()</a>, <a class="el" href="../../#l00219">TEST()</a>, and <a class="el" href="../../#l00245">TEST()</a>.</p>
 
 </div>
 </div>
@@ -562,12 +670,16 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 </div><div class="memdoc">
 
 <p>Removes the item at the front of the queue. </p>
-<div class="fragment"><div class="line"><span class="lineno">  160</span>    {</div>
-<div class="line"><span class="lineno">  161</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">  162</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
-<div class="line"><span class="lineno">  163</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  192</span>    {</div>
+<div class="line"><span class="lineno">  193</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">  194</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.pop_front();</div>
+<div class="line"><span class="lineno">  195</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty())</div>
+<div class="line"><span class="lineno">  196</span>            <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(<span class="keyword">false</span>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">  197</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00245">TEST()</a>.</p>
 
 </div>
 </div>
@@ -617,14 +729,27 @@ template&lt;class Iterator &gt; </div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>    {</div>
-<div class="line"><span class="lineno">   67</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
-<div class="line"><span class="lineno">   68</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.insert(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.begin(), begin, end);</div>
-<div class="line"><span class="lineno">   69</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  101</span>    {</div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">if</span> (begin == end)</div>
+<div class="line"><span class="lineno">  103</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb">_lock</a>);</div>
+<div class="line"><span class="lineno">  106</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  107</span>        {</div>
+<div class="line"><span class="lineno">  108</span>            <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.insert(<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.begin(), begin, end);</div>
+<div class="line"><span class="lineno">  109</span>        }</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  111</span>        {</div>
+<div class="line"><span class="lineno">  112</span>            <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(!<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty(), std::memory_order_release);</div>
+<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">throw</span>;</div>
+<div class="line"><span class="lineno">  114</span>        }</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>        <a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">_hasItems</a>.store(!<a class="code hl_variable" href="../../d2/d8b/classLockedQueue.html#a55ced2abb0a6dd64554597347b61ebf1">_queue</a>.empty(), std::memory_order_release);</div>
+<div class="line"><span class="lineno">  117</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00029">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">LockedQueue&lt; T, StorageType &gt;::_hasItems</a>, <a class="el" href="../../#l00030">LockedQueue&lt; T, StorageType &gt;::_lock</a>, and <a class="el" href="../../#l00035">LockedQueue&lt; T, StorageType &gt;::_queue</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00447">WorldSession::FlushDeferredFarTeleportPackets()</a>, and <a class="el" href="../../#l00562">WorldSession::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00447">WorldSession::FlushDeferredFarTeleportPackets()</a>, <a class="el" href="../../#l00163">TEST()</a>, <a class="el" href="../../#l00193">TEST()</a>, and <a class="el" href="../../#l00562">WorldSession::Update()</a>.</p>
 
 </div>
 </div>
@@ -652,9 +777,38 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 </div><div class="memdoc">
 
 <p>Flag indicating if the queue is canceled. </p>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{<span class="keyword">false</span>}; </div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{<span class="keyword">false</span>}; </div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00130">LockedQueue&lt; T, StorageType &gt;::cancel()</a>, and <a class="el" href="../../#l00140">LockedQueue&lt; T, StorageType &gt;::cancelled()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00163">LockedQueue&lt; T, StorageType &gt;::cancel()</a>, and <a class="el" href="../../#l00173">LockedQueue&lt; T, StorageType &gt;::cancelled()</a>.</p>
+
+</div>
+</div>
+<a id="a315121b07de0eec5250777b2d95a5782" name="a315121b07de0eec5250777b2d95a5782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a315121b07de0eec5250777b2d95a5782">&#9670;&#160;</a></span>_hasItems</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;bool&gt; <a class="el" href="../../d2/d8b/classLockedQueue.html">LockedQueue</a>&lt; T, StorageType &gt;::_hasItems {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fast-path flag mirroring !_queue.<a class="el" href="../../d2/d8b/classLockedQueue.html#a8d62ae6a4bb93f89816714ccbb519753" title="Checks if the queue is empty.">empty()</a> </p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>{<span class="keyword">false</span>}; </div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00086">LockedQueue&lt; T, StorageType &gt;::add()</a>, <a class="el" href="../../#l00183">LockedQueue&lt; T, StorageType &gt;::empty()</a>, <a class="el" href="../../#l00125">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00141">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00037">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00052">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00191">LockedQueue&lt; T, StorageType &gt;::pop_front()</a>, and <a class="el" href="../../#l00100">LockedQueue&lt; T, StorageType &gt;::readd()</a>.</p>
 
 </div>
 </div>
@@ -682,7 +836,7 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 
 <p>Mutex to protect access to the queue. </p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">LockedQueue&lt; T, StorageType &gt;::add()</a>, <a class="el" href="../../#l00150">LockedQueue&lt; T, StorageType &gt;::empty()</a>, <a class="el" href="../../#l00077">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00098">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00121">LockedQueue&lt; T, StorageType &gt;::peek()</a>, <a class="el" href="../../#l00159">LockedQueue&lt; T, StorageType &gt;::pop_front()</a>, and <a class="el" href="../../#l00065">LockedQueue&lt; T, StorageType &gt;::readd()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00086">LockedQueue&lt; T, StorageType &gt;::add()</a>, <a class="el" href="../../#l00037">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00052">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00154">LockedQueue&lt; T, StorageType &gt;::peek()</a>, <a class="el" href="../../#l00191">LockedQueue&lt; T, StorageType &gt;::pop_front()</a>, and <a class="el" href="../../#l00100">LockedQueue&lt; T, StorageType &gt;::readd()</a>.</p>
 
 </div>
 </div>
@@ -710,7 +864,7 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 
 <p>Storage container for the queue. </p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00052">LockedQueue&lt; T, StorageType &gt;::add()</a>, <a class="el" href="../../#l00150">LockedQueue&lt; T, StorageType &gt;::empty()</a>, <a class="el" href="../../#l00077">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00098">LockedQueue&lt; T, StorageType &gt;::next()</a>, <a class="el" href="../../#l00121">LockedQueue&lt; T, StorageType &gt;::peek()</a>, <a class="el" href="../../#l00159">LockedQueue&lt; T, StorageType &gt;::pop_front()</a>, and <a class="el" href="../../#l00065">LockedQueue&lt; T, StorageType &gt;::readd()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00086">LockedQueue&lt; T, StorageType &gt;::add()</a>, <a class="el" href="../../#l00037">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00052">LockedQueue&lt; T, StorageType &gt;::nextLocked()</a>, <a class="el" href="../../#l00154">LockedQueue&lt; T, StorageType &gt;::peek()</a>, <a class="el" href="../../#l00191">LockedQueue&lt; T, StorageType &gt;::pop_front()</a>, and <a class="el" href="../../#l00100">LockedQueue&lt; T, StorageType &gt;::readd()</a>.</p>
 
 </div>
 </div>
@@ -723,7 +877,7 @@ template&lt;class T , typename StorageType  = std::deque&lt;T&gt;&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d2/d8b/classLockedQueue.html">LockedQueue</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 12:59:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Dec 26 2026 12:27:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

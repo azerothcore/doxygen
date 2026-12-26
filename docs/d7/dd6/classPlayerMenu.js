@@ -13,7 +13,7 @@ var classPlayerMenu =
     [ "SendGossipMenu", "d7/dd6/classPlayerMenu.html#a78a00a19e9e55fe5582dd70183b01e8b", null ],
     [ "SendPointOfInterest", "d7/dd6/classPlayerMenu.html#a192c3c40d28b331851fb36a8c936bde3", null ],
     [ "SendQuestGiverOfferReward", "d7/dd6/classPlayerMenu.html#afc3d8fc9f8fd2f20ea0068b101d90f91", null ],
-    [ "SendQuestGiverQuestDetails", "d7/dd6/classPlayerMenu.html#a3961687838852446af0db40d6458fb41", null ],
+    [ "SendQuestGiverQuestDetails", "d7/dd6/classPlayerMenu.html#a81f9a7b148d72b5924c01f07057ac8ea", null ],
     [ "SendQuestGiverQuestList", "d7/dd6/classPlayerMenu.html#a1995bf53009911627fbbcb20049a1fbf", null ],
     [ "SendQuestGiverRequestItems", "d7/dd6/classPlayerMenu.html#a61a5f8d9b8b9c4baa511028884011f89", null ],
     [ "SendQuestGiverStatus", "d7/dd6/classPlayerMenu.html#a873a174b6ef46140ff8d8acf0c683ffb", null ],

@@ -16,5 +16,6 @@ var namespaceWorldPackets_1_1Quest =
     [ "QuestUpdateAddKill", "d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill.html", "d9/dda/classWorldPackets_1_1Quest_1_1QuestUpdateAddKill" ],
     [ "QuestUpdateAddPvPKill", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill.html", "d4/d08/classWorldPackets_1_1Quest_1_1QuestUpdateAddPvPKill" ],
     [ "QuestUpdateComplete", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete.html", "d9/d29/classWorldPackets_1_1Quest_1_1QuestUpdateComplete" ],
+    [ "QuestUpdateFailed", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed.html", "d9/df5/classWorldPackets_1_1Quest_1_1QuestUpdateFailed" ],
     [ "QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer" ]
 ];

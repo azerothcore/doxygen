@@ -9,7 +9,6 @@ var structnpc__varian__wrynn_1_1npc__varian__wrynnAI =
     [ "SpawnWave", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#ab02d388ee5ee549b4a23a12ddbca6799", null ],
     [ "SummonedCreatureDies", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#aab3c4436f79e3293b78f5ecb0abbf604", null ],
     [ "UpdateAI", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#abc90f62951ede3792dd2ea2d1794a040", null ],
-    [ "UpdateWorldState", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#a0f0948edb85f45cbd12faec72c23b129", null ],
     [ "WaypointReached", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#ae8a2cbcffcfbf27d00fcfc6999b74b36", null ],
     [ "WaypointReached", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#a0d1122895c25211ca4c71cb651f13cef", null ],
     [ "_events", "d3/dcf/structnpc__varian__wrynn_1_1npc__varian__wrynnAI.html#a93929fbbd33d7e95c95d93df87da4e32", null ],
