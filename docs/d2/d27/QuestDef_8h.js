@@ -96,7 +96,8 @@ var QuestDef_8h =
       [ "QUEST_SPECIAL_FLAGS_SPEAKTO", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaae331a9f2b83cc198f7bdd130fc3c8d8", null ],
       [ "QUEST_SPECIAL_FLAGS_KILL", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27", null ],
       [ "QUEST_SPECIAL_FLAGS_TIMED", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab", null ],
-      [ "QUEST_SPECIAL_FLAGS_PLAYER_KILL", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335", null ]
+      [ "QUEST_SPECIAL_FLAGS_PLAYER_KILL", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335", null ],
+      [ "QUEST_SPECIAL_FLAGS_COMPLETED_AT_START", "d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f", null ]
     ] ],
     [ "QuestStatus", "d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8", [
       [ "QUEST_STATUS_NONE", "d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8abefdf5f7417012e5d2adedf1dc155f28", null ],

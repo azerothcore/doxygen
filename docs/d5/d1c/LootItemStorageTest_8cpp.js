@@ -5,7 +5,9 @@ var LootItemStorageTest_8cpp =
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#ad0c5f0b785eb4d7f9f6f8737c1df5866", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a8eff0b181291e7504d256ff30a351825", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a842555f4a2883c7a7e219e01ce2b432a", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a81eb1e76f3ba188ec4edd9c86b5862b7", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a39d61f9f2a0409c487604114d9cb7a2d", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#aa240118b8a42159a8ec352735a2238cd", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a33630de3d45e7465af0fdb55a90391e8", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#abc7e208fd4bda8306a0938cef44ce217", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#ad9c9fc9c33eedc4d9781c8620485004a", null ],
@@ -13,6 +15,9 @@ var LootItemStorageTest_8cpp =
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a1240230124a98092115496ab4a81bf5f", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a692f8fcfcd5daca2ff29596d306b1415", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a5c6cd418757445973422c11b24511b03", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a8b314265d60f2bf9797ea14ecb4c8e9d", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#adcfe9433ce1df60963f1b06e4a07fa92", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a4bd438fce2dcc4abc428d608600a6952", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a25c973164ebcac6674e309b209f5bba8", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a1cdb7c271f30b6209a7ebe977f0e2366", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#af6dfaad24011f9583707143d8b9e5513", null ],
@@ -22,5 +27,6 @@ var LootItemStorageTest_8cpp =
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#ab295f5d4b9b64a88b5979ba93cd8782a", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a2d5423908372d49f64458dd121cf0e4f", null ],
     [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#af58060bbe8342e53d5d882ab96203421", null ],
-    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a22f8fdf39966b8222f8e4c919ad58e52", null ]
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a22f8fdf39966b8222f8e4c919ad58e52", null ],
+    [ "TEST_F", "d5/d1c/LootItemStorageTest_8cpp.html#a98e5b4194193f0b7a6eacb7f72cb7869", null ]
 ];

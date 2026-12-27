@@ -148,6 +148,7 @@ var annotated_dup =
       [ "CheckedBufferOutputIterator", "dd/d7d/classAcore_1_1CheckedBufferOutputIterator.html", "dd/d7d/classAcore_1_1CheckedBufferOutputIterator" ],
       [ "ClassLevelLockable", "d2/dd7/classAcore_1_1ClassLevelLockable.html", "d2/dd7/classAcore_1_1ClassLevelLockable" ],
       [ "ContainerInserter", "da/d17/classAcore_1_1ContainerInserter.html", "da/d17/classAcore_1_1ContainerInserter" ],
+      [ "CreatureAIRelocationNotifier", "d1/d7f/structAcore_1_1CreatureAIRelocationNotifier.html", "d1/d7f/structAcore_1_1CreatureAIRelocationNotifier" ],
       [ "CreatureLastSearcher", "d5/d7a/structAcore_1_1CreatureLastSearcher.html", "d5/d7a/structAcore_1_1CreatureLastSearcher" ],
       [ "CreatureListSearcher", "d8/d5e/structAcore_1_1CreatureListSearcher.html", "d8/d5e/structAcore_1_1CreatureListSearcher" ],
       [ "CreatureRelocationNotifier", "d1/dba/structAcore_1_1CreatureRelocationNotifier.html", "d1/dba/structAcore_1_1CreatureRelocationNotifier" ],
@@ -221,6 +222,7 @@ var annotated_dup =
       [ "UnitLastSearcher", "d0/de9/structAcore_1_1UnitLastSearcher.html", "d0/de9/structAcore_1_1UnitLastSearcher" ],
       [ "UnitListSearcher", "da/dbe/structAcore_1_1UnitListSearcher.html", "da/dbe/structAcore_1_1UnitListSearcher" ],
       [ "UnitSearcher", "d9/d5a/structAcore_1_1UnitSearcher.html", "d9/d5a/structAcore_1_1UnitSearcher" ],
+      [ "VisibilityUpdateBatch", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html", "d9/d22/classAcore_1_1VisibilityUpdateBatch" ],
       [ "VisibleChangesNotifier", "dd/da8/structAcore_1_1VisibleChangesNotifier.html", "dd/da8/structAcore_1_1VisibleChangesNotifier" ],
       [ "VisibleNotifier", "d1/d05/structAcore_1_1VisibleNotifier.html", "d1/d05/structAcore_1_1VisibleNotifier" ],
       [ "WorldObjectLastSearcher", "de/dff/structAcore_1_1WorldObjectLastSearcher.html", "de/dff/structAcore_1_1WorldObjectLastSearcher" ],
@@ -582,6 +584,7 @@ var annotated_dup =
         [ "QuestUpdateFailedTimer", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer.html", "d7/dbb/classWorldPackets_1_1Quest_1_1QuestUpdateFailedTimer" ]
       ] ],
       [ "Spells", "da/dc7/namespaceWorldPackets_1_1Spells.html", [
+        [ "MirrorImageData", "d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html", "d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData" ],
         [ "NotifyDestLocSpellCast", "d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html", "d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast" ],
         [ "ResumeCastBar", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html", "d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar" ]
       ] ],
@@ -3381,6 +3384,7 @@ var annotated_dup =
     [ "spell_braziers_hit", "d4/df4/classspell__braziers__hit.html", "d4/df4/classspell__braziers__hit" ],
     [ "spell_brewfest_add_mug", "d6/d9d/classspell__brewfest__add__mug.html", "d6/d9d/classspell__brewfest__add__mug" ],
     [ "spell_brewfest_apple_trap", "d5/dfb/classspell__brewfest__apple__trap.html", "d5/dfb/classspell__brewfest__apple__trap" ],
+    [ "spell_brewfest_botm_empty_bottle_throw_resolve", "df/d60/classspell__brewfest__botm__empty__bottle__throw__resolve.html", "df/d60/classspell__brewfest__botm__empty__bottle__throw__resolve" ],
     [ "spell_brewfest_fill_keg", "db/d41/classspell__brewfest__fill__keg.html", "db/d41/classspell__brewfest__fill__keg" ],
     [ "spell_brewfest_main_ram_buff", "df/de2/classspell__brewfest__main__ram__buff.html", "df/de2/classspell__brewfest__main__ram__buff" ],
     [ "spell_brewfest_ram_fatigue", "d1/d76/classspell__brewfest__ram__fatigue.html", "d1/d76/classspell__brewfest__ram__fatigue" ],

@@ -169,5 +169,10 @@ var DBCStructure_8h =
     [ "CreatureModelDataFlags", "d3/dbd/DBCStructure_8h.html#a94648e677bb402393465ccb4b0f96f20", [
       [ "CREATURE_MODEL_DATA_FLAGS_CAN_MOUNT", "d3/dbd/DBCStructure_8h.html#a94648e677bb402393465ccb4b0f96f20add9bdc598ebec1fd2032eaef06878900", null ]
     ] ],
+    [ "OverrideSpellDataFlags", "d3/dbd/DBCStructure_8h.html#ad931f850dc3dc162208a676aebe8a85f", [
+      [ "OVERRIDE_SPELL_DATA_FLAG_ALLOW_ITEMS", "d3/dbd/DBCStructure_8h.html#ad931f850dc3dc162208a676aebe8a85fa5cdd97fe3e96eacfd2eda93010847400", null ],
+      [ "OVERRIDE_SPELL_DATA_FLAG_ALLOW_ATTACK", "d3/dbd/DBCStructure_8h.html#ad931f850dc3dc162208a676aebe8a85fa00241894b38115592792de9fa72b1943", null ],
+      [ "OVERRIDE_SPELL_DATA_FLAG_ALLOW_OTHER_SPELLS", "d3/dbd/DBCStructure_8h.html#ad931f850dc3dc162208a676aebe8a85fad7538e03c25538590376b7ef560670ae", null ]
+    ] ],
     [ "TaxiMaskSize", "d3/dbd/DBCStructure_8h.html#af55b7730b9b6bf94de4604ce96e812c0", null ]
 ];

@@ -15,6 +15,7 @@ var brewfest_8cpp =
     [ "spell_brewfest_unfill_keg", "d6/d85/classspell__brewfest__unfill__keg.html", "d6/d85/classspell__brewfest__unfill__keg" ],
     [ "spell_brewfest_toss_mug", "de/d4a/classspell__brewfest__toss__mug.html", "de/d4a/classspell__brewfest__toss__mug" ],
     [ "spell_brewfest_add_mug", "d6/d9d/classspell__brewfest__add__mug.html", "d6/d9d/classspell__brewfest__add__mug" ],
+    [ "spell_brewfest_botm_empty_bottle_throw_resolve", "df/d60/classspell__brewfest__botm__empty__bottle__throw__resolve.html", "df/d60/classspell__brewfest__botm__empty__bottle__throw__resolve" ],
     [ "npc_brew_bubble", "da/d0f/structnpc__brew__bubble.html", "da/d0f/structnpc__brew__bubble" ],
     [ "spell_brewfest_relay_race_force_cast", "dc/dbf/classspell__brewfest__relay__race__force__cast.html", "dc/dbf/classspell__brewfest__relay__race__force__cast" ],
     [ "npc_coren_direbrew", "d1/dc7/structnpc__coren__direbrew.html", "d1/dc7/structnpc__coren__direbrew" ],
@@ -157,6 +158,10 @@ var brewfest_8cpp =
       [ "SPELL_HAS_DARK_BREWMAIDENS_BREW", "dc/ddf/brewfest_8cpp.html#acf86a0bbb7e655957dd212f3aea686d0aff062d4f8fa16b6d72f2ce3b54a4fbbd", null ],
       [ "SPELL_BARRELED_CONTROL_AURA", "dc/ddf/brewfest_8cpp.html#acf86a0bbb7e655957dd212f3aea686d0ada3218f6bfaf55db59562a2e92649adc", null ],
       [ "SPELL_BARRELED", "dc/ddf/brewfest_8cpp.html#acf86a0bbb7e655957dd212f3aea686d0a22ae90e9a08788715188a35c7f291124", null ]
+    ] ],
+    [ "EmptyBottleThrow", "dc/ddf/brewfest_8cpp.html#a5f35778268e35d3810d7c3864df93d71", [
+      [ "SPELL_BOTM_EMPTY_BOTTLE_THROW_IMPACT_CREATURE", "dc/ddf/brewfest_8cpp.html#a5f35778268e35d3810d7c3864df93d71a80aaad0ba39aac20b88f09b3b0be04ff", null ],
+      [ "SPELL_BOTM_EMPTY_BOTTLE_THROW_IMPACT_GROUND", "dc/ddf/brewfest_8cpp.html#a5f35778268e35d3810d7c3864df93d71aeffd1081a6f5b6a0c7b41c75e48f9c24", null ]
     ] ],
     [ "fillKeg", "dc/ddf/brewfest_8cpp.html#ad82f6d939f1c81b9d74ac98677680b1f", [
       [ "GREEN_EMPTY_KEG", "dc/ddf/brewfest_8cpp.html#ad82f6d939f1c81b9d74ac98677680b1faeeed8e128d71d3a9cbd05ac752f558c6", null ],

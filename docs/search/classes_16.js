@@ -22,8 +22,9 @@ var searchData=
   ['vilespiritactivateevent_19',['VileSpiritActivateEvent',['../d9/db6/classVileSpiritActivateEvent.html',1,'']]],
   ['violet_5fhold_5ftrashai_20',['violet_hold_trashAI',['../df/ddb/structviolet__hold__trashAI.html',1,'']]],
   ['visibilitysettingdata_21',['VisibilitySettingData',['../db/d2c/structVisibilitySettingData.html',1,'']]],
-  ['visiblechangesnotifier_22',['VisibleChangesNotifier',['../dd/da8/structAcore_1_1VisibleChangesNotifier.html',1,'Acore']]],
-  ['visiblenotifier_23',['VisibleNotifier',['../d1/d05/structAcore_1_1VisibleNotifier.html',1,'Acore']]],
-  ['vmapfactory_24',['VMapFactory',['../d6/d85/classVMAP_1_1VMapFactory.html',1,'VMAP']]],
-  ['vmapmgr2_25',['VMapMgr2',['../df/d56/classVMAP_1_1VMapMgr2.html',1,'VMAP']]]
+  ['visibilityupdatebatch_22',['VisibilityUpdateBatch',['../d9/d22/classAcore_1_1VisibilityUpdateBatch.html',1,'Acore']]],
+  ['visiblechangesnotifier_23',['VisibleChangesNotifier',['../dd/da8/structAcore_1_1VisibleChangesNotifier.html',1,'Acore']]],
+  ['visiblenotifier_24',['VisibleNotifier',['../d1/d05/structAcore_1_1VisibleNotifier.html',1,'Acore']]],
+  ['vmapfactory_25',['VMapFactory',['../d6/d85/classVMAP_1_1VMapFactory.html',1,'VMAP']]],
+  ['vmapmgr2_26',['VMapMgr2',['../df/d56/classVMAP_1_1VMapMgr2.html',1,'VMAP']]]
 ];

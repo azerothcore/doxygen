@@ -3,6 +3,7 @@ var structinstance__zulaman_1_1instance__zulaman__InstanceMapScript =
     [ "instance_zulaman_InstanceMapScript", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#a55a0c486845dc63865cf557271304c20", null ],
     [ "CheckInstanceStatus", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#a195e4175f943bfaf42ded378cde928e4", null ],
     [ "DoAction", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#ad5eed417fb2a38a1b02bc6275e9f229a", null ],
+    [ "FillInitialWorldStates", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#a3c2c10ddfc91f6a743c210ddeaf6e93f", null ],
     [ "GetData", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#ad6c1123183e28dd91f78a993a79bf3e8", null ],
     [ "Initialize", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#a070925eb76b8af866819844411da1beb", null ],
     [ "OnCreatureCreate", "d1/d1b/structinstance__zulaman_1_1instance__zulaman__InstanceMapScript.html#a92d7ca86c2ecbad6a64a2bc7131b7260", null ],

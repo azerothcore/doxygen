@@ -4,6 +4,7 @@ var structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript =
     [ "CheckAchievementCriteriaMeet", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#a522f30d759267f661061f9d30be44029", null ],
     [ "DoAction", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#a24d82e56e36e4963d176d039b7ffad02", null ],
     [ "DoNeedCleanup", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#a16f3067c7c54f80fcf9385ec8c16cad3", null ],
+    [ "FillInitialWorldStates", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#a707cf37c5e8c71fb18377fffde29a2c3", null ],
     [ "GetData", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#affb9a5f86add192818cab331be70bed3", null ],
     [ "GetGuidData", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#abb260b964d46ae778124cc912772e1dd", null ],
     [ "Initialize", "d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#a7cea816278f9f2aa299cf5724b16313f", null ],

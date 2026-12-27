@@ -242,6 +242,7 @@ var classCreature =
     [ "UpdateCurrentWaypointInfo", "db/dd5/classCreature.html#a7a24981a3a0b1f5ed5a178a3aafae5f9", null ],
     [ "UpdateEntry", "db/dd5/classCreature.html#ab972fe7efab1a5e541e29424c32e98ac", null ],
     [ "UpdateEntry", "db/dd5/classCreature.html#a2eea2a935a4314b0050a38274ed8405a", null ],
+    [ "UpdateFocusRegen", "db/dd5/classCreature.html#ab79c54fe80fca01e48bf5a7bf5ebeded", null ],
     [ "UpdateLeashExtensionTime", "db/dd5/classCreature.html#ac9335d688ff6d857c475b40589c1c916", null ],
     [ "UpdateMaxHealth", "db/dd5/classCreature.html#afcfaf1e2510eb8e6e7217f2975a67caa", null ],
     [ "UpdateMaxPower", "db/dd5/classCreature.html#ae02db6de45e21ae4880f59e8a7c98927", null ],

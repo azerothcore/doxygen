@@ -136,6 +136,10 @@ Functions</h2></td></tr>
 <tr class="separator:a35303df3258825fd9d29b14977b9ff89"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a928eecf9f26ee31408df253f9c3a24f2" id="r_a928eecf9f26ee31408df253f9c3a24f2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9f/GroundingTotemTest_8cpp.html#a928eecf9f26ee31408df253f9c3a24f2">TEST</a> (GroundingTotemTest, SpellIgnoringImmunitiesCannotBeRedirected)</td></tr>
 <tr class="separator:a928eecf9f26ee31408df253f9c3a24f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88d20c932562b0c78fceab3e5450221b" id="r_a88d20c932562b0c78fceab3e5450221b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9f/GroundingTotemTest_8cpp.html#a88d20c932562b0c78fceab3e5450221b">TEST_F</a> (GroundingTotemTargetTest, MissileRedirectKillsGroundingTotemAtPointBlankFlightTime)</td></tr>
+<tr class="separator:a88d20c932562b0c78fceab3e5450221b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58525faa2574408f5bea0c03d88ed798" id="r_a58525faa2574408f5bea0c03d88ed798"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9f/GroundingTotemTest_8cpp.html#a58525faa2574408f5bea0c03d88ed798">TEST_F</a> (GroundingTotemTargetTest, MissileRedirectKillsGroundingTotemAtExactLargeCasterDistance)</td></tr>
+<tr class="separator:a58525faa2574408f5bea0c03d88ed798"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a2133d97c331f187afb39c2d4e9835b98" name="a2133d97c331f187afb39c2d4e9835b98"></a>
@@ -380,13 +384,103 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a58525faa2574408f5bea0c03d88ed798" name="a58525faa2574408f5bea0c03d88ed798"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58525faa2574408f5bea0c03d88ed798">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GroundingTotemTargetTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MissileRedirectKillsGroundingTotemAtExactLargeCasterDistance&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  279</span>{</div>
+<div class="line"><span class="lineno">  280</span>    _hunter-&gt;Relocate(0.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  281</span>    _hunter-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, 10.0f);</div>
+<div class="line"><span class="lineno">  282</span>    _hunter-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ae4d23895a119f523750a655b0c9abcc2">UNIT_FIELD_BOUNDINGRADIUS</a>, 10.0f);</div>
+<div class="line"><span class="lineno">  283</span>    _shaman-&gt;Relocate(20.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  284</span>    _groundingTotem-&gt;Relocate(20.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  285</span>    _freezingTrapInfo-&gt;Speed = 24.0f;</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(_hunter-&gt;GetMagicHitRedirectTarget(_shaman, _freezingTrapInfo.get()), _groundingTotem);</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    _groundingTotem-&gt;m_Events.Update(932);</div>
+<div class="line"><span class="lineno">  290</span>    EXPECT_TRUE(_groundingTotem-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  291</span> </div>
+<div class="line"><span class="lineno">  292</span>    _groundingTotem-&gt;m_Events.Update(1);</div>
+<div class="line"><span class="lineno">  293</span>    EXPECT_FALSE(_groundingTotem-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  294</span>}</div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a></div><div class="ttdeci">@ UNIT_FIELD_COMBATREACH</div><div class="ttdef"><b>Definition</b> UpdateFields.h:123</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881ae4d23895a119f523750a655b0c9abcc2"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ae4d23895a119f523750a655b0c9abcc2">UNIT_FIELD_BOUNDINGRADIUS</a></div><div class="ttdeci">@ UNIT_FIELD_BOUNDINGRADIUS</div><div class="ttdef"><b>Definition</b> UpdateFields.h:122</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00122">UNIT_FIELD_BOUNDINGRADIUS</a>, and <a class="el" href="../../#l00123">UNIT_FIELD_COMBATREACH</a>.</p>
+
+</div>
+</div>
+<a id="a88d20c932562b0c78fceab3e5450221b" name="a88d20c932562b0c78fceab3e5450221b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88d20c932562b0c78fceab3e5450221b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">GroundingTotemTargetTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MissileRedirectKillsGroundingTotemAtPointBlankFlightTime&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  262</span>{</div>
+<div class="line"><span class="lineno">  263</span>    _hunter-&gt;Relocate(0.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  264</span>    _shaman-&gt;Relocate(1.5f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  265</span>    _groundingTotem-&gt;Relocate(1.5f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  266</span>    _freezingTrapInfo-&gt;Speed = 24.0f;</div>
+<div class="line"><span class="lineno">  267</span> </div>
+<div class="line"><span class="lineno">  268</span>    EXPECT_EQ(_hunter-&gt;GetMagicHitRedirectTarget(_shaman, _freezingTrapInfo.get()), _groundingTotem);</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>    _groundingTotem-&gt;m_Events.Update(161);</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_TRUE(_groundingTotem-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    _groundingTotem-&gt;m_Events.Update(1);</div>
+<div class="line"><span class="lineno">  274</span>    EXPECT_FALSE(_groundingTotem-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  275</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7ee4929d46277e5eb29eea0f8a31fa60.html">Spells</a></li><li class="navelem"><a class="el" href="../../da/d9f/GroundingTotemTest_8cpp.html">GroundingTotemTest.cpp</a></li>
-    <li class="footer">Generated on Sat Dec 26 2026 12:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

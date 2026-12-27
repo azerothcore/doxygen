@@ -1,6 +1,7 @@
 var structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript =
 [
     [ "instance_mount_hyjal_InstanceMapScript", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#ab824542973eede5a3a3f7dc995e8cc28", null ],
+    [ "FillInitialWorldStates", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a795a61b1f53f3559952fe45799185a6c", null ],
     [ "GetData", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#ae30c50dfcced56db0c3f42c4deb2bef9", null ],
     [ "Initialize", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#ac3fffb02ed557b60e22852bdd79cdc9a", null ],
     [ "OnCreatureCreate", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a28b8c1e3332dd9ccce42fd3fcb262e2f", null ],
@@ -11,6 +12,7 @@ var structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript =
     [ "ScheduleWaves", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#afdcceea6e0459b9c5c1e4098227d20dd", null ],
     [ "SetData", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a87fd932691795e2d3fb9c8e6de12a20f", null ],
     [ "Update", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a4f3824bd9afad19cbffa05c62fdf517b", null ],
+    [ "UpdateShownWave", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a0d8ee6294e97c8906eeffb5ddf491e18", null ],
     [ "_ancientGemAlliance", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a1dc1a47ecf057b4d08e9827c5a859213", null ],
     [ "_ancientGemHorde", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a3cd0132363583f8ab24f37e74743abd8", null ],
     [ "_baseAlliance", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#add9c97be76cdb85bb0cfd24bdf5c99e9", null ],
@@ -24,6 +26,7 @@ var structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript =
     [ "_retreat", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#ad9242c9a8e4ea51243b8e526eb82a51b", null ],
     [ "_roaringFlameAlliance", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a9c5f35107d7e4311e7d8f65a6eccfb7a", null ],
     [ "_roaringFlameHorde", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#ac4a2ec6b3fb06cfd9b11486e62e076a3", null ],
+    [ "_shownWave", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a620f857a83ffa23184aa15ab27fd9af8", null ],
     [ "_summonedNPCs", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#a9bea0d89252e7b6154b2acd67960818a", null ],
     [ "_trash", "d6/d30/structinstance__hyjal_1_1instance__mount__hyjal__InstanceMapScript.html#af7ce9eec953c1986b618b8e3be02ec1a", null ]
 ];

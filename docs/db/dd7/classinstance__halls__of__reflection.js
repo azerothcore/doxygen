@@ -1,6 +1,7 @@
 var classinstance__halls__of__reflection =
 [
     [ "instance_halls_of_reflection", "db/dd7/classinstance__halls__of__reflection.html#abdf64db7164150c6e16c33f7a2b7d2ab", null ],
+    [ "FillInitialWorldStates", "db/dd7/classinstance__halls__of__reflection.html#a15bae400cbf0bfdfc095cdbb06ca43a8", null ],
     [ "GetData", "db/dd7/classinstance__halls__of__reflection.html#a1a59c49741397901d568e02a6a6d05ff", null ],
     [ "GetGuidData", "db/dd7/classinstance__halls__of__reflection.html#a7e65420bf619b44c5edd7fe2a31c9023", null ],
     [ "GetGunship", "db/dd7/classinstance__halls__of__reflection.html#a3f460265e3b5c4f64cbcd106daee96c9", null ],

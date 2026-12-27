@@ -33,6 +33,7 @@ var DBCStores_8h =
     [ "IsSharedDifficultyMap", "d2/df6/DBCStores_8h.html#af7b6eff71f64ecef778f854613d72288", null ],
     [ "LoadDBCStores", "d2/df6/DBCStores_8h.html#a93774d2a6c6b1edecd697d6e60a8402d", null ],
     [ "Map2ZoneCoordinates", "d2/df6/DBCStores_8h.html#a3102be8c4050f49639a6748f21fa55a1", null ],
+    [ "SetFactionTeamListForTest", "d2/df6/DBCStores_8h.html#a919570400dbd15a389ee485bb17a3913", null ],
     [ "Zone2MapCoordinates", "d2/df6/DBCStores_8h.html#a28dfc2366b9d4de47a6095d963a4bc35", null ],
     [ "sAchievementCategoryStore", "d2/df6/DBCStores_8h.html#aec9dabc566bcb274ecd98daf1e07d13a", null ],
     [ "sAchievementCriteriaStore", "d2/df6/DBCStores_8h.html#a3c70417eed1de86979b17ca6e642a81b", null ],

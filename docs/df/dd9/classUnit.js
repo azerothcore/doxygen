@@ -169,7 +169,7 @@ var classUnit =
     [ "EnterVehicleBeforeCreate", "df/dd9/classUnit.html#a7a273de849e16e714d63266f288df12d", null ],
     [ "EnterVehicleUnattackable", "df/dd9/classUnit.html#a4c59a88f398d83f3fb5f6a1a3922b8d5", null ],
     [ "ExecuteDelayedUnitAINotifyEvent", "df/dd9/classUnit.html#a5fc8dd15cf71ac4dd53d05eeec0f1ef5", null ],
-    [ "ExecuteDelayedUnitRelocationEvent", "df/dd9/classUnit.html#a57dc9e3e046d387869e00757cb0f47bf", null ],
+    [ "ExecuteDelayedUnitRelocationEvent", "df/dd9/classUnit.html#a5c5f96e0f21a4d205ec9cbd60e8b85e6", null ],
     [ "ExitVehicle", "df/dd9/classUnit.html#a00569454c1dea8a0be731d9041772c06", null ],
     [ "FindCurrentSpellBySpellId", "df/dd9/classUnit.html#a2e9a4c70bb5a75e546c63acf5242b6f0", null ],
     [ "FinishSpell", "df/dd9/classUnit.html#ab9349116923cba29e3de802e86c3e2ec", null ],

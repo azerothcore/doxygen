@@ -30,5 +30,6 @@ var searchData=
   ['outdoorpvpzmspells_27',['OutdoorPvPZMSpells',['../de/d90/OutdoorPvPZM_8h.html#ac31cd7a23fe2f82e25ababd3a8b700a1',1,'OutdoorPvPZM.h']]],
   ['outhouse_28',['Outhouse',['../dd/de1/zone__grizzly__hills_8cpp.html#ae6a86a430917408e4ae1069c216df8ca',1,'zone_grizzly_hills.cpp']]],
   ['overlorddrakuru_29',['OverlordDrakuru',['../d7/d1f/zone__zuldrak_8cpp.html#a897271137fb114f6818b67b51fb7b225',1,'zone_zuldrak.cpp']]],
-  ['ozactions_30',['OZActions',['../d1/dbd/bosses__opera_8cpp.html#af534cecd033af7de9ca6298a5e19d0f8',1,'bosses_opera.cpp']]]
+  ['overridespelldataflags_30',['OverrideSpellDataFlags',['../d3/dbd/DBCStructure_8h.html#ad931f850dc3dc162208a676aebe8a85f',1,'DBCStructure.h']]],
+  ['ozactions_31',['OZActions',['../d1/dbd/bosses__opera_8cpp.html#af534cecd033af7de9ca6298a5e19d0f8',1,'bosses_opera.cpp']]]
 ];

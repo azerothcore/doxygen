@@ -21,5 +21,7 @@ var structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme
     [ "_loadTimer", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#a87002a39776087346791b9026c6e2e07", null ],
     [ "_respawnAndReposition", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#af768b50e85b799d35844b173d94e578d", null ],
     [ "_shkafGateGUID", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#a4a7fd8572c70c16853cf7cd410197e52", null ],
-    [ "_showCrateTimer", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#ae6948cd547db988418c5d98f435ef2b8", null ]
+    [ "_showCrates", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#a2824d1230e942a5988cc15df504642e0", null ],
+    [ "_showCrateTimer", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#ae6948cd547db988418c5d98f435ef2b8", null ],
+    [ "_waveCount", "de/d33/structinstance__culling__of__stratholme_1_1instance__culling__of__stratholme__InstanceMapScript.html#a326b11b3f4ff4fc4a47bb4b47ba88186", null ]
 ];

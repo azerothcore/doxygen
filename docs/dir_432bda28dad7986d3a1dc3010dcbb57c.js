@@ -19,6 +19,7 @@ var dir_432bda28dad7986d3a1dc3010dcbb57c =
     [ "Movement", "dir_8f096f42f179db04da5af9aebd0ca7a7.html", "dir_8f096f42f179db04da5af9aebd0ca7a7" ],
     [ "Pools", "dir_6c056af80b919649fcf50736e999ee3c.html", "dir_6c056af80b919649fcf50736e999ee3c" ],
     [ "Quests", "dir_9866721590646587eefd18ee795b893a.html", "dir_9866721590646587eefd18ee795b893a" ],
+    [ "Reputation", "dir_6b18e3f15cdc12417a49ae268d5273ef.html", "dir_6b18e3f15cdc12417a49ae268d5273ef" ],
     [ "Scripting", "dir_b63b37c19d460df230ed0311799f46ad.html", "dir_b63b37c19d460df230ed0311799f46ad" ],
     [ "Server", "dir_572b759f44e7b9e001fc06dd8a6b3a87.html", "dir_572b759f44e7b9e001fc06dd8a6b3a87" ],
     [ "Spells", "dir_7ee4929d46277e5eb29eea0f8a31fa60.html", "dir_7ee4929d46277e5eb29eea0f8a31fa60" ],

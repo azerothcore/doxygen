@@ -153,6 +153,7 @@ var classMap =
     [ "HandleDelayedVisibility", "d7/db0/classMap.html#a11dc0dedef0e8eb3eed2977f96017340", null ],
     [ "HasEnoughWater", "d7/db0/classMap.html#a6ab58ada562dad3844ad7728765d7447", null ],
     [ "HasEnoughWater", "d7/db0/classMap.html#ae2680ce896987200ebeae965a45ff468", null ],
+    [ "HasPartialUpdateWork", "d7/db0/classMap.html#acff5d175b07cfbbea3320c9661378b39", null ],
     [ "HavePlayers", "d7/db0/classMap.html#a67b09b18e444852a4a3e6365ea17b6d7", null ],
     [ "InitializeObject", "d7/db0/classMap.html#aad4660ab136a74469c5cf790d932391f", null ],
     [ "InitializeObject", "d7/db0/classMap.html#a40c5876ca64a9045ce58bb4a210067b1", null ],

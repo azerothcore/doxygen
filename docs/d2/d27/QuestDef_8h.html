@@ -367,6 +367,8 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab">QUEST_SPECIAL_FLAGS_TIMED</a> = 0x1000
 , <br />
 &#160;&#160;<a class="el" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335">QUEST_SPECIAL_FLAGS_PLAYER_KILL</a> = 0x2000
+, <br />
+&#160;&#160;<a class="el" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f">QUEST_SPECIAL_FLAGS_COMPLETED_AT_START</a> = 0x4000
 <br />
  }</td></tr>
 <tr class="separator:afa444be95c64570168d2ecd6732aa7ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -789,6 +791,7 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27" name="afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27"></a>QUEST_SPECIAL_FLAGS_KILL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab" name="afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab"></a>QUEST_SPECIAL_FLAGS_TIMED&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335" name="afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335"></a>QUEST_SPECIAL_FLAGS_PLAYER_KILL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f" name="afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f"></a>QUEST_SPECIAL_FLAGS_COMPLETED_AT_START&#160;</td><td class="fielddoc"></td></tr>
 </table>
 <div class="fragment"><div class="line"><span class="lineno">  157</span>{</div>
 <div class="line"><span class="lineno">  158</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaa209b4bca5d726dbff521ce023e7eaa5">QUEST_SPECIAL_FLAGS_NONE</a>                    = 0x000,</div>
@@ -812,8 +815,10 @@ Enumerations</h2></td></tr>
 <div class="line"><span class="lineno">  176</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaae331a9f2b83cc198f7bdd130fc3c8d8">QUEST_SPECIAL_FLAGS_SPEAKTO</a>                 = 0x0400,   <span class="comment">// Internal flag computed only</span></div>
 <div class="line"><span class="lineno">  177</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada733d4cbb745e91f0d9b144facca67b27">QUEST_SPECIAL_FLAGS_KILL</a>                    = 0x0800,   <span class="comment">// Internal flag computed only</span></div>
 <div class="line"><span class="lineno">  178</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab">QUEST_SPECIAL_FLAGS_TIMED</a>                   = 0x1000,   <span class="comment">// Internal flag computed only</span></div>
-<div class="line"><span class="lineno">  179</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335">QUEST_SPECIAL_FLAGS_PLAYER_KILL</a>             = 0x2000    <span class="comment">// Internal flag computed only</span></div>
-<div class="line"><span class="lineno">  180</span>};</div>
+<div class="line"><span class="lineno">  179</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7adaf684e0d6b4efab2cf6a32452b9bba335">QUEST_SPECIAL_FLAGS_PLAYER_KILL</a>             = 0x2000,   <span class="comment">// Internal flag computed only</span></div>
+<div class="line"><span class="lineno">  180</span>    <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f">QUEST_SPECIAL_FLAGS_COMPLETED_AT_START</a>      = 0x4000    <span class="comment">// Internal flag computed only</span></div>
+<div class="line"><span class="lineno">  181</span>};</div>
+<div class="ttc" id="aQuestDef_8h_html_afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada1114d0d0ab3fbb98909d49ab2d7a6e8f">QUEST_SPECIAL_FLAGS_COMPLETED_AT_START</a></div><div class="ttdeci">@ QUEST_SPECIAL_FLAGS_COMPLETED_AT_START</div><div class="ttdef"><b>Definition</b> QuestDef.h:180</div></div>
 <div class="ttc" id="aQuestDef_8h_html_afa444be95c64570168d2ecd6732aa7ada271648005ec2e602447056fbb91593ce"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada271648005ec2e602447056fbb91593ce">QUEST_SPECIAL_FLAGS_CAST</a></div><div class="ttdeci">@ QUEST_SPECIAL_FLAGS_CAST</div><div class="ttdef"><b>Definition</b> QuestDef.h:165</div></div>
 <div class="ttc" id="aQuestDef_8h_html_afa444be95c64570168d2ecd6732aa7ada2ad75f4c7763d73db54dc62a5dd604d3"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada2ad75f4c7763d73db54dc62a5dd604d3">QUEST_SPECIAL_FLAGS_AUTO_ACCEPT</a></div><div class="ttdeci">@ QUEST_SPECIAL_FLAGS_AUTO_ACCEPT</div><div class="ttdef"><b>Definition</b> QuestDef.h:162</div></div>
 <div class="ttc" id="aQuestDef_8h_html_afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#afa444be95c64570168d2ecd6732aa7ada3babe1bfcae1e2c0c0f4b399eabcdaab">QUEST_SPECIAL_FLAGS_TIMED</a></div><div class="ttdeci">@ QUEST_SPECIAL_FLAGS_TIMED</div><div class="ttdef"><b>Definition</b> QuestDef.h:178</div></div>
@@ -940,7 +945,7 @@ Enumerations</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_ea33f7fc30415360daedf4b963058d3d.html">Quests</a></li><li class="navelem"><a class="el" href="../../d2/d27/QuestDef_8h.html">QuestDef.h</a></li>
-    <li class="footer">Generated on Sat Dec 26 2026 12:26:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 12:33:58 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -212,7 +212,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   32</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>, 64) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">   57</span>: <a class="code hl_function" href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">ServerPacket</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>, 64) { }</div>
 <div class="ttc" id="aclassWorldPackets_1_1ServerPacket_html_a4d2bf169dd705b886da8ff58a7ef4bd2"><div class="ttname"><a href="../../d5/d7b/classWorldPackets_1_1ServerPacket.html#a4d2bf169dd705b886da8ff58a7ef4bd2">WorldPackets::ServerPacket::ServerPacket</a></div><div class="ttdeci">ServerPacket(OpcodeServer opcode, std::size_t initialSize=200)</div><div class="ttdef"><b>Definition</b> Packet.cpp:25</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a></div><div class="ttdeci">@ SMSG_NOTIFY_DEST_LOC_SPELL_CAST</div><div class="ttdef"><b>Definition</b> Opcodes.h:1196</div></div>
 </div><!-- fragment -->
@@ -243,40 +243,38 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../de/df7/classWorldPackets_1_1Packet.html#af7c79156d7b6cfe3142fc530f9ed262a">WorldPackets::Packet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   21</span>{</div>
-<div class="line"><span class="lineno">   22</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">Caster</a>;</div>
-<div class="line"><span class="lineno">   23</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">DestTransport</a>;</div>
-<div class="line"><span class="lineno">   24</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">SpellID</a>;</div>
-<div class="line"><span class="lineno">   25</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">Start</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#a8ef2d792f293c0bcd68c6cadaed64918">PositionXYZStream</a>();</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">Dest</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#a8ef2d792f293c0bcd68c6cadaed64918">PositionXYZStream</a>();</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">Elevation</a>;</div>
-<div class="line"><span class="lineno">   28</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">MissileSpeed</a>;</div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">Delay</a>;</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">CastCount</a>;</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">MissileCastCount</a>;</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(0);</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0);</div>
-<div class="line"><span class="lineno">   34</span> </div>
-<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
-<div class="line"><span class="lineno">   36</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">Caster</a>;</div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">DestTransport</a>;</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">SpellID</a>;</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">Start</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#a8ef2d792f293c0bcd68c6cadaed64918">PositionXYZStream</a>();</div>
+<div class="line"><span class="lineno">   50</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">Dest</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#a8ef2d792f293c0bcd68c6cadaed64918">PositionXYZStream</a>();</div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">Elevation</a>;</div>
+<div class="line"><span class="lineno">   52</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">MissileSpeed</a>;</div>
+<div class="line"><span class="lineno">   53</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">Delay</a>;</div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">CastCount</a>;</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">MissileCastCount</a>;</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(0);</div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0);</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">_worldPacket</a>;</div>
+<div class="line"><span class="lineno">   60</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Packet_html_ab85f1c9f20117bc5015180165c7b458a"><div class="ttname"><a href="../../de/df7/classWorldPackets_1_1Packet.html#ab85f1c9f20117bc5015180165c7b458a">WorldPackets::Packet::_worldPacket</a></div><div class="ttdeci">WorldPacket _worldPacket</div><div class="ttdef"><b>Definition</b> Packet.h:42</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a19a4058d257bdf38ece012970339d6ae"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a></div><div class="ttdeci">ObjectGuid DestTransport</div><div class="ttdef"><b>Definition</b> SpellPackets.h:37</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a1e87f3b51151625c6bb46bdce71d753c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a></div><div class="ttdeci">uint8 MissileCastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:45</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a2682089398faa924b64e183a6e1b78a8"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a></div><div class="ttdeci">Position Dest</div><div class="ttdef"><b>Definition</b> SpellPackets.h:40</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a51825389c05d89975780f5253b5a66a3"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a></div><div class="ttdeci">uint32 Delay</div><div class="ttdef"><b>Definition</b> SpellPackets.h:43</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a7d252b4b5582a7886f0c4084a595914c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a></div><div class="ttdeci">Position Start</div><div class="ttdef"><b>Definition</b> SpellPackets.h:39</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a8e91784f4fc6803a02734e185b4e47f9"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:38</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a96d0a91ab0f207f0dd9866e5ff54b52b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:36</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a976215e3bb83b1a4690fd7b5cb679c18"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a></div><div class="ttdeci">uint8 CastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:44</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_acf45f91608da24513960284f7f215f5b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a></div><div class="ttdeci">float MissileSpeed</div><div class="ttdef"><b>Definition</b> SpellPackets.h:42</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_ae5ce568dc29677e9c5caa2783d799050"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a></div><div class="ttdeci">float Elevation</div><div class="ttdef"><b>Definition</b> SpellPackets.h:41</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a19a4058d257bdf38ece012970339d6ae"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a></div><div class="ttdeci">ObjectGuid DestTransport</div><div class="ttdef"><b>Definition</b> SpellPackets.h:62</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a1e87f3b51151625c6bb46bdce71d753c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a></div><div class="ttdeci">uint8 MissileCastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:70</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a2682089398faa924b64e183a6e1b78a8"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a></div><div class="ttdeci">Position Dest</div><div class="ttdef"><b>Definition</b> SpellPackets.h:65</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a51825389c05d89975780f5253b5a66a3"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a></div><div class="ttdeci">uint32 Delay</div><div class="ttdef"><b>Definition</b> SpellPackets.h:68</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a7d252b4b5582a7886f0c4084a595914c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a></div><div class="ttdeci">Position Start</div><div class="ttdef"><b>Definition</b> SpellPackets.h:64</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a8e91784f4fc6803a02734e185b4e47f9"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:63</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a96d0a91ab0f207f0dd9866e5ff54b52b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:61</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a976215e3bb83b1a4690fd7b5cb679c18"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a></div><div class="ttdeci">uint8 CastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:69</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_acf45f91608da24513960284f7f215f5b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a></div><div class="ttdeci">float MissileSpeed</div><div class="ttdef"><b>Definition</b> SpellPackets.h:67</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_ae5ce568dc29677e9c5caa2783d799050"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a></div><div class="ttdeci">float Elevation</div><div class="ttdef"><b>Definition</b> SpellPackets.h:66</div></div>
 <div class="ttc" id="astructPosition_html_a8ef2d792f293c0bcd68c6cadaed64918"><div class="ttname"><a href="../../d0/df4/structPosition.html#a8ef2d792f293c0bcd68c6cadaed64918">Position::PositionXYZStream</a></div><div class="ttdeci">Position::PositionXYZStreamer PositionXYZStream()</div><div class="ttdef"><b>Definition</b> Position.h:149</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00042">WorldPackets::Packet::_worldPacket</a>, <a class="el" href="../../#l00044">CastCount</a>, <a class="el" href="../../#l00036">Caster</a>, <a class="el" href="../../#l00043">Delay</a>, <a class="el" href="../../#l00040">Dest</a>, <a class="el" href="../../#l00037">DestTransport</a>, <a class="el" href="../../#l00041">Elevation</a>, <a class="el" href="../../#l00045">MissileCastCount</a>, <a class="el" href="../../#l00042">MissileSpeed</a>, <a class="el" href="../../#l00149">Position::PositionXYZStream()</a>, <a class="el" href="../../#l00038">SpellID</a>, and <a class="el" href="../../#l00039">Start</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00064">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -293,7 +291,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -309,7 +307,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -325,7 +323,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +339,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -357,7 +355,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -373,7 +371,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -389,7 +387,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -405,7 +403,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -421,7 +419,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -437,7 +435,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05195">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00064">TEST()</a>, and <a class="el" href="../../#l00020">Write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05317">Spell::SendSpellGo()</a>, and <a class="el" href="../../#l00069">TEST()</a>.</p>
 
 </div>
 </div>
@@ -451,7 +449,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/df6/namespaceWorldPackets.html">WorldPackets</a></li><li class="navelem"><a class="el" href="../../da/dc7/namespaceWorldPackets_1_1Spells.html">Spells</a></li><li class="navelem"><a class="el" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html">NotifyDestLocSpellCast</a></li>
-    <li class="footer">Generated on Sat Dec 26 2026 12:28:10 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 12:35:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

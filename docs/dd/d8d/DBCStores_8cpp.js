@@ -32,6 +32,7 @@ var DBCStores_8cpp =
     [ "LoadDBC_assert_print", "dd/d8d/DBCStores_8cpp.html#a58423c8b9934989c83e3b25565e597bc", null ],
     [ "LoadDBCStores", "dd/d8d/DBCStores_8cpp.html#a93774d2a6c6b1edecd697d6e60a8402d", null ],
     [ "Map2ZoneCoordinates", "dd/d8d/DBCStores_8cpp.html#a3102be8c4050f49639a6748f21fa55a1", null ],
+    [ "SetFactionTeamListForTest", "dd/d8d/DBCStores_8cpp.html#a919570400dbd15a389ee485bb17a3913", null ],
     [ "Zone2MapCoordinates", "dd/d8d/DBCStores_8cpp.html#a28dfc2366b9d4de47a6095d963a4bc35", null ],
     [ "DBCFileCount", "dd/d8d/DBCStores_8cpp.html#aa525b3c5ae6e3413cabb16b4b84b5d45", null ],
     [ "sAchievementCategoryStore", "dd/d8d/DBCStores_8cpp.html#a4a930a4ab8f7f7b96f932b5f22ac82ac", null ],

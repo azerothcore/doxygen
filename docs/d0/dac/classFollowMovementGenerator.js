@@ -20,6 +20,7 @@ var classFollowMovementGenerator =
     [ "_lastPredictedPosition", "d0/dac/classFollowMovementGenerator.html#afa5e1acb94fb1e3ce7854533f6e3d2ac", null ],
     [ "_lastTargetPosition", "d0/dac/classFollowMovementGenerator.html#a8f73424b130a8d99a15b276f23af9211", null ],
     [ "_range", "d0/dac/classFollowMovementGenerator.html#a18250f2a1915424157693be6ac1047e3", null ],
+    [ "_repathCooldown", "d0/dac/classFollowMovementGenerator.html#a0df57ad058461cdaf8f5e999f3cf93b8", null ],
     [ "i_path", "d0/dac/classFollowMovementGenerator.html#a7b835c0ee56046fc28c3664f22a32dd8", null ],
     [ "i_recheckPredictedDistance", "d0/dac/classFollowMovementGenerator.html#ab48307cc97a09d8aed0ecaeab95f6bf6", null ],
     [ "i_recheckPredictedDistanceTimer", "d0/dac/classFollowMovementGenerator.html#ae38b7818fd26d19cf01ef74866b29a01", null ]

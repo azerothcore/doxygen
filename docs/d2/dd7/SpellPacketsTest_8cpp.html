@@ -112,7 +112,12 @@ $(document).ready(function(){initNavTree('d2/dd7/SpellPacketsTest_8cpp.html','..
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">SpellPackets.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Position.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
+<code>#include &lt;array&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -124,10 +129,159 @@ Functions</h2></td></tr>
 <tr class="separator:a58f9f90f2322b5118064a891cdd15c98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d77e6129c7baa62cd83e96db9b40e02" id="r_a7d77e6129c7baa62cd83e96db9b40e02"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dd7/SpellPacketsTest_8cpp.html#a7d77e6129c7baa62cd83e96db9b40e02">TEST</a> (SpellPacketsTest, NotifyDestLocSpellCastWritesExpectedLayout)</td></tr>
 <tr class="separator:a7d77e6129c7baa62cd83e96db9b40e02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82e21500262f52f3a3a59ca5ef4573e5" id="r_a82e21500262f52f3a3a59ca5ef4573e5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dd7/SpellPacketsTest_8cpp.html#a82e21500262f52f3a3a59ca5ef4573e5">TEST</a> (SpellPacketsTest, MirrorImageDataWritesShortLayoutWhenRaceIsZero)</td></tr>
+<tr class="separator:a82e21500262f52f3a3a59ca5ef4573e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9abfa061507c18042060d8a11dfc2d6b" id="r_a9abfa061507c18042060d8a11dfc2d6b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dd7/SpellPacketsTest_8cpp.html#a9abfa061507c18042060d8a11dfc2d6b">TEST</a> (SpellPacketsTest, MirrorImageDataWritesFullPlayerLayoutWhenRaceIsNonZero)</td></tr>
+<tr class="separator:a9abfa061507c18042060d8a11dfc2d6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a9abfa061507c18042060d8a11dfc2d6b" name="a9abfa061507c18042060d8a11dfc2d6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9abfa061507c18042060d8a11dfc2d6b">&#9670;&#160;</a></span>TEST() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">SpellPacketsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MirrorImageDataWritesFullPlayerLayoutWhenRaceIsNonZero&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  137</span>{</div>
+<div class="line"><span class="lineno">  138</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> unitGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(31216, 88);</div>
+<div class="line"><span class="lineno">  139</span>    std::array&lt;uint32, WorldPackets::Spells::MirrorImageData::VisibleItemCount&gt; <span class="keyword">const</span> expectedItems =</div>
+<div class="line"><span class="lineno">  140</span>    {</div>
+<div class="line"><span class="lineno">  141</span>        101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111</div>
+<div class="line"><span class="lineno">  142</span>    };</div>
+<div class="line"><span class="lineno">  143</span> </div>
+<div class="line"><span class="lineno">  144</span>    <a class="code hl_class" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html">WorldPackets::Spells::MirrorImageData</a> packet;</div>
+<div class="line"><span class="lineno">  145</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a0bdbc8bec0406275fe872c6d79a99450">UnitGUID</a> = unitGuid;</div>
+<div class="line"><span class="lineno">  146</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac99e3b5b5ea839aa94d44f276e703f90">DisplayID</a> = 20581;</div>
+<div class="line"><span class="lineno">  147</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a341d0090693e1c770b5a351bef03d8a0">RaceID</a> = 7;</div>
+<div class="line"><span class="lineno">  148</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a50e9fe09220e4a38b5983d41ce82156a">Gender</a> = 1;</div>
+<div class="line"><span class="lineno">  149</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac9036087579a3c4d17defcd431760922">ClassID</a> = 8;</div>
+<div class="line"><span class="lineno">  150</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac7641cad239b9c435597adf756698b3e">SkinColor</a> = 2;</div>
+<div class="line"><span class="lineno">  151</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a07b7fe9ef9ff3c7b38f7707e23b8e3d0">Face</a> = 3;</div>
+<div class="line"><span class="lineno">  152</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#aa5d3a5a85eef8159805e687fc108a966">HairStyle</a> = 4;</div>
+<div class="line"><span class="lineno">  153</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#acfc02dd960a55be5da7e6caa5bf788b6">HairColor</a> = 5;</div>
+<div class="line"><span class="lineno">  154</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ab6c46fd3d204d1febc5e468c4fb6c0cb">FacialHair</a> = 6;</div>
+<div class="line"><span class="lineno">  155</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a1266d4c107a771a114220996bd553169">GuildID</a> = 4242;</div>
+<div class="line"><span class="lineno">  156</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#af0cce1ca0d3a9ceb3a83779cd9790220">ItemDisplayIDs</a> = expectedItems;</div>
+<div class="line"><span class="lineno">  157</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a68c631e28be7ed23a723b002a0b79b5e">Write</a>();</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa7c37964ba7d830bab0d8685dab557fc">SMSG_MIRRORIMAGE_DATA</a>);</div>
+<div class="line"><span class="lineno">  160</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), 68u);</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
+<div class="line"><span class="lineno">  163</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), unitGuid);</div>
+<div class="line"><span class="lineno">  164</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 20581u);</div>
+<div class="line"><span class="lineno">  165</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 7u);</div>
+<div class="line"><span class="lineno">  166</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 1u);</div>
+<div class="line"><span class="lineno">  167</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 8u);</div>
+<div class="line"><span class="lineno">  168</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 2u);</div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 3u);</div>
+<div class="line"><span class="lineno">  170</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 4u);</div>
+<div class="line"><span class="lineno">  171</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 5u);</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 6u);</div>
+<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 4242u);</div>
+<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> expectedItem : expectedItems)</div>
+<div class="line"><span class="lineno">  175</span>        EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), expectedItem);</div>
+<div class="line"><span class="lineno">  176</span> </div>
+<div class="line"><span class="lineno">  177</span>    EXPECT_EQ(read.rpos(), read.size());</div>
+<div class="line"><span class="lineno">  178</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a0be375370879a95ef6ec68cc8916ab61"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">ByteBuffer::size</a></div><div class="ttdeci">std::size_t size() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:444</div></div>
+<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="aclassWorldPacket_html_a666547feae3b83bfbba424a541287239"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">WorldPacket::GetOpcode</a></div><div class="ttdeci">uint16 GetOpcode() const</div><div class="ttdef"><b>Definition</b> WorldPacket.h:75</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html">WorldPackets::Spells::MirrorImageData</a></div><div class="ttdef"><b>Definition</b> SpellPackets.h:32</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a07b7fe9ef9ff3c7b38f7707e23b8e3d0"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a07b7fe9ef9ff3c7b38f7707e23b8e3d0">WorldPackets::Spells::MirrorImageData::Face</a></div><div class="ttdeci">uint8 Face</div><div class="ttdef"><b>Definition</b> SpellPackets.h:46</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a0bdbc8bec0406275fe872c6d79a99450"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a0bdbc8bec0406275fe872c6d79a99450">WorldPackets::Spells::MirrorImageData::UnitGUID</a></div><div class="ttdeci">ObjectGuid UnitGUID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:40</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a1266d4c107a771a114220996bd553169"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a1266d4c107a771a114220996bd553169">WorldPackets::Spells::MirrorImageData::GuildID</a></div><div class="ttdeci">uint32 GuildID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:50</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a341d0090693e1c770b5a351bef03d8a0"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a341d0090693e1c770b5a351bef03d8a0">WorldPackets::Spells::MirrorImageData::RaceID</a></div><div class="ttdeci">uint8 RaceID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:42</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a50e9fe09220e4a38b5983d41ce82156a"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a50e9fe09220e4a38b5983d41ce82156a">WorldPackets::Spells::MirrorImageData::Gender</a></div><div class="ttdeci">uint8 Gender</div><div class="ttdef"><b>Definition</b> SpellPackets.h:43</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_a68c631e28be7ed23a723b002a0b79b5e"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a68c631e28be7ed23a723b002a0b79b5e">WorldPackets::Spells::MirrorImageData::Write</a></div><div class="ttdeci">WorldPacket const * Write() override</div><div class="ttdef"><b>Definition</b> SpellPackets.cpp:20</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_aa5d3a5a85eef8159805e687fc108a966"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#aa5d3a5a85eef8159805e687fc108a966">WorldPackets::Spells::MirrorImageData::HairStyle</a></div><div class="ttdeci">uint8 HairStyle</div><div class="ttdef"><b>Definition</b> SpellPackets.h:47</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_ab6c46fd3d204d1febc5e468c4fb6c0cb"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ab6c46fd3d204d1febc5e468c4fb6c0cb">WorldPackets::Spells::MirrorImageData::FacialHair</a></div><div class="ttdeci">uint8 FacialHair</div><div class="ttdef"><b>Definition</b> SpellPackets.h:49</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_ac7641cad239b9c435597adf756698b3e"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac7641cad239b9c435597adf756698b3e">WorldPackets::Spells::MirrorImageData::SkinColor</a></div><div class="ttdeci">uint8 SkinColor</div><div class="ttdef"><b>Definition</b> SpellPackets.h:45</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_ac9036087579a3c4d17defcd431760922"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac9036087579a3c4d17defcd431760922">WorldPackets::Spells::MirrorImageData::ClassID</a></div><div class="ttdeci">uint8 ClassID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:44</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_ac99e3b5b5ea839aa94d44f276e703f90"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac99e3b5b5ea839aa94d44f276e703f90">WorldPackets::Spells::MirrorImageData::DisplayID</a></div><div class="ttdeci">uint32 DisplayID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:41</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_acfc02dd960a55be5da7e6caa5bf788b6"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#acfc02dd960a55be5da7e6caa5bf788b6">WorldPackets::Spells::MirrorImageData::HairColor</a></div><div class="ttdeci">uint8 HairColor</div><div class="ttdef"><b>Definition</b> SpellPackets.h:48</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1MirrorImageData_html_af0cce1ca0d3a9ceb3a83779cd9790220"><div class="ttname"><a href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#af0cce1ca0d3a9ceb3a83779cd9790220">WorldPackets::Spells::MirrorImageData::ItemDisplayIDs</a></div><div class="ttdeci">std::array&lt; uint32, VisibleItemCount &gt; ItemDisplayIDs</div><div class="ttdef"><b>Definition</b> SpellPackets.h:51</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baa7c37964ba7d830bab0d8685dab557fc"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa7c37964ba7d830bab0d8685dab557fc">SMSG_MIRRORIMAGE_DATA</a></div><div class="ttdeci">@ SMSG_MIRRORIMAGE_DATA</div><div class="ttdef"><b>Definition</b> Opcodes.h:1056</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00044">WorldPackets::Spells::MirrorImageData::ClassID</a>, <a class="el" href="../../#l00041">WorldPackets::Spells::MirrorImageData::DisplayID</a>, <a class="el" href="../../#l00046">WorldPackets::Spells::MirrorImageData::Face</a>, <a class="el" href="../../#l00049">WorldPackets::Spells::MirrorImageData::FacialHair</a>, <a class="el" href="../../#l00043">WorldPackets::Spells::MirrorImageData::Gender</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00050">WorldPackets::Spells::MirrorImageData::GuildID</a>, <a class="el" href="../../#l00048">WorldPackets::Spells::MirrorImageData::HairColor</a>, <a class="el" href="../../#l00047">WorldPackets::Spells::MirrorImageData::HairStyle</a>, <a class="el" href="../../#l00051">WorldPackets::Spells::MirrorImageData::ItemDisplayIDs</a>, <a class="el" href="../../#l00042">WorldPackets::Spells::MirrorImageData::RaceID</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00045">WorldPackets::Spells::MirrorImageData::SkinColor</a>, <a class="el" href="../../#l01056">SMSG_MIRRORIMAGE_DATA</a>, <a class="el" href="../../#l00040">WorldPackets::Spells::MirrorImageData::UnitGUID</a>, and <a class="el" href="../../#l00020">WorldPackets::Spells::MirrorImageData::Write()</a>.</p>
+
+</div>
+</div>
+<a id="a82e21500262f52f3a3a59ca5ef4573e5" name="a82e21500262f52f3a3a59ca5ef4573e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82e21500262f52f3a3a59ca5ef4573e5">&#9670;&#160;</a></span>TEST() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">SpellPacketsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MirrorImageDataWritesShortLayoutWhenRaceIsZero&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  112</span>{</div>
+<div class="line"><span class="lineno">  113</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> unitGuid = ObjectGuid::Create&lt;HighGuid::Unit&gt;(31216, 77);</div>
+<div class="line"><span class="lineno">  114</span> </div>
+<div class="line"><span class="lineno">  115</span>    <a class="code hl_class" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html">WorldPackets::Spells::MirrorImageData</a> packet;</div>
+<div class="line"><span class="lineno">  116</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a0bdbc8bec0406275fe872c6d79a99450">UnitGUID</a> = unitGuid;</div>
+<div class="line"><span class="lineno">  117</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac99e3b5b5ea839aa94d44f276e703f90">DisplayID</a> = 4620;</div>
+<div class="line"><span class="lineno">  118</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a341d0090693e1c770b5a351bef03d8a0">RaceID</a> = 0;</div>
+<div class="line"><span class="lineno">  119</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a50e9fe09220e4a38b5983d41ce82156a">Gender</a> = 1;</div>
+<div class="line"><span class="lineno">  120</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#ac9036087579a3c4d17defcd431760922">ClassID</a> = 8;</div>
+<div class="line"><span class="lineno">  121</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a1266d4c107a771a114220996bd553169">GuildID</a> = 999;</div>
+<div class="line"><span class="lineno">  122</span>    packet.<a class="code hl_variable" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#af0cce1ca0d3a9ceb3a83779cd9790220">ItemDisplayIDs</a>[0] = 12345;</div>
+<div class="line"><span class="lineno">  123</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d3/dd4/classWorldPackets_1_1Spells_1_1MirrorImageData.html#a68c631e28be7ed23a723b002a0b79b5e">Write</a>();</div>
+<div class="line"><span class="lineno">  124</span> </div>
+<div class="line"><span class="lineno">  125</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa7c37964ba7d830bab0d8685dab557fc">SMSG_MIRRORIMAGE_DATA</a>);</div>
+<div class="line"><span class="lineno">  126</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), 13u);</div>
+<div class="line"><span class="lineno">  127</span> </div>
+<div class="line"><span class="lineno">  128</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
+<div class="line"><span class="lineno">  129</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), unitGuid);</div>
+<div class="line"><span class="lineno">  130</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 4620u);</div>
+<div class="line"><span class="lineno">  131</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  132</span>    EXPECT_EQ(read.rpos(), read.size());</div>
+<div class="line"><span class="lineno">  133</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00044">WorldPackets::Spells::MirrorImageData::ClassID</a>, <a class="el" href="../../#l00041">WorldPackets::Spells::MirrorImageData::DisplayID</a>, <a class="el" href="../../#l00043">WorldPackets::Spells::MirrorImageData::Gender</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00050">WorldPackets::Spells::MirrorImageData::GuildID</a>, <a class="el" href="../../#l00051">WorldPackets::Spells::MirrorImageData::ItemDisplayIDs</a>, <a class="el" href="../../#l00042">WorldPackets::Spells::MirrorImageData::RaceID</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l01056">SMSG_MIRRORIMAGE_DATA</a>, <a class="el" href="../../#l00040">WorldPackets::Spells::MirrorImageData::UnitGUID</a>, and <a class="el" href="../../#l00020">WorldPackets::Spells::MirrorImageData::Write()</a>.</p>
+
+</div>
+</div>
 <a id="a7d77e6129c7baa62cd83e96db9b40e02" name="a7d77e6129c7baa62cd83e96db9b40e02"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d77e6129c7baa62cd83e96db9b40e02">&#9670;&#160;</a></span>TEST() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d77e6129c7baa62cd83e96db9b40e02">&#9670;&#160;</a></span>TEST() <span class="overload">[3/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151,73 +305,67 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   65</span>{</div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> caster = ObjectGuid::Create&lt;HighGuid::GameObject&gt;(179784, 42);</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> transport = ObjectGuid::Create&lt;HighGuid::Mo_Transport&gt;(7);</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>    <a class="code hl_class" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html">WorldPackets::Spells::NotifyDestLocSpellCast</a> packet;</div>
-<div class="line"><span class="lineno">   70</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">Caster</a> = caster;</div>
-<div class="line"><span class="lineno">   71</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">DestTransport</a> = transport;</div>
-<div class="line"><span class="lineno">   72</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">SpellID</a> = 22247;</div>
-<div class="line"><span class="lineno">   73</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">Start</a> = <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(1.5f, -2.5f, 3.25f);</div>
-<div class="line"><span class="lineno">   74</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">Dest</a> = <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(4.0f, 5.5f, -6.75f);</div>
-<div class="line"><span class="lineno">   75</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">Elevation</a> = 0.5f;</div>
-<div class="line"><span class="lineno">   76</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">MissileSpeed</a> = 24.0f;</div>
-<div class="line"><span class="lineno">   77</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">Delay</a> = 750;</div>
-<div class="line"><span class="lineno">   78</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">CastCount</a> = 3;</div>
-<div class="line"><span class="lineno">   79</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">MissileCastCount</a> = 9;</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a4b0b3b80e74ccf2146bc54aa86ac1187">Write</a>();</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>);</div>
-<div class="line"><span class="lineno">   83</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), 64u);</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
-<div class="line"><span class="lineno">   86</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), caster);</div>
-<div class="line"><span class="lineno">   87</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), transport);</div>
-<div class="line"><span class="lineno">   88</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 22247u);</div>
-<div class="line"><span class="lineno">   89</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 1.5f);</div>
-<div class="line"><span class="lineno">   90</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), -2.5f);</div>
-<div class="line"><span class="lineno">   91</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 3.25f);</div>
-<div class="line"><span class="lineno">   92</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 4.0f);</div>
-<div class="line"><span class="lineno">   93</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 5.5f);</div>
-<div class="line"><span class="lineno">   94</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), -6.75f);</div>
-<div class="line"><span class="lineno">   95</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 0.5f);</div>
-<div class="line"><span class="lineno">   96</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 24.0f);</div>
-<div class="line"><span class="lineno">   97</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 750u);</div>
-<div class="line"><span class="lineno">   98</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 3u);</div>
-<div class="line"><span class="lineno">   99</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 9u);</div>
-<div class="line"><span class="lineno">  100</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  101</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  102</span>    EXPECT_EQ(read.rpos(), read.size());</div>
-<div class="line"><span class="lineno">  103</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   70</span>{</div>
+<div class="line"><span class="lineno">   71</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> caster = ObjectGuid::Create&lt;HighGuid::GameObject&gt;(179784, 42);</div>
+<div class="line"><span class="lineno">   72</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> transport = ObjectGuid::Create&lt;HighGuid::Mo_Transport&gt;(7);</div>
+<div class="line"><span class="lineno">   73</span> </div>
+<div class="line"><span class="lineno">   74</span>    <a class="code hl_class" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html">WorldPackets::Spells::NotifyDestLocSpellCast</a> packet;</div>
+<div class="line"><span class="lineno">   75</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">Caster</a> = caster;</div>
+<div class="line"><span class="lineno">   76</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">DestTransport</a> = transport;</div>
+<div class="line"><span class="lineno">   77</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">SpellID</a> = 22247;</div>
+<div class="line"><span class="lineno">   78</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">Start</a> = <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(1.5f, -2.5f, 3.25f);</div>
+<div class="line"><span class="lineno">   79</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">Dest</a> = <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(4.0f, 5.5f, -6.75f);</div>
+<div class="line"><span class="lineno">   80</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">Elevation</a> = 0.5f;</div>
+<div class="line"><span class="lineno">   81</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">MissileSpeed</a> = 24.0f;</div>
+<div class="line"><span class="lineno">   82</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">Delay</a> = 750;</div>
+<div class="line"><span class="lineno">   83</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">CastCount</a> = 3;</div>
+<div class="line"><span class="lineno">   84</span>    packet.<a class="code hl_variable" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">MissileCastCount</a> = 9;</div>
+<div class="line"><span class="lineno">   85</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a4b0b3b80e74ccf2146bc54aa86ac1187">Write</a>();</div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>);</div>
+<div class="line"><span class="lineno">   88</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), 64u);</div>
+<div class="line"><span class="lineno">   89</span> </div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
+<div class="line"><span class="lineno">   91</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), caster);</div>
+<div class="line"><span class="lineno">   92</span>    EXPECT_EQ(read.read&lt;<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&gt;(), transport);</div>
+<div class="line"><span class="lineno">   93</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 22247u);</div>
+<div class="line"><span class="lineno">   94</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 1.5f);</div>
+<div class="line"><span class="lineno">   95</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), -2.5f);</div>
+<div class="line"><span class="lineno">   96</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 3.25f);</div>
+<div class="line"><span class="lineno">   97</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 4.0f);</div>
+<div class="line"><span class="lineno">   98</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 5.5f);</div>
+<div class="line"><span class="lineno">   99</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), -6.75f);</div>
+<div class="line"><span class="lineno">  100</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 0.5f);</div>
+<div class="line"><span class="lineno">  101</span>    EXPECT_FLOAT_EQ(read.read&lt;<span class="keywordtype">float</span>&gt;(), 24.0f);</div>
+<div class="line"><span class="lineno">  102</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 750u);</div>
+<div class="line"><span class="lineno">  103</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 3u);</div>
+<div class="line"><span class="lineno">  104</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 9u);</div>
+<div class="line"><span class="lineno">  105</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  106</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  107</span>    EXPECT_EQ(read.rpos(), read.size());</div>
+<div class="line"><span class="lineno">  108</span>}</div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
-<div class="ttc" id="aclassByteBuffer_html_a0be375370879a95ef6ec68cc8916ab61"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">ByteBuffer::size</a></div><div class="ttdeci">std::size_t size() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:444</div></div>
-<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
-<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
-<div class="ttc" id="aclassWorldPacket_html_a666547feae3b83bfbba424a541287239"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">WorldPacket::GetOpcode</a></div><div class="ttdeci">uint16 GetOpcode() const</div><div class="ttdef"><b>Definition</b> WorldPacket.h:75</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html">WorldPackets::Spells::NotifyDestLocSpellCast</a></div><div class="ttdef"><b>Definition</b> SpellPackets.h:30</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a19a4058d257bdf38ece012970339d6ae"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a></div><div class="ttdeci">ObjectGuid DestTransport</div><div class="ttdef"><b>Definition</b> SpellPackets.h:37</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a1e87f3b51151625c6bb46bdce71d753c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a></div><div class="ttdeci">uint8 MissileCastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:45</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a2682089398faa924b64e183a6e1b78a8"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a></div><div class="ttdeci">Position Dest</div><div class="ttdef"><b>Definition</b> SpellPackets.h:40</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a4b0b3b80e74ccf2146bc54aa86ac1187"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a4b0b3b80e74ccf2146bc54aa86ac1187">WorldPackets::Spells::NotifyDestLocSpellCast::Write</a></div><div class="ttdeci">WorldPacket const * Write() override</div><div class="ttdef"><b>Definition</b> SpellPackets.cpp:20</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a51825389c05d89975780f5253b5a66a3"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a></div><div class="ttdeci">uint32 Delay</div><div class="ttdef"><b>Definition</b> SpellPackets.h:43</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a7d252b4b5582a7886f0c4084a595914c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a></div><div class="ttdeci">Position Start</div><div class="ttdef"><b>Definition</b> SpellPackets.h:39</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a8e91784f4fc6803a02734e185b4e47f9"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:38</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a96d0a91ab0f207f0dd9866e5ff54b52b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:36</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a976215e3bb83b1a4690fd7b5cb679c18"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a></div><div class="ttdeci">uint8 CastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:44</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_acf45f91608da24513960284f7f215f5b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a></div><div class="ttdeci">float MissileSpeed</div><div class="ttdef"><b>Definition</b> SpellPackets.h:42</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_ae5ce568dc29677e9c5caa2783d799050"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a></div><div class="ttdeci">float Elevation</div><div class="ttdef"><b>Definition</b> SpellPackets.h:41</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html">WorldPackets::Spells::NotifyDestLocSpellCast</a></div><div class="ttdef"><b>Definition</b> SpellPackets.h:55</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a19a4058d257bdf38ece012970339d6ae"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a19a4058d257bdf38ece012970339d6ae">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a></div><div class="ttdeci">ObjectGuid DestTransport</div><div class="ttdef"><b>Definition</b> SpellPackets.h:62</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a1e87f3b51151625c6bb46bdce71d753c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a1e87f3b51151625c6bb46bdce71d753c">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a></div><div class="ttdeci">uint8 MissileCastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:70</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a2682089398faa924b64e183a6e1b78a8"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a2682089398faa924b64e183a6e1b78a8">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a></div><div class="ttdeci">Position Dest</div><div class="ttdef"><b>Definition</b> SpellPackets.h:65</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a4b0b3b80e74ccf2146bc54aa86ac1187"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a4b0b3b80e74ccf2146bc54aa86ac1187">WorldPackets::Spells::NotifyDestLocSpellCast::Write</a></div><div class="ttdeci">WorldPacket const * Write() override</div><div class="ttdef"><b>Definition</b> SpellPackets.cpp:44</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a51825389c05d89975780f5253b5a66a3"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a51825389c05d89975780f5253b5a66a3">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a></div><div class="ttdeci">uint32 Delay</div><div class="ttdef"><b>Definition</b> SpellPackets.h:68</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a7d252b4b5582a7886f0c4084a595914c"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a7d252b4b5582a7886f0c4084a595914c">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a></div><div class="ttdeci">Position Start</div><div class="ttdef"><b>Definition</b> SpellPackets.h:64</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a8e91784f4fc6803a02734e185b4e47f9"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a8e91784f4fc6803a02734e185b4e47f9">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:63</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a96d0a91ab0f207f0dd9866e5ff54b52b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a96d0a91ab0f207f0dd9866e5ff54b52b">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:61</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_a976215e3bb83b1a4690fd7b5cb679c18"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#a976215e3bb83b1a4690fd7b5cb679c18">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a></div><div class="ttdeci">uint8 CastCount</div><div class="ttdef"><b>Definition</b> SpellPackets.h:69</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_acf45f91608da24513960284f7f215f5b"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#acf45f91608da24513960284f7f215f5b">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a></div><div class="ttdeci">float MissileSpeed</div><div class="ttdef"><b>Definition</b> SpellPackets.h:67</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast_html_ae5ce568dc29677e9c5caa2783d799050"><div class="ttname"><a href="../../d7/d9a/classWorldPackets_1_1Spells_1_1NotifyDestLocSpellCast.html#ae5ce568dc29677e9c5caa2783d799050">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a></div><div class="ttdeci">float Elevation</div><div class="ttdef"><b>Definition</b> SpellPackets.h:66</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba831df7c06a76c1d7d2ee0b93e4196bd8">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a></div><div class="ttdeci">@ SMSG_NOTIFY_DEST_LOC_SPELL_CAST</div><div class="ttdef"><b>Definition</b> Opcodes.h:1196</div></div>
 <div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00044">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a>, <a class="el" href="../../#l00036">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a>, <a class="el" href="../../#l00043">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a>, <a class="el" href="../../#l00040">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a>, <a class="el" href="../../#l00037">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a>, <a class="el" href="../../#l00041">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00045">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a>, <a class="el" href="../../#l00042">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l01196">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>, <a class="el" href="../../#l00038">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a>, <a class="el" href="../../#l00039">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a>, and <a class="el" href="../../#l00020">WorldPackets::Spells::NotifyDestLocSpellCast::Write()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00069">WorldPackets::Spells::NotifyDestLocSpellCast::CastCount</a>, <a class="el" href="../../#l00061">WorldPackets::Spells::NotifyDestLocSpellCast::Caster</a>, <a class="el" href="../../#l00068">WorldPackets::Spells::NotifyDestLocSpellCast::Delay</a>, <a class="el" href="../../#l00065">WorldPackets::Spells::NotifyDestLocSpellCast::Dest</a>, <a class="el" href="../../#l00062">WorldPackets::Spells::NotifyDestLocSpellCast::DestTransport</a>, <a class="el" href="../../#l00066">WorldPackets::Spells::NotifyDestLocSpellCast::Elevation</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00070">WorldPackets::Spells::NotifyDestLocSpellCast::MissileCastCount</a>, <a class="el" href="../../#l00067">WorldPackets::Spells::NotifyDestLocSpellCast::MissileSpeed</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l01196">SMSG_NOTIFY_DEST_LOC_SPELL_CAST</a>, <a class="el" href="../../#l00063">WorldPackets::Spells::NotifyDestLocSpellCast::SpellID</a>, <a class="el" href="../../#l00064">WorldPackets::Spells::NotifyDestLocSpellCast::Start</a>, and <a class="el" href="../../#l00044">WorldPackets::Spells::NotifyDestLocSpellCast::Write()</a>.</p>
 
 </div>
 </div>
 <a id="a58f9f90f2322b5118064a891cdd15c98" name="a58f9f90f2322b5118064a891cdd15c98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a58f9f90f2322b5118064a891cdd15c98">&#9670;&#160;</a></span>TEST() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a58f9f90f2322b5118064a891cdd15c98">&#9670;&#160;</a></span>TEST() <span class="overload">[4/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -241,25 +389,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   54</span>{</div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_class" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a> packet;</div>
-<div class="line"><span class="lineno">   56</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a> = ObjectGuid::Create&lt;HighGuid::Player&gt;(0x1234);</div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">Write</a>();</div>
-<div class="line"><span class="lineno">   58</span> </div>
-<div class="line"><span class="lineno">   59</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + 1 + 12);</div>
-<div class="line"><span class="lineno">   60</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>{</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_class" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a> packet;</div>
+<div class="line"><span class="lineno">   61</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a> = ObjectGuid::Create&lt;HighGuid::Player&gt;(0x1234);</div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">Write</a>();</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + 1 + 12);</div>
+<div class="line"><span class="lineno">   65</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html_a07e7802fc81a89510d4286ecf52ddb08"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">ObjectGuid::WriteAsPacked</a></div><div class="ttdeci">PackedGuid WriteAsPacked() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:349</div></div>
 <div class="ttc" id="aclassPackedGuid_html_a22ac06b7072951e84bbf69abcd7d58f6"><div class="ttname"><a href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">PackedGuid::size</a></div><div class="ttdeci">std::size_t size() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:301</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a></div><div class="ttdef"><b>Definition</b> SpellPackets.h:49</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a2a28d8b8fe58e8fc88548fbca316265f"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">WorldPackets::Spells::ResumeCastBar::Write</a></div><div class="ttdeci">WorldPacket const * Write() override</div><div class="ttdef"><b>Definition</b> SpellPackets.cpp:38</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_abc4d1e6c2faf67cd6105149e3af84d93"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">WorldPackets::Spells::ResumeCastBar::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:55</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a></div><div class="ttdef"><b>Definition</b> SpellPackets.h:74</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a2a28d8b8fe58e8fc88548fbca316265f"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">WorldPackets::Spells::ResumeCastBar::Write</a></div><div class="ttdeci">WorldPacket const * Write() override</div><div class="ttdef"><b>Definition</b> SpellPackets.cpp:62</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_abc4d1e6c2faf67cd6105149e3af84d93"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">WorldPackets::Spells::ResumeCastBar::Caster</a></div><div class="ttdeci">ObjectGuid Caster</div><div class="ttdef"><b>Definition</b> SpellPackets.h:80</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">WorldPackets::Spells::ResumeCastBar::Caster</a>, <a class="el" href="../../#l00301">PackedGuid::size()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00038">WorldPackets::Spells::ResumeCastBar::Write()</a>, and <a class="el" href="../../#l00349">ObjectGuid::WriteAsPacked()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">WorldPackets::Spells::ResumeCastBar::Caster</a>, <a class="el" href="../../#l00301">PackedGuid::size()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00062">WorldPackets::Spells::ResumeCastBar::Write()</a>, and <a class="el" href="../../#l00349">ObjectGuid::WriteAsPacked()</a>.</p>
 
 </div>
 </div>
 <a id="aa647b6c3d681014fcca7d15955db224f" name="aa647b6c3d681014fcca7d15955db224f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa647b6c3d681014fcca7d15955db224f">&#9670;&#160;</a></span>TEST() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa647b6c3d681014fcca7d15955db224f">&#9670;&#160;</a></span>TEST() <span class="overload">[5/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -283,41 +431,41 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
-<div class="line"><span class="lineno">   25</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> caster = ObjectGuid::Create&lt;HighGuid::Player&gt;(0x1234);</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> target = ObjectGuid::Create&lt;HighGuid::Unit&gt;(6, 0x42);</div>
-<div class="line"><span class="lineno">   27</span> </div>
-<div class="line"><span class="lineno">   28</span>    <a class="code hl_class" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a> packet;</div>
-<div class="line"><span class="lineno">   29</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a> = caster;</div>
-<div class="line"><span class="lineno">   30</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa98a4ae9df3203b4d4315125598fd740">Target</a> = target;</div>
-<div class="line"><span class="lineno">   31</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a355d852fa093ae6324900e89c52daacc">SpellID</a> = 48071;</div>
-<div class="line"><span class="lineno">   32</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a0fe4c9bf216b907e846bac87cf68e3f1">TimeLeft</a> = 1034;</div>
-<div class="line"><span class="lineno">   33</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa40f4c8a15f69c315591eb0d0d16907c">TotalTime</a> = 1367;</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">Write</a>();</div>
-<div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baec01a6e70fd2960a6a9eeaa1ef92b024">SMSG_RESUME_CAST_BAR</a>);</div>
-<div class="line"><span class="lineno">   37</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), caster.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + target.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + 12);</div>
-<div class="line"><span class="lineno">   38</span> </div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
-<div class="line"><span class="lineno">   40</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> readCaster;</div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> readTarget;</div>
-<div class="line"><span class="lineno">   42</span>    read &gt;&gt; readCaster.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
-<div class="line"><span class="lineno">   43</span>    read &gt;&gt; readTarget.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
-<div class="line"><span class="lineno">   44</span>    EXPECT_EQ(readCaster, caster);</div>
-<div class="line"><span class="lineno">   45</span>    EXPECT_EQ(readTarget, target);</div>
-<div class="line"><span class="lineno">   46</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 48071u);</div>
-<div class="line"><span class="lineno">   47</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1034u);</div>
-<div class="line"><span class="lineno">   48</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1367u);</div>
-<div class="line"><span class="lineno">   49</span>    EXPECT_EQ(read.rpos(), read.size());</div>
-<div class="line"><span class="lineno">   50</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> caster = ObjectGuid::Create&lt;HighGuid::Player&gt;(0x1234);</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> target = ObjectGuid::Create&lt;HighGuid::Unit&gt;(6, 0x42);</div>
+<div class="line"><span class="lineno">   32</span> </div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_class" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html">WorldPackets::Spells::ResumeCastBar</a> packet;</div>
+<div class="line"><span class="lineno">   34</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#abc4d1e6c2faf67cd6105149e3af84d93">Caster</a> = caster;</div>
+<div class="line"><span class="lineno">   35</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa98a4ae9df3203b4d4315125598fd740">Target</a> = target;</div>
+<div class="line"><span class="lineno">   36</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a355d852fa093ae6324900e89c52daacc">SpellID</a> = 48071;</div>
+<div class="line"><span class="lineno">   37</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a0fe4c9bf216b907e846bac87cf68e3f1">TimeLeft</a> = 1034;</div>
+<div class="line"><span class="lineno">   38</span>    packet.<a class="code hl_variable" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa40f4c8a15f69c315591eb0d0d16907c">TotalTime</a> = 1367;</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>* data = packet.<a class="code hl_function" href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a2a28d8b8fe58e8fc88548fbca316265f">Write</a>();</div>
+<div class="line"><span class="lineno">   40</span> </div>
+<div class="line"><span class="lineno">   41</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baec01a6e70fd2960a6a9eeaa1ef92b024">SMSG_RESUME_CAST_BAR</a>);</div>
+<div class="line"><span class="lineno">   42</span>    ASSERT_EQ(data-&gt;<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), caster.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + target.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a07e7802fc81a89510d4286ecf52ddb08">WriteAsPacked</a>().<a class="code hl_function" href="../../da/d23/classPackedGuid.html#a22ac06b7072951e84bbf69abcd7d58f6">size</a>() + 12);</div>
+<div class="line"><span class="lineno">   43</span> </div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> read(*data);</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> readCaster;</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> readTarget;</div>
+<div class="line"><span class="lineno">   47</span>    read &gt;&gt; readCaster.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
+<div class="line"><span class="lineno">   48</span>    read &gt;&gt; readTarget.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
+<div class="line"><span class="lineno">   49</span>    EXPECT_EQ(readCaster, caster);</div>
+<div class="line"><span class="lineno">   50</span>    EXPECT_EQ(readTarget, target);</div>
+<div class="line"><span class="lineno">   51</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 48071u);</div>
+<div class="line"><span class="lineno">   52</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1034u);</div>
+<div class="line"><span class="lineno">   53</span>    EXPECT_EQ(read.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 1367u);</div>
+<div class="line"><span class="lineno">   54</span>    EXPECT_EQ(read.rpos(), read.size());</div>
+<div class="line"><span class="lineno">   55</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html_af2b5cd8ff82b26233adb50a1d8b6cbd9"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ObjectGuid::ReadAsPacked</a></div><div class="ttdeci">PackedGuidReader ReadAsPacked()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a0fe4c9bf216b907e846bac87cf68e3f1"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a0fe4c9bf216b907e846bac87cf68e3f1">WorldPackets::Spells::ResumeCastBar::TimeLeft</a></div><div class="ttdeci">uint32 TimeLeft</div><div class="ttdef"><b>Definition</b> SpellPackets.h:58</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a355d852fa093ae6324900e89c52daacc"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a355d852fa093ae6324900e89c52daacc">WorldPackets::Spells::ResumeCastBar::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:57</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_aa40f4c8a15f69c315591eb0d0d16907c"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa40f4c8a15f69c315591eb0d0d16907c">WorldPackets::Spells::ResumeCastBar::TotalTime</a></div><div class="ttdeci">uint32 TotalTime</div><div class="ttdef"><b>Definition</b> SpellPackets.h:59</div></div>
-<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_aa98a4ae9df3203b4d4315125598fd740"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa98a4ae9df3203b4d4315125598fd740">WorldPackets::Spells::ResumeCastBar::Target</a></div><div class="ttdeci">ObjectGuid Target</div><div class="ttdef"><b>Definition</b> SpellPackets.h:56</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a0fe4c9bf216b907e846bac87cf68e3f1"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a0fe4c9bf216b907e846bac87cf68e3f1">WorldPackets::Spells::ResumeCastBar::TimeLeft</a></div><div class="ttdeci">uint32 TimeLeft</div><div class="ttdef"><b>Definition</b> SpellPackets.h:83</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_a355d852fa093ae6324900e89c52daacc"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#a355d852fa093ae6324900e89c52daacc">WorldPackets::Spells::ResumeCastBar::SpellID</a></div><div class="ttdeci">uint32 SpellID</div><div class="ttdef"><b>Definition</b> SpellPackets.h:82</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_aa40f4c8a15f69c315591eb0d0d16907c"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa40f4c8a15f69c315591eb0d0d16907c">WorldPackets::Spells::ResumeCastBar::TotalTime</a></div><div class="ttdeci">uint32 TotalTime</div><div class="ttdef"><b>Definition</b> SpellPackets.h:84</div></div>
+<div class="ttc" id="aclassWorldPackets_1_1Spells_1_1ResumeCastBar_html_aa98a4ae9df3203b4d4315125598fd740"><div class="ttname"><a href="../../d2/d82/classWorldPackets_1_1Spells_1_1ResumeCastBar.html#aa98a4ae9df3203b4d4315125598fd740">WorldPackets::Spells::ResumeCastBar::Target</a></div><div class="ttdeci">ObjectGuid Target</div><div class="ttdef"><b>Definition</b> SpellPackets.h:81</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baec01a6e70fd2960a6a9eeaa1ef92b024"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baec01a6e70fd2960a6a9eeaa1ef92b024">SMSG_RESUME_CAST_BAR</a></div><div class="ttdeci">@ SMSG_RESUME_CAST_BAR</div><div class="ttdef"><b>Definition</b> Opcodes.h:363</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">WorldPackets::Spells::ResumeCastBar::Caster</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00301">PackedGuid::size()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00363">SMSG_RESUME_CAST_BAR</a>, <a class="el" href="../../#l00057">WorldPackets::Spells::ResumeCastBar::SpellID</a>, <a class="el" href="../../#l00056">WorldPackets::Spells::ResumeCastBar::Target</a>, <a class="el" href="../../#l00058">WorldPackets::Spells::ResumeCastBar::TimeLeft</a>, <a class="el" href="../../#l00059">WorldPackets::Spells::ResumeCastBar::TotalTime</a>, <a class="el" href="../../#l00038">WorldPackets::Spells::ResumeCastBar::Write()</a>, and <a class="el" href="../../#l00349">ObjectGuid::WriteAsPacked()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">WorldPackets::Spells::ResumeCastBar::Caster</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00301">PackedGuid::size()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00363">SMSG_RESUME_CAST_BAR</a>, <a class="el" href="../../#l00082">WorldPackets::Spells::ResumeCastBar::SpellID</a>, <a class="el" href="../../#l00081">WorldPackets::Spells::ResumeCastBar::Target</a>, <a class="el" href="../../#l00083">WorldPackets::Spells::ResumeCastBar::TimeLeft</a>, <a class="el" href="../../#l00084">WorldPackets::Spells::ResumeCastBar::TotalTime</a>, <a class="el" href="../../#l00062">WorldPackets::Spells::ResumeCastBar::Write()</a>, and <a class="el" href="../../#l00349">ObjectGuid::WriteAsPacked()</a>.</p>
 
 </div>
 </div>
@@ -327,7 +475,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../dir_958bb27ac81859502ebf5489c092dbc1.html">Packets</a></li><li class="navelem"><a class="el" href="../../d2/dd7/SpellPacketsTest_8cpp.html">SpellPacketsTest.cpp</a></li>
-    <li class="footer">Generated on Sat Dec 26 2026 12:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

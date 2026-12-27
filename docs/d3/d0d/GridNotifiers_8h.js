@@ -1,9 +1,12 @@
 var GridNotifiers_8h =
 [
+    [ "Acore::VisibilityUpdateBatch", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html", "d9/d22/classAcore_1_1VisibilityUpdateBatch" ],
+    [ "Acore::VisibilityUpdateBatch::Entry", "d0/d21/structAcore_1_1VisibilityUpdateBatch_1_1Entry.html", "d0/d21/structAcore_1_1VisibilityUpdateBatch_1_1Entry" ],
     [ "Acore::VisibleNotifier", "d1/d05/structAcore_1_1VisibleNotifier.html", "d1/d05/structAcore_1_1VisibleNotifier" ],
     [ "Acore::VisibleChangesNotifier", "dd/da8/structAcore_1_1VisibleChangesNotifier.html", "dd/da8/structAcore_1_1VisibleChangesNotifier" ],
     [ "Acore::PlayerRelocationNotifier", "d7/d08/structAcore_1_1PlayerRelocationNotifier.html", "d7/d08/structAcore_1_1PlayerRelocationNotifier" ],
     [ "Acore::CreatureRelocationNotifier", "d1/dba/structAcore_1_1CreatureRelocationNotifier.html", "d1/dba/structAcore_1_1CreatureRelocationNotifier" ],
+    [ "Acore::CreatureAIRelocationNotifier", "d1/d7f/structAcore_1_1CreatureAIRelocationNotifier.html", "d1/d7f/structAcore_1_1CreatureAIRelocationNotifier" ],
     [ "Acore::AIRelocationNotifier", "d0/dec/structAcore_1_1AIRelocationNotifier.html", "d0/dec/structAcore_1_1AIRelocationNotifier" ],
     [ "Acore::MessageDistDeliverer", "d2/dd0/structAcore_1_1MessageDistDeliverer.html", "d2/dd0/structAcore_1_1MessageDistDeliverer" ],
     [ "Acore::MessageDistDelivererToHostile", "db/d61/structAcore_1_1MessageDistDelivererToHostile.html", "db/d61/structAcore_1_1MessageDistDelivererToHostile" ],

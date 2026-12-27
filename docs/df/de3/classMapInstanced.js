@@ -11,6 +11,7 @@ var classMapInstanced =
     [ "DestroyInstance", "df/de3/classMapInstanced.html#aaff2d76ae18bb7416e0cc8c16e0375d7", null ],
     [ "FindInstanceMap", "df/de3/classMapInstanced.html#a6ec8d0547ce589613f53a2c8d0f4a7fa", null ],
     [ "GetInstancedMaps", "df/de3/classMapInstanced.html#aff2cc0a1f57f06ead9a3e999c1c7dba0", null ],
+    [ "HasPartialUpdateWork", "df/de3/classMapInstanced.html#a891a03424a1bc222c057caf5e65d5190", null ],
     [ "InitVisibilityDistance", "df/de3/classMapInstanced.html#a29380bc11b3e33278338bcff32b3cbec", null ],
     [ "UnloadAll", "df/de3/classMapInstanced.html#a7fb86dd2f4b60721aabf3923c461f1fc", null ],
     [ "Update", "df/de3/classMapInstanced.html#a0fce5af3a96e35e9cbe44d73bac8b2df", null ],

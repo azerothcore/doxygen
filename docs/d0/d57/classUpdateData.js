@@ -6,6 +6,7 @@ var classUpdateData =
     [ "AddUpdateBlock", "d0/d57/classUpdateData.html#a66fd30f02a3c70a4a4de5be8e87d19df", null ],
     [ "BuildPacket", "d0/d57/classUpdateData.html#a3bea592b01b6c9e41b863c26fd602d45", null ],
     [ "Clear", "d0/d57/classUpdateData.html#adc0750db190d94fed3bfef72da75066c", null ],
+    [ "GetDataSize", "d0/d57/classUpdateData.html#ac848c68f63e5dfcf6a8ea33d579508af", null ],
     [ "HasData", "d0/d57/classUpdateData.html#a067577372028ad59aea7942f0cd4a5c2", null ],
     [ "m_blockCount", "d0/d57/classUpdateData.html#a791f9606867a40d018f67600e338a08e", null ],
     [ "m_data", "d0/d57/classUpdateData.html#ac21a3bda51f8d1d2b71be6d00d760e38", null ],

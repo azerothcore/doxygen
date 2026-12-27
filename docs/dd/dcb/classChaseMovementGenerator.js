@@ -16,6 +16,7 @@ var classChaseMovementGenerator =
     [ "HasLostTarget", "dd/dcb/classChaseMovementGenerator.html#ad3100749f673d40913020f0d1df1e692", null ],
     [ "MovementInform", "dd/dcb/classChaseMovementGenerator.html#ac325e618f8dd0376a7c726df993e2e3d", null ],
     [ "PositionOkay", "dd/dcb/classChaseMovementGenerator.html#a11b7bbb07819ac4cbe6c9268429047ea", null ],
+    [ "PositionOkay", "dd/dcb/classChaseMovementGenerator.html#a671ac3c25a5cbc17e77091de652c38e3", null ],
     [ "SetNewTarget", "dd/dcb/classChaseMovementGenerator.html#a4ca225d9e4ded1e7de6249595f69f912", null ],
     [ "SetOffsetAndAngle", "dd/dcb/classChaseMovementGenerator.html#a9b29cbccc856e2ca05f7a3d83bbe03b0", null ],
     [ "unitSpeedChanged", "dd/dcb/classChaseMovementGenerator.html#a81cb99fcec507afb4b0dc8d8a3081cdc", null ],

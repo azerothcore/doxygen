@@ -1,5 +1,6 @@
 var structGameObjectTemplate =
 [
+    [ "CannotBeUsedUnderImmunity", "dd/d3b/structGameObjectTemplate.html#a1668aa41451d0ee3bcdcfed26211454e", null ],
     [ "GetAutoCloseTime", "dd/d3b/structGameObjectTemplate.html#a19610d1dbeacd9f5ee907fa427d6663d", null ],
     [ "GetCharges", "dd/d3b/structGameObjectTemplate.html#a7c5724594df57db3bdb71b1daea87df3", null ],
     [ "GetCooldown", "dd/d3b/structGameObjectTemplate.html#a86afe986dba59379167186254eec1d03", null ],

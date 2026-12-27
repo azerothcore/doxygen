@@ -54,6 +54,7 @@ var classSpellScript =
     [ "PreventHitDefaultEffect", "df/d92/classSpellScript.html#a56ed3ad5cf4ebc848946a9d8f1c35d5f", null ],
     [ "PreventHitEffect", "df/d92/classSpellScript.html#a7766a6cfd39473509b29c35a79a6d12d", null ],
     [ "PreventHitHeal", "df/d92/classSpellScript.html#a7a71facae73e117fd41ec362729eccca", null ],
+    [ "SetCastResultParam", "df/d92/classSpellScript.html#aed14236902c674fe175017c51c980028", null ],
     [ "SetCustomCastResultMessage", "df/d92/classSpellScript.html#a94442322faef9f04890b18a421067150", null ],
     [ "SetEffectValue", "df/d92/classSpellScript.html#a16e04c9fb0bd78166cc72eaadcb2648d", null ],
     [ "SetExplTargetDest", "df/d92/classSpellScript.html#a256e6f9b002c24080d76850bd2828b01", null ],

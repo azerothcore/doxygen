@@ -9,6 +9,7 @@ var structinstance__trial__of__the__crusader =
     [ "DespawnChampionPets", "d8/d7d/structinstance__trial__of__the__crusader.html#a747794ef5198f4bcdefb2391d0d2fe26", null ],
     [ "DoCheckDedicatedInsanity", "d8/d7d/structinstance__trial__of__the__crusader.html#ac0251121f17166c0a7e5980822d2800b", null ],
     [ "DoNeedCleanup", "d8/d7d/structinstance__trial__of__the__crusader.html#a6b2146ae0955e50eca3b0386528a309c", null ],
+    [ "FillInitialWorldStates", "d8/d7d/structinstance__trial__of__the__crusader.html#a3071ee746a3e2ea44adedfbd2ce96d9d", null ],
     [ "GetBarrettEntry", "d8/d7d/structinstance__trial__of__the__crusader.html#ab5c4b0930654adadaa04600670370301", null ],
     [ "GetCrusadersCacheEntry", "d8/d7d/structinstance__trial__of__the__crusader.html#ae6ccaa688e9622caa0a4d856ce79906e", null ],
     [ "GetData", "d8/d7d/structinstance__trial__of__the__crusader.html#a3bcfaeb0e68ecb088b90ac909fbb3a7c", null ],
