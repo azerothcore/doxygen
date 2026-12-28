@@ -2,8 +2,8 @@ var Util_8cpp =
 [
     [ "consoleToUtf8", "d9/da5/Util_8cpp.html#a0da0f18a290f7efb94e632d8ffa819d1", null ],
     [ "CreatePIDFile", "d9/da5/Util_8cpp.html#a8eaff2d3f9402bfbde369f66eb7a8ebb", null ],
-    [ "GetMainPartOfName", "d9/da5/Util_8cpp.html#a856c0e32aef56abc9d36e7be0364e636", null ],
     [ "GetPID", "d9/da5/Util_8cpp.html#ad64d0d38c0770cbea682c439fc38ce4f", null ],
+    [ "GetRussianNameStemLength", "d9/da5/Util_8cpp.html#acc1521c040b1f55905ebee3a4e16bf44", null ],
     [ "GetTypeName", "d9/da5/Util_8cpp.html#aaece4867df5ff4fa4d15a8db3dbacff1", null ],
     [ "IsIPAddress", "d9/da5/Util_8cpp.html#a673f2e86a3a241f52994e86224f77afc", null ],
     [ "MoneyStringToMoney", "d9/da5/Util_8cpp.html#a7c87560ed2ed33c60d9744beb97d1b33", null ],

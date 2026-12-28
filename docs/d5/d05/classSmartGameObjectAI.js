@@ -6,6 +6,7 @@ var classSmartGameObjectAI =
     [ "EventInform", "d5/d05/classSmartGameObjectAI.html#a692787e8922b922bf461496c13084027", null ],
     [ "GetData", "d5/d05/classSmartGameObjectAI.html#a05fca984c83c7670b410332220ac4a91", null ],
     [ "GetScript", "d5/d05/classSmartGameObjectAI.html#a8fdf6339cad962502381081955776634", null ],
+    [ "GetScript", "d5/d05/classSmartGameObjectAI.html#a25b5f2144db67ad9350604d912a5b3e6", null ],
     [ "GossipHello", "d5/d05/classSmartGameObjectAI.html#a319ac690004b4d0328e3a70696bb6c83", null ],
     [ "GossipSelect", "d5/d05/classSmartGameObjectAI.html#ab5cb3c976d87d9e9f255734f5e7c74d2", null ],
     [ "GossipSelectCode", "d5/d05/classSmartGameObjectAI.html#ae1dacc85c9c578355cfc79783c21f3cb", null ],

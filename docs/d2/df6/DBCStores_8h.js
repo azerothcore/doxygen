@@ -1,5 +1,7 @@
 var DBCStores_8h =
 [
+    [ "CharFacialHairMap", "d2/df6/DBCStores_8h.html#a4cccedaefcac4ad3497e71e297d30512", null ],
+    [ "CharSectionMap", "d2/df6/DBCStores_8h.html#a7422c49428d9cc962a4e12e704b1ab93", null ],
     [ "MapDifficultyMap", "d2/df6/DBCStores_8h.html#ab308ce9e8dcedd62a833c94bd529dba2", null ],
     [ "SimpleFactionsList", "d2/df6/DBCStores_8h.html#a1eb137e3fb7e38599557bf7ce7c8a981", null ],
     [ "SkillLineAbilityIndexBySkillLine", "d2/df6/DBCStores_8h.html#a7310e7ca73ddb97a809bce03e33cc38d", null ],
@@ -13,6 +15,8 @@ var DBCStores_8h =
     [ "FindTextSoundEmoteFor", "d2/df6/DBCStores_8h.html#a45634cb42b7a7cead731c342ffbedaec", null ],
     [ "GetBattlegroundBracketById", "d2/df6/DBCStores_8h.html#a985e497bdaf99981b762999b19d0724c", null ],
     [ "GetBattlegroundBracketByLevel", "d2/df6/DBCStores_8h.html#a73d34d857e5e1ebc289eda1dc36e4d7e", null ],
+    [ "GetCharFacialHairEntry", "d2/df6/DBCStores_8h.html#a35a05b14ea0dd5f277d191d07f485d25", null ],
+    [ "GetCharSectionEntry", "d2/df6/DBCStores_8h.html#a784a35c688dff6d2812c59f925950dc2", null ],
     [ "GetCharStartOutfitEntry", "d2/df6/DBCStores_8h.html#accdbe5db6fa908c53b90259351646f72", null ],
     [ "GetContentLevelsForMapAndZone", "d2/df6/DBCStores_8h.html#a173f98dd9664500fdbdd2f7dadb5885c", null ],
     [ "GetDefaultMapLight", "d2/df6/DBCStores_8h.html#ac85312571ff0deab6d303b8907e5b24a", null ],
@@ -46,6 +50,9 @@ var DBCStores_8h =
     [ "sBankBagSlotPricesStore", "d2/df6/DBCStores_8h.html#ac23ee38f90604810485a3d0adfdf8cf6", null ],
     [ "sBarberShopStyleStore", "d2/df6/DBCStores_8h.html#aa53bca705fed162d9629e396b82f6bd1", null ],
     [ "sBattlemasterListStore", "d2/df6/DBCStores_8h.html#a77e97d6c628460065eabb2f3711329c1", null ],
+    [ "sCharacterFacialHairStylesStore", "d2/df6/DBCStores_8h.html#a5fab8fe5905a958071f9e730dfefabe9", null ],
+    [ "sCharFacialHairMap", "d2/df6/DBCStores_8h.html#ac4dac596d57cbfdfe81f1e90bd04ad69", null ],
+    [ "sCharSectionMap", "d2/df6/DBCStores_8h.html#a87ecd82a0cb10e36b6027b0579ac52ae", null ],
     [ "sCharSectionsStore", "d2/df6/DBCStores_8h.html#ad3ab80afbb1ee8d20e8158d116644de0", null ],
     [ "sCharStartOutfitStore", "d2/df6/DBCStores_8h.html#a5fbdd3a66062c9929ca941f686924aeb", null ],
     [ "sCharTitlesStore", "d2/df6/DBCStores_8h.html#a818a5659ef6ff267f5b971ce776e3223", null ],

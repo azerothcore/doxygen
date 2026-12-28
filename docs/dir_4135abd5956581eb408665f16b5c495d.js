@@ -35,6 +35,7 @@ var dir_4135abd5956581eb408665f16b5c495d =
     [ "QueryResult.cpp", "de/d71/QueryResult_8cpp.html", null ],
     [ "QueryResult.h", "d4/d39/QueryResult_8h.html", "d4/d39/QueryResult_8h" ],
     [ "SQLOperation.h", "d6/d60/SQLOperation_8h.html", "d6/d60/SQLOperation_8h" ],
+    [ "SynchConnectionWaiter.h", "dc/d16/SynchConnectionWaiter_8h.html", "dc/d16/SynchConnectionWaiter_8h" ],
     [ "Transaction.cpp", "d0/d1f/Transaction_8cpp.html", "d0/d1f/Transaction_8cpp" ],
     [ "Transaction.h", "da/db8/Transaction_8h.html", "da/db8/Transaction_8h" ]
 ];

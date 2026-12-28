@@ -17,6 +17,7 @@ var dir_43e7897c178d93c6d8680fe95b52aac8 =
     [ "PartyKillLogTest.cpp", "d0/d5b/PartyKillLogTest_8cpp.html", "d0/d5b/PartyKillLogTest_8cpp" ],
     [ "PeriodicEnergizeThreatTest.cpp", "d6/d24/PeriodicEnergizeThreatTest_8cpp.html", "d6/d24/PeriodicEnergizeThreatTest_8cpp" ],
     [ "SnakeTrapEvadeTest.cpp", "d2/dd9/SnakeTrapEvadeTest_8cpp.html", null ],
+    [ "SpellBlockAndTakenBonusTest.cpp", "da/df4/SpellBlockAndTakenBonusTest_8cpp.html", "da/df4/SpellBlockAndTakenBonusTest_8cpp" ],
     [ "SpellCombatLogTest.cpp", "d7/d60/SpellCombatLogTest_8cpp.html", "d7/d60/SpellCombatLogTest_8cpp" ],
     [ "SpellDamageLogTest.cpp", "d4/d94/SpellDamageLogTest_8cpp.html", "d4/d94/SpellDamageLogTest_8cpp" ],
     [ "SpellThreatTest.cpp", "d4/d71/SpellThreatTest_8cpp.html", "d4/d71/SpellThreatTest_8cpp" ],

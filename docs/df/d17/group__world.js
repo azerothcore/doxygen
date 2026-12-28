@@ -242,7 +242,6 @@ var group__world =
       [ "WUPDATE_MAILBOXQUEUE", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a24504584cc49b4459dc084dd0af67e69", null ],
       [ "WUPDATE_PINGDB", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a4561c29a80e9042cfd1fb7c5ccde1c4a", null ],
       [ "WUPDATE_5_SECS", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a81759ebc68e35638c5d56ee97fb7afc0", null ],
-      [ "WUPDATE_WHO_LIST", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520aa227ebddbdbccda039ebb8e732dcdb56", null ],
       [ "WUPDATE_COUNT", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a1c180839188a9324a906a5602833f604", null ]
     ] ],
     [ "WEATHER_STATE_BLACKRAIN", "df/d17/group__world.html#gga32b7b9e733438755c99c2abd6cb8c94daa69a93da31c84906e5b64469cda9f27f", null ],

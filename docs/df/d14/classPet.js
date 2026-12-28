@@ -65,6 +65,7 @@ var classPet =
     [ "SetActionsDisabled", "df/d14/classPet.html#ae16619100e093eef45d654676a720405", null ],
     [ "SetAuraUpdateMaskForRaid", "df/d14/classPet.html#af2bc2f71a53f18d94c9a6892f42fc602", null ],
     [ "setDeathState", "df/d14/classPet.html#a2dbea061451c0aba0ed87810d5f74c2d", null ],
+    [ "SetDeclinedNames", "df/d14/classPet.html#a8fdd0d87e0a64a190165e6b3fc32d073", null ],
     [ "SetDisplayId", "df/d14/classPet.html#a794d7ecaa9fa49a2466174492fe16be8", null ],
     [ "SetDuration", "df/d14/classPet.html#a6e1975168e20419d58d300012781def9", null ],
     [ "SetFreeTalentPoints", "df/d14/classPet.html#aaccd1b242377432d3b3c79909a2d8ef4", null ],

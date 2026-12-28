@@ -8,6 +8,6 @@ var classLogger =
     [ "setLogLevel", "db/d67/classLogger.html#a00fdcdbeb39a2d5d4fb27cc36c35c101", null ],
     [ "write", "db/d67/classLogger.html#a3627f98e8676ee7b68a34a4d9439082e", null ],
     [ "appenders", "db/d67/classLogger.html#aa93931f2386ebc6dbf2464f536ed54f9", null ],
-    [ "level", "db/d67/classLogger.html#a3b1d9dd7bd391ac7bed560918f82a03b", null ],
+    [ "level", "db/d67/classLogger.html#af398830ac03e7e5d7961b59badab3416", null ],
     [ "name", "db/d67/classLogger.html#ada299a7dd268085371557213e36695a9", null ]
 ];

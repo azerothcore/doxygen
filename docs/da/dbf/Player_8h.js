@@ -29,6 +29,7 @@ var Player_8h =
     [ "Player", "d2/d4b/classPlayer.html", "d2/d4b/classPlayer" ],
     [ "Player::ChatFloodThrottle", "da/d35/structPlayer_1_1ChatFloodThrottle.html", "da/d35/structPlayer_1_1ChatFloodThrottle" ],
     [ "Player::BgBattlegroundQueueID_Rec", "db/d5b/structPlayer_1_1BgBattlegroundQueueID__Rec.html", "db/d5b/structPlayer_1_1BgBattlegroundQueueID__Rec" ],
+    [ "Player::DirtySettingState", "dc/dca/structPlayer_1_1DirtySettingState.html", "dc/dca/structPlayer_1_1DirtySettingState" ],
     [ "ACTION_BUTTON_ACTION", "da/dbf/Player_8h.html#ab6a9fef336444d917d4caa5a59acf600", null ],
     [ "ACTION_BUTTON_TYPE", "da/dbf/Player_8h.html#a7cd994ea695a2fdb343be5ef0bdb03a8", null ],
     [ "DEATH_EXPIRE_STEP", "da/dbf/Player_8h.html#a5162fa9f5a706edd3f4eba77de6fe0bc", null ],

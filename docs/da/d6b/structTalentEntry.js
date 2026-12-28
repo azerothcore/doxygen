@@ -1,6 +1,7 @@
 var structTalentEntry =
 [
     [ "addToSpellBook", "da/d6b/structTalentEntry.html#ad312934d24abcc78c02d50cc5cb5403f", null ],
+    [ "CategoryMask", "da/d6b/structTalentEntry.html#abf62492e8fe8b9a07b718248f382e799", null ],
     [ "Col", "da/d6b/structTalentEntry.html#a0bc589c5b1425d5e889cd290b805169e", null ],
     [ "DependsOn", "da/d6b/structTalentEntry.html#a7b1aa1384777b8d94dceed3c387bb628", null ],
     [ "DependsOnRank", "da/d6b/structTalentEntry.html#a608f232669981da3423b959479ca8683", null ],

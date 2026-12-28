@@ -8,6 +8,7 @@ var VendorItemSaleTest_8cpp =
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#a6c627d546e2f61116f64ce85583a89c1", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#aa478b3c7a608793728e80ee70314daf7", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#a1c33c744d1fe0b7310c69c0f60f4f444", null ],
+    [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#afe8a5b642af370c7719ae60cf2fb209f", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#a0060f120177787695859bad8ca2bd3c7", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#adb8f55a919219be57b4af6a917ddc9f3", null ]
 ];

@@ -1,7 +1,7 @@
 var structLogMessage =
 [
-    [ "LogMessage", "d6/dd6/structLogMessage.html#a563286e5cd6518e04b3069a86cf6e972", null ],
-    [ "LogMessage", "d6/dd6/structLogMessage.html#a0a5626d481fe047437f213f1fa48a3aa", null ],
+    [ "LogMessage", "d6/dd6/structLogMessage.html#abd00b8be134481276d27868de11b820c", null ],
+    [ "LogMessage", "d6/dd6/structLogMessage.html#a0fe278b8689f6cb61f91c1cd711c1069", null ],
     [ "LogMessage", "d6/dd6/structLogMessage.html#a727fa3a719c50572711ada4e257102ab", null ],
     [ "getTimeStr", "d6/dd6/structLogMessage.html#aaeca452ae2fe32e7412f4abc30642da2", null ],
     [ "getTimeStr", "d6/dd6/structLogMessage.html#af40f502e57bf12f31fc7a2fe60584fc8", null ],

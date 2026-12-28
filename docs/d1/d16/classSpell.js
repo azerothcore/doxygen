@@ -42,6 +42,7 @@ var classSpell =
     [ "CheckDst", "d1/d16/classSpell.html#a008f1f0412e0e017fd6a4891f5f56562", null ],
     [ "CheckEffectExecuteData", "d1/d16/classSpell.html#a1a56efb039da71c3aebbde66c66d66cb", null ],
     [ "CheckEffectTarget", "d1/d16/classSpell.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77", null ],
+    [ "CheckEffectTarget", "d1/d16/classSpell.html#a5d772d3a5e7bae6effebb8085c8689c1", null ],
     [ "CheckItems", "d1/d16/classSpell.html#ad874ca57657bed47527a38aa2c98f701", null ],
     [ "CheckPetCast", "d1/d16/classSpell.html#ab1dea568ff32c16850a58cf34aa5b5ea", null ],
     [ "CheckPower", "d1/d16/classSpell.html#a987ed6b9754005e13e2321b26708cc29", null ],

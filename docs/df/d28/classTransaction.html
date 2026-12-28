@@ -147,12 +147,16 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a261ad9d7423562ccbe2cac6d75c203bd inherit pub_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23ff65208037e405ffc7161fc00932c6 inherit pub_methods_classTransactionBase" id="r_a23ff65208037e405ffc7161fc00932c6"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> &gt; const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#a23ff65208037e405ffc7161fc00932c6">GetQueriesForTest</a> () const</td></tr>
 <tr class="separator:a23ff65208037e405ffc7161fc00932c6 inherit pub_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa13f67f747ca3ac0d694ee79b1bef4b9 inherit pub_methods_classTransactionBase" id="r_aa13f67f747ca3ac0d694ee79b1bef4b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#aa13f67f747ca3ac0d694ee79b1bef4b9">AddAfterCommit</a> (std::function&lt; void()&gt; callback)</td></tr>
+<tr class="separator:aa13f67f747ca3ac0d694ee79b1bef4b9 inherit pub_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_methods_classTransactionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classTransactionBase')"><img src="../../closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td></tr>
 <tr class="memitem:a8e099a4f8775b5e5e3b95ad0273a716f inherit pro_methods_classTransactionBase" id="r_a8e099a4f8775b5e5e3b95ad0273a716f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f">AppendPreparedStatement</a> (<a class="el" href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a> *statement)</td></tr>
 <tr class="separator:a8e099a4f8775b5e5e3b95ad0273a716f inherit pro_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab322c2651b90e18d4d9d7494576f1cdb inherit pro_methods_classTransactionBase" id="r_ab322c2651b90e18d4d9d7494576f1cdb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#ab322c2651b90e18d4d9d7494576f1cdb">NotifyCommitted</a> ()</td></tr>
+<tr class="separator:ab322c2651b90e18d4d9d7494576f1cdb inherit pro_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35e0ce11de325a1b286d90a2936d4aa3 inherit pro_methods_classTransactionBase" id="r_a35e0ce11de325a1b286d90a2936d4aa3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df7/classTransactionBase.html#a35e0ce11de325a1b286d90a2936d4aa3">Cleanup</a> ()</td></tr>
 <tr class="separator:a35e0ce11de325a1b286d90a2936d4aa3 inherit pro_methods_classTransactionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_classTransactionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classTransactionBase')"><img src="../../closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td></tr>
@@ -187,12 +191,12 @@ template&lt;typename T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   70</span>    {</div>
-<div class="line"><span class="lineno">   71</span>        <a class="code hl_function" href="../../d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f">AppendPreparedStatement</a>(statement);</div>
-<div class="line"><span class="lineno">   72</span>    }</div>
-<div class="ttc" id="aclassTransactionBase_html_a8e099a4f8775b5e5e3b95ad0273a716f"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f">TransactionBase::AppendPreparedStatement</a></div><div class="ttdeci">void AppendPreparedStatement(PreparedStatementBase *statement)</div><div class="ttdef"><b>Definition</b> Transaction.cpp:42</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>    {</div>
+<div class="line"><span class="lineno">   78</span>        <a class="code hl_function" href="../../d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f">AppendPreparedStatement</a>(statement);</div>
+<div class="line"><span class="lineno">   79</span>    }</div>
+<div class="ttc" id="aclassTransactionBase_html_a8e099a4f8775b5e5e3b95ad0273a716f"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a8e099a4f8775b5e5e3b95ad0273a716f">TransactionBase::AppendPreparedStatement</a></div><div class="ttdeci">void AppendPreparedStatement(PreparedStatementBase *statement)</div><div class="ttdef"><b>Definition</b> Transaction.cpp:47</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00042">TransactionBase::AppendPreparedStatement()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00047">TransactionBase::AppendPreparedStatement()</a>.</p>
 
 </div>
 </div>
@@ -213,20 +217,18 @@ template&lt;typename T &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   34</span>{</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_struct" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> data = {};</div>
-<div class="line"><span class="lineno">   36</span>    data.<a class="code hl_variable" href="../../dd/d57/structSQLElementData.html#afb3f8dc82da740b1aaae165cb6a5b218">type</a> = <a class="code hl_enumvalue" href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a">SQL_ELEMENT_RAW</a>;</div>
-<div class="line"><span class="lineno">   37</span>    data.<a class="code hl_variable" href="../../dd/d57/structSQLElementData.html#ae5400b2932fe1a8c514c38fb6bab392f">element</a> = std::string(sql);</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_variable" href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">m_queries</a>.emplace_back(data);</div>
-<div class="line"><span class="lineno">   39</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>{</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_struct" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> data = {};</div>
+<div class="line"><span class="lineno">   41</span>    data.<a class="code hl_variable" href="../../dd/d57/structSQLElementData.html#afb3f8dc82da740b1aaae165cb6a5b218">type</a> = <a class="code hl_enumvalue" href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a">SQL_ELEMENT_RAW</a>;</div>
+<div class="line"><span class="lineno">   42</span>    data.<a class="code hl_variable" href="../../dd/d57/structSQLElementData.html#ae5400b2932fe1a8c514c38fb6bab392f">element</a> = std::string(sql);</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_variable" href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">m_queries</a>.emplace_back(data);</div>
+<div class="line"><span class="lineno">   44</span>}</div>
 <div class="ttc" id="aSQLOperation_8h_html_abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a"><div class="ttname"><a href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627a49f9977e0908bdeb2a8b30b5877d939a">SQL_ELEMENT_RAW</a></div><div class="ttdeci">@ SQL_ELEMENT_RAW</div><div class="ttdef"><b>Definition</b> SQLOperation.h:28</div></div>
-<div class="ttc" id="aclassTransactionBase_html_a156f1a8316358c05285778e5734eade1"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">TransactionBase::m_queries</a></div><div class="ttdeci">std::vector&lt; SQLElementData &gt; m_queries</div><div class="ttdef"><b>Definition</b> Transaction.h:57</div></div>
+<div class="ttc" id="aclassTransactionBase_html_a156f1a8316358c05285778e5734eade1"><div class="ttname"><a href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">TransactionBase::m_queries</a></div><div class="ttdeci">std::vector&lt; SQLElementData &gt; m_queries</div><div class="ttdef"><b>Definition</b> Transaction.h:63</div></div>
 <div class="ttc" id="astructSQLElementData_html"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html">SQLElementData</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:34</div></div>
 <div class="ttc" id="astructSQLElementData_html_ae5400b2932fe1a8c514c38fb6bab392f"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html#ae5400b2932fe1a8c514c38fb6bab392f">SQLElementData::element</a></div><div class="ttdeci">std::variant&lt; PreparedStatementBase *, std::string &gt; element</div><div class="ttdef"><b>Definition</b> SQLOperation.h:35</div></div>
 <div class="ttc" id="astructSQLElementData_html_afb3f8dc82da740b1aaae165cb6a5b218"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html#afb3f8dc82da740b1aaae165cb6a5b218">SQLElementData::type</a></div><div class="ttdeci">SQLElementDataType type</div><div class="ttdef"><b>Definition</b> SQLOperation.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00035">SQLElementData::element</a>, <a class="el" href="../../#l00057">TransactionBase::m_queries</a>, <a class="el" href="../../#l00029">SQL_ELEMENT_PREPARED</a>, and <a class="el" href="../../#l00036">SQLElementData::type</a>.</p>
-
 </div>
 </div>
 <a id="aa0a81814abe26d456018c3bc9153cd4d" name="aa0a81814abe26d456018c3bc9153cd4d"></a>
@@ -269,7 +271,7 @@ template&lt;typename... Args&gt; </div>
 <div class="fragment"><div class="line"><span class="lineno">   47</span>    {</div>
 <div class="line"><span class="lineno">   48</span>        <a class="code hl_function" href="../../df/d28/classTransaction.html#a290b052f7cbd321c646e9e5e19484444">Append</a>(<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(sql, std::forward&lt;Args&gt;(args)...));</div>
 <div class="line"><span class="lineno">   49</span>    }</div>
-<div class="ttc" id="aclassTransaction_html_a290b052f7cbd321c646e9e5e19484444"><div class="ttname"><a href="../../df/d28/classTransaction.html#a290b052f7cbd321c646e9e5e19484444">Transaction::Append</a></div><div class="ttdeci">void Append(PreparedStatement&lt; T &gt; *statement)</div><div class="ttdef"><b>Definition</b> Transaction.h:69</div></div>
+<div class="ttc" id="aclassTransaction_html_a290b052f7cbd321c646e9e5e19484444"><div class="ttname"><a href="../../df/d28/classTransaction.html#a290b052f7cbd321c646e9e5e19484444">Transaction::Append</a></div><div class="ttdeci">void Append(PreparedStatement&lt; T &gt; *statement)</div><div class="ttdef"><b>Definition</b> Transaction.h:76</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
 </div><!-- fragment -->
 </div>
@@ -284,7 +286,7 @@ template&lt;typename... Args&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../df/d28/classTransaction.html">Transaction</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:35:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

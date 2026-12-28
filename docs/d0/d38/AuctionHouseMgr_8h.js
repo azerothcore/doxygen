@@ -2,6 +2,7 @@ var AuctionHouseMgr_8h =
 [
     [ "AuctionEntry", "d7/d83/structAuctionEntry.html", "d7/d83/structAuctionEntry" ],
     [ "AuctionHouseObject", "db/d5a/classAuctionHouseObject.html", "db/d5a/classAuctionHouseObject" ],
+    [ "AuctionHouseObject::AuctionExpiryEntry", "d5/dba/structAuctionHouseObject_1_1AuctionExpiryEntry.html", "d5/dba/structAuctionHouseObject_1_1AuctionExpiryEntry" ],
     [ "AuctionHouseMgr", "d8/dbe/classAuctionHouseMgr.html", "d8/dbe/classAuctionHouseMgr" ],
     [ "AUCTION_SEARCH_DELAY", "d0/d38/AuctionHouseMgr_8h.html#a2f8bc5839b2833512daadb09efb7794d", null ],
     [ "MAX_AUCTION_HOUSE_FACTIONS", "d0/d38/AuctionHouseMgr_8h.html#a948e0dd86eca242e8907f45c5f16edac", null ],

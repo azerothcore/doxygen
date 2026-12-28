@@ -24,7 +24,6 @@ var spell__generic_8cpp =
     [ "spell_gen_proc_from_direct_damage", "da/dab/classspell__gen__proc__from__direct__damage.html", "da/dab/classspell__gen__proc__from__direct__damage" ],
     [ "spell_gen_no_offhand_proc", "d4/d1b/classspell__gen__no__offhand__proc.html", "d4/d1b/classspell__gen__no__offhand__proc" ],
     [ "spell_gen_proc_on_self", "da/dd9/classspell__gen__proc__on__self.html", "da/dd9/classspell__gen__proc__on__self" ],
-    [ "spell_gen_proc_not_self", "d4/d8a/classspell__gen__proc__not__self.html", "d4/d8a/classspell__gen__proc__not__self" ],
     [ "spell_gen_baby_murloc_passive", "d2/d55/classspell__gen__baby__murloc__passive.html", "d2/d55/classspell__gen__baby__murloc__passive" ],
     [ "spell_gen_baby_murloc", "d6/d2c/classspell__gen__baby__murloc.html", "d6/d2c/classspell__gen__baby__murloc" ],
     [ "spell_gen_fixate", "dd/d8a/classspell__gen__fixate.html", "dd/d8a/classspell__gen__fixate" ],

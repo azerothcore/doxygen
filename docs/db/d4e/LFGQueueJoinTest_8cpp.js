@@ -8,7 +8,9 @@ var LFGQueueJoinTest_8cpp =
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a26a65e5ee1cb082e839f077464351ddb", null ],
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a384c7b3c3bbbac5e30c2b634801b27b5", null ],
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a5d02dc83c0da952203a896b426fe3550", null ],
+    [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a6d45cdaab99c743dfc36b157066c5832", null ],
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#aaa15ffce5be486f4793de90dbb9b9e42", null ],
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a0781c61b17a72d5776a69d482a261f83", null ],
+    [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#aa1f634bfd4c975eacca67a69f1eef943", null ],
     [ "TEST_F", "db/d4e/LFGQueueJoinTest_8cpp.html#a6524d12dc784ed439b28e5fd51593501", null ]
 ];

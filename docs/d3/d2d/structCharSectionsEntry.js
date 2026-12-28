@@ -1,5 +1,6 @@
 var structCharSectionsEntry =
 [
+    [ "HasFlag", "d3/d2d/structCharSectionsEntry.html#a6bd8c9421263d68f82f6ad0199b03ef3", null ],
     [ "BaseSection", "d3/d2d/structCharSectionsEntry.html#a218d178327a97a16f0a38fe8f5e887df", null ],
     [ "ColorIndex", "d3/d2d/structCharSectionsEntry.html#a55c0d2ffba5bb3462796e863da19568b", null ],
     [ "Flags", "d3/d2d/structCharSectionsEntry.html#a666d68526db28defdfb5bf63248ec360", null ],

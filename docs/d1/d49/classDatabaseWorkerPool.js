@@ -41,6 +41,7 @@ var classDatabaseWorkerPool =
     [ "Query", "d1/d49/classDatabaseWorkerPool.html#a9073e4eb5be9bda6c8464dbff263dbc8", null ],
     [ "Query", "d1/d49/classDatabaseWorkerPool.html#a9cdd2e2ff577973534d525f3ca1f5980", null ],
     [ "QueueSize", "d1/d49/classDatabaseWorkerPool.html#a31146b8ee44e8efe4bed1d43ee029099", null ],
+    [ "ReleaseConnection", "d1/d49/classDatabaseWorkerPool.html#aa48c5e63af904d4b798ac31fbee7c08d", null ],
     [ "SetConnectionInfo", "d1/d49/classDatabaseWorkerPool.html#a5d519cee643b1aa5f5837d3a288f7fdf", null ],
     [ "WarnAboutSyncQueries", "d1/d49/classDatabaseWorkerPool.html#a2202af06ae4dcc4e95c2b9fe7f9a01f9", null ],
     [ "_async_threads", "d1/d49/classDatabaseWorkerPool.html#af3dca707976ef4b8ed3c00d6b100ea88", null ],
@@ -48,5 +49,6 @@ var classDatabaseWorkerPool =
     [ "_connections", "d1/d49/classDatabaseWorkerPool.html#a75dd7ab7e3bc90f00c3f93e92c5540c9", null ],
     [ "_preparedStatementSize", "d1/d49/classDatabaseWorkerPool.html#a2cd5af2c32c18ad91be9325bbac71d23", null ],
     [ "_queue", "d1/d49/classDatabaseWorkerPool.html#af429357afc50f4bea5abfc1dd3f17c86", null ],
-    [ "_synch_threads", "d1/d49/classDatabaseWorkerPool.html#a46e089fb9340e81cb4566202c132fa76", null ]
+    [ "_synch_threads", "d1/d49/classDatabaseWorkerPool.html#a46e089fb9340e81cb4566202c132fa76", null ],
+    [ "_synchConnectionWaiter", "d1/d49/classDatabaseWorkerPool.html#aa1dcc38065052d3741a1d3963026210a", null ]
 ];

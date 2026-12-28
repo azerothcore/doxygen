@@ -111,13 +111,18 @@ $(document).ready(function(){initNavTree('d7/d21/PetAbandonTest_8cpp.html','../.
   <div class="headertitle"><div class="title">PetAbandonTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Pet.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">PetPackets.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;variant&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -132,10 +137,18 @@ Functions</h2></td></tr>
 <tr class="separator:aa0a009e02f2efae8eec35ea9b0d7b688"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae9010f6d53fa4c5bafa3bc06d7feddd0" id="r_ae9010f6d53fa4c5bafa3bc06d7feddd0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html#ae9010f6d53fa4c5bafa3bc06d7feddd0">TEST_F</a> (PetAbandonTest, OwnerAbandonsOwnHunterPet)</td></tr>
 <tr class="separator:ae9010f6d53fa4c5bafa3bc06d7feddd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebf188c5b0dd111d2d8f6d41dcb815af" id="r_aebf188c5b0dd111d2d8f6d41dcb815af"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html#aebf188c5b0dd111d2d8f6d41dcb815af">TEST_F</a> (PetAbandonTest, RenameWithAWrongDeclinedFormChangesNothing)</td></tr>
+<tr class="separator:aebf188c5b0dd111d2d8f6d41dcb815af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a991087445e74cac6c896d608a10cea40" id="r_a991087445e74cac6c896d608a10cea40"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html#a991087445e74cac6c896d608a10cea40">TEST_F</a> (PetAbandonTest, RenameChangesTheDeclinedFormsRightAway)</td></tr>
+<tr class="separator:a991087445e74cac6c896d608a10cea40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a016b1808f33c498ed97140b6300502" id="r_a1a016b1808f33c498ed97140b6300502"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html#a1a016b1808f33c498ed97140b6300502">TEST_F</a> (PetAbandonTest, RenameWithoutDeclinedFormsClearsOldForms)</td></tr>
+<tr class="separator:a1a016b1808f33c498ed97140b6300502"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b65b0dce81261cee4ed66d45d86a4d5" id="r_a5b65b0dce81261cee4ed66d45d86a4d5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html#a5b65b0dce81261cee4ed66d45d86a4d5">TEST_F</a> (PetAbandonTest, RenameWithDeclinedNamesDisabledDeletesOldFormsWithoutInserting)</td></tr>
+<tr class="separator:a5b65b0dce81261cee4ed66d45d86a4d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="af6d0b0e008f4940b0b5258f1c22da4ef" name="af6d0b0e008f4940b0b5258f1c22da4ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af6d0b0e008f4940b0b5258f1c22da4ef">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af6d0b0e008f4940b0b5258f1c22da4ef">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -159,17 +172,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  178</span>{</div>
-<div class="line"><span class="lineno">  179</span>    ASSERT_EQ(OtherNoStable-&gt;GetPetStable(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  180</span> </div>
-<div class="line"><span class="lineno">  181</span>    SendAbandon(OtherNoStable, HunterPet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(HunterPet-&gt;m_removed);</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(Owner-&gt;GetPetGUID(), HunterPet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  185</span>    EXPECT_TRUE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
-<div class="line"><span class="lineno">  186</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness);</div>
-<div class="line"><span class="lineno">  187</span>    EXPECT_TRUE(PetSpellsCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  188</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
+<div class="line"><span class="lineno">  211</span>    ASSERT_EQ(OtherNoStable-&gt;GetPetStable(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>    SendAbandon(OtherNoStable, HunterPet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  214</span> </div>
+<div class="line"><span class="lineno">  215</span>    EXPECT_FALSE(HunterPet-&gt;m_removed);</div>
+<div class="line"><span class="lineno">  216</span>    EXPECT_EQ(Owner-&gt;GetPetGUID(), HunterPet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_TRUE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
+<div class="line"><span class="lineno">  218</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness);</div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_TRUE(PetSpellsCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  220</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a></div><div class="ttdeci">@ POWER_HAPPINESS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:261</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00261">POWER_HAPPINESS</a>.</p>
@@ -177,7 +190,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="aa0a009e02f2efae8eec35ea9b0d7b688" name="aa0a009e02f2efae8eec35ea9b0d7b688"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa0a009e02f2efae8eec35ea9b0d7b688">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0a009e02f2efae8eec35ea9b0d7b688">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -201,24 +214,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  192</span>{</div>
-<div class="line"><span class="lineno">  193</span>    ASSERT_NE(OtherWithStable-&gt;GetPetStable(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  194</span> </div>
-<div class="line"><span class="lineno">  195</span>    SendAbandon(OtherWithStable, HunterPet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_FALSE(HunterPet-&gt;m_removed);</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(Owner-&gt;GetPetGUID(), HunterPet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  199</span>    EXPECT_TRUE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness);</div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_TRUE(PetSpellsCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  202</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  224</span>{</div>
+<div class="line"><span class="lineno">  225</span>    ASSERT_NE(OtherWithStable-&gt;GetPetStable(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  226</span> </div>
+<div class="line"><span class="lineno">  227</span>    SendAbandon(OtherWithStable, HunterPet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    EXPECT_FALSE(HunterPet-&gt;m_removed);</div>
+<div class="line"><span class="lineno">  230</span>    EXPECT_EQ(Owner-&gt;GetPetGUID(), HunterPet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  231</span>    EXPECT_TRUE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness);</div>
+<div class="line"><span class="lineno">  233</span>    EXPECT_TRUE(PetSpellsCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  234</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00261">POWER_HAPPINESS</a>.</p>
 
 </div>
 </div>
 <a id="ae9010f6d53fa4c5bafa3bc06d7feddd0" name="ae9010f6d53fa4c5bafa3bc06d7feddd0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9010f6d53fa4c5bafa3bc06d7feddd0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9010f6d53fa4c5bafa3bc06d7feddd0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242,26 +255,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  206</span>{</div>
-<div class="line"><span class="lineno">  207</span>    SendAbandon(Owner, HunterPet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>    EXPECT_TRUE(HunterPet-&gt;m_removed);</div>
-<div class="line"><span class="lineno">  210</span>    EXPECT_TRUE(Owner-&gt;GetPetGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  211</span>    EXPECT_FALSE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
-<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness - 50000);</div>
-<div class="line"><span class="lineno">  213</span>    ASSERT_FALSE(PetSpellsCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  214</span>    <span class="keywordflow">for</span> (CapturedPetSpells <span class="keyword">const</span>&amp; captured : PetSpellsCapture::Sent)</div>
-<div class="line"><span class="lineno">  215</span>    {</div>
-<div class="line"><span class="lineno">  216</span>        EXPECT_EQ(captured.Session, Owner-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(captured.Packet);</div>
-<div class="line"><span class="lineno">  219</span>        EXPECT_EQ(response.size(), 8u);</div>
-<div class="line"><span class="lineno">  220</span> </div>
-<div class="line"><span class="lineno">  221</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> clearedGuid = 1;</div>
-<div class="line"><span class="lineno">  222</span>        response &gt;&gt; clearedGuid;</div>
-<div class="line"><span class="lineno">  223</span>        EXPECT_EQ(clearedGuid, 0u);</div>
-<div class="line"><span class="lineno">  224</span>    }</div>
-<div class="line"><span class="lineno">  225</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  238</span>{</div>
+<div class="line"><span class="lineno">  239</span>    SendAbandon(Owner, HunterPet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  240</span> </div>
+<div class="line"><span class="lineno">  241</span>    EXPECT_TRUE(HunterPet-&gt;m_removed);</div>
+<div class="line"><span class="lineno">  242</span>    EXPECT_TRUE(Owner-&gt;GetPetGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  243</span>    EXPECT_FALSE(Owner-&gt;GetPetStable()-&gt;CurrentPet.has_value());</div>
+<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(HunterPet-&gt;GetPower(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a50639b61f76392c0af9c99462b1cba35">POWER_HAPPINESS</a>), TestHunterPet::InitialHappiness - 50000);</div>
+<div class="line"><span class="lineno">  245</span>    ASSERT_FALSE(PetSpellsCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  246</span>    <span class="keywordflow">for</span> (CapturedPetSpells <span class="keyword">const</span>&amp; captured : PetSpellsCapture::Sent)</div>
+<div class="line"><span class="lineno">  247</span>    {</div>
+<div class="line"><span class="lineno">  248</span>        EXPECT_EQ(captured.Session, Owner-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  249</span> </div>
+<div class="line"><span class="lineno">  250</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> response(captured.Packet);</div>
+<div class="line"><span class="lineno">  251</span>        EXPECT_EQ(response.size(), 8u);</div>
+<div class="line"><span class="lineno">  252</span> </div>
+<div class="line"><span class="lineno">  253</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> clearedGuid = 1;</div>
+<div class="line"><span class="lineno">  254</span>        response &gt;&gt; clearedGuid;</div>
+<div class="line"><span class="lineno">  255</span>        EXPECT_EQ(clearedGuid, 0u);</div>
+<div class="line"><span class="lineno">  256</span>    }</div>
+<div class="line"><span class="lineno">  257</span>}</div>
 <div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 </div><!-- fragment -->
@@ -270,7 +283,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a509aeaf95978344e84216ce9337e12f8" name="a509aeaf95978344e84216ce9337e12f8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a509aeaf95978344e84216ce9337e12f8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a509aeaf95978344e84216ce9337e12f8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -294,22 +307,233 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
-<div class="line"><span class="lineno">  165</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> expected = HunterPet-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1ba2f5feb50beb3a75758aabd2439699">CMSG_PET_ABANDON</a>, 8);</div>
-<div class="line"><span class="lineno">  167</span>    raw &lt;&lt; expected;</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    <a class="code hl_class" href="../../db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html">WorldPackets::Pet::PetAbandon</a> packet(std::move(raw));</div>
-<div class="line"><span class="lineno">  170</span>    packet.Read();</div>
-<div class="line"><span class="lineno">  171</span> </div>
-<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(packet.PetGUID, expected);</div>
-<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(packet.GetRawPacket()-&gt;rpos(), packet.GetRawPacket()-&gt;size());</div>
-<div class="line"><span class="lineno">  174</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  196</span>{</div>
+<div class="line"><span class="lineno">  197</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> expected = HunterPet-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  198</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1ba2f5feb50beb3a75758aabd2439699">CMSG_PET_ABANDON</a>, 8);</div>
+<div class="line"><span class="lineno">  199</span>    raw &lt;&lt; expected;</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_class" href="../../db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html">WorldPackets::Pet::PetAbandon</a> packet(std::move(raw));</div>
+<div class="line"><span class="lineno">  202</span>    packet.Read();</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(packet.PetGUID, expected);</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(packet.GetRawPacket()-&gt;rpos(), packet.GetRawPacket()-&gt;size());</div>
+<div class="line"><span class="lineno">  206</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Pet_1_1PetAbandon_html"><div class="ttname"><a href="../../db/dfd/classWorldPackets_1_1Pet_1_1PetAbandon.html">WorldPackets::Pet::PetAbandon</a></div><div class="ttdef"><b>Definition</b> PetPackets.h:40</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba1ba2f5feb50beb3a75758aabd2439699"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1ba2f5feb50beb3a75758aabd2439699">CMSG_PET_ABANDON</a></div><div class="ttdeci">@ CMSG_PET_ABANDON</div><div class="ttdef"><b>Definition</b> Opcodes.h:404</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00404">CMSG_PET_ABANDON</a>, <a class="el" href="../../#l00038">WorldPackets::Packet::GetRawPacket()</a>, <a class="el" href="../../#l00046">WorldPackets::Pet::PetAbandon::PetGUID</a>, <a class="el" href="../../#l00026">WorldPackets::Pet::PetAbandon::Read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
+<a id="a991087445e74cac6c896d608a10cea40" name="a991087445e74cac6c896d608a10cea40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a991087445e74cac6c896d608a10cea40">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PetAbandonTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RenameChangesTheDeclinedFormsRightAway&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  277</span>{</div>
+<div class="line"><span class="lineno">  278</span>    <span class="comment">// The rename queues its statements</span></div>
+<div class="line"><span class="lineno">  279</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
+<div class="line"><span class="lineno">  280</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(testing::Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  281</span>    HunterPet-&gt;SetByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a>, 64);</div>
+<div class="line"><span class="lineno">  284</span>    packet &lt;&lt; HunterPet-&gt;GetGUID() &lt;&lt; <span class="stringliteral">&quot;Арта&quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1);</div>
+<div class="line"><span class="lineno">  285</span>    packet &lt;&lt; <span class="stringliteral">&quot;Арты&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арту&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Артой&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span>;</div>
+<div class="line"><span class="lineno">  286</span>    Owner-&gt;GetSession()-&gt;HandlePetRename(packet);</div>
+<div class="line"><span class="lineno">  287</span> </div>
+<div class="line"><span class="lineno">  288</span>    EXPECT_EQ(HunterPet-&gt;GetName(), <span class="stringliteral">&quot;Арта&quot;</span>);</div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_struct" href="../../d1/d97/structDeclinedName.html">DeclinedName</a> <span class="keyword">const</span>* names = HunterPet-&gt;GetDeclinedNames();</div>
+<div class="line"><span class="lineno">  290</span>    ASSERT_NE(names, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(names-&gt;<a class="code hl_variable" href="../../d1/d97/structDeclinedName.html#acda589ff9e0fdb0a813707736191d049">name</a>[0], <span class="stringliteral">&quot;Арты&quot;</span>);</div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(names-&gt;<a class="code hl_variable" href="../../d1/d97/structDeclinedName.html#acda589ff9e0fdb0a813707736191d049">name</a>[4], <span class="stringliteral">&quot;Арте&quot;</span>);</div>
+<div class="line"><span class="lineno">  293</span> </div>
+<div class="line"><span class="lineno">  294</span>    <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* operation = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
+<div class="line"><span class="lineno">  295</span>        <span class="keyword">delete</span> operation;</div>
+<div class="line"><span class="lineno">  296</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a></div><div class="ttdeci">@ UNIT_CAN_BE_RENAMED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:152</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a></div><div class="ttdeci">@ UNIT_FIELD_BYTES_2</div><div class="ttdef"><b>Definition</b> UpdateFields.h:161</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a348eba054e85517a5fcb009355d7556f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a></div><div class="ttdeci">@ CONFIG_DECLINED_NAMES_USED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:66</div></div>
+<div class="ttc" id="aclassSQLOperation_html"><div class="ttname"><a href="../../da/d08/classSQLOperation.html">SQLOperation</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:42</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a></div><div class="ttdeci">@ CMSG_PET_RENAME</div><div class="ttdef"><b>Definition</b> Opcodes.h:405</div></div>
+<div class="ttc" id="astructDeclinedName_html"><div class="ttname"><a href="../../d1/d97/structDeclinedName.html">DeclinedName</a></div><div class="ttdef"><b>Definition</b> Unit.h:566</div></div>
+<div class="ttc" id="astructDeclinedName_html_acda589ff9e0fdb0a813707736191d049"><div class="ttname"><a href="../../d1/d97/structDeclinedName.html#acda589ff9e0fdb0a813707736191d049">DeclinedName::name</a></div><div class="ttdeci">std::string name[MAX_DECLINED_NAME_CASES]</div><div class="ttdef"><b>Definition</b> Unit.h:567</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00405">CMSG_PET_RENAME</a>, <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00567">DeclinedName::name</a>, <a class="el" href="../../#l00152">UNIT_CAN_BE_RENAMED</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
+
+</div>
+</div>
+<a id="aebf188c5b0dd111d2d8f6d41dcb815af" name="aebf188c5b0dd111d2d8f6d41dcb815af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebf188c5b0dd111d2d8f6d41dcb815af">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PetAbandonTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RenameWithAWrongDeclinedFormChangesNothing&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  261</span>{</div>
+<div class="line"><span class="lineno">  262</span>    HunterPet-&gt;SetName(<span class="stringliteral">&quot;Волк&quot;</span>);</div>
+<div class="line"><span class="lineno">  263</span>    HunterPet-&gt;SetByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>);</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a>, 64);</div>
+<div class="line"><span class="lineno">  266</span>    packet &lt;&lt; HunterPet-&gt;GetGUID() &lt;&lt; <span class="stringliteral">&quot;Арта&quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1);</div>
+<div class="line"><span class="lineno">  267</span>    packet &lt;&lt; <span class="stringliteral">&quot;Арты&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Кот&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Артой&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span>;</div>
+<div class="line"><span class="lineno">  268</span>    Owner-&gt;GetSession()-&gt;HandlePetRename(packet);</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(HunterPet-&gt;GetName(), <span class="stringliteral">&quot;Волк&quot;</span>);</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_TRUE(HunterPet-&gt;HasByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>));</div>
+<div class="line"><span class="lineno">  272</span>    EXPECT_FALSE(Owner-&gt;GetPetStable()-&gt;CurrentPet-&gt;WasRenamed);</div>
+<div class="line"><span class="lineno">  273</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00405">CMSG_PET_RENAME</a>, <a class="el" href="../../#l00152">UNIT_CAN_BE_RENAMED</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
+
+</div>
+</div>
+<a id="a5b65b0dce81261cee4ed66d45d86a4d5" name="a5b65b0dce81261cee4ed66d45d86a4d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b65b0dce81261cee4ed66d45d86a4d5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PetAbandonTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RenameWithDeclinedNamesDisabledDeletesOldFormsWithoutInserting&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  329</span>{</div>
+<div class="line"><span class="lineno">  330</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
+<div class="line"><span class="lineno">  331</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(testing::Return(<span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    <a class="code hl_struct" href="../../d1/d97/structDeclinedName.html">DeclinedName</a> oldForms = {{ <span class="stringliteral">&quot;Волка&quot;</span>, <span class="stringliteral">&quot;Волку&quot;</span>, <span class="stringliteral">&quot;Волка&quot;</span>, <span class="stringliteral">&quot;Волком&quot;</span>, <span class="stringliteral">&quot;Волке&quot;</span> }};</div>
+<div class="line"><span class="lineno">  334</span>    HunterPet-&gt;SetDeclinedNames(&amp;oldForms);</div>
+<div class="line"><span class="lineno">  335</span>    HunterPet-&gt;SetByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a>, 64);</div>
+<div class="line"><span class="lineno">  338</span>    packet &lt;&lt; HunterPet-&gt;GetGUID() &lt;&lt; <span class="stringliteral">&quot;Арта&quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1);</div>
+<div class="line"><span class="lineno">  339</span>    packet &lt;&lt; <span class="stringliteral">&quot;Арты&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арту&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Артой&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span>;</div>
+<div class="line"><span class="lineno">  340</span>    Owner-&gt;GetSession()-&gt;HandlePetRename(packet);</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(HunterPet-&gt;GetName(), <span class="stringliteral">&quot;Арта&quot;</span>);</div>
+<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(HunterPet-&gt;GetDeclinedNames(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    std::vector&lt;uint32&gt; statements = PopQueuedPreparedStatementIndices();</div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_TRUE(HasQueuedPreparedStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7afe5c728d9fe48a1e9911d5a6a388271e">CHAR_DEL_CHAR_PET_DECLINEDNAME</a>));</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_FALSE(HasQueuedPreparedStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa4b9b3da35b7e7d48ab1ada26c29be4c">CHAR_ADD_CHAR_PET_DECLINEDNAME</a>));</div>
+<div class="line"><span class="lineno">  348</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa4b9b3da35b7e7d48ab1ada26c29be4c"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa4b9b3da35b7e7d48ab1ada26c29be4c">CHAR_ADD_CHAR_PET_DECLINEDNAME</a></div><div class="ttdeci">@ CHAR_ADD_CHAR_PET_DECLINEDNAME</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:497</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7afe5c728d9fe48a1e9911d5a6a388271e"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7afe5c728d9fe48a1e9911d5a6a388271e">CHAR_DEL_CHAR_PET_DECLINEDNAME</a></div><div class="ttdeci">@ CHAR_DEL_CHAR_PET_DECLINEDNAME</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:496</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00497">CHAR_ADD_CHAR_PET_DECLINEDNAME</a>, <a class="el" href="../../#l00496">CHAR_DEL_CHAR_PET_DECLINEDNAME</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00405">CMSG_PET_RENAME</a>, <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00152">UNIT_CAN_BE_RENAMED</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
+
+</div>
+</div>
+<a id="a1a016b1808f33c498ed97140b6300502" name="a1a016b1808f33c498ed97140b6300502"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a016b1808f33c498ed97140b6300502">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PetAbandonTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RenameWithoutDeclinedFormsClearsOldForms&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  300</span>{</div>
+<div class="line"><span class="lineno">  301</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
+<div class="line"><span class="lineno">  302</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(testing::Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  303</span>    HunterPet-&gt;SetByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>);</div>
+<div class="line"><span class="lineno">  304</span> </div>
+<div class="line"><span class="lineno">  305</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> firstRename(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a>, 64);</div>
+<div class="line"><span class="lineno">  306</span>    firstRename &lt;&lt; HunterPet-&gt;GetGUID() &lt;&lt; <span class="stringliteral">&quot;Арта&quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1);</div>
+<div class="line"><span class="lineno">  307</span>    firstRename &lt;&lt; <span class="stringliteral">&quot;Арты&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арту&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Артой&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Арте&quot;</span>;</div>
+<div class="line"><span class="lineno">  308</span>    Owner-&gt;GetSession()-&gt;HandlePetRename(firstRename);</div>
+<div class="line"><span class="lineno">  309</span>    ASSERT_NE(HunterPet-&gt;GetDeclinedNames(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>    <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* operation = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
+<div class="line"><span class="lineno">  312</span>        <span class="keyword">delete</span> operation;</div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>    HunterPet-&gt;SetByteFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 2, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a0ea77d345dd1f26d151dde7a688de945ac5b1e1a1d4ad6576bafaf9880e0cb7a5">UNIT_CAN_BE_RENAMED</a>);</div>
+<div class="line"><span class="lineno">  315</span> </div>
+<div class="line"><span class="lineno">  316</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> secondRename(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0dd42be3f1b94ca77be0b74c79bbb6cd">CMSG_PET_RENAME</a>, 64);</div>
+<div class="line"><span class="lineno">  317</span>    secondRename &lt;&lt; HunterPet-&gt;GetGUID() &lt;&lt; <span class="stringliteral">&quot;Волк&quot;</span> &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
+<div class="line"><span class="lineno">  318</span>    Owner-&gt;GetSession()-&gt;HandlePetRename(secondRename);</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_EQ(HunterPet-&gt;GetName(), <span class="stringliteral">&quot;Волк&quot;</span>);</div>
+<div class="line"><span class="lineno">  321</span>    EXPECT_EQ(HunterPet-&gt;GetDeclinedNames(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  322</span> </div>
+<div class="line"><span class="lineno">  323</span>    std::vector&lt;uint32&gt; statements = PopQueuedPreparedStatementIndices();</div>
+<div class="line"><span class="lineno">  324</span>    EXPECT_TRUE(HasQueuedPreparedStatement(statements, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7afe5c728d9fe48a1e9911d5a6a388271e">CHAR_DEL_CHAR_PET_DECLINEDNAME</a>));</div>
+<div class="line"><span class="lineno">  325</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00496">CHAR_DEL_CHAR_PET_DECLINEDNAME</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00405">CMSG_PET_RENAME</a>, <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00152">UNIT_CAN_BE_RENAMED</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
 
 </div>
 </div>
@@ -319,7 +543,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d7/d21/PetAbandonTest_8cpp.html">PetAbandonTest.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

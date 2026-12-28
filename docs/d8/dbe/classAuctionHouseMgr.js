@@ -25,6 +25,7 @@ var classAuctionHouseMgr =
     [ "Update", "d8/dbe/classAuctionHouseMgr.html#a26e1079bbb36a9593d5e8d31f7a51f7f", null ],
     [ "_allianceAuctions", "d8/dbe/classAuctionHouseMgr.html#a33a7d153e940d5816be7a8f40abf5053", null ],
     [ "_auctionHouseSearcher", "d8/dbe/classAuctionHouseMgr.html#ae0097712dd9b128139ad1ec6186adf21", null ],
+    [ "_hasPendingExpirations", "d8/dbe/classAuctionHouseMgr.html#add85f34918fb8b20271884fad9866403", null ],
     [ "_hordeAuctions", "d8/dbe/classAuctionHouseMgr.html#a2ade2e2add677f649bd2680955f64907", null ],
     [ "_mAitems", "d8/dbe/classAuctionHouseMgr.html#a6666f48b3add141878209f70379dd176", null ],
     [ "_neutralAuctions", "d8/dbe/classAuctionHouseMgr.html#a7c0a9061acf4edc412d300580bb1acb1", null ],

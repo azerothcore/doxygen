@@ -33,7 +33,7 @@ var classChannel =
     [ "KickOrBan", "d2/d48/classChannel.html#a60ac5c0db621040bca03a44dfdb2d4fa", null ],
     [ "LeaveChannel", "d2/d48/classChannel.html#af0c6d1489bca6f854d616b49f8172bfa", null ],
     [ "LeaveNotify", "d2/d48/classChannel.html#ac31837441fb271b18566031c880ec3a6", null ],
-    [ "List", "d2/d48/classChannel.html#a1046accb63d4594c80d154e4591d238f", null ],
+    [ "List", "d2/d48/classChannel.html#ae6418d7d8261cc76f21095bb163fb426", null ],
     [ "MakeAnnouncementsOff", "d2/d48/classChannel.html#a7734a9c09773c3216ca9fb130c00dcf6", null ],
     [ "MakeAnnouncementsOn", "d2/d48/classChannel.html#a1bb73846d3ed451337d174ad2b97516a", null ],
     [ "MakeBanned", "d2/d48/classChannel.html#ac5f0c3e8dfaa9343aa2437a92d02a389", null ],

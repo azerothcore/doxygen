@@ -144,10 +144,12 @@ Functions</h2></td></tr>
 <tr class="separator:a3fda79e6bd87041ff5212dc634c89c62"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab66620494bd45fb194145d03e06ba2d3" id="r_ab66620494bd45fb194145d03e06ba2d3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d23/VehicleExitVoluntaryTest_8cpp.html#ab66620494bd45fb194145d03e06ba2d3">TEST_F</a> (VehicleExitVoluntaryTest, OnlyTheSplineMarkedVoluntaryCarriesTheFlag)</td></tr>
 <tr class="separator:ab66620494bd45fb194145d03e06ba2d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed9f635663aef6c2d926be4becf9eaae" id="r_aed9f635663aef6c2d926be4becf9eaae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d23/VehicleExitVoluntaryTest_8cpp.html#aed9f635663aef6c2d926be4becf9eaae">TEST_F</a> (VehicleExitVoluntaryTest, PassengerTurnsToTheDirectionOfTheExitPosition)</td></tr>
+<tr class="separator:aed9f635663aef6c2d926be4becf9eaae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a2554de02911f52ac3e4ebe5a4b7c8c29" name="a2554de02911f52ac3e4ebe5a4b7c8c29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2554de02911f52ac3e4ebe5a4b7c8c29">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2554de02911f52ac3e4ebe5a4b7c8c29">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -171,24 +173,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  243</span>{</div>
-<div class="line"><span class="lineno">  244</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  245</span>    <span class="comment">// What a driver seat sets up: the passenger charms the vehicle and moves it (the charm itself needs creature</span></div>
-<div class="line"><span class="lineno">  246</span>    <span class="comment">// templates the test map does not have)</span></div>
-<div class="line"><span class="lineno">  247</span>    _passenger-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, _vehicle-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  248</span>    _passenger-&gt;SetMover(_vehicle);</div>
-<div class="line"><span class="lineno">  249</span> </div>
-<div class="line"><span class="lineno">  250</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi;</div>
-<div class="line"><span class="lineno">  251</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#a10c1c9721558fd98d33bb43b3bfff837">guid</a> = _vehicle-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  252</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#a90c332cb1b99ce1ac6eab39bc2a6e4b2">time</a> = 1000;</div>
-<div class="line"><span class="lineno">  253</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#afc5605f3e357e6ca4f2c681329bb0302">pos</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(VehiclePos);</div>
-<div class="line"><span class="lineno">  254</span> </div>
-<div class="line"><span class="lineno">  255</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> dismiss(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaffe5956d3287d8c8db9e7e909c144f5">CMSG_DISMISS_CONTROLLED_VEHICLE</a>, 64);</div>
-<div class="line"><span class="lineno">  256</span>    _passenger-&gt;GetSession()-&gt;WriteMovementInfo(&amp;dismiss, &amp;mi);</div>
-<div class="line"><span class="lineno">  257</span>    _passenger-&gt;GetSession()-&gt;HandleDismissControlledVehicle(dismiss);</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>    ExpectExitByte(1);</div>
-<div class="line"><span class="lineno">  260</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  262</span>{</div>
+<div class="line"><span class="lineno">  263</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  264</span>    <span class="comment">// What a driver seat sets up: the passenger charms the vehicle and moves it (the charm itself needs creature</span></div>
+<div class="line"><span class="lineno">  265</span>    <span class="comment">// templates the test map does not have)</span></div>
+<div class="line"><span class="lineno">  266</span>    _passenger-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, _vehicle-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  267</span>    _passenger-&gt;SetMover(_vehicle);</div>
+<div class="line"><span class="lineno">  268</span> </div>
+<div class="line"><span class="lineno">  269</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi;</div>
+<div class="line"><span class="lineno">  270</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#a10c1c9721558fd98d33bb43b3bfff837">guid</a> = _vehicle-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  271</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#a90c332cb1b99ce1ac6eab39bc2a6e4b2">time</a> = 1000;</div>
+<div class="line"><span class="lineno">  272</span>    mi.<a class="code hl_variable" href="../../d2/dd1/structMovementInfo.html#afc5605f3e357e6ca4f2c681329bb0302">pos</a>.<a class="code hl_function" href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Relocate</a>(VehiclePos);</div>
+<div class="line"><span class="lineno">  273</span> </div>
+<div class="line"><span class="lineno">  274</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> dismiss(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaffe5956d3287d8c8db9e7e909c144f5">CMSG_DISMISS_CONTROLLED_VEHICLE</a>, 64);</div>
+<div class="line"><span class="lineno">  275</span>    _passenger-&gt;GetSession()-&gt;WriteMovementInfo(&amp;dismiss, &amp;mi);</div>
+<div class="line"><span class="lineno">  276</span>    _passenger-&gt;GetSession()-&gt;HandleDismissControlledVehicle(dismiss);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    ExpectExitByte(1);</div>
+<div class="line"><span class="lineno">  279</span>}</div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a></div><div class="ttdeci">@ UNIT_FIELD_CHARM</div><div class="ttdef"><b>Definition</b> UpdateFields.h:86</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baaffe5956d3287d8c8db9e7e909c144f5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaffe5956d3287d8c8db9e7e909c144f5">CMSG_DISMISS_CONTROLLED_VEHICLE</a></div><div class="ttdeci">@ CMSG_DISMISS_CONTROLLED_VEHICLE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1163</div></div>
@@ -203,7 +205,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ab66620494bd45fb194145d03e06ba2d3" name="ab66620494bd45fb194145d03e06ba2d3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab66620494bd45fb194145d03e06ba2d3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab66620494bd45fb194145d03e06ba2d3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -227,33 +229,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  302</span>{</div>
-<div class="line"><span class="lineno">  303</span>    {</div>
-<div class="line"><span class="lineno">  304</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
-<div class="line"><span class="lineno">  305</span>        init.MoveTo(VehiclePos.GetPositionX() + 5.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  306</span>        init.SetVehicleExitVoluntary(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  307</span>        init.Launch();</div>
-<div class="line"><span class="lineno">  308</span>    }</div>
-<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(1));</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>    {</div>
-<div class="line"><span class="lineno">  312</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
-<div class="line"><span class="lineno">  313</span>        init.MoveTo(VehiclePos.GetPositionX() + 10.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  314</span>        init.Launch();</div>
-<div class="line"><span class="lineno">  315</span>    }</div>
-<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(0));</div>
-<div class="line"><span class="lineno">  317</span> </div>
-<div class="line"><span class="lineno">  318</span>    _passenger-&gt;ClearSentPackets();</div>
-<div class="line"><span class="lineno">  319</span>    {</div>
-<div class="line"><span class="lineno">  320</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
-<div class="line"><span class="lineno">  321</span>        init.MoveTo(VehiclePos.GetPositionX() + 15.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  322</span>        init.SetVehicleExitVoluntary(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  323</span>        init.Launch();</div>
-<div class="line"><span class="lineno">  324</span>    }</div>
-<div class="line"><span class="lineno">  325</span>    _passenger-&gt;ClearSentPackets();</div>
-<div class="line"><span class="lineno">  326</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a>(_passenger).<a class="code hl_function" href="../../d4/d99/classMovement_1_1MoveSplineInit.html#a8f91bc19f4c88c81c1480213a952f270">Stop</a>();</div>
-<div class="line"><span class="lineno">  327</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(0));</div>
-<div class="line"><span class="lineno">  328</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  321</span>{</div>
+<div class="line"><span class="lineno">  322</span>    {</div>
+<div class="line"><span class="lineno">  323</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
+<div class="line"><span class="lineno">  324</span>        init.MoveTo(VehiclePos.GetPositionX() + 5.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  325</span>        init.SetVehicleExitVoluntary(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  326</span>        init.Launch();</div>
+<div class="line"><span class="lineno">  327</span>    }</div>
+<div class="line"><span class="lineno">  328</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(1));</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    {</div>
+<div class="line"><span class="lineno">  331</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
+<div class="line"><span class="lineno">  332</span>        init.MoveTo(VehiclePos.GetPositionX() + 10.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  333</span>        init.Launch();</div>
+<div class="line"><span class="lineno">  334</span>    }</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(0));</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    _passenger-&gt;ClearSentPackets();</div>
+<div class="line"><span class="lineno">  338</span>    {</div>
+<div class="line"><span class="lineno">  339</span>        <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_passenger);</div>
+<div class="line"><span class="lineno">  340</span>        init.MoveTo(VehiclePos.GetPositionX() + 15.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  341</span>        init.SetVehicleExitVoluntary(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  342</span>        init.Launch();</div>
+<div class="line"><span class="lineno">  343</span>    }</div>
+<div class="line"><span class="lineno">  344</span>    _passenger-&gt;ClearSentPackets();</div>
+<div class="line"><span class="lineno">  345</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a>(_passenger).<a class="code hl_function" href="../../d4/d99/classMovement_1_1MoveSplineInit.html#a8f91bc19f4c88c81c1480213a952f270">Stop</a>();</div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_EQ(LastMonsterMoveExitByte(_passenger), std::optional&lt;uint8&gt;(0));</div>
+<div class="line"><span class="lineno">  347</span>}</div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineInit_html"><div class="ttname"><a href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a></div><div class="ttdef"><b>Definition</b> MoveSplineInit.h:63</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineInit_html_a8f91bc19f4c88c81c1480213a952f270"><div class="ttname"><a href="../../d4/d99/classMovement_1_1MoveSplineInit.html#a8f91bc19f4c88c81c1480213a952f270">Movement::MoveSplineInit::Stop</a></div><div class="ttdeci">void Stop()</div><div class="ttdef"><b>Definition</b> MoveSplineInit.cpp:134</div></div>
 </div><!-- fragment -->
@@ -261,8 +263,46 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aed9f635663aef6c2d926be4becf9eaae" name="aed9f635663aef6c2d926be4becf9eaae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed9f635663aef6c2d926be4becf9eaae">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">VehicleExitVoluntaryTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PassengerTurnsToTheDirectionOfTheExitPosition&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  352</span>{</div>
+<div class="line"><span class="lineno">  353</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  354</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> <span class="keyword">const</span> exitPos(VehiclePos.GetPositionX() + 5.0f, VehiclePos.GetPositionY(), VehiclePos.GetPositionZ(), 2.5f);</div>
+<div class="line"><span class="lineno">  355</span>    _passenger-&gt;_ExitVehicle(&amp;exitPos);</div>
+<div class="line"><span class="lineno">  356</span> </div>
+<div class="line"><span class="lineno">  357</span>    std::optional&lt;float&gt; <span class="keyword">const</span> facing = LastMonsterMoveFacing(_passenger);</div>
+<div class="line"><span class="lineno">  358</span>    ASSERT_TRUE(facing.has_value()) &lt;&lt; <span class="stringliteral">&quot;no exit spline with an angle&quot;</span>;</div>
+<div class="line"><span class="lineno">  359</span>    EXPECT_FLOAT_EQ(*facing, 2.5f);</div>
+<div class="line"><span class="lineno">  360</span>}</div>
+<div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="a815de48f40893f0e0de586621402b767" name="a815de48f40893f0e0de586621402b767"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a815de48f40893f0e0de586621402b767">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a815de48f40893f0e0de586621402b767">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -286,14 +326,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
-<div class="line"><span class="lineno">  232</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> request(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb">CMSG_REQUEST_VEHICLE_EXIT</a>, 0);</div>
-<div class="line"><span class="lineno">  235</span>    _passenger-&gt;GetSession()-&gt;HandleRequestVehicleExit(request);</div>
-<div class="line"><span class="lineno">  236</span> </div>
-<div class="line"><span class="lineno">  237</span>    ExpectExitByte(1);</div>
-<div class="line"><span class="lineno">  238</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  250</span>{</div>
+<div class="line"><span class="lineno">  251</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  252</span> </div>
+<div class="line"><span class="lineno">  253</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> request(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb">CMSG_REQUEST_VEHICLE_EXIT</a>, 0);</div>
+<div class="line"><span class="lineno">  254</span>    _passenger-&gt;GetSession()-&gt;HandleRequestVehicleExit(request);</div>
+<div class="line"><span class="lineno">  255</span> </div>
+<div class="line"><span class="lineno">  256</span>    ExpectExitByte(1);</div>
+<div class="line"><span class="lineno">  257</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb">CMSG_REQUEST_VEHICLE_EXIT</a></div><div class="ttdeci">@ CMSG_REQUEST_VEHICLE_EXIT</div><div class="ttdef"><b>Definition</b> Opcodes.h:1172</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01172">CMSG_REQUEST_VEHICLE_EXIT</a>.</p>
@@ -301,7 +341,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a943da69a340f1f1467010f78799953c7" name="a943da69a340f1f1467010f78799953c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a943da69a340f1f1467010f78799953c7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a943da69a340f1f1467010f78799953c7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,18 +365,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  265</span>{</div>
-<div class="line"><span class="lineno">  266</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>    _passenger-&gt;ExitVehicle();</div>
-<div class="line"><span class="lineno">  269</span> </div>
-<div class="line"><span class="lineno">  270</span>    ExpectExitByte(0);</div>
-<div class="line"><span class="lineno">  271</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  284</span>{</div>
+<div class="line"><span class="lineno">  285</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>    _passenger-&gt;ExitVehicle();</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    ExpectExitByte(0);</div>
+<div class="line"><span class="lineno">  290</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a99a3e23cfd460896652ba10f3ab0ca79" name="a99a3e23cfd460896652ba10f3ab0ca79"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a99a3e23cfd460896652ba10f3ab0ca79">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a99a3e23cfd460896652ba10f3ab0ca79">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -360,18 +400,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  276</span>{</div>
-<div class="line"><span class="lineno">  277</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    _vehicle-&gt;GetVehicleKit()-&gt;RemoveAllPassengers();</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>    ExpectExitByte(0);</div>
-<div class="line"><span class="lineno">  282</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  295</span>{</div>
+<div class="line"><span class="lineno">  296</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  297</span> </div>
+<div class="line"><span class="lineno">  298</span>    _vehicle-&gt;GetVehicleKit()-&gt;RemoveAllPassengers();</div>
+<div class="line"><span class="lineno">  299</span> </div>
+<div class="line"><span class="lineno">  300</span>    ExpectExitByte(0);</div>
+<div class="line"><span class="lineno">  301</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a3fda79e6bd87041ff5212dc634c89c62" name="a3fda79e6bd87041ff5212dc634c89c62"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3fda79e6bd87041ff5212dc634c89c62">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fda79e6bd87041ff5212dc634c89c62">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -395,17 +435,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  287</span>{</div>
-<div class="line"><span class="lineno">  288</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  289</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> request(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb">CMSG_REQUEST_VEHICLE_EXIT</a>, 0);</div>
-<div class="line"><span class="lineno">  290</span>    _passenger-&gt;GetSession()-&gt;HandleRequestVehicleExit(request);</div>
-<div class="line"><span class="lineno">  291</span>    ExpectExitByte(1);</div>
-<div class="line"><span class="lineno">  292</span> </div>
-<div class="line"><span class="lineno">  293</span>    BoardVehicle();</div>
-<div class="line"><span class="lineno">  294</span>    _vehicle-&gt;GetVehicleKit()-&gt;RemoveAllPassengers();</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>    ExpectExitByte(0);</div>
-<div class="line"><span class="lineno">  297</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  306</span>{</div>
+<div class="line"><span class="lineno">  307</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  308</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> request(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba528f743646c2ac85928ff3de07c841bb">CMSG_REQUEST_VEHICLE_EXIT</a>, 0);</div>
+<div class="line"><span class="lineno">  309</span>    _passenger-&gt;GetSession()-&gt;HandleRequestVehicleExit(request);</div>
+<div class="line"><span class="lineno">  310</span>    ExpectExitByte(1);</div>
+<div class="line"><span class="lineno">  311</span> </div>
+<div class="line"><span class="lineno">  312</span>    BoardVehicle();</div>
+<div class="line"><span class="lineno">  313</span>    _vehicle-&gt;GetVehicleKit()-&gt;RemoveAllPassengers();</div>
+<div class="line"><span class="lineno">  314</span> </div>
+<div class="line"><span class="lineno">  315</span>    ExpectExitByte(0);</div>
+<div class="line"><span class="lineno">  316</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01172">CMSG_REQUEST_VEHICLE_EXIT</a>.</p>
 
@@ -417,7 +457,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../da/d23/VehicleExitVoluntaryTest_8cpp.html">VehicleExitVoluntaryTest.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

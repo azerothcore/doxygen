@@ -112,14 +112,17 @@ $(document).ready(function(){initNavTree('d0/d1f/Transaction_8cpp.html','../../'
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Duration.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Errors.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Log.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MySQLConnection.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Timer.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;mysqld_error.h&gt;</code><br />
 <code>#include &lt;sstream&gt;</code><br />
 <code>#include &lt;thread&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -127,8 +130,60 @@ $(document).ready(function(){initNavTree('d0/d1f/Transaction_8cpp.html','../../'
 Variables</h2></td></tr>
 <tr class="memitem:ac0b52915e8b31344cafb9042ab92e830" id="r_ac0b52915e8b31344cafb9042ab92e830"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d1f/Transaction_8cpp.html#ac0b52915e8b31344cafb9042ab92e830">DEADLOCK_MAX_RETRY_TIME_MS</a> = 1min</td></tr>
 <tr class="separator:ac0b52915e8b31344cafb9042ab92e830"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae571feb20293e5e43e0df1d13bb607bc" id="r_ae571feb20293e5e43e0df1d13bb607bc"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d1f/Transaction_8cpp.html#ae571feb20293e5e43e0df1d13bb607bc">DEADLOCK_INITIAL_BACKOFF_MS</a> = 5ms</td></tr>
+<tr class="separator:ae571feb20293e5e43e0df1d13bb607bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb6c706ca977a0a3c6c0af91155a28ca" id="r_adb6c706ca977a0a3c6c0af91155a28ca"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d1f/Transaction_8cpp.html#adb6c706ca977a0a3c6c0af91155a28ca">DEADLOCK_MAX_BACKOFF_MS</a> = 100ms</td></tr>
+<tr class="separator:adb6c706ca977a0a3c6c0af91155a28ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Variable Documentation</h2>
+<a id="ae571feb20293e5e43e0df1d13bb607bc" name="ae571feb20293e5e43e0df1d13bb607bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae571feb20293e5e43e0df1d13bb607bc">&#9670;&#160;</a></span>DEADLOCK_INITIAL_BACKOFF_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> DEADLOCK_INITIAL_BACKOFF_MS = 5ms</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00131">TransactionTask::ExecuteWithDeadlockRetry()</a>.</p>
+
+</div>
+</div>
+<a id="adb6c706ca977a0a3c6c0af91155a28ca" name="adb6c706ca977a0a3c6c0af91155a28ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb6c706ca977a0a3c6c0af91155a28ca">&#9670;&#160;</a></span>DEADLOCK_MAX_BACKOFF_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> DEADLOCK_MAX_BACKOFF_MS = 100ms</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00131">TransactionTask::ExecuteWithDeadlockRetry()</a>.</p>
+
+</div>
+</div>
 <a id="ac0b52915e8b31344cafb9042ab92e830" name="ac0b52915e8b31344cafb9042ab92e830"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac0b52915e8b31344cafb9042ab92e830">&#9670;&#160;</a></span>DEADLOCK_MAX_RETRY_TIME_MS</h2>
 
@@ -149,7 +204,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">TransactionTask::Execute()</a>, and <a class="el" href="../../#l00141">TransactionWithResultTask::Execute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00131">TransactionTask::ExecuteWithDeadlockRetry()</a>.</p>
 
 </div>
 </div>
@@ -159,7 +214,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_3906e801b468713a6f5b1f193c7ea10d.html">database</a></li><li class="navelem"><a class="el" href="../../dir_4135abd5956581eb408665f16b5c495d.html">Database</a></li><li class="navelem"><a class="el" href="../../d0/d1f/Transaction_8cpp.html">Transaction.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:33:57 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

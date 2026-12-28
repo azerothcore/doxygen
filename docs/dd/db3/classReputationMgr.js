@@ -39,7 +39,7 @@ var classReputationMgr =
     [ "SetReputation", "dd/db3/classReputationMgr.html#ab0e0bb0621dfc8d41c802130642834db", null ],
     [ "SetReputation", "dd/db3/classReputationMgr.html#a92409ea5f59a8240fa43026b4edd9663", null ],
     [ "SetVisible", "dd/db3/classReputationMgr.html#af106529b131c31217c96afa3f982cb19", null ],
-    [ "SetVisible", "dd/db3/classReputationMgr.html#af9da8affdfa257988cb8b4783b1b9db9", null ],
+    [ "SetVisible", "dd/db3/classReputationMgr.html#a1d11fdc5d8cb06a7bbd0e21493eeca38", null ],
     [ "SetVisible", "dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170", null ],
     [ "UpdateRankCounters", "dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377", null ],
     [ "_exaltedFactionCount", "dd/db3/classReputationMgr.html#a9239092547e4d414ac9acb0efbc9175b", null ],

@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['lfgqueuejointest_0',['LFGQueueJoinTest',['../d2/dbc/classlfg_1_1LFGMgr.html#a79d0862516db7fb55d2077940b588ffb',1,'lfg::LFGMgr']]],
-  ['linkedlisthead_1',['LinkedListHead',['../d4/d28/classLinkedListElement.html#a3e79720cb367ba3c26eeeee4536473e7',1,'LinkedListElement']]],
-  ['loaddbcstores_2',['LoadDBCStores',['../d5/ddd/classTransportMgr.html#a0bbf145faec5eed353431235243dbcbf',1,'TransportMgr']]],
-  ['lock_3',['lock',['../d1/d8b/classAcore_1_1ObjectLevelLockable.html#a5bf7608e05250fb524a1229bcf83ece3',1,'Acore::ObjectLevelLockable::Lock'],['../d2/dd7/classAcore_1_1ClassLevelLockable.html#a5bf7608e05250fb524a1229bcf83ece3',1,'Acore::ClassLevelLockable::Lock']]],
-  ['lootitemstoragetest_4',['LootItemStorageTest',['../d1/de0/classLootStore.html#aabb4ab67356b88211bccb462ff5bbb50',1,'LootStore']]],
-  ['loottemplatecollectitemidstest_5',['LootTemplateCollectItemIdsTest',['../d1/de0/classLootStore.html#aa4842b8d406d71295c5bff2aaf0ab6dd',1,'LootStore']]]
+  ['instancesave_0',['InstanceSave',['../d6/dee/classInstanceSaveMgr.html#a83e637f26c5992e4e578f6bc62de71e8',1,'InstanceSaveMgr']]],
+  ['instancesavemgr_1',['InstanceSaveMgr',['../d7/d91/classInstanceSave.html#a895f58095a9d9f0ec4cd12e2ae2e8282',1,'InstanceSave']]],
+  ['item_3a_3aaddtoupdatequeueof_2',['AddToUpdateQueueOf',['../d2/d4b/classPlayer.html#aeec07917baee57875bdedb8c83c9e0ca',1,'Player']]],
+  ['item_3a_3aremovefromupdatequeueof_3',['RemoveFromUpdateQueueOf',['../d2/d4b/classPlayer.html#ad20fffe222d8dce887ad6b29ecf9dc04',1,'Player']]],
+  ['itemworldobjectupdatetest_4',['ItemWorldObjectUpdateTest',['../d9/df7/classConditionMgr.html#a0dbe42ec65e2ba335842e552310d605d',1,'ConditionMgr']]],
+  ['iterator_5',['Iterator',['../d6/d96/classDBCFile_1_1Record.html#a9830fc407400559db7e7783cc10a9394',1,'DBCFile::Record']]]
 ];

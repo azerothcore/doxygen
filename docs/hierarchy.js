@@ -253,7 +253,6 @@ var hierarchy =
         [ "spell_gen_petrified_bark", "da/d70/classspell__gen__petrified__bark.html", null ],
         [ "spell_gen_prevent_emotes", "d2/dca/classspell__gen__prevent__emotes.html", null ],
         [ "spell_gen_proc_from_direct_damage", "da/dab/classspell__gen__proc__from__direct__damage.html", null ],
-        [ "spell_gen_proc_not_self", "d4/d8a/classspell__gen__proc__not__self.html", null ],
         [ "spell_gen_proc_on_self", "da/dd9/classspell__gen__proc__on__self.html", null ],
         [ "spell_gen_proc_on_victim", "da/dd9/classspell__gen__proc__on__victim.html", null ],
         [ "spell_gen_proc_reduced_above_60", "d5/dea/classspell__gen__proc__reduced__above__60.html", null ],
@@ -2021,6 +2020,7 @@ var hierarchy =
     [ "Acore::Crypto::Argon2", "d4/d35/structAcore_1_1Crypto_1_1Argon2.html", null ],
     [ "WorldPackets::Array< T, N >", "df/dd9/classWorldPackets_1_1Array.html", null ],
     [ "WorldPackets::Array< uint32, 50 >", "df/dd9/classWorldPackets_1_1Array.html", null ],
+    [ "VisibleAuraStorage::const_iterator::ArrowProxy", "d5/d61/classVisibleAuraStorage_1_1const__iterator_1_1ArrowProxy.html", null ],
     [ "AsyncAcceptor", "dc/d89/classAsyncAcceptor.html", null ],
     [ "AsyncCallbackProcessor< T >", "da/d11/classAsyncCallbackProcessor.html", null ],
     [ "AsyncCallbackProcessor< AsyncTask< bool > >", "da/d11/classAsyncCallbackProcessor.html", null ],
@@ -2035,6 +2035,7 @@ var hierarchy =
     [ "AttackPosition", "dd/d5f/structAttackPosition.html", null ],
     [ "AuctionEntry", "d7/d83/structAuctionEntry.html", null ],
     [ "AuctionEntryItemEnchants", "da/d74/structAuctionEntryItemEnchants.html", null ],
+    [ "AuctionHouseObject::AuctionExpiryEntry", "d5/dba/structAuctionHouseObject_1_1AuctionExpiryEntry.html", null ],
     [ "AuctionHouseEntry", "de/d86/structAuctionHouseEntry.html", null ],
     [ "AuctionHouseMgr", "d8/dbe/classAuctionHouseMgr.html", null ],
     [ "AuctionHouseObject", "db/d5a/classAuctionHouseObject.html", null ],
@@ -2275,6 +2276,7 @@ var hierarchy =
     [ "CharacterCache", "d4/d8b/classCharacterCache.html", null ],
     [ "CharacterCacheEntry", "dd/dcf/structCharacterCacheEntry.html", null ],
     [ "CharacterCreateInfo", "db/d17/classCharacterCreateInfo.html", null ],
+    [ "CharacterFacialHairStylesEntry", "d5/dc1/structCharacterFacialHairStylesEntry.html", null ],
     [ "CharacterRenameInfo", "d9/d6b/structCharacterRenameInfo.html", [
       [ "CharacterCustomizeInfo", "da/dca/structCharacterCustomizeInfo.html", [
         [ "CharacterFactionChangeInfo", "d0/dbd/structCharacterFactionChangeInfo.html", null ]
@@ -2339,6 +2341,7 @@ var hierarchy =
     [ "ConfigValueCache< ServerConfigs >", "d9/dc5/classConfigValueCache.html", [
       [ "WorldConfig", "d5/d28/classWorldConfig.html", null ]
     ] ],
+    [ "VisibleAuraStorage::const_iterator", "de/df8/classVisibleAuraStorage_1_1const__iterator.html", null ],
     [ "Acore::Crypto::Constants", "d7/d4d/structAcore_1_1Crypto_1_1Constants.html", null ],
     [ "Acore::ContainerInserter< Type >", "da/d17/classAcore_1_1ContainerInserter.html", null ],
     [ "Acore::ContainerInserter< Creature * >", "da/d17/classAcore_1_1ContainerInserter.html", [
@@ -2445,6 +2448,7 @@ var hierarchy =
     [ "DBCFileLoader", "d7/da4/classDBCFileLoader.html", null ],
     [ "DBCPosition3D", "d2/d77/structDBCPosition3D.html", null ],
     [ "DBCStorageBase", "d3/d06/classDBCStorageBase.html", [
+      [ "DBCStorage< QuestXPEntry >", "df/dd8/classDBCStorage.html", null ],
       [ "DBCStorage< T >", "df/dd8/classDBCStorage.html", null ]
     ] ],
     [ "DBCStorageIterator< T >", "d7/dd6/classDBCStorageIterator.html", null ],
@@ -2463,6 +2467,7 @@ var hierarchy =
     ] ],
     [ "DiminishingReturn", "d9/d10/structDiminishingReturn.html", null ],
     [ "UpdateFetcher::DirectoryEntry", "d3/dbc/structUpdateFetcher_1_1DirectoryEntry.html", null ],
+    [ "Player::DirtySettingState", "dc/dca/structPlayer_1_1DirtySettingState.html", null ],
     [ "DisableData", "dc/d93/structDisableData.html", null ],
     [ "DisableMgr", "d8/d72/classDisableMgr.html", null ],
     [ "std::disjunction", null, [
@@ -2833,6 +2838,7 @@ var hierarchy =
     [ "Acore::HealthOrderPred", "d5/df0/classAcore_1_1HealthOrderPred.html", null ],
     [ "Acore::HealthPctOrderPred", "d8/d54/classAcore_1_1HealthPctOrderPred.html", null ],
     [ "HeightDifferenceCheck", "d4/d32/classHeightDifferenceCheck.html", null ],
+    [ "VisibleAuraStorage::HighMasks", "d4/d48/structVisibleAuraStorage_1_1HighMasks.html", null ],
     [ "SpellScript::HitHandler", "d1/d86/classSpellScript_1_1HitHandler.html", null ],
     [ "Spell::HitTriggerSpell", "df/dc5/structSpell_1_1HitTriggerSpell.html", null ],
     [ "HodirHelperData", "df/dc0/structHodirHelperData.html", null ],
@@ -3467,6 +3473,7 @@ var hierarchy =
       [ "WorldPackets::ServerPacket", "d5/d7b/classWorldPackets_1_1ServerPacket.html", [
         [ "WorldPackets::Bank::BuyBankSlotResult", "d2/d5a/classWorldPackets_1_1Bank_1_1BuyBankSlotResult.html", null ],
         [ "WorldPackets::Bank::ShowBank", "d0/d08/classWorldPackets_1_1Bank_1_1ShowBank.html", null ],
+        [ "WorldPackets::Battlefield::BFMgrEjectPending", "d6/dfd/classWorldPackets_1_1Battlefield_1_1BFMgrEjectPending.html", null ],
         [ "WorldPackets::Battlefield::BFMgrQueueInvite", "d7/dc5/classWorldPackets_1_1Battlefield_1_1BFMgrQueueInvite.html", null ],
         [ "WorldPackets::Battlefield::BFMgrQueueRequestResponse", "de/d24/classWorldPackets_1_1Battlefield_1_1BFMgrQueueRequestResponse.html", null ],
         [ "WorldPackets::Character::LogoutCancelAck", "df/dc7/classWorldPackets_1_1Character_1_1LogoutCancelAck.html", null ],
@@ -3515,6 +3522,7 @@ var hierarchy =
         [ "WorldPackets::Misc::PlayMusic", "df/db4/classWorldPackets_1_1Misc_1_1PlayMusic.html", null ],
         [ "WorldPackets::Misc::PlayObjectSound", "d8/d60/classWorldPackets_1_1Misc_1_1PlayObjectSound.html", null ],
         [ "WorldPackets::Misc::PlayTimeWarning", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html", null ],
+        [ "WorldPackets::Misc::PlayerSkinned", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned.html", null ],
         [ "WorldPackets::Misc::Playsound", "d0/d72/classWorldPackets_1_1Misc_1_1Playsound.html", null ],
         [ "WorldPackets::Misc::RandomRoll", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll.html", null ],
         [ "WorldPackets::Misc::StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", null ],
@@ -4822,6 +4830,8 @@ var hierarchy =
     [ "WorldPackets::String< 500 *4, WorldPackets::Strings::Utf8Length< 500 >, WorldPackets::Strings::NoHyperlinks >", "db/de2/classWorldPackets_1_1String.html", null ],
     [ "StringCompareLessI_T", "d1/d28/structStringCompareLessI__T.html", null ],
     [ "StringTransaction", "da/d95/classStringTransaction.html", null ],
+    [ "Log::StringViewHash", "d6/d5a/structLog_1_1StringViewHash.html", null ],
+    [ "Metric::StringViewHash", "de/d2e/structMetric_1_1StringViewHash.html", null ],
     [ "SummonList", "d6/df5/classSummonList.html", null ],
     [ "SummonPropertiesEntry", "d0/df2/structSummonPropertiesEntry.html", null ],
     [ "SunsReachReclamationData", "d3/db1/structSunsReachReclamationData.html", null ],
@@ -4830,6 +4840,7 @@ var hierarchy =
     ] ],
     [ "SymbolDetail", "d0/da3/structSymbolDetail.html", null ],
     [ "SymbolPair", "d2/d66/structSymbolPair.html", null ],
+    [ "SynchConnectionWaiter", "df/db1/classSynchConnectionWaiter.html", null ],
     [ "SystemMgr", "d8/db3/classSystemMgr.html", null ],
     [ "TableField", "d2/db0/structTableField.html", null ],
     [ "TableStruct", "d9/da3/structTableStruct.html", null ],
@@ -4860,6 +4871,7 @@ var hierarchy =
       [ "ArenaHookDefaultsTest", "d0/dcc/classArenaHookDefaultsTest.html", null ],
       [ "ArenaSeasonRewardDistributorTest", "d5/d6e/classArenaSeasonRewardDistributorTest.html", null ],
       [ "ArenaTeamFilterTest", "d8/dd2/classArenaTeamFilterTest.html", null ],
+      [ "AuctionHousePerfTest", "d1/d07/classAuctionHousePerfTest.html", null ],
       [ "AuraScriptProcTestFixture", "d6/d59/classAuraScriptProcTestFixture.html", [
         [ "ArcanePotencyProcTest", "d4/db7/classArcanePotencyProcTest.html", null ],
         [ "SpellProcIntegrationTest", "d0/db0/classSpellProcIntegrationTest.html", null ],
@@ -4876,7 +4888,9 @@ var hierarchy =
       [ "GameObjectSummonGroupTest", "de/d0c/classGameObjectSummonGroupTest.html", null ],
       [ "HolidayDateCalculatorTest", "d5/d72/classHolidayDateCalculatorTest.html", null ],
       [ "IntegrationTestFixture", "d2/de4/classIntegrationTestFixture.html", [
+        [ "CharCreateRulesTest", "d1/d56/classCharCreateRulesTest.html", null ],
         [ "ItemWorldObjectUpdateTest", "d4/d95/classItemWorldObjectUpdateTest.html", null ],
+        [ "LFGProposalAndRewardTest", "d1/def/classLFGProposalAndRewardTest.html", null ],
         [ "LootItemStorageTest", "d5/d18/classLootItemStorageTest.html", null ],
         [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
         [ "PlayerSpecActivationTest", "df/d42/classPlayerSpecActivationTest.html", null ],
@@ -4885,6 +4899,8 @@ var hierarchy =
         [ "WandCombatTestFixture", "d4/db4/classWandCombatTestFixture.html", null ],
         [ "lfg::LFGQueueJoinTest", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html", null ]
       ] ],
+      [ "LFGDungeonCooldownTest", "dd/d09/classLFGDungeonCooldownTest.html", null ],
+      [ "LFGQueueTest", "d2/d37/classLFGQueueTest.html", null ],
       [ "LootTemplateCollectItemIdsTest", "d6/d4f/classLootTemplateCollectItemIdsTest.html", null ],
       [ "LowLevelsMinPlayersOverrideTest", "dd/d7c/classLowLevelsMinPlayersOverrideTest.html", null ],
       [ "MapGridIntegrationTest", "db/d55/classMapGridIntegrationTest.html", null ],
@@ -6307,6 +6323,7 @@ var hierarchy =
     [ "VendorItemData", "dc/da1/structVendorItemData.html", null ],
     [ "VisibilitySettingData", "db/d2c/structVisibilitySettingData.html", null ],
     [ "Acore::VisibilityUpdateBatch", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html", null ],
+    [ "VisibleAuraStorage", "d8/d5c/classVisibleAuraStorage.html", null ],
     [ "Acore::VisibleChangesNotifier", "dd/da8/structAcore_1_1VisibleChangesNotifier.html", null ],
     [ "Acore::VisibleNotifier", "d1/d05/structAcore_1_1VisibleNotifier.html", [
       [ "Acore::PlayerRelocationNotifier", "d7/d08/structAcore_1_1PlayerRelocationNotifier.html", null ]

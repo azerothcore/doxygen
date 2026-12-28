@@ -2,8 +2,11 @@ var dir_432bda28dad7986d3a1dc3010dcbb57c =
 [
     [ "Accounts", "dir_e09b2498ecb731f0e33a0d4703100d8f.html", "dir_e09b2498ecb731f0e33a0d4703100d8f" ],
     [ "Achievements", "dir_fcaa657d20d6fe798982981f80c86733.html", "dir_fcaa657d20d6fe798982981f80c86733" ],
+    [ "AI", "dir_792480bf698299d8d3fd2186148347c1.html", "dir_792480bf698299d8d3fd2186148347c1" ],
+    [ "AuctionHouse", "dir_7803e4490a86d34052ef86de030d5d81.html", "dir_7803e4490a86d34052ef86de030d5d81" ],
     [ "Battlefield", "dir_9d9a79fe9952d1ec38a05f13a6f0b89b.html", "dir_9d9a79fe9952d1ec38a05f13a6f0b89b" ],
     [ "Battlegrounds", "dir_d68c8764f6b69d1180b66c35742ddf05.html", "dir_d68c8764f6b69d1180b66c35742ddf05" ],
+    [ "Cache", "dir_dbc5b5344519d9d0491c4452ce64780d.html", "dir_dbc5b5344519d9d0491c4452ce64780d" ],
     [ "Combat", "dir_43e7897c178d93c6d8680fe95b52aac8.html", "dir_43e7897c178d93c6d8680fe95b52aac8" ],
     [ "Commands", "dir_3bf2c71940346ae5daa53b7ea4ecf20c.html", "dir_3bf2c71940346ae5daa53b7ea4ecf20c" ],
     [ "Conditions", "dir_874edecabaf1162957b29fcdaa7910e6.html", "dir_874edecabaf1162957b29fcdaa7910e6" ],

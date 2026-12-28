@@ -117,10 +117,13 @@ $(document).ready(function(){initNavTree('db/d4e/LFGQueueJoinTest_8cpp.html','..
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LFGMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">RBAC.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellAuras.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfoTestHelper.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">UpdateFields.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &lt;gtest/gtest.h&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -159,6 +162,10 @@ Functions</h2></td></tr>
 <tr class="separator:aa51b9997d2f5d3a85e644ec04fb9cba6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0781c61b17a72d5776a69d482a261f83" id="r_a0781c61b17a72d5776a69d482a261f83"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d72/namespacelfg.html#a0781c61b17a72d5776a69d482a261f83">lfg::TEST_F</a> (<a class="el" href="../../d7/d4c/classlfg_1_1LFGQueueJoinTest.html">LFGQueueJoinTest</a>, QueueStateResetDoesNotClearDeclinePenalty)</td></tr>
 <tr class="separator:a0781c61b17a72d5776a69d482a261f83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d45cdaab99c743dfc36b157066c5832" id="r_a6d45cdaab99c743dfc36b157066c5832"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d72/namespacelfg.html#a6d45cdaab99c743dfc36b157066c5832">lfg::TEST_F</a> (<a class="el" href="../../d7/d4c/classlfg_1_1LFGQueueJoinTest.html">LFGQueueJoinTest</a>, JoinFiltersRolesByClass)</td></tr>
+<tr class="separator:a6d45cdaab99c743dfc36b157066c5832"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1f634bfd4c975eacca67a69f1eef943" id="r_aa1f634bfd4c975eacca67a69f1eef943"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d72/namespacelfg.html#aa1f634bfd4c975eacca67a69f1eef943">lfg::TEST_F</a> (<a class="el" href="../../d7/d4c/classlfg_1_1LFGQueueJoinTest.html">LFGQueueJoinTest</a>, RaidBrowserFiltersSoloRolesAndKeepsGroupLeaderJoin)</td></tr>
+<tr class="separator:aa1f634bfd4c975eacca67a69f1eef943"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="a3c2cf023118b4939342706355b5e3e23" name="a3c2cf023118b4939342706355b5e3e23"></a>
@@ -195,7 +202,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_fb469312bd9fa769d8bf7116409d4d74.html">DungeonFinding</a></li><li class="navelem"><a class="el" href="../../db/d4e/LFGQueueJoinTest_8cpp.html">LFGQueueJoinTest.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

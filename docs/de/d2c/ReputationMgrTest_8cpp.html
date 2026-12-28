@@ -117,13 +117,18 @@ $(document).ready(function(){initNavTree('de/d2c/ReputationMgrTest_8cpp.html','.
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ReputationMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">TestPlayer.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">UnitDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">UpdateFields.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
-<code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;cstdlib&gt;</code><br />
+<code>#include &lt;gtest/gtest.h&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -137,10 +142,14 @@ Functions</h2></td></tr>
 <tr class="separator:ac83870e187be6352655584304a13f595"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a764bcdc25a9d899ad8b4bedce1f68c99" id="r_a764bcdc25a9d899ad8b4bedce1f68c99"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d2c/ReputationMgrTest_8cpp.html#a764bcdc25a9d899ad8b4bedce1f68c99">TEST_F</a> (ReputationMgrTest, DbcSpilloverStopsAtMaxRank)</td></tr>
 <tr class="separator:a764bcdc25a9d899ad8b4bedce1f68c99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac394a439168749e7b604690bb2f5bc83" id="r_ac394a439168749e7b604690bb2f5bc83"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d2c/ReputationMgrTest_8cpp.html#ac394a439168749e7b604690bb2f5bc83">TEST_F</a> (ReputationMgrTest, PeaceRequiresAboveHostileAndOutOfCombat)</td></tr>
+<tr class="separator:ac394a439168749e7b604690bb2f5bc83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7426b2fc1b9636e8323691b5cdab6ad5" id="r_a7426b2fc1b9636e8323691b5cdab6ad5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d2c/ReputationMgrTest_8cpp.html#a7426b2fc1b9636e8323691b5cdab6ad5">TEST_F</a> (ReputationMgrTest, FirstReputationWithAFactionSendsOnlyTheStanding)</td></tr>
+<tr class="separator:a7426b2fc1b9636e8323691b5cdab6ad5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ad465d654b2c6b0afff4a4fc56dcafe03" name="ad465d654b2c6b0afff4a4fc56dcafe03"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad465d654b2c6b0afff4a4fc56dcafe03">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad465d654b2c6b0afff4a4fc56dcafe03">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -164,73 +173,73 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  113</span>{</div>
-<div class="line"><span class="lineno">  114</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
-<div class="line"><span class="lineno">  115</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* bootyBay = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_BOOTY_BAY);</div>
-<div class="line"><span class="lineno">  116</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* gelkis = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_GELKIS_CENTAUR);</div>
-<div class="line"><span class="lineno">  117</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
-<div class="line"><span class="lineno">  118</span> </div>
-<div class="line"><span class="lineno">  119</span>    <span class="comment">// Booty Bay starts Neutral (500), peaceful: declare war, stay at war within Neutral, clear on Friendly.</span></div>
-<div class="line"><span class="lineno">  120</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  121</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  122</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  123</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  124</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 3100.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  125</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  126</span> </div>
-<div class="line"><span class="lineno">  127</span>    <span class="comment">// Rank drop above Hostile keeps At War; forced reaction does not affect standing-driven At War.</span></div>
-<div class="line"><span class="lineno">  128</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  129</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  130</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  131</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  132</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  133</span>    ASSERT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  134</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a840258781abe2d2143525c7467c71258">ApplyForceReaction</a>(FACTION_ID_BOOTY_BAY, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  135</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1100.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  136</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  137</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a840258781abe2d2143525c7467c71258">ApplyForceReaction</a>(FACTION_ID_BOOTY_BAY, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  138</span> </div>
-<div class="line"><span class="lineno">  139</span>    <span class="comment">// Dropping to Hostile sets At War; Hated -&gt; Hostile keeps it; Hostile -&gt; Unfriendly clears it.</span></div>
-<div class="line"><span class="lineno">  140</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -3500.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  141</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  142</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -10000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  143</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -3500.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  144</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  145</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -1000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  146</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>    <span class="comment">// Gelkis starts At War at Neutral (2000): same-rank gain keeps At War, reaching Friendly clears it.</span></div>
-<div class="line"><span class="lineno">  149</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
-<div class="line"><span class="lineno">  150</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(gelkis, 100.0f, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
-<div class="line"><span class="lineno">  152</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(gelkis, 1000.0f, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  153</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
-<div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>    <span class="comment">// Aldor (PEACE_FORCED, CanBeSetAtWar() == false): manual war blocked, Hostile sets war, Unfriendly clears it.</span></div>
-<div class="line"><span class="lineno">  156</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(aldor-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  157</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
-<div class="line"><span class="lineno">  158</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(aldor, -3500.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  159</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
-<div class="line"><span class="lineno">  160</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(aldor, -1000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  161</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
-<div class="line"><span class="lineno">  162</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  144</span>{</div>
+<div class="line"><span class="lineno">  145</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
+<div class="line"><span class="lineno">  146</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* bootyBay = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_BOOTY_BAY);</div>
+<div class="line"><span class="lineno">  147</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* gelkis = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_GELKIS_CENTAUR);</div>
+<div class="line"><span class="lineno">  148</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
+<div class="line"><span class="lineno">  149</span> </div>
+<div class="line"><span class="lineno">  150</span>    <span class="comment">// Booty Bay starts Neutral (500), peaceful: declare war, stay at war within Neutral, clear on Friendly.</span></div>
+<div class="line"><span class="lineno">  151</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  152</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  153</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  154</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  155</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 3100.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  156</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>    <span class="comment">// Rank drop above Hostile keeps At War; forced reaction does not affect standing-driven At War.</span></div>
+<div class="line"><span class="lineno">  159</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  160</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  161</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  162</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  163</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  164</span>    ASSERT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  165</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a840258781abe2d2143525c7467c71258">ApplyForceReaction</a>(FACTION_ID_BOOTY_BAY, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  166</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 1100.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  167</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  168</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a840258781abe2d2143525c7467c71258">ApplyForceReaction</a>(FACTION_ID_BOOTY_BAY, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>    <span class="comment">// Dropping to Hostile sets At War; Hated -&gt; Hostile keeps it; Hostile -&gt; Unfriendly clears it.</span></div>
+<div class="line"><span class="lineno">  171</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -3500.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  173</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -10000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  174</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -3500.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  175</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  176</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -1000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  177</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    <span class="comment">// Gelkis starts At War at Neutral (2000): same-rank gain keeps At War, reaching Friendly clears it.</span></div>
+<div class="line"><span class="lineno">  180</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
+<div class="line"><span class="lineno">  181</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(gelkis, 100.0f, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  182</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
+<div class="line"><span class="lineno">  183</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(gelkis, 1000.0f, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  184</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(gelkis));</div>
+<div class="line"><span class="lineno">  185</span> </div>
+<div class="line"><span class="lineno">  186</span>    <span class="comment">// Aldor (PEACE_FORCED, CanBeSetAtWar() == false): manual war blocked, Hostile sets war, Unfriendly clears it.</span></div>
+<div class="line"><span class="lineno">  187</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(aldor-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  188</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
+<div class="line"><span class="lineno">  189</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(aldor, -3500.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
+<div class="line"><span class="lineno">  191</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(aldor, -1000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  192</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(aldor));</div>
+<div class="line"><span class="lineno">  193</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a0fff35395ba871f73cf11434790780d7"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a></div><div class="ttdeci">DBCStorage&lt; FactionEntry &gt; sFactionStore(FactionEntryfmt)</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a></div><div class="ttdeci">@ REP_HOSTILE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:158</div></div>
 <div class="ttc" id="aclassReputationMgr_html"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html">ReputationMgr</a></div><div class="ttdef"><b>Definition</b> ReputationMgr.h:57</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a21ebc36eb553e167a31a1a1518725366"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ReputationMgr::ModifyReputation</a></div><div class="ttdeci">bool ModifyReputation(FactionEntry const *factionEntry, float standing, bool noSpillOver=false, Optional&lt; ReputationRank &gt; repMaxCap={})</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:117</div></div>
-<div class="ttc" id="aclassReputationMgr_html_a58f870fddc369974199f4cc8305cad74"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">ReputationMgr::SetAtWar</a></div><div class="ttdeci">void SetAtWar(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:506</div></div>
+<div class="ttc" id="aclassReputationMgr_html_a58f870fddc369974199f4cc8305cad74"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">ReputationMgr::SetAtWar</a></div><div class="ttdeci">void SetAtWar(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:508</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a70ef6efe36480b64a639a1a016ee6b6b"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">ReputationMgr::SetOneFactionReputation</a></div><div class="ttdeci">bool SetOneFactionReputation(FactionEntry const *factionEntry, float standing, bool incremental, Optional&lt; ReputationRank &gt; repMaxCap={ })</div><div class="ttdoc">Public for chat command needs.</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:381</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a840258781abe2d2143525c7467c71258"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a840258781abe2d2143525c7467c71258">ReputationMgr::ApplyForceReaction</a></div><div class="ttdeci">void ApplyForceReaction(uint32 faction_id, ReputationRank rank, bool apply)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:138</div></div>
 <div class="ttc" id="aclassReputationMgr_html_aba695c05cd0e5c2190e8cebc24c14004"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">ReputationMgr::IsAtWar</a></div><div class="ttdeci">bool IsAtWar(uint32 faction_id) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:56</div></div>
-<div class="ttc" id="astructFactionEntry_html"><div class="ttname"><a href="../../de/d14/structFactionEntry.html">FactionEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:943</div></div>
-<div class="ttc" id="astructFactionEntry_html_aee99121c2d7298e16540229923391aee"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">FactionEntry::reputationListID</a></div><div class="ttdeci">int32 reputationListID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:945</div></div>
+<div class="ttc" id="astructFactionEntry_html"><div class="ttname"><a href="../../de/d14/structFactionEntry.html">FactionEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:956</div></div>
+<div class="ttc" id="astructFactionEntry_html_aee99121c2d7298e16540229923391aee"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">FactionEntry::reputationListID</a></div><div class="ttdeci">int32 reputationListID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:958</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00138">ReputationMgr::ApplyForceReaction()</a>, <a class="el" href="../../#l00056">ReputationMgr::IsAtWar()</a>, <a class="el" href="../../#l00117">ReputationMgr::ModifyReputation()</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00506">ReputationMgr::SetAtWar()</a>, <a class="el" href="../../#l00381">ReputationMgr::SetOneFactionReputation()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00138">ReputationMgr::ApplyForceReaction()</a>, <a class="el" href="../../#l00056">ReputationMgr::IsAtWar()</a>, <a class="el" href="../../#l00117">ReputationMgr::ModifyReputation()</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00508">ReputationMgr::SetAtWar()</a>, <a class="el" href="../../#l00381">ReputationMgr::SetOneFactionReputation()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
 </div>
 </div>
 <a id="a764bcdc25a9d899ad8b4bedce1f68c99" name="a764bcdc25a9d899ad8b4bedce1f68c99"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a764bcdc25a9d899ad8b4bedce1f68c99">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a764bcdc25a9d899ad8b4bedce1f68c99">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254,30 +263,151 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  201</span>{</div>
-<div class="line"><span class="lineno">  202</span>    RegisterTeamList(FACTION_ID_SHATTRATH, { FACTION_ID_ALDOR, FACTION_ID_SHATAR });</div>
-<div class="line"><span class="lineno">  203</span> </div>
-<div class="line"><span class="lineno">  204</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
-<div class="line"><span class="lineno">  205</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
-<div class="line"><span class="lineno">  206</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* shatar = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SHATAR);</div>
-<div class="line"><span class="lineno">  207</span> </div>
-<div class="line"><span class="lineno">  208</span>    ASSERT_TRUE(rep.SetOneFactionReputation(shatar, 8990.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  209</span>    ASSERT_TRUE(rep.ModifyReputation(aldor, 250.0f));</div>
-<div class="line"><span class="lineno">  210</span>    EXPECT_EQ(rep.GetReputation(shatar), 8999);</div>
-<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(rep.GetRank(shatar), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>);</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>    ASSERT_TRUE(rep.SetOneFactionReputation(shatar, 10000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  214</span>    ASSERT_TRUE(rep.ModifyReputation(aldor, 250.0f));</div>
-<div class="line"><span class="lineno">  215</span>    EXPECT_EQ(rep.GetReputation(shatar), 10000);</div>
-<div class="line"><span class="lineno">  216</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  232</span>{</div>
+<div class="line"><span class="lineno">  233</span>    RegisterTeamList(FACTION_ID_SHATTRATH, { FACTION_ID_ALDOR, FACTION_ID_SHATAR });</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
+<div class="line"><span class="lineno">  236</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
+<div class="line"><span class="lineno">  237</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* shatar = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SHATAR);</div>
+<div class="line"><span class="lineno">  238</span> </div>
+<div class="line"><span class="lineno">  239</span>    ASSERT_TRUE(rep.SetOneFactionReputation(shatar, 8990.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  240</span>    ASSERT_TRUE(rep.ModifyReputation(aldor, 250.0f));</div>
+<div class="line"><span class="lineno">  241</span>    EXPECT_EQ(rep.GetReputation(shatar), 8999);</div>
+<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(rep.GetRank(shatar), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>);</div>
+<div class="line"><span class="lineno">  243</span> </div>
+<div class="line"><span class="lineno">  244</span>    ASSERT_TRUE(rep.SetOneFactionReputation(shatar, 10000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  245</span>    ASSERT_TRUE(rep.ModifyReputation(aldor, 250.0f));</div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_EQ(rep.GetReputation(shatar), 10000);</div>
+<div class="line"><span class="lineno">  247</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a></div><div class="ttdeci">@ REP_FRIENDLY</div><div class="ttdef"><b>Definition</b> SharedDefines.h:161</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00161">REP_FRIENDLY</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
 </div>
 </div>
+<a id="a7426b2fc1b9636e8323691b5cdab6ad5" name="a7426b2fc1b9636e8323691b5cdab6ad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7426b2fc1b9636e8323691b5cdab6ad5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ReputationMgrTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FirstReputationWithAFactionSendsOnlyTheStanding&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
+<div class="line"><span class="lineno">  299</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
+<div class="line"><span class="lineno">  300</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* bootyBay = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_BOOTY_BAY);</div>
+<div class="line"><span class="lineno">  301</span>    ASSERT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a9630b6dd11afbe3ce28297a23b1b4c94">GetState</a>(bootyBay)-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>);</div>
+<div class="line"><span class="lineno">  302</span> </div>
+<div class="line"><span class="lineno">  303</span>    FactionPacketCapture::Start(_player-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  304</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(bootyBay, 3000.0f, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  305</span>    FactionPacketCapture::Session = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a9630b6dd11afbe3ce28297a23b1b4c94">GetState</a>(bootyBay)-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>);</div>
+<div class="line"><span class="lineno">  308</span>    EXPECT_EQ(FactionPacketCapture::Sent, std::vector&lt;uint16&gt;{ <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba29ca9a0dfb03be4b57b4b0f965667934">SMSG_SET_FACTION_STANDING</a> });</div>
+<div class="line"><span class="lineno">  309</span>}</div>
+<div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a></div><div class="ttdeci">@ FACTION_FLAG_VISIBLE</div><div class="ttdef"><b>Definition</b> DBCEnums.h:307</div></div>
+<div class="ttc" id="aclassReputationMgr_html_a9630b6dd11afbe3ce28297a23b1b4c94"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a9630b6dd11afbe3ce28297a23b1b4c94">ReputationMgr::GetState</a></div><div class="ttdeci">FactionState const * GetState(FactionEntry const *factionEntry) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:81</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba29ca9a0dfb03be4b57b4b0f965667934"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba29ca9a0dfb03be4b57b4b0f965667934">SMSG_SET_FACTION_STANDING</a></div><div class="ttdeci">@ SMSG_SET_FACTION_STANDING</div><div class="ttdef"><b>Definition</b> Opcodes.h:322</div></div>
+<div class="ttc" id="astructFactionState_html_abf9c2701e766951e5a211bf6bf85b175"><div class="ttname"><a href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">FactionState::Flags</a></div><div class="ttdeci">uint8 Flags</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:45</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00081">ReputationMgr::GetState()</a>, <a class="el" href="../../#l00117">ReputationMgr::ModifyReputation()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, and <a class="el" href="../../#l00322">SMSG_SET_FACTION_STANDING</a>.</p>
+
+</div>
+</div>
+<a id="ac394a439168749e7b604690bb2f5bc83" name="ac394a439168749e7b604690bb2f5bc83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac394a439168749e7b604690bb2f5bc83">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ReputationMgrTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PeaceRequiresAboveHostileAndOutOfCombat&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
+<div class="line"><span class="lineno">  252</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
+<div class="line"><span class="lineno">  253</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* bootyBay = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_BOOTY_BAY);</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, 3500.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  256</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  257</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    <span class="comment">// Peace is ignored in combat, allowed out of combat; declaring war works in combat.</span></div>
+<div class="line"><span class="lineno">  260</span>    _player-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  261</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  263</span>    _player-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  266</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  267</span> </div>
+<div class="line"><span class="lineno">  268</span>    _player-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  269</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  271</span>    _player-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    <span class="comment">// Peace is ignored at Hostile or Hated even out of combat.</span></div>
+<div class="line"><span class="lineno">  274</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -3500.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  275</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  276</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  277</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  278</span> </div>
+<div class="line"><span class="lineno">  279</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -10000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  280</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  281</span>    EXPECT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    <span class="comment">// A standing rise above Hostile still clears At War, even in combat.</span></div>
+<div class="line"><span class="lineno">  284</span>    _player-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  285</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(bootyBay, -1000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  287</span>    _player-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    <span class="comment">// Out of combat at Unfriendly, peace is allowed.</span></div>
+<div class="line"><span class="lineno">  290</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  291</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  292</span>    rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(bootyBay-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  293</span>    EXPECT_FALSE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">IsAtWar</a>(bootyBay));</div>
+<div class="line"><span class="lineno">  294</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a></div><div class="ttdeci">@ UNIT_FLAG_IN_COMBAT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:277</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00056">ReputationMgr::IsAtWar()</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00508">ReputationMgr::SetAtWar()</a>, <a class="el" href="../../#l00381">ReputationMgr::SetOneFactionReputation()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, and <a class="el" href="../../#l00277">UNIT_FLAG_IN_COMBAT</a>.</p>
+
+</div>
+</div>
 <a id="ac83870e187be6352655584304a13f595" name="ac83870e187be6352655584304a13f595"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac83870e187be6352655584304a13f595">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac83870e187be6352655584304a13f595">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -301,38 +431,38 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
-<div class="line"><span class="lineno">  167</span>    EXPECT_EQ(<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a93b3d69fba645e49347825678c8f23f4">ReputationMgr::ReputationRankToStanding</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>), 8999);</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    <a class="code hl_struct" href="../../d7/db1/structRepSpilloverTemplate.html">RepSpilloverTemplate</a> tmpl{};</div>
-<div class="line"><span class="lineno">  170</span>    tmpl.<a class="code hl_variable" href="../../d7/db1/structRepSpilloverTemplate.html#aaad6e04ef66264f040ddd91ae7f4e04b">faction</a>[0] = FACTION_ID_SCRYERS;</div>
-<div class="line"><span class="lineno">  171</span>    tmpl.faction_rate[0] = -1.1f;</div>
-<div class="line"><span class="lineno">  172</span>    tmpl.faction_rank[0] = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>;</div>
-<div class="line"><span class="lineno">  173</span>    tmpl.faction[1] = FACTION_ID_SHATAR;</div>
-<div class="line"><span class="lineno">  174</span>    tmpl.faction_rate[1] = 0.5f;</div>
-<div class="line"><span class="lineno">  175</span>    tmpl.faction_rank[1] = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>;</div>
-<div class="line"><span class="lineno">  176</span>    RegisterSpillover(FACTION_ID_ALDOR, tmpl);</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
-<div class="line"><span class="lineno">  179</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
-<div class="line"><span class="lineno">  180</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* scryers = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SCRYERS);</div>
-<div class="line"><span class="lineno">  181</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* shatar = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SHATAR);</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    <span class="comment">// The gain stops at the last point of Friendly, the loss of the rival still applies</span></div>
-<div class="line"><span class="lineno">  184</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(shatar, 8990.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  185</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(scryers, 10000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  186</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, 250.0f));</div>
-<div class="line"><span class="lineno">  187</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 8999);</div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(shatar), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>);</div>
-<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(scryers), 9725);</div>
-<div class="line"><span class="lineno">  190</span> </div>
-<div class="line"><span class="lineno">  191</span>    <span class="comment">// A loss is not limited, a target above the rank does not get anything</span></div>
-<div class="line"><span class="lineno">  192</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, -200.0f));</div>
-<div class="line"><span class="lineno">  193</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 8899);</div>
-<div class="line"><span class="lineno">  194</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(shatar, 10000.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  195</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, 250.0f));</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 10000);</div>
-<div class="line"><span class="lineno">  197</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a93b3d69fba645e49347825678c8f23f4">ReputationMgr::ReputationRankToStanding</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>), 8999);</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <a class="code hl_struct" href="../../d7/db1/structRepSpilloverTemplate.html">RepSpilloverTemplate</a> tmpl{};</div>
+<div class="line"><span class="lineno">  201</span>    tmpl.<a class="code hl_variable" href="../../d7/db1/structRepSpilloverTemplate.html#aaad6e04ef66264f040ddd91ae7f4e04b">faction</a>[0] = FACTION_ID_SCRYERS;</div>
+<div class="line"><span class="lineno">  202</span>    tmpl.faction_rate[0] = -1.1f;</div>
+<div class="line"><span class="lineno">  203</span>    tmpl.faction_rank[0] = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>;</div>
+<div class="line"><span class="lineno">  204</span>    tmpl.faction[1] = FACTION_ID_SHATAR;</div>
+<div class="line"><span class="lineno">  205</span>    tmpl.faction_rate[1] = 0.5f;</div>
+<div class="line"><span class="lineno">  206</span>    tmpl.faction_rank[1] = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>;</div>
+<div class="line"><span class="lineno">  207</span>    RegisterSpillover(FACTION_ID_ALDOR, tmpl);</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>    <a class="code hl_class" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a>&amp; rep = _player-&gt;GetReputationMgr();</div>
+<div class="line"><span class="lineno">  210</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* aldor = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_ALDOR);</div>
+<div class="line"><span class="lineno">  211</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* scryers = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SCRYERS);</div>
+<div class="line"><span class="lineno">  212</span>    <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* shatar = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(FACTION_ID_SHATAR);</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    <span class="comment">// The gain stops at the last point of Friendly, the loss of the rival still applies</span></div>
+<div class="line"><span class="lineno">  215</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(shatar, 8990.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  216</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(scryers, 10000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  217</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, 250.0f));</div>
+<div class="line"><span class="lineno">  218</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 8999);</div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(shatar), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03acacb6fa3b41a9e3ebeea1ba226ca407f">REP_FRIENDLY</a>);</div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(scryers), 9725);</div>
+<div class="line"><span class="lineno">  221</span> </div>
+<div class="line"><span class="lineno">  222</span>    <span class="comment">// A loss is not limited, a target above the rank does not get anything</span></div>
+<div class="line"><span class="lineno">  223</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, -200.0f));</div>
+<div class="line"><span class="lineno">  224</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 8899);</div>
+<div class="line"><span class="lineno">  225</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">SetOneFactionReputation</a>(shatar, 10000.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  226</span>    ASSERT_TRUE(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a21ebc36eb553e167a31a1a1518725366">ModifyReputation</a>(aldor, 250.0f));</div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(rep.<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(shatar), 10000);</div>
+<div class="line"><span class="lineno">  228</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a></div><div class="ttdeci">@ REP_EXALTED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:164</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a70e09c10fe34fcadc2e14b474accd451"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">ReputationMgr::GetReputation</a></div><div class="ttdeci">int32 GetReputation(uint32 faction_id) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:79</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a89774eff29d5c2e692ac215fce6d138a"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">ReputationMgr::GetRank</a></div><div class="ttdeci">ReputationRank GetRank(FactionEntry const *factionEntry) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:126</div></div>
@@ -350,7 +480,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_6b18e3f15cdc12417a49ae268d5273ef.html">Reputation</a></li><li class="navelem"><a class="el" href="../../de/d2c/ReputationMgrTest_8cpp.html">ReputationMgrTest.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

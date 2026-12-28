@@ -3,7 +3,7 @@ var LFGQueue_8h =
     [ "lfg::LfgQueueData", "d5/d69/structlfg_1_1LfgQueueData.html", "d5/d69/structlfg_1_1LfgQueueData" ],
     [ "lfg::LfgWaitTime", "da/d35/structlfg_1_1LfgWaitTime.html", "da/d35/structlfg_1_1LfgWaitTime" ],
     [ "lfg::LFGQueue", "dd/da2/classlfg_1_1LFGQueue.html", "dd/da2/classlfg_1_1LFGQueue" ],
-    [ "LfgCompatibleContainer", "df/d15/LFGQueue_8h.html#a96438cca4cead6c1fc5d31ef643129e9", null ],
+    [ "LfgCompatibleContainer", "df/d15/LFGQueue_8h.html#a96e5e724ca65d6daf4b810be6efc07f7", null ],
     [ "LfgQueueDataContainer", "df/d15/LFGQueue_8h.html#aa2afec59ce753c11c3d8fddf4fb33991", null ],
     [ "LfgWaitTimesContainer", "df/d15/LFGQueue_8h.html#a58714a43cbdc03f4008681528fb20447", null ],
     [ "LfgCompatibility", "df/d15/LFGQueue_8h.html#a33c5b3513de4cd3c5a525f31008618b6", [

@@ -1,5 +1,6 @@
 var structCreatureFamilyEntry =
 [
+    [ "CategoryEnumID", "dd/dcd/structCreatureFamilyEntry.html#a22464274d6b99a59d4c810bded491aa4", null ],
     [ "ID", "dd/dcd/structCreatureFamilyEntry.html#a84ba697182123cb3e7dd3ba07241e971", null ],
     [ "maxScale", "dd/dcd/structCreatureFamilyEntry.html#a23ca0ae7c45790a24f58546970194abf", null ],
     [ "maxScaleLevel", "dd/dcd/structCreatureFamilyEntry.html#ad5d722d74bc08d4de3edd54c2f24addb", null ],

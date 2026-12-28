@@ -1,9 +1,13 @@
 var classAuctionHouseWorkerThread =
 [
-    [ "AuctionHouseWorkerThread", "dc/d4a/classAuctionHouseWorkerThread.html#ac008f885bf78e4bfe1e847bcb9b39f04", null ],
+    [ "AuctionBidderIndexMap", "dc/d4a/classAuctionHouseWorkerThread.html#ab9428577d9e281fff0d7211577cb52a9", null ],
+    [ "AuctionOwnerIndexMap", "dc/d4a/classAuctionHouseWorkerThread.html#afa263e30bfd19a9d2538196e13050827", null ],
+    [ "AuctionHouseWorkerThread", "dc/d4a/classAuctionHouseWorkerThread.html#a4eb281fb3a8f287884611071e804af79", null ],
     [ "AddAuctionSearchUpdateToQueue", "dc/d4a/classAuctionHouseWorkerThread.html#afeef919ad04cfedbca376668997a69f4", null ],
     [ "BuildListAuctionItems", "dc/d4a/classAuctionHouseWorkerThread.html#a4f645c52213b513d3869c3934fec56df", null ],
     [ "GetSearchableAuctionMap", "dc/d4a/classAuctionHouseWorkerThread.html#a8f0ed06055dd0c50bb65017289c6104c", null ],
+    [ "IndexAdd", "dc/d4a/classAuctionHouseWorkerThread.html#a9f89c81de443b709b765ed7964166bff", null ],
+    [ "IndexRemove", "dc/d4a/classAuctionHouseWorkerThread.html#a603945612da9d8f66c369c69087e1517", null ],
     [ "ProcessSearchRequests", "dc/d4a/classAuctionHouseWorkerThread.html#a3cc7697e74c9acd6dd902a75044d64d3", null ],
     [ "ProcessSearchUpdates", "dc/d4a/classAuctionHouseWorkerThread.html#a8901d50705c3e4a4977a547aef241d1d", null ],
     [ "Run", "dc/d4a/classAuctionHouseWorkerThread.html#a78eb3d86cdb1f7590af5a5f54ac97b6a", null ],
@@ -14,10 +18,14 @@ var classAuctionHouseWorkerThread =
     [ "SearchUpdateBid", "dc/d4a/classAuctionHouseWorkerThread.html#ac42f800d004e90bc728df43d3c9c7244", null ],
     [ "SearchUpdateRemove", "dc/d4a/classAuctionHouseWorkerThread.html#a31f1510cd146eac4718c6577caf72cc4", null ],
     [ "Stop", "dc/d4a/classAuctionHouseWorkerThread.html#ae5e76c712f46e8801c2b63e335a246ff", null ],
+    [ "_auctionBidderIndex", "dc/d4a/classAuctionHouseWorkerThread.html#a513905937eca0c54f8d546940cdeb0a0", null ],
     [ "_auctionUpdatesQueue", "dc/d4a/classAuctionHouseWorkerThread.html#aecd36ccabd34131c42ec1d7964b8840a", null ],
+    [ "_bidderAuctionMap", "dc/d4a/classAuctionHouseWorkerThread.html#a0a41e42984c3df0ad241d62563939be4", null ],
+    [ "_ownerAuctionMap", "dc/d4a/classAuctionHouseWorkerThread.html#a3d02706c754a4f884bf1b4401559f662", null ],
     [ "_requestQueue", "dc/d4a/classAuctionHouseWorkerThread.html#a8b92df23eb97b8f3b11c495dbdb15696", null ],
     [ "_responseQueue", "dc/d4a/classAuctionHouseWorkerThread.html#a68a0b0ea5c3292989471f00346ca1318", null ],
     [ "_searchableAuctionMap", "dc/d4a/classAuctionHouseWorkerThread.html#a68f698401f671fb75901daea75575ce0", null ],
+    [ "_sharedEntries", "dc/d4a/classAuctionHouseWorkerThread.html#a73c59914008e50cb58842162dd3fde98", null ],
     [ "_stopped", "dc/d4a/classAuctionHouseWorkerThread.html#af4d4c4672e67953c7c909174652b99d1", null ],
     [ "_workerThread", "dc/d4a/classAuctionHouseWorkerThread.html#a9a386c2dc09b128fd427d5a2b44653c5", null ]
 ];

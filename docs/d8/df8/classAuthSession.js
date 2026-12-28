@@ -22,6 +22,7 @@ var classAuthSession =
     [ "_build", "d8/df8/classAuthSession.html#ac2f108dc8c11bdc8f4d7853d8e463422", null ],
     [ "_expversion", "d8/df8/classAuthSession.html#ae577d9cc22534d7fb7843758dedb7c8c", null ],
     [ "_ipCountry", "d8/df8/classAuthSession.html#a95fe22aa168db55c1f3876e465d6beca", null ],
+    [ "_isRefused", "d8/df8/classAuthSession.html#a3c7719402d5e4cc0b6663f99cdad7055", null ],
     [ "_localizationName", "d8/df8/classAuthSession.html#ae4d2a496f4709fd0f6f2fe6a5928e130", null ],
     [ "_os", "d8/df8/classAuthSession.html#a84a76453af6b61caaf81fca202c581e2", null ],
     [ "_queryProcessor", "d8/df8/classAuthSession.html#aa5ed4bd2d1037814782fbb345b59163b", null ],

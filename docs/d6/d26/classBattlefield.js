@@ -68,6 +68,7 @@ var classBattlefield =
     [ "PlayerAcceptInviteToQueue", "d6/d26/classBattlefield.html#ac141b054fe71c6e28a4c5253d1799d67", null ],
     [ "PlayerAcceptInviteToWar", "d6/d26/classBattlefield.html#a6a36a765ec80193285bfff7ebd390a83", null ],
     [ "PlayerAskToLeave", "d6/d26/classBattlefield.html#aaae93944710d031b6f83c7bf2100bc95", null ],
+    [ "PlayerDeclineInviteToWar", "d6/d26/classBattlefield.html#af94ffc1ed88c882323d2b3e45856c862", null ],
     [ "RegisterZone", "d6/d26/classBattlefield.html#a853ec557d586b776edb2b69758660b29", null ],
     [ "RemovePlayerFromResurrectQueue", "d6/d26/classBattlefield.html#ae72d40d566a2facbc55946b30a7c1f10", null ],
     [ "RemovePlayerFromTracking", "d6/d26/classBattlefield.html#a543fecaa6503bbe99c08a54668b662a2", null ],

@@ -182,7 +182,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00148">flags</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00152">SetFlag()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00167">IsMuted()</a>, and <a class="el" href="../../#l00152">SetFlag()</a>.</p>
 
 </div>
 </div>
@@ -213,7 +213,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00109">MEMBER_FLAG_MODERATOR</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00788">Channel::Say()</a>, and <a class="el" href="../../#l00286">Channel::SetModerator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00796">Channel::Say()</a>, and <a class="el" href="../../#l00286">Channel::SetModerator()</a>.</p>
 
 </div>
 </div>
@@ -239,12 +239,13 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  167</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> &amp; <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39a0496041bd982b10f5b9a0bc1eab996b7">MEMBER_FLAG_MUTED</a>; }</div>
-<div class="ttc" id="aChannel_8h_html_a32e7211cd1262883c225f32863018c39a0496041bd982b10f5b9a0bc1eab996b7"><div class="ttname"><a href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39a0496041bd982b10f5b9a0bc1eab996b7">MEMBER_FLAG_MUTED</a></div><div class="ttdeci">@ MEMBER_FLAG_MUTED</div><div class="ttdef"><b>Definition</b> Channel.h:111</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  167</span>{ <span class="keywordflow">return</span> !<a class="code hl_function" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#a23315bfbd0748f82c948051697079c24">HasFlag</a>(<a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39ab94e40361a3a7aff32d247e44fd90004">MEMBER_FLAG_VOICED</a>); }</div>
+<div class="ttc" id="aChannel_8h_html_a32e7211cd1262883c225f32863018c39ab94e40361a3a7aff32d247e44fd90004"><div class="ttname"><a href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39ab94e40361a3a7aff32d247e44fd90004">MEMBER_FLAG_VOICED</a></div><div class="ttdeci">@ MEMBER_FLAG_VOICED</div><div class="ttdef"><b>Definition</b> Channel.h:110</div></div>
+<div class="ttc" id="astructChannel_1_1PlayerInfo_html_a23315bfbd0748f82c948051697079c24"><div class="ttname"><a href="../../d8/d1c/structChannel_1_1PlayerInfo.html#a23315bfbd0748f82c948051697079c24">Channel::PlayerInfo::HasFlag</a></div><div class="ttdeci">bool HasFlag(uint8 flag) const</div><div class="ttdef"><b>Definition</b> Channel.h:151</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00111">MEMBER_FLAG_MUTED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">HasFlag()</a>, and <a class="el" href="../../#l00110">MEMBER_FLAG_VOICED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00788">Channel::Say()</a>, and <a class="el" href="../../#l00302">Channel::SetMute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00796">Channel::Say()</a>, and <a class="el" href="../../#l00302">Channel::SetMute()</a>.</p>
 
 </div>
 </div>
@@ -330,7 +331,6 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">  152</span>{ <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#a23315bfbd0748f82c948051697079c24">HasFlag</a>(flag)) <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> |= flag; }</div>
-<div class="ttc" id="astructChannel_1_1PlayerInfo_html_a23315bfbd0748f82c948051697079c24"><div class="ttname"><a href="../../d8/d1c/structChannel_1_1PlayerInfo.html#a23315bfbd0748f82c948051697079c24">Channel::PlayerInfo::HasFlag</a></div><div class="ttdeci">bool HasFlag(uint8 flag) const</div><div class="ttdef"><b>Definition</b> Channel.h:151</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00151">HasFlag()</a>.</p>
 
@@ -366,7 +366,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00109">MEMBER_FLAG_MODERATOR</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00286">Channel::SetModerator()</a>, and <a class="el" href="../../#l00890">Channel::SetOwner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00286">Channel::SetModerator()</a>, and <a class="el" href="../../#l00898">Channel::SetOwner()</a>.</p>
 
 </div>
 </div>
@@ -394,11 +394,11 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">  169</span>        {</div>
-<div class="line"><span class="lineno">  170</span>            <span class="keywordflow">if</span> (state) <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> |= <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39a0496041bd982b10f5b9a0bc1eab996b7">MEMBER_FLAG_MUTED</a>;</div>
-<div class="line"><span class="lineno">  171</span>            <span class="keywordflow">else</span> <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> &amp;= ~MEMBER_FLAG_MUTED;</div>
+<div class="line"><span class="lineno">  170</span>            <span class="keywordflow">if</span> (state) <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> &amp;= ~MEMBER_FLAG_VOICED;</div>
+<div class="line"><span class="lineno">  171</span>            <span class="keywordflow">else</span> <a class="code hl_variable" href="../../d8/d1c/structChannel_1_1PlayerInfo.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4">flags</a> |= <a class="code hl_enumvalue" href="../../de/d03/Channel_8h.html#a32e7211cd1262883c225f32863018c39ab94e40361a3a7aff32d247e44fd90004">MEMBER_FLAG_VOICED</a>;</div>
 <div class="line"><span class="lineno">  172</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00111">MEMBER_FLAG_MUTED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00110">MEMBER_FLAG_VOICED</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00302">Channel::SetMute()</a>.</p>
 
@@ -434,7 +434,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00148">flags</a>, and <a class="el" href="../../#l00108">MEMBER_FLAG_OWNER</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00890">Channel::SetOwner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00898">Channel::SetOwner()</a>.</p>
 
 </div>
 </div>
@@ -504,7 +504,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00151">HasFlag()</a>, <a class="el" href="../../#l00161">IsModerator()</a>, <a class="el" href="../../#l00167">IsMuted()</a>, <a class="el" href="../../#l00153">IsOwner()</a>, <a class="el" href="../../#l00171">Channel::JoinChannel()</a>, <a class="el" href="../../#l00152">SetFlag()</a>, <a class="el" href="../../#l00162">SetModerator()</a>, <a class="el" href="../../#l00286">Channel::SetModerator()</a>, <a class="el" href="../../#l00302">Channel::SetMute()</a>, <a class="el" href="../../#l00168">SetMuted()</a>, <a class="el" href="../../#l00154">SetOwner()</a>, and <a class="el" href="../../#l00890">Channel::SetOwner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00151">HasFlag()</a>, <a class="el" href="../../#l00161">IsModerator()</a>, <a class="el" href="../../#l00153">IsOwner()</a>, <a class="el" href="../../#l00171">Channel::JoinChannel()</a>, <a class="el" href="../../#l00152">SetFlag()</a>, <a class="el" href="../../#l00162">SetModerator()</a>, <a class="el" href="../../#l00286">Channel::SetModerator()</a>, <a class="el" href="../../#l00302">Channel::SetMute()</a>, <a class="el" href="../../#l00168">SetMuted()</a>, <a class="el" href="../../#l00154">SetOwner()</a>, and <a class="el" href="../../#l00898">Channel::SetOwner()</a>.</p>
 
 </div>
 </div>
@@ -536,7 +536,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00171">Channel::JoinChannel()</a>, <a class="el" href="../../#l00788">Channel::Say()</a>, <a class="el" href="../../#l00286">Channel::SetModerator()</a>, and <a class="el" href="../../#l00890">Channel::SetOwner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00171">Channel::JoinChannel()</a>, <a class="el" href="../../#l00796">Channel::Say()</a>, <a class="el" href="../../#l00286">Channel::SetModerator()</a>, <a class="el" href="../../#l00302">Channel::SetMute()</a>, and <a class="el" href="../../#l00898">Channel::SetOwner()</a>.</p>
 
 </div>
 </div>
@@ -549,7 +549,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d2/d48/classChannel.html">Channel</a></li><li class="navelem"><a class="el" href="../../d8/d1c/structChannel_1_1PlayerInfo.html">PlayerInfo</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

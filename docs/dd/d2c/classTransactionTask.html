@@ -151,8 +151,12 @@ Public Member Functions</h2></td></tr>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:aa1c1df059d15fe2077ceea5cfb51ba22" id="r_aa1c1df059d15fe2077ceea5cfb51ba22"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#aa1c1df059d15fe2077ceea5cfb51ba22">Execute</a> () override</td></tr>
 <tr class="separator:aa1c1df059d15fe2077ceea5cfb51ba22"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a28c9ca1d9d3fdc6a722dcec68e46a38f" id="r_a28c9ca1d9d3fdc6a722dcec68e46a38f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a> ()</td></tr>
+<tr class="memitem:a9828624f694a896fa4319174d162c4a4" id="r_a9828624f694a896fa4319174d162c4a4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#a9828624f694a896fa4319174d162c4a4">ExecuteWithDeadlockRetry</a> ()</td></tr>
+<tr class="separator:a9828624f694a896fa4319174d162c4a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28c9ca1d9d3fdc6a722dcec68e46a38f" id="r_a28c9ca1d9d3fdc6a722dcec68e46a38f"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a> ()</td></tr>
 <tr class="separator:a28c9ca1d9d3fdc6a722dcec68e46a38f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a344f0e4c291cee58613b4e0c7c8d9ad5" id="r_a344f0e4c291cee58613b4e0c7c8d9ad5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#a344f0e4c291cee58613b4e0c7c8d9ad5">NotifyCommitted</a> ()</td></tr>
+<tr class="separator:a344f0e4c291cee58613b4e0c7c8d9ad5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc2f1534bce5a7ce198eeeb510fcb533" id="r_adc2f1534bce5a7ce198eeeb510fcb533"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2c/classTransactionTask.html#adc2f1534bce5a7ce198eeeb510fcb533">CleanupOnFailure</a> ()</td></tr>
 <tr class="separator:adc2f1534bce5a7ce198eeeb510fcb533"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -208,8 +212,8 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   85</span>: <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>(std::move(trans)) { }</div>
-<div class="ttc" id="aclassTransactionTask_html_a242f0cb47bc6b456b6bea9aa372df4b6"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">TransactionTask::m_trans</a></div><div class="ttdeci">std::shared_ptr&lt; TransactionBase &gt; m_trans</div><div class="ttdef"><b>Definition</b> Transaction.h:95</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>: <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>(std::move(trans)) { }</div>
+<div class="ttc" id="aclassTransactionTask_html_a242f0cb47bc6b456b6bea9aa372df4b6"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">TransactionTask::m_trans</a></div><div class="ttdeci">std::shared_ptr&lt; TransactionBase &gt; m_trans</div><div class="ttdef"><b>Definition</b> Transaction.h:104</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -261,13 +265,13 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  137</span>{</div>
-<div class="line"><span class="lineno">  138</span>    <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>-&gt;Cleanup();</div>
-<div class="line"><span class="lineno">  139</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
+<div class="line"><span class="lineno">  189</span>    <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>-&gt;Cleanup();</div>
+<div class="line"><span class="lineno">  190</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00095">m_trans</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00104">m_trans</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">Execute()</a>, and <a class="el" href="../../#l00141">TransactionWithResultTask::Execute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00117">Execute()</a>, and <a class="el" href="../../#l00192">TransactionWithResultTask::Execute()</a>.</p>
 
 </div>
 </div>
@@ -297,32 +301,11 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="../../da/d08/classSQLOperation.html#aff1090554bc4a6fe7a33270e63416e19">SQLOperation</a>.</p>
 
 <p>Reimplemented in <a class="el" href="../../d8/d06/classTransactionWithResultTask.html#a2a05fb2aa69032797f2065cb46fe7dc4">TransactionWithResultTask</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   97</span>{</div>
-<div class="line"><span class="lineno">   98</span>    <span class="keywordtype">int</span> errorCode = <a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a>();</div>
-<div class="line"><span class="lineno">   99</span> </div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">if</span> (!errorCode)</div>
-<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>    <span class="keywordflow">if</span> (errorCode == ER_LOCK_DEADLOCK)</div>
-<div class="line"><span class="lineno">  104</span>    {</div>
-<div class="line"><span class="lineno">  105</span>        std::ostringstream threadIdStream;</div>
-<div class="line"><span class="lineno">  106</span>        threadIdStream &lt;&lt; std::this_thread::get_id();</div>
-<div class="line"><span class="lineno">  107</span>        std::string threadId = threadIdStream.str();</div>
-<div class="line"><span class="lineno">  108</span> </div>
-<div class="line"><span class="lineno">  109</span>        {</div>
-<div class="line"><span class="lineno">  110</span>            <span class="comment">// Make sure only 1 async thread retries a transaction so they don&#39;t keep dead-locking each other</span></div>
-<div class="line"><span class="lineno">  111</span>            std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a84b48dbb670dd884e9b44ea53c8b0008">_deadlockLock</a>);</div>
-<div class="line"><span class="lineno">  112</span> </div>
-<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> loopDuration{}, startMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a002742f64e7fe0b13f08d610eca4d672">GetTimeMS</a>(); loopDuration &lt;= <a class="code hl_variable" href="../../d0/d1f/Transaction_8cpp.html#ac0b52915e8b31344cafb9042ab92e830">DEADLOCK_MAX_RETRY_TIME_MS</a>; loopDuration = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(startMSTime))</div>
-<div class="line"><span class="lineno">  114</span>            {</div>
-<div class="line"><span class="lineno">  115</span>                <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a>())</div>
-<div class="line"><span class="lineno">  116</span>                    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  117</span> </div>
-<div class="line"><span class="lineno">  118</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Deadlocked SQL Transaction, retrying. Loop timer: {} ms, Thread Id: {}&quot;</span>, loopDuration.count(), threadId);</div>
-<div class="line"><span class="lineno">  119</span>            }</div>
-<div class="line"><span class="lineno">  120</span>        }</div>
-<div class="line"><span class="lineno">  121</span> </div>
-<div class="line"><span class="lineno">  122</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Fatal deadlocked SQL Transaction, it will not be retried anymore. Thread Id: {}&quot;</span>, threadId);</div>
+<div class="fragment"><div class="line"><span class="lineno">  118</span>{</div>
+<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a9828624f694a896fa4319174d162c4a4">ExecuteWithDeadlockRetry</a>())</div>
+<div class="line"><span class="lineno">  120</span>    {</div>
+<div class="line"><span class="lineno">  121</span>        <a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a344f0e4c291cee58613b4e0c7c8d9ad5">NotifyCommitted</a>();</div>
+<div class="line"><span class="lineno">  122</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  123</span>    }</div>
 <div class="line"><span class="lineno">  124</span> </div>
 <div class="line"><span class="lineno">  125</span>    <span class="comment">// Clean up now.</span></div>
@@ -330,17 +313,94 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  127</span> </div>
 <div class="line"><span class="lineno">  128</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  129</span>}</div>
+<div class="ttc" id="aclassTransactionTask_html_a344f0e4c291cee58613b4e0c7c8d9ad5"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a344f0e4c291cee58613b4e0c7c8d9ad5">TransactionTask::NotifyCommitted</a></div><div class="ttdeci">void NotifyCommitted()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:182</div></div>
+<div class="ttc" id="aclassTransactionTask_html_a9828624f694a896fa4319174d162c4a4"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a9828624f694a896fa4319174d162c4a4">TransactionTask::ExecuteWithDeadlockRetry</a></div><div class="ttdeci">bool ExecuteWithDeadlockRetry()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:131</div></div>
+<div class="ttc" id="aclassTransactionTask_html_adc2f1534bce5a7ce198eeeb510fcb533"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#adc2f1534bce5a7ce198eeeb510fcb533">TransactionTask::CleanupOnFailure</a></div><div class="ttdeci">void CleanupOnFailure()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:187</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00187">CleanupOnFailure()</a>, <a class="el" href="../../#l00131">ExecuteWithDeadlockRetry()</a>, and <a class="el" href="../../#l00182">NotifyCommitted()</a>.</p>
+
+</div>
+</div>
+<a id="a9828624f694a896fa4319174d162c4a4" name="a9828624f694a896fa4319174d162c4a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9828624f694a896fa4319174d162c4a4">&#9670;&#160;</a></span>ExecuteWithDeadlockRetry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TransactionTask::ExecuteWithDeadlockRetry </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  132</span>{</div>
+<div class="line"><span class="lineno">  133</span>    <span class="keywordtype">int</span> errorCode = <a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a>();</div>
+<div class="line"><span class="lineno">  134</span>    <span class="keywordflow">if</span> (!errorCode)</div>
+<div class="line"><span class="lineno">  135</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>    <span class="keywordflow">if</span> (errorCode == ER_LOCK_DEADLOCK)</div>
+<div class="line"><span class="lineno">  138</span>    {</div>
+<div class="line"><span class="lineno">  139</span>        std::ostringstream threadIdStream;</div>
+<div class="line"><span class="lineno">  140</span>        threadIdStream &lt;&lt; std::this_thread::get_id();</div>
+<div class="line"><span class="lineno">  141</span>        std::string threadId = threadIdStream.str();</div>
+<div class="line"><span class="lineno">  142</span> </div>
+<div class="line"><span class="lineno">  143</span>        <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> backoff = <a class="code hl_variable" href="../../d0/d1f/Transaction_8cpp.html#ae571feb20293e5e43e0df1d13bb607bc">DEADLOCK_INITIAL_BACKOFF_MS</a>;</div>
+<div class="line"><span class="lineno">  144</span>        <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> <span class="keyword">const</span> startMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a002742f64e7fe0b13f08d610eca4d672">GetTimeMS</a>();</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>        <span class="comment">// Serialize deadlock retries across async workers so they do not keep deadlocking each other,</span></div>
+<div class="line"><span class="lineno">  147</span>        <span class="comment">// releasing the lock during backoff sleeps so unrelated transactions can retry immediately.</span></div>
+<div class="line"><span class="lineno">  148</span>        std::unique_lock&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a84b48dbb670dd884e9b44ea53c8b0008">_deadlockLock</a>);</div>
+<div class="line"><span class="lineno">  149</span> </div>
+<div class="line"><span class="lineno">  150</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a> loopDuration{}; loopDuration &lt;= <a class="code hl_variable" href="../../d0/d1f/Transaction_8cpp.html#ac0b52915e8b31344cafb9042ab92e830">DEADLOCK_MAX_RETRY_TIME_MS</a>;</div>
+<div class="line"><span class="lineno">  151</span>            loopDuration = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(startMSTime))</div>
+<div class="line"><span class="lineno">  152</span>        {</div>
+<div class="line"><span class="lineno">  153</span>            errorCode = <a class="code hl_function" href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TryExecute</a>();</div>
+<div class="line"><span class="lineno">  154</span>            <span class="keywordflow">if</span> (!errorCode)</div>
+<div class="line"><span class="lineno">  155</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>            <span class="keywordflow">if</span> (errorCode != ER_LOCK_DEADLOCK)</div>
+<div class="line"><span class="lineno">  158</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  160</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Deadlocked SQL Transaction, retrying in {} ms. Loop timer: {} ms, Thread Id: {}&quot;</span>,</div>
+<div class="line"><span class="lineno">  161</span>                backoff.count(), loopDuration.count(), threadId);</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>            lock.unlock();</div>
+<div class="line"><span class="lineno">  164</span>            std::this_thread::sleep_for(backoff);</div>
+<div class="line"><span class="lineno">  165</span>            backoff = std::min(backoff * 2, <a class="code hl_variable" href="../../d0/d1f/Transaction_8cpp.html#adb6c706ca977a0a3c6c0af91155a28ca">DEADLOCK_MAX_BACKOFF_MS</a>);</div>
+<div class="line"><span class="lineno">  166</span>            lock.lock();</div>
+<div class="line"><span class="lineno">  167</span>        }</div>
+<div class="line"><span class="lineno">  168</span> </div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">if</span> (errorCode == ER_LOCK_DEADLOCK)</div>
+<div class="line"><span class="lineno">  170</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Fatal deadlocked SQL Transaction, it will not be retried anymore. Thread Id: {}&quot;</span>,</div>
+<div class="line"><span class="lineno">  171</span>                threadId);</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  175</span>}</div>
 <div class="ttc" id="aDuration_8h_html_a1c3834b9e3853535027d58bf21bec81f"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds Milliseconds</div><div class="ttdoc">Milliseconds shorthand typedef.</div><div class="ttdef"><b>Definition</b> Duration.h:27</div></div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
-<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:150</div></div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
+<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:175</div></div>
 <div class="ttc" id="aTimer_8h_html_a002742f64e7fe0b13f08d610eca4d672"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a002742f64e7fe0b13f08d610eca4d672">GetTimeMS</a></div><div class="ttdeci">Milliseconds GetTimeMS()</div><div class="ttdef"><b>Definition</b> Timer.h:84</div></div>
 <div class="ttc" id="aTimer_8h_html_a23a2c8663a05f2b03a6f85501972e8c0"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a></div><div class="ttdeci">uint32 GetMSTimeDiffToNow(uint32 oldMSTime)</div><div class="ttdef"><b>Definition</b> Timer.h:131</div></div>
-<div class="ttc" id="aTransaction_8cpp_html_ac0b52915e8b31344cafb9042ab92e830"><div class="ttname"><a href="../../d0/d1f/Transaction_8cpp.html#ac0b52915e8b31344cafb9042ab92e830">DEADLOCK_MAX_RETRY_TIME_MS</a></div><div class="ttdeci">constexpr Milliseconds DEADLOCK_MAX_RETRY_TIME_MS</div><div class="ttdef"><b>Definition</b> Transaction.cpp:30</div></div>
-<div class="ttc" id="aclassTransactionTask_html_a28c9ca1d9d3fdc6a722dcec68e46a38f"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TransactionTask::TryExecute</a></div><div class="ttdeci">int TryExecute()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:131</div></div>
-<div class="ttc" id="aclassTransactionTask_html_a84b48dbb670dd884e9b44ea53c8b0008"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a84b48dbb670dd884e9b44ea53c8b0008">TransactionTask::_deadlockLock</a></div><div class="ttdeci">static std::mutex _deadlockLock</div><div class="ttdef"><b>Definition</b> Transaction.h:96</div></div>
-<div class="ttc" id="aclassTransactionTask_html_adc2f1534bce5a7ce198eeeb510fcb533"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#adc2f1534bce5a7ce198eeeb510fcb533">TransactionTask::CleanupOnFailure</a></div><div class="ttdeci">void CleanupOnFailure()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:136</div></div>
+<div class="ttc" id="aTransaction_8cpp_html_ac0b52915e8b31344cafb9042ab92e830"><div class="ttname"><a href="../../d0/d1f/Transaction_8cpp.html#ac0b52915e8b31344cafb9042ab92e830">DEADLOCK_MAX_RETRY_TIME_MS</a></div><div class="ttdeci">constexpr Milliseconds DEADLOCK_MAX_RETRY_TIME_MS</div><div class="ttdef"><b>Definition</b> Transaction.cpp:33</div></div>
+<div class="ttc" id="aTransaction_8cpp_html_adb6c706ca977a0a3c6c0af91155a28ca"><div class="ttname"><a href="../../d0/d1f/Transaction_8cpp.html#adb6c706ca977a0a3c6c0af91155a28ca">DEADLOCK_MAX_BACKOFF_MS</a></div><div class="ttdeci">constexpr Milliseconds DEADLOCK_MAX_BACKOFF_MS</div><div class="ttdef"><b>Definition</b> Transaction.cpp:35</div></div>
+<div class="ttc" id="aTransaction_8cpp_html_ae571feb20293e5e43e0df1d13bb607bc"><div class="ttname"><a href="../../d0/d1f/Transaction_8cpp.html#ae571feb20293e5e43e0df1d13bb607bc">DEADLOCK_INITIAL_BACKOFF_MS</a></div><div class="ttdeci">constexpr Milliseconds DEADLOCK_INITIAL_BACKOFF_MS</div><div class="ttdef"><b>Definition</b> Transaction.cpp:34</div></div>
+<div class="ttc" id="aclassTransactionTask_html_a28c9ca1d9d3fdc6a722dcec68e46a38f"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a28c9ca1d9d3fdc6a722dcec68e46a38f">TransactionTask::TryExecute</a></div><div class="ttdeci">virtual int TryExecute()</div><div class="ttdef"><b>Definition</b> Transaction.cpp:177</div></div>
+<div class="ttc" id="aclassTransactionTask_html_a84b48dbb670dd884e9b44ea53c8b0008"><div class="ttname"><a href="../../dd/d2c/classTransactionTask.html#a84b48dbb670dd884e9b44ea53c8b0008">TransactionTask::_deadlockLock</a></div><div class="ttdeci">static std::mutex _deadlockLock</div><div class="ttdef"><b>Definition</b> Transaction.h:105</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_deadlockLock</a>, <a class="el" href="../../#l00136">CleanupOnFailure()</a>, <a class="el" href="../../#l00030">DEADLOCK_MAX_RETRY_TIME_MS</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00084">GetTimeMS()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, <a class="el" href="../../#l00150">LOG_WARN</a>, and <a class="el" href="../../#l00131">TryExecute()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00105">_deadlockLock</a>, <a class="el" href="../../#l00034">DEADLOCK_INITIAL_BACKOFF_MS</a>, <a class="el" href="../../#l00035">DEADLOCK_MAX_BACKOFF_MS</a>, <a class="el" href="../../#l00033">DEADLOCK_MAX_RETRY_TIME_MS</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00084">GetTimeMS()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, and <a class="el" href="../../#l00177">TryExecute()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00117">Execute()</a>, and <a class="el" href="../../#l00192">TransactionWithResultTask::Execute()</a>.</p>
 
 </div>
 </div>
@@ -366,8 +426,40 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   88</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>.get(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">   95</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>.get(); }</div>
 </div><!-- fragment -->
+</div>
+</div>
+<a id="a344f0e4c291cee58613b4e0c7c8d9ad5" name="a344f0e4c291cee58613b4e0c7c8d9ad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a344f0e4c291cee58613b4e0c7c8d9ad5">&#9670;&#160;</a></span>NotifyCommitted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TransactionTask::NotifyCommitted </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  183</span>{</div>
+<div class="line"><span class="lineno">  184</span>    <a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>-&gt;NotifyCommitted();</div>
+<div class="line"><span class="lineno">  185</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00104">m_trans</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00117">Execute()</a>, and <a class="el" href="../../#l00192">TransactionWithResultTask::Execute()</a>.</p>
+
 </div>
 </div>
 <a id="a28c9ca1d9d3fdc6a722dcec68e46a38f" name="a28c9ca1d9d3fdc6a722dcec68e46a38f"></a>
@@ -388,19 +480,19 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  132</span>{</div>
-<div class="line"><span class="lineno">  133</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../da/d08/classSQLOperation.html#adf322db48064fcf4528f713f857f1b40">m_conn</a>-&gt;<a class="code hl_function" href="../../d5/db3/classMySQLConnection.html#a33bfca5cf068fad1c3c675ae37f2f310">ExecuteTransaction</a>(<a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>);</div>
-<div class="line"><span class="lineno">  134</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  178</span>{</div>
+<div class="line"><span class="lineno">  179</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../da/d08/classSQLOperation.html#adf322db48064fcf4528f713f857f1b40">m_conn</a>-&gt;<a class="code hl_function" href="../../d5/db3/classMySQLConnection.html#a33bfca5cf068fad1c3c675ae37f2f310">ExecuteTransaction</a>(<a class="code hl_variable" href="../../dd/d2c/classTransactionTask.html#a242f0cb47bc6b456b6bea9aa372df4b6">m_trans</a>);</div>
+<div class="line"><span class="lineno">  180</span>}</div>
 <div class="ttc" id="aclassMySQLConnection_html_a33bfca5cf068fad1c3c675ae37f2f310"><div class="ttname"><a href="../../d5/db3/classMySQLConnection.html#a33bfca5cf068fad1c3c675ae37f2f310">MySQLConnection::ExecuteTransaction</a></div><div class="ttdeci">int ExecuteTransaction(std::shared_ptr&lt; TransactionBase &gt; transaction)</div><div class="ttdef"><b>Definition</b> MySQLConnection.cpp:397</div></div>
 <div class="ttc" id="aclassSQLOperation_html_adf322db48064fcf4528f713f857f1b40"><div class="ttname"><a href="../../da/d08/classSQLOperation.html#adf322db48064fcf4528f713f857f1b40">SQLOperation::m_conn</a></div><div class="ttdeci">MySQLConnection * m_conn</div><div class="ttdef"><b>Definition</b> SQLOperation.h:56</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00397">MySQLConnection::ExecuteTransaction()</a>, <a class="el" href="../../#l00056">SQLOperation::m_conn</a>, and <a class="el" href="../../#l00095">m_trans</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00397">MySQLConnection::ExecuteTransaction()</a>, <a class="el" href="../../#l00056">SQLOperation::m_conn</a>, and <a class="el" href="../../#l00104">m_trans</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">Execute()</a>, and <a class="el" href="../../#l00141">TransactionWithResultTask::Execute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00131">ExecuteWithDeadlockRetry()</a>.</p>
 
 </div>
 </div>
@@ -494,7 +586,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">Execute()</a>, and <a class="el" href="../../#l00141">TransactionWithResultTask::Execute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00131">ExecuteWithDeadlockRetry()</a>.</p>
 
 </div>
 </div>
@@ -518,7 +610,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00136">CleanupOnFailure()</a>, and <a class="el" href="../../#l00131">TryExecute()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00187">CleanupOnFailure()</a>, <a class="el" href="../../#l00182">NotifyCommitted()</a>, and <a class="el" href="../../#l00177">TryExecute()</a>.</p>
 
 </div>
 </div>
@@ -532,7 +624,7 @@ template&lt;class T &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/d2c/classTransactionTask.html">TransactionTask</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:35:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

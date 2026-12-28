@@ -10,6 +10,7 @@ var DBCStructure_8h =
     [ "BankBagSlotPricesEntry", "dd/da3/structBankBagSlotPricesEntry.html", "dd/da3/structBankBagSlotPricesEntry" ],
     [ "BarberShopStyleEntry", "da/d46/structBarberShopStyleEntry.html", "da/d46/structBarberShopStyleEntry" ],
     [ "BattlemasterListEntry", "d5/d2a/structBattlemasterListEntry.html", "d5/d2a/structBattlemasterListEntry" ],
+    [ "CharacterFacialHairStylesEntry", "d5/dc1/structCharacterFacialHairStylesEntry.html", "d5/dc1/structCharacterFacialHairStylesEntry" ],
     [ "CharStartOutfitEntry", "de/d20/structCharStartOutfitEntry.html", "de/d20/structCharStartOutfitEntry" ],
     [ "CharSectionsEntry", "d3/d2d/structCharSectionsEntry.html", "d3/d2d/structCharSectionsEntry" ],
     [ "CharTitlesEntry", "d2/d31/structCharTitlesEntry.html", "d2/d31/structCharTitlesEntry" ],
@@ -152,7 +153,10 @@ var DBCStructure_8h =
     [ "TaxiPathSetForSource", "d3/dbd/DBCStructure_8h.html#a96a7676e14471f288073e4d2ce5fb580", null ],
     [ "CharSectionFlags", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903", [
       [ "SECTION_FLAG_PLAYER", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903a9c21258190bfaf04cc1538fd38d6815a", null ],
-      [ "SECTION_FLAG_DEATH_KNIGHT", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903ad29319ba0af1d85a47584d6136e07c86", null ]
+      [ "SECTION_FLAG_BARBER", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903a4b660b3658b00fb4de845c3d6cdea84b", null ],
+      [ "SECTION_FLAG_DEATH_KNIGHT", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903ad29319ba0af1d85a47584d6136e07c86", null ],
+      [ "SECTION_FLAG_NPC", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903a96e60fae688a5d22c60359cbb3b90ca8", null ],
+      [ "SECTION_FLAG_DEATH_KNIGHT_SHARED", "d3/dbd/DBCStructure_8h.html#a770c5b815d7cb33a88796de56caea903adbefc835aab1a8d1fc4499b812aec9e2", null ]
     ] ],
     [ "CharSectionType", "d3/dbd/DBCStructure_8h.html#a0a72f0a438493ce008fcb5c7b55a9d1e", [
       [ "SECTION_TYPE_SKIN", "d3/dbd/DBCStructure_8h.html#a0a72f0a438493ce008fcb5c7b55a9d1eae7b9a1ebf56772953e105ea10590e8c5", null ],

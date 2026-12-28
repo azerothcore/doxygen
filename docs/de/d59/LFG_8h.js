@@ -1,7 +1,6 @@
 var LFG_8h =
 [
     [ "lfg::Lfg5Guids", "da/de4/classlfg_1_1Lfg5Guids.html", "da/de4/classlfg_1_1Lfg5Guids" ],
-    [ "Lfg5GuidsList", "de/d59/LFG_8h.html#a64b5a722b95a52923e0ddaae1402b8de", null ],
     [ "LfgDungeonSet", "de/d59/LFG_8h.html#a7f47ec56c1412d2da0ff629b760e7f5f", null ],
     [ "LfgGroupsMap", "de/d59/LFG_8h.html#aa69252a08e6df920bcc4beae271fb41b", null ],
     [ "LfgGuidList", "de/d59/LFG_8h.html#ab39552a59eefab4f8d1b8005203f9f94", null ],

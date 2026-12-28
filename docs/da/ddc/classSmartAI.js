@@ -21,6 +21,7 @@ var classSmartAI =
     [ "GetGUID", "da/ddc/classSmartAI.html#a9a7fa7dee79549501c14b36485190604", null ],
     [ "GetNextWayPoint", "da/ddc/classSmartAI.html#aa77bb76a177d34f1cf1ff9c5e0e9f560", null ],
     [ "GetScript", "da/ddc/classSmartAI.html#adcedd39d0b20a02bbaf73a869a20366c", null ],
+    [ "GetScript", "da/ddc/classSmartAI.html#aba8f3e52855f83f9d5c9cbdcbd60e011", null ],
     [ "GetWPCount", "da/ddc/classSmartAI.html#ae2c6e98a3e6db691e220b3c8c6e9df2f", null ],
     [ "HasEscortState", "da/ddc/classSmartAI.html#a464aa991b3e43f4fc6e0a08cb08c47cb", null ],
     [ "HealReceived", "da/ddc/classSmartAI.html#ab787e7902668b6f68932cf3fa9df73a8", null ],

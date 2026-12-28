@@ -211,8 +211,8 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:a7237076b0c82406fdaf401bb8100f8b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a92409ea5f59a8240fa43026b4edd9663" id="r_a92409ea5f59a8240fa43026b4edd9663"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/db3/classReputationMgr.html#a92409ea5f59a8240fa43026b4edd9663">SetReputation</a> (<a class="el" href="../../de/d14/structFactionEntry.html">FactionEntry</a> const *factionEntry, float standing, bool incremental, bool noSpillOver=false, <a class="el" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a>&lt; <a class="el" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03">ReputationRank</a> &gt; repMaxCap={ })</td></tr>
 <tr class="separator:a92409ea5f59a8240fa43026b4edd9663"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af9da8affdfa257988cb8b4783b1b9db9" id="r_af9da8affdfa257988cb8b4783b1b9db9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/db3/classReputationMgr.html#af9da8affdfa257988cb8b4783b1b9db9">SetVisible</a> (<a class="el" href="../../d2/d48/structFactionState.html">FactionState</a> *faction)</td></tr>
-<tr class="separator:af9da8affdfa257988cb8b4783b1b9db9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d11fdc5d8cb06a7bbd0e21493eeca38" id="r_a1d11fdc5d8cb06a7bbd0e21493eeca38"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/db3/classReputationMgr.html#a1d11fdc5d8cb06a7bbd0e21493eeca38">SetVisible</a> (<a class="el" href="../../d2/d48/structFactionState.html">FactionState</a> *faction, bool sendPacket=true)</td></tr>
+<tr class="separator:a1d11fdc5d8cb06a7bbd0e21493eeca38"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad750a9048d218bf3d91c22777f5ec8ca" id="r_ad750a9048d218bf3d91c22777f5ec8ca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/db3/classReputationMgr.html#ad750a9048d218bf3d91c22777f5ec8ca">SetAtWar</a> (<a class="el" href="../../d2/d48/structFactionState.html">FactionState</a> *faction, bool atWar) const</td></tr>
 <tr class="separator:ad750a9048d218bf3d91c22777f5ec8ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a413cd64f75d2a3bf8fecd896d8ff8b59" id="r_a413cd64f75d2a3bf8fecd896d8ff8b59"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/db3/classReputationMgr.html#a413cd64f75d2a3bf8fecd896d8ff8b59">SetInactive</a> (<a class="el" href="../../d2/d48/structFactionState.html">FactionState</a> *faction, bool inactive) const</td></tr>
@@ -345,7 +345,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00150">_forcedReactions</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05821">AuraEffect::HandleForceReaction()</a>, and <a class="el" href="../../#l00112">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05860">AuraEffect::HandleForceReaction()</a>, and <a class="el" href="../../#l00143">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -414,12 +414,12 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  111</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  112</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aclassUnit_html_a9819c2f13647afe6ac172fb5313cfd83"><div class="ttname"><a href="../../df/dd9/classUnit.html#a9819c2f13647afe6ac172fb5313cfd83">Unit::getRaceMask</a></div><div class="ttdeci">uint32 getRaceMask() const</div><div class="ttdef"><b>Definition</b> Unit.h:853</div></div>
-<div class="ttc" id="aclassUnit_html_abbbd9cc147469bc7f35075539bdf55a0"><div class="ttname"><a href="../../df/dd9/classUnit.html#abbbd9cc147469bc7f35075539bdf55a0">Unit::getClassMask</a></div><div class="ttdeci">uint32 getClassMask() const</div><div class="ttdef"><b>Definition</b> Unit.h:860</div></div>
+<div class="ttc" id="aclassUnit_html_a9819c2f13647afe6ac172fb5313cfd83"><div class="ttname"><a href="../../df/dd9/classUnit.html#a9819c2f13647afe6ac172fb5313cfd83">Unit::getRaceMask</a></div><div class="ttdeci">uint32 getRaceMask() const</div><div class="ttdef"><b>Definition</b> Unit.h:854</div></div>
+<div class="ttc" id="aclassUnit_html_abbbd9cc147469bc7f35075539bdf55a0"><div class="ttname"><a href="../../df/dd9/classUnit.html#abbbd9cc147469bc7f35075539bdf55a0">Unit::getClassMask</a></div><div class="ttdeci">uint32 getClassMask() const</div><div class="ttdef"><b>Definition</b> Unit.h:861</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00947">FactionEntry::BaseRepClassMask</a>, <a class="el" href="../../#l00946">FactionEntry::BaseRepRaceMask</a>, <a class="el" href="../../#l00948">FactionEntry::BaseRepValue</a>, <a class="el" href="../../#l00860">Unit::getClassMask()</a>, and <a class="el" href="../../#l00853">Unit::getRaceMask()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00960">FactionEntry::BaseRepClassMask</a>, <a class="el" href="../../#l00959">FactionEntry::BaseRepRaceMask</a>, <a class="el" href="../../#l00961">FactionEntry::BaseRepValue</a>, <a class="el" href="../../#l00861">Unit::getClassMask()</a>, and <a class="el" href="../../#l00854">Unit::getRaceMask()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00114">GetReputation()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00114">GetReputation()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
 
 </div>
 </div>
@@ -465,7 +465,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  163</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  164</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00947">FactionEntry::BaseRepClassMask</a>, <a class="el" href="../../#l00946">FactionEntry::BaseRepRaceMask</a>, <a class="el" href="../../#l00860">Unit::getClassMask()</a>, <a class="el" href="../../#l00853">Unit::getRaceMask()</a>, and <a class="el" href="../../#l00949">FactionEntry::ReputationFlags</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00960">FactionEntry::BaseRepClassMask</a>, <a class="el" href="../../#l00959">FactionEntry::BaseRepRaceMask</a>, <a class="el" href="../../#l00861">Unit::getClassMask()</a>, <a class="el" href="../../#l00854">Unit::getRaceMask()</a>, and <a class="el" href="../../#l00962">FactionEntry::ReputationFlags</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00264">Initialize()</a>.</p>
 
@@ -527,9 +527,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  109</span>        <span class="keywordflow">return</span> forceItr != <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa2ea3e3ae0aa30330c53663a87395ce1">_forcedReactions</a>.end() ? &amp;forceItr-&gt;second : <span class="keyword">nullptr</span>;</div>
 <div class="line"><span class="lineno">  110</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00150">_forcedReactions</a>, and <a class="el" href="../../#l00977">FactionTemplateEntry::faction</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_forcedReactions</a>, and <a class="el" href="../../#l00990">FactionTemplateEntry::faction</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10955">Unit::_IsValidAttackTarget()</a>, <a class="el" href="../../#l01620">GameObject::ActivateToQuest()</a>, and <a class="el" href="../../#l07238">Unit::GetReactionTo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11148">Unit::_IsValidAttackTarget()</a>, <a class="el" href="../../#l01620">GameObject::ActivateToQuest()</a>, and <a class="el" href="../../#l07434">Unit::GetReactionTo()</a>.</p>
 
 </div>
 </div>
@@ -584,7 +584,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00079">GetReputation()</a>, and <a class="el" href="../../#l00033">ReputationToRank()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06216">Player::GetReputationRank()</a>, <a class="el" href="../../#l00101">GetReputationRankStrIndex()</a>, <a class="el" href="../../#l00542">character_commandscript::HandleCharacterReputationCommand()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, <a class="el" href="../../#l00519">SetAtWar()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06290">Player::GetReputationRank()</a>, <a class="el" href="../../#l00101">GetReputationRankStrIndex()</a>, <a class="el" href="../../#l00542">character_commandscript::HandleCharacterReputationCommand()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, <a class="el" href="../../#l00524">SetAtWar()</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00196">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -647,13 +647,13 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   89</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a70e09c10fe34fcadc2e14b474accd451">GetReputation</a>(factionEntry);</div>
 <div class="line"><span class="lineno">   90</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a0fff35395ba871f73cf11434790780d7"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a></div><div class="ttdeci">DBCStorage&lt; FactionEntry &gt; sFactionStore(FactionEntryfmt)</div></div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
 <div class="ttc" id="aclassWorldObject_html_a7e67658eb5aa058bc7f46bf6b11a797c"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">WorldObject::GetName</a></div><div class="ttdeci">std::string const &amp; GetName() const</div><div class="ttdef"><b>Definition</b> Object.h:536</div></div>
-<div class="ttc" id="astructFactionEntry_html"><div class="ttname"><a href="../../de/d14/structFactionEntry.html">FactionEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:943</div></div>
+<div class="ttc" id="astructFactionEntry_html"><div class="ttname"><a href="../../de/d14/structFactionEntry.html">FactionEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:956</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l16351">Player::GetReputation()</a>, <a class="el" href="../../#l00542">character_commandscript::HandleCharacterReputationCommand()</a>, <a class="el" href="../../#l02665">spell_gen_oracle_wolvar_reputation::HandleDummy()</a>, <a class="el" href="../../#l00317">lookup_commandscript::HandleLookupFactionCommand()</a>, <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00165">TEST_F()</a>, and <a class="el" href="../../#l00859">AchievementMgr::UpdateAchievementCriteria()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l16499">Player::GetReputation()</a>, <a class="el" href="../../#l00542">character_commandscript::HandleCharacterReputationCommand()</a>, <a class="el" href="../../#l02632">spell_gen_oracle_wolvar_reputation::HandleDummy()</a>, <a class="el" href="../../#l00317">lookup_commandscript::HandleLookupFactionCommand()</a>, <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00196">TEST_F()</a>, and <a class="el" href="../../#l00860">AchievementMgr::UpdateAchievementCriteria()</a>.</p>
 
 </div>
 </div>
@@ -747,9 +747,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   83</span>        <span class="keywordflow">return</span> factionEntry-&gt;CanHaveReputation() ? <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a9630b6dd11afbe3ce28297a23b1b4c94">GetState</a>(factionEntry-&gt;reputationListID) : nullptr;</div>
 <div class="line"><span class="lineno">   84</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00961">FactionEntry::CanHaveReputation()</a>, <a class="el" href="../../#l00081">GetState()</a>, and <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00974">FactionEntry::CanHaveReputation()</a>, <a class="el" href="../../#l00081">GetState()</a>, and <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10955">Unit::_IsValidAttackTarget()</a>, <a class="el" href="../../#l00114">GetReputation()</a>, <a class="el" href="../../#l00081">GetState()</a>, <a class="el" href="../../#l00317">lookup_commandscript::HandleLookupFactionCommand()</a>, <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, and <a class="el" href="../../#l00069">IsAtWar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11148">Unit::_IsValidAttackTarget()</a>, <a class="el" href="../../#l00114">GetReputation()</a>, <a class="el" href="../../#l00081">GetState()</a>, <a class="el" href="../../#l00317">lookup_commandscript::HandleLookupFactionCommand()</a>, <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00069">IsAtWar()</a>, and <a class="el" href="../../#l00297">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -902,9 +902,9 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a></div><div class="ttdeci">@ REP_HOSTILE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:158</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a0fdd378dfbd1b63c1877c9141a20e2fe"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a0fdd378dfbd1b63c1877c9141a20e2fe">ReputationMgr::GetBaseRank</a></div><div class="ttdeci">ReputationRank GetBaseRank(FactionEntry const *factionEntry) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:132</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a7237076b0c82406fdaf401bb8100f8b5"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a7237076b0c82406fdaf401bb8100f8b5">ReputationMgr::GetDefaultStateFlags</a></div><div class="ttdeci">uint32 GetDefaultStateFlags(FactionEntry const *factionEntry) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:146</div></div>
-<div class="ttc" id="aclassReputationMgr_html_aecaa4f3087e210298c64e4f745eb1377"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">ReputationMgr::UpdateRankCounters</a></div><div class="ttdeci">void UpdateRankCounters(ReputationRank old_rank, ReputationRank new_rank)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:654</div></div>
-<div class="ttc" id="astructFactionEntry_html_a1953f7a343201113dae80cdd97e1ac90"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#a1953f7a343201113dae80cdd97e1ac90">FactionEntry::ID</a></div><div class="ttdeci">uint32 ID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:944</div></div>
-<div class="ttc" id="astructFactionEntry_html_aee99121c2d7298e16540229923391aee"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">FactionEntry::reputationListID</a></div><div class="ttdeci">int32 reputationListID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:945</div></div>
+<div class="ttc" id="aclassReputationMgr_html_aecaa4f3087e210298c64e4f745eb1377"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">ReputationMgr::UpdateRankCounters</a></div><div class="ttdeci">void UpdateRankCounters(ReputationRank old_rank, ReputationRank new_rank)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:659</div></div>
+<div class="ttc" id="astructFactionEntry_html_a1953f7a343201113dae80cdd97e1ac90"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#a1953f7a343201113dae80cdd97e1ac90">FactionEntry::ID</a></div><div class="ttdeci">uint32 ID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:957</div></div>
+<div class="ttc" id="astructFactionEntry_html_aee99121c2d7298e16540229923391aee"><div class="ttname"><a href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">FactionEntry::reputationListID</a></div><div class="ttdeci">int32 reputationListID</div><div class="ttdef"><b>Definition</b> DBCStructure.h:958</div></div>
 <div class="ttc" id="astructFactionState_html_a052caeeae1ecdca831097591e0fddaf6"><div class="ttname"><a href="../../d2/d48/structFactionState.html#a052caeeae1ecdca831097591e0fddaf6">FactionState::ReputationListID</a></div><div class="ttdeci">RepListID ReputationListID</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:43</div></div>
 <div class="ttc" id="astructFactionState_html_a287fe9e8ec5da58ae3f5096045eebf31"><div class="ttname"><a href="../../d2/d48/structFactionState.html#a287fe9e8ec5da58ae3f5096045eebf31">FactionState::roundedUp</a></div><div class="ttdeci">bool roundedUp</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:48</div></div>
 <div class="ttc" id="astructFactionState_html_a946b8f7244fd22c4afcb26373ee61a13"><div class="ttname"><a href="../../d2/d48/structFactionState.html#a946b8f7244fd22c4afcb26373ee61a13">FactionState::ID</a></div><div class="ttdeci">uint32 ID</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:42</div></div>
@@ -913,9 +913,9 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="astructFactionState_html_abf9c2701e766951e5a211bf6bf85b175"><div class="ttname"><a href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">FactionState::Flags</a></div><div class="ttdeci">uint8 Flags</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:45</div></div>
 <div class="ttc" id="astructFactionState_html_ae87da6cada559e11a9607e194013d671"><div class="ttname"><a href="../../d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671">FactionState::Standing</a></div><div class="ttdeci">int32 Standing</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:44</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00154">_exaltedFactionCount</a>, <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00152">_honoredFactionCount</a>, <a class="el" href="../../#l00153">_reveredFactionCount</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00151">_visibleFactionCount</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00146">GetDefaultStateFlags()</a>, <a class="el" href="../../#l00042">FactionState::ID</a>, <a class="el" href="../../#l00944">FactionEntry::ID</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00048">FactionState::roundedUp</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00154">_exaltedFactionCount</a>, <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00152">_honoredFactionCount</a>, <a class="el" href="../../#l00153">_reveredFactionCount</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00151">_visibleFactionCount</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00146">GetDefaultStateFlags()</a>, <a class="el" href="../../#l00042">FactionState::ID</a>, <a class="el" href="../../#l00957">FactionEntry::ID</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00048">FactionState::roundedUp</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00567">LoadFromDB()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00572">LoadFromDB()</a>.</p>
 
 </div>
 </div>
@@ -976,9 +976,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   67</span>}</div>
 <div class="ttc" id="aclassReputationMgr_html_aba695c05cd0e5c2190e8cebc24c14004"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#aba695c05cd0e5c2190e8cebc24c14004">ReputationMgr::IsAtWar</a></div><div class="ttdeci">bool IsAtWar(uint32 faction_id) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:56</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, <a class="el" href="../../#l00146">LOG_ERROR</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07238">Unit::GetReactionTo()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, and <a class="el" href="../../#l00112">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07434">Unit::GetReactionTo()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, <a class="el" href="../../#l00143">TEST_F()</a>, and <a class="el" href="../../#l00250">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -997,68 +997,68 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  568</span>{</div>
-<div class="line"><span class="lineno">  569</span>    <span class="comment">// Set initial reputations (so everything is nifty before DB data load)</span></div>
-<div class="line"><span class="lineno">  570</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aeb082e405284b2dfbc78ff4205fb2575">Initialize</a>();</div>
-<div class="line"><span class="lineno">  571</span> </div>
-<div class="line"><span class="lineno">  572</span>    <span class="comment">//QueryResult* result = CharacterDatabase.Query(&quot;SELECT faction, standing, flags FROM character_reputation WHERE guid = &#39;{}&#39;&quot;, GetGUID().GetCounter());</span></div>
-<div class="line"><span class="lineno">  573</span> </div>
-<div class="line"><span class="lineno">  574</span>    <span class="keywordflow">if</span> (result)</div>
-<div class="line"><span class="lineno">  575</span>    {</div>
-<div class="line"><span class="lineno">  576</span>        <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">  577</span>        {</div>
-<div class="line"><span class="lineno">  578</span>            <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">  579</span> </div>
-<div class="line"><span class="lineno">  580</span>            <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* factionEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.LookupEntry(fields[0].Get&lt;uint16&gt;());</div>
-<div class="line"><span class="lineno">  581</span>            <span class="keywordflow">if</span> (factionEntry &amp;&amp; (factionEntry-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a> &gt;= 0))</div>
-<div class="line"><span class="lineno">  582</span>            {</div>
-<div class="line"><span class="lineno">  583</span>                <a class="code hl_struct" href="../../d2/d48/structFactionState.html">FactionState</a>* faction = &amp;<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>[factionEntry-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>];</div>
+<div class="fragment"><div class="line"><span class="lineno">  573</span>{</div>
+<div class="line"><span class="lineno">  574</span>    <span class="comment">// Set initial reputations (so everything is nifty before DB data load)</span></div>
+<div class="line"><span class="lineno">  575</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aeb082e405284b2dfbc78ff4205fb2575">Initialize</a>();</div>
+<div class="line"><span class="lineno">  576</span> </div>
+<div class="line"><span class="lineno">  577</span>    <span class="comment">//QueryResult* result = CharacterDatabase.Query(&quot;SELECT faction, standing, flags FROM character_reputation WHERE guid = &#39;{}&#39;&quot;, GetGUID().GetCounter());</span></div>
+<div class="line"><span class="lineno">  578</span> </div>
+<div class="line"><span class="lineno">  579</span>    <span class="keywordflow">if</span> (result)</div>
+<div class="line"><span class="lineno">  580</span>    {</div>
+<div class="line"><span class="lineno">  581</span>        <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">  582</span>        {</div>
+<div class="line"><span class="lineno">  583</span>            <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
 <div class="line"><span class="lineno">  584</span> </div>
-<div class="line"><span class="lineno">  585</span>                <span class="comment">// update standing to current</span></div>
-<div class="line"><span class="lineno">  586</span>                faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671">Standing</a> = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;();</div>
-<div class="line"><span class="lineno">  587</span> </div>
-<div class="line"><span class="lineno">  588</span>                <span class="comment">// update counters</span></div>
-<div class="line"><span class="lineno">  589</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> BaseRep = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a25df865d507f9048ea68a39b8f30ad95">GetBaseReputation</a>(factionEntry);</div>
-<div class="line"><span class="lineno">  590</span>                <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03">ReputationRank</a> old_rank = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#adccb4d5f2a7f79d6211cd0ca3f088a1a">ReputationToRank</a>(BaseRep);</div>
-<div class="line"><span class="lineno">  591</span>                <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03">ReputationRank</a> new_rank = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#adccb4d5f2a7f79d6211cd0ca3f088a1a">ReputationToRank</a>(BaseRep + faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671">Standing</a>);</div>
-<div class="line"><span class="lineno">  592</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">UpdateRankCounters</a>(old_rank, new_rank);</div>
-<div class="line"><span class="lineno">  593</span> </div>
-<div class="line"><span class="lineno">  594</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> dbFactionFlags = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;();</div>
-<div class="line"><span class="lineno">  595</span> </div>
-<div class="line"><span class="lineno">  596</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
-<div class="line"><span class="lineno">  597</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(faction);                    <span class="comment">// have internal checks for forced invisibility</span></div>
+<div class="line"><span class="lineno">  585</span>            <a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* factionEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.LookupEntry(fields[0].Get&lt;uint16&gt;());</div>
+<div class="line"><span class="lineno">  586</span>            <span class="keywordflow">if</span> (factionEntry &amp;&amp; (factionEntry-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a> &gt;= 0))</div>
+<div class="line"><span class="lineno">  587</span>            {</div>
+<div class="line"><span class="lineno">  588</span>                <a class="code hl_struct" href="../../d2/d48/structFactionState.html">FactionState</a>* faction = &amp;<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>[factionEntry-&gt;<a class="code hl_variable" href="../../de/d14/structFactionEntry.html#aee99121c2d7298e16540229923391aee">reputationListID</a>];</div>
+<div class="line"><span class="lineno">  589</span> </div>
+<div class="line"><span class="lineno">  590</span>                <span class="comment">// update standing to current</span></div>
+<div class="line"><span class="lineno">  591</span>                faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671">Standing</a> = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>&gt;();</div>
+<div class="line"><span class="lineno">  592</span> </div>
+<div class="line"><span class="lineno">  593</span>                <span class="comment">// update counters</span></div>
+<div class="line"><span class="lineno">  594</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> BaseRep = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a25df865d507f9048ea68a39b8f30ad95">GetBaseReputation</a>(factionEntry);</div>
+<div class="line"><span class="lineno">  595</span>                <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03">ReputationRank</a> old_rank = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#adccb4d5f2a7f79d6211cd0ca3f088a1a">ReputationToRank</a>(BaseRep);</div>
+<div class="line"><span class="lineno">  596</span>                <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03">ReputationRank</a> new_rank = <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#adccb4d5f2a7f79d6211cd0ca3f088a1a">ReputationToRank</a>(BaseRep + faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ae87da6cada559e11a9607e194013d671">Standing</a>);</div>
+<div class="line"><span class="lineno">  597</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">UpdateRankCounters</a>(old_rank, new_rank);</div>
 <div class="line"><span class="lineno">  598</span> </div>
-<div class="line"><span class="lineno">  599</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>)</div>
-<div class="line"><span class="lineno">  600</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">SetInactive</a>(faction, <span class="keyword">true</span>);              <span class="comment">// have internal checks for visibility requirement</span></div>
-<div class="line"><span class="lineno">  601</span> </div>
-<div class="line"><span class="lineno">  602</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>)  <span class="comment">// DB at war</span></div>
-<div class="line"><span class="lineno">  603</span>                {</div>
-<div class="line"><span class="lineno">  604</span>                    <span class="comment">// Xinef: dont set at war for friendly hidden reputations</span></div>
-<div class="line"><span class="lineno">  605</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keywordtype">bool</span>(!(dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>) || <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(factionEntry) &lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aed2dca9449913e6b65008ea46e0af101">REP_NEUTRAL</a>)); <span class="comment">// have internal checks for FACTION_FLAG_PEACE_FORCED</span></div>
-<div class="line"><span class="lineno">  606</span>                }</div>
-<div class="line"><span class="lineno">  607</span>                <span class="keywordflow">else</span>                                        <span class="comment">// DB not at war</span></div>
+<div class="line"><span class="lineno">  599</span>                <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> dbFactionFlags = fields[2].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;();</div>
+<div class="line"><span class="lineno">  600</span> </div>
+<div class="line"><span class="lineno">  601</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
+<div class="line"><span class="lineno">  602</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(faction);                    <span class="comment">// have internal checks for forced invisibility</span></div>
+<div class="line"><span class="lineno">  603</span> </div>
+<div class="line"><span class="lineno">  604</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>)</div>
+<div class="line"><span class="lineno">  605</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">SetInactive</a>(faction, <span class="keyword">true</span>);              <span class="comment">// have internal checks for visibility requirement</span></div>
+<div class="line"><span class="lineno">  606</span> </div>
+<div class="line"><span class="lineno">  607</span>                <span class="keywordflow">if</span> (dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>)  <span class="comment">// DB at war</span></div>
 <div class="line"><span class="lineno">  608</span>                {</div>
-<div class="line"><span class="lineno">  609</span>                    <span class="comment">// allow remove if visible (and then not FACTION_FLAG_INVISIBLE_FORCED or FACTION_FLAG_HIDDEN)</span></div>
-<div class="line"><span class="lineno">  610</span>                    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
-<div class="line"><span class="lineno">  611</span>                        <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keyword">false</span>);            <span class="comment">// have internal checks for FACTION_FLAG_PEACE_FORCED</span></div>
-<div class="line"><span class="lineno">  612</span>                }</div>
-<div class="line"><span class="lineno">  613</span> </div>
-<div class="line"><span class="lineno">  614</span>                <span class="comment">// set atWar for hostile</span></div>
-<div class="line"><span class="lineno">  615</span>                <span class="keywordflow">if</span> (<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(factionEntry) &lt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
-<div class="line"><span class="lineno">  616</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  617</span> </div>
-<div class="line"><span class="lineno">  618</span>                <span class="comment">// reset changed flag if values similar to saved in DB</span></div>
-<div class="line"><span class="lineno">  619</span>                <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> == dbFactionFlags)</div>
-<div class="line"><span class="lineno">  620</span>                {</div>
-<div class="line"><span class="lineno">  621</span>                    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  622</span>                    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  623</span>                }</div>
-<div class="line"><span class="lineno">  624</span> </div>
-<div class="line"><span class="lineno">  625</span>                faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#a287fe9e8ec5da58ae3f5096045eebf31">roundedUp</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  626</span>            }</div>
-<div class="line"><span class="lineno">  627</span>        } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  628</span>    }</div>
-<div class="line"><span class="lineno">  629</span>}</div>
+<div class="line"><span class="lineno">  609</span>                    <span class="comment">// Xinef: dont set at war for friendly hidden reputations</span></div>
+<div class="line"><span class="lineno">  610</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keywordtype">bool</span>(!(dbFactionFlags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>) || <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(factionEntry) &lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aed2dca9449913e6b65008ea46e0af101">REP_NEUTRAL</a>)); <span class="comment">// have internal checks for FACTION_FLAG_PEACE_FORCED</span></div>
+<div class="line"><span class="lineno">  611</span>                }</div>
+<div class="line"><span class="lineno">  612</span>                <span class="keywordflow">else</span>                                        <span class="comment">// DB not at war</span></div>
+<div class="line"><span class="lineno">  613</span>                {</div>
+<div class="line"><span class="lineno">  614</span>                    <span class="comment">// allow remove if visible (and then not FACTION_FLAG_INVISIBLE_FORCED or FACTION_FLAG_HIDDEN)</span></div>
+<div class="line"><span class="lineno">  615</span>                    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
+<div class="line"><span class="lineno">  616</span>                        <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keyword">false</span>);            <span class="comment">// have internal checks for FACTION_FLAG_PEACE_FORCED</span></div>
+<div class="line"><span class="lineno">  617</span>                }</div>
+<div class="line"><span class="lineno">  618</span> </div>
+<div class="line"><span class="lineno">  619</span>                <span class="comment">// set atWar for hostile</span></div>
+<div class="line"><span class="lineno">  620</span>                <span class="keywordflow">if</span> (<a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(factionEntry) &lt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
+<div class="line"><span class="lineno">  621</span>                    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(faction, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  622</span> </div>
+<div class="line"><span class="lineno">  623</span>                <span class="comment">// reset changed flag if values similar to saved in DB</span></div>
+<div class="line"><span class="lineno">  624</span>                <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> == dbFactionFlags)</div>
+<div class="line"><span class="lineno">  625</span>                {</div>
+<div class="line"><span class="lineno">  626</span>                    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  627</span>                    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  628</span>                }</div>
+<div class="line"><span class="lineno">  629</span> </div>
+<div class="line"><span class="lineno">  630</span>                faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#a287fe9e8ec5da58ae3f5096045eebf31">roundedUp</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  631</span>            }</div>
+<div class="line"><span class="lineno">  632</span>        } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  633</span>    }</div>
+<div class="line"><span class="lineno">  634</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a></div><div class="ttdeci">@ FACTION_FLAG_INACTIVE</div><div class="ttdef"><b>Definition</b> DBCEnums.h:312</div></div>
 <div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a></div><div class="ttdeci">@ FACTION_FLAG_HIDDEN</div><div class="ttdef"><b>Definition</b> DBCEnums.h:309</div></div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
@@ -1066,14 +1066,14 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03aed2dca9449913e6b65008ea46e0af101"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aed2dca9449913e6b65008ea46e0af101">REP_NEUTRAL</a></div><div class="ttdeci">@ REP_NEUTRAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:160</div></div>
 <div class="ttc" id="aclassField_html"><div class="ttname"><a href="../../d7/d24/classField.html">Field</a></div><div class="ttdoc">Class used to access individual fields of database query result.</div><div class="ttdef"><b>Definition</b> Field.h:99</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
-<div class="ttc" id="aclassReputationMgr_html_a1c217a2d0b1f4f1079f9353294a37170"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">ReputationMgr::SetVisible</a></div><div class="ttdeci">void SetVisible(FactionTemplateEntry const *factionTemplateEntry)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:463</div></div>
-<div class="ttc" id="aclassReputationMgr_html_a58f870fddc369974199f4cc8305cad74"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">ReputationMgr::SetAtWar</a></div><div class="ttdeci">void SetAtWar(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:506</div></div>
+<div class="ttc" id="aclassReputationMgr_html_a1c217a2d0b1f4f1079f9353294a37170"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">ReputationMgr::SetVisible</a></div><div class="ttdeci">void SetVisible(FactionTemplateEntry const *factionTemplateEntry)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:464</div></div>
+<div class="ttc" id="aclassReputationMgr_html_a58f870fddc369974199f4cc8305cad74"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">ReputationMgr::SetAtWar</a></div><div class="ttdeci">void SetAtWar(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:508</div></div>
 <div class="ttc" id="aclassReputationMgr_html_aeb082e405284b2dfbc78ff4205fb2575"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#aeb082e405284b2dfbc78ff4205fb2575">ReputationMgr::Initialize</a></div><div class="ttdeci">void Initialize()</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:264</div></div>
-<div class="ttc" id="aclassReputationMgr_html_af67314d7007c3b81130dd1e47c479d7d"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">ReputationMgr::SetInactive</a></div><div class="ttdeci">void SetInactive(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:539</div></div>
+<div class="ttc" id="aclassReputationMgr_html_af67314d7007c3b81130dd1e47c479d7d"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">ReputationMgr::SetInactive</a></div><div class="ttdeci">void SetInactive(RepListID repListID, bool on)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:544</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00308">FACTION_FLAG_AT_WAR</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00312">FACTION_FLAG_INACTIVE</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00160">REP_NEUTRAL</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, <a class="el" href="../../#l00048">FactionState::roundedUp</a>, <a class="el" href="../../#l00506">SetAtWar()</a>, <a class="el" href="../../#l00539">SetInactive()</a>, <a class="el" href="../../#l00463">SetVisible()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00308">FACTION_FLAG_AT_WAR</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00312">FACTION_FLAG_INACTIVE</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00160">REP_NEUTRAL</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, <a class="el" href="../../#l00048">FactionState::roundedUp</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00544">SetInactive()</a>, <a class="el" href="../../#l00464">SetVisible()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05095">Player::LoadFromDB()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05092">Player::LoadFromDB()</a>.</p>
 
 </div>
 </div>
@@ -1128,7 +1128,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  120</span>    }</div>
 <div class="ttc" id="aclassReputationMgr_html_ab0e0bb0621dfc8d41c802130642834db"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#ab0e0bb0621dfc8d41c802130642834db">ReputationMgr::SetReputation</a></div><div class="ttdeci">bool SetReputation(FactionEntry const *factionEntry, float standing)</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:113</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l04962">Spell::EffectReputation()</a>, <a class="el" href="../../#l00093">OutdoorPvPSI::HandleAreaTrigger()</a>, <a class="el" href="../../#l06368">Player::RewardReputation()</a>, <a class="el" href="../../#l06303">Player::RewardReputation()</a>, <a class="el" href="../../#l00112">TEST_F()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04962">Spell::EffectReputation()</a>, <a class="el" href="../../#l00093">OutdoorPvPSI::HandleAreaTrigger()</a>, <a class="el" href="../../#l06442">Player::RewardReputation()</a>, <a class="el" href="../../#l06377">Player::RewardReputation()</a>, <a class="el" href="../../#l00143">TEST_F()</a>, <a class="el" href="../../#l00297">TEST_F()</a>, and <a class="el" href="../../#l00196">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1171,7 +1171,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00232">MIN_REPUTATION_RANK</a>, <a class="el" href="../../#l00029">PointsInRank</a>, and <a class="el" href="../../#l00068">Reputation_Bottom</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, and <a class="el" href="../../#l00196">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1213,7 +1213,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00233">MAX_REPUTATION_RANK</a>, <a class="el" href="../../#l00232">MIN_REPUTATION_RANK</a>, <a class="el" href="../../#l00029">PointsInRank</a>, and <a class="el" href="../../#l00067">Reputation_Cap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00132">GetBaseRank()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
 
 </div>
 </div>
@@ -1232,27 +1232,27 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  632</span>{</div>
-<div class="line"><span class="lineno">  633</span>    <span class="keywordflow">for</span> (FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.begin(); itr != <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">  634</span>    {</div>
-<div class="line"><span class="lineno">  635</span>        <span class="keywordflow">if</span> (itr-&gt;second.needSave)</div>
-<div class="line"><span class="lineno">  636</span>        {</div>
-<div class="line"><span class="lineno">  637</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aea640415a61e5a4e45add456c961aa7a">CHAR_DEL_CHAR_REPUTATION_BY_FACTION</a>);</div>
-<div class="line"><span class="lineno">  638</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
-<div class="line"><span class="lineno">  639</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(itr-&gt;second.ID));</div>
-<div class="line"><span class="lineno">  640</span>            trans-&gt;Append(stmt);</div>
-<div class="line"><span class="lineno">  641</span> </div>
-<div class="line"><span class="lineno">  642</span>            stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad49066ee79f5c4e00aeb19d2b8766192">CHAR_INS_CHAR_REPUTATION_BY_FACTION</a>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  637</span>{</div>
+<div class="line"><span class="lineno">  638</span>    <span class="keywordflow">for</span> (FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.begin(); itr != <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">  639</span>    {</div>
+<div class="line"><span class="lineno">  640</span>        <span class="keywordflow">if</span> (itr-&gt;second.needSave)</div>
+<div class="line"><span class="lineno">  641</span>        {</div>
+<div class="line"><span class="lineno">  642</span>            <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aea640415a61e5a4e45add456c961aa7a">CHAR_DEL_CHAR_REPUTATION_BY_FACTION</a>);</div>
 <div class="line"><span class="lineno">  643</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
 <div class="line"><span class="lineno">  644</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(itr-&gt;second.ID));</div>
-<div class="line"><span class="lineno">  645</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, itr-&gt;second.Standing);</div>
-<div class="line"><span class="lineno">  646</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(itr-&gt;second.Flags));</div>
-<div class="line"><span class="lineno">  647</span>            trans-&gt;Append(stmt);</div>
-<div class="line"><span class="lineno">  648</span> </div>
-<div class="line"><span class="lineno">  649</span>            itr-&gt;second.needSave = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  650</span>        }</div>
-<div class="line"><span class="lineno">  651</span>    }</div>
-<div class="line"><span class="lineno">  652</span>}</div>
+<div class="line"><span class="lineno">  645</span>            trans-&gt;Append(stmt);</div>
+<div class="line"><span class="lineno">  646</span> </div>
+<div class="line"><span class="lineno">  647</span>            stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad49066ee79f5c4e00aeb19d2b8766192">CHAR_INS_CHAR_REPUTATION_BY_FACTION</a>);</div>
+<div class="line"><span class="lineno">  648</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
+<div class="line"><span class="lineno">  649</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(itr-&gt;second.ID));</div>
+<div class="line"><span class="lineno">  650</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, itr-&gt;second.Standing);</div>
+<div class="line"><span class="lineno">  651</span>            stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(3, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>(itr-&gt;second.Flags));</div>
+<div class="line"><span class="lineno">  652</span>            trans-&gt;Append(stmt);</div>
+<div class="line"><span class="lineno">  653</span> </div>
+<div class="line"><span class="lineno">  654</span>            itr-&gt;second.needSave = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  655</span>        }</div>
+<div class="line"><span class="lineno">  656</span>    }</div>
+<div class="line"><span class="lineno">  657</span>}</div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad49066ee79f5c4e00aeb19d2b8766192"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad49066ee79f5c4e00aeb19d2b8766192">CHAR_INS_CHAR_REPUTATION_BY_FACTION</a></div><div class="ttdeci">@ CHAR_INS_CHAR_REPUTATION_BY_FACTION</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:380</div></div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aea640415a61e5a4e45add456c961aa7a"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aea640415a61e5a4e45add456c961aa7a">CHAR_DEL_CHAR_REPUTATION_BY_FACTION</a></div><div class="ttdeci">@ CHAR_DEL_CHAR_REPUTATION_BY_FACTION</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:379</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
@@ -1263,7 +1263,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00379">CHAR_DEL_CHAR_REPUTATION_BY_FACTION</a>, <a class="el" href="../../#l00380">CHAR_INS_CHAR_REPUTATION_BY_FACTION</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00152">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07327">Player::SaveToDB()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07324">Player::SaveToDB()</a>.</p>
 
 </div>
 </div>
@@ -1292,14 +1292,14 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  175</span>    }</div>
 <div class="line"><span class="lineno">  176</span>    <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
 <div class="line"><span class="lineno">  177</span>}</div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6022</div></div>
+<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6090</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="aclassWorldPacket_html_a6b7d58fb0230383629fa888d3aa9dbd8"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a6b7d58fb0230383629fa888d3aa9dbd8">WorldPacket::Initialize</a></div><div class="ttdeci">void Initialize(uint16 opcode, std::size_t newres=200)</div><div class="ttdef"><b>Definition</b> WorldPacket.h:68</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4ebaaf19774f88d044bbc90bb2d58e1a"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4ebaaf19774f88d044bbc90bb2d58e1a">SMSG_SET_FORCED_REACTIONS</a></div><div class="ttdeci">@ SMSG_SET_FORCED_REACTIONS</div><div class="ttdef"><b>Definition</b> Opcodes.h:707</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00150">_forcedReactions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00068">WorldPacket::Initialize()</a>, <a class="el" href="../../#l06022">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00707">SMSG_SET_FORCED_REACTIONS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_forcedReactions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00068">WorldPacket::Initialize()</a>, <a class="el" href="../../#l06090">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00707">SMSG_SET_FORCED_REACTIONS</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05821">AuraEffect::HandleForceReaction()</a>, and <a class="el" href="../../#l11883">Player::SendInitialPacketsBeforeAddToMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05860">AuraEffect::HandleForceReaction()</a>, and <a class="el" href="../../#l11979">Player::SendInitialPacketsBeforeAddToMap()</a>.</p>
 
 </div>
 </div>
@@ -1353,9 +1353,9 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aReputationMgr_8h_html_a5d6355bb0de767f549aeb8f1e6481624"><div class="ttname"><a href="../../d3/d4e/ReputationMgr_8h.html#a5d6355bb0de767f549aeb8f1e6481624">RepListID</a></div><div class="ttdeci">uint32 RepListID</div><div class="ttdef"><b>Definition</b> ReputationMgr.h:39</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba39f8e900a11a6fc1fab3922978cc0dc1"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba39f8e900a11a6fc1fab3922978cc0dc1">SMSG_INITIALIZE_FACTIONS</a></div><div class="ttdeci">@ SMSG_INITIALIZE_FACTIONS</div><div class="ttdef"><b>Definition</b> Opcodes.h:320</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l06022">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00320">SMSG_INITIALIZE_FACTIONS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l06090">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00320">SMSG_INITIALIZE_FACTIONS</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11883">Player::SendInitialPacketsBeforeAddToMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11979">Player::SendInitialPacketsBeforeAddToMap()</a>.</p>
 
 </div>
 </div>
@@ -1407,7 +1407,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  210</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba29ca9a0dfb03be4b57b4b0f965667934"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba29ca9a0dfb03be4b57b4b0f965667934">SMSG_SET_FACTION_STANDING</a></div><div class="ttdeci">@ SMSG_SET_FACTION_STANDING</div><div class="ttdef"><b>Definition</b> Opcodes.h:322</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00137">ByteBuffer::put()</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l06022">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00322">SMSG_SET_FACTION_STANDING</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00330">ByteBuffer::wpos()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00137">ByteBuffer::put()</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l06090">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00322">SMSG_SET_FACTION_STANDING</a>, <a class="el" href="../../#l00044">FactionState::Standing</a>, and <a class="el" href="../../#l00330">ByteBuffer::wpos()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00247">SendStates()</a>, and <a class="el" href="../../#l00298">SetReputation()</a>.</p>
 
@@ -1435,7 +1435,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00149">_factions</a>, and <a class="el" href="../../#l00179">SendState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00892">WorldSession::HandlePlayerLoginFromDB()</a>, and <a class="el" href="../../#l01422">WorldSession::HandleSetFactionCheat()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00902">WorldSession::HandlePlayerLoginFromDB()</a>, and <a class="el" href="../../#l01479">WorldSession::HandleSetFactionCheat()</a>.</p>
 
 </div>
 </div>
@@ -1471,13 +1471,13 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  260</span>    data &lt;&lt; faction-&gt;ReputationListID;</div>
 <div class="line"><span class="lineno">  261</span>    <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
 <div class="line"><span class="lineno">  262</span>}</div>
-<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2033</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2043</div></div>
 <div class="ttc" id="aclassWorldSession_html_a6518fa6d76b730689eb44f2256af3726"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a6518fa6d76b730689eb44f2256af3726">WorldSession::PlayerLoading</a></div><div class="ttdeci">bool PlayerLoading() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:467</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba009d98c72797720afb0d09845a29292e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba009d98c72797720afb0d09845a29292e">SMSG_SET_FACTION_VISIBLE</a></div><div class="ttdeci">@ SMSG_SET_FACTION_VISIBLE</div><div class="ttdef"><b>Definition</b> Opcodes.h:321</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l02033">Player::GetSession()</a>, <a class="el" href="../../#l00467">WorldSession::PlayerLoading()</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l06022">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00321">SMSG_SET_FACTION_VISIBLE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l02043">Player::GetSession()</a>, <a class="el" href="../../#l00467">WorldSession::PlayerLoading()</a>, <a class="el" href="../../#l00043">FactionState::ReputationListID</a>, <a class="el" href="../../#l06090">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00321">SMSG_SET_FACTION_VISIBLE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00486">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00487">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -1514,24 +1514,24 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  520</span>{</div>
-<div class="line"><span class="lineno">  521</span>    <span class="comment">// not allow declare war to own faction, but it is at war from Hostile on like every other faction</span></div>
-<div class="line"><span class="lineno">  522</span>    <span class="keywordflow">if</span> (atWar &amp;&amp; (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca25a9227a2852b61f8f6977458a8901e9">FACTION_FLAG_PEACE_FORCED</a>)</div>
-<div class="line"><span class="lineno">  523</span>        &amp;&amp; <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#a946b8f7244fd22c4afcb26373ee61a13">ID</a>)) &gt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
-<div class="line"><span class="lineno">  524</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  525</span> </div>
-<div class="line"><span class="lineno">  526</span>    <span class="comment">// already set</span></div>
-<div class="line"><span class="lineno">  527</span>    <span class="keywordflow">if</span> (((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>) != 0) == atWar)</div>
-<div class="line"><span class="lineno">  528</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  529</span> </div>
-<div class="line"><span class="lineno">  530</span>    <span class="keywordflow">if</span> (atWar)</div>
-<div class="line"><span class="lineno">  531</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>;</div>
-<div class="line"><span class="lineno">  532</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  533</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp;= ~FACTION_FLAG_AT_WAR;</div>
+<div class="fragment"><div class="line"><span class="lineno">  525</span>{</div>
+<div class="line"><span class="lineno">  526</span>    <span class="comment">// not allow declare war to own faction, but it is at war from Hostile on like every other faction</span></div>
+<div class="line"><span class="lineno">  527</span>    <span class="keywordflow">if</span> (atWar &amp;&amp; (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca25a9227a2852b61f8f6977458a8901e9">FACTION_FLAG_PEACE_FORCED</a>)</div>
+<div class="line"><span class="lineno">  528</span>        &amp;&amp; <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#a946b8f7244fd22c4afcb26373ee61a13">ID</a>)) &gt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
+<div class="line"><span class="lineno">  529</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>    <span class="comment">// already set</span></div>
+<div class="line"><span class="lineno">  532</span>    <span class="keywordflow">if</span> (((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>) != 0) == atWar)</div>
+<div class="line"><span class="lineno">  533</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">  534</span> </div>
-<div class="line"><span class="lineno">  535</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  536</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  537</span>}</div>
+<div class="line"><span class="lineno">  535</span>    <span class="keywordflow">if</span> (atWar)</div>
+<div class="line"><span class="lineno">  536</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab533fbeed7847b02f72e23b47c22904a">FACTION_FLAG_AT_WAR</a>;</div>
+<div class="line"><span class="lineno">  537</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  538</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp;= ~FACTION_FLAG_AT_WAR;</div>
+<div class="line"><span class="lineno">  539</span> </div>
+<div class="line"><span class="lineno">  540</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  541</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  542</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164ca25a9227a2852b61f8f6977458a8901e9"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca25a9227a2852b61f8f6977458a8901e9">FACTION_FLAG_PEACE_FORCED</a></div><div class="ttdeci">@ FACTION_FLAG_PEACE_FORCED</div><div class="ttdef"><b>Definition</b> DBCEnums.h:311</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00308">FACTION_FLAG_AT_WAR</a>, <a class="el" href="../../#l00311">FACTION_FLAG_PEACE_FORCED</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00042">FactionState::ID</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
@@ -1563,22 +1563,26 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  507</span>{</div>
-<div class="line"><span class="lineno">  508</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(repListID);</div>
-<div class="line"><span class="lineno">  509</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
-<div class="line"><span class="lineno">  510</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  511</span> </div>
-<div class="line"><span class="lineno">  512</span>    <span class="comment">// always invisible or hidden faction can&#39;t change war state</span></div>
-<div class="line"><span class="lineno">  513</span>    <span class="keywordflow">if</span> (itr-&gt;second.Flags &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>))</div>
-<div class="line"><span class="lineno">  514</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  515</span> </div>
-<div class="line"><span class="lineno">  516</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, on);</div>
-<div class="line"><span class="lineno">  517</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  509</span>{</div>
+<div class="line"><span class="lineno">  510</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(repListID);</div>
+<div class="line"><span class="lineno">  511</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
+<div class="line"><span class="lineno">  512</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  513</span> </div>
+<div class="line"><span class="lineno">  514</span>    <span class="comment">// always invisible or hidden faction can&#39;t change war state</span></div>
+<div class="line"><span class="lineno">  515</span>    <span class="keywordflow">if</span> (itr-&gt;second.Flags &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>))</div>
+<div class="line"><span class="lineno">  516</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  517</span> </div>
+<div class="line"><span class="lineno">  518</span>    <span class="keywordflow">if</span> (!on &amp;&amp; (<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">IsInCombat</a>() || <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a89774eff29d5c2e692ac215fce6d138a">GetRank</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.AssertEntry(itr-&gt;second.ID)) &lt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>))</div>
+<div class="line"><span class="lineno">  519</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  520</span> </div>
+<div class="line"><span class="lineno">  521</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, on);</div>
+<div class="line"><span class="lineno">  522</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a></div><div class="ttdeci">@ FACTION_FLAG_INVISIBLE_FORCED</div><div class="ttdef"><b>Definition</b> DBCEnums.h:310</div></div>
+<div class="ttc" id="aclassUnit_html_af5e75d013dfa8a8b888d7714992e3f2a"><div class="ttname"><a href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">Unit::IsInCombat</a></div><div class="ttdeci">bool IsInCombat() const</div><div class="ttdef"><b>Definition</b> Unit.h:959</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00310">FACTION_FLAG_INVISIBLE_FORCED</a>, and <a class="el" href="../../#l00506">SetAtWar()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00310">FACTION_FLAG_INVISIBLE_FORCED</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l00959">Unit::IsInCombat()</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01410">WorldSession::HandleSetFactionAtWar()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, <a class="el" href="../../#l00506">SetAtWar()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, and <a class="el" href="../../#l00112">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01467">WorldSession::HandleSetFactionAtWar()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00143">TEST_F()</a>, and <a class="el" href="../../#l00250">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1615,23 +1619,23 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  549</span>{</div>
-<div class="line"><span class="lineno">  550</span>    <span class="comment">// always invisible or hidden faction can&#39;t be inactive</span></div>
-<div class="line"><span class="lineno">  551</span>    <span class="keywordflow">if</span> (inactive &amp;&amp; ((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>)) || !(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)))</div>
-<div class="line"><span class="lineno">  552</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  553</span> </div>
-<div class="line"><span class="lineno">  554</span>    <span class="comment">// already set</span></div>
-<div class="line"><span class="lineno">  555</span>    <span class="keywordflow">if</span> (((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>) != 0) == inactive)</div>
-<div class="line"><span class="lineno">  556</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  557</span> </div>
-<div class="line"><span class="lineno">  558</span>    <span class="keywordflow">if</span> (inactive)</div>
-<div class="line"><span class="lineno">  559</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>;</div>
-<div class="line"><span class="lineno">  560</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  561</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp;= ~FACTION_FLAG_INACTIVE;</div>
+<div class="fragment"><div class="line"><span class="lineno">  554</span>{</div>
+<div class="line"><span class="lineno">  555</span>    <span class="comment">// always invisible or hidden faction can&#39;t be inactive</span></div>
+<div class="line"><span class="lineno">  556</span>    <span class="keywordflow">if</span> (inactive &amp;&amp; ((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>)) || !(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)))</div>
+<div class="line"><span class="lineno">  557</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  558</span> </div>
+<div class="line"><span class="lineno">  559</span>    <span class="comment">// already set</span></div>
+<div class="line"><span class="lineno">  560</span>    <span class="keywordflow">if</span> (((faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>) != 0) == inactive)</div>
+<div class="line"><span class="lineno">  561</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">  562</span> </div>
-<div class="line"><span class="lineno">  563</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  564</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  565</span>}</div>
+<div class="line"><span class="lineno">  563</span>    <span class="keywordflow">if</span> (inactive)</div>
+<div class="line"><span class="lineno">  564</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca130d2ccab5717b7d75fc58e6267e047f">FACTION_FLAG_INACTIVE</a>;</div>
+<div class="line"><span class="lineno">  565</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  566</span>        faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp;= ~FACTION_FLAG_INACTIVE;</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  569</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  570</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00312">FACTION_FLAG_INACTIVE</a>, <a class="el" href="../../#l00310">FACTION_FLAG_INVISIBLE_FORCED</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, and <a class="el" href="../../#l00046">FactionState::needSend</a>.</p>
 
@@ -1662,17 +1666,17 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  540</span>{</div>
-<div class="line"><span class="lineno">  541</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(repListID);</div>
-<div class="line"><span class="lineno">  542</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
-<div class="line"><span class="lineno">  543</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  544</span> </div>
-<div class="line"><span class="lineno">  545</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">SetInactive</a>(&amp;itr-&gt;second, on);</div>
-<div class="line"><span class="lineno">  546</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  545</span>{</div>
+<div class="line"><span class="lineno">  546</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(repListID);</div>
+<div class="line"><span class="lineno">  547</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
+<div class="line"><span class="lineno">  548</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  549</span> </div>
+<div class="line"><span class="lineno">  550</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#af67314d7007c3b81130dd1e47c479d7d">SetInactive</a>(&amp;itr-&gt;second, on);</div>
+<div class="line"><span class="lineno">  551</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, and <a class="el" href="../../#l00539">SetInactive()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, and <a class="el" href="../../#l00544">SetInactive()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01463">WorldSession::HandleSetFactionInactiveOpcode()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, and <a class="el" href="../../#l00539">SetInactive()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01520">WorldSession::HandleSetFactionInactiveOpcode()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, and <a class="el" href="../../#l00544">SetInactive()</a>.</p>
 
 </div>
 </div>
@@ -1766,35 +1770,36 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  430</span>            itr-&gt;second.needSend = <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  431</span>            itr-&gt;second.needSave = <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  432</span> </div>
-<div class="line"><span class="lineno">  433</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(&amp;itr-&gt;second);</div>
-<div class="line"><span class="lineno">  434</span> </div>
-<div class="line"><span class="lineno">  435</span>            <span class="keywordflow">if</span> (new_rank &lt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
-<div class="line"><span class="lineno">  436</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  437</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (new_rank &gt; old_rank)</div>
-<div class="line"><span class="lineno">  438</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  439</span> </div>
-<div class="line"><span class="lineno">  440</span>            <span class="keywordflow">if</span> (new_rank &gt; old_rank)</div>
-<div class="line"><span class="lineno">  441</span>                <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#ac45cfd285d11d13b1795e72aedb6fc70">_sendFactionIncreased</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  442</span> </div>
-<div class="line"><span class="lineno">  443</span>            <span class="keywordflow">if</span> (new_rank != old_rank)</div>
-<div class="line"><span class="lineno">  444</span>            {</div>
-<div class="line"><span class="lineno">  445</span>                <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnPlayerReputationRankChange(<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>, factionEntry-&gt;ID, new_rank, old_rank, <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#ac45cfd285d11d13b1795e72aedb6fc70">_sendFactionIncreased</a>);</div>
-<div class="line"><span class="lineno">  446</span>            }</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">UpdateRankCounters</a>(old_rank, new_rank);</div>
-<div class="line"><span class="lineno">  449</span> </div>
-<div class="line"><span class="lineno">  450</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a027311c87a87395ab2c6950d17cbf5cb">ReputationChanged</a>(factionEntry);</div>
-<div class="line"><span class="lineno">  451</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ab020c6d8016b0b9d935e9274de3c340b">ACHIEVEMENT_CRITERIA_TYPE_KNOWN_FACTIONS</a>, factionEntry-&gt;ID);</div>
-<div class="line"><span class="lineno">  452</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a8eae71e3b27fc8724e5594b94a3e4b45">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</a>, factionEntry-&gt;ID);</div>
-<div class="line"><span class="lineno">  453</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a5f6121dfd98f161b0cd16e7d4fbf8e80">ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</a>, factionEntry-&gt;ID);</div>
-<div class="line"><span class="lineno">  454</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a7954db249829af829a878c9f10ebd1ab">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</a>, factionEntry-&gt;ID);</div>
-<div class="line"><span class="lineno">  455</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae0d2f77b5865460db0587dd3c7b34554">ACHIEVEMENT_CRITERIA_TYPE_GAIN_HONORED_REPUTATION</a>, factionEntry-&gt;ID);</div>
-<div class="line"><span class="lineno">  456</span> </div>
-<div class="line"><span class="lineno">  457</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  458</span>        }</div>
-<div class="line"><span class="lineno">  459</span>    }</div>
-<div class="line"><span class="lineno">  460</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  461</span>}</div>
+<div class="line"><span class="lineno">  433</span>            <span class="comment">// The client shows the faction when it gets the standing, and then reports its rank only once</span></div>
+<div class="line"><span class="lineno">  434</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(&amp;itr-&gt;second, (itr-&gt;second.Flags &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>) != 0);</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>            <span class="keywordflow">if</span> (new_rank &lt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aff96310778ab5e0cc2fc2eee4f04c3fd">REP_HOSTILE</a>)</div>
+<div class="line"><span class="lineno">  437</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  438</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (new_rank &gt; old_rank)</div>
+<div class="line"><span class="lineno">  439</span>                <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a58f870fddc369974199f4cc8305cad74">SetAtWar</a>(&amp;itr-&gt;second, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  440</span> </div>
+<div class="line"><span class="lineno">  441</span>            <span class="keywordflow">if</span> (new_rank &gt; old_rank)</div>
+<div class="line"><span class="lineno">  442</span>                <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#ac45cfd285d11d13b1795e72aedb6fc70">_sendFactionIncreased</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  443</span> </div>
+<div class="line"><span class="lineno">  444</span>            <span class="keywordflow">if</span> (new_rank != old_rank)</div>
+<div class="line"><span class="lineno">  445</span>            {</div>
+<div class="line"><span class="lineno">  446</span>                <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnPlayerReputationRankChange(<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>, factionEntry-&gt;ID, new_rank, old_rank, <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#ac45cfd285d11d13b1795e72aedb6fc70">_sendFactionIncreased</a>);</div>
+<div class="line"><span class="lineno">  447</span>            }</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#aecaa4f3087e210298c64e4f745eb1377">UpdateRankCounters</a>(old_rank, new_rank);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a027311c87a87395ab2c6950d17cbf5cb">ReputationChanged</a>(factionEntry);</div>
+<div class="line"><span class="lineno">  452</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ab020c6d8016b0b9d935e9274de3c340b">ACHIEVEMENT_CRITERIA_TYPE_KNOWN_FACTIONS</a>, factionEntry-&gt;ID);</div>
+<div class="line"><span class="lineno">  453</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a8eae71e3b27fc8724e5594b94a3e4b45">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</a>, factionEntry-&gt;ID);</div>
+<div class="line"><span class="lineno">  454</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a5f6121dfd98f161b0cd16e7d4fbf8e80">ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</a>, factionEntry-&gt;ID);</div>
+<div class="line"><span class="lineno">  455</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a7954db249829af829a878c9f10ebd1ab">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</a>, factionEntry-&gt;ID);</div>
+<div class="line"><span class="lineno">  456</span>            <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae0d2f77b5865460db0587dd3c7b34554">ACHIEVEMENT_CRITERIA_TYPE_GAIN_HONORED_REPUTATION</a>, factionEntry-&gt;ID);</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  459</span>        }</div>
+<div class="line"><span class="lineno">  460</span>    }</div>
+<div class="line"><span class="lineno">  461</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  462</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a5f6121dfd98f161b0cd16e7d4fbf8e80"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a5f6121dfd98f161b0cd16e7d4fbf8e80">ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</div><div class="ttdef"><b>Definition</b> DBCEnums.h:161</div></div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a7954db249829af829a878c9f10ebd1ab"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a7954db249829af829a878c9f10ebd1ab">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</div><div class="ttdef"><b>Definition</b> DBCEnums.h:195</div></div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a8eae71e3b27fc8724e5594b94a3e4b45"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a8eae71e3b27fc8724e5594b94a3e4b45">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</div><div class="ttdef"><b>Definition</b> DBCEnums.h:160</div></div>
@@ -1803,13 +1808,13 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:773</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0ab9489897fbe12ae9d2de3df9f35600bc"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0ab9489897fbe12ae9d2de3df9f35600bc">RATE_REPUTATION_GAIN</a></div><div class="ttdeci">@ RATE_REPUTATION_GAIN</div><div class="ttdef"><b>Definition</b> WorldConfig.h:471</div></div>
 <div class="ttc" id="aclassPlayer_html_a027311c87a87395ab2c6950d17cbf5cb"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a027311c87a87395ab2c6950d17cbf5cb">Player::ReputationChanged</a></div><div class="ttdeci">void ReputationChanged(FactionEntry const *factionEntry)</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:2367</div></div>
-<div class="ttc" id="aclassPlayer_html_a04bc54fb5b9161aa37fc07524af92634"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">Player::UpdateAchievementCriteria</a></div><div class="ttdeci">void UpdateAchievementCriteria(AchievementCriteriaTypes type, uint32 miscValue1=0, uint32 miscValue2=0, Unit *unit=nullptr)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:2371</div></div>
+<div class="ttc" id="aclassPlayer_html_a04bc54fb5b9161aa37fc07524af92634"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">Player::UpdateAchievementCriteria</a></div><div class="ttdeci">void UpdateAchievementCriteria(AchievementCriteriaTypes type, uint32 miscValue1=0, uint32 miscValue2=0, Unit *unit=nullptr)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:2417</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a93b3d69fba645e49347825678c8f23f4"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a93b3d69fba645e49347825678c8f23f4">ReputationMgr::ReputationRankToStanding</a></div><div class="ttdeci">static int32 ReputationRankToStanding(ReputationRank rank)</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:45</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:337</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:336</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00161">ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</a>, <a class="el" href="../../#l00196">ACHIEVEMENT_CRITERIA_TYPE_GAIN_HONORED_REPUTATION</a>, <a class="el" href="../../#l00160">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</a>, <a class="el" href="../../#l00195">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</a>, <a class="el" href="../../#l00197">ACHIEVEMENT_CRITERIA_TYPE_KNOWN_FACTIONS</a>, <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00944">FactionEntry::ID</a>, <a class="el" href="../../#l00471">RATE_REPUTATION_GAIN</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00068">Reputation_Bottom</a>, <a class="el" href="../../#l00067">Reputation_Cap</a>, <a class="el" href="../../#l02367">Player::ReputationChanged()</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00045">ReputationRankToStanding()</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, <a class="el" href="../../#l00506">SetAtWar()</a>, <a class="el" href="../../#l00463">SetVisible()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, <a class="el" href="../../#l00337">sWorld</a>, <a class="el" href="../../#l02371">Player::UpdateAchievementCriteria()</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00155">_sendFactionIncreased</a>, <a class="el" href="../../#l00161">ACHIEVEMENT_CRITERIA_TYPE_GAIN_EXALTED_REPUTATION</a>, <a class="el" href="../../#l00196">ACHIEVEMENT_CRITERIA_TYPE_GAIN_HONORED_REPUTATION</a>, <a class="el" href="../../#l00160">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REPUTATION</a>, <a class="el" href="../../#l00195">ACHIEVEMENT_CRITERIA_TYPE_GAIN_REVERED_REPUTATION</a>, <a class="el" href="../../#l00197">ACHIEVEMENT_CRITERIA_TYPE_KNOWN_FACTIONS</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00957">FactionEntry::ID</a>, <a class="el" href="../../#l00471">RATE_REPUTATION_GAIN</a>, <a class="el" href="../../#l00158">REP_HOSTILE</a>, <a class="el" href="../../#l00068">Reputation_Bottom</a>, <a class="el" href="../../#l00067">Reputation_Cap</a>, <a class="el" href="../../#l02367">Player::ReputationChanged()</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00045">ReputationRankToStanding()</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00464">SetVisible()</a>, <a class="el" href="../../#l00773">sScriptMgr</a>, <a class="el" href="../../#l00336">sWorld</a>, <a class="el" href="../../#l02417">Player::UpdateAchievementCriteria()</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00892">WorldSession::HandlePlayerLoginFromDB()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, <a class="el" href="../../#l00112">TEST_F()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00731">modify_commandscript::HandleModifyRepCommand()</a>, <a class="el" href="../../#l00902">WorldSession::HandlePlayerLoginFromDB()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, <a class="el" href="../../#l00143">TEST_F()</a>, <a class="el" href="../../#l00250">TEST_F()</a>, and <a class="el" href="../../#l00196">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1852,7 +1857,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00113">SetReputation()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02665">spell_gen_oracle_wolvar_reputation::HandleDummy()</a>, <a class="el" href="../../#l00113">SetReputation()</a>, and <a class="el" href="../../#l16346">Player::SetReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02632">spell_gen_oracle_wolvar_reputation::HandleDummy()</a>, <a class="el" href="../../#l00113">SetReputation()</a>, and <a class="el" href="../../#l16494">Player::SetReputation()</a>.</p>
 
 </div>
 </div>
@@ -1989,15 +1994,15 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  378</span>    <span class="keywordflow">return</span> res;</div>
 <div class="line"><span class="lineno">  379</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a7610697e1175bfdb17c7d746e244164cab74d205840ac342931fb5f862d825aa4"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab74d205840ac342931fb5f862d825aa4">FACTION_FLAG_SPECIAL</a></div><div class="ttdeci">@ FACTION_FLAG_SPECIAL</div><div class="ttdef"><b>Definition</b> DBCEnums.h:314</div></div>
-<div class="ttc" id="aDBCStores_8cpp_html_af00952046ad30fb52804f21bcf62d8c9"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#af00952046ad30fb52804f21bcf62d8c9">GetFactionTeamList</a></div><div class="ttdeci">SimpleFactionsList const * GetFactionTeamList(uint32 faction)</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:673</div></div>
+<div class="ttc" id="aDBCStores_8cpp_html_af00952046ad30fb52804f21bcf62d8c9"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#af00952046ad30fb52804f21bcf62d8c9">GetFactionTeamList</a></div><div class="ttdeci">SimpleFactionsList const * GetFactionTeamList(uint32 faction)</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:692</div></div>
 <div class="ttc" id="aDBCStores_8h_html_a1eb137e3fb7e38599557bf7ce7c8a981"><div class="ttname"><a href="../../d2/df6/DBCStores_8h.html#a1eb137e3fb7e38599557bf7ce7c8a981">SimpleFactionsList</a></div><div class="ttdeci">std::list&lt; uint32 &gt; SimpleFactionsList</div><div class="ttdef"><b>Definition</b> DBCStores.h:28</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1806</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1809</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_afac307c17fe23879738ebb77d43ad4b7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#afac307c17fe23879738ebb77d43ad4b7">MAX_SPILLOVER_FACTIONS</a></div><div class="ttdeci">#define MAX_SPILLOVER_FACTIONS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:235</div></div>
-<div class="ttc" id="aclassPlayer_html_ac3ed608b721a2bea2b86a62995e7622a"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac3ed608b721a2bea2b86a62995e7622a">Player::GetReputationRank</a></div><div class="ttdeci">ReputationRank GetReputationRank(uint32 faction_id) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6216</div></div>
+<div class="ttc" id="aclassPlayer_html_ac3ed608b721a2bea2b86a62995e7622a"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac3ed608b721a2bea2b86a62995e7622a">Player::GetReputationRank</a></div><div class="ttdeci">ReputationRank GetReputationRank(uint32 faction_id) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6290</div></div>
 <div class="ttc" id="aclassReputationMgr_html_a70ef6efe36480b64a639a1a016ee6b6b"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a70ef6efe36480b64a639a1a016ee6b6b">ReputationMgr::SetOneFactionReputation</a></div><div class="ttdeci">bool SetOneFactionReputation(FactionEntry const *factionEntry, float standing, bool incremental, Optional&lt; ReputationRank &gt; repMaxCap={ })</div><div class="ttdoc">Public for chat command needs.</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:381</div></div>
 <div class="ttc" id="astructRepSpilloverTemplate_html"><div class="ttname"><a href="../../d7/db1/structRepSpilloverTemplate.html">RepSpilloverTemplate</a></div><div class="ttdef"><b>Definition</b> ObjectMgr.h:590</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00314">FACTION_FLAG_SPECIAL</a>, <a class="el" href="../../#l00673">GetFactionTeamList()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l06216">Player::GetReputationRank()</a>, <a class="el" href="../../#l00944">FactionEntry::ID</a>, <a class="el" href="../../#l00235">MAX_SPILLOVER_FACTIONS</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l01806">sObjectMgr</a>, <a class="el" href="../../#l00952">FactionEntry::spilloverRateOut</a>, and <a class="el" href="../../#l00950">FactionEntry::team</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00314">FACTION_FLAG_SPECIAL</a>, <a class="el" href="../../#l00692">GetFactionTeamList()</a>, <a class="el" href="../../#l00126">GetRank()</a>, <a class="el" href="../../#l06290">Player::GetReputationRank()</a>, <a class="el" href="../../#l00957">FactionEntry::ID</a>, <a class="el" href="../../#l00235">MAX_SPILLOVER_FACTIONS</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>, <a class="el" href="../../#l01809">sObjectMgr</a>, <a class="el" href="../../#l00965">FactionEntry::spilloverRateOut</a>, and <a class="el" href="../../#l00963">FactionEntry::team</a>.</p>
 
 </div>
 </div>
@@ -2016,23 +2021,23 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  475</span>{</div>
-<div class="line"><span class="lineno">  476</span>    <span class="keywordflow">if</span> (factionEntry-&gt;reputationListID &lt; 0)</div>
-<div class="line"><span class="lineno">  477</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  478</span> </div>
-<div class="line"><span class="lineno">  479</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(factionEntry-&gt;reputationListID);</div>
-<div class="line"><span class="lineno">  480</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
-<div class="line"><span class="lineno">  481</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  482</span> </div>
-<div class="line"><span class="lineno">  483</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(&amp;itr-&gt;second);</div>
-<div class="line"><span class="lineno">  484</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  476</span>{</div>
+<div class="line"><span class="lineno">  477</span>    <span class="keywordflow">if</span> (factionEntry-&gt;reputationListID &lt; 0)</div>
+<div class="line"><span class="lineno">  478</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  479</span> </div>
+<div class="line"><span class="lineno">  480</span>    FactionStateList::iterator itr = <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.find(factionEntry-&gt;reputationListID);</div>
+<div class="line"><span class="lineno">  481</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa1771208a72c53e3700357e75aca4108">_factions</a>.end())</div>
+<div class="line"><span class="lineno">  482</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  483</span> </div>
+<div class="line"><span class="lineno">  484</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(&amp;itr-&gt;second);</div>
+<div class="line"><span class="lineno">  485</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00945">FactionEntry::reputationListID</a>, and <a class="el" href="../../#l00463">SetVisible()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00149">_factions</a>, <a class="el" href="../../#l00958">FactionEntry::reputationListID</a>, and <a class="el" href="../../#l00464">SetVisible()</a>.</p>
 
 </div>
 </div>
-<a id="af9da8affdfa257988cb8b4783b1b9db9" name="af9da8affdfa257988cb8b4783b1b9db9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af9da8affdfa257988cb8b4783b1b9db9">&#9670;&#160;</a></span>SetVisible() <span class="overload">[2/3]</span></h2>
+<a id="a1d11fdc5d8cb06a7bbd0e21493eeca38" name="a1d11fdc5d8cb06a7bbd0e21493eeca38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d11fdc5d8cb06a7bbd0e21493eeca38">&#9670;&#160;</a></span>SetVisible() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2044,8 +2049,18 @@ Private Attributes</h2></td></tr>
           <td class="memname">void ReputationMgr::SetVisible </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="../../d2/d48/structFactionState.html">FactionState</a> *&#160;</td>
-          <td class="paramname"><em>faction</em></td><td>)</td>
+          <td class="paramname"><em>faction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>sendPacket</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -2054,24 +2069,25 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  487</span>{</div>
-<div class="line"><span class="lineno">  488</span>    <span class="comment">// always invisible or hidden faction can&#39;t be make visible</span></div>
-<div class="line"><span class="lineno">  489</span>    <span class="comment">// except if faction has FACTION_FLAG_SPECIAL</span></div>
-<div class="line"><span class="lineno">  490</span>    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>) &amp;&amp; !(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab74d205840ac342931fb5f862d825aa4">FACTION_FLAG_SPECIAL</a>))</div>
-<div class="line"><span class="lineno">  491</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  492</span> </div>
-<div class="line"><span class="lineno">  493</span>    <span class="comment">// already set</span></div>
-<div class="line"><span class="lineno">  494</span>    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
-<div class="line"><span class="lineno">  495</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  496</span> </div>
-<div class="line"><span class="lineno">  497</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>;</div>
-<div class="line"><span class="lineno">  498</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  499</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  500</span> </div>
-<div class="line"><span class="lineno">  501</span>    ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a280ebed9e395766fdc239e3c3472b221">_visibleFactionCount</a>;</div>
-<div class="line"><span class="lineno">  502</span> </div>
-<div class="line"><span class="lineno">  503</span>    <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a2a28399275abe81081862944af7fef3a">SendVisible</a>(faction);</div>
-<div class="line"><span class="lineno">  504</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  488</span>{</div>
+<div class="line"><span class="lineno">  489</span>    <span class="comment">// always invisible or hidden faction can&#39;t be make visible</span></div>
+<div class="line"><span class="lineno">  490</span>    <span class="comment">// except if faction has FACTION_FLAG_SPECIAL</span></div>
+<div class="line"><span class="lineno">  491</span>    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; (<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca6c06b920a3bf968aa5ad6974c7d32f34">FACTION_FLAG_INVISIBLE_FORCED</a> | <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164ca9c232bf8f0a7262392568f28b30b1266">FACTION_FLAG_HIDDEN</a>) &amp;&amp; !(faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164cab74d205840ac342931fb5f862d825aa4">FACTION_FLAG_SPECIAL</a>))</div>
+<div class="line"><span class="lineno">  492</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>    <span class="comment">// already set</span></div>
+<div class="line"><span class="lineno">  495</span>    <span class="keywordflow">if</span> (faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> &amp; <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>)</div>
+<div class="line"><span class="lineno">  496</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  497</span> </div>
+<div class="line"><span class="lineno">  498</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#abf9c2701e766951e5a211bf6bf85b175">Flags</a> |= <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a7610697e1175bfdb17c7d746e244164caad5d4e0bf07462c5bd4c2b560a38a681">FACTION_FLAG_VISIBLE</a>;</div>
+<div class="line"><span class="lineno">  499</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#ab8692e4433db81f9d3e0f96f8f930a8f">needSend</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  500</span>    faction-&gt;<a class="code hl_variable" href="../../d2/d48/structFactionState.html#aae888b1bf10f654ee212f3d687c111e9">needSave</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  501</span> </div>
+<div class="line"><span class="lineno">  502</span>    ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a280ebed9e395766fdc239e3c3472b221">_visibleFactionCount</a>;</div>
+<div class="line"><span class="lineno">  503</span> </div>
+<div class="line"><span class="lineno">  504</span>    <span class="keywordflow">if</span> (sendPacket)</div>
+<div class="line"><span class="lineno">  505</span>        <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a2a28399275abe81081862944af7fef3a">SendVisible</a>(faction);</div>
+<div class="line"><span class="lineno">  506</span>}</div>
 <div class="ttc" id="aclassReputationMgr_html_a2a28399275abe81081862944af7fef3a"><div class="ttname"><a href="../../dd/db3/classReputationMgr.html#a2a28399275abe81081862944af7fef3a">ReputationMgr::SendVisible</a></div><div class="ttdeci">void SendVisible(FactionState const *faction) const</div><div class="ttdef"><b>Definition</b> ReputationMgr.cpp:253</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00151">_visibleFactionCount</a>, <a class="el" href="../../#l00309">FACTION_FLAG_HIDDEN</a>, <a class="el" href="../../#l00310">FACTION_FLAG_INVISIBLE_FORCED</a>, <a class="el" href="../../#l00314">FACTION_FLAG_SPECIAL</a>, <a class="el" href="../../#l00307">FACTION_FLAG_VISIBLE</a>, <a class="el" href="../../#l00045">FactionState::Flags</a>, <a class="el" href="../../#l00047">FactionState::needSave</a>, <a class="el" href="../../#l00046">FactionState::needSend</a>, and <a class="el" href="../../#l00253">SendVisible()</a>.</p>
@@ -2093,19 +2109,19 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  464</span>{</div>
-<div class="line"><span class="lineno">  465</span>    <span class="keywordflow">if</span> (!factionTemplateEntry-&gt;faction)</div>
-<div class="line"><span class="lineno">  466</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  467</span> </div>
-<div class="line"><span class="lineno">  468</span>    <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* factionEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.LookupEntry(factionTemplateEntry-&gt;faction))</div>
-<div class="line"><span class="lineno">  469</span>        <span class="comment">// Never show factions of the opposing team</span></div>
-<div class="line"><span class="lineno">  470</span>        <span class="keywordflow">if</span> (!(factionEntry-&gt;BaseRepRaceMask[1] &amp; <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a9819c2f13647afe6ac172fb5313cfd83">getRaceMask</a>() &amp;&amp; factionEntry-&gt;BaseRepValue[1] == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa7f0691fbc9758e8170967df0093aaf8">Reputation_Bottom</a>))</div>
-<div class="line"><span class="lineno">  471</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(factionEntry);</div>
-<div class="line"><span class="lineno">  472</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  465</span>{</div>
+<div class="line"><span class="lineno">  466</span>    <span class="keywordflow">if</span> (!factionTemplateEntry-&gt;faction)</div>
+<div class="line"><span class="lineno">  467</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  468</span> </div>
+<div class="line"><span class="lineno">  469</span>    <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../de/d14/structFactionEntry.html">FactionEntry</a> <span class="keyword">const</span>* factionEntry = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.LookupEntry(factionTemplateEntry-&gt;faction))</div>
+<div class="line"><span class="lineno">  470</span>        <span class="comment">// Never show factions of the opposing team</span></div>
+<div class="line"><span class="lineno">  471</span>        <span class="keywordflow">if</span> (!(factionEntry-&gt;BaseRepRaceMask[1] &amp; <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#af333657754a88e02bcd0a5a0ca5059c1">_player</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a9819c2f13647afe6ac172fb5313cfd83">getRaceMask</a>() &amp;&amp; factionEntry-&gt;BaseRepValue[1] == <a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#aa7f0691fbc9758e8170967df0093aaf8">Reputation_Bottom</a>))</div>
+<div class="line"><span class="lineno">  472</span>            <a class="code hl_function" href="../../dd/db3/classReputationMgr.html#a1c217a2d0b1f4f1079f9353294a37170">SetVisible</a>(factionEntry);</div>
+<div class="line"><span class="lineno">  473</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00977">FactionTemplateEntry::faction</a>, <a class="el" href="../../#l00853">Unit::getRaceMask()</a>, <a class="el" href="../../#l00068">Reputation_Bottom</a>, <a class="el" href="../../#l00463">SetVisible()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00148">_player</a>, <a class="el" href="../../#l00990">FactionTemplateEntry::faction</a>, <a class="el" href="../../#l00854">Unit::getRaceMask()</a>, <a class="el" href="../../#l00068">Reputation_Bottom</a>, <a class="el" href="../../#l00464">SetVisible()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a0fff35395ba871f73cf11434790780d7">sFactionStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00525">Player::AddQuest()</a>, <a class="el" href="../../#l00139">WorldSession::HandleGossipHelloOpcode()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00474">SetVisible()</a>, and <a class="el" href="../../#l00463">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00525">Player::AddQuest()</a>, <a class="el" href="../../#l00139">WorldSession::HandleGossipHelloOpcode()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00475">SetVisible()</a>, and <a class="el" href="../../#l00464">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -2142,28 +2158,28 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  655</span>{</div>
-<div class="line"><span class="lineno">  656</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>)</div>
-<div class="line"><span class="lineno">  657</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9239092547e4d414ac9acb0efbc9175b">_exaltedFactionCount</a>;</div>
-<div class="line"><span class="lineno">  658</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9">REP_REVERED</a>)</div>
-<div class="line"><span class="lineno">  659</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9ae73ca846cc87d0af038414f76af880">_reveredFactionCount</a>;</div>
-<div class="line"><span class="lineno">  660</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703">REP_HONORED</a>)</div>
-<div class="line"><span class="lineno">  661</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a0e862045f71f48fa0b3a921be0ffd1be">_honoredFactionCount</a>;</div>
-<div class="line"><span class="lineno">  662</span> </div>
-<div class="line"><span class="lineno">  663</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>)</div>
-<div class="line"><span class="lineno">  664</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9239092547e4d414ac9acb0efbc9175b">_exaltedFactionCount</a>;</div>
-<div class="line"><span class="lineno">  665</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9">REP_REVERED</a>)</div>
-<div class="line"><span class="lineno">  666</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9ae73ca846cc87d0af038414f76af880">_reveredFactionCount</a>;</div>
-<div class="line"><span class="lineno">  667</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703">REP_HONORED</a>)</div>
-<div class="line"><span class="lineno">  668</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a0e862045f71f48fa0b3a921be0ffd1be">_honoredFactionCount</a>;</div>
-<div class="line"><span class="lineno">  669</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  660</span>{</div>
+<div class="line"><span class="lineno">  661</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>)</div>
+<div class="line"><span class="lineno">  662</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9239092547e4d414ac9acb0efbc9175b">_exaltedFactionCount</a>;</div>
+<div class="line"><span class="lineno">  663</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9">REP_REVERED</a>)</div>
+<div class="line"><span class="lineno">  664</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9ae73ca846cc87d0af038414f76af880">_reveredFactionCount</a>;</div>
+<div class="line"><span class="lineno">  665</span>    <span class="keywordflow">if</span> (old_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703">REP_HONORED</a>)</div>
+<div class="line"><span class="lineno">  666</span>        --<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a0e862045f71f48fa0b3a921be0ffd1be">_honoredFactionCount</a>;</div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a>)</div>
+<div class="line"><span class="lineno">  669</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9239092547e4d414ac9acb0efbc9175b">_exaltedFactionCount</a>;</div>
+<div class="line"><span class="lineno">  670</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9">REP_REVERED</a>)</div>
+<div class="line"><span class="lineno">  671</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a9ae73ca846cc87d0af038414f76af880">_reveredFactionCount</a>;</div>
+<div class="line"><span class="lineno">  672</span>    <span class="keywordflow">if</span> (new_rank &gt;= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703">REP_HONORED</a>)</div>
+<div class="line"><span class="lineno">  673</span>        ++<a class="code hl_variable" href="../../dd/db3/classReputationMgr.html#a0e862045f71f48fa0b3a921be0ffd1be">_honoredFactionCount</a>;</div>
+<div class="line"><span class="lineno">  674</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a6ba68d52ec3f68805fedecca8551fb7f">REP_EXALTED</a></div><div class="ttdeci">@ REP_EXALTED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:164</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03a93f70c5112655c4fe37570880b3af703">REP_HONORED</a></div><div class="ttdeci">@ REP_HONORED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:162</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa8feab79004a7795346184a5e6140f03aaac79934a86e4b02219a1e9db02a03f9">REP_REVERED</a></div><div class="ttdeci">@ REP_REVERED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:163</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00154">_exaltedFactionCount</a>, <a class="el" href="../../#l00152">_honoredFactionCount</a>, <a class="el" href="../../#l00153">_reveredFactionCount</a>, <a class="el" href="../../#l00164">REP_EXALTED</a>, <a class="el" href="../../#l00162">REP_HONORED</a>, and <a class="el" href="../../#l00163">REP_REVERED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
 
 </div>
 </div>
@@ -2188,7 +2204,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00077">GetExaltedFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00077">GetExaltedFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
 </div>
 </div>
@@ -2212,7 +2228,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00086">GetState()</a>, <a class="el" href="../../#l00079">GetStateList()</a>, <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00567">LoadFromDB()</a>, <a class="el" href="../../#l00631">SaveToDB()</a>, <a class="el" href="../../#l00212">SendInitialReputations()</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00247">SendStates()</a>, <a class="el" href="../../#l00506">SetAtWar()</a>, <a class="el" href="../../#l00539">SetInactive()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00474">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00086">GetState()</a>, <a class="el" href="../../#l00079">GetStateList()</a>, <a class="el" href="../../#l00264">Initialize()</a>, <a class="el" href="../../#l00572">LoadFromDB()</a>, <a class="el" href="../../#l00636">SaveToDB()</a>, <a class="el" href="../../#l00212">SendInitialReputations()</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00247">SendStates()</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00544">SetInactive()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00475">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -2260,7 +2276,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00075">GetHonoredFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00075">GetHonoredFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
 </div>
 </div>
@@ -2284,7 +2300,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00146">GetDefaultStateFlags()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, <a class="el" href="../../#l00631">SaveToDB()</a>, <a class="el" href="../../#l00166">SendForceReactions()</a>, <a class="el" href="../../#l00212">SendInitialReputations()</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00253">SendVisible()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00463">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00092">GetBaseReputation()</a>, <a class="el" href="../../#l00146">GetDefaultStateFlags()</a>, <a class="el" href="../../#l00079">GetReputation()</a>, <a class="el" href="../../#l00056">IsAtWar()</a>, <a class="el" href="../../#l00636">SaveToDB()</a>, <a class="el" href="../../#l00166">SendForceReactions()</a>, <a class="el" href="../../#l00212">SendInitialReputations()</a>, <a class="el" href="../../#l00179">SendState()</a>, <a class="el" href="../../#l00253">SendVisible()</a>, <a class="el" href="../../#l00508">SetAtWar()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, <a class="el" href="../../#l00298">SetReputation()</a>, and <a class="el" href="../../#l00464">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -2308,7 +2324,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00076">GetReveredFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00654">UpdateRankCounters()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00076">GetReveredFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00659">UpdateRankCounters()</a>.</p>
 
 </div>
 </div>
@@ -2356,7 +2372,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00074">GetVisibleFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00486">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00074">GetVisibleFactionCount()</a>, <a class="el" href="../../#l00264">Initialize()</a>, and <a class="el" href="../../#l00487">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -2404,7 +2420,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00045">ReputationRankToStanding()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, and <a class="el" href="../../#l00463">SetVisible()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00045">ReputationRankToStanding()</a>, <a class="el" href="../../#l00381">SetOneFactionReputation()</a>, and <a class="el" href="../../#l00464">SetVisible()</a>.</p>
 
 </div>
 </div>
@@ -2428,7 +2444,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l05071">ObjectMgr::LoadQuests()</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05073">ObjectMgr::LoadQuests()</a>, <a class="el" href="../../#l00033">ReputationToRank()</a>, and <a class="el" href="../../#l00381">SetOneFactionReputation()</a>.</p>
 
 </div>
 </div>
@@ -2442,7 +2458,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/db3/classReputationMgr.html">ReputationMgr</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:26:11 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

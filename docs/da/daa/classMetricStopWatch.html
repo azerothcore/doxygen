@@ -127,6 +127,8 @@ Public Member Functions</h2></td></tr>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a3af6d8a1a621f5e39b2d691ffbe2375c" id="r_a3af6d8a1a621f5e39b2d691ffbe2375c"><td class="memItemLeft" align="right" valign="top">LoggerType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">_logger</a></td></tr>
 <tr class="separator:a3af6d8a1a621f5e39b2d691ffbe2375c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af98567295b6416f6576772cab0a8a8f8" id="r_af98567295b6416f6576772cab0a8a8f8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/classMetricStopWatch.html#af98567295b6416f6576772cab0a8a8f8">_enabled</a></td></tr>
+<tr class="separator:af98567295b6416f6576772cab0a8a8f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74ad62e26a4f6598c76ca5c2d928d3a2" id="r_a74ad62e26a4f6598c76ca5c2d928d3a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">_startTime</a></td></tr>
 <tr class="separator:a74ad62e26a4f6598c76ca5c2d928d3a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -158,15 +160,17 @@ template&lt;typename LoggerType &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  140</span>                                             :</div>
-<div class="line"><span class="lineno">  141</span>        <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">_logger</a>(std::forward&lt;LoggerType&gt;(loggerFunc)),</div>
-<div class="line"><span class="lineno">  142</span>        <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">_startTime</a>(<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled() ? std::chrono::steady_clock::now() : <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a>())</div>
-<div class="line"><span class="lineno">  143</span>    {</div>
-<div class="line"><span class="lineno">  144</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  164</span>                                             :</div>
+<div class="line"><span class="lineno">  165</span>        <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">_logger</a>(std::forward&lt;LoggerType&gt;(loggerFunc)),</div>
+<div class="line"><span class="lineno">  166</span>        <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#af98567295b6416f6576772cab0a8a8f8">_enabled</a>(<a class="code hl_function" href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a>()),</div>
+<div class="line"><span class="lineno">  167</span>        <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">_startTime</a>(<a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#af98567295b6416f6576772cab0a8a8f8">_enabled</a> ? std::chrono::steady_clock::now() : <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a>())</div>
+<div class="line"><span class="lineno">  168</span>    {</div>
+<div class="line"><span class="lineno">  169</span>    }</div>
 <div class="ttc" id="aDuration_8h_html_ae5ca775e8d8c664b6edef818ce1251b9"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a></div><div class="ttdeci">std::chrono::steady_clock::time_point TimePoint</div><div class="ttdoc">time_point shorthand typedefs</div><div class="ttdef"><b>Definition</b> Duration.h:69</div></div>
-<div class="ttc" id="aMetric_8h_html_a4e89926204845a9c9e315d6f0abec5ef"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a></div><div class="ttdeci">#define sMetric</div><div class="ttdef"><b>Definition</b> Metric.h:134</div></div>
-<div class="ttc" id="aclassMetricStopWatch_html_a3af6d8a1a621f5e39b2d691ffbe2375c"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">MetricStopWatch::_logger</a></div><div class="ttdeci">LoggerType _logger</div><div class="ttdef"><b>Definition</b> Metric.h:153</div></div>
-<div class="ttc" id="aclassMetricStopWatch_html_a74ad62e26a4f6598c76ca5c2d928d3a2"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">MetricStopWatch::_startTime</a></div><div class="ttdeci">TimePoint _startTime</div><div class="ttdef"><b>Definition</b> Metric.h:154</div></div>
+<div class="ttc" id="aclassMetricStopWatch_html_a3af6d8a1a621f5e39b2d691ffbe2375c"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">MetricStopWatch::_logger</a></div><div class="ttdeci">LoggerType _logger</div><div class="ttdef"><b>Definition</b> Metric.h:178</div></div>
+<div class="ttc" id="aclassMetricStopWatch_html_a74ad62e26a4f6598c76ca5c2d928d3a2"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">MetricStopWatch::_startTime</a></div><div class="ttdeci">TimePoint _startTime</div><div class="ttdef"><b>Definition</b> Metric.h:180</div></div>
+<div class="ttc" id="aclassMetricStopWatch_html_af98567295b6416f6576772cab0a8a8f8"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html#af98567295b6416f6576772cab0a8a8f8">MetricStopWatch::_enabled</a></div><div class="ttdeci">bool _enabled</div><div class="ttdef"><b>Definition</b> Metric.h:179</div></div>
+<div class="ttc" id="aclassMetric_html_afe2ee76b3ccc9ea9bcc8d5d5fe705b06"><div class="ttname"><a href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a></div><div class="ttdeci">static bool IsEnabled()</div><div class="ttdef"><b>Definition</b> Metric.h:155</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -194,16 +198,42 @@ template&lt;typename LoggerType &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  147</span>    {</div>
-<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">if</span> (<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled())</div>
-<div class="line"><span class="lineno">  149</span>            <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">_logger</a>(<a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">_startTime</a>);</div>
-<div class="line"><span class="lineno">  150</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  172</span>    {</div>
+<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#af98567295b6416f6576772cab0a8a8f8">_enabled</a> &amp;&amp; <a class="code hl_function" href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a>())</div>
+<div class="line"><span class="lineno">  174</span>            <a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a3af6d8a1a621f5e39b2d691ffbe2375c">_logger</a>(<a class="code hl_variable" href="../../da/daa/classMetricStopWatch.html#a74ad62e26a4f6598c76ca5c2d928d3a2">_startTime</a>);</div>
+<div class="line"><span class="lineno">  175</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00153">MetricStopWatch&lt; LoggerType &gt;::_logger</a>, <a class="el" href="../../#l00154">MetricStopWatch&lt; LoggerType &gt;::_startTime</a>, and <a class="el" href="../../#l00134">sMetric</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00179">MetricStopWatch&lt; LoggerType &gt;::_enabled</a>, <a class="el" href="../../#l00178">MetricStopWatch&lt; LoggerType &gt;::_logger</a>, <a class="el" href="../../#l00180">MetricStopWatch&lt; LoggerType &gt;::_startTime</a>, and <a class="el" href="../../#l00155">Metric::IsEnabled()</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="af98567295b6416f6576772cab0a8a8f8" name="af98567295b6416f6576772cab0a8a8f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af98567295b6416f6576772cab0a8a8f8">&#9670;&#160;</a></span>_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename LoggerType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../da/daa/classMetricStopWatch.html">MetricStopWatch</a>&lt; LoggerType &gt;::_enabled</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00171">MetricStopWatch&lt; LoggerType &gt;::~MetricStopWatch()</a>.</p>
+
+</div>
+</div>
 <a id="a3af6d8a1a621f5e39b2d691ffbe2375c" name="a3af6d8a1a621f5e39b2d691ffbe2375c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3af6d8a1a621f5e39b2d691ffbe2375c">&#9670;&#160;</a></span>_logger</h2>
 
@@ -226,7 +256,7 @@ template&lt;typename LoggerType &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00146">MetricStopWatch&lt; LoggerType &gt;::~MetricStopWatch()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00171">MetricStopWatch&lt; LoggerType &gt;::~MetricStopWatch()</a>.</p>
 
 </div>
 </div>
@@ -252,7 +282,7 @@ template&lt;typename LoggerType &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00146">MetricStopWatch&lt; LoggerType &gt;::~MetricStopWatch()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00171">MetricStopWatch&lt; LoggerType &gt;::~MetricStopWatch()</a>.</p>
 
 </div>
 </div>
@@ -265,7 +295,7 @@ template&lt;typename LoggerType &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/daa/classMetricStopWatch.html">MetricStopWatch</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

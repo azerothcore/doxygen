@@ -8,6 +8,7 @@ var classOPvPCapturePointZM__Graveyard =
     [ "HandleDropFlag", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#a87fb109fcc88099406d9f189333aef7c", null ],
     [ "HandleGossipOption", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#a132a6beb8a265dc614763a5f8e510173", null ],
     [ "HandleOpenGo", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#abef3d9dfff4688e0c5a87cd7b2a847c4", null ],
+    [ "LinkGraveyard", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#a16aa94060471ba0c8fc3de1d6dbd728d", null ],
     [ "SetBeaconState", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#a7d7fc3041c753918c6e13e49a691674a", null ],
     [ "Update", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#a19d09f296598b83079eb2545b3d2caff", null ],
     [ "UpdateTowerState", "d2/d0b/classOPvPCapturePointZM__Graveyard.html#ae907325621c0c0a40fc1e7761b81e832", null ],

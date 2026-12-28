@@ -2,6 +2,7 @@ var Metric_8h =
 [
     [ "MetricData", "d9/d16/structMetricData.html", "d9/d16/structMetricData" ],
     [ "Metric", "da/df1/classMetric.html", "da/df1/classMetric" ],
+    [ "Metric::StringViewHash", "de/d2e/structMetric_1_1StringViewHash.html", "de/d2e/structMetric_1_1StringViewHash" ],
     [ "MetricStopWatch< LoggerType >", "da/daa/classMetricStopWatch.html", "da/daa/classMetricStopWatch" ],
     [ "METRIC_CONCAT", "d9/d92/Metric_8h.html#ad81585df46d4cee988a1222012dbabf1", null ],
     [ "METRIC_DETAILED_EVENT", "d9/d92/Metric_8h.html#ac782d1c3265f7b707782545777d49d05", null ],

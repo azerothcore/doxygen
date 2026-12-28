@@ -34,6 +34,7 @@ var classModuleDatabasePool =
     [ "Query", "d1/d40/classModuleDatabasePool.html#a252303af9c35d25fd44f1859b734cfe7", null ],
     [ "Query", "d1/d40/classModuleDatabasePool.html#a510e47bea4d2c0d29fdc22a54851d4d0", null ],
     [ "QueueSize", "d1/d40/classModuleDatabasePool.html#a1e28342bf940af02982726ff158a2091", null ],
+    [ "ReleaseConnection", "d1/d40/classModuleDatabasePool.html#adc9fec4dd79935f192a47e742ab669e4", null ],
     [ "SetConnectionInfo", "d1/d40/classModuleDatabasePool.html#abb4fd5a88cdfe67ae34401071df55860", null ],
     [ "SetConnectionInfo", "d1/d40/classModuleDatabasePool.html#a7d43fbdfed2552b4a573bdb7c770586b", null ],
     [ "TryDirectCommitTransaction", "d1/d40/classModuleDatabasePool.html#a14d8be56ff08285dba59239cace4ed52", null ],
@@ -43,5 +44,6 @@ var classModuleDatabasePool =
     [ "_connections", "d1/d40/classModuleDatabasePool.html#a6edab0078d605954baa718fd2d326f70", null ],
     [ "_preparedStatementSize", "d1/d40/classModuleDatabasePool.html#aa9bf3a39aaa558e8c2a4fd0261b2953f", null ],
     [ "_queue", "d1/d40/classModuleDatabasePool.html#acf49e51faf5e3d372355c190758cd852", null ],
+    [ "_synchConnectionWaiter", "d1/d40/classModuleDatabasePool.html#a524f96c5af5fa6f5aab9e1d9b873ffe5", null ],
     [ "_synchThreads", "d1/d40/classModuleDatabasePool.html#a51d965114abce5a18d063ac82b32af76", null ]
 ];

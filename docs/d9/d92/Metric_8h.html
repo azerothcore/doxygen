@@ -119,11 +119,16 @@ $(document).ready(function(){initNavTree('d9/d92/Metric_8h.html','../../'); init
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Duration.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MPSCQueue.h</a>&quot;</code><br />
+<code>#include &lt;atomic&gt;</code><br />
 <code>#include &lt;boost/asio/steady_timer.hpp&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;iosfwd&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;mutex&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -133,6 +138,8 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d16/structMetricData.html">MetricData</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df1/classMetric.html">Metric</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d2e/structMetric_1_1StringViewHash.html">Metric::StringViewHash</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/daa/classMetricStopWatch.html">MetricStopWatch&lt; LoggerType &gt;</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -371,17 +378,19 @@ Functions</h2></td></tr>
 <b>Value:</b><div class="fragment"><div class="line">        __pragma(warning(push))                                        \</div>
 <div class="line">        __pragma(warning(disable:4127))                                \</div>
 <div class="line">        do {                                                           \</div>
-<div class="line">            if (<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled())                                  \</div>
+<div class="line">            if (<a class="code hl_class" href="../../da/df1/classMetric.html">Metric</a>::IsEnabled())                                   \</div>
 <div class="line">                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogEvent(category, title, description);       \</div>
 <div class="line">        } <span class="keywordflow">while</span> (0)                                                    \</div>
 <div class="line">        __pragma(warning(pop))</div>
-<div class="ttc" id="aMetric_8h_html_a4e89926204845a9c9e315d6f0abec5ef"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a></div><div class="ttdeci">#define sMetric</div><div class="ttdef"><b>Definition</b> Metric.h:134</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  191</span>                                :4127))                                \</div>
-<div class="line"><span class="lineno">  192</span>        <span class="keywordflow">do</span> {                                                           \</div>
-<div class="line"><span class="lineno">  193</span>            if (<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled())                                  \</div>
-<div class="line"><span class="lineno">  194</span>                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogEvent(category, title, description);       \</div>
-<div class="line"><span class="lineno">  195</span>        } <span class="keywordflow">while</span> (0)                                                    \</div>
-<div class="line"><span class="lineno">  196</span>        __pragma(warning(pop))</div>
+<div class="ttc" id="aMetric_8h_html_a4e89926204845a9c9e315d6f0abec5ef"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a></div><div class="ttdeci">#define sMetric</div><div class="ttdef"><b>Definition</b> Metric.h:158</div></div>
+<div class="ttc" id="aclassMetric_html"><div class="ttname"><a href="../../da/df1/classMetric.html">Metric</a></div><div class="ttdef"><b>Definition</b> Metric.h:69</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  217</span>                                :4127))                                \</div>
+<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">do</span> {                                                           \</div>
+<div class="line"><span class="lineno">  219</span>            if (<a class="code hl_function" href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a>())                                   \</div>
+<div class="line"><span class="lineno">  220</span>                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogEvent(category, title, description);       \</div>
+<div class="line"><span class="lineno">  221</span>        } <span class="keywordflow">while</span> (0)                                                    \</div>
+<div class="line"><span class="lineno">  222</span>        __pragma(warning(pop))</div>
+<div class="ttc" id="aclassMetric_html_afe2ee76b3ccc9ea9bcc8d5d5fe705b06"><div class="ttname"><a href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a></div><div class="ttdeci">static bool IsEnabled()</div><div class="ttdef"><b>Definition</b> Metric.h:155</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -443,12 +452,12 @@ Functions</h2></td></tr>
 <div class="line">            <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, std::chrono::steady_clock::now() - start, { __VA_ARGS__ });              \</div>
 <div class="line">        });</div>
 <div class="ttc" id="aDuration_8h_html_ae5ca775e8d8c664b6edef818ce1251b9"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a></div><div class="ttdeci">std::chrono::steady_clock::time_point TimePoint</div><div class="ttdoc">time_point shorthand typedefs</div><div class="ttdef"><b>Definition</b> Duration.h:69</div></div>
-<div class="ttc" id="aMetric_8h_html_ab339934305abce426aa1d43c99d65e9f"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#ab339934305abce426aa1d43c99d65e9f">MakeMetricStopWatch</a></div><div class="ttdeci">MetricStopWatch&lt; LoggerType &gt; MakeMetricStopWatch(LoggerType &amp;&amp;loggerFunc)</div><div class="ttdef"><b>Definition</b> Metric.h:158</div></div>
-<div class="ttc" id="aMetric_8h_html_adf91483a75eca0531263536ce38d9339"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#adf91483a75eca0531263536ce38d9339">METRIC_UNIQUE_NAME</a></div><div class="ttdeci">#define METRIC_UNIQUE_NAME(name)</div><div class="ttdef"><b>Definition</b> Metric.h:167</div></div>
-<div class="ttc" id="aclassMetricStopWatch_html"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html">MetricStopWatch</a></div><div class="ttdef"><b>Definition</b> Metric.h:138</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  208</span>        {                                                                                                        \</div>
-<div class="line"><span class="lineno">  209</span>            <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, std::chrono::steady_clock::now() - start, { __VA_ARGS__ });              \</div>
-<div class="line"><span class="lineno">  210</span>        });</div>
+<div class="ttc" id="aMetric_8h_html_ab339934305abce426aa1d43c99d65e9f"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#ab339934305abce426aa1d43c99d65e9f">MakeMetricStopWatch</a></div><div class="ttdeci">MetricStopWatch&lt; LoggerType &gt; MakeMetricStopWatch(LoggerType &amp;&amp;loggerFunc)</div><div class="ttdef"><b>Definition</b> Metric.h:184</div></div>
+<div class="ttc" id="aMetric_8h_html_adf91483a75eca0531263536ce38d9339"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#adf91483a75eca0531263536ce38d9339">METRIC_UNIQUE_NAME</a></div><div class="ttdeci">#define METRIC_UNIQUE_NAME(name)</div><div class="ttdef"><b>Definition</b> Metric.h:193</div></div>
+<div class="ttc" id="aclassMetricStopWatch_html"><div class="ttname"><a href="../../da/daa/classMetricStopWatch.html">MetricStopWatch</a></div><div class="ttdef"><b>Definition</b> Metric.h:162</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  234</span>        {                                                                                                        \</div>
+<div class="line"><span class="lineno">  235</span>            <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, std::chrono::steady_clock::now() - start, { __VA_ARGS__ });              \</div>
+<div class="line"><span class="lineno">  236</span>        });</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -504,16 +513,16 @@ Functions</h2></td></tr>
 <b>Value:</b><div class="fragment"><div class="line">        __pragma(warning(push))                                        \</div>
 <div class="line">        __pragma(warning(disable:4127))                                \</div>
 <div class="line">        do {                                                           \</div>
-<div class="line">            if (<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled())                                  \</div>
+<div class="line">            if (<a class="code hl_class" href="../../da/df1/classMetric.html">Metric</a>::IsEnabled())                                   \</div>
 <div class="line">                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, value, { __VA_ARGS__ });   \</div>
 <div class="line">        } <span class="keywordflow">while</span> (0)                                                    \</div>
 <div class="line">        __pragma(warning(pop))</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  199</span>                                :4127))                                \</div>
-<div class="line"><span class="lineno">  200</span>        <span class="keywordflow">do</span> {                                                           \</div>
-<div class="line"><span class="lineno">  201</span>            if (<a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;IsEnabled())                                  \</div>
-<div class="line"><span class="lineno">  202</span>                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, value, { __VA_ARGS__ });   \</div>
-<div class="line"><span class="lineno">  203</span>        } <span class="keywordflow">while</span> (0)                                                    \</div>
-<div class="line"><span class="lineno">  204</span>        __pragma(warning(pop))</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  225</span>                                :4127))                                \</div>
+<div class="line"><span class="lineno">  226</span>        <span class="keywordflow">do</span> {                                                           \</div>
+<div class="line"><span class="lineno">  227</span>            if (<a class="code hl_function" href="../../da/df1/classMetric.html#afe2ee76b3ccc9ea9bcc8d5d5fe705b06">Metric::IsEnabled</a>())                                   \</div>
+<div class="line"><span class="lineno">  228</span>                <a class="code hl_define" href="../../d9/d92/Metric_8h.html#a4e89926204845a9c9e315d6f0abec5ef">sMetric</a>-&gt;LogValue(category, value, { __VA_ARGS__ });   \</div>
+<div class="line"><span class="lineno">  229</span>        } <span class="keywordflow">while</span> (0)                                                    \</div>
+<div class="line"><span class="lineno">  230</span>        __pragma(warning(pop))</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -562,12 +571,12 @@ Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155" name="a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155"></a>METRIC_DATA_VALUE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2" name="a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2"></a>METRIC_DATA_EVENT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155">METRIC_DATA_VALUE</a>,</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2">METRIC_DATA_EVENT</a></div>
-<div class="line"><span class="lineno">   40</span>};</div>
-<div class="ttc" id="aMetric_8h_html_a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2">METRIC_DATA_EVENT</a></div><div class="ttdeci">@ METRIC_DATA_EVENT</div><div class="ttdef"><b>Definition</b> Metric.h:39</div></div>
-<div class="ttc" id="aMetric_8h_html_a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155">METRIC_DATA_VALUE</a></div><div class="ttdeci">@ METRIC_DATA_VALUE</div><div class="ttdef"><b>Definition</b> Metric.h:38</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155">METRIC_DATA_VALUE</a>,</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2">METRIC_DATA_EVENT</a></div>
+<div class="line"><span class="lineno">   46</span>};</div>
+<div class="ttc" id="aMetric_8h_html_a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a599565c733d02dcd1c4676c2ad463af2">METRIC_DATA_EVENT</a></div><div class="ttdeci">@ METRIC_DATA_EVENT</div><div class="ttdef"><b>Definition</b> Metric.h:45</div></div>
+<div class="ttc" id="aMetric_8h_html_a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#a0bb9cc086e32544cb0e43338f83d8e62a62f4e964751c180f1ab400ee1852b155">METRIC_DATA_VALUE</a></div><div class="ttdeci">@ METRIC_DATA_VALUE</div><div class="ttdef"><b>Definition</b> Metric.h:44</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -589,9 +598,9 @@ template&lt;typename LoggerType &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
-<div class="line"><span class="lineno">  160</span>    <span class="keywordflow">return</span> { std::forward&lt;LoggerType&gt;(loggerFunc) };</div>
-<div class="line"><span class="lineno">  161</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  185</span>{</div>
+<div class="line"><span class="lineno">  186</span>    <span class="keywordflow">return</span> { std::forward&lt;LoggerType&gt;(loggerFunc) };</div>
+<div class="line"><span class="lineno">  187</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -601,7 +610,7 @@ template&lt;typename LoggerType &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1070012e9e40376f8468ff0aa5b77c71.html">common</a></li><li class="navelem"><a class="el" href="../../dir_91ceca9fdbb4b9c87bdfaa4e4d598d9a.html">Metric</a></li><li class="navelem"><a class="el" href="../../d9/d92/Metric_8h.html">Metric.h</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:33:56 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

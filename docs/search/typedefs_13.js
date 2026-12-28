@@ -37,7 +37,7 @@ var searchData=
   ['signaturecontainer_34',['SignatureContainer',['../dd/dad/PetitionMgr_8h.html#a541d3cf929662ff3a4ab97f63d54b16f',1,'PetitionMgr.h']]],
   ['signaturemap_35',['SignatureMap',['../dd/dad/PetitionMgr_8h.html#a52c6b38c9d018efa6f8a95153a0eb2b5',1,'PetitionMgr.h']]],
   ['simplefactionslist_36',['SimpleFactionsList',['../d2/df6/DBCStores_8h.html#a1eb137e3fb7e38599557bf7ce7c8a981',1,'DBCStores.h']]],
-  ['size_5ftype_37',['size_type',['../d6/df5/classSummonList.html#a5cab72d534afea03b72f5105f1e99a23',1,'SummonList::size_type'],['../df/dd9/classWorldPackets_1_1Array.html#a5ba1ac83b8b2f62042c08f60c46b04fd',1,'WorldPackets::Array::size_type'],['../df/d9d/classMessageBuffer.html#a63e35ae42b261707be96b6366579f141',1,'MessageBuffer::size_type']]],
+  ['size_5ftype_37',['size_type',['../df/d9d/classMessageBuffer.html#a63e35ae42b261707be96b6366579f141',1,'MessageBuffer::size_type'],['../d6/df5/classSummonList.html#a5cab72d534afea03b72f5105f1e99a23',1,'SummonList::size_type'],['../d8/d5c/classVisibleAuraStorage.html#a6568cc894b01127c78c461beb29d42bd',1,'VisibleAuraStorage::size_type'],['../df/dd9/classWorldPackets_1_1Array.html#a5ba1ac83b8b2f62042c08f60c46b04fd',1,'WorldPackets::Array::size_type']]],
   ['skilldiscoverylist_38',['SkillDiscoveryList',['../df/d89/SkillDiscovery_8cpp.html#a0c80a6b86b3b7bd5e9c238efa802919b',1,'SkillDiscovery.cpp']]],
   ['skilldiscoverymap_39',['SkillDiscoveryMap',['../df/d89/SkillDiscovery_8cpp.html#ab7ec6a8662e4edd3167deb3c917d2eab',1,'SkillDiscovery.cpp']]],
   ['skillextraitemmap_40',['SkillExtraItemMap',['../db/d1b/SkillExtraItems_8cpp.html#a9ba2d7d2e815aee57a701990b858db7b',1,'SkillExtraItems.cpp']]],

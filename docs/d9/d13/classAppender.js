@@ -14,6 +14,6 @@ var classAppender =
     [ "write", "d9/d13/classAppender.html#a33d9f53e1853633d15c78f4edc33e5d3", null ],
     [ "flags", "d9/d13/classAppender.html#aa8bf6d0a30b1b7ec7acd95e73234e5bd", null ],
     [ "id", "d9/d13/classAppender.html#a2cf4849307b65727645d3caf4205064f", null ],
-    [ "level", "d9/d13/classAppender.html#a2dd9209b754c6676ef86f1a6f7f2295f", null ],
+    [ "level", "d9/d13/classAppender.html#ac7f544b2d62e499a137d7b06729b4a35", null ],
     [ "name", "d9/d13/classAppender.html#a0d47660ee41c8816342001825f626a8b", null ]
 ];

@@ -12,6 +12,7 @@ var classArenaSeasonMgr =
     [ "LoadActiveSeason", "d1/d17/classArenaSeasonMgr.html#a81c47f17e571dd5ba2c2617bdef09694", null ],
     [ "LoadRewards", "d1/d17/classArenaSeasonMgr.html#a495f7d12cbe5a4bfb09a9a6de45c17e1", null ],
     [ "RewardTeamsForTheSeason", "d1/d17/classArenaSeasonMgr.html#a4c1069779f69aa3eae885540fa2b31e6", null ],
+    [ "SetSeasonForTest", "d1/d17/classArenaSeasonMgr.html#a2c13cf95b55bd858c8c932e5563f0107", null ],
     [ "SetSeasonState", "d1/d17/classArenaSeasonMgr.html#a118910793bb11fba35b0cd6b28e248a8", null ],
     [ "_arenaSeasonRewardGroupsStore", "d1/d17/classArenaSeasonMgr.html#a90d508c6ffb7c7277d0e6c6f27bafc33", null ],
     [ "_currentSeason", "d1/d17/classArenaSeasonMgr.html#a168a36d3ae1818f22acfb168e932c10c", null ],

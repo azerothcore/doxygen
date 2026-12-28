@@ -9,6 +9,7 @@ var classAura =
     [ "_InitEffects", "db/dce/classAura.html#ab477124f94af36e9be706451dce791f7", null ],
     [ "_RegisterForTargets", "db/dce/classAura.html#a39432e85258e75a84161c672a68d8f5f", null ],
     [ "_Remove", "db/dce/classAura.html#afb6874ab08b221b2f1f9d7582c1c93be", null ],
+    [ "_SetPeriodicEffect", "db/dce/classAura.html#a39c7f5bc23dadd8dc176e2333b48858d", null ],
     [ "_UnapplyForTarget", "db/dce/classAura.html#a068cc46b636b35d317aea47a2de6253e", null ],
     [ "AddProcCooldown", "db/dce/classAura.html#a5cab8afbcc62b7707f39de355695f5cf", null ],
     [ "AddProcCooldown", "db/dce/classAura.html#aa37ea246f34c975f31bf4fe6290105a0", null ],
@@ -89,6 +90,7 @@ var classAura =
     [ "IsAppliedOnTarget", "db/dce/classAura.html#a5860e9094ea1ef6525b77c1957879486", null ],
     [ "IsArea", "db/dce/classAura.html#a13f14942fd6394df8e5d8ae820fd3fc7", null ],
     [ "IsAuraStronger", "db/dce/classAura.html#ac4544d5fa6bb4171de4fccdad5e96918", null ],
+    [ "IsChanneled", "db/dce/classAura.html#a12bd6a502317b3d375117853da0fa4ed", null ],
     [ "IsDeathPersistent", "db/dce/classAura.html#a64355d207f7177e6d35a568b93ec322f", null ],
     [ "IsExpired", "db/dce/classAura.html#ace74284832d9713a175bb3905449f954", null ],
     [ "IsPassive", "db/dce/classAura.html#ae24c050668e78ef9d8728e6b5bd77c12", null ],
@@ -126,7 +128,10 @@ var classAura =
     [ "Update", "db/dce/classAura.html#a4c573f5f8069c14c997c85c08bac3dd4", null ],
     [ "UpdateOwner", "db/dce/classAura.html#a6349dd41e39827b8c55464982801d1b4", null ],
     [ "UpdateTargetMap", "db/dce/classAura.html#a8b5668b0179cec254f21a0b6bdf83974", null ],
+    [ "AuraEffect", "db/dce/classAura.html#a38e1afc022c6322122783c4b20b3fea6", null ],
     [ "Unit::_TryStackingOrRefreshingExistingAura", "db/dce/classAura.html#a851e18dcd4b806db1cd3843a7814d15a", null ],
+    [ "Channeled", "db/dce/classAura.html#a04010dcf4ebc63e218d1148f62fc8b0c", null ],
+    [ "HasRemovedApplications", "db/dce/classAura.html#a300e4ea23eebb79e46cddf362ee24b51", null ],
     [ "m_applications", "db/dce/classAura.html#a59978cc8d9ebb00cb569d64eed5cef03", null ],
     [ "m_applyTime", "db/dce/classAura.html#a27b0ba184d3b92d5da4a24802f119b03", null ],
     [ "m_casterGuid", "db/dce/classAura.html#ac031b57268ab2f7c4346ef3dbfea2af0", null ],
@@ -149,5 +154,6 @@ var classAura =
     [ "m_stackAmount", "db/dce/classAura.html#a3c01fd7df3476af276831667baa3a0ee", null ],
     [ "m_timeCla", "db/dce/classAura.html#a7af03c4091eed4aab81dd2d0613b4eca", null ],
     [ "m_triggeredByAuraSpellInfo", "db/dce/classAura.html#aa4972c4116685b08f25f6a2711c196d3", null ],
-    [ "m_updateTargetMapInterval", "db/dce/classAura.html#aeb7fadeb3b25c9d5a2903e5c1ea06ff2", null ]
+    [ "m_updateTargetMapInterval", "db/dce/classAura.html#aeb7fadeb3b25c9d5a2903e5c1ea06ff2", null ],
+    [ "PeriodicEffectMask", "db/dce/classAura.html#a468f7a0aa57aca3d3871003a6ffa8495", null ]
 ];

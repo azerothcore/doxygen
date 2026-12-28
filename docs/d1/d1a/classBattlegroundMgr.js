@@ -14,7 +14,7 @@ var classBattlegroundMgr =
     [ "BGTypeToWeekendHolidayId", "d1/d1a/classBattlegroundMgr.html#ac7a361f1254d917f0166290a528deb5f", null ],
     [ "BuildBattlegroundListPacket", "d1/d1a/classBattlegroundMgr.html#a071ac9a8dfd76b8dd4197077044c233e", null ],
     [ "BuildBattlegroundStatusPacket", "d1/d1a/classBattlegroundMgr.html#a641f2bb6fee8434707b8e27e95e1f895", null ],
-    [ "BuildGroupJoinedBattlegroundPacket", "d1/d1a/classBattlegroundMgr.html#a978736bfa97d26ef816af8b4ff2f865a", null ],
+    [ "BuildGroupJoinedBattlegroundPacket", "d1/d1a/classBattlegroundMgr.html#a7d3ffc18ac0f5994cf92c38d24bec09c", null ],
     [ "BuildPlayerJoinedBattlegroundPacket", "d1/d1a/classBattlegroundMgr.html#a921e323934399680121d0940656ec8d5", null ],
     [ "BuildPlayerLeftBattlegroundPacket", "d1/d1a/classBattlegroundMgr.html#aacbad04f7e3503c0aa44e18a66e5482d", null ],
     [ "CheckBattleMasters", "d1/d1a/classBattlegroundMgr.html#af6a311103b5bc8077ed568c0e10623ed", null ],

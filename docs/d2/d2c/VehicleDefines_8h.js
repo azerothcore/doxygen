@@ -30,7 +30,8 @@ var VehicleDefines_8h =
       [ "VEHICLE_FLAG_FULLSPEEDPITCHING", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aaeeead2f047ca8fa51f9fb779867cd2c5", null ],
       [ "VEHICLE_FLAG_CUSTOM_PITCH", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aaadfdb0e47bbca692a5cada5b07577a22", null ],
       [ "VEHICLE_FLAG_ADJUST_AIM_ANGLE", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aa2cdd4b1bec19233a8162dc420ecde103", null ],
-      [ "VEHICLE_FLAG_ADJUST_AIM_POWER", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aadf965323e550d3307799178679544dd5", null ]
+      [ "VEHICLE_FLAG_ADJUST_AIM_POWER", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aadf965323e550d3307799178679544dd5", null ],
+      [ "VEHICLE_FLAG_FIXED_POSITION", "d2/d2c/VehicleDefines_8h.html#a6f71ae83254cc7417ec04e6ac2a55f7aa55fe92845bb67bb94aaa171583b914bf", null ]
     ] ],
     [ "VehicleNPCs", "d2/d2c/VehicleDefines_8h.html#aecacfdf074f78c4655fc7b038cce5c06", [
       [ "NPC_EIDOLON_WATCHER", "d2/d2c/VehicleDefines_8h.html#aecacfdf074f78c4655fc7b038cce5c06a1ad291a45a8ceaff91f636890e29dcb8", null ],

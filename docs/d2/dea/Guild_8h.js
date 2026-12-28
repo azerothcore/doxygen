@@ -170,7 +170,8 @@ var Guild_8h =
       [ "PETITION_SIGN_ALREADY_SIGNED", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbca1687c7c5f4f3e28259bec2dd416543fc", null ],
       [ "PETITION_SIGN_ALREADY_IN_GUILD", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbca2bca52318633fc4ff08518ccb69f3fd2", null ],
       [ "PETITION_SIGN_CANT_SIGN_OWN", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbca52ade0f152f12607294a541cf2484625", null ],
-      [ "PETITION_SIGN_NOT_SERVER", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbcadd3f9a7e2db2c44c0d51801c83c45ab5", null ]
+      [ "PETITION_SIGN_NOT_SERVER", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbcadd3f9a7e2db2c44c0d51801c83c45ab5", null ],
+      [ "PETITION_SIGN_FULL", "d2/dea/Guild_8h.html#a55e7b8d0bd00c4163cc1e3fa0b922dbca84c7af50fa26deb4092f06e46ecc76a4", null ]
     ] ],
     [ "PetitionTurns", "d2/dea/Guild_8h.html#a7a3c5c8af22090b20caf93a34b099e63", [
       [ "PETITION_TURN_OK", "d2/dea/Guild_8h.html#a7a3c5c8af22090b20caf93a34b099e63aeebbcaab5f46f0c2b06c8a83a447fb87", null ],

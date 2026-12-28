@@ -1,10 +1,11 @@
 var classlfg_1_1LFGQueueJoinTest =
 [
     [ "AddRunCooldown", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a184003a205130fda7e916d8834de90d3", null ],
+    [ "EnableRaidBrowser", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a8bbe6b3c9e41dc896f5e2aea08a74ec2", null ],
     [ "HasDeclineCooldown", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a8acdf9012b45b27bf07416a72f7af510", null ],
-    [ "Join", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a2009e1d6a81a4cc8900bcdbeeb07918d", null ],
+    [ "Join", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a725497ddfd053c94b4417ae70f9176c8", null ],
     [ "MakeGroup", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a4f43eafed8a7a03b89486b82b9ebc778", null ],
-    [ "NewPlayer", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a6d973fd27a507b420636f95cf9569cc2", null ],
+    [ "NewPlayer", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a56a6e725a4fb42bb829f3b7d2b8aa7b7", null ],
     [ "RemoveTestProposal", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#ad31980575b08be64c9cb78b997c5d0e3", null ],
     [ "SetDeclineExpiry", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#a1c63161b5501233e7d254b4f884ccb89", null ],
     [ "SetQueueState", "d7/d4c/classlfg_1_1LFGQueueJoinTest.html#afa2eb78b094e77a361674d28e5f7f30b", null ],

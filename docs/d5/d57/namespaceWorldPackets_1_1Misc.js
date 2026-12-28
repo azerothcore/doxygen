@@ -8,6 +8,7 @@ var namespaceWorldPackets_1_1Misc =
     [ "MinimapPing", "d9/d3e/classWorldPackets_1_1Misc_1_1MinimapPing.html", "d9/d3e/classWorldPackets_1_1Misc_1_1MinimapPing" ],
     [ "MinimapPingClient", "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient.html", "d0/d59/classWorldPackets_1_1Misc_1_1MinimapPingClient" ],
     [ "PauseMirrorTimer", "d3/d8b/classWorldPackets_1_1Misc_1_1PauseMirrorTimer.html", "d3/d8b/classWorldPackets_1_1Misc_1_1PauseMirrorTimer" ],
+    [ "PlayerSkinned", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned.html", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned" ],
     [ "PlayMusic", "df/db4/classWorldPackets_1_1Misc_1_1PlayMusic.html", "df/db4/classWorldPackets_1_1Misc_1_1PlayMusic" ],
     [ "PlayObjectSound", "d8/d60/classWorldPackets_1_1Misc_1_1PlayObjectSound.html", "d8/d60/classWorldPackets_1_1Misc_1_1PlayObjectSound" ],
     [ "Playsound", "d0/d72/classWorldPackets_1_1Misc_1_1Playsound.html", "d0/d72/classWorldPackets_1_1Misc_1_1Playsound" ],

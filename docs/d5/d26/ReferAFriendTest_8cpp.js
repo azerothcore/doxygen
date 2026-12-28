@@ -7,5 +7,6 @@ var ReferAFriendTest_8cpp =
     [ "TEST_F", "d5/d26/ReferAFriendTest_8cpp.html#ab06cc3b37e976b5af891714a2d39c691", null ],
     [ "TEST_F", "d5/d26/ReferAFriendTest_8cpp.html#a5260dd281e92d9b696125888db7f8d60", null ],
     [ "TEST_F", "d5/d26/ReferAFriendTest_8cpp.html#a729b2d1027fe303334ff660a15e9df3b", null ],
+    [ "TEST_F", "d5/d26/ReferAFriendTest_8cpp.html#a6c24e901907b705599af58075ecf4fe9", null ],
     [ "TEST_F", "d5/d26/ReferAFriendTest_8cpp.html#a9d4b013b7283b574b20a459c79b5b2af", null ]
 ];

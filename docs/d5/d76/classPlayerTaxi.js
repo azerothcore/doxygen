@@ -11,6 +11,7 @@ var classPlayerTaxi =
     [ "GetFlightMasterFactionTemplate", "d5/d76/classPlayerTaxi.html#a487e2760da8446a3c34dddc2d4c5c0f5", null ],
     [ "GetPath", "d5/d76/classPlayerTaxi.html#a031051c85f1ce8fb8ab172c86bb4382b", null ],
     [ "GetTaxiDestination", "d5/d76/classPlayerTaxi.html#aa54293e7ea1125b0e7dd2a79f9a7e0a0", null ],
+    [ "GetTaxiMask", "d5/d76/classPlayerTaxi.html#aa4c0d40b090ab97395c6ab1ead2b4cdf", null ],
     [ "GetTaxiSource", "d5/d76/classPlayerTaxi.html#a4313e575d9bd2a60852f5e944f79ac71", null ],
     [ "InitTaxiNodesForLevel", "d5/d76/classPlayerTaxi.html#ae63c6941e0e8b7c0920cc1f255641e4d", null ],
     [ "IsTaximaskNodeKnown", "d5/d76/classPlayerTaxi.html#a76220474a42fc4207bb6f40b589a6511", null ],

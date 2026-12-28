@@ -243,8 +243,8 @@ var searchData=
   ['world_5fstate_5farchonisus_5fthe_5ffinal_5fgate_5fhealth_240',['WORLD_STATE_ARCHONISUS_THE_FINAL_GATE_HEALTH',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba3ceb411ef60cd97089a937682d8964ed',1,'WorldStateDefines.h']]],
   ['world_5fstate_5farena_5falive_5fplayers_5fgold_241',['WORLD_STATE_ARENA_ALIVE_PLAYERS_GOLD',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba6f86d08041c9f6fee34a1b57b23bc050',1,'WorldStateDefines.h']]],
   ['world_5fstate_5farena_5falive_5fplayers_5fgreen_242',['WORLD_STATE_ARENA_ALIVE_PLAYERS_GREEN',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba9e8972c85d0d14bf712665ef23b34b82',1,'WorldStateDefines.h']]],
-  ['world_5fstate_5farena_5fseason_5fid_243',['WORLD_STATE_ARENA_SEASON_ID',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bad7a214f22522be59b167cf0f3faaf078',1,'WorldStateDefines.h']]],
-  ['world_5fstate_5farena_5fseason_5fprogress_244',['WORLD_STATE_ARENA_SEASON_PROGRESS',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bab94c4cefecaaf0257b5023f15cd54b67',1,'WorldStateDefines.h']]],
+  ['world_5fstate_5farena_5fcurrent_5fseason_243',['WORLD_STATE_ARENA_CURRENT_SEASON',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bad4381fb2d97fa4e15d22b96e6782b0a1',1,'WorldStateDefines.h']]],
+  ['world_5fstate_5farena_5fprevious_5fseason_244',['WORLD_STATE_ARENA_PREVIOUS_SEASON',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba04d6dfe43f581b1488ef77f788ec59ca',1,'WorldStateDefines.h']]],
   ['world_5fstate_5fbattle_5ffor_5flights_5fhope_5fcountdown_5fenable_245',['WORLD_STATE_BATTLE_FOR_LIGHTS_HOPE_COUNTDOWN_ENABLE',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21bad7fb93e759bfe843da60ba26e5fc4f9d',1,'WorldStateDefines.h']]],
   ['world_5fstate_5fbattle_5ffor_5flights_5fhope_5fcountdown_5ftime_246',['WORLD_STATE_BATTLE_FOR_LIGHTS_HOPE_COUNTDOWN_TIME',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba955d454c0131acef49ad3cf3915a441c',1,'WorldStateDefines.h']]],
   ['world_5fstate_5fbattle_5ffor_5flights_5fhope_5fdefenders_5fcount_247',['WORLD_STATE_BATTLE_FOR_LIGHTS_HOPE_DEFENDERS_COUNT',['../d3/d46/WorldStateDefines_8h.html#ae6baf1e387f45e029dcac6faea13c21ba7b1d5d9a8a39d77a707ef6fbc47caa99',1,'WorldStateDefines.h']]],
@@ -879,9 +879,8 @@ var searchData=
   ['wupdate_5fmailboxqueue_876',['WUPDATE_MAILBOXQUEUE',['../df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a24504584cc49b4459dc084dd0af67e69',1,'World.h']]],
   ['wupdate_5fpingdb_877',['WUPDATE_PINGDB',['../df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a4561c29a80e9042cfd1fb7c5ccde1c4a',1,'World.h']]],
   ['wupdate_5fuptime_878',['WUPDATE_UPTIME',['../df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520aa7880547231a7f7d8798a527cf0aad9c',1,'World.h']]],
-  ['wupdate_5fwho_5flist_879',['WUPDATE_WHO_LIST',['../df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520aa227ebddbdbccda039ebb8e732dcdb56',1,'World.h']]],
-  ['wyvern_5falliance_880',['WYVERN_ALLIANCE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557cabc4cc5f16edf95d854b436d27ce77c8e',1,'OutdoorPvPNA.h']]],
-  ['wyvern_5fhorde_881',['WYVERN_HORDE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557cafdcbf2305711075969d48e3a56c2a578',1,'OutdoorPvPNA.h']]],
-  ['wyvern_5fneu_5falliance_882',['WYVERN_NEU_ALLIANCE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557ca98723680d7ec1dc91030d50df4603200',1,'OutdoorPvPNA.h']]],
-  ['wyvern_5fneu_5fhorde_883',['WYVERN_NEU_HORDE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557ca9069d119becf81d131d0212caf8c6ab5',1,'OutdoorPvPNA.h']]]
+  ['wyvern_5falliance_879',['WYVERN_ALLIANCE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557cabc4cc5f16edf95d854b436d27ce77c8e',1,'OutdoorPvPNA.h']]],
+  ['wyvern_5fhorde_880',['WYVERN_HORDE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557cafdcbf2305711075969d48e3a56c2a578',1,'OutdoorPvPNA.h']]],
+  ['wyvern_5fneu_5falliance_881',['WYVERN_NEU_ALLIANCE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557ca98723680d7ec1dc91030d50df4603200',1,'OutdoorPvPNA.h']]],
+  ['wyvern_5fneu_5fhorde_882',['WYVERN_NEU_HORDE',['../df/d9a/OutdoorPvPNA_8h.html#a408ccf9c409baffb9c6d03f2edde557ca9069d119becf81d131d0212caf8c6ab5',1,'OutdoorPvPNA.h']]]
 ];

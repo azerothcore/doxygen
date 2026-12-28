@@ -623,8 +623,7 @@ var spell__item_8cpp =
       [ "SPELL_SHADOWMOURNE_SOUL_FRAGMENT", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2aafd0283a7fb92d3cdcb265a2725e64c2", null ],
       [ "SPELL_SHADOWMOURNE_VISUAL_LOW", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2adfed0e6f1b0a19048cbb8358b7edee51", null ],
       [ "SPELL_SHADOWMOURNE_VISUAL_HIGH", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2a7d319ff15ada5f0fa35d13e5bb1f9d95", null ],
-      [ "SPELL_SHADOWMOURNE_CHAOS_BANE_BUFF", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2a84d745577ef13f1e5882b93198f50a2e", null ],
-      [ "SPELL_BLOOD_PLAGUE", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2aafa04c1847926223f0662f3abe5758fa", null ]
+      [ "SPELL_SHADOWMOURNE_CHAOS_BANE_BUFF", "db/d6e/spell__item_8cpp.html#aa95b79e156766fc09a64d3217691f0d2a84d745577ef13f1e5882b93198f50a2e", null ]
     ] ],
     [ "ShadowsFate", "db/d6e/spell__item_8cpp.html#a71e3828df4cbafb9734b63422b98cfe4", [
       [ "SPELL_SOUL_FEAST", "db/d6e/spell__item_8cpp.html#a71e3828df4cbafb9734b63422b98cfe4a41c9a5dc703f9b28ee134800a6dec78f", null ]

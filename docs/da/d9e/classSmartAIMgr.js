@@ -7,7 +7,7 @@ var classSmartAIMgr =
     [ "CheckUnusedEventParams", "da/d9e/classSmartAIMgr.html#ac8bd37889f7c8cd41359f0d81110a42f", null ],
     [ "CheckUnusedTargetParams", "da/d9e/classSmartAIMgr.html#a710c4df0ccbc1f1112bfe45d5f2e9c52", null ],
     [ "EventHasInvoker", "da/d9e/classSmartAIMgr.html#a88cb07fff5522d4a982c63963f914f75", null ],
-    [ "GetScript", "da/d9e/classSmartAIMgr.html#a242aa1dec322743082410e77130b8a64", null ],
+    [ "GetScript", "da/d9e/classSmartAIMgr.html#a34c1e115a1174ffd77a38a4a246c8cbc", null ],
     [ "instance", "da/d9e/classSmartAIMgr.html#acc1e1ad2f94741f64ec2f1e01326a528", null ],
     [ "IsAreaTriggerValid", "da/d9e/classSmartAIMgr.html#aa81e548346b1192c7db1d5ebf8a91ce3", null ],
     [ "IsCreatureValid", "da/d9e/classSmartAIMgr.html#aa0415cf9d0fbff47974243ec9dc02a5f", null ],

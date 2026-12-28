@@ -43,6 +43,7 @@ var classMapMgr =
     [ "SetMapUpdateInterval", "d8/d58/classMapMgr.html#a0b915578514b6a3a2f7fb43a00ac0716", null ],
     [ "UnloadAll", "d8/d58/classMapMgr.html#ae6ab83aff8d6e446c6b010eb93c36885", null ],
     [ "Update", "d8/d58/classMapMgr.html#a6b0673a1d890e547a23948c33f68ea63", null ],
+    [ "CharCreateRulesTest", "d8/d58/classMapMgr.html#a6aba6cbfcb5f934c892acc69c8f8a0a0", null ],
     [ "_instanceIds", "d8/d58/classMapMgr.html#ad45d46f4712ee352635a2e906b14b1d4", null ],
     [ "_nextInstanceId", "d8/d58/classMapMgr.html#af30d443806a8960d81ee1ab74f690b40", null ],
     [ "i_maps", "d8/d58/classMapMgr.html#ac3508b238825f457b500090807c7678a", null ],

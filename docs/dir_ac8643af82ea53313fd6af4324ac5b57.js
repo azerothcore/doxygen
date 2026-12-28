@@ -10,5 +10,7 @@ var dir_ac8643af82ea53313fd6af4324ac5b57 =
     [ "Unit.h", "d1/daf/Unit_8h.html", "d1/daf/Unit_8h" ],
     [ "UnitDefines.h", "d7/df1/UnitDefines_8h.html", "d7/df1/UnitDefines_8h" ],
     [ "UnitReactionUtils.h", "d5/d62/UnitReactionUtils_8h.html", "d5/d62/UnitReactionUtils_8h" ],
-    [ "UnitUtils.h", "d8/db4/UnitUtils_8h.html", "d8/db4/UnitUtils_8h" ]
+    [ "UnitUtils.h", "d8/db4/UnitUtils_8h.html", "d8/db4/UnitUtils_8h" ],
+    [ "VisibleAuraStorage.cpp", "d9/d0b/VisibleAuraStorage_8cpp.html", null ],
+    [ "VisibleAuraStorage.h", "db/d28/VisibleAuraStorage_8h.html", "db/d28/VisibleAuraStorage_8h" ]
 ];

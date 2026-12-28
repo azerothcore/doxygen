@@ -10,6 +10,7 @@ var DBCfmt_8h =
     [ "BankBagSlotPricesEntryfmt", "d8/dd6/DBCfmt_8h.html#adb68b136848388f72a972ad59d716159", null ],
     [ "BarberShopStyleEntryfmt", "d8/dd6/DBCfmt_8h.html#a13998be35bef3d8715e4784c8570f497", null ],
     [ "BattlemasterListEntryfmt", "d8/dd6/DBCfmt_8h.html#ad1799df1fd47970fa48aca8d3d203310", null ],
+    [ "CharacterFacialHairStylesfmt", "d8/dd6/DBCfmt_8h.html#ab639fd171f0ef5ca89026832a1c7e048", null ],
     [ "CharSectionsEntryfmt", "d8/dd6/DBCfmt_8h.html#ae11a277dc86a054370c11f2079334b39", null ],
     [ "CharStartOutfitEntryfmt", "d8/dd6/DBCfmt_8h.html#a50372b10c2d08e0392c15d3bd961dbb5", null ],
     [ "CharTitlesEntryfmt", "d8/dd6/DBCfmt_8h.html#abd8f1cd0e0a32dddac788f89b2f0d558", null ],

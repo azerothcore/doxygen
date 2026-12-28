@@ -112,7 +112,9 @@ $(document).ready(function(){initNavTree('df/d28/classTransaction.html','../../'
 
 <p>This is the complete list of members for <a class="el" href="../../df/d28/classTransaction.html">Transaction&lt; T &gt;</a>, including all inherited members.</p>
 <table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#aa82af96128bfcee997423a54396d40d4">_cleanedUp</a></td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a5d2ecf4f5c9f430456eac4c36d02146e">_afterCommitCallbacks</a></td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#aa82af96128bfcee997423a54396d40d4">_cleanedUp</a></td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#aa13f67f747ca3ac0d694ee79b1bef4b9">AddAfterCommit</a>(std::function&lt; void()&gt; callback)</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../df/d28/classTransaction.html#a290b052f7cbd321c646e9e5e19484444">Append</a>(PreparedStatement&lt; T &gt; *statement)</td><td class="entry"><a class="el" href="../../df/d28/classTransaction.html">Transaction&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../df/d28/classTransaction.html#a867b7a92080104278aef5fb4975a4a52">Append</a>(std::string_view sql)</td><td class="entry"><a class="el" href="../../df/d28/classTransaction.html">Transaction&lt; T &gt;</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../df/d28/classTransaction.html#aa0a81814abe26d456018c3bc9153cd4d">Append</a>(std::string_view sql, Args &amp;&amp;... args)</td><td class="entry"><a class="el" href="../../df/d28/classTransaction.html">Transaction&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
@@ -121,14 +123,15 @@ $(document).ready(function(){initNavTree('df/d28/classTransaction.html','../../'
   <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a23ff65208037e405ffc7161fc00932c6">GetQueriesForTest</a>() const</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a261ad9d7423562ccbe2cac6d75c203bd">GetSize</a>() const</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a156f1a8316358c05285778e5734eade1">m_queries</a></td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a663d13ba0b22e0711d135073ff80ee47">TransactionBase</a>()=default</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a6ce7e6ef81bb466463bace35cdd49476">~TransactionBase</a>()</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">inline</span><span class="mlabel">virtual</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#ab322c2651b90e18d4d9d7494576f1cdb">NotifyCommitted</a>()</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a663d13ba0b22e0711d135073ff80ee47">TransactionBase</a>()=default</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html#a6ce7e6ef81bb466463bace35cdd49476">~TransactionBase</a>()</td><td class="entry"><a class="el" href="../../d1/df7/classTransactionBase.html">TransactionBase</a></td><td class="entry"><span class="mlabel">inline</span><span class="mlabel">virtual</span></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Sun Dec 27 2026 12:35:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

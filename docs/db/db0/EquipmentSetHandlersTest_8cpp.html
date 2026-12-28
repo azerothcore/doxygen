@@ -111,17 +111,24 @@ $(document).ready(function(){initNavTree('db/db0/EquipmentSetHandlersTest_8cpp.h
   <div class="headertitle"><div class="title">EquipmentSetHandlersTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Item.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;variant&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -146,10 +153,90 @@ Functions</h2></td></tr>
 <tr class="separator:ad89835010fa09a4e2f3cd001e26a8077"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac3c1cf11eda3c03abb369d629201da3c" id="r_ac3c1cf11eda3c03abb369d629201da3c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db0/EquipmentSetHandlersTest_8cpp.html#ac3c1cf11eda3c03abb369d629201da3c">TEST_F</a> (EquipmentSetHandlersTest, UseReportsSuccessWhenSwapCompletes)</td></tr>
 <tr class="separator:ac3c1cf11eda3c03abb369d629201da3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a7941e1baa55ec546e26f063e244418" id="r_a9a7941e1baa55ec546e26f063e244418"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db0/EquipmentSetHandlersTest_8cpp.html#a9a7941e1baa55ec546e26f063e244418">TEST_F</a> (EquipmentSetHandlersTest, DeleteAndRecreateAtSameIndexDeletesOldAndInsertsNew)</td></tr>
+<tr class="separator:a9a7941e1baa55ec546e26f063e244418"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0acbcf0239ed7a5a0818c28510f03e0" id="r_ae0acbcf0239ed7a5a0818c28510f03e0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db0/EquipmentSetHandlersTest_8cpp.html#ae0acbcf0239ed7a5a0818c28510f03e0">TEST_F</a> (EquipmentSetHandlersTest, UseSwapsUniqueEquippedRingInSecondFingerSlot)</td></tr>
+<tr class="separator:ae0acbcf0239ed7a5a0818c28510f03e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a9a7941e1baa55ec546e26f063e244418" name="a9a7941e1baa55ec546e26f063e244418"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a7941e1baa55ec546e26f063e244418">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">EquipmentSetHandlersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DeleteAndRecreateAtSameIndexDeletesOldAndInsertsNew&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  499</span>{</div>
+<div class="line"><span class="lineno">  500</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>, 32);</div>
+<div class="line"><span class="lineno">  501</span> </div>
+<div class="line"><span class="lineno">  502</span>    <span class="keyword">auto</span> sendSave = [&amp;](<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> guid, <span class="keywordtype">char</span> <span class="keyword">const</span>* name)</div>
+<div class="line"><span class="lineno">  503</span>    {</div>
+<div class="line"><span class="lineno">  504</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt = BuildEquipmentSetSavePacket(guid, 0, name, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  505</span>        Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pkt);</div>
+<div class="line"><span class="lineno">  506</span>    };</div>
+<div class="line"><span class="lineno">  507</span>    <span class="keyword">auto</span> sendDel = [&amp;](<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> guid)</div>
+<div class="line"><span class="lineno">  508</span>    {</div>
+<div class="line"><span class="lineno">  509</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba629cb40e1eb465d037126eb8908d0e1d">CMSG_DELETEEQUIPMENT_SET</a>);</div>
+<div class="line"><span class="lineno">  510</span>        pkt.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a2dd5e1c2c674c3a0a4c368f6fa833dd6">appendPackGUID</a>(guid);</div>
+<div class="line"><span class="lineno">  511</span>        Tester-&gt;GetSession()-&gt;HandleEquipmentSetDelete(pkt);</div>
+<div class="line"><span class="lineno">  512</span>    };</div>
+<div class="line"><span class="lineno">  513</span> </div>
+<div class="line"><span class="lineno">  514</span>    sendSave(0, <span class="stringliteral">&quot;SetA&quot;</span>);</div>
+<div class="line"><span class="lineno">  515</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
+<div class="line"><span class="lineno">  516</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> guidA = EquipmentSetPacketCapture::SavedEvents[0].SetGuid;</div>
+<div class="line"><span class="lineno">  517</span> </div>
+<div class="line"><span class="lineno">  518</span>    <span class="keyword">auto</span> tx1 = std::make_shared&lt;Transaction&lt;CharacterDatabaseConnection&gt;&gt;();</div>
+<div class="line"><span class="lineno">  519</span>    EquipmentSetAccessor::Save(Tester, tx1);</div>
+<div class="line"><span class="lineno">  520</span>    ASSERT_EQ(ExtractEquipmentSetStmts(tx1.get()).size(), 1u);</div>
+<div class="line"><span class="lineno">  521</span> </div>
+<div class="line"><span class="lineno">  522</span>    sendDel(guidA);</div>
+<div class="line"><span class="lineno">  523</span>    sendSave(0, <span class="stringliteral">&quot;SetB&quot;</span>);</div>
+<div class="line"><span class="lineno">  524</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
+<div class="line"><span class="lineno">  525</span>    sendDel(EquipmentSetPacketCapture::SavedEvents[1].SetGuid);</div>
+<div class="line"><span class="lineno">  526</span>    sendSave(0, <span class="stringliteral">&quot;SetC&quot;</span>);</div>
+<div class="line"><span class="lineno">  527</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 3u);</div>
+<div class="line"><span class="lineno">  528</span> </div>
+<div class="line"><span class="lineno">  529</span>    <span class="keyword">auto</span> tx2 = std::make_shared&lt;Transaction&lt;CharacterDatabaseConnection&gt;&gt;();</div>
+<div class="line"><span class="lineno">  530</span>    EquipmentSetAccessor::Save(Tester, tx2);</div>
+<div class="line"><span class="lineno">  531</span>    <span class="keyword">auto</span> stmts = ExtractEquipmentSetStmts(tx2.get());</div>
+<div class="line"><span class="lineno">  532</span>    ASSERT_EQ(stmts.size(), 2u);</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_EQ(stmts[0], std::make_pair(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a6bfe4419a38c3daf7a304ed62fccfbfb">CHAR_DEL_EQUIP_SET</a>), guidA));</div>
+<div class="line"><span class="lineno">  534</span>    EXPECT_EQ(stmts[1], std::make_pair(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4260ec4473e640e9a4bf25664933e480">CHAR_INS_EQUIP_SET</a>), EquipmentSetPacketCapture::SavedEvents[2].SetGuid));</div>
+<div class="line"><span class="lineno">  535</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a4260ec4473e640e9a4bf25664933e480"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4260ec4473e640e9a4bf25664933e480">CHAR_INS_EQUIP_SET</a></div><div class="ttdeci">@ CHAR_INS_EQUIP_SET</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:194</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a6bfe4419a38c3daf7a304ed62fccfbfb"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a6bfe4419a38c3daf7a304ed62fccfbfb">CHAR_DEL_EQUIP_SET</a></div><div class="ttdeci">@ CHAR_DEL_EQUIP_SET</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:195</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a2dd5e1c2c674c3a0a4c368f6fa833dd6"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a2dd5e1c2c674c3a0a4c368f6fa833dd6">ByteBuffer::appendPackGUID</a></div><div class="ttdeci">void appendPackGUID(uint64 guid)</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:503</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba629cb40e1eb465d037126eb8908d0e1d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba629cb40e1eb465d037126eb8908d0e1d">CMSG_DELETEEQUIPMENT_SET</a></div><div class="ttdeci">@ CMSG_DELETEEQUIPMENT_SET</div><div class="ttdef"><b>Definition</b> Opcodes.h:348</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00503">ByteBuffer::appendPackGUID()</a>, <a class="el" href="../../#l00195">CHAR_DEL_EQUIP_SET</a>, <a class="el" href="../../#l00194">CHAR_INS_EQUIP_SET</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00348">CMSG_DELETEEQUIPMENT_SET</a>, and <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>.</p>
+
+</div>
+</div>
 <a id="a2bc551a9acd8ddd13e80ebdd141f3fbe" name="a2bc551a9acd8ddd13e80ebdd141f3fbe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2bc551a9acd8ddd13e80ebdd141f3fbe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bc551a9acd8ddd13e80ebdd141f3fbe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -173,27 +260,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  290</span>{</div>
-<div class="line"><span class="lineno">  291</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> createPkt = BuildEquipmentSetSavePacket(0, 0, <span class="stringliteral">&quot;Short&quot;</span>, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  292</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(createPkt);</div>
-<div class="line"><span class="lineno">  293</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
-<div class="line"><span class="lineno">  294</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> setGuid = EquipmentSetPacketCapture::SavedEvents[0].SetGuid;</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>    std::string <span class="keyword">const</span> cyrillic10 = <span class="stringliteral">&quot;\xD0\xA1\xD0\xBD\xD0\xB0\xD1\x80\xD1\x8F\xD0\xB6\xD0\xB5\xD0\xBD\xD0\xB8\xD0\xB5&quot;</span>;</div>
-<div class="line"><span class="lineno">  297</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> renamePkt = BuildEquipmentSetSavePacket(setGuid, 0, cyrillic10, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  298</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(renamePkt);</div>
-<div class="line"><span class="lineno">  299</span> </div>
-<div class="line"><span class="lineno">  300</span>    Tester-&gt;SendEquipmentSetList();</div>
-<div class="line"><span class="lineno">  301</span>    ASSERT_EQ(EquipmentSetPacketCapture::LastList.size(), 1u);</div>
-<div class="line"><span class="lineno">  302</span>    EXPECT_EQ(EquipmentSetPacketCapture::LastList[0].Name, cyrillic10);</div>
-<div class="line"><span class="lineno">  303</span>}</div>
-<div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
-<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  343</span>{</div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> createPkt = BuildEquipmentSetSavePacket(0, 0, <span class="stringliteral">&quot;Short&quot;</span>, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  345</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(createPkt);</div>
+<div class="line"><span class="lineno">  346</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
+<div class="line"><span class="lineno">  347</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> setGuid = EquipmentSetPacketCapture::SavedEvents[0].SetGuid;</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>    std::string <span class="keyword">const</span> cyrillic10 = <span class="stringliteral">&quot;\xD0\xA1\xD0\xBD\xD0\xB0\xD1\x80\xD1\x8F\xD0\xB6\xD0\xB5\xD0\xBD\xD0\xB8\xD0\xB5&quot;</span>;</div>
+<div class="line"><span class="lineno">  350</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> renamePkt = BuildEquipmentSetSavePacket(setGuid, 0, cyrillic10, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  351</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(renamePkt);</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    Tester-&gt;SendEquipmentSetList();</div>
+<div class="line"><span class="lineno">  354</span>    ASSERT_EQ(EquipmentSetPacketCapture::LastList.size(), 1u);</div>
+<div class="line"><span class="lineno">  355</span>    EXPECT_EQ(EquipmentSetPacketCapture::LastList[0].Name, cyrillic10);</div>
+<div class="line"><span class="lineno">  356</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a3a0e34098e5f5a7a3b2944e2f9bf90b3" name="a3a0e34098e5f5a7a3b2944e2f9bf90b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a0e34098e5f5a7a3b2944e2f9bf90b3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a0e34098e5f5a7a3b2944e2f9bf90b3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -217,22 +302,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  245</span>{</div>
-<div class="line"><span class="lineno">  246</span>    std::string <span class="keyword">const</span> cyrillic10 = <span class="stringliteral">&quot;\xD0\xA1\xD0\xBD\xD0\xB0\xD1\x80\xD1\x8F\xD0\xB6\xD0\xB5\xD0\xBD\xD0\xB8\xD0\xB5&quot;</span>;</div>
-<div class="line"><span class="lineno">  247</span>    ASSERT_EQ(cyrillic10.size(), 20u);</div>
-<div class="line"><span class="lineno">  248</span> </div>
-<div class="line"><span class="lineno">  249</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt = BuildEquipmentSetSavePacket(0, 0, cyrillic10, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  250</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pkt);</div>
-<div class="line"><span class="lineno">  251</span> </div>
-<div class="line"><span class="lineno">  252</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
-<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents[0].Index, 0u);</div>
-<div class="line"><span class="lineno">  254</span>    EXPECT_NE(EquipmentSetPacketCapture::SavedEvents[0].SetGuid, 0u);</div>
-<div class="line"><span class="lineno">  255</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
+<div class="line"><span class="lineno">  299</span>    std::string <span class="keyword">const</span> cyrillic10 = <span class="stringliteral">&quot;\xD0\xA1\xD0\xBD\xD0\xB0\xD1\x80\xD1\x8F\xD0\xB6\xD0\xB5\xD0\xBD\xD0\xB8\xD0\xB5&quot;</span>;</div>
+<div class="line"><span class="lineno">  300</span>    ASSERT_EQ(cyrillic10.size(), 20u);</div>
+<div class="line"><span class="lineno">  301</span> </div>
+<div class="line"><span class="lineno">  302</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt = BuildEquipmentSetSavePacket(0, 0, cyrillic10, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  303</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pkt);</div>
+<div class="line"><span class="lineno">  304</span> </div>
+<div class="line"><span class="lineno">  305</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
+<div class="line"><span class="lineno">  306</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents[0].Index, 0u);</div>
+<div class="line"><span class="lineno">  307</span>    EXPECT_NE(EquipmentSetPacketCapture::SavedEvents[0].SetGuid, 0u);</div>
+<div class="line"><span class="lineno">  308</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="ac56f0d86a0ffce1b87d2a0fb7d4c8e51" name="ac56f0d86a0ffce1b87d2a0fb7d4c8e51"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac56f0d86a0ffce1b87d2a0fb7d4c8e51">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac56f0d86a0ffce1b87d2a0fb7d4c8e51">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -256,38 +341,37 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  260</span>{</div>
-<div class="line"><span class="lineno">  261</span>    std::string <span class="keyword">const</span> ascii31(31, <span class="charliteral">&#39;A&#39;</span>);</div>
-<div class="line"><span class="lineno">  262</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktAscii31 = BuildEquipmentSetSavePacket(0, 0, ascii31, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  263</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktAscii31);</div>
-<div class="line"><span class="lineno">  264</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
-<div class="line"><span class="lineno">  265</span> </div>
-<div class="line"><span class="lineno">  266</span>    <span class="comment">// 31 two-byte Cyrillic &#39;А&#39; (62 bytes, 31 UTF-8 characters)</span></div>
-<div class="line"><span class="lineno">  267</span>    std::string cyrillic31;</div>
-<div class="line"><span class="lineno">  268</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 31; ++i)</div>
-<div class="line"><span class="lineno">  269</span>        cyrillic31 += <span class="stringliteral">&quot;\xD0\x90&quot;</span>;</div>
-<div class="line"><span class="lineno">  270</span> </div>
-<div class="line"><span class="lineno">  271</span>    ASSERT_EQ(cyrillic31.size(), 62u);</div>
-<div class="line"><span class="lineno">  272</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktCyr31 = BuildEquipmentSetSavePacket(0, 1, cyrillic31, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  273</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktCyr31);</div>
-<div class="line"><span class="lineno">  274</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
-<div class="line"><span class="lineno">  275</span> </div>
-<div class="line"><span class="lineno">  276</span>    std::string <span class="keyword">const</span> ascii32(32, <span class="charliteral">&#39;A&#39;</span>);</div>
-<div class="line"><span class="lineno">  277</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktAscii32 = BuildEquipmentSetSavePacket(0, 2, ascii32, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  278</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktAscii32);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>    std::string <span class="keyword">const</span> cyrillic32 = cyrillic31 + <span class="stringliteral">&quot;\xD0\x90&quot;</span>;</div>
-<div class="line"><span class="lineno">  282</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktCyr32 = BuildEquipmentSetSavePacket(0, 3, cyrillic32, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
-<div class="line"><span class="lineno">  283</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktCyr32);</div>
-<div class="line"><span class="lineno">  284</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
-<div class="line"><span class="lineno">  285</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  313</span>{</div>
+<div class="line"><span class="lineno">  314</span>    std::string <span class="keyword">const</span> ascii31(31, <span class="charliteral">&#39;A&#39;</span>);</div>
+<div class="line"><span class="lineno">  315</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktAscii31 = BuildEquipmentSetSavePacket(0, 0, ascii31, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  316</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktAscii31);</div>
+<div class="line"><span class="lineno">  317</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 1u);</div>
+<div class="line"><span class="lineno">  318</span> </div>
+<div class="line"><span class="lineno">  319</span>    <span class="comment">// 31 two-byte Cyrillic &#39;А&#39; (62 bytes, 31 UTF-8 characters)</span></div>
+<div class="line"><span class="lineno">  320</span>    std::string cyrillic31;</div>
+<div class="line"><span class="lineno">  321</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 31; ++i)</div>
+<div class="line"><span class="lineno">  322</span>        cyrillic31 += <span class="stringliteral">&quot;\xD0\x90&quot;</span>;</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>    ASSERT_EQ(cyrillic31.size(), 62u);</div>
+<div class="line"><span class="lineno">  325</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktCyr31 = BuildEquipmentSetSavePacket(0, 1, cyrillic31, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  326</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktCyr31);</div>
+<div class="line"><span class="lineno">  327</span>    ASSERT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>    std::string <span class="keyword">const</span> ascii32(32, <span class="charliteral">&#39;A&#39;</span>);</div>
+<div class="line"><span class="lineno">  330</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktAscii32 = BuildEquipmentSetSavePacket(0, 2, ascii32, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  331</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktAscii32);</div>
+<div class="line"><span class="lineno">  332</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
+<div class="line"><span class="lineno">  333</span> </div>
+<div class="line"><span class="lineno">  334</span>    std::string <span class="keyword">const</span> cyrillic32 = cyrillic31 + <span class="stringliteral">&quot;\xD0\x90&quot;</span>;</div>
+<div class="line"><span class="lineno">  335</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pktCyr32 = BuildEquipmentSetSavePacket(0, 3, cyrillic32, <span class="stringliteral">&quot;INV_Misc_QuestionMark&quot;</span>);</div>
+<div class="line"><span class="lineno">  336</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetSave(pktCyr32);</div>
+<div class="line"><span class="lineno">  337</span>    EXPECT_EQ(EquipmentSetPacketCapture::SavedEvents.size(), 2u);</div>
+<div class="line"><span class="lineno">  338</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
 <a id="a2104fb3bca31de77f742a1120f9209bd" name="a2104fb3bca31de77f742a1120f9209bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2104fb3bca31de77f742a1120f9209bd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2104fb3bca31de77f742a1120f9209bd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -311,42 +395,42 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  368</span>{</div>
-<div class="line"><span class="lineno">  369</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  370</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  371</span> </div>
-<div class="line"><span class="lineno">  372</span>    <span class="keyword">auto</span> equipSlots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  373</span>    equipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  374</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> equipPkt = BuildEquipmentSetUsePacket(equipSlots);</div>
-<div class="line"><span class="lineno">  375</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(equipPkt);</div>
-<div class="line"><span class="lineno">  376</span>    ASSERT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  377</span>    EquipmentSetPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  378</span> </div>
-<div class="line"><span class="lineno">  379</span>    helm-&gt;<a class="code hl_variable" href="../../d0/dae/classItem.html#acf64de3e7484114cf83ba5fb432c9d60">m_lootGenerated</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  380</span> </div>
-<div class="line"><span class="lineno">  381</span>    <span class="keyword">auto</span> unequipSlots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  382</span>    unequipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
-<div class="line"><span class="lineno">  383</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unequipPkt = BuildEquipmentSetUsePacket(unequipSlots);</div>
-<div class="line"><span class="lineno">  384</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(unequipPkt);</div>
-<div class="line"><span class="lineno">  385</span> </div>
-<div class="line"><span class="lineno">  386</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  387</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  388</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
-<div class="line"><span class="lineno">  389</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  390</span>}</div>
-<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_HEAD</div><div class="ttdef"><b>Definition</b> Player.h:660</div></div>
-<div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:655</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  423</span>{</div>
+<div class="line"><span class="lineno">  424</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  425</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  426</span> </div>
+<div class="line"><span class="lineno">  427</span>    <span class="keyword">auto</span> equipSlots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  428</span>    equipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  429</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> equipPkt = BuildEquipmentSetUsePacket(equipSlots);</div>
+<div class="line"><span class="lineno">  430</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(equipPkt);</div>
+<div class="line"><span class="lineno">  431</span>    ASSERT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  432</span>    EquipmentSetPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  433</span> </div>
+<div class="line"><span class="lineno">  434</span>    helm-&gt;<a class="code hl_variable" href="../../d0/dae/classItem.html#acf64de3e7484114cf83ba5fb432c9d60">m_lootGenerated</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>    <span class="keyword">auto</span> unequipSlots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  437</span>    unequipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
+<div class="line"><span class="lineno">  438</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> unequipPkt = BuildEquipmentSetUsePacket(unequipSlots);</div>
+<div class="line"><span class="lineno">  439</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(unequipPkt);</div>
+<div class="line"><span class="lineno">  440</span> </div>
+<div class="line"><span class="lineno">  441</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  442</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  443</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
+<div class="line"><span class="lineno">  444</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  445</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_HEAD</div><div class="ttdef"><b>Definition</b> Player.h:662</div></div>
+<div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:657</div></div>
 <div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
 <div class="ttc" id="aclassItem_html_acf64de3e7484114cf83ba5fb432c9d60"><div class="ttname"><a href="../../d0/dae/classItem.html#acf64de3e7484114cf83ba5fb432c9d60">Item::m_lootGenerated</a></div><div class="ttdeci">bool m_lootGenerated</div><div class="ttdef"><b>Definition</b> Item.h:324</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00660">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l00324">Item::m_lootGenerated</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00662">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l00324">Item::m_lootGenerated</a>.</p>
 
 </div>
 </div>
 <a id="a86b8504b1855792abbea9a7ed90e8679" name="a86b8504b1855792abbea9a7ed90e8679"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a86b8504b1855792abbea9a7ed90e8679">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a86b8504b1855792abbea9a7ed90e8679">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -370,34 +454,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  308</span>{</div>
-<div class="line"><span class="lineno">  309</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* trinket = AddItemToBackpack(TEST_EQSET_TRINKET_ENTRY);</div>
-<div class="line"><span class="lineno">  310</span>    ASSERT_NE(trinket, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  311</span> </div>
-<div class="line"><span class="lineno">  312</span>    Tester-&gt;SetLevel(70);</div>
-<div class="line"><span class="lineno">  313</span> </div>
-<div class="line"><span class="lineno">  314</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  315</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>] = trinket-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  316</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
-<div class="line"><span class="lineno">  317</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  320</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  321</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
-<div class="line"><span class="lineno">  322</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  323</span>    ASSERT_FALSE(EquipmentSetPacketCapture::EquipErrors.empty());</div>
-<div class="line"><span class="lineno">  324</span>    EXPECT_EQ(EquipmentSetPacketCapture::EquipErrors.back(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa73758f128eea33fa0aadbb1f03a65b44">EQUIP_ERR_CANT_EQUIP_LEVEL_I</a>));</div>
-<div class="line"><span class="lineno">  325</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  361</span>{</div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* trinket = AddItemToBackpack(TEST_EQSET_TRINKET_ENTRY);</div>
+<div class="line"><span class="lineno">  363</span>    ASSERT_NE(trinket, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    Tester-&gt;SetLevel(70);</div>
+<div class="line"><span class="lineno">  366</span> </div>
+<div class="line"><span class="lineno">  367</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  368</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>] = trinket-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  369</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  370</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
+<div class="line"><span class="lineno">  371</span> </div>
+<div class="line"><span class="lineno">  372</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  373</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  374</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
+<div class="line"><span class="lineno">  375</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  376</span>    ASSERT_FALSE(EquipmentSetPacketCapture::EquipErrors.empty());</div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_EQ(EquipmentSetPacketCapture::EquipErrors.back(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa73758f128eea33fa0aadbb1f03a65b44">EQUIP_ERR_CANT_EQUIP_LEVEL_I</a>));</div>
+<div class="line"><span class="lineno">  378</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa73758f128eea33fa0aadbb1f03a65b44"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa73758f128eea33fa0aadbb1f03a65b44">EQUIP_ERR_CANT_EQUIP_LEVEL_I</a></div><div class="ttdeci">@ EQUIP_ERR_CANT_EQUIP_LEVEL_I</div><div class="ttdef"><b>Definition</b> Item.h:48</div></div>
-<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_TRINKET1</div><div class="ttdef"><b>Definition</b> Player.h:672</div></div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_TRINKET1</div><div class="ttdef"><b>Definition</b> Player.h:674</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">EQUIP_ERR_CANT_EQUIP_LEVEL_I</a>, <a class="el" href="../../#l00672">EQUIPMENT_SLOT_TRINKET1</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00048">EQUIP_ERR_CANT_EQUIP_LEVEL_I</a>, <a class="el" href="../../#l00674">EQUIPMENT_SLOT_TRINKET1</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="ad89835010fa09a4e2f3cd001e26a8077" name="ad89835010fa09a4e2f3cd001e26a8077"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad89835010fa09a4e2f3cd001e26a8077">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad89835010fa09a4e2f3cd001e26a8077">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -421,34 +505,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  395</span>{</div>
-<div class="line"><span class="lineno">  396</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  397</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  398</span> </div>
-<div class="line"><span class="lineno">  399</span>    <span class="keyword">auto</span> equipSlots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  400</span>    equipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  401</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> equipPkt = BuildEquipmentSetUsePacket(equipSlots);</div>
-<div class="line"><span class="lineno">  402</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(equipPkt);</div>
-<div class="line"><span class="lineno">  403</span>    ASSERT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  404</span>    EquipmentSetPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  405</span> </div>
-<div class="line"><span class="lineno">  406</span>    <span class="keyword">auto</span> missingSlots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  407</span>    missingSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = ObjectGuid::Create&lt;HighGuid::Item&gt;(999999);</div>
-<div class="line"><span class="lineno">  408</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missingPkt = BuildEquipmentSetUsePacket(missingSlots);</div>
-<div class="line"><span class="lineno">  409</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(missingPkt);</div>
-<div class="line"><span class="lineno">  410</span> </div>
-<div class="line"><span class="lineno">  411</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  412</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  413</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
-<div class="line"><span class="lineno">  414</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  415</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  450</span>{</div>
+<div class="line"><span class="lineno">  451</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  452</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  453</span> </div>
+<div class="line"><span class="lineno">  454</span>    <span class="keyword">auto</span> equipSlots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  455</span>    equipSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  456</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> equipPkt = BuildEquipmentSetUsePacket(equipSlots);</div>
+<div class="line"><span class="lineno">  457</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(equipPkt);</div>
+<div class="line"><span class="lineno">  458</span>    ASSERT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  459</span>    EquipmentSetPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  460</span> </div>
+<div class="line"><span class="lineno">  461</span>    <span class="keyword">auto</span> missingSlots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  462</span>    missingSlots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = ObjectGuid::Create&lt;HighGuid::Item&gt;(999999);</div>
+<div class="line"><span class="lineno">  463</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> missingPkt = BuildEquipmentSetUsePacket(missingSlots);</div>
+<div class="line"><span class="lineno">  464</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(missingPkt);</div>
+<div class="line"><span class="lineno">  465</span> </div>
+<div class="line"><span class="lineno">  466</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  467</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  468</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
+<div class="line"><span class="lineno">  469</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  470</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00660">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00662">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="a7f156306a993e6e1279cc830bbe9326c" name="a7f156306a993e6e1279cc830bbe9326c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f156306a993e6e1279cc830bbe9326c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f156306a993e6e1279cc830bbe9326c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -472,30 +556,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  348</span>{</div>
-<div class="line"><span class="lineno">  349</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  350</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>    Tester-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
-<div class="line"><span class="lineno">  353</span> </div>
-<div class="line"><span class="lineno">  354</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  355</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  356</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
-<div class="line"><span class="lineno">  357</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
-<div class="line"><span class="lineno">  358</span> </div>
-<div class="line"><span class="lineno">  359</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  360</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  361</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
-<div class="line"><span class="lineno">  362</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  363</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
+<div class="line"><span class="lineno">  404</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  405</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    Tester-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  408</span> </div>
+<div class="line"><span class="lineno">  409</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  410</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  411</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  412</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  415</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  416</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
+<div class="line"><span class="lineno">  417</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  418</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a></div><div class="ttdeci">@ UNIT_FLAG_IN_COMBAT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:277</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00660">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l00277">UNIT_FLAG_IN_COMBAT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00662">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l00277">UNIT_FLAG_IN_COMBAT</a>.</p>
 
 </div>
 </div>
 <a id="ae10ee06258545bdcff4753359ddd0066" name="ae10ee06258545bdcff4753359ddd0066"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae10ee06258545bdcff4753359ddd0066">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae10ee06258545bdcff4753359ddd0066">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -519,28 +603,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  330</span>{</div>
-<div class="line"><span class="lineno">  331</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  332</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  335</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  336</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
-<div class="line"><span class="lineno">  337</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
-<div class="line"><span class="lineno">  338</span> </div>
-<div class="line"><span class="lineno">  339</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  340</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  341</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
-<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  343</span>}</div>
-<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_CHEST</div><div class="ttdef"><b>Definition</b> Player.h:664</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
+<div class="line"><span class="lineno">  384</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddItemToBackpack(TEST_EQSET_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  385</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  386</span>    Tester-&gt;SwapItem(helm-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), (<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a> &lt;&lt; 8) | <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>);</div>
+<div class="line"><span class="lineno">  387</span>    ASSERT_TRUE(helm-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  390</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a>] = helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  391</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  392</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
+<div class="line"><span class="lineno">  393</span> </div>
+<div class="line"><span class="lineno">  394</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  395</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  396</span>    EXPECT_NE(EquipmentSetPacketCapture::UseResults[0], 4u);</div>
+<div class="line"><span class="lineno">  397</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  398</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afac5910f0d7f72991e7e549b95258bd2b1">EQUIPMENT_SLOT_CHEST</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_CHEST</div><div class="ttdef"><b>Definition</b> Player.h:666</div></div>
+<div class="ttc" id="aclassItem_html_a74aacf543eefc8a1423c31a4e8a3d5ce"><div class="ttname"><a href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">Item::IsEquipped</a></div><div class="ttdeci">bool IsEquipped() const</div><div class="ttdef"><b>Definition</b> Item.cpp:802</div></div>
+<div class="ttc" id="aclassItem_html_a99b0a6a75ee480ff3586f191bb64a19a"><div class="ttname"><a href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">Item::GetPos</a></div><div class="ttdeci">uint16 GetPos() const</div><div class="ttdef"><b>Definition</b> Item.h:286</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00664">EQUIPMENT_SLOT_CHEST</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00666">EQUIPMENT_SLOT_CHEST</a>, <a class="el" href="../../#l00662">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l00802">Item::IsEquipped()</a>.</p>
 
 </div>
 </div>
 <a id="ac3c1cf11eda3c03abb369d629201da3c" name="ac3c1cf11eda3c03abb369d629201da3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac3c1cf11eda3c03abb369d629201da3c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3c1cf11eda3c03abb369d629201da3c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -564,29 +652,80 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  420</span>{</div>
-<div class="line"><span class="lineno">  421</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* trinket = AddItemToBackpack(TEST_EQSET_TRINKET_ENTRY);</div>
-<div class="line"><span class="lineno">  422</span>    ASSERT_NE(trinket, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  423</span> </div>
-<div class="line"><span class="lineno">  424</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
-<div class="line"><span class="lineno">  425</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>] = trinket-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
-<div class="line"><span class="lineno">  426</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
-<div class="line"><span class="lineno">  427</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
-<div class="line"><span class="lineno">  428</span> </div>
-<div class="line"><span class="lineno">  429</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  430</span>    EXPECT_EQ(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  431</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), trinket);</div>
-<div class="line"><span class="lineno">  432</span> </div>
-<div class="line"><span class="lineno">  433</span>    EquipmentSetPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  434</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> reusePkt = BuildEquipmentSetUsePacket(slots);</div>
-<div class="line"><span class="lineno">  435</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(reusePkt);</div>
-<div class="line"><span class="lineno">  436</span> </div>
-<div class="line"><span class="lineno">  437</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  438</span>    EXPECT_EQ(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  439</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), trinket);</div>
-<div class="line"><span class="lineno">  440</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  475</span>{</div>
+<div class="line"><span class="lineno">  476</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* trinket = AddItemToBackpack(TEST_EQSET_TRINKET_ENTRY);</div>
+<div class="line"><span class="lineno">  477</span>    ASSERT_NE(trinket, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  478</span> </div>
+<div class="line"><span class="lineno">  479</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  480</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>] = trinket-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  481</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  482</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
+<div class="line"><span class="lineno">  483</span> </div>
+<div class="line"><span class="lineno">  484</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_EQ(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), trinket);</div>
+<div class="line"><span class="lineno">  487</span> </div>
+<div class="line"><span class="lineno">  488</span>    EquipmentSetPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  489</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> reusePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  490</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(reusePkt);</div>
+<div class="line"><span class="lineno">  491</span> </div>
+<div class="line"><span class="lineno">  492</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  493</span>    EXPECT_EQ(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  494</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa6c59392fb13158757074daa4831b9733">EQUIPMENT_SLOT_TRINKET1</a>), trinket);</div>
+<div class="line"><span class="lineno">  495</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00672">EQUIPMENT_SLOT_TRINKET1</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00655">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00674">EQUIPMENT_SLOT_TRINKET1</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>.</p>
+
+</div>
+</div>
+<a id="ae0acbcf0239ed7a5a0818c28510f03e0" name="ae0acbcf0239ed7a5a0818c28510f03e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0acbcf0239ed7a5a0818c28510f03e0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">EquipmentSetHandlersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UseSwapsUniqueEquippedRingInSecondFingerSlot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  539</span>{</div>
+<div class="line"><span class="lineno">  540</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring1 = AddItemToBackpack(TEST_EQSET_RING_ENTRY);</div>
+<div class="line"><span class="lineno">  541</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring2 = AddItemToBackpack(TEST_EQSET_UNIQUE_RING);</div>
+<div class="line"><span class="lineno">  542</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* replacement = AddItemToBackpack(TEST_EQSET_UNIQUE_RING);</div>
+<div class="line"><span class="lineno">  543</span>    ASSERT_TRUE(ring1 &amp;&amp; ring2 &amp;&amp; replacement);</div>
+<div class="line"><span class="lineno">  544</span> </div>
+<div class="line"><span class="lineno">  545</span>    Tester-&gt;SwapItem(ring1-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), (<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a> &lt;&lt; 8) | <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>);</div>
+<div class="line"><span class="lineno">  546</span>    Tester-&gt;SwapItem(ring2-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), (<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a> &lt;&lt; 8) | <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a>);</div>
+<div class="line"><span class="lineno">  547</span> </div>
+<div class="line"><span class="lineno">  548</span>    <span class="keyword">auto</span> slots = MakeIgnoredSlots();</div>
+<div class="line"><span class="lineno">  549</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>] = ring1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  550</span>    slots[<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a>] = replacement-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  551</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> usePkt = BuildEquipmentSetUsePacket(slots);</div>
+<div class="line"><span class="lineno">  552</span>    Tester-&gt;GetSession()-&gt;HandleEquipmentSetUse(usePkt);</div>
+<div class="line"><span class="lineno">  553</span> </div>
+<div class="line"><span class="lineno">  554</span>    ASSERT_EQ(EquipmentSetPacketCapture::UseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  555</span>    EXPECT_EQ(EquipmentSetPacketCapture::UseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  556</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a>), replacement);</div>
+<div class="line"><span class="lineno">  557</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_FINGER1</div><div class="ttdef"><b>Definition</b> Player.h:672</div></div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_FINGER2</div><div class="ttdef"><b>Definition</b> Player.h:673</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00672">EQUIPMENT_SLOT_FINGER1</a>, <a class="el" href="../../#l00673">EQUIPMENT_SLOT_FINGER2</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, and <a class="el" href="../../#l00657">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
@@ -596,7 +735,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../db/db0/EquipmentSetHandlersTest_8cpp.html">EquipmentSetHandlersTest.cpp</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 12:34:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 15:25:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

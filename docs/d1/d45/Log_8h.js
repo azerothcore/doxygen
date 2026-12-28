@@ -1,6 +1,7 @@
 var Log_8h =
 [
     [ "Log", "d0/d77/classLog.html", "d0/d77/classLog" ],
+    [ "Log::StringViewHash", "d6/d5a/structLog_1_1StringViewHash.html", "d6/d5a/structLog_1_1StringViewHash" ],
     [ "LOG_DEBUG", "d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161", null ],
     [ "LOG_ERROR", "d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9", null ],
     [ "LOG_FATAL", "d1/d45/Log_8h.html#a0e09b50c268dc6897a1c70aa46de936e", null ],

@@ -76,6 +76,7 @@ var classSpellInfo =
     [ "IsAffectedBySpellMod", "d2/de9/classSpellInfo.html#a75e80fd4e12d1c445584627bb4bf9c84", null ],
     [ "IsAffectedBySpellMods", "d2/de9/classSpellInfo.html#aa957eeb510350df83e1e7f18994a53d0", null ],
     [ "IsAffectingArea", "d2/de9/classSpellInfo.html#adcb25797866149773be76304042db8a9", null ],
+    [ "IsAllowedInVehicleSeat", "d2/de9/classSpellInfo.html#a16488876300e26be2e8d95ba8a3ee5b6", null ],
     [ "IsAllowingDeadTarget", "d2/de9/classSpellInfo.html#a86f59d4445fd778eb13ee102eb53d3a8", null ],
     [ "IsAuraEffectEqual", "d2/de9/classSpellInfo.html#aaff0b37a606a1b7d4d46a6b46d42ba15", null ],
     [ "IsAuraExclusiveBySpecificPerCasterWith", "d2/de9/classSpellInfo.html#a3f193840a6704ec13ba08bbe39824737", null ],
