@@ -33,6 +33,7 @@ var WorldDatabase_8h =
       [ "WORLD_UPD_WAYPOINT_DATA_BY_WPGUID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ac7a1109e7b6fbb210f5b67698a206e9f", null ],
       [ "WORLD_SEL_WAYPOINT_DATA_MAX_ID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ace943e5219a35be58025ee60c9e9117f", null ],
       [ "WORLD_SEL_WAYPOINT_DATA_BY_ID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a40a80b70c5c6ca6547fcceafe0c26cfc", null ],
+      [ "WORLD_SEL_WAYPOINT_DATA_ADDON", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32ac991611e273073cd8580659306f6e697", null ],
       [ "WORLD_SEL_WAYPOINT_DATA_POS_BY_ID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32aa07f2dc41d58b4eec619c24062c91d43", null ],
       [ "WORLD_SEL_WAYPOINT_DATA_POS_FIRST_BY_ID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a225ae61d8eae338de963d887ecb204f9", null ],
       [ "WORLD_SEL_WAYPOINT_DATA_POS_LAST_BY_ID", "d3/d1f/WorldDatabase_8h.html#a736c0fca3c789518de967ddf4d44fc32a030964d0fbfcc43349b200f6e3c576fd", null ],

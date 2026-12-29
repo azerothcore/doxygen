@@ -467,7 +467,7 @@ var group__u2w =
       [ "HandlePartyAssignmentOpcode", "d8/d74/classWorldSession.html#a48aa6a0623a2a8c3e6bc58753a525d0b", null ],
       [ "HandlePetAbandon", "d8/d74/classWorldSession.html#ae7048a32a16757abc4bb083e379249b4", null ],
       [ "HandlePetAction", "d8/d74/classWorldSession.html#a8a8ff3651057722e5602e087d9d9c87c", null ],
-      [ "HandlePetActionHelper", "d8/d74/classWorldSession.html#aed37ffeb8c5b74e5762ed7b0a688951e", null ],
+      [ "HandlePetActionHelper", "d8/d74/classWorldSession.html#a69f737140458a1bfab409600eac49be8", null ],
       [ "HandlePetCancelAuraOpcode", "d8/d74/classWorldSession.html#a2aa7e10179c4bff07997c5636fbe6f06", null ],
       [ "HandlePetCastSpellOpcode", "d8/d74/classWorldSession.html#a30657b23cffcb5781db3d66d3be59bba", null ],
       [ "HandlePetitionBuyOpcode", "d8/d74/classWorldSession.html#a9203fdb4736a14abc796fcd97d106176", null ],

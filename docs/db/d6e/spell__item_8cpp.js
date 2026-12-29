@@ -159,10 +159,7 @@ var spell__item_8cpp =
     [ "spell_item_unstable_power", "d8/d7b/classspell__item__unstable__power.html", "d8/d7b/classspell__item__unstable__power" ],
     [ "spell_item_proc_below_pct_damaged", "d5/df9/classspell__item__proc__below__pct__damaged.html", "d5/df9/classspell__item__proc__below__pct__damaged" ],
     [ "spell_item_crystal_spire_of_karabor", "dd/dbd/classspell__item__crystal__spire__of__karabor.html", "dd/dbd/classspell__item__crystal__spire__of__karabor" ],
-    [ "spell_item_sunwell_exalted_caster_neck", "d9/d74/classspell__item__sunwell__exalted__caster__neck.html", "d9/d74/classspell__item__sunwell__exalted__caster__neck" ],
-    [ "spell_item_sunwell_exalted_healer_neck", "dd/d21/classspell__item__sunwell__exalted__healer__neck.html", "dd/d21/classspell__item__sunwell__exalted__healer__neck" ],
-    [ "spell_item_sunwell_exalted_melee_neck", "d5/d10/classspell__item__sunwell__exalted__melee__neck.html", "d5/d10/classspell__item__sunwell__exalted__melee__neck" ],
-    [ "spell_item_sunwell_exalted_tank_neck", "d4/df6/classspell__item__sunwell__exalted__tank__neck.html", "d4/df6/classspell__item__sunwell__exalted__tank__neck" ],
+    [ "spell_item_sunwell_exalted_neck", "d3/d38/classspell__item__sunwell__exalted__neck.html", "d3/d38/classspell__item__sunwell__exalted__neck" ],
     [ "spell_item_swift_hand_justice_dummy", "de/d93/classspell__item__swift__hand__justice__dummy.html", "de/d93/classspell__item__swift__hand__justice__dummy" ],
     [ "spell_item_tiny_abomination_in_a_jar", "d7/da8/classspell__item__tiny__abomination__in__a__jar.html", "d7/da8/classspell__item__tiny__abomination__in__a__jar" ],
     [ "spell_item_tiny_abomination_in_a_jar_hero", "d2/d0b/classspell__item__tiny__abomination__in__a__jar__hero.html", "d2/d0b/classspell__item__tiny__abomination__in__a__jar__hero" ],
@@ -659,10 +656,16 @@ var spell__item_8cpp =
       [ "SPELL_SOUL_PRESERVER_SHAMAN", "db/d6e/spell__item_8cpp.html#a90e0b4df9c61539ca069a60ccbd90874a86844389607a221573ef4b4d17fdb561", null ]
     ] ],
     [ "SunwellExaltedNeck", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68", [
-      [ "SPELL_LIGHTS_WRATH", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68aab22daa2799844a7aa0718465e89a5fc", null ],
+      [ "FACTION_THE_ALDOR", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68abad20044a28dbb174271d95dd95321b9", null ],
+      [ "FACTION_THE_SCRYERS", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a750f76e49e743786a48b059a874565a1", null ],
+      [ "SPELL_ARCANE_STRIKE", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a5de969a4eaa593de606c9b66b49738aa", null ],
       [ "SPELL_ARCANE_BOLT", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68acc9efd3c20d926022e44fab28656b29c", null ],
-      [ "SPELL_LIGHTS_STRENGTH", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a11e38aabc56bf8770721f0a16a3a7f52", null ],
-      [ "SPELL_LIGHTS_WARD", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a8e53fe9a07b41e360ecc32fa18468246", null ]
+      [ "SPELL_ARCANE_SURGE", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a58de4de761428ed711618b5a6a70ebb9", null ],
+      [ "SPELL_ARCANE_INSIGHT", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a74498d38586875a4f2437856f1d1fd5e", null ],
+      [ "SPELL_LIGHTS_WARD", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a8e53fe9a07b41e360ecc32fa18468246", null ],
+      [ "SPELL_LIGHTS_SALVATION", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a71ea56a116b0d1b65e8b1d097b01b625", null ],
+      [ "SPELL_LIGHTS_WRATH", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68aab22daa2799844a7aa0718465e89a5fc", null ],
+      [ "SPELL_LIGHTS_STRENGTH", "db/d6e/spell__item_8cpp.html#a2d1ef735ed14ef5a75e9a002b6659c68a11e38aabc56bf8770721f0a16a3a7f52", null ]
     ] ],
     [ "SwiftHandOfJustice", "db/d6e/spell__item_8cpp.html#a1764822acae69c6bd6b43ec5b450540b", [
       [ "SPELL_SWIFT_HAND_OF_JUSTICE_HEAL", "db/d6e/spell__item_8cpp.html#a1764822acae69c6bd6b43ec5b450540bac3b69fe45d3611e7423f22c59b896f52", null ]

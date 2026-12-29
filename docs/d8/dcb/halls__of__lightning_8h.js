@@ -24,6 +24,7 @@ var halls__of__lightning_8h =
       [ "GO_LOKEN_THRONE", "d8/dcb/halls__of__lightning_8h.html#a32c56077197ba30bb4a0f7c7ed0e30baa34f7d3fb54b571aef3f476e267de512a", null ]
     ] ],
     [ "HoLNPCs", "d8/dcb/halls__of__lightning_8h.html#a142cf2087e521648bd7ea9b7495afc85", [
+      [ "NPC_VOLKHAN", "d8/dcb/halls__of__lightning_8h.html#a142cf2087e521648bd7ea9b7495afc85ad22174c12671fe5c85401bb03873d3f1", null ],
       [ "NPC_TITANIUM_THUNDERER", "d8/dcb/halls__of__lightning_8h.html#a142cf2087e521648bd7ea9b7495afc85ae1fe986c03c7e3ea9a413cf0831631a8", null ],
       [ "NPC_TITANIUM_SIEGEBREAKER", "d8/dcb/halls__of__lightning_8h.html#a142cf2087e521648bd7ea9b7495afc85a5665655f9ffabdab88fc4a691a796023", null ]
     ] ],

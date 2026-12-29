@@ -34,7 +34,7 @@ var classAchievementMgr =
     [ "SendAllAchievementData", "d8/d77/classAchievementMgr.html#a893f912444b98ab96736f44b91f8e297", null ],
     [ "SendCriteriaUpdate", "d8/d77/classAchievementMgr.html#a6ab19372da640991eeb1fba0c43d8e08", null ],
     [ "SendRespondInspectAchievements", "d8/d77/classAchievementMgr.html#ac76475c91a9869fdf4b78b06e5316a42", null ],
-    [ "SetCriteriaProgress", "d8/d77/classAchievementMgr.html#a40e7823518ed3c7384c51105b8a9d3f9", null ],
+    [ "SetCriteriaProgress", "d8/d77/classAchievementMgr.html#a04fd865040332391dbe12f6899b612e1", null ],
     [ "StartTimedAchievement", "d8/d77/classAchievementMgr.html#a1840dad4136aa903439886dbf17a4af4", null ],
     [ "Update", "d8/d77/classAchievementMgr.html#aebe4155ad5883865d85abf6a8ec48643", null ],
     [ "UpdateAchievementCriteria", "d8/d77/classAchievementMgr.html#a37d1c40d3c598f193471ed407e43b548", null ],

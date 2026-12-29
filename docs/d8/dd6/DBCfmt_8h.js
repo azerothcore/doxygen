@@ -62,6 +62,7 @@ var DBCfmt_8h =
     [ "ItemRandomSuffixfmt", "d8/dd6/DBCfmt_8h.html#ade554da74d26f293d377fd1089514951", null ],
     [ "ItemSetEntryfmt", "d8/dd6/DBCfmt_8h.html#adbac7eb0f3fcc8bd7bf4d6ff2b2202fc", null ],
     [ "LFGDungeonEntryfmt", "d8/dd6/DBCfmt_8h.html#a3909b2dd872ea3a006038c6070d5f0b1", null ],
+    [ "LFGDungeonExpansionEntryfmt", "d8/dd6/DBCfmt_8h.html#addd638d15183f4ef3b553a00cb70fb25", null ],
     [ "LightEntryfmt", "d8/dd6/DBCfmt_8h.html#a80a9b3c3eda13a8ef3b8f5193f84b016", null ],
     [ "LiquidTypefmt", "d8/dd6/DBCfmt_8h.html#aca90fef36ea63da13958a5b64c5b71f3", null ],
     [ "LockEntryfmt", "d8/dd6/DBCfmt_8h.html#a7dc8655fce93259051dbbaa93016db57", null ],

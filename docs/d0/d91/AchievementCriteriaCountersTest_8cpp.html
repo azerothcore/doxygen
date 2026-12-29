@@ -112,18 +112,34 @@ $(document).ready(function(){initNavTree('d0/d91/AchievementCriteriaCountersTest
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">AchievementMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">CharacterDatabase.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCEnums.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Field.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">QueryResult.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/PlayerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellInfoTestHelper.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">TestPlayer.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;variant&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -141,10 +157,24 @@ Functions</h2></td></tr>
 <tr class="separator:ad6b460dcd0897518a3c1e11a5841d4ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab2e71b55220832802ee0bfdb185b9609" id="r_ab2e71b55220832802ee0bfdb185b9609"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#ab2e71b55220832802ee0bfdb185b9609">TEST_F</a> (AchievementCriteriaCountersTest, LearnSkillLevelCountsRanks)</td></tr>
 <tr class="separator:ab2e71b55220832802ee0bfdb185b9609"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea3351a0f3606c346e89b16e41b88da3" id="r_aea3351a0f3606c346e89b16e41b88da3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#aea3351a0f3606c346e89b16e41b88da3">TEST_F</a> (AchievementCriteriaCountersTest, OnlyMoneyStatisticsHaveALimit)</td></tr>
+<tr class="separator:aea3351a0f3606c346e89b16e41b88da3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79d977415da2cc326469d060b0eee300" id="r_a79d977415da2cc326469d060b0eee300"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#a79d977415da2cc326469d060b0eee300">TEST_F</a> (AchievementCriteriaCountersTest, AllAchievementDataAndInspectEncode64BitCounter)</td></tr>
+<tr class="separator:a79d977415da2cc326469d060b0eee300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd4542d5f380d53d6bd35d623c3f7a4f" id="r_acd4542d5f380d53d6bd35d623c3f7a4f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#acd4542d5f380d53d6bd35d623c3f7a4f">TEST_F</a> (AchievementCriteriaCountersTest, LoadAndSaveRoundTrip64BitCounter)</td></tr>
+<tr class="separator:acd4542d5f380d53d6bd35d623c3f7a4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa588c6347de731c0de04622dc7e3981e" id="r_aa588c6347de731c0de04622dc7e3981e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#aa588c6347de731c0de04622dc7e3981e">TEST_F</a> (AchievementCriteriaCountersTest, SummAchievementDoesNotTruncate64BitCounters)</td></tr>
+<tr class="separator:aa588c6347de731c0de04622dc7e3981e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54e4c6be0b95586a865866ffdd6f0c50" id="r_a54e4c6be0b95586a865866ffdd6f0c50"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#a54e4c6be0b95586a865866ffdd6f0c50">TEST_F</a> (AchievementCriteriaCountersTest, StoredMoneyStatisticIsCappedOnLoad)</td></tr>
+<tr class="separator:a54e4c6be0b95586a865866ffdd6f0c50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a083badce3b36797e16cb64a2c5eb2236" id="r_a083badce3b36797e16cb64a2c5eb2236"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#a083badce3b36797e16cb64a2c5eb2236">TEST_F</a> (AchievementCriteriaCountersTest, FirstMoneyStatisticAmountIsCapped)</td></tr>
+<tr class="separator:a083badce3b36797e16cb64a2c5eb2236"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46c2ccd561c13cb1c8caca8021172281" id="r_a46c2ccd561c13cb1c8caca8021172281"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html#a46c2ccd561c13cb1c8caca8021172281">TEST_F</a> (AchievementCriteriaCountersTest, StatisticCounterStopsAtMaximumWithoutWrapping)</td></tr>
+<tr class="separator:a46c2ccd561c13cb1c8caca8021172281"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ad6b460dcd0897518a3c1e11a5841d4ba" name="ad6b460dcd0897518a3c1e11a5841d4ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6b460dcd0897518a3c1e11a5841d4ba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6b460dcd0897518a3c1e11a5841d4ba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -168,38 +198,148 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  302</span>{</div>
-<div class="line"><span class="lineno">  303</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(4, <span class="stringliteral">&quot;RankOrderTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  304</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
-<div class="line"><span class="lineno">  305</span> </div>
-<div class="line"><span class="lineno">  306</span>    <span class="comment">// Know rank 2 first, then add rank 1: addSpell marks rank 1 inactive before updating criteria.</span></div>
-<div class="line"><span class="lineno">  307</span>    AddPlayerSpell(player, TEST_SPELL_CHAIN_RANK_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  308</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a34cfec0818ccba7a6f57f8b18ff91f33">addSpell</a>(TEST_SPELL_CHAIN_RANK_1, <a class="code hl_define" href="../../da/dbf/Player_8h.html#a6a6dfeb0ddba76f8c51abbe98ea08609">SPEC_MASK_ALL</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  309</span> </div>
-<div class="line"><span class="lineno">  310</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress =</div>
-<div class="line"><span class="lineno">  311</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_RANKED_SKILL));</div>
-<div class="line"><span class="lineno">  312</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 1u);</div>
-<div class="line"><span class="lineno">  314</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  469</span>{</div>
+<div class="line"><span class="lineno">  470</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(4, <span class="stringliteral">&quot;RankOrderTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  471</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>    <span class="comment">// Know rank 2 first, then add rank 1: addSpell marks rank 1 inactive before updating criteria.</span></div>
+<div class="line"><span class="lineno">  474</span>    AddPlayerSpell(player, TEST_SPELL_CHAIN_RANK_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  475</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a34cfec0818ccba7a6f57f8b18ff91f33">addSpell</a>(TEST_SPELL_CHAIN_RANK_1, <a class="code hl_define" href="../../da/dbf/Player_8h.html#a6a6dfeb0ddba76f8c51abbe98ea08609">SPEC_MASK_ALL</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  476</span> </div>
+<div class="line"><span class="lineno">  477</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress =</div>
+<div class="line"><span class="lineno">  478</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_RANKED_SKILL));</div>
+<div class="line"><span class="lineno">  479</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  480</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 1u);</div>
+<div class="line"><span class="lineno">  481</span>}</div>
 <div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a></div><div class="ttdeci">@ SEC_PLAYER</div><div class="ttdef"><b>Definition</b> Common.h:57</div></div>
 <div class="ttc" id="aDBCStores_8cpp_html_a048d8954e38d54a58ce1657d2aef2475"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a></div><div class="ttdeci">DBCStorage&lt; AchievementCriteriaEntry &gt; sAchievementCriteriaStore(AchievementCriteriafmt)</div></div>
-<div class="ttc" id="aPlayer_8h_html_a6a6dfeb0ddba76f8c51abbe98ea08609"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a6a6dfeb0ddba76f8c51abbe98ea08609">SPEC_MASK_ALL</a></div><div class="ttdeci">#define SPEC_MASK_ALL</div><div class="ttdef"><b>Definition</b> Player.h:188</div></div>
-<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a></div><div class="ttdeci">@ PLAYERSPELL_UNCHANGED</div><div class="ttdef"><b>Definition</b> Player.h:130</div></div>
+<div class="ttc" id="aPlayer_8h_html_a6a6dfeb0ddba76f8c51abbe98ea08609"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a6a6dfeb0ddba76f8c51abbe98ea08609">SPEC_MASK_ALL</a></div><div class="ttdeci">#define SPEC_MASK_ALL</div><div class="ttdef"><b>Definition</b> Player.h:196</div></div>
+<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a></div><div class="ttdeci">@ PLAYERSPELL_UNCHANGED</div><div class="ttdef"><b>Definition</b> Player.h:138</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a></div><div class="ttdeci">@ RACE_HUMAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:71</div></div>
-<div class="ttc" id="aclassAchievementMgr_html_a06a01a6fa36ea437a44c1f95fb5bcaf6"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">AchievementMgr::GetCriteriaProgress</a></div><div class="ttdeci">CriteriaProgress * GetCriteriaProgress(AchievementCriteriaEntry const *entry)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2117</div></div>
-<div class="ttc" id="aclassPlayer_html_a34cfec0818ccba7a6f57f8b18ff91f33"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a34cfec0818ccba7a6f57f8b18ff91f33">Player::addSpell</a></div><div class="ttdeci">bool addSpell(uint32 spellId, uint8 addSpecMask, bool updateActive, bool temporary=false, bool learnFromSkill=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:3322</div></div>
-<div class="ttc" id="aclassPlayer_html_ab3a974144c3ed2c9c61feb261ec907ff"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">Player::GetAchievementMgr</a></div><div class="ttdeci">AchievementMgr * GetAchievementMgr() const</div><div class="ttdef"><b>Definition</b> Player.h:2624</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_a06a01a6fa36ea437a44c1f95fb5bcaf6"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">AchievementMgr::GetCriteriaProgress</a></div><div class="ttdeci">CriteriaProgress * GetCriteriaProgress(AchievementCriteriaEntry const *entry)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2139</div></div>
+<div class="ttc" id="aclassPlayer_html_a34cfec0818ccba7a6f57f8b18ff91f33"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a34cfec0818ccba7a6f57f8b18ff91f33">Player::addSpell</a></div><div class="ttdeci">bool addSpell(uint32 spellId, uint8 addSpecMask, bool updateActive, bool temporary=false, bool learnFromSkill=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:3338</div></div>
+<div class="ttc" id="aclassPlayer_html_ab3a974144c3ed2c9c61feb261ec907ff"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">Player::GetAchievementMgr</a></div><div class="ttdeci">AchievementMgr * GetAchievementMgr() const</div><div class="ttdef"><b>Definition</b> Player.h:2623</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
 <div class="ttc" id="aclassTestPlayer_html_a636a3a30b9468266515377f4100f5964"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">TestPlayer::SetRaceForTest</a></div><div class="ttdeci">void SetRaceForTest(uint8 race)</div><div class="ttdef"><b>Definition</b> TestPlayer.h:52</div></div>
 <div class="ttc" id="astructCriteriaProgress_html"><div class="ttname"><a href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a></div><div class="ttdef"><b>Definition</b> AchievementMgr.h:50</div></div>
-<div class="ttc" id="astructCriteriaProgress_html_a5ba0b1002e0bfd61ad17b2130a207cb1"><div class="ttname"><a href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">CriteriaProgress::counter</a></div><div class="ttdeci">uint32 counter</div><div class="ttdef"><b>Definition</b> AchievementMgr.h:51</div></div>
+<div class="ttc" id="astructCriteriaProgress_html_ab017a1b9c2787c8f0650dce7aa9371c6"><div class="ttname"><a href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">CriteriaProgress::counter</a></div><div class="ttdeci">uint64 counter</div><div class="ttdef"><b>Definition</b> AchievementMgr.h:51</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03322">Player::addSpell()</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02624">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02117">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00130">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l00188">SPEC_MASK_ALL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03338">Player::addSpell()</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00138">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l00196">SPEC_MASK_ALL</a>.</p>
+
+</div>
+</div>
+<a id="a79d977415da2cc326469d060b0eee300" name="a79d977415da2cc326469d060b0eee300"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79d977415da2cc326469d060b0eee300">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AllAchievementDataAndInspectEncode64BitCounter&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  551</span>{</div>
+<div class="line"><span class="lineno">  552</span>    AchievementPacketCapture::EnsureRegistered();</div>
+<div class="line"><span class="lineno">  553</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* target = CreateTestPlayer(7, <span class="stringliteral">&quot;InspectTarget&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  554</span>    target-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  555</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* inspector = CreateTestPlayer(8, <span class="stringliteral">&quot;Inspector&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  556</span>    inspector-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  557</span> </div>
+<div class="line"><span class="lineno">  558</span>    target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 3000000000u);</div>
+<div class="line"><span class="lineno">  559</span>    target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 2000000000u);</div>
+<div class="line"><span class="lineno">  560</span> </div>
+<div class="line"><span class="lineno">  561</span>    AchievementPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  562</span>    AchievementPacketCapture::Capturing = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  563</span>    target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a893f912444b98ab96736f44b91f8e297">SendAllAchievementData</a>();</div>
+<div class="line"><span class="lineno">  564</span>    target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#ac76475c91a9869fdf4b78b06e5316a42">SendRespondInspectAchievements</a>(inspector);</div>
+<div class="line"><span class="lineno">  565</span> </div>
+<div class="line"><span class="lineno">  566</span>    ASSERT_EQ(AchievementPacketCapture::Sent.size(), 2u);</div>
+<div class="line"><span class="lineno">  567</span>    EXPECT_EQ(AchievementPacketCapture::Sent[0].GetOpcode(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9d31a41da9eb0a319c3546e02b5532ec">SMSG_ALL_ACHIEVEMENT_DATA</a>);</div>
+<div class="line"><span class="lineno">  568</span>    EXPECT_EQ(AchievementPacketCapture::Sent[1].GetOpcode(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4c0c6308b49b07ea8ae00a821269bc3e">SMSG_RESPOND_INSPECT_ACHIEVEMENTS</a>);</div>
+<div class="line"><span class="lineno">  569</span> </div>
+<div class="line"><span class="lineno">  570</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> selfCounter = 0;</div>
+<div class="line"><span class="lineno">  571</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> inspectCounter = 0;</div>
+<div class="line"><span class="lineno">  572</span>    EXPECT_TRUE(FindCriteriaCounterInAllData(AchievementPacketCapture::Sent[0], <span class="keyword">false</span>, TEST_CRIT_DMG_STAT,</div>
+<div class="line"><span class="lineno">  573</span>                                             selfCounter));</div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_TRUE(FindCriteriaCounterInAllData(AchievementPacketCapture::Sent[1], <span class="keyword">true</span>, TEST_CRIT_DMG_STAT,</div>
+<div class="line"><span class="lineno">  575</span>                                             inspectCounter));</div>
+<div class="line"><span class="lineno">  576</span>    EXPECT_EQ(selfCounter, 5000000000ULL);</div>
+<div class="line"><span class="lineno">  577</span>    EXPECT_EQ(inspectCounter, 5000000000ULL);</div>
+<div class="line"><span class="lineno">  578</span>}</div>
+<div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</div><div class="ttdef"><b>Definition</b> DBCEnums.h:130</div></div>
+<div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_a893f912444b98ab96736f44b91f8e297"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a893f912444b98ab96736f44b91f8e297">AchievementMgr::SendAllAchievementData</a></div><div class="ttdeci">void SendAllAchievementData() const</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2420</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_ac76475c91a9869fdf4b78b06e5316a42"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#ac76475c91a9869fdf4b78b06e5316a42">AchievementMgr::SendRespondInspectAchievements</a></div><div class="ttdeci">void SendRespondInspectAchievements(Player *player) const</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2427</div></div>
+<div class="ttc" id="aclassPlayer_html_a04bc54fb5b9161aa37fc07524af92634"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">Player::UpdateAchievementCriteria</a></div><div class="ttdeci">void UpdateAchievementCriteria(AchievementCriteriaTypes type, uint32 miscValue1=0, uint32 miscValue2=0, Unit *unit=nullptr)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:2434</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4c0c6308b49b07ea8ae00a821269bc3e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4c0c6308b49b07ea8ae00a821269bc3e">SMSG_RESPOND_INSPECT_ACHIEVEMENTS</a></div><div class="ttdeci">@ SMSG_RESPOND_INSPECT_ACHIEVEMENTS</div><div class="ttdef"><b>Definition</b> Opcodes.h:1162</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9d31a41da9eb0a319c3546e02b5532ec"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9d31a41da9eb0a319c3546e02b5532ec">SMSG_ALL_ACHIEVEMENT_DATA</a></div><div class="ttdeci">@ SMSG_ALL_ACHIEVEMENT_DATA</div><div class="ttdef"><b>Definition</b> Opcodes.h:1179</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00130">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l02420">AchievementMgr::SendAllAchievementData()</a>, <a class="el" href="../../#l02427">AchievementMgr::SendRespondInspectAchievements()</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, <a class="el" href="../../#l01179">SMSG_ALL_ACHIEVEMENT_DATA</a>, <a class="el" href="../../#l01162">SMSG_RESPOND_INSPECT_ACHIEVEMENTS</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
+
+</div>
+</div>
+<a id="a083badce3b36797e16cb64a2c5eb2236" name="a083badce3b36797e16cb64a2c5eb2236"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a083badce3b36797e16cb64a2c5eb2236">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FirstMoneyStatisticAmountIsCapped&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  661</span>{</div>
+<div class="line"><span class="lineno">  662</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(12, <span class="stringliteral">&quot;FirstMoneyTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  663</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  664</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  665</span> </div>
+<div class="line"><span class="lineno">  666</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> aboveLimit = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::numeric_limits&lt;int32&gt;::max()) + 1000u;</div>
+<div class="line"><span class="lineno">  667</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae7b7a49cf33ef3e8a3a1b6a3168055c4">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a>, aboveLimit);</div>
+<div class="line"><span class="lineno">  668</span> </div>
+<div class="line"><span class="lineno">  669</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* gold = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_GOLD_STAT));</div>
+<div class="line"><span class="lineno">  670</span>    ASSERT_NE(gold, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  671</span>    EXPECT_EQ(gold-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(std::numeric_limits&lt;int32&gt;::max()));</div>
+<div class="line"><span class="lineno">  672</span>}</div>
+<div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19ae7b7a49cf33ef3e8a3a1b6a3168055c4"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae7b7a49cf33ef3e8a3a1b6a3168055c4">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</div><div class="ttdef"><b>Definition</b> DBCEnums.h:179</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aclassAchievementMgr_html"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a></div><div class="ttdef"><b>Definition</b> AchievementMgr.h:293</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00179">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
 
 </div>
 </div>
 <a id="ab2e71b55220832802ee0bfdb185b9609" name="ab2e71b55220832802ee0bfdb185b9609"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2e71b55220832802ee0bfdb185b9609">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2e71b55220832802ee0bfdb185b9609">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223,32 +363,31 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
-<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(5, <span class="stringliteral">&quot;SkillRankTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  320</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
-<div class="line"><span class="lineno">  321</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
-<div class="line"><span class="lineno">  322</span> </div>
-<div class="line"><span class="lineno">  323</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">SetSkill</a>(TEST_SKILL_WITH_RANKS, 2, 1, 150);</div>
-<div class="line"><span class="lineno">  324</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress =</div>
-<div class="line"><span class="lineno">  325</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILL_RANK));</div>
-<div class="line"><span class="lineno">  326</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  327</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 2u);</div>
-<div class="line"><span class="lineno">  328</span>    EXPECT_FALSE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_RANK));</div>
-<div class="line"><span class="lineno">  329</span> </div>
-<div class="line"><span class="lineno">  330</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">SetSkill</a>(TEST_SKILL_WITH_RANKS, 3, 1, 225);</div>
-<div class="line"><span class="lineno">  331</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 3u);</div>
-<div class="line"><span class="lineno">  332</span>    EXPECT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_RANK));</div>
-<div class="line"><span class="lineno">  333</span>}</div>
-<div class="ttc" id="aclassAchievementMgr_html"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a></div><div class="ttdef"><b>Definition</b> AchievementMgr.h:293</div></div>
-<div class="ttc" id="aclassAchievementMgr_html_a244d54fa8960a8c246de63739a13b59c"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">AchievementMgr::HasAchieved</a></div><div class="ttdeci">bool HasAchieved(uint32 achievementId) const</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2439</div></div>
-<div class="ttc" id="aclassPlayer_html_a82eea9619dc957ba42e31316d873ef7b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">Player::SetSkill</a></div><div class="ttdeci">void SetSkill(uint16 id, uint16 step, uint16 currVal, uint16 maxVal)</div><div class="ttdef"><b>Definition</b> Player.cpp:5708</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  485</span>{</div>
+<div class="line"><span class="lineno">  486</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(5, <span class="stringliteral">&quot;SkillRankTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  487</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  488</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  489</span> </div>
+<div class="line"><span class="lineno">  490</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">SetSkill</a>(TEST_SKILL_WITH_RANKS, 2, 1, 150);</div>
+<div class="line"><span class="lineno">  491</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress =</div>
+<div class="line"><span class="lineno">  492</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILL_RANK));</div>
+<div class="line"><span class="lineno">  493</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  494</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 2u);</div>
+<div class="line"><span class="lineno">  495</span>    EXPECT_FALSE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_RANK));</div>
+<div class="line"><span class="lineno">  496</span> </div>
+<div class="line"><span class="lineno">  497</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">SetSkill</a>(TEST_SKILL_WITH_RANKS, 3, 1, 225);</div>
+<div class="line"><span class="lineno">  498</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 3u);</div>
+<div class="line"><span class="lineno">  499</span>    EXPECT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_RANK));</div>
+<div class="line"><span class="lineno">  500</span>}</div>
+<div class="ttc" id="aclassAchievementMgr_html_a244d54fa8960a8c246de63739a13b59c"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">AchievementMgr::HasAchieved</a></div><div class="ttdeci">bool HasAchieved(uint32 achievementId) const</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2472</div></div>
+<div class="ttc" id="aclassPlayer_html_a82eea9619dc957ba42e31316d873ef7b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a82eea9619dc957ba42e31316d873ef7b">Player::SetSkill</a></div><div class="ttdeci">void SetSkill(uint16 id, uint16 step, uint16 currVal, uint16 maxVal)</div><div class="ttdef"><b>Definition</b> Player.cpp:5716</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02624">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02117">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l02439">AchievementMgr::HasAchieved()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l05708">Player::SetSkill()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l02472">AchievementMgr::HasAchieved()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l05716">Player::SetSkill()</a>.</p>
 
 </div>
 </div>
 <a id="a1391e7087e090367193223ee70d9fdbb" name="a1391e7087e090367193223ee70d9fdbb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1391e7087e090367193223ee70d9fdbb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1391e7087e090367193223ee70d9fdbb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -272,44 +411,43 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  274</span>{</div>
-<div class="line"><span class="lineno">  275</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(3, <span class="stringliteral">&quot;RecipeCountTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  276</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
-<div class="line"><span class="lineno">  277</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_1, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  280</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  281</span>    AddPlayerSpell(player, TEST_SPELL_PROF_ACTIVE, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  282</span>    AddPlayerSpell(player, TEST_SPELL_PROF_INACTIVE, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  283</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_REMOVED, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a>);</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    <span class="comment">// a lower counter must not take away a completed achievement</span></div>
-<div class="line"><span class="lineno">  286</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a3171a7f5da450e56fb7ed9615c03bb94">CompletedAchievement</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a91e667648c436939ee79c55a276fc0bf">sAchievementStore</a>.LookupEntry(TEST_ACH_SKILL_LINE_DONE));</div>
-<div class="line"><span class="lineno">  287</span>    ASSERT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_LINE_DONE));</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>    <span class="comment">// a saved counter that is too high</span></div>
-<div class="line"><span class="lineno">  290</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, TEST_SKILL_COOKING_LIKE);</div>
-<div class="line"><span class="lineno">  291</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a>* stat = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILL_LINE_STAT));</div>
-<div class="line"><span class="lineno">  292</span>    ASSERT_NE(stat, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  293</span>    stat-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a> = 5u;</div>
-<div class="line"><span class="lineno">  294</span> </div>
-<div class="line"><span class="lineno">  295</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, TEST_SKILL_COOKING_LIKE);</div>
-<div class="line"><span class="lineno">  296</span> </div>
-<div class="line"><span class="lineno">  297</span>    EXPECT_EQ(stat-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 2u);</div>
-<div class="line"><span class="lineno">  298</span>    EXPECT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_LINE_DONE));</div>
-<div class="line"><span class="lineno">  299</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  441</span>{</div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(3, <span class="stringliteral">&quot;RecipeCountTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  443</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  444</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  445</span> </div>
+<div class="line"><span class="lineno">  446</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_1, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  447</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  448</span>    AddPlayerSpell(player, TEST_SPELL_PROF_ACTIVE, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  449</span>    AddPlayerSpell(player, TEST_SPELL_PROF_INACTIVE, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  450</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_REMOVED, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a>);</div>
+<div class="line"><span class="lineno">  451</span> </div>
+<div class="line"><span class="lineno">  452</span>    <span class="comment">// a lower counter must not take away a completed achievement</span></div>
+<div class="line"><span class="lineno">  453</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a3171a7f5da450e56fb7ed9615c03bb94">CompletedAchievement</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a91e667648c436939ee79c55a276fc0bf">sAchievementStore</a>.LookupEntry(TEST_ACH_SKILL_LINE_DONE));</div>
+<div class="line"><span class="lineno">  454</span>    ASSERT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_LINE_DONE));</div>
+<div class="line"><span class="lineno">  455</span> </div>
+<div class="line"><span class="lineno">  456</span>    <span class="comment">// a saved counter that is too high</span></div>
+<div class="line"><span class="lineno">  457</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, TEST_SKILL_COOKING_LIKE);</div>
+<div class="line"><span class="lineno">  458</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a>* stat = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILL_LINE_STAT));</div>
+<div class="line"><span class="lineno">  459</span>    ASSERT_NE(stat, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  460</span>    stat-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a> = 5u;</div>
+<div class="line"><span class="lineno">  461</span> </div>
+<div class="line"><span class="lineno">  462</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, TEST_SKILL_COOKING_LIKE);</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    EXPECT_EQ(stat-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 2u);</div>
+<div class="line"><span class="lineno">  465</span>    EXPECT_TRUE(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SKILL_LINE_DONE));</div>
+<div class="line"><span class="lineno">  466</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</div><div class="ttdef"><b>Definition</b> DBCEnums.h:218</div></div>
 <div class="ttc" id="aDBCStores_8cpp_html_a91e667648c436939ee79c55a276fc0bf"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a91e667648c436939ee79c55a276fc0bf">sAchievementStore</a></div><div class="ttdeci">DBCStorage&lt; AchievementEntry &gt; sAchievementStore(Achievementfmt)</div></div>
-<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a></div><div class="ttdeci">@ PLAYERSPELL_REMOVED</div><div class="ttdef"><b>Definition</b> Player.h:133</div></div>
-<div class="ttc" id="aclassAchievementMgr_html_a3171a7f5da450e56fb7ed9615c03bb94"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a3171a7f5da450e56fb7ed9615c03bb94">AchievementMgr::CompletedAchievement</a></div><div class="ttdeci">void CompletedAchievement(AchievementEntry const *entry)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2298</div></div>
-<div class="ttc" id="aclassPlayer_html_a04bc54fb5b9161aa37fc07524af92634"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">Player::UpdateAchievementCriteria</a></div><div class="ttdeci">void UpdateAchievementCriteria(AchievementCriteriaTypes type, uint32 miscValue1=0, uint32 miscValue2=0, Unit *unit=nullptr)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:2417</div></div>
+<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a></div><div class="ttdeci">@ PLAYERSPELL_REMOVED</div><div class="ttdef"><b>Definition</b> Player.h:141</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_a3171a7f5da450e56fb7ed9615c03bb94"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a3171a7f5da450e56fb7ed9615c03bb94">AchievementMgr::CompletedAchievement</a></div><div class="ttdeci">void CompletedAchievement(AchievementEntry const *entry)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:2331</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00218">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, <a class="el" href="../../#l02298">AchievementMgr::CompletedAchievement()</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02624">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02117">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l02439">AchievementMgr::HasAchieved()</a>, <a class="el" href="../../#l00133">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00130">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a91e667648c436939ee79c55a276fc0bf">sAchievementStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02417">Player::UpdateAchievementCriteria()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00218">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>, <a class="el" href="../../#l02331">AchievementMgr::CompletedAchievement()</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l02472">AchievementMgr::HasAchieved()</a>, <a class="el" href="../../#l00141">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00138">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a91e667648c436939ee79c55a276fc0bf">sAchievementStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
 
 </div>
 </div>
 <a id="aee677d79a8a1ad5ca2709c376f0c9385" name="aee677d79a8a1ad5ca2709c376f0c9385"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee677d79a8a1ad5ca2709c376f0c9385">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aee677d79a8a1ad5ca2709c376f0c9385">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -333,31 +471,200 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  255</span>{</div>
-<div class="line"><span class="lineno">  256</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(2, <span class="stringliteral">&quot;SpellCountTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  257</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_1, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  260</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  261</span>    AddPlayerSpell(player, TEST_SPELL_PROF_ACTIVE, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  262</span>    AddPlayerSpell(player, TEST_SPELL_PROF_INACTIVE, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  263</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_REMOVED, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a>);</div>
-<div class="line"><span class="lineno">  264</span> </div>
-<div class="line"><span class="lineno">  265</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a691c5f18ec58b7ec931f8c9cf064e4e4">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a>, TEST_SKILL_COOKING_LIKE);</div>
-<div class="line"><span class="lineno">  266</span> </div>
-<div class="line"><span class="lineno">  267</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(</div>
-<div class="line"><span class="lineno">  268</span>        <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILLLINE_SPELLS));</div>
-<div class="line"><span class="lineno">  269</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 3u);</div>
-<div class="line"><span class="lineno">  271</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  422</span>{</div>
+<div class="line"><span class="lineno">  423</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(2, <span class="stringliteral">&quot;SpellCountTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  424</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  425</span> </div>
+<div class="line"><span class="lineno">  426</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_1, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  427</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_2, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  428</span>    AddPlayerSpell(player, TEST_SPELL_PROF_ACTIVE, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  429</span>    AddPlayerSpell(player, TEST_SPELL_PROF_INACTIVE, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a3d895d03802b444cce65a8021262a638">PLAYERSPELL_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  430</span>    AddPlayerSpell(player, TEST_SPELL_RECIPE_REMOVED, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a>);</div>
+<div class="line"><span class="lineno">  431</span> </div>
+<div class="line"><span class="lineno">  432</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a691c5f18ec58b7ec931f8c9cf064e4e4">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a>, TEST_SKILL_COOKING_LIKE);</div>
+<div class="line"><span class="lineno">  433</span> </div>
+<div class="line"><span class="lineno">  434</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>()-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(</div>
+<div class="line"><span class="lineno">  435</span>        <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_SKILLLINE_SPELLS));</div>
+<div class="line"><span class="lineno">  436</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  437</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 3u);</div>
+<div class="line"><span class="lineno">  438</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a691c5f18ec58b7ec931f8c9cf064e4e4"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a691c5f18ec58b7ec931f8c9cf064e4e4">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</div><div class="ttdef"><b>Definition</b> DBCEnums.h:185</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02624">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02117">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00133">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00130">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02417">Player::UpdateAchievementCriteria()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00185">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00141">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00138">PLAYERSPELL_UNCHANGED</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
+
+</div>
+</div>
+<a id="acd4542d5f380d53d6bd35d623c3f7a4f" name="acd4542d5f380d53d6bd35d623c3f7a4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd4542d5f380d53d6bd35d623c3f7a4f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LoadAndSaveRoundTrip64BitCounter&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  581</span>{</div>
+<div class="line"><span class="lineno">  582</span>    CriteriaSaveHookCapture::EnsureRegistered();</div>
+<div class="line"><span class="lineno">  583</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>, 32);</div>
+<div class="line"><span class="lineno">  584</span> </div>
+<div class="line"><span class="lineno">  585</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9, <span class="stringliteral">&quot;RoundTripTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  586</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  587</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  588</span> </div>
+<div class="line"><span class="lineno">  589</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> savedAt = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
+<div class="line"><span class="lineno">  590</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a1bd593c207acd07c42f2a6ef5302b042">LoadFromDB</a>(<span class="keyword">nullptr</span>, std::make_shared&lt;CounterProgressResultSet&gt;(TEST_CRIT_DMG_STAT, 5000000000ULL, savedAt),</div>
+<div class="line"><span class="lineno">  591</span>                    <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  592</span> </div>
+<div class="line"><span class="lineno">  593</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* progress =</div>
+<div class="line"><span class="lineno">  594</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_DMG_STAT));</div>
+<div class="line"><span class="lineno">  595</span>    ASSERT_NE(progress, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  596</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 5000000000ULL);</div>
+<div class="line"><span class="lineno">  597</span> </div>
+<div class="line"><span class="lineno">  598</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 100u);</div>
+<div class="line"><span class="lineno">  599</span>    EXPECT_EQ(progress-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 5000000100ULL);</div>
+<div class="line"><span class="lineno">  600</span> </div>
+<div class="line"><span class="lineno">  601</span>    CriteriaSaveHookCapture::Saved.clear();</div>
+<div class="line"><span class="lineno">  602</span>    CriteriaSaveHookCapture::Capturing = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  603</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  604</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a006f7efdbda628c743cf97704a7216ce">SaveToDB</a>(trans);</div>
+<div class="line"><span class="lineno">  605</span> </div>
+<div class="line"><span class="lineno">  606</span>    <span class="keywordtype">bool</span> foundInsert = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  607</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../dd/d57/structSQLElementData.html">SQLElementData</a> <span class="keyword">const</span>&amp; elem : trans-&gt;GetQueriesForTest())</div>
+<div class="line"><span class="lineno">  608</span>    {</div>
+<div class="line"><span class="lineno">  609</span>        <span class="keywordflow">if</span> (elem.type != <a class="code hl_enumvalue" href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627af61734e97ffd411ebb8f4275ea05600d">SQL_ELEMENT_PREPARED</a>)</div>
+<div class="line"><span class="lineno">  610</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  611</span> </div>
+<div class="line"><span class="lineno">  612</span>        <a class="code hl_class" href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a>* stmt = std::get&lt;PreparedStatementBase*&gt;(elem.element);</div>
+<div class="line"><span class="lineno">  613</span>        <span class="keywordflow">if</span> (!stmt || stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#ac5e94130932a8975a95cd830051cbeab">GetIndex</a>() != <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a6c30d9a7d45fe7197bd97f2a84ef8c43">CHAR_INS_CHAR_ACHIEVEMENT_PROGRESS</a>))</div>
+<div class="line"><span class="lineno">  614</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  615</span> </div>
+<div class="line"><span class="lineno">  616</span>        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; params = stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#add343f1f2017791df2434463f6114c68">GetParameters</a>();</div>
+<div class="line"><span class="lineno">  617</span>        ASSERT_GE(params.size(), 4u);</div>
+<div class="line"><span class="lineno">  618</span>        ASSERT_TRUE(std::holds_alternative&lt;uint64&gt;(params[2].data));</div>
+<div class="line"><span class="lineno">  619</span>        EXPECT_EQ(std::get&lt;uint64&gt;(params[2].data), 5000000100ULL);</div>
+<div class="line"><span class="lineno">  620</span>        foundInsert = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  621</span>    }</div>
+<div class="line"><span class="lineno">  622</span> </div>
+<div class="line"><span class="lineno">  623</span>    EXPECT_TRUE(foundInsert);</div>
+<div class="line"><span class="lineno">  624</span>    ASSERT_EQ(CriteriaSaveHookCapture::Saved.size(), 1u);</div>
+<div class="line"><span class="lineno">  625</span>    EXPECT_EQ(CriteriaSaveHookCapture::Saved[0].first, TEST_CRIT_DMG_STAT);</div>
+<div class="line"><span class="lineno">  626</span>    EXPECT_EQ(CriteriaSaveHookCapture::Saved[0].second, 5000000100ULL);</div>
+<div class="line"><span class="lineno">  627</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a6c30d9a7d45fe7197bd97f2a84ef8c43"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a6c30d9a7d45fe7197bd97f2a84ef8c43">CHAR_INS_CHAR_ACHIEVEMENT_PROGRESS</a></div><div class="ttdeci">@ CHAR_INS_CHAR_ACHIEVEMENT_PROGRESS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:375</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_a96bac9a371212c6bab7a9448214666c0"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a></div><div class="ttdeci">SQLTransaction&lt; CharacterDatabaseConnection &gt; CharacterDatabaseTransaction</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:69</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aSQLOperation_8h_html_abb4a6cfcce013f18b29779f1f435e627af61734e97ffd411ebb8f4275ea05600d"><div class="ttname"><a href="../../d6/d60/SQLOperation_8h.html#abb4a6cfcce013f18b29779f1f435e627af61734e97ffd411ebb8f4275ea05600d">SQL_ELEMENT_PREPARED</a></div><div class="ttdeci">@ SQL_ELEMENT_PREPARED</div><div class="ttdef"><b>Definition</b> SQLOperation.h:29</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_a006f7efdbda628c743cf97704a7216ce"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a006f7efdbda628c743cf97704a7216ce">AchievementMgr::SaveToDB</a></div><div class="ttdeci">void SaveToDB(CharacterDatabaseTransaction trans)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:625</div></div>
+<div class="ttc" id="aclassAchievementMgr_html_a1bd593c207acd07c42f2a6ef5302b042"><div class="ttname"><a href="../../d8/d77/classAchievementMgr.html#a1bd593c207acd07c42f2a6ef5302b042">AchievementMgr::LoadFromDB</a></div><div class="ttdeci">void LoadFromDB(PreparedQueryResult achievementResult, PreparedQueryResult criteriaResult, PreparedQueryResult offlineUpdatesResult)</div><div class="ttdef"><b>Definition</b> AchievementMgr.cpp:681</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:68</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html_ac5e94130932a8975a95cd830051cbeab"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#ac5e94130932a8975a95cd830051cbeab">PreparedStatementBase::GetIndex</a></div><div class="ttdeci">uint32 GetIndex() const</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:123</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html_add343f1f2017791df2434463f6114c68"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#add343f1f2017791df2434463f6114c68">PreparedStatementBase::GetParameters</a></div><div class="ttdeci">std::vector&lt; PreparedStatementData &gt; const &amp; GetParameters() const</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:124</div></div>
+<div class="ttc" id="anamespaceGameTime_html_adbe1785d1327dedf2ac403b7cc8e99c2"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a></div><div class="ttdeci">Seconds GetGameTime()</div><div class="ttdef"><b>Definition</b> GameTime.cpp:39</div></div>
+<div class="ttc" id="astructSQLElementData_html"><div class="ttname"><a href="../../dd/d57/structSQLElementData.html">SQLElementData</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:34</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00130">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, <a class="el" href="../../#l00375">CHAR_INS_CHAR_ACHIEVEMENT_PROGRESS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00123">PreparedStatementBase::GetIndex()</a>, <a class="el" href="../../#l00124">PreparedStatementBase::GetParameters()</a>, <a class="el" href="../../#l00681">AchievementMgr::LoadFromDB()</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00625">AchievementMgr::SaveToDB()</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, <a class="el" href="../../#l00029">SQL_ELEMENT_PREPARED</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
+
+</div>
+</div>
+<a id="aea3351a0f3606c346e89b16e41b88da3" name="aea3351a0f3606c346e89b16e41b88da3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea3351a0f3606c346e89b16e41b88da3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OnlyMoneyStatisticsHaveALimit&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  503</span>{</div>
+<div class="line"><span class="lineno">  504</span>    AchievementPacketCapture::EnsureRegistered();</div>
+<div class="line"><span class="lineno">  505</span>    AchievementPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  506</span>    AchievementPacketCapture::Capturing = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  507</span> </div>
+<div class="line"><span class="lineno">  508</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(6, <span class="stringliteral">&quot;StatCounterTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  509</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  510</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  511</span> </div>
+<div class="line"><span class="lineno">  512</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 3000000000u);</div>
+<div class="line"><span class="lineno">  513</span>    AchievementPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  514</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 2000000000u);</div>
+<div class="line"><span class="lineno">  515</span> </div>
+<div class="line"><span class="lineno">  516</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a>* dmg = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_DMG_STAT));</div>
+<div class="line"><span class="lineno">  517</span>    ASSERT_NE(dmg, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  518</span>    EXPECT_EQ(dmg-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 5000000000ULL);</div>
+<div class="line"><span class="lineno">  519</span>    ASSERT_EQ(AchievementPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  520</span>    {</div>
+<div class="line"><span class="lineno">  521</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt = AchievementPacketCapture::Sent[0];</div>
+<div class="line"><span class="lineno">  522</span>        EXPECT_EQ(pkt.<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacca6f0f183a53257340a1294e01c9eb2">SMSG_CRITERIA_UPDATE</a>);</div>
+<div class="line"><span class="lineno">  523</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> criteriaId = 0;</div>
+<div class="line"><span class="lineno">  524</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> packedCounter = 0;</div>
+<div class="line"><span class="lineno">  525</span>        pkt &gt;&gt; criteriaId;</div>
+<div class="line"><span class="lineno">  526</span>        pkt.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ad04535f80c6d32211f3b377ca8c32e68">readPackGUID</a>(packedCounter);</div>
+<div class="line"><span class="lineno">  527</span>        EXPECT_EQ(criteriaId, TEST_CRIT_DMG_STAT);</div>
+<div class="line"><span class="lineno">  528</span>        EXPECT_EQ(packedCounter, 5000000000ULL);</div>
+<div class="line"><span class="lineno">  529</span>    }</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>    <span class="comment">// The client shows an amount of money above INT32_MAX as a negative one</span></div>
+<div class="line"><span class="lineno">  532</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae7b7a49cf33ef3e8a3a1b6a3168055c4">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a>, 2000000000u);</div>
+<div class="line"><span class="lineno">  533</span>    AchievementPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  534</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19ae7b7a49cf33ef3e8a3a1b6a3168055c4">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a>, 2000000000u);</div>
+<div class="line"><span class="lineno">  535</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* gold = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_GOLD_STAT));</div>
+<div class="line"><span class="lineno">  536</span>    ASSERT_NE(gold, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  537</span>    EXPECT_EQ(gold-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(std::numeric_limits&lt;int32&gt;::max()));</div>
+<div class="line"><span class="lineno">  538</span>    ASSERT_EQ(AchievementPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  539</span>    {</div>
+<div class="line"><span class="lineno">  540</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt = AchievementPacketCapture::Sent[0];</div>
+<div class="line"><span class="lineno">  541</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> criteriaId = 0;</div>
+<div class="line"><span class="lineno">  542</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> packedCounter = 0;</div>
+<div class="line"><span class="lineno">  543</span>        pkt &gt;&gt; criteriaId;</div>
+<div class="line"><span class="lineno">  544</span>        pkt.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#ad04535f80c6d32211f3b377ca8c32e68">readPackGUID</a>(packedCounter);</div>
+<div class="line"><span class="lineno">  545</span>        EXPECT_EQ(criteriaId, TEST_CRIT_GOLD_STAT);</div>
+<div class="line"><span class="lineno">  546</span>        EXPECT_EQ(packedCounter, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(std::numeric_limits&lt;int32&gt;::max()));</div>
+<div class="line"><span class="lineno">  547</span>    }</div>
+<div class="line"><span class="lineno">  548</span>}</div>
+<div class="ttc" id="aclassByteBuffer_html_ad04535f80c6d32211f3b377ca8c32e68"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#ad04535f80c6d32211f3b377ca8c32e68">ByteBuffer::readPackGUID</a></div><div class="ttdeci">void readPackGUID(uint64 &amp;guid)</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:387</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="aclassWorldPacket_html_a666547feae3b83bfbba424a541287239"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">WorldPacket::GetOpcode</a></div><div class="ttdeci">uint16 GetOpcode() const</div><div class="ttdef"><b>Definition</b> WorldPacket.h:75</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bacca6f0f183a53257340a1294e01c9eb2"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacca6f0f183a53257340a1294e01c9eb2">SMSG_CRITERIA_UPDATE</a></div><div class="ttdeci">@ SMSG_CRITERIA_UPDATE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1160</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00130">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, <a class="el" href="../../#l00179">ACHIEVEMENT_CRITERIA_TYPE_LOOT_MONEY</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00387">ByteBuffer::readPackGUID()</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, <a class="el" href="../../#l01160">SMSG_CRITERIA_UPDATE</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
 
 </div>
 </div>
 <a id="a697e0f45df661c2a32d548660b679bec" name="a697e0f45df661c2a32d548660b679bec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a697e0f45df661c2a32d548660b679bec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a697e0f45df661c2a32d548660b679bec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -381,23 +688,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  215</span>{</div>
-<div class="line"><span class="lineno">  216</span>    <a class="code hl_struct" href="../../d4/dd9/structAchievementCriteriaEntry.html">AchievementCriteriaEntry</a> <span class="keyword">const</span>* criteria = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A);</div>
-<div class="line"><span class="lineno">  217</span>    ASSERT_NE(criteria, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  218</span> </div>
-<div class="line"><span class="lineno">  219</span>    <a class="code hl_struct" href="../../d4/dd8/structAchievementCriteriaData.html">AchievementCriteriaData</a> noneData(<a class="code hl_enumvalue" href="../../d7/dc5/AchievementMgr_8h.html#a72f8a725cd1b257556ae7aa080f477c0ae9d5b8759c2ee53b9e210a15ad049943">ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</a>, 0, 0, 0);</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_TRUE(noneData.IsValid(criteria));</div>
-<div class="line"><span class="lineno">  221</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  382</span>{</div>
+<div class="line"><span class="lineno">  383</span>    <a class="code hl_struct" href="../../d4/dd9/structAchievementCriteriaEntry.html">AchievementCriteriaEntry</a> <span class="keyword">const</span>* criteria = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A);</div>
+<div class="line"><span class="lineno">  384</span>    ASSERT_NE(criteria, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  385</span> </div>
+<div class="line"><span class="lineno">  386</span>    <a class="code hl_struct" href="../../d4/dd8/structAchievementCriteriaData.html">AchievementCriteriaData</a> noneData(<a class="code hl_enumvalue" href="../../d7/dc5/AchievementMgr_8h.html#a72f8a725cd1b257556ae7aa080f477c0ae9d5b8759c2ee53b9e210a15ad049943">ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</a>, 0, 0, 0);</div>
+<div class="line"><span class="lineno">  387</span>    EXPECT_TRUE(noneData.IsValid(criteria));</div>
+<div class="line"><span class="lineno">  388</span>}</div>
 <div class="ttc" id="aAchievementMgr_8h_html_a72f8a725cd1b257556ae7aa080f477c0ae9d5b8759c2ee53b9e210a15ad049943"><div class="ttname"><a href="../../d7/dc5/AchievementMgr_8h.html#a72f8a725cd1b257556ae7aa080f477c0ae9d5b8759c2ee53b9e210a15ad049943">ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</div><div class="ttdef"><b>Definition</b> AchievementMgr.h:59</div></div>
 <div class="ttc" id="astructAchievementCriteriaData_html"><div class="ttname"><a href="../../d4/dd8/structAchievementCriteriaData.html">AchievementCriteriaData</a></div><div class="ttdef"><b>Definition</b> AchievementMgr.h:98</div></div>
 <div class="ttc" id="astructAchievementCriteriaEntry_html"><div class="ttname"><a href="../../d4/dd9/structAchievementCriteriaEntry.html">AchievementCriteriaEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:70</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00059">ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</a>, <a class="el" href="../../#l00088">AchievementCriteriaData::IsValid()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00059">ACHIEVEMENT_CRITERIA_DATA_TYPE_NONE</a>, <a class="el" href="../../#l00100">AchievementCriteriaData::IsValid()</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.</p>
 
 </div>
 </div>
 <a id="a071fe209c79fc076f4681a55496d823a" name="a071fe209c79fc076f4681a55496d823a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a071fe209c79fc076f4681a55496d823a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a071fe209c79fc076f4681a55496d823a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -421,38 +728,172 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  224</span>{</div>
-<div class="line"><span class="lineno">  225</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(1, <span class="stringliteral">&quot;ArenaTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  226</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
-<div class="line"><span class="lineno">  227</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    <span class="comment">// Login call with miscValue1 == 0 must not increment any arena counter.</span></div>
-<div class="line"><span class="lineno">  230</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, 0);</div>
-<div class="line"><span class="lineno">  231</span>    EXPECT_EQ(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A)), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_B)), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    <span class="comment">// Playing on map A increments only map A&#39;s per-map and SUMM criteria.</span></div>
-<div class="line"><span class="lineno">  235</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, TEST_ARENA_MAP_A);</div>
-<div class="line"><span class="lineno">  236</span> </div>
-<div class="line"><span class="lineno">  237</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* mapA =</div>
-<div class="line"><span class="lineno">  238</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A));</div>
-<div class="line"><span class="lineno">  239</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* mapB =</div>
-<div class="line"><span class="lineno">  240</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_B));</div>
-<div class="line"><span class="lineno">  241</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* sumA =</div>
-<div class="line"><span class="lineno">  242</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_SUM_A));</div>
-<div class="line"><span class="lineno">  243</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* sumB =</div>
-<div class="line"><span class="lineno">  244</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_SUM_B));</div>
-<div class="line"><span class="lineno">  245</span> </div>
-<div class="line"><span class="lineno">  246</span>    ASSERT_NE(mapA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  247</span>    EXPECT_EQ(mapA-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 1u);</div>
-<div class="line"><span class="lineno">  248</span>    EXPECT_EQ(mapB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  249</span>    ASSERT_NE(sumA, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  250</span>    EXPECT_EQ(sumA-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#a5ba0b1002e0bfd61ad17b2130a207cb1">counter</a>, 1u);</div>
-<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(sumB, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  252</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  391</span>{</div>
+<div class="line"><span class="lineno">  392</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(1, <span class="stringliteral">&quot;ArenaTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  393</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  394</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>    <span class="comment">// Login call with miscValue1 == 0 must not increment any arena counter.</span></div>
+<div class="line"><span class="lineno">  397</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, 0);</div>
+<div class="line"><span class="lineno">  398</span>    EXPECT_EQ(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A)), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  399</span>    EXPECT_EQ(mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_B)), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  400</span> </div>
+<div class="line"><span class="lineno">  401</span>    <span class="comment">// Playing on map A increments only map A&#39;s per-map and SUMM criteria.</span></div>
+<div class="line"><span class="lineno">  402</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, TEST_ARENA_MAP_A);</div>
+<div class="line"><span class="lineno">  403</span> </div>
+<div class="line"><span class="lineno">  404</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* mapA =</div>
+<div class="line"><span class="lineno">  405</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_A));</div>
+<div class="line"><span class="lineno">  406</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* mapB =</div>
+<div class="line"><span class="lineno">  407</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_MAP_B));</div>
+<div class="line"><span class="lineno">  408</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* sumA =</div>
+<div class="line"><span class="lineno">  409</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_SUM_A));</div>
+<div class="line"><span class="lineno">  410</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* sumB =</div>
+<div class="line"><span class="lineno">  411</span>        mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_PLAY_SUM_B));</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>    ASSERT_NE(mapA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  414</span>    EXPECT_EQ(mapA-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 1u);</div>
+<div class="line"><span class="lineno">  415</span>    EXPECT_EQ(mapB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  416</span>    ASSERT_NE(sumA, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  417</span>    EXPECT_EQ(sumA-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, 1u);</div>
+<div class="line"><span class="lineno">  418</span>    EXPECT_EQ(sumB, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  419</span>}</div>
 <div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a1d0a0a98e766c51b74430a7a8942c18c">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</div><div class="ttdef"><b>Definition</b> DBCEnums.h:147</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00147">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02624">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02117">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02417">Player::UpdateAchievementCriteria()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00147">ACHIEVEMENT_CRITERIA_TYPE_PLAY_ARENA</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
+
+</div>
+</div>
+<a id="a46c2ccd561c13cb1c8caca8021172281" name="a46c2ccd561c13cb1c8caca8021172281"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46c2ccd561c13cb1c8caca8021172281">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">StatisticCounterStopsAtMaximumWithoutWrapping&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  675</span>{</div>
+<div class="line"><span class="lineno">  676</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(13, <span class="stringliteral">&quot;MaxCounterTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  677</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  678</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  679</span> </div>
+<div class="line"><span class="lineno">  680</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> savedAt = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
+<div class="line"><span class="lineno">  681</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> maxCounter = std::numeric_limits&lt;uint64&gt;::max();</div>
+<div class="line"><span class="lineno">  682</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a1bd593c207acd07c42f2a6ef5302b042">LoadFromDB</a>(<span class="keyword">nullptr</span>, std::make_shared&lt;CounterProgressResultSet&gt;(TEST_CRIT_DMG_STAT, maxCounter, savedAt),</div>
+<div class="line"><span class="lineno">  683</span>                    <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  684</span> </div>
+<div class="line"><span class="lineno">  685</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a9fe2608e2405b873514142ae3ce68b33">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, 100u);</div>
+<div class="line"><span class="lineno">  686</span> </div>
+<div class="line"><span class="lineno">  687</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* dmg = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_DMG_STAT));</div>
+<div class="line"><span class="lineno">  688</span>    ASSERT_NE(dmg, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  689</span>    EXPECT_EQ(dmg-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, maxCounter);</div>
+<div class="line"><span class="lineno">  690</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00130">ACHIEVEMENT_CRITERIA_TYPE_DAMAGE_DONE</a>, <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00681">AchievementMgr::LoadFromDB()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
+
+</div>
+</div>
+<a id="a54e4c6be0b95586a865866ffdd6f0c50" name="a54e4c6be0b95586a865866ffdd6f0c50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54e4c6be0b95586a865866ffdd6f0c50">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">StoredMoneyStatisticIsCappedOnLoad&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  645</span>{</div>
+<div class="line"><span class="lineno">  646</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(11, <span class="stringliteral">&quot;MoneyLoadTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  647</span>    player-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  648</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* mgr = player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> savedAt = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
+<div class="line"><span class="lineno">  651</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> aboveLimit = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(std::numeric_limits&lt;int32&gt;::max()) + 1000ULL;</div>
+<div class="line"><span class="lineno">  652</span>    mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a1bd593c207acd07c42f2a6ef5302b042">LoadFromDB</a>(<span class="keyword">nullptr</span>, std::make_shared&lt;CounterProgressResultSet&gt;(TEST_CRIT_GOLD_STAT, aboveLimit, savedAt),</div>
+<div class="line"><span class="lineno">  653</span>                    <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  654</span> </div>
+<div class="line"><span class="lineno">  655</span>    <a class="code hl_struct" href="../../d0/d69/structCriteriaProgress.html">CriteriaProgress</a> <span class="keyword">const</span>* gold = mgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a06a01a6fa36ea437a44c1f95fb5bcaf6">GetCriteriaProgress</a>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>.LookupEntry(TEST_CRIT_GOLD_STAT));</div>
+<div class="line"><span class="lineno">  656</span>    ASSERT_NE(gold, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  657</span>    EXPECT_EQ(gold-&gt;<a class="code hl_variable" href="../../d0/d69/structCriteriaProgress.html#ab017a1b9c2787c8f0650dce7aa9371c6">counter</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(std::numeric_limits&lt;int32&gt;::max()));</div>
+<div class="line"><span class="lineno">  658</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00051">CriteriaProgress::counter</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l02139">AchievementMgr::GetCriteriaProgress()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00681">AchievementMgr::LoadFromDB()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a048d8954e38d54a58ce1657d2aef2475">sAchievementCriteriaStore</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, and <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>.</p>
+
+</div>
+</div>
+<a id="aa588c6347de731c0de04622dc7e3981e" name="aa588c6347de731c0de04622dc7e3981e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa588c6347de731c0de04622dc7e3981e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AchievementCriteriaCountersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SummAchievementDoesNotTruncate64BitCounters&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  630</span>{</div>
+<div class="line"><span class="lineno">  631</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> savedAt = <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
+<div class="line"><span class="lineno">  632</span> </div>
+<div class="line"><span class="lineno">  633</span>    <span class="comment">// Low 32 bits are 0; truncating the sum to uint32 would see 0 + 1 &lt; 100 and miss completion.</span></div>
+<div class="line"><span class="lineno">  634</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* truncPlayer = CreateTestPlayer(10, <span class="stringliteral">&quot;SummTruncTester&quot;</span>, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  635</span>    truncPlayer-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964">SetRaceForTest</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>);</div>
+<div class="line"><span class="lineno">  636</span>    <a class="code hl_class" href="../../d8/d77/classAchievementMgr.html">AchievementMgr</a>* truncMgr = truncPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab3a974144c3ed2c9c61feb261ec907ff">GetAchievementMgr</a>();</div>
+<div class="line"><span class="lineno">  637</span>    truncMgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a1bd593c207acd07c42f2a6ef5302b042">LoadFromDB</a>(<span class="keyword">nullptr</span>,</div>
+<div class="line"><span class="lineno">  638</span>                         std::make_shared&lt;CounterProgressResultSet&gt;(TEST_CRIT_SUMM_TRUNC_A, 0x100000000ULL, savedAt),</div>
+<div class="line"><span class="lineno">  639</span>                         <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  640</span>    truncPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a04bc54fb5b9161aa37fc07524af92634">UpdateAchievementCriteria</a>(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a7acd174611a3c3e3f5dd7fffe876f374">ACHIEVEMENT_CRITERIA_TYPE_TOTAL_HEALING_RECEIVED</a>, 1u);</div>
+<div class="line"><span class="lineno">  641</span>    EXPECT_TRUE(truncMgr-&gt;<a class="code hl_function" href="../../d8/d77/classAchievementMgr.html#a244d54fa8960a8c246de63739a13b59c">HasAchieved</a>(TEST_ACH_SUMM_TRUNC));</div>
+<div class="line"><span class="lineno">  642</span>}</div>
+<div class="ttc" id="aDBCEnums_8h_html_a796cde2fc6e2eaed4c657203ed43cd19a7acd174611a3c3e3f5dd7fffe876f374"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a796cde2fc6e2eaed4c657203ed43cd19a7acd174611a3c3e3f5dd7fffe876f374">ACHIEVEMENT_CRITERIA_TYPE_TOTAL_HEALING_RECEIVED</a></div><div class="ttdeci">@ ACHIEVEMENT_CRITERIA_TYPE_TOTAL_HEALING_RECEIVED</div><div class="ttdef"><b>Definition</b> DBCEnums.h:212</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00212">ACHIEVEMENT_CRITERIA_TYPE_TOTAL_HEALING_RECEIVED</a>, <a class="el" href="../../#l02623">Player::GetAchievementMgr()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l02472">AchievementMgr::HasAchieved()</a>, <a class="el" href="../../#l00681">AchievementMgr::LoadFromDB()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, <a class="el" href="../../#l00052">TestPlayer::SetRaceForTest()</a>, and <a class="el" href="../../#l02434">Player::UpdateAchievementCriteria()</a>.</p>
 
 </div>
 </div>
@@ -462,7 +903,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_fcaa657d20d6fe798982981f80c86733.html">Achievements</a></li><li class="navelem"><a class="el" href="../../d0/d91/AchievementCriteriaCountersTest_8cpp.html">AchievementCriteriaCountersTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -41,6 +41,13 @@ var OutdoorPvPNA_8h =
       [ "HALAA_N_H", "df/d9a/OutdoorPvPNA_8h.html#a2c40def86e302e716c09a15f01e5b809a83d195b2954e67659ed1f1c246d2a889", null ],
       [ "HALAA_H", "df/d9a/OutdoorPvPNA_8h.html#a2c40def86e302e716c09a15f01e5b809a7159ad16ee5d51946529c3cd325c6547", null ]
     ] ],
+    [ "OutdoorPvPNABroadcastTexts", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20", [
+      [ "TEXT_HALAA_TAKEN_ALLIANCE", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20a503fef6a22f739ff9f5b250b53b4bd0e", null ],
+      [ "TEXT_HALAA_TAKEN_HORDE", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20ab191706a8f1602785b401c53542f9ff7", null ],
+      [ "TEXT_HALAA_DEFENSELESS", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20af8aff68422656c71324a0f7f3e59ba7b", null ],
+      [ "TEXT_HALAA_GAINING_CONTROL_HORDE", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20ab62bc2f805306c2656c43e810e29e989", null ],
+      [ "TEXT_HALAA_GAINING_CONTROL_ALLIANCE", "df/d9a/OutdoorPvPNA_8h.html#aa4dd2e0227f6bd2c07e3eda9fad06f20ab68ed6f38e7aeb17fad5b9001f4af588", null ]
+    ] ],
     [ "OutdoorPvPNASpells", "df/d9a/OutdoorPvPNA_8h.html#a933dca48e43f02c2e7846375e0e3a3e2", [
       [ "NA_KILL_TOKEN_ALLIANCE", "df/d9a/OutdoorPvPNA_8h.html#a933dca48e43f02c2e7846375e0e3a3e2aae0070f813d277d5864226d25a571413", null ],
       [ "NA_KILL_TOKEN_HORDE", "df/d9a/OutdoorPvPNA_8h.html#a933dca48e43f02c2e7846375e0e3a3e2aacbd3b5420e976421bab93b50cfa1f0c", null ],

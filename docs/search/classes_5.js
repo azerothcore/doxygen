@@ -31,7 +31,7 @@ var searchData=
   ['enchantmentlog_28',['EnchantmentLog',['../d9/dec/classWorldPackets_1_1Item_1_1EnchantmentLog.html',1,'WorldPackets::Item']]],
   ['enchstoreitem_29',['EnchStoreItem',['../d2/d5d/structEnchStoreItem.html',1,'']]],
   ['encryptableandcompressiblepacket_30',['EncryptableAndCompressiblePacket',['../dc/d5a/classEncryptableAndCompressiblePacket.html',1,'']]],
-  ['entry_31',['Entry',['../d0/d21/structAcore_1_1VisibilityUpdateBatch_1_1Entry.html',1,'Acore::VisibilityUpdateBatch']]],
+  ['entry_31',['entry',['../d0/d21/structAcore_1_1VisibilityUpdateBatch_1_1Entry.html',1,'Acore::VisibilityUpdateBatch::Entry'],['../da/d5d/structSpellImmuneStorage_1_1Entry.html',1,'SpellImmuneStorage::Entry']]],
   ['entrycheckpredicate_32',['EntryCheckPredicate',['../d9/dea/classEntryCheckPredicate.html',1,'']]],
   ['entrypointdata_33',['EntryPointData',['../d2/dc2/structEntryPointData.html',1,'']]],
   ['enumflag_34',['EnumFlag',['../d4/dcb/classEnumFlag.html',1,'']]],

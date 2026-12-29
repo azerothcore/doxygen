@@ -223,6 +223,7 @@ var classMap =
     [ "RemoveWorldObjectFromZoneWideVisibleMap", "d7/db0/classMap.html#a31e6de12208ee11f297723222a7ee055", null ],
     [ "RerollSpawnEntry", "d7/db0/classMap.html#a2086bbee584ca073152c1621c07f65e7", null ],
     [ "resetMarkedCells", "d7/db0/classMap.html#a6b210d5d959becdde97ad0ed245dd2a0", null ],
+    [ "ResolveAreaId", "d7/db0/classMap.html#ae21c88e338069063663e5b109384fcf8", null ],
     [ "RollSpawnGroup", "d7/db0/classMap.html#a2d44df12837fcd3e64bd673e72be23bb", null ],
     [ "SaveCreatureRespawnTime", "d7/db0/classMap.html#a8910310aea20a0747375bf5a24330c73", null ],
     [ "SaveGORespawnTime", "d7/db0/classMap.html#a5b90b1ebb6a3f6ba7ff2be945d4a19c9", null ],

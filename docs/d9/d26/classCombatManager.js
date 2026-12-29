@@ -9,6 +9,7 @@ var classCombatManager =
     [ "EndAllPvECombat", "d9/d26/classCombatManager.html#aea760251279c2d6e1c1855ae8fd37894", null ],
     [ "EndAllPvPCombat", "d9/d26/classCombatManager.html#aa52c206aea68bc6caa466ae6b584a0a7", null ],
     [ "EndCombatBeyondRange", "d9/d26/classCombatManager.html#a83713b34bec4130f484ea71102c1ce4d", null ],
+    [ "ExpireEvadeTimer", "d9/d26/classCombatManager.html#a1e052ea149bc356edcbbb391b21cb9ad", null ],
     [ "GetAnyTarget", "d9/d26/classCombatManager.html#a2a1f7d176f8d766c90fbc31a62531d27", null ],
     [ "GetEvadeState", "d9/d26/classCombatManager.html#a1bc2a7d1dac92770c21ddce42319bdeb", null ],
     [ "GetOwner", "d9/d26/classCombatManager.html#abfc3213bc96ef0ca9e5a1149d7a9aa4b", null ],

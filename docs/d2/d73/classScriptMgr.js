@@ -409,7 +409,7 @@ var classScriptMgr =
     [ "OnPlayerLogout", "d2/d73/classScriptMgr.html#ab7d35327cd2f18ce928228441e63f939", null ],
     [ "OnPlayerLootItem", "d2/d73/classScriptMgr.html#a0c79804b9364df1ca8f9142327e0e210", null ],
     [ "OnPlayerMoneyChanged", "d2/d73/classScriptMgr.html#a8cf56a39bc421d2551bb095aad59697d", null ],
-    [ "OnPlayerMove", "d2/d73/classScriptMgr.html#a4b0dcf878b3d4e5658c6d1f51eed2d32", null ],
+    [ "OnPlayerMove", "d2/d73/classScriptMgr.html#a201d842ff57096f83c4b1036c9093e31", null ],
     [ "OnPlayerNotAvoidSatisfy", "d2/d73/classScriptMgr.html#a9d3b77e0f03db72a454fde2b5b919b9f", null ],
     [ "OnPlayerNotSetArenaTeamInfoField", "d2/d73/classScriptMgr.html#a018efed2008e3003c16dc41c132e128e", null ],
     [ "OnPlayerNotVisibleGloballyFor", "d2/d73/classScriptMgr.html#ade2adfe07cef8ee13244b3eb73a14904", null ],

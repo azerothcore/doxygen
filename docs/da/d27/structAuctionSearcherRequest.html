@@ -142,8 +142,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:afadcce053f82ae124263a501671f35e3" id="r_afadcce053f82ae124263a501671f35e3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#afadcce053f82ae124263a501671f35e3">AuctionSearcherRequest</a> (<a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">Type</a> const _requestType, <a class="el" href="../../d0/d38/AuctionHouseMgr_8h.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a> _listFaction)</td></tr>
-<tr class="separator:afadcce053f82ae124263a501671f35e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adeb93a1082ec28772eb0eeafa93103be" id="r_adeb93a1082ec28772eb0eeafa93103be"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#adeb93a1082ec28772eb0eeafa93103be">AuctionSearcherRequest</a> (<a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">Type</a> const _requestType, <a class="el" href="../../d0/d38/AuctionHouseMgr_8h.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a> _listFaction, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> _playerGuid=<a class="el" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>)</td></tr>
+<tr class="separator:adeb93a1082ec28772eb0eeafa93103be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8122177f0ca9b5c2393e87998a15e950" id="r_a8122177f0ca9b5c2393e87998a15e950"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#a8122177f0ca9b5c2393e87998a15e950">~AuctionSearcherRequest</a> ()=default</td></tr>
 <tr class="separator:a8122177f0ca9b5c2393e87998a15e950"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -153,6 +153,8 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ad7006f42aafadfa07024e1d2a278be3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1847f75715da2de1098d0f767163f62d" id="r_a1847f75715da2de1098d0f767163f62d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d38/AuctionHouseMgr_8h.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#a1847f75715da2de1098d0f767163f62d">listFaction</a></td></tr>
 <tr class="separator:a1847f75715da2de1098d0f767163f62d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fe0de9804804628345dd63f32493c9f" id="r_a5fe0de9804804628345dd63f32493c9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">playerGuid</a></td></tr>
+<tr class="separator:a5fe0de9804804628345dd63f32493c9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Member Enumeration Documentation</h2>
@@ -180,11 +182,11 @@ Public Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e" name="abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e"></a>OWNER_LIST&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab" name="abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab"></a>BIDDER_LIST&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">  146</span>    {</div>
-<div class="line"><span class="lineno">  147</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a298cb25408234de02baf2085803a464a">LIST</a>,</div>
-<div class="line"><span class="lineno">  148</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e">OWNER_LIST</a>,</div>
-<div class="line"><span class="lineno">  149</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab">BIDDER_LIST</a></div>
-<div class="line"><span class="lineno">  150</span>    };</div>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>    {</div>
+<div class="line"><span class="lineno">  152</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a298cb25408234de02baf2085803a464a">LIST</a>,</div>
+<div class="line"><span class="lineno">  153</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e">OWNER_LIST</a>,</div>
+<div class="line"><span class="lineno">  154</span>        <a class="code hl_enumvalue" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab">BIDDER_LIST</a></div>
+<div class="line"><span class="lineno">  155</span>    };</div>
 <div class="ttc" id="astructAuctionSearcherRequest_html_abfb75b18c4a43f1818cd78212c668109a298cb25408234de02baf2085803a464a"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a298cb25408234de02baf2085803a464a">AuctionSearcherRequest::Type::LIST</a></div><div class="ttdeci">@ LIST</div></div>
 <div class="ttc" id="astructAuctionSearcherRequest_html_abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a3db79062131239cf3a1812bf18377fab">AuctionSearcherRequest::Type::BIDDER_LIST</a></div><div class="ttdeci">@ BIDDER_LIST</div></div>
 <div class="ttc" id="astructAuctionSearcherRequest_html_abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109a425771069bf1ccc5efbffddcdd382f5e">AuctionSearcherRequest::Type::OWNER_LIST</a></div><div class="ttdeci">@ OWNER_LIST</div></div>
@@ -192,8 +194,8 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="afadcce053f82ae124263a501671f35e3" name="afadcce053f82ae124263a501671f35e3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afadcce053f82ae124263a501671f35e3">&#9670;&#160;</a></span>AuctionSearcherRequest()</h2>
+<a id="adeb93a1082ec28772eb0eeafa93103be" name="adeb93a1082ec28772eb0eeafa93103be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adeb93a1082ec28772eb0eeafa93103be">&#9670;&#160;</a></span>AuctionSearcherRequest()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -211,7 +213,13 @@ Public Attributes</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="../../d0/d38/AuctionHouseMgr_8h.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a>&#160;</td>
-          <td class="paramname"><em>_listFaction</em>&#160;</td>
+          <td class="paramname"><em>_listFaction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>_playerGuid</em> = <code><a class="el" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -225,9 +233,10 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  152</span>: <a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">requestType</a>(_requestType), <a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#a1847f75715da2de1098d0f767163f62d">listFaction</a>(_listFaction) { }</div>
-<div class="ttc" id="astructAuctionSearcherRequest_html_a1847f75715da2de1098d0f767163f62d"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#a1847f75715da2de1098d0f767163f62d">AuctionSearcherRequest::listFaction</a></div><div class="ttdeci">AuctionHouseFaction listFaction</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:156</div></div>
-<div class="ttc" id="astructAuctionSearcherRequest_html_ad7006f42aafadfa07024e1d2a278be3d"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">AuctionSearcherRequest::requestType</a></div><div class="ttdeci">Type requestType</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:155</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  158</span>        : <a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">requestType</a>(_requestType), <a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#a1847f75715da2de1098d0f767163f62d">listFaction</a>(_listFaction), <a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">playerGuid</a>(_playerGuid) { }</div>
+<div class="ttc" id="astructAuctionSearcherRequest_html_a1847f75715da2de1098d0f767163f62d"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#a1847f75715da2de1098d0f767163f62d">AuctionSearcherRequest::listFaction</a></div><div class="ttdeci">AuctionHouseFaction listFaction</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:162</div></div>
+<div class="ttc" id="astructAuctionSearcherRequest_html_a5fe0de9804804628345dd63f32493c9f"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">AuctionSearcherRequest::playerGuid</a></div><div class="ttdeci">ObjectGuid playerGuid</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:163</div></div>
+<div class="ttc" id="astructAuctionSearcherRequest_html_ad7006f42aafadfa07024e1d2a278be3d"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">AuctionSearcherRequest::requestType</a></div><div class="ttdeci">Type requestType</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:161</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -269,7 +278,23 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00348">AuctionHouseWorkerThread::SearchBidderListRequest()</a>, <a class="el" href="../../#l00239">AuctionHouseWorkerThread::SearchListRequest()</a>, and <a class="el" href="../../#l00313">AuctionHouseWorkerThread::SearchOwnerListRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00369">AuctionHouseWorkerThread::SearchBidderListRequest()</a>, <a class="el" href="../../#l00243">AuctionHouseWorkerThread::SearchListRequest()</a>, and <a class="el" href="../../#l00329">AuctionHouseWorkerThread::SearchOwnerListRequest()</a>.</p>
+
+</div>
+</div>
+<a id="a5fe0de9804804628345dd63f32493c9f" name="a5fe0de9804804628345dd63f32493c9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fe0de9804804628345dd63f32493c9f">&#9670;&#160;</a></span>playerGuid</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> AuctionSearcherRequest::playerGuid</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00605">AuctionHouseSearcher::QueueSearchRequest()</a>.</p>
 
 </div>
 </div>
@@ -285,7 +310,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00203">AuctionHouseWorkerThread::ProcessSearchRequests()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00207">AuctionHouseWorkerThread::ProcessSearchRequests()</a>, and <a class="el" href="../../#l00605">AuctionHouseSearcher::QueueSearchRequest()</a>.</p>
 
 </div>
 </div>
@@ -298,7 +323,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html">AuctionSearcherRequest</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:35 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -169,8 +169,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_methods_classScriptObject"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classScriptObject')"><img src="../../closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="../../d8/d9a/classScriptObject.html">ScriptObject</a></td></tr>
 <tr class="memitem:a494e983ccabd1d2311fe3afe0c2afbe5 inherit pro_methods_classScriptObject" id="r_a494e983ccabd1d2311fe3afe0c2afbe5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a494e983ccabd1d2311fe3afe0c2afbe5">ScriptObject</a> (char const *name, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> totalAvailableHooks=0)</td></tr>
 <tr class="separator:a494e983ccabd1d2311fe3afe0c2afbe5 inherit pro_methods_classScriptObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a80c704c939f54eee6655d68509598c42 inherit pro_methods_classScriptObject" id="r_a80c704c939f54eee6655d68509598c42"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a80c704c939f54eee6655d68509598c42">~ScriptObject</a> ()=default</td></tr>
-<tr class="separator:a80c704c939f54eee6655d68509598c42 inherit pro_methods_classScriptObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b646f2d9f8e64d537ebde3484a75bf0 inherit pro_methods_classScriptObject" id="r_a3b646f2d9f8e64d537ebde3484a75bf0"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a3b646f2d9f8e64d537ebde3484a75bf0">~ScriptObject</a> ()</td></tr>
+<tr class="separator:a3b646f2d9f8e64d537ebde3484a75bf0 inherit pro_methods_classScriptObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -196,7 +196,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   33</span>: <a class="code hl_class" href="../../d1/d40/classCommandScript.html">CommandScript</a>(<span class="stringliteral">&quot;group_commandscript&quot;</span>) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>: <a class="code hl_class" href="../../d1/d40/classCommandScript.html">CommandScript</a>(<span class="stringliteral">&quot;group_commandscript&quot;</span>) { }</div>
 <div class="ttc" id="aclassCommandScript_html"><div class="ttname"><a href="../../d1/d40/classCommandScript.html">CommandScript</a></div><div class="ttdef"><b>Definition</b> CommandScript.h:25</div></div>
 </div><!-- fragment -->
 </div>
@@ -226,34 +226,34 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../d1/d40/classCommandScript.html#a97dc7d00b78e0030ba2a950d23b2ebd2">CommandScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   36</span>    {</div>
-<div class="line"><span class="lineno">   37</span>        <span class="keyword">static</span> <a class="code hl_typedef" href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">ChatCommandTable</a> groupCommandTable =</div>
-<div class="line"><span class="lineno">   38</span>        {</div>
-<div class="line"><span class="lineno">   39</span>            { <span class="stringliteral">&quot;list&quot;</span>,    <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a1b841d1c4bc59b56f2d166767089b93f">HandleGroupListCommand</a>,    <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a1bf46d32086b2e0959c79e909b79b724">rbac::RBAC_PERM_COMMAND_GROUP_LIST</a>,    Console::Yes },</div>
-<div class="line"><span class="lineno">   40</span>            { <span class="stringliteral">&quot;join&quot;</span>,    <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a382e8532c653464e90b45569e813ae37">HandleGroupJoinCommand</a>,    <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a86bce514764a936525051113d0d300f1">rbac::RBAC_PERM_COMMAND_GROUP_JOIN</a>,    Console::No },</div>
-<div class="line"><span class="lineno">   41</span>            { <span class="stringliteral">&quot;remove&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a2bbb27e0f221ce533f0b0e94e944f7fb">HandleGroupRemoveCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a20e55b0afcca9ca2e44a63c009d58016">rbac::RBAC_PERM_COMMAND_GROUP_REMOVE</a>,  Console::No },</div>
-<div class="line"><span class="lineno">   42</span>            { <span class="stringliteral">&quot;disband&quot;</span>, <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a538539340a697e02453ddcfa669fb646">HandleGroupDisbandCommand</a>, <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a1104fa037c52f8d77b3ea0bd78975992">rbac::RBAC_PERM_COMMAND_GROUP_DISBAND</a>, Console::No },</div>
-<div class="line"><span class="lineno">   43</span>            { <span class="stringliteral">&quot;revive&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a13968d61ec037aacc8070bc675290f94">HandleGroupReviveCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab0b7afd329d5754814d10d54158e59f2">rbac::RBAC_PERM_COMMAND_GROUP_REVIVE</a>,  Console::No },</div>
-<div class="line"><span class="lineno">   44</span>            { <span class="stringliteral">&quot;leader&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a899858a63add3c68e0e1446d29216c00">HandleGroupLeaderCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a27f143a100bafa641f7f4953c312b943">rbac::RBAC_PERM_COMMAND_GROUP_LEADER</a>,  Console::No },</div>
-<div class="line"><span class="lineno">   45</span>            { <span class="stringliteral">&quot;invites&quot;</span>, <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a614878b840aee6bab067db81fa59a8c7">HandleGroupInvitesCommand</a>, <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04acb681494ef5f3700c262e63fe346e2ad">rbac::RBAC_PERM_COMMAND_GROUP_INVITES</a>, Console::No },</div>
-<div class="line"><span class="lineno">   46</span>            { <span class="stringliteral">&quot;summon&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a3baad869cff45f674895903cadae281e">HandleGroupSummonCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a15fdbcb2e1e6ccd41d602001629b9e22">rbac::RBAC_PERM_COMMAND_GROUP_SUMMON</a>,  Console::No }</div>
-<div class="line"><span class="lineno">   47</span>        };</div>
-<div class="line"><span class="lineno">   48</span> </div>
-<div class="line"><span class="lineno">   49</span>        <span class="keyword">static</span> <a class="code hl_typedef" href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">ChatCommandTable</a> commandTable =</div>
-<div class="line"><span class="lineno">   50</span>        {</div>
-<div class="line"><span class="lineno">   51</span>            { <span class="stringliteral">&quot;group&quot;</span>,  groupCommandTable }</div>
-<div class="line"><span class="lineno">   52</span>        };</div>
-<div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">return</span> commandTable;</div>
-<div class="line"><span class="lineno">   55</span>    }</div>
-<div class="ttc" id="aclassgroup__commandscript_html_a13968d61ec037aacc8070bc675290f94"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a13968d61ec037aacc8070bc675290f94">group_commandscript::HandleGroupReviveCommand</a></div><div class="ttdeci">static bool HandleGroupReviveCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:268</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a1b841d1c4bc59b56f2d166767089b93f"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a1b841d1c4bc59b56f2d166767089b93f">group_commandscript::HandleGroupListCommand</a></div><div class="ttdeci">static bool HandleGroupListCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:195</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a2bbb27e0f221ce533f0b0e94e944f7fb"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a2bbb27e0f221ce533f0b0e94e944f7fb">group_commandscript::HandleGroupRemoveCommand</a></div><div class="ttdeci">static bool HandleGroupRemoveCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:112</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a382e8532c653464e90b45569e813ae37"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a382e8532c653464e90b45569e813ae37">group_commandscript::HandleGroupJoinCommand</a></div><div class="ttdeci">static bool HandleGroupJoinCommand(ChatHandler *handler, std::string const &amp;playerInGroup, std::string const &amp;playerName)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:139</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a3baad869cff45f674895903cadae281e"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a3baad869cff45f674895903cadae281e">group_commandscript::HandleGroupSummonCommand</a></div><div class="ttdeci">static bool HandleGroupSummonCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:301</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a538539340a697e02453ddcfa669fb646"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a538539340a697e02453ddcfa669fb646">group_commandscript::HandleGroupDisbandCommand</a></div><div class="ttdeci">static bool HandleGroupDisbandCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:85</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a614878b840aee6bab067db81fa59a8c7"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a614878b840aee6bab067db81fa59a8c7">group_commandscript::HandleGroupInvitesCommand</a></div><div class="ttdeci">static bool HandleGroupInvitesCommand(ChatHandler *handler, Optional&lt; bool &gt; args)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:355</div></div>
-<div class="ttc" id="aclassgroup__commandscript_html_a899858a63add3c68e0e1446d29216c00"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a899858a63add3c68e0e1446d29216c00">group_commandscript::HandleGroupLeaderCommand</a></div><div class="ttdeci">static bool HandleGroupLeaderCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:57</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>    {</div>
+<div class="line"><span class="lineno">   38</span>        <span class="keyword">static</span> <a class="code hl_typedef" href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">ChatCommandTable</a> groupCommandTable =</div>
+<div class="line"><span class="lineno">   39</span>        {</div>
+<div class="line"><span class="lineno">   40</span>            { <span class="stringliteral">&quot;list&quot;</span>,    <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a1b841d1c4bc59b56f2d166767089b93f">HandleGroupListCommand</a>,    <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a1bf46d32086b2e0959c79e909b79b724">rbac::RBAC_PERM_COMMAND_GROUP_LIST</a>,    Console::Yes },</div>
+<div class="line"><span class="lineno">   41</span>            { <span class="stringliteral">&quot;join&quot;</span>,    <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a382e8532c653464e90b45569e813ae37">HandleGroupJoinCommand</a>,    <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a86bce514764a936525051113d0d300f1">rbac::RBAC_PERM_COMMAND_GROUP_JOIN</a>,    Console::No },</div>
+<div class="line"><span class="lineno">   42</span>            { <span class="stringliteral">&quot;remove&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a2bbb27e0f221ce533f0b0e94e944f7fb">HandleGroupRemoveCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a20e55b0afcca9ca2e44a63c009d58016">rbac::RBAC_PERM_COMMAND_GROUP_REMOVE</a>,  Console::No },</div>
+<div class="line"><span class="lineno">   43</span>            { <span class="stringliteral">&quot;disband&quot;</span>, <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a538539340a697e02453ddcfa669fb646">HandleGroupDisbandCommand</a>, <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a1104fa037c52f8d77b3ea0bd78975992">rbac::RBAC_PERM_COMMAND_GROUP_DISBAND</a>, Console::No },</div>
+<div class="line"><span class="lineno">   44</span>            { <span class="stringliteral">&quot;revive&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a13968d61ec037aacc8070bc675290f94">HandleGroupReviveCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab0b7afd329d5754814d10d54158e59f2">rbac::RBAC_PERM_COMMAND_GROUP_REVIVE</a>,  Console::No },</div>
+<div class="line"><span class="lineno">   45</span>            { <span class="stringliteral">&quot;leader&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a899858a63add3c68e0e1446d29216c00">HandleGroupLeaderCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a27f143a100bafa641f7f4953c312b943">rbac::RBAC_PERM_COMMAND_GROUP_LEADER</a>,  Console::No },</div>
+<div class="line"><span class="lineno">   46</span>            { <span class="stringliteral">&quot;invites&quot;</span>, <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a614878b840aee6bab067db81fa59a8c7">HandleGroupInvitesCommand</a>, <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04acb681494ef5f3700c262e63fe346e2ad">rbac::RBAC_PERM_COMMAND_GROUP_INVITES</a>, Console::No },</div>
+<div class="line"><span class="lineno">   47</span>            { <span class="stringliteral">&quot;summon&quot;</span>,  <a class="code hl_function" href="../../da/da3/classgroup__commandscript.html#a3baad869cff45f674895903cadae281e">HandleGroupSummonCommand</a>,  <a class="code hl_enumvalue" href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a15fdbcb2e1e6ccd41d602001629b9e22">rbac::RBAC_PERM_COMMAND_GROUP_SUMMON</a>,  Console::No }</div>
+<div class="line"><span class="lineno">   48</span>        };</div>
+<div class="line"><span class="lineno">   49</span> </div>
+<div class="line"><span class="lineno">   50</span>        <span class="keyword">static</span> <a class="code hl_typedef" href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">ChatCommandTable</a> commandTable =</div>
+<div class="line"><span class="lineno">   51</span>        {</div>
+<div class="line"><span class="lineno">   52</span>            { <span class="stringliteral">&quot;group&quot;</span>,  groupCommandTable }</div>
+<div class="line"><span class="lineno">   53</span>        };</div>
+<div class="line"><span class="lineno">   54</span> </div>
+<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">return</span> commandTable;</div>
+<div class="line"><span class="lineno">   56</span>    }</div>
+<div class="ttc" id="aclassgroup__commandscript_html_a13968d61ec037aacc8070bc675290f94"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a13968d61ec037aacc8070bc675290f94">group_commandscript::HandleGroupReviveCommand</a></div><div class="ttdeci">static bool HandleGroupReviveCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:269</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a1b841d1c4bc59b56f2d166767089b93f"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a1b841d1c4bc59b56f2d166767089b93f">group_commandscript::HandleGroupListCommand</a></div><div class="ttdeci">static bool HandleGroupListCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:196</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a2bbb27e0f221ce533f0b0e94e944f7fb"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a2bbb27e0f221ce533f0b0e94e944f7fb">group_commandscript::HandleGroupRemoveCommand</a></div><div class="ttdeci">static bool HandleGroupRemoveCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:113</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a382e8532c653464e90b45569e813ae37"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a382e8532c653464e90b45569e813ae37">group_commandscript::HandleGroupJoinCommand</a></div><div class="ttdeci">static bool HandleGroupJoinCommand(ChatHandler *handler, std::string const &amp;playerInGroup, std::string const &amp;playerName)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:140</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a3baad869cff45f674895903cadae281e"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a3baad869cff45f674895903cadae281e">group_commandscript::HandleGroupSummonCommand</a></div><div class="ttdeci">static bool HandleGroupSummonCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:302</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a538539340a697e02453ddcfa669fb646"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a538539340a697e02453ddcfa669fb646">group_commandscript::HandleGroupDisbandCommand</a></div><div class="ttdeci">static bool HandleGroupDisbandCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:86</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a614878b840aee6bab067db81fa59a8c7"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a614878b840aee6bab067db81fa59a8c7">group_commandscript::HandleGroupInvitesCommand</a></div><div class="ttdeci">static bool HandleGroupInvitesCommand(ChatHandler *handler, Optional&lt; bool &gt; args)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:356</div></div>
+<div class="ttc" id="aclassgroup__commandscript_html_a899858a63add3c68e0e1446d29216c00"><div class="ttname"><a href="../../da/da3/classgroup__commandscript.html#a899858a63add3c68e0e1446d29216c00">group_commandscript::HandleGroupLeaderCommand</a></div><div class="ttdeci">static bool HandleGroupLeaderCommand(ChatHandler *handler, Optional&lt; PlayerIdentifier &gt; target)</div><div class="ttdef"><b>Definition</b> cs_group.cpp:58</div></div>
 <div class="ttc" id="anamespaceAcore_1_1ChatCommands_html_a7aa1549a95f760a19b9b7ffd8e669626"><div class="ttname"><a href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">Acore::ChatCommands::ChatCommandTable</a></div><div class="ttdeci">std::vector&lt; ChatCommandBuilder &gt; ChatCommandTable</div><div class="ttdef"><b>Definition</b> ChatCommand.h:46</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a1104fa037c52f8d77b3ea0bd78975992"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a1104fa037c52f8d77b3ea0bd78975992">rbac::RBAC_PERM_COMMAND_GROUP_DISBAND</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_GROUP_DISBAND</div><div class="ttdef"><b>Definition</b> RBAC.h:306</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a15fdbcb2e1e6ccd41d602001629b9e22"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a15fdbcb2e1e6ccd41d602001629b9e22">rbac::RBAC_PERM_COMMAND_GROUP_SUMMON</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_GROUP_SUMMON</div><div class="ttdef"><b>Definition</b> RBAC.h:310</div></div>
@@ -264,7 +264,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04ab0b7afd329d5754814d10d54158e59f2"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab0b7afd329d5754814d10d54158e59f2">rbac::RBAC_PERM_COMMAND_GROUP_REVIVE</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_GROUP_REVIVE</div><div class="ttdef"><b>Definition</b> RBAC.h:637</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04acb681494ef5f3700c262e63fe346e2ad"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04acb681494ef5f3700c262e63fe346e2ad">rbac::RBAC_PERM_COMMAND_GROUP_INVITES</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_GROUP_INVITES</div><div class="ttdef"><b>Definition</b> RBAC.h:705</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00085">HandleGroupDisbandCommand()</a>, <a class="el" href="../../#l00355">HandleGroupInvitesCommand()</a>, <a class="el" href="../../#l00139">HandleGroupJoinCommand()</a>, <a class="el" href="../../#l00057">HandleGroupLeaderCommand()</a>, <a class="el" href="../../#l00195">HandleGroupListCommand()</a>, <a class="el" href="../../#l00112">HandleGroupRemoveCommand()</a>, <a class="el" href="../../#l00268">HandleGroupReviveCommand()</a>, <a class="el" href="../../#l00301">HandleGroupSummonCommand()</a>, <a class="el" href="../../#l00306">rbac::RBAC_PERM_COMMAND_GROUP_DISBAND</a>, <a class="el" href="../../#l00705">rbac::RBAC_PERM_COMMAND_GROUP_INVITES</a>, <a class="el" href="../../#l00308">rbac::RBAC_PERM_COMMAND_GROUP_JOIN</a>, <a class="el" href="../../#l00305">rbac::RBAC_PERM_COMMAND_GROUP_LEADER</a>, <a class="el" href="../../#l00309">rbac::RBAC_PERM_COMMAND_GROUP_LIST</a>, <a class="el" href="../../#l00307">rbac::RBAC_PERM_COMMAND_GROUP_REMOVE</a>, <a class="el" href="../../#l00637">rbac::RBAC_PERM_COMMAND_GROUP_REVIVE</a>, and <a class="el" href="../../#l00310">rbac::RBAC_PERM_COMMAND_GROUP_SUMMON</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00086">HandleGroupDisbandCommand()</a>, <a class="el" href="../../#l00356">HandleGroupInvitesCommand()</a>, <a class="el" href="../../#l00140">HandleGroupJoinCommand()</a>, <a class="el" href="../../#l00058">HandleGroupLeaderCommand()</a>, <a class="el" href="../../#l00196">HandleGroupListCommand()</a>, <a class="el" href="../../#l00113">HandleGroupRemoveCommand()</a>, <a class="el" href="../../#l00269">HandleGroupReviveCommand()</a>, <a class="el" href="../../#l00302">HandleGroupSummonCommand()</a>, <a class="el" href="../../#l00306">rbac::RBAC_PERM_COMMAND_GROUP_DISBAND</a>, <a class="el" href="../../#l00705">rbac::RBAC_PERM_COMMAND_GROUP_INVITES</a>, <a class="el" href="../../#l00308">rbac::RBAC_PERM_COMMAND_GROUP_JOIN</a>, <a class="el" href="../../#l00305">rbac::RBAC_PERM_COMMAND_GROUP_LEADER</a>, <a class="el" href="../../#l00309">rbac::RBAC_PERM_COMMAND_GROUP_LIST</a>, <a class="el" href="../../#l00307">rbac::RBAC_PERM_COMMAND_GROUP_REMOVE</a>, <a class="el" href="../../#l00637">rbac::RBAC_PERM_COMMAND_GROUP_REVIVE</a>, and <a class="el" href="../../#l00310">rbac::RBAC_PERM_COMMAND_GROUP_SUMMON</a>.</p>
 
 </div>
 </div>
@@ -301,41 +301,41 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   86</span>    {</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">   88</span>        {</div>
-<div class="line"><span class="lineno">   89</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">   90</span>        }</div>
-<div class="line"><span class="lineno">   91</span> </div>
-<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
-<div class="line"><span class="lineno">   93</span>        {</div>
-<div class="line"><span class="lineno">   94</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   95</span>        }</div>
-<div class="line"><span class="lineno">   96</span> </div>
-<div class="line"><span class="lineno">   97</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   98</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   99</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid))</div>
-<div class="line"><span class="lineno">  102</span>        {</div>
-<div class="line"><span class="lineno">  103</span>            <span class="keywordflow">if</span> (group)</div>
-<div class="line"><span class="lineno">  104</span>            {</div>
-<div class="line"><span class="lineno">  105</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a4af556c3741d3929d8cd8cb25d556483">Disband</a>();</div>
-<div class="line"><span class="lineno">  106</span>            }</div>
-<div class="line"><span class="lineno">  107</span>        }</div>
-<div class="line"><span class="lineno">  108</span> </div>
-<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  110</span>    }</div>
-<div class="ttc" id="aclassChatHandler_html_a19e62eb40db7bcfa58d6f9fc55e5cb42"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">ChatHandler::GetPlayerGroupAndGUIDByName</a></div><div class="ttdeci">bool GetPlayerGroupAndGUIDByName(char const *cname, Player *&amp;player, Group *&amp;group, ObjectGuid &amp;guid, bool offline=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:1009</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   87</span>    {</div>
+<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">   89</span>        {</div>
+<div class="line"><span class="lineno">   90</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">   91</span>        }</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
+<div class="line"><span class="lineno">   94</span>        {</div>
+<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   96</span>        }</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   99</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  100</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid))</div>
+<div class="line"><span class="lineno">  103</span>        {</div>
+<div class="line"><span class="lineno">  104</span>            <span class="keywordflow">if</span> (group)</div>
+<div class="line"><span class="lineno">  105</span>            {</div>
+<div class="line"><span class="lineno">  106</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a4af556c3741d3929d8cd8cb25d556483">Disband</a>();</div>
+<div class="line"><span class="lineno">  107</span>            }</div>
+<div class="line"><span class="lineno">  108</span>        }</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  111</span>    }</div>
+<div class="ttc" id="aclassChatHandler_html_a19e62eb40db7bcfa58d6f9fc55e5cb42"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">ChatHandler::GetPlayerGroupAndGUIDByName</a></div><div class="ttdeci">bool GetPlayerGroupAndGUIDByName(char const *cname, Player *&amp;player, Group *&amp;group, ObjectGuid &amp;guid, bool offline=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:1010</div></div>
 <div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:201</div></div>
-<div class="ttc" id="aclassGroup_html_a4af556c3741d3929d8cd8cb25d556483"><div class="ttname"><a href="../../d0/db7/classGroup.html#a4af556c3741d3929d8cd8cb25d556483">Group::Disband</a></div><div class="ttdeci">void Disband(bool hideDestroy=false)</div><div class="ttdef"><b>Definition</b> Group.cpp:1103</div></div>
+<div class="ttc" id="aclassGroup_html_a4af556c3741d3929d8cd8cb25d556483"><div class="ttname"><a href="../../d0/db7/classGroup.html#a4af556c3741d3929d8cd8cb25d556483">Group::Disband</a></div><div class="ttdeci">void Disband(bool hideDestroy=false)</div><div class="ttdef"><b>Definition</b> Group.cpp:1104</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1064</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1070</div></div>
 <div class="ttc" id="astructAcore_1_1ChatCommands_1_1PlayerIdentifier_html_a617834cc8474970950b45066f2e86dbd"><div class="ttname"><a href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf</a></div><div class="ttdeci">static Optional&lt; PlayerIdentifier &gt; FromTargetOrSelf(ChatHandler *handler)</div><div class="ttdef"><b>Definition</b> ChatCommandTags.h:189</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01103">Group::Disband()</a>, <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, and <a class="el" href="../../#l01009">ChatHandler::GetPlayerGroupAndGUIDByName()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01104">Group::Disband()</a>, <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, and <a class="el" href="../../#l01010">ChatHandler::GetPlayerGroupAndGUIDByName()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -372,35 +372,35 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  356</span>    {</div>
-<div class="line"><span class="lineno">  357</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a635eca3065c9464e0cdcedd9f0740daa">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>();</div>
-<div class="line"><span class="lineno">  358</span>        <span class="keywordflow">if</span> (!args)</div>
-<div class="line"><span class="lineno">  359</span>        {</div>
-<div class="line"><span class="lineno">  360</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a>, player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a7cfecc1a85f09137b1317eba657124ab">IsAcceptGroupInvites</a>() ? handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ac910f883652c712f97b8db31fb4bd609">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa6c667fd6ea5a6845fdda2cdca0229364">LANG_ON</a>) : handler-&gt;<a class="code hl_function" href="../../dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a1106e69269315156c6019b7812547ce9">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa60721a945e1ab3fadb377c90b11e4fc4">LANG_OFF</a>));</div>
-<div class="line"><span class="lineno">  361</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  362</span>        }</div>
-<div class="line"><span class="lineno">  363</span> </div>
-<div class="line"><span class="lineno">  364</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab2ef6dd1885227f59245f6869488961e">SetAcceptGroupInvites</a>(*args);</div>
-<div class="line"><span class="lineno">  365</span>        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ac1ed346507097817b3f8e00f0ae657a0">SendSysMessage</a>(*args ? <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af">LANG_COMMAND_GROUP_INVITES_ON</a> : <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb">LANG_COMMAND_GROUP_INVITES_OFF</a>);</div>
-<div class="line"><span class="lineno">  366</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  367</span>    }</div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af">LANG_COMMAND_GROUP_INVITES_ON</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_ON</div><div class="ttdef"><b>Definition</b> Language.h:1554</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_ACCEPTING</div><div class="ttdef"><b>Definition</b> Language.h:1553</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  357</span>    {</div>
+<div class="line"><span class="lineno">  358</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a635eca3065c9464e0cdcedd9f0740daa">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>();</div>
+<div class="line"><span class="lineno">  359</span>        <span class="keywordflow">if</span> (!args)</div>
+<div class="line"><span class="lineno">  360</span>        {</div>
+<div class="line"><span class="lineno">  361</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a>, player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a7cfecc1a85f09137b1317eba657124ab">IsAcceptGroupInvites</a>() ? handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ac910f883652c712f97b8db31fb4bd609">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa6c667fd6ea5a6845fdda2cdca0229364">LANG_ON</a>) : handler-&gt;<a class="code hl_function" href="../../dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a1106e69269315156c6019b7812547ce9">GetAcoreString</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa60721a945e1ab3fadb377c90b11e4fc4">LANG_OFF</a>));</div>
+<div class="line"><span class="lineno">  362</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  363</span>        }</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab2ef6dd1885227f59245f6869488961e">SetAcceptGroupInvites</a>(*args);</div>
+<div class="line"><span class="lineno">  366</span>        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ac1ed346507097817b3f8e00f0ae657a0">SendSysMessage</a>(*args ? <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af">LANG_COMMAND_GROUP_INVITES_ON</a> : <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb">LANG_COMMAND_GROUP_INVITES_OFF</a>);</div>
+<div class="line"><span class="lineno">  367</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  368</span>    }</div>
+<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa2d2d681d9e9ef2cbc18f9499d70363af">LANG_COMMAND_GROUP_INVITES_ON</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_ON</div><div class="ttdef"><b>Definition</b> Language.h:1500</div></div>
+<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa38f9861bd6cce41482fd5e43238c4a28">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_ACCEPTING</div><div class="ttdef"><b>Definition</b> Language.h:1499</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa60721a945e1ab3fadb377c90b11e4fc4"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa60721a945e1ab3fadb377c90b11e4fc4">LANG_OFF</a></div><div class="ttdeci">@ LANG_OFF</div><div class="ttdef"><b>Definition</b> Language.h:71</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa6c667fd6ea5a6845fdda2cdca0229364"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa6c667fd6ea5a6845fdda2cdca0229364">LANG_ON</a></div><div class="ttdeci">@ LANG_ON</div><div class="ttdef"><b>Definition</b> Language.h:70</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb">LANG_COMMAND_GROUP_INVITES_OFF</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_OFF</div><div class="ttdef"><b>Definition</b> Language.h:1555</div></div>
-<div class="ttc" id="aclassChatHandler_html_a54305506d6194dfdd1c1a3f30c8d1d62"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">ChatHandler::PSendSysMessage</a></div><div class="ttdeci">void PSendSysMessage(std::string_view str, bool escapeCharacters=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:292</div></div>
+<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad74c19279d452e062230d9f828385cdb">LANG_COMMAND_GROUP_INVITES_OFF</a></div><div class="ttdeci">@ LANG_COMMAND_GROUP_INVITES_OFF</div><div class="ttdef"><b>Definition</b> Language.h:1501</div></div>
+<div class="ttc" id="aclassChatHandler_html_a54305506d6194dfdd1c1a3f30c8d1d62"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">ChatHandler::PSendSysMessage</a></div><div class="ttdeci">void PSendSysMessage(std::string_view str, bool escapeCharacters=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:293</div></div>
 <div class="ttc" id="aclassChatHandler_html_a635eca3065c9464e0cdcedd9f0740daa"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a635eca3065c9464e0cdcedd9f0740daa">ChatHandler::GetSession</a></div><div class="ttdeci">WorldSession * GetSession()</div><div class="ttdef"><b>Definition</b> Chat.h:251</div></div>
-<div class="ttc" id="aclassChatHandler_html_ac1ed346507097817b3f8e00f0ae657a0"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ac1ed346507097817b3f8e00f0ae657a0">ChatHandler::SendSysMessage</a></div><div class="ttdeci">virtual void SendSysMessage(std::string_view str, bool escapeCharacters=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:241</div></div>
-<div class="ttc" id="aclassChatHandler_html_ac910f883652c712f97b8db31fb4bd609"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ac910f883652c712f97b8db31fb4bd609">ChatHandler::GetAcoreString</a></div><div class="ttdeci">virtual std::string GetAcoreString(uint32 entry) const</div><div class="ttdef"><b>Definition</b> Chat.cpp:115</div></div>
-<div class="ttc" id="aclassPlayer_html_a7cfecc1a85f09137b1317eba657124ab"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a7cfecc1a85f09137b1317eba657124ab">Player::IsAcceptGroupInvites</a></div><div class="ttdeci">bool IsAcceptGroupInvites() const</div><div class="ttdef"><b>Definition</b> Player.h:1163</div></div>
-<div class="ttc" id="aclassPlayer_html_ab2ef6dd1885227f59245f6869488961e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab2ef6dd1885227f59245f6869488961e">Player::SetAcceptGroupInvites</a></div><div class="ttdeci">void SetAcceptGroupInvites(bool on)</div><div class="ttdef"><b>Definition</b> Player.h:1164</div></div>
+<div class="ttc" id="aclassChatHandler_html_ac1ed346507097817b3f8e00f0ae657a0"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ac1ed346507097817b3f8e00f0ae657a0">ChatHandler::SendSysMessage</a></div><div class="ttdeci">virtual void SendSysMessage(std::string_view str, bool escapeCharacters=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:242</div></div>
+<div class="ttc" id="aclassChatHandler_html_ac910f883652c712f97b8db31fb4bd609"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ac910f883652c712f97b8db31fb4bd609">ChatHandler::GetAcoreString</a></div><div class="ttdeci">virtual std::string GetAcoreString(uint32 entry) const</div><div class="ttdef"><b>Definition</b> Chat.cpp:116</div></div>
+<div class="ttc" id="aclassPlayer_html_a7cfecc1a85f09137b1317eba657124ab"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a7cfecc1a85f09137b1317eba657124ab">Player::IsAcceptGroupInvites</a></div><div class="ttdeci">bool IsAcceptGroupInvites() const</div><div class="ttdef"><b>Definition</b> Player.h:1169</div></div>
+<div class="ttc" id="aclassPlayer_html_ab2ef6dd1885227f59245f6869488961e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab2ef6dd1885227f59245f6869488961e">Player::SetAcceptGroupInvites</a></div><div class="ttdeci">void SetAcceptGroupInvites(bool on)</div><div class="ttdef"><b>Definition</b> Player.h:1170</div></div>
 <div class="ttc" id="aclassWorldSession_html_a62c786bcb829a021c267e7eb56809952"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">WorldSession::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:525</div></div>
 <div class="ttc" id="anamespaceAcore_1_1Impl_1_1ChatCommands_html_a1106e69269315156c6019b7812547ce9"><div class="ttname"><a href="../../dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a1106e69269315156c6019b7812547ce9">Acore::Impl::ChatCommands::GetAcoreString</a></div><div class="ttdeci">AC_GAME_API std::string GetAcoreString(ChatHandler const *handler, AcoreStrings which)</div><div class="ttdef"><b>Definition</b> ChatCommandHelpers.cpp:27</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00115">ChatHandler::GetAcoreString()</a>, <a class="el" href="../../#l00525">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00251">ChatHandler::GetSession()</a>, <a class="el" href="../../#l01163">Player::IsAcceptGroupInvites()</a>, <a class="el" href="../../#l01553">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a>, <a class="el" href="../../#l01555">LANG_COMMAND_GROUP_INVITES_OFF</a>, <a class="el" href="../../#l01554">LANG_COMMAND_GROUP_INVITES_ON</a>, <a class="el" href="../../#l00071">LANG_OFF</a>, <a class="el" href="../../#l00070">LANG_ON</a>, <a class="el" href="../../#l00292">ChatHandler::PSendSysMessage()</a>, <a class="el" href="../../#l00241">ChatHandler::SendSysMessage()</a>, and <a class="el" href="../../#l01164">Player::SetAcceptGroupInvites()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00116">ChatHandler::GetAcoreString()</a>, <a class="el" href="../../#l00525">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00251">ChatHandler::GetSession()</a>, <a class="el" href="../../#l01169">Player::IsAcceptGroupInvites()</a>, <a class="el" href="../../#l01499">LANG_COMMAND_GROUP_INVITES_ACCEPTING</a>, <a class="el" href="../../#l01501">LANG_COMMAND_GROUP_INVITES_OFF</a>, <a class="el" href="../../#l01500">LANG_COMMAND_GROUP_INVITES_ON</a>, <a class="el" href="../../#l00071">LANG_OFF</a>, <a class="el" href="../../#l00070">LANG_ON</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, <a class="el" href="../../#l00242">ChatHandler::SendSysMessage()</a>, and <a class="el" href="../../#l01170">Player::SetAcceptGroupInvites()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -443,73 +443,73 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  140</span>    {</div>
-<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">if</span> (playerInGroup.empty() || playerName.empty())</div>
-<div class="line"><span class="lineno">  142</span>        {</div>
-<div class="line"><span class="lineno">  143</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  144</span>        }</div>
-<div class="line"><span class="lineno">  145</span> </div>
-<div class="line"><span class="lineno">  146</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerSource = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  147</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupSource = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  148</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guidSource;</div>
-<div class="line"><span class="lineno">  149</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guidTarget;</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(playerInGroup.c_str(), playerSource, groupSource, guidSource, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  152</span>        {</div>
-<div class="line"><span class="lineno">  153</span>            <span class="keywordflow">if</span> (groupSource)</div>
-<div class="line"><span class="lineno">  154</span>            {</div>
-<div class="line"><span class="lineno">  155</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupTarget = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  156</span>                <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerTarget = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>                <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(playerName.c_str(), playerTarget, groupTarget, guidTarget, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  159</span>                {</div>
-<div class="line"><span class="lineno">  160</span>                    <span class="keywordflow">if</span> (!groupTarget &amp;&amp; playerTarget-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>() != groupSource)</div>
-<div class="line"><span class="lineno">  161</span>                    {</div>
-<div class="line"><span class="lineno">  162</span>                        <span class="keywordflow">if</span> (!groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#add6f6d3f8ed39c46ceaed2e3f958c8e6">IsFull</a>())</div>
-<div class="line"><span class="lineno">  163</span>                        {</div>
-<div class="line"><span class="lineno">  164</span>                            groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#aa9b2e3fb80edbe3c240ef7bad2c5538b">AddMember</a>(playerTarget);</div>
-<div class="line"><span class="lineno">  165</span>                            groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a04468c44fd9585c03961ac0956a57885">BroadcastGroupUpdate</a>();</div>
-<div class="line"><span class="lineno">  166</span>                            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa57fa954f578a494dcffd94c47d87c56d">LANG_GROUP_PLAYER_JOINED</a>, playerTarget-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>(), playerSource-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
-<div class="line"><span class="lineno">  167</span>                            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  168</span>                        }</div>
-<div class="line"><span class="lineno">  169</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  170</span>                        {</div>
-<div class="line"><span class="lineno">  171</span>                            <span class="comment">// group is full</span></div>
-<div class="line"><span class="lineno">  172</span>                            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9c7416d95241a4089ce2dea0410b0560">LANG_GROUP_FULL</a>);</div>
-<div class="line"><span class="lineno">  173</span>                            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  174</span>                        }</div>
-<div class="line"><span class="lineno">  175</span>                    }</div>
-<div class="line"><span class="lineno">  176</span>                    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  177</span>                    {</div>
-<div class="line"><span class="lineno">  178</span>                        <span class="comment">// group is full or target player already in a group</span></div>
-<div class="line"><span class="lineno">  179</span>                        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aabcbeebfa44627408ab2d92c2ebf19810">LANG_GROUP_ALREADY_IN_GROUP</a>, playerTarget-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
-<div class="line"><span class="lineno">  180</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  181</span>                    }</div>
-<div class="line"><span class="lineno">  182</span>                }</div>
-<div class="line"><span class="lineno">  183</span>            }</div>
-<div class="line"><span class="lineno">  184</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  185</span>            {</div>
-<div class="line"><span class="lineno">  186</span>                <span class="comment">// specified source player is not in a group</span></div>
-<div class="line"><span class="lineno">  187</span>                handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc">LANG_GROUP_NOT_IN_GROUP</a>, playerSource-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
-<div class="line"><span class="lineno">  188</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  189</span>            }</div>
-<div class="line"><span class="lineno">  190</span>        }</div>
-<div class="line"><span class="lineno">  191</span> </div>
-<div class="line"><span class="lineno">  192</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  193</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
+<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">if</span> (playerInGroup.empty() || playerName.empty())</div>
+<div class="line"><span class="lineno">  143</span>        {</div>
+<div class="line"><span class="lineno">  144</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  145</span>        }</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerSource = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  148</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupSource = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  149</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guidSource;</div>
+<div class="line"><span class="lineno">  150</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guidTarget;</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(playerInGroup.c_str(), playerSource, groupSource, guidSource, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  153</span>        {</div>
+<div class="line"><span class="lineno">  154</span>            <span class="keywordflow">if</span> (groupSource)</div>
+<div class="line"><span class="lineno">  155</span>            {</div>
+<div class="line"><span class="lineno">  156</span>                <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupTarget = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  157</span>                <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerTarget = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>                <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(playerName.c_str(), playerTarget, groupTarget, guidTarget, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  160</span>                {</div>
+<div class="line"><span class="lineno">  161</span>                    <span class="keywordflow">if</span> (!groupTarget &amp;&amp; playerTarget-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>() != groupSource)</div>
+<div class="line"><span class="lineno">  162</span>                    {</div>
+<div class="line"><span class="lineno">  163</span>                        <span class="keywordflow">if</span> (!groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#add6f6d3f8ed39c46ceaed2e3f958c8e6">IsFull</a>())</div>
+<div class="line"><span class="lineno">  164</span>                        {</div>
+<div class="line"><span class="lineno">  165</span>                            groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#aa9b2e3fb80edbe3c240ef7bad2c5538b">AddMember</a>(playerTarget);</div>
+<div class="line"><span class="lineno">  166</span>                            groupSource-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a04468c44fd9585c03961ac0956a57885">BroadcastGroupUpdate</a>();</div>
+<div class="line"><span class="lineno">  167</span>                            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa57fa954f578a494dcffd94c47d87c56d">LANG_GROUP_PLAYER_JOINED</a>, playerTarget-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>(), playerSource-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
+<div class="line"><span class="lineno">  168</span>                            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  169</span>                        }</div>
+<div class="line"><span class="lineno">  170</span>                        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  171</span>                        {</div>
+<div class="line"><span class="lineno">  172</span>                            <span class="comment">// group is full</span></div>
+<div class="line"><span class="lineno">  173</span>                            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9c7416d95241a4089ce2dea0410b0560">LANG_GROUP_FULL</a>);</div>
+<div class="line"><span class="lineno">  174</span>                            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  175</span>                        }</div>
+<div class="line"><span class="lineno">  176</span>                    }</div>
+<div class="line"><span class="lineno">  177</span>                    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  178</span>                    {</div>
+<div class="line"><span class="lineno">  179</span>                        <span class="comment">// group is full or target player already in a group</span></div>
+<div class="line"><span class="lineno">  180</span>                        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aabcbeebfa44627408ab2d92c2ebf19810">LANG_GROUP_ALREADY_IN_GROUP</a>, playerTarget-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
+<div class="line"><span class="lineno">  181</span>                        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  182</span>                    }</div>
+<div class="line"><span class="lineno">  183</span>                }</div>
+<div class="line"><span class="lineno">  184</span>            }</div>
+<div class="line"><span class="lineno">  185</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  186</span>            {</div>
+<div class="line"><span class="lineno">  187</span>                <span class="comment">// specified source player is not in a group</span></div>
+<div class="line"><span class="lineno">  188</span>                handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc">LANG_GROUP_NOT_IN_GROUP</a>, playerSource-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">GetName</a>());</div>
+<div class="line"><span class="lineno">  189</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  190</span>            }</div>
+<div class="line"><span class="lineno">  191</span>        }</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  194</span>    }</div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa57fa954f578a494dcffd94c47d87c56d"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa57fa954f578a494dcffd94c47d87c56d">LANG_GROUP_PLAYER_JOINED</a></div><div class="ttdeci">@ LANG_GROUP_PLAYER_JOINED</div><div class="ttdef"><b>Definition</b> Language.h:947</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc">LANG_GROUP_NOT_IN_GROUP</a></div><div class="ttdeci">@ LANG_GROUP_NOT_IN_GROUP</div><div class="ttdef"><b>Definition</b> Language.h:948</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa9c7416d95241a4089ce2dea0410b0560"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9c7416d95241a4089ce2dea0410b0560">LANG_GROUP_FULL</a></div><div class="ttdeci">@ LANG_GROUP_FULL</div><div class="ttdef"><b>Definition</b> Language.h:949</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aabcbeebfa44627408ab2d92c2ebf19810"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aabcbeebfa44627408ab2d92c2ebf19810">LANG_GROUP_ALREADY_IN_GROUP</a></div><div class="ttdeci">@ LANG_GROUP_ALREADY_IN_GROUP</div><div class="ttdef"><b>Definition</b> Language.h:946</div></div>
-<div class="ttc" id="aclassGroup_html_a04468c44fd9585c03961ac0956a57885"><div class="ttname"><a href="../../d0/db7/classGroup.html#a04468c44fd9585c03961ac0956a57885">Group::BroadcastGroupUpdate</a></div><div class="ttdeci">void BroadcastGroupUpdate(void)</div><div class="ttdef"><b>Definition</b> Group.cpp:2723</div></div>
-<div class="ttc" id="aclassGroup_html_aa9b2e3fb80edbe3c240ef7bad2c5538b"><div class="ttname"><a href="../../d0/db7/classGroup.html#aa9b2e3fb80edbe3c240ef7bad2c5538b">Group::AddMember</a></div><div class="ttdeci">bool AddMember(Player *player, uint8 roles=0)</div><div class="ttdef"><b>Definition</b> Group.cpp:605</div></div>
-<div class="ttc" id="aclassGroup_html_add6f6d3f8ed39c46ceaed2e3f958c8e6"><div class="ttname"><a href="../../d0/db7/classGroup.html#add6f6d3f8ed39c46ceaed2e3f958c8e6">Group::IsFull</a></div><div class="ttdeci">bool IsFull() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2784</div></div>
-<div class="ttc" id="aclassPlayer_html_a99fc00f9ac903dbe9adcadc5f7415abb"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">Player::GetGroup</a></div><div class="ttdeci">Group * GetGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2547</div></div>
+<div class="ttc" id="aclassGroup_html_a04468c44fd9585c03961ac0956a57885"><div class="ttname"><a href="../../d0/db7/classGroup.html#a04468c44fd9585c03961ac0956a57885">Group::BroadcastGroupUpdate</a></div><div class="ttdeci">void BroadcastGroupUpdate(void)</div><div class="ttdef"><b>Definition</b> Group.cpp:2728</div></div>
+<div class="ttc" id="aclassGroup_html_aa9b2e3fb80edbe3c240ef7bad2c5538b"><div class="ttname"><a href="../../d0/db7/classGroup.html#aa9b2e3fb80edbe3c240ef7bad2c5538b">Group::AddMember</a></div><div class="ttdeci">bool AddMember(Player *player, uint8 roles=0)</div><div class="ttdef"><b>Definition</b> Group.cpp:606</div></div>
+<div class="ttc" id="aclassGroup_html_add6f6d3f8ed39c46ceaed2e3f958c8e6"><div class="ttname"><a href="../../d0/db7/classGroup.html#add6f6d3f8ed39c46ceaed2e3f958c8e6">Group::IsFull</a></div><div class="ttdeci">bool IsFull() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2789</div></div>
+<div class="ttc" id="aclassPlayer_html_a99fc00f9ac903dbe9adcadc5f7415abb"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">Player::GetGroup</a></div><div class="ttdeci">Group * GetGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2546</div></div>
 <div class="ttc" id="aclassWorldObject_html_a7e67658eb5aa058bc7f46bf6b11a797c"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a7e67658eb5aa058bc7f46bf6b11a797c">WorldObject::GetName</a></div><div class="ttdeci">std::string const &amp; GetName() const</div><div class="ttdef"><b>Definition</b> Object.h:536</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00605">Group::AddMember()</a>, <a class="el" href="../../#l02723">Group::BroadcastGroupUpdate()</a>, <a class="el" href="../../#l02547">Player::GetGroup()</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l01009">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, <a class="el" href="../../#l02784">Group::IsFull()</a>, <a class="el" href="../../#l00946">LANG_GROUP_ALREADY_IN_GROUP</a>, <a class="el" href="../../#l00949">LANG_GROUP_FULL</a>, <a class="el" href="../../#l00948">LANG_GROUP_NOT_IN_GROUP</a>, <a class="el" href="../../#l00947">LANG_GROUP_PLAYER_JOINED</a>, and <a class="el" href="../../#l00292">ChatHandler::PSendSysMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00606">Group::AddMember()</a>, <a class="el" href="../../#l02728">Group::BroadcastGroupUpdate()</a>, <a class="el" href="../../#l02546">Player::GetGroup()</a>, <a class="el" href="../../#l00536">WorldObject::GetName()</a>, <a class="el" href="../../#l01010">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, <a class="el" href="../../#l02789">Group::IsFull()</a>, <a class="el" href="../../#l00946">LANG_GROUP_ALREADY_IN_GROUP</a>, <a class="el" href="../../#l00949">LANG_GROUP_FULL</a>, <a class="el" href="../../#l00948">LANG_GROUP_NOT_IN_GROUP</a>, <a class="el" href="../../#l00947">LANG_GROUP_PLAYER_JOINED</a>, and <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -546,39 +546,39 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">   60</span>        {</div>
-<div class="line"><span class="lineno">   61</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">   62</span>        }</div>
-<div class="line"><span class="lineno">   63</span> </div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">   65</span>        {</div>
-<div class="line"><span class="lineno">   66</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   67</span>        }</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   70</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   71</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid))</div>
-<div class="line"><span class="lineno">   74</span>        {</div>
-<div class="line"><span class="lineno">   75</span>            <span class="keywordflow">if</span> (group &amp;&amp; group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ae13d8553fff889200d9ab2fa660adc5b">GetLeaderGUID</a>() != guid)</div>
-<div class="line"><span class="lineno">   76</span>            {</div>
-<div class="line"><span class="lineno">   77</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a98838ea79e25a97479508e20c1457ec1">ChangeLeader</a>(guid);</div>
-<div class="line"><span class="lineno">   78</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a5be377d96f4d118934fc0103a73877f3">SendUpdate</a>();</div>
-<div class="line"><span class="lineno">   79</span>            }</div>
-<div class="line"><span class="lineno">   80</span>        }</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   83</span>    }</div>
-<div class="ttc" id="aclassGroup_html_a5be377d96f4d118934fc0103a73877f3"><div class="ttname"><a href="../../d0/db7/classGroup.html#a5be377d96f4d118934fc0103a73877f3">Group::SendUpdate</a></div><div class="ttdeci">void SendUpdate()</div><div class="ttdef"><b>Definition</b> Group.cpp:2036</div></div>
-<div class="ttc" id="aclassGroup_html_a98838ea79e25a97479508e20c1457ec1"><div class="ttname"><a href="../../d0/db7/classGroup.html#a98838ea79e25a97479508e20c1457ec1">Group::ChangeLeader</a></div><div class="ttdeci">void ChangeLeader(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> Group.cpp:968</div></div>
-<div class="ttc" id="aclassGroup_html_ae13d8553fff889200d9ab2fa660adc5b"><div class="ttname"><a href="../../d0/db7/classGroup.html#ae13d8553fff889200d9ab2fa660adc5b">Group::GetLeaderGUID</a></div><div class="ttdeci">ObjectGuid GetLeaderGUID() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2820</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>    {</div>
+<div class="line"><span class="lineno">   60</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">   61</span>        {</div>
+<div class="line"><span class="lineno">   62</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">   63</span>        }</div>
+<div class="line"><span class="lineno">   64</span> </div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">   66</span>        {</div>
+<div class="line"><span class="lineno">   67</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   68</span>        }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   71</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   72</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">   73</span> </div>
+<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid))</div>
+<div class="line"><span class="lineno">   75</span>        {</div>
+<div class="line"><span class="lineno">   76</span>            <span class="keywordflow">if</span> (group &amp;&amp; group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ae13d8553fff889200d9ab2fa660adc5b">GetLeaderGUID</a>() != guid)</div>
+<div class="line"><span class="lineno">   77</span>            {</div>
+<div class="line"><span class="lineno">   78</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a98838ea79e25a97479508e20c1457ec1">ChangeLeader</a>(guid);</div>
+<div class="line"><span class="lineno">   79</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a5be377d96f4d118934fc0103a73877f3">SendUpdate</a>();</div>
+<div class="line"><span class="lineno">   80</span>            }</div>
+<div class="line"><span class="lineno">   81</span>        }</div>
+<div class="line"><span class="lineno">   82</span> </div>
+<div class="line"><span class="lineno">   83</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   84</span>    }</div>
+<div class="ttc" id="aclassGroup_html_a5be377d96f4d118934fc0103a73877f3"><div class="ttname"><a href="../../d0/db7/classGroup.html#a5be377d96f4d118934fc0103a73877f3">Group::SendUpdate</a></div><div class="ttdeci">void SendUpdate()</div><div class="ttdef"><b>Definition</b> Group.cpp:2041</div></div>
+<div class="ttc" id="aclassGroup_html_a98838ea79e25a97479508e20c1457ec1"><div class="ttname"><a href="../../d0/db7/classGroup.html#a98838ea79e25a97479508e20c1457ec1">Group::ChangeLeader</a></div><div class="ttdeci">void ChangeLeader(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> Group.cpp:969</div></div>
+<div class="ttc" id="aclassGroup_html_ae13d8553fff889200d9ab2fa660adc5b"><div class="ttname"><a href="../../d0/db7/classGroup.html#ae13d8553fff889200d9ab2fa660adc5b">Group::GetLeaderGUID</a></div><div class="ttdeci">ObjectGuid GetLeaderGUID() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2825</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00968">Group::ChangeLeader()</a>, <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l02820">Group::GetLeaderGUID()</a>, <a class="el" href="../../#l01009">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, and <a class="el" href="../../#l02036">Group::SendUpdate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00969">Group::ChangeLeader()</a>, <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l02825">Group::GetLeaderGUID()</a>, <a class="el" href="../../#l01010">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, and <a class="el" href="../../#l02041">Group::SendUpdate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -615,88 +615,88 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  196</span>    {</div>
-<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  198</span>        {</div>
-<div class="line"><span class="lineno">  199</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">  200</span>        }</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  203</span>        {</div>
-<div class="line"><span class="lineno">  204</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  205</span>        }</div>
-<div class="line"><span class="lineno">  206</span> </div>
-<div class="line"><span class="lineno">  207</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupTarget = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>        <span class="keywordflow">if</span> (target-&gt;IsConnected())</div>
-<div class="line"><span class="lineno">  210</span>        {</div>
-<div class="line"><span class="lineno">  211</span>            groupTarget = target-&gt;GetConnectedPlayer()-&gt;GetGroup();</div>
-<div class="line"><span class="lineno">  212</span>        }</div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">if</span> (!groupTarget)</div>
-<div class="line"><span class="lineno">  215</span>        {</div>
-<div class="line"><span class="lineno">  216</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> groupGUID = <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;GetCharacterGroupGuidByGuid(target-&gt;GetGUID()))</div>
-<div class="line"><span class="lineno">  217</span>            {</div>
-<div class="line"><span class="lineno">  218</span>                groupTarget = <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;GetGroupByGUID(groupGUID.GetCounter());</div>
-<div class="line"><span class="lineno">  219</span>            }</div>
-<div class="line"><span class="lineno">  220</span>        }</div>
-<div class="line"><span class="lineno">  221</span> </div>
-<div class="line"><span class="lineno">  222</span>        <span class="keywordflow">if</span> (!groupTarget)</div>
-<div class="line"><span class="lineno">  223</span>        {</div>
-<div class="line"><span class="lineno">  224</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc">LANG_GROUP_NOT_IN_GROUP</a>, target-&gt;GetName());</div>
-<div class="line"><span class="lineno">  225</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  226</span>        }</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad9a6710bfe44b7daecd91de99cfabf73">LANG_GROUP_TYPE</a>, (groupTarget-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#af451cbb50edfecf4ba130bac6cf8fa61">isRaidGroup</a>() ? <span class="stringliteral">&quot;Raid&quot;</span> : <span class="stringliteral">&quot;Party&quot;</span>), groupTarget-&gt;GetMembersCount());</div>
-<div class="line"><span class="lineno">  229</span> </div>
-<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; slot : groupTarget-&gt;GetMemberSlots())</div>
-<div class="line"><span class="lineno">  231</span>        {</div>
-<div class="line"><span class="lineno">  232</span>            std::string flags;</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a>)</div>
-<div class="line"><span class="lineno">  235</span>            {</div>
-<div class="line"><span class="lineno">  236</span>                flags = <span class="stringliteral">&quot;Assistant&quot;</span>;</div>
-<div class="line"><span class="lineno">  237</span>            }</div>
-<div class="line"><span class="lineno">  238</span> </div>
-<div class="line"><span class="lineno">  239</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>)</div>
-<div class="line"><span class="lineno">  240</span>            {</div>
-<div class="line"><span class="lineno">  241</span>                <span class="keywordflow">if</span> (!flags.empty())</div>
-<div class="line"><span class="lineno">  242</span>                {</div>
-<div class="line"><span class="lineno">  243</span>                    flags.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
-<div class="line"><span class="lineno">  244</span>                }</div>
-<div class="line"><span class="lineno">  245</span> </div>
-<div class="line"><span class="lineno">  246</span>                flags.append(<span class="stringliteral">&quot;MainTank&quot;</span>);</div>
-<div class="line"><span class="lineno">  247</span>            }</div>
-<div class="line"><span class="lineno">  248</span> </div>
-<div class="line"><span class="lineno">  249</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>)</div>
-<div class="line"><span class="lineno">  250</span>            {</div>
-<div class="line"><span class="lineno">  251</span>                <span class="keywordflow">if</span> (!flags.empty())</div>
-<div class="line"><span class="lineno">  252</span>                {</div>
-<div class="line"><span class="lineno">  253</span>                    flags.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
-<div class="line"><span class="lineno">  254</span>                }</div>
-<div class="line"><span class="lineno">  255</span> </div>
-<div class="line"><span class="lineno">  256</span>                flags.append(<span class="stringliteral">&quot;MainAssist&quot;</span>);</div>
-<div class="line"><span class="lineno">  257</span>            }</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>            <span class="keywordflow">if</span> (flags.empty())</div>
-<div class="line"><span class="lineno">  260</span>            {</div>
-<div class="line"><span class="lineno">  261</span>                flags = <span class="stringliteral">&quot;None&quot;</span>;</div>
-<div class="line"><span class="lineno">  262</span>            }</div>
-<div class="line"><span class="lineno">  263</span>        }</div>
-<div class="line"><span class="lineno">  264</span> </div>
-<div class="line"><span class="lineno">  265</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  266</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  197</span>    {</div>
+<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  199</span>        {</div>
+<div class="line"><span class="lineno">  200</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">  201</span>        }</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  204</span>        {</div>
+<div class="line"><span class="lineno">  205</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  206</span>        }</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* groupTarget = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>        <span class="keywordflow">if</span> (target-&gt;IsConnected())</div>
+<div class="line"><span class="lineno">  211</span>        {</div>
+<div class="line"><span class="lineno">  212</span>            groupTarget = target-&gt;GetConnectedPlayer()-&gt;GetGroup();</div>
+<div class="line"><span class="lineno">  213</span>        }</div>
+<div class="line"><span class="lineno">  214</span> </div>
+<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">if</span> (!groupTarget)</div>
+<div class="line"><span class="lineno">  216</span>        {</div>
+<div class="line"><span class="lineno">  217</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> groupGUID = <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;GetCharacterGroupGuidByGuid(target-&gt;GetGUID()))</div>
+<div class="line"><span class="lineno">  218</span>            {</div>
+<div class="line"><span class="lineno">  219</span>                groupTarget = <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;GetGroupByGUID(groupGUID.GetCounter());</div>
+<div class="line"><span class="lineno">  220</span>            }</div>
+<div class="line"><span class="lineno">  221</span>        }</div>
+<div class="line"><span class="lineno">  222</span> </div>
+<div class="line"><span class="lineno">  223</span>        <span class="keywordflow">if</span> (!groupTarget)</div>
+<div class="line"><span class="lineno">  224</span>        {</div>
+<div class="line"><span class="lineno">  225</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8a068bc0412232ab94462e268d8270cc">LANG_GROUP_NOT_IN_GROUP</a>, target-&gt;GetName());</div>
+<div class="line"><span class="lineno">  226</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  227</span>        }</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad9a6710bfe44b7daecd91de99cfabf73">LANG_GROUP_TYPE</a>, (groupTarget-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#af451cbb50edfecf4ba130bac6cf8fa61">isRaidGroup</a>() ? <span class="stringliteral">&quot;Raid&quot;</span> : <span class="stringliteral">&quot;Party&quot;</span>), groupTarget-&gt;GetMembersCount());</div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; slot : groupTarget-&gt;GetMemberSlots())</div>
+<div class="line"><span class="lineno">  232</span>        {</div>
+<div class="line"><span class="lineno">  233</span>            std::string flags;</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a>)</div>
+<div class="line"><span class="lineno">  236</span>            {</div>
+<div class="line"><span class="lineno">  237</span>                flags = <span class="stringliteral">&quot;Assistant&quot;</span>;</div>
+<div class="line"><span class="lineno">  238</span>            }</div>
+<div class="line"><span class="lineno">  239</span> </div>
+<div class="line"><span class="lineno">  240</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>)</div>
+<div class="line"><span class="lineno">  241</span>            {</div>
+<div class="line"><span class="lineno">  242</span>                <span class="keywordflow">if</span> (!flags.empty())</div>
+<div class="line"><span class="lineno">  243</span>                {</div>
+<div class="line"><span class="lineno">  244</span>                    flags.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
+<div class="line"><span class="lineno">  245</span>                }</div>
+<div class="line"><span class="lineno">  246</span> </div>
+<div class="line"><span class="lineno">  247</span>                flags.append(<span class="stringliteral">&quot;MainTank&quot;</span>);</div>
+<div class="line"><span class="lineno">  248</span>            }</div>
+<div class="line"><span class="lineno">  249</span> </div>
+<div class="line"><span class="lineno">  250</span>            <span class="keywordflow">if</span> (slot.flags &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>)</div>
+<div class="line"><span class="lineno">  251</span>            {</div>
+<div class="line"><span class="lineno">  252</span>                <span class="keywordflow">if</span> (!flags.empty())</div>
+<div class="line"><span class="lineno">  253</span>                {</div>
+<div class="line"><span class="lineno">  254</span>                    flags.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
+<div class="line"><span class="lineno">  255</span>                }</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>                flags.append(<span class="stringliteral">&quot;MainAssist&quot;</span>);</div>
+<div class="line"><span class="lineno">  258</span>            }</div>
+<div class="line"><span class="lineno">  259</span> </div>
+<div class="line"><span class="lineno">  260</span>            <span class="keywordflow">if</span> (flags.empty())</div>
+<div class="line"><span class="lineno">  261</span>            {</div>
+<div class="line"><span class="lineno">  262</span>                flags = <span class="stringliteral">&quot;None&quot;</span>;</div>
+<div class="line"><span class="lineno">  263</span>            }</div>
+<div class="line"><span class="lineno">  264</span>        }</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  267</span>    }</div>
 <div class="ttc" id="aCharacterCache_8h_html_a7a32c898b33d6163d83a32f46d58517c"><div class="ttname"><a href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a></div><div class="ttdeci">#define sCharacterCache</div><div class="ttdef"><b>Definition</b> CharacterCache.h:93</div></div>
 <div class="ttc" id="aGroupMgr_8h_html_a9b001b22670103435cf11551af9fa71e"><div class="ttname"><a href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a></div><div class="ttdeci">#define sGroupMgr</div><div class="ttdef"><b>Definition</b> GroupMgr.h:66</div></div>
 <div class="ttc" id="aGroup_8h_html_a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a></div><div class="ttdeci">@ MEMBER_FLAG_ASSISTANT</div><div class="ttdef"><b>Definition</b> Group.h:79</div></div>
 <div class="ttc" id="aGroup_8h_html_a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a></div><div class="ttdeci">@ MEMBER_FLAG_MAINASSIST</div><div class="ttdef"><b>Definition</b> Group.h:81</div></div>
 <div class="ttc" id="aGroup_8h_html_a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a></div><div class="ttdeci">@ MEMBER_FLAG_MAINTANK</div><div class="ttdef"><b>Definition</b> Group.h:80</div></div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aad9a6710bfe44b7daecd91de99cfabf73"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aad9a6710bfe44b7daecd91de99cfabf73">LANG_GROUP_TYPE</a></div><div class="ttdeci">@ LANG_GROUP_TYPE</div><div class="ttdef"><b>Definition</b> Language.h:950</div></div>
-<div class="ttc" id="aclassGroup_html_af451cbb50edfecf4ba130bac6cf8fa61"><div class="ttname"><a href="../../d0/db7/classGroup.html#af451cbb50edfecf4ba130bac6cf8fa61">Group::isRaidGroup</a></div><div class="ttdeci">bool isRaidGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2795</div></div>
+<div class="ttc" id="aclassGroup_html_af451cbb50edfecf4ba130bac6cf8fa61"><div class="ttname"><a href="../../d0/db7/classGroup.html#af451cbb50edfecf4ba130bac6cf8fa61">Group::isRaidGroup</a></div><div class="ttdeci">bool isRaidGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2800</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00280">Group::GetMembersCount()</a>, <a class="el" href="../../#l00277">Group::GetMemberSlots()</a>, <a class="el" href="../../#l02795">Group::isRaidGroup()</a>, <a class="el" href="../../#l00948">LANG_GROUP_NOT_IN_GROUP</a>, <a class="el" href="../../#l00950">LANG_GROUP_TYPE</a>, <a class="el" href="../../#l00079">MEMBER_FLAG_ASSISTANT</a>, <a class="el" href="../../#l00081">MEMBER_FLAG_MAINASSIST</a>, <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>, <a class="el" href="../../#l00292">ChatHandler::PSendSysMessage()</a>, <a class="el" href="../../#l00093">sCharacterCache</a>, and <a class="el" href="../../#l00066">sGroupMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00280">Group::GetMembersCount()</a>, <a class="el" href="../../#l00277">Group::GetMemberSlots()</a>, <a class="el" href="../../#l02800">Group::isRaidGroup()</a>, <a class="el" href="../../#l00948">LANG_GROUP_NOT_IN_GROUP</a>, <a class="el" href="../../#l00950">LANG_GROUP_TYPE</a>, <a class="el" href="../../#l00079">MEMBER_FLAG_ASSISTANT</a>, <a class="el" href="../../#l00081">MEMBER_FLAG_MAINASSIST</a>, <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, <a class="el" href="../../#l00093">sCharacterCache</a>, and <a class="el" href="../../#l00066">sGroupMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -733,36 +733,36 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  113</span>    {</div>
-<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  115</span>        {</div>
-<div class="line"><span class="lineno">  116</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">  117</span>        }</div>
-<div class="line"><span class="lineno">  118</span> </div>
-<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
-<div class="line"><span class="lineno">  120</span>        {</div>
-<div class="line"><span class="lineno">  121</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  122</span>        }</div>
-<div class="line"><span class="lineno">  123</span> </div>
-<div class="line"><span class="lineno">  124</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  125</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  126</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  127</span> </div>
-<div class="line"><span class="lineno">  128</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid, <span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  129</span>        {</div>
-<div class="line"><span class="lineno">  130</span>            <span class="keywordflow">if</span> (group)</div>
-<div class="line"><span class="lineno">  131</span>            {</div>
-<div class="line"><span class="lineno">  132</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#abd755599fd2723b690e2aa9766e6aa4e">RemoveMember</a>(guid);</div>
-<div class="line"><span class="lineno">  133</span>            }</div>
-<div class="line"><span class="lineno">  134</span>        }</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  137</span>    }</div>
-<div class="ttc" id="aclassGroup_html_abd755599fd2723b690e2aa9766e6aa4e"><div class="ttname"><a href="../../d0/db7/classGroup.html#abd755599fd2723b690e2aa9766e6aa4e">Group::RemoveMember</a></div><div class="ttdeci">bool RemoveMember(ObjectGuid guid, RemoveMethod const &amp;method=GROUP_REMOVEMETHOD_DEFAULT, ObjectGuid kicker=ObjectGuid::Empty, char const *reason=nullptr)</div><div class="ttdef"><b>Definition</b> Group.cpp:814</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  114</span>    {</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  116</span>        {</div>
+<div class="line"><span class="lineno">  117</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">  118</span>        }</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
+<div class="line"><span class="lineno">  121</span>        {</div>
+<div class="line"><span class="lineno">  122</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  123</span>        }</div>
+<div class="line"><span class="lineno">  124</span> </div>
+<div class="line"><span class="lineno">  125</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  126</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  127</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  128</span> </div>
+<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a19e62eb40db7bcfa58d6f9fc55e5cb42">GetPlayerGroupAndGUIDByName</a>(target-&gt;GetName().c_str(), player, group, guid, <span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  130</span>        {</div>
+<div class="line"><span class="lineno">  131</span>            <span class="keywordflow">if</span> (group)</div>
+<div class="line"><span class="lineno">  132</span>            {</div>
+<div class="line"><span class="lineno">  133</span>                group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#abd755599fd2723b690e2aa9766e6aa4e">RemoveMember</a>(guid);</div>
+<div class="line"><span class="lineno">  134</span>            }</div>
+<div class="line"><span class="lineno">  135</span>        }</div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  138</span>    }</div>
+<div class="ttc" id="aclassGroup_html_abd755599fd2723b690e2aa9766e6aa4e"><div class="ttname"><a href="../../d0/db7/classGroup.html#abd755599fd2723b690e2aa9766e6aa4e">Group::RemoveMember</a></div><div class="ttdeci">bool RemoveMember(ObjectGuid guid, RemoveMethod const &amp;method=GROUP_REMOVEMETHOD_DEFAULT, ObjectGuid kicker=ObjectGuid::Empty, char const *reason=nullptr)</div><div class="ttdef"><b>Definition</b> Group.cpp:815</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l01009">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, and <a class="el" href="../../#l00814">Group::RemoveMember()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l01010">ChatHandler::GetPlayerGroupAndGUIDByName()</a>, and <a class="el" href="../../#l00815">Group::RemoveMember()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -799,53 +799,53 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  269</span>    {</div>
-<div class="line"><span class="lineno">  270</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  271</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">  272</span> </div>
-<div class="line"><span class="lineno">  273</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  274</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  275</span> </div>
-<div class="line"><span class="lineno">  276</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* targetPlayer = target-&gt;GetConnectedPlayer();</div>
-<div class="line"><span class="lineno">  277</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>();</div>
-<div class="line"><span class="lineno">  278</span>        std::string nameLink = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a52c15179ec3eff1b6bb9551d96a8b901">playerLink</a>(target-&gt;GetName());</div>
-<div class="line"><span class="lineno">  279</span> </div>
-<div class="line"><span class="lineno">  280</span>        <span class="keywordflow">if</span> (!group)</div>
-<div class="line"><span class="lineno">  281</span>        {</div>
-<div class="line"><span class="lineno">  282</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c">LANG_NOT_IN_GROUP</a>, nameLink);</div>
-<div class="line"><span class="lineno">  283</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  284</span>        }</div>
-<div class="line"><span class="lineno">  285</span> </div>
-<div class="line"><span class="lineno">  286</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d7d/classGroupReference.html">GroupReference</a>* it = group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab86a2772b15a7f7a72703b7a5593cb1e">GetFirstMember</a>(); it != <span class="keyword">nullptr</span>; it = it-&gt;next())</div>
-<div class="line"><span class="lineno">  287</span>        {</div>
-<div class="line"><span class="lineno">  288</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* target = it-&gt;GetSource();</div>
-<div class="line"><span class="lineno">  289</span>            <span class="keywordflow">if</span> (target)</div>
-<div class="line"><span class="lineno">  290</span>            {</div>
-<div class="line"><span class="lineno">  291</span>                target-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aac612f06e84142d92dcfc432b5feb4ac">RemoveAurasDueToSpell</a>(27827); <span class="comment">// Spirit of Redemption</span></div>
-<div class="line"><span class="lineno">  292</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">ResurrectPlayer</a>(!<a class="code hl_function" href="../../df/d72/classAccountMgr.html#a63751f144cb7acb57fc20f0caf5e7043">AccountMgr::IsPlayerAccount</a>(target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">GetSecurity</a>()) ? 1.0f : 0.5f);</div>
-<div class="line"><span class="lineno">  293</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ad9e711db53cdd3bae010931199db5970">SpawnCorpseBones</a>();</div>
-<div class="line"><span class="lineno">  294</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a017c8a9f126945990cedc63b5567af0b">SaveToDB</a>(<span class="keyword">false</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  295</span>            }</div>
-<div class="line"><span class="lineno">  296</span>        }</div>
-<div class="line"><span class="lineno">  297</span> </div>
-<div class="line"><span class="lineno">  298</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  299</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  270</span>    {</div>
+<div class="line"><span class="lineno">  271</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  272</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">  273</span> </div>
+<div class="line"><span class="lineno">  274</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  275</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  276</span> </div>
+<div class="line"><span class="lineno">  277</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* targetPlayer = target-&gt;GetConnectedPlayer();</div>
+<div class="line"><span class="lineno">  278</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>();</div>
+<div class="line"><span class="lineno">  279</span>        std::string nameLink = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a52c15179ec3eff1b6bb9551d96a8b901">playerLink</a>(target-&gt;GetName());</div>
+<div class="line"><span class="lineno">  280</span> </div>
+<div class="line"><span class="lineno">  281</span>        <span class="keywordflow">if</span> (!group)</div>
+<div class="line"><span class="lineno">  282</span>        {</div>
+<div class="line"><span class="lineno">  283</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c">LANG_NOT_IN_GROUP</a>, nameLink);</div>
+<div class="line"><span class="lineno">  284</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  285</span>        }</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d7d/classGroupReference.html">GroupReference</a>* it = group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab86a2772b15a7f7a72703b7a5593cb1e">GetFirstMember</a>(); it != <span class="keyword">nullptr</span>; it = it-&gt;next())</div>
+<div class="line"><span class="lineno">  288</span>        {</div>
+<div class="line"><span class="lineno">  289</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* target = it-&gt;GetSource();</div>
+<div class="line"><span class="lineno">  290</span>            <span class="keywordflow">if</span> (target)</div>
+<div class="line"><span class="lineno">  291</span>            {</div>
+<div class="line"><span class="lineno">  292</span>                target-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aac612f06e84142d92dcfc432b5feb4ac">RemoveAurasDueToSpell</a>(27827); <span class="comment">// Spirit of Redemption</span></div>
+<div class="line"><span class="lineno">  293</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">ResurrectPlayer</a>(!<a class="code hl_function" href="../../df/d72/classAccountMgr.html#a63751f144cb7acb57fc20f0caf5e7043">AccountMgr::IsPlayerAccount</a>(target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">GetSecurity</a>()) ? 1.0f : 0.5f);</div>
+<div class="line"><span class="lineno">  294</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ad9e711db53cdd3bae010931199db5970">SpawnCorpseBones</a>();</div>
+<div class="line"><span class="lineno">  295</span>                target-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a017c8a9f126945990cedc63b5567af0b">SaveToDB</a>(<span class="keyword">false</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  296</span>            }</div>
+<div class="line"><span class="lineno">  297</span>        }</div>
+<div class="line"><span class="lineno">  298</span> </div>
+<div class="line"><span class="lineno">  299</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  300</span>    }</div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c">LANG_NOT_IN_GROUP</a></div><div class="ttdeci">@ LANG_NOT_IN_GROUP</div><div class="ttdef"><b>Definition</b> Language.h:153</div></div>
-<div class="ttc" id="aclassAccountMgr_html_a63751f144cb7acb57fc20f0caf5e7043"><div class="ttname"><a href="../../df/d72/classAccountMgr.html#a63751f144cb7acb57fc20f0caf5e7043">AccountMgr::IsPlayerAccount</a></div><div class="ttdeci">static bool IsPlayerAccount(uint32 gmlevel)</div><div class="ttdef"><b>Definition</b> AccountMgr.cpp:355</div></div>
+<div class="ttc" id="aclassAccountMgr_html_a63751f144cb7acb57fc20f0caf5e7043"><div class="ttname"><a href="../../df/d72/classAccountMgr.html#a63751f144cb7acb57fc20f0caf5e7043">AccountMgr::IsPlayerAccount</a></div><div class="ttdeci">static bool IsPlayerAccount(uint32 gmlevel)</div><div class="ttdef"><b>Definition</b> AccountMgr.cpp:356</div></div>
 <div class="ttc" id="aclassChatHandler_html_a52c15179ec3eff1b6bb9551d96a8b901"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a52c15179ec3eff1b6bb9551d96a8b901">ChatHandler::playerLink</a></div><div class="ttdeci">std::string playerLink(std::string const &amp;name) const</div><div class="ttdef"><b>Definition</b> Chat.h:240</div></div>
-<div class="ttc" id="aclassChatHandler_html_a92dbe6ed87759b9ed247973178d99a80"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">ChatHandler::SendErrorMessage</a></div><div class="ttdeci">void SendErrorMessage(uint32 entry)</div><div class="ttdef"><b>Definition</b> Chat.cpp:297</div></div>
+<div class="ttc" id="aclassChatHandler_html_a92dbe6ed87759b9ed247973178d99a80"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">ChatHandler::SendErrorMessage</a></div><div class="ttdeci">void SendErrorMessage(uint32 entry)</div><div class="ttdef"><b>Definition</b> Chat.cpp:298</div></div>
 <div class="ttc" id="aclassGroupReference_html"><div class="ttname"><a href="../../d2/d7d/classGroupReference.html">GroupReference</a></div><div class="ttdef"><b>Definition</b> GroupReference.h:27</div></div>
 <div class="ttc" id="aclassGroup_html_ab86a2772b15a7f7a72703b7a5593cb1e"><div class="ttname"><a href="../../d0/db7/classGroup.html#ab86a2772b15a7f7a72703b7a5593cb1e">Group::GetFirstMember</a></div><div class="ttdeci">GroupReference * GetFirstMember()</div><div class="ttdef"><b>Definition</b> Group.h:278</div></div>
-<div class="ttc" id="aclassPlayer_html_a017c8a9f126945990cedc63b5567af0b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a017c8a9f126945990cedc63b5567af0b">Player::SaveToDB</a></div><div class="ttdeci">void SaveToDB(bool create, bool logout)</div><div class="ttdef"><b>Definition</b> PlayerStorage.cpp:7315</div></div>
-<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2043</div></div>
-<div class="ttc" id="aclassPlayer_html_ad9e711db53cdd3bae010931199db5970"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ad9e711db53cdd3bae010931199db5970">Player::SpawnCorpseBones</a></div><div class="ttdeci">void SpawnCorpseBones(bool triggerSave=true, bool leaveBones=true)</div><div class="ttdef"><b>Definition</b> Player.cpp:4912</div></div>
-<div class="ttc" id="aclassPlayer_html_aff2959bc21fe557dbcc0fbf17ebb4e14"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">Player::ResurrectPlayer</a></div><div class="ttdeci">void ResurrectPlayer(float restore_percent, bool applySickness=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:4675</div></div>
-<div class="ttc" id="aclassUnit_html_aac612f06e84142d92dcfc432b5feb4ac"><div class="ttname"><a href="../../df/dd9/classUnit.html#aac612f06e84142d92dcfc432b5feb4ac">Unit::RemoveAurasDueToSpell</a></div><div class="ttdeci">void RemoveAurasDueToSpell(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, uint8 reqEffMask=0, AuraRemoveMode removeMode=AURA_REMOVE_BY_DEFAULT)</div><div class="ttdef"><b>Definition</b> Unit.cpp:5335</div></div>
+<div class="ttc" id="aclassPlayer_html_a017c8a9f126945990cedc63b5567af0b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a017c8a9f126945990cedc63b5567af0b">Player::SaveToDB</a></div><div class="ttdeci">void SaveToDB(bool create, bool logout)</div><div class="ttdef"><b>Definition</b> PlayerStorage.cpp:7313</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2041</div></div>
+<div class="ttc" id="aclassPlayer_html_ad9e711db53cdd3bae010931199db5970"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ad9e711db53cdd3bae010931199db5970">Player::SpawnCorpseBones</a></div><div class="ttdeci">void SpawnCorpseBones(bool triggerSave=true, bool leaveBones=true)</div><div class="ttdef"><b>Definition</b> Player.cpp:4920</div></div>
+<div class="ttc" id="aclassPlayer_html_aff2959bc21fe557dbcc0fbf17ebb4e14"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">Player::ResurrectPlayer</a></div><div class="ttdeci">void ResurrectPlayer(float restore_percent, bool applySickness=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:4683</div></div>
+<div class="ttc" id="aclassUnit_html_aac612f06e84142d92dcfc432b5feb4ac"><div class="ttname"><a href="../../df/dd9/classUnit.html#aac612f06e84142d92dcfc432b5feb4ac">Unit::RemoveAurasDueToSpell</a></div><div class="ttdeci">void RemoveAurasDueToSpell(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, uint8 reqEffMask=0, AuraRemoveMode removeMode=AURA_REMOVE_BY_DEFAULT)</div><div class="ttdef"><b>Definition</b> Unit.cpp:5545</div></div>
 <div class="ttc" id="aclassWorldSession_html_a38f29ba7dc5216093dd812cf3e7861df"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a38f29ba7dc5216093dd812cf3e7861df">WorldSession::GetSecurity</a></div><div class="ttdeci">AccountTypes GetSecurity() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:511</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00278">Group::GetFirstMember()</a>, <a class="el" href="../../#l02547">Player::GetGroup()</a>, <a class="el" href="../../#l00511">WorldSession::GetSecurity()</a>, <a class="el" href="../../#l02043">Player::GetSession()</a>, <a class="el" href="../../#l00355">AccountMgr::IsPlayerAccount()</a>, <a class="el" href="../../#l00153">LANG_NOT_IN_GROUP</a>, <a class="el" href="../../#l00240">ChatHandler::playerLink()</a>, <a class="el" href="../../#l05335">Unit::RemoveAurasDueToSpell()</a>, <a class="el" href="../../#l04675">Player::ResurrectPlayer()</a>, <a class="el" href="../../#l07315">Player::SaveToDB()</a>, <a class="el" href="../../#l00297">ChatHandler::SendErrorMessage()</a>, and <a class="el" href="../../#l04912">Player::SpawnCorpseBones()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00278">Group::GetFirstMember()</a>, <a class="el" href="../../#l02546">Player::GetGroup()</a>, <a class="el" href="../../#l00511">WorldSession::GetSecurity()</a>, <a class="el" href="../../#l02041">Player::GetSession()</a>, <a class="el" href="../../#l00356">AccountMgr::IsPlayerAccount()</a>, <a class="el" href="../../#l00153">LANG_NOT_IN_GROUP</a>, <a class="el" href="../../#l00240">ChatHandler::playerLink()</a>, <a class="el" href="../../#l05545">Unit::RemoveAurasDueToSpell()</a>, <a class="el" href="../../#l04683">Player::ResurrectPlayer()</a>, <a class="el" href="../../#l07313">Player::SaveToDB()</a>, <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>, and <a class="el" href="../../#l04920">Player::SpawnCorpseBones()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -882,72 +882,72 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  302</span>    {</div>
-<div class="line"><span class="lineno">  303</span>        <span class="keywordflow">if</span> (!target)</div>
-<div class="line"><span class="lineno">  304</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
-<div class="line"><span class="lineno">  305</span> </div>
-<div class="line"><span class="lineno">  306</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
-<div class="line"><span class="lineno">  307</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  308</span> </div>
-<div class="line"><span class="lineno">  309</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* targetPlayer = target-&gt;GetConnectedPlayer();</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>        <span class="comment">// check online security</span></div>
-<div class="line"><span class="lineno">  312</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#afacb4b59756372ec32810be0d46da49c">HasLowerSecurity</a>(targetPlayer))</div>
-<div class="line"><span class="lineno">  313</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  314</span> </div>
-<div class="line"><span class="lineno">  315</span>        <span class="comment">// Inside a battleground or battlefield GetGroup() is its raid; the player&#39;s own party, if any, is the original group</span></div>
-<div class="line"><span class="lineno">  316</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aef964e1dffea8b1c325ad1fdc8a8facf">GetOriginalGroup</a>();</div>
-<div class="line"><span class="lineno">  317</span>        <span class="keywordflow">if</span> (!group)</div>
-<div class="line"><span class="lineno">  318</span>        {</div>
-<div class="line"><span class="lineno">  319</span>            group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>();</div>
-<div class="line"><span class="lineno">  320</span>            <span class="keywordflow">if</span> (group &amp;&amp; (group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a70320ddf707b2494d166383c4a354b13">isBGGroup</a>() || group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab40c0a24297f33c371ee0aba65990b6b">isBFGroup</a>()))</div>
-<div class="line"><span class="lineno">  321</span>                group = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  322</span>        }</div>
-<div class="line"><span class="lineno">  323</span> </div>
-<div class="line"><span class="lineno">  324</span>        <span class="keywordflow">if</span> (!group)</div>
-<div class="line"><span class="lineno">  325</span>        {</div>
-<div class="line"><span class="lineno">  326</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c">LANG_NOT_IN_GROUP</a>, handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a0e2b0a9da9e25f17c2f995505eeea940">GetNameLink</a>(targetPlayer));</div>
-<div class="line"><span class="lineno">  327</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  328</span>        }</div>
-<div class="line"><span class="lineno">  329</span> </div>
-<div class="line"><span class="lineno">  330</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* summoner = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ab1fd0ff3281702b870de2aac859e9ace">GetPlayer</a>();</div>
-<div class="line"><span class="lineno">  331</span>        <span class="keywordflow">if</span> (summoner-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">GetMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a11362f8ce788f228f7b3cc7214fb57e1">IsBattlegroundOrArena</a>())</div>
-<div class="line"><span class="lineno">  332</span>        {</div>
-<div class="line"><span class="lineno">  333</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9b89ceebe72c87d064f0a2abfa37e3c3">LANG_CANNOT_SUMMON_TO_BG</a>);</div>
-<div class="line"><span class="lineno">  334</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  335</span>        }</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>        <span class="comment">// Teleporting a member out of a battleground unlinks their reference from this list, so collect first</span></div>
-<div class="line"><span class="lineno">  338</span>        std::vector&lt;Player*&gt; members;</div>
-<div class="line"><span class="lineno">  339</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d7d/classGroupReference.html">GroupReference</a>* itr = group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab86a2772b15a7f7a72703b7a5593cb1e">GetFirstMember</a>(); itr != <span class="keyword">nullptr</span>; itr = itr-&gt;next())</div>
-<div class="line"><span class="lineno">  340</span>        {</div>
-<div class="line"><span class="lineno">  341</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = itr-&gt;GetSource();</div>
-<div class="line"><span class="lineno">  342</span>            <span class="keywordflow">if</span> (!player || player == summoner || !player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>())</div>
-<div class="line"><span class="lineno">  343</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>            members.push_back(player);</div>
-<div class="line"><span class="lineno">  346</span>        }</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member : members)</div>
-<div class="line"><span class="lineno">  349</span>            <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::PlayerCommand::<a class="code hl_function" href="../../db/d99/namespaceAcore_1_1PlayerCommand.html#a1b20c5f7d660bb1c84fe676c48d24aa0">SummonOnlinePlayer</a>(handler, member);</div>
-<div class="line"><span class="lineno">  350</span> </div>
-<div class="line"><span class="lineno">  351</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  352</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  303</span>    {</div>
+<div class="line"><span class="lineno">  304</span>        <span class="keywordflow">if</span> (!target)</div>
+<div class="line"><span class="lineno">  305</span>            target = <a class="code hl_function" href="../../dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#a617834cc8474970950b45066f2e86dbd">PlayerIdentifier::FromTargetOrSelf</a>(handler);</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>        <span class="keywordflow">if</span> (!target || !target-&gt;IsConnected())</div>
+<div class="line"><span class="lineno">  308</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  309</span> </div>
+<div class="line"><span class="lineno">  310</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* targetPlayer = target-&gt;GetConnectedPlayer();</div>
+<div class="line"><span class="lineno">  311</span> </div>
+<div class="line"><span class="lineno">  312</span>        <span class="comment">// check online security</span></div>
+<div class="line"><span class="lineno">  313</span>        <span class="keywordflow">if</span> (handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#afacb4b59756372ec32810be0d46da49c">HasLowerSecurity</a>(targetPlayer))</div>
+<div class="line"><span class="lineno">  314</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  315</span> </div>
+<div class="line"><span class="lineno">  316</span>        <span class="comment">// Inside a battleground or battlefield GetGroup() is its raid; the player&#39;s own party, if any, is the original group</span></div>
+<div class="line"><span class="lineno">  317</span>        <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a>* group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aef964e1dffea8b1c325ad1fdc8a8facf">GetOriginalGroup</a>();</div>
+<div class="line"><span class="lineno">  318</span>        <span class="keywordflow">if</span> (!group)</div>
+<div class="line"><span class="lineno">  319</span>        {</div>
+<div class="line"><span class="lineno">  320</span>            group = targetPlayer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a99fc00f9ac903dbe9adcadc5f7415abb">GetGroup</a>();</div>
+<div class="line"><span class="lineno">  321</span>            <span class="keywordflow">if</span> (group &amp;&amp; (group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#a70320ddf707b2494d166383c4a354b13">isBGGroup</a>() || group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab40c0a24297f33c371ee0aba65990b6b">isBFGroup</a>()))</div>
+<div class="line"><span class="lineno">  322</span>                group = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  323</span>        }</div>
+<div class="line"><span class="lineno">  324</span> </div>
+<div class="line"><span class="lineno">  325</span>        <span class="keywordflow">if</span> (!group)</div>
+<div class="line"><span class="lineno">  326</span>        {</div>
+<div class="line"><span class="lineno">  327</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3ce6ad5923b24caf00ca2d8d3fb4599c">LANG_NOT_IN_GROUP</a>, handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a0e2b0a9da9e25f17c2f995505eeea940">GetNameLink</a>(targetPlayer));</div>
+<div class="line"><span class="lineno">  328</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  329</span>        }</div>
+<div class="line"><span class="lineno">  330</span> </div>
+<div class="line"><span class="lineno">  331</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* summoner = handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#ab1fd0ff3281702b870de2aac859e9ace">GetPlayer</a>();</div>
+<div class="line"><span class="lineno">  332</span>        <span class="keywordflow">if</span> (summoner-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">GetMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a11362f8ce788f228f7b3cc7214fb57e1">IsBattlegroundOrArena</a>())</div>
+<div class="line"><span class="lineno">  333</span>        {</div>
+<div class="line"><span class="lineno">  334</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9b89ceebe72c87d064f0a2abfa37e3c3">LANG_CANNOT_SUMMON_TO_BG</a>);</div>
+<div class="line"><span class="lineno">  335</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  336</span>        }</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>        <span class="comment">// Teleporting a member out of a battleground unlinks their reference from this list, so collect first</span></div>
+<div class="line"><span class="lineno">  339</span>        std::vector&lt;Player*&gt; members;</div>
+<div class="line"><span class="lineno">  340</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d7d/classGroupReference.html">GroupReference</a>* itr = group-&gt;<a class="code hl_function" href="../../d0/db7/classGroup.html#ab86a2772b15a7f7a72703b7a5593cb1e">GetFirstMember</a>(); itr != <span class="keyword">nullptr</span>; itr = itr-&gt;next())</div>
+<div class="line"><span class="lineno">  341</span>        {</div>
+<div class="line"><span class="lineno">  342</span>            <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = itr-&gt;GetSource();</div>
+<div class="line"><span class="lineno">  343</span>            <span class="keywordflow">if</span> (!player || player == summoner || !player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>())</div>
+<div class="line"><span class="lineno">  344</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>            members.push_back(player);</div>
+<div class="line"><span class="lineno">  347</span>        }</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member : members)</div>
+<div class="line"><span class="lineno">  350</span>            <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::PlayerCommand::<a class="code hl_function" href="../../db/d99/namespaceAcore_1_1PlayerCommand.html#a1b20c5f7d660bb1c84fe676c48d24aa0">SummonOnlinePlayer</a>(handler, member);</div>
+<div class="line"><span class="lineno">  351</span> </div>
+<div class="line"><span class="lineno">  352</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  353</span>    }</div>
 <div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa9b89ceebe72c87d064f0a2abfa37e3c3"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9b89ceebe72c87d064f0a2abfa37e3c3">LANG_CANNOT_SUMMON_TO_BG</a></div><div class="ttdeci">@ LANG_CANNOT_SUMMON_TO_BG</div><div class="ttdef"><b>Definition</b> Language.h:716</div></div>
 <div class="ttc" id="aclassChatHandler_html_a0e2b0a9da9e25f17c2f995505eeea940"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a0e2b0a9da9e25f17c2f995505eeea940">ChatHandler::GetNameLink</a></div><div class="ttdeci">virtual std::string GetNameLink() const</div><div class="ttdef"><b>Definition</b> Chat.h:207</div></div>
-<div class="ttc" id="aclassChatHandler_html_ab1fd0ff3281702b870de2aac859e9ace"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ab1fd0ff3281702b870de2aac859e9ace">ChatHandler::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> Chat.cpp:110</div></div>
-<div class="ttc" id="aclassChatHandler_html_afacb4b59756372ec32810be0d46da49c"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#afacb4b59756372ec32810be0d46da49c">ChatHandler::HasLowerSecurity</a></div><div class="ttdeci">bool HasLowerSecurity(Player *target, ObjectGuid guid=ObjectGuid::Empty, bool strong=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:138</div></div>
-<div class="ttc" id="aclassGroup_html_a70320ddf707b2494d166383c4a354b13"><div class="ttname"><a href="../../d0/db7/classGroup.html#a70320ddf707b2494d166383c4a354b13">Group::isBGGroup</a></div><div class="ttdeci">bool isBGGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2800</div></div>
-<div class="ttc" id="aclassGroup_html_ab40c0a24297f33c371ee0aba65990b6b"><div class="ttname"><a href="../../d0/db7/classGroup.html#ab40c0a24297f33c371ee0aba65990b6b">Group::isBFGroup</a></div><div class="ttdeci">bool isBFGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2805</div></div>
+<div class="ttc" id="aclassChatHandler_html_ab1fd0ff3281702b870de2aac859e9ace"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#ab1fd0ff3281702b870de2aac859e9ace">ChatHandler::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> Chat.cpp:111</div></div>
+<div class="ttc" id="aclassChatHandler_html_afacb4b59756372ec32810be0d46da49c"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#afacb4b59756372ec32810be0d46da49c">ChatHandler::HasLowerSecurity</a></div><div class="ttdeci">bool HasLowerSecurity(Player *target, ObjectGuid guid=ObjectGuid::Empty, bool strong=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:139</div></div>
+<div class="ttc" id="aclassGroup_html_a70320ddf707b2494d166383c4a354b13"><div class="ttname"><a href="../../d0/db7/classGroup.html#a70320ddf707b2494d166383c4a354b13">Group::isBGGroup</a></div><div class="ttdeci">bool isBGGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2805</div></div>
+<div class="ttc" id="aclassGroup_html_ab40c0a24297f33c371ee0aba65990b6b"><div class="ttname"><a href="../../d0/db7/classGroup.html#ab40c0a24297f33c371ee0aba65990b6b">Group::isBFGroup</a></div><div class="ttdeci">bool isBFGroup() const</div><div class="ttdef"><b>Definition</b> Group.cpp:2810</div></div>
 <div class="ttc" id="aclassMap_html_a11362f8ce788f228f7b3cc7214fb57e1"><div class="ttname"><a href="../../d7/db0/classMap.html#a11362f8ce788f228f7b3cc7214fb57e1">Map::IsBattlegroundOrArena</a></div><div class="ttdeci">bool IsBattlegroundOrArena() const</div><div class="ttdef"><b>Definition</b> Map.h:320</div></div>
-<div class="ttc" id="aclassPlayer_html_aef964e1dffea8b1c325ad1fdc8a8facf"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aef964e1dffea8b1c325ad1fdc8a8facf">Player::GetOriginalGroup</a></div><div class="ttdeci">Group * GetOriginalGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2570</div></div>
-<div class="ttc" id="aclassWorldObject_html_a1013c27be4347a1b1a4a986a07456deb"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">WorldObject::GetMap</a></div><div class="ttdeci">Map * GetMap() const</div><div class="ttdef"><b>Definition</b> Object.h:638</div></div>
-<div class="ttc" id="anamespaceAcore_1_1PlayerCommand_html_a1b20c5f7d660bb1c84fe676c48d24aa0"><div class="ttname"><a href="../../db/d99/namespaceAcore_1_1PlayerCommand.html#a1b20c5f7d660bb1c84fe676c48d24aa0">Acore::PlayerCommand::SummonOnlinePlayer</a></div><div class="ttdeci">bool SummonOnlinePlayer(ChatHandler *handler, Player *target)</div><div class="ttdef"><b>Definition</b> PlayerCommand.cpp:98</div></div>
+<div class="ttc" id="aclassPlayer_html_aef964e1dffea8b1c325ad1fdc8a8facf"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aef964e1dffea8b1c325ad1fdc8a8facf">Player::GetOriginalGroup</a></div><div class="ttdeci">Group * GetOriginalGroup()</div><div class="ttdef"><b>Definition</b> Player.h:2569</div></div>
+<div class="ttc" id="aclassWorldObject_html_a1013c27be4347a1b1a4a986a07456deb"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a1013c27be4347a1b1a4a986a07456deb">WorldObject::GetMap</a></div><div class="ttdeci">Map * GetMap() const</div><div class="ttdef"><b>Definition</b> Object.h:639</div></div>
+<div class="ttc" id="anamespaceAcore_1_1PlayerCommand_html_a1b20c5f7d660bb1c84fe676c48d24aa0"><div class="ttname"><a href="../../db/d99/namespaceAcore_1_1PlayerCommand.html#a1b20c5f7d660bb1c84fe676c48d24aa0">Acore::PlayerCommand::SummonOnlinePlayer</a></div><div class="ttdeci">bool SummonOnlinePlayer(ChatHandler *handler, Player *target)</div><div class="ttdef"><b>Definition</b> PlayerCommand.cpp:99</div></div>
 <div class="ttc" id="anamespaceAcore_html"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html">Acore</a></div><div class="ttdef"><b>Definition</b> AsioHacksFwd.h:47</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00278">Group::GetFirstMember()</a>, <a class="el" href="../../#l02547">Player::GetGroup()</a>, <a class="el" href="../../#l00638">WorldObject::GetMap()</a>, <a class="el" href="../../#l00207">ChatHandler::GetNameLink()</a>, <a class="el" href="../../#l02570">Player::GetOriginalGroup()</a>, <a class="el" href="../../#l00110">ChatHandler::GetPlayer()</a>, <a class="el" href="../../#l02043">Player::GetSession()</a>, <a class="el" href="../../#l00138">ChatHandler::HasLowerSecurity()</a>, <a class="el" href="../../#l00320">Map::IsBattlegroundOrArena()</a>, <a class="el" href="../../#l02805">Group::isBFGroup()</a>, <a class="el" href="../../#l02800">Group::isBGGroup()</a>, <a class="el" href="../../#l00716">LANG_CANNOT_SUMMON_TO_BG</a>, <a class="el" href="../../#l00153">LANG_NOT_IN_GROUP</a>, <a class="el" href="../../#l00297">ChatHandler::SendErrorMessage()</a>, and <a class="el" href="../../#l00098">Acore::PlayerCommand::SummonOnlinePlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">Acore::ChatCommands::PlayerIdentifier::FromTargetOrSelf()</a>, <a class="el" href="../../#l00278">Group::GetFirstMember()</a>, <a class="el" href="../../#l02546">Player::GetGroup()</a>, <a class="el" href="../../#l00639">WorldObject::GetMap()</a>, <a class="el" href="../../#l00207">ChatHandler::GetNameLink()</a>, <a class="el" href="../../#l02569">Player::GetOriginalGroup()</a>, <a class="el" href="../../#l00111">ChatHandler::GetPlayer()</a>, <a class="el" href="../../#l02041">Player::GetSession()</a>, <a class="el" href="../../#l00139">ChatHandler::HasLowerSecurity()</a>, <a class="el" href="../../#l00320">Map::IsBattlegroundOrArena()</a>, <a class="el" href="../../#l02810">Group::isBFGroup()</a>, <a class="el" href="../../#l02805">Group::isBGGroup()</a>, <a class="el" href="../../#l00716">LANG_CANNOT_SUMMON_TO_BG</a>, <a class="el" href="../../#l00153">LANG_NOT_IN_GROUP</a>, <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>, and <a class="el" href="../../#l00099">Acore::PlayerCommand::SummonOnlinePlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00036">GetCommands()</a>.</p>
 
 </div>
 </div>
@@ -960,7 +960,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/da3/classgroup__commandscript.html">group_commandscript</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:42 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

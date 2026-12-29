@@ -174,6 +174,7 @@ $(document).ready(function(){initNavTree('d1/deb/Unit_8cpp.html','../../'); init
 <code>#include &quot;<a class="el" href="../../">Util.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Vehicle.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
@@ -181,6 +182,8 @@ $(document).ready(function(){initNavTree('d1/deb/Unit_8cpp.html','../../'); init
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -197,6 +200,10 @@ Classes</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:af36a8812ababc4c432a430785293c5cf" id="r_af36a8812ababc4c432a430785293c5cf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/deb/Unit_8cpp.html#af36a8812ababc4c432a430785293c5cf">ApplyMoveSpeedRates</a> (float npcRate, float playerRate)</td></tr>
 <tr class="separator:af36a8812ababc4c432a430785293c5cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fa5b96e59b286f1ea3f727993b71661" id="r_a5fa5b96e59b286f1ea3f727993b71661"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/deb/Unit_8cpp.html#a5fa5b96e59b286f1ea3f727993b71661">ShouldWaitForCasterAuraState</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *target, <a class="el" href="../../db/dce/classAura.html">Aura</a> const *aura)</td></tr>
+<tr class="separator:a5fa5b96e59b286f1ea3f727993b71661"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae67ed46cbcfa6ce27195bfc4906e27b4" id="r_ae67ed46cbcfa6ce27195bfc4906e27b4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/deb/Unit_8cpp.html#ae67ed46cbcfa6ce27195bfc4906e27b4">HandleActiveAuraStatMods</a> (<a class="el" href="../../df/dd9/classUnit.html#a9bae7c416977c64167594f6ba09e2d6a">Unit::AuraApplicationMap</a> &amp;appliedAuras, bool apply)</td></tr>
+<tr class="separator:ae67ed46cbcfa6ce27195bfc4906e27b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa3a07870f9ff063cbdf0bedcb2222537" id="r_aa3a07870f9ff063cbdf0bedcb2222537"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/deb/Unit_8cpp.html#aa3a07870f9ff063cbdf0bedcb2222537">IsDuelingWith</a> (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> const *player, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> const *opponent)</td></tr>
 <tr class="separator:aa3a07870f9ff063cbdf0bedcb2222537"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d920511c20f084098c0f68a75006159" id="r_a7d920511c20f084098c0f68a75006159"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/deb/Unit_8cpp.html#a7d920511c20f084098c0f68a75006159">createProcFlags</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352">WeaponAttackType</a> attackType, bool positive, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &amp;procAttacker, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &amp;procVictim)</td></tr>
@@ -239,22 +246,22 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  107</span>{</div>
-<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../d7/df1/UnitDefines_8h.html#a7a47517140439714c5cf548d456720e7">MAX_MOVE_TYPE</a>; ++i)</div>
-<div class="line"><span class="lineno">  109</span>    {</div>
-<div class="line"><span class="lineno">  110</span>        <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a8dfa2f38da75227699c2156368f188c7">baseMoveSpeed</a>[i] = <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a>[i] * npcRate;</div>
-<div class="line"><span class="lineno">  111</span>        <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a1df63baeb3d35dc44a3e9c429317087e">playerBaseMoveSpeed</a>[i] = <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a>[i] * playerRate;</div>
-<div class="line"><span class="lineno">  112</span>    }</div>
-<div class="line"><span class="lineno">  113</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  296</span>{</div>
+<div class="line"><span class="lineno">  297</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../d7/df1/UnitDefines_8h.html#a7a47517140439714c5cf548d456720e7">MAX_MOVE_TYPE</a>; ++i)</div>
+<div class="line"><span class="lineno">  298</span>    {</div>
+<div class="line"><span class="lineno">  299</span>        <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a8dfa2f38da75227699c2156368f188c7">baseMoveSpeed</a>[i] = <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a>[i] * npcRate;</div>
+<div class="line"><span class="lineno">  300</span>        <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a1df63baeb3d35dc44a3e9c429317087e">playerBaseMoveSpeed</a>[i] = <a class="code hl_variable" href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a>[i] * playerRate;</div>
+<div class="line"><span class="lineno">  301</span>    }</div>
+<div class="line"><span class="lineno">  302</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a7a47517140439714c5cf548d456720e7"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a7a47517140439714c5cf548d456720e7">MAX_MOVE_TYPE</a></div><div class="ttdeci">#define MAX_MOVE_TYPE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:368</div></div>
-<div class="ttc" id="aUnit_8cpp_html_a1df63baeb3d35dc44a3e9c429317087e"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a1df63baeb3d35dc44a3e9c429317087e">playerBaseMoveSpeed</a></div><div class="ttdeci">std::array&lt; float, MAX_MOVE_TYPE &gt; playerBaseMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:104</div></div>
-<div class="ttc" id="aUnit_8cpp_html_a6219f85d19a95528f12bb0aa45bbde22"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a></div><div class="ttdeci">static constexpr std::array&lt; float, MAX_MOVE_TYPE &gt; DefaultMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:90</div></div>
-<div class="ttc" id="aUnit_8cpp_html_a8dfa2f38da75227699c2156368f188c7"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a8dfa2f38da75227699c2156368f188c7">baseMoveSpeed</a></div><div class="ttdeci">std::array&lt; float, MAX_MOVE_TYPE &gt; baseMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:103</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a7a47517140439714c5cf548d456720e7"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a7a47517140439714c5cf548d456720e7">MAX_MOVE_TYPE</a></div><div class="ttdeci">#define MAX_MOVE_TYPE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:369</div></div>
+<div class="ttc" id="aUnit_8cpp_html_a1df63baeb3d35dc44a3e9c429317087e"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a1df63baeb3d35dc44a3e9c429317087e">playerBaseMoveSpeed</a></div><div class="ttdeci">std::array&lt; float, MAX_MOVE_TYPE &gt; playerBaseMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:293</div></div>
+<div class="ttc" id="aUnit_8cpp_html_a6219f85d19a95528f12bb0aa45bbde22"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a6219f85d19a95528f12bb0aa45bbde22">DefaultMoveSpeed</a></div><div class="ttdeci">static constexpr std::array&lt; float, MAX_MOVE_TYPE &gt; DefaultMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:279</div></div>
+<div class="ttc" id="aUnit_8cpp_html_a8dfa2f38da75227699c2156368f188c7"><div class="ttname"><a href="../../d1/deb/Unit_8cpp.html#a8dfa2f38da75227699c2156368f188c7">baseMoveSpeed</a></div><div class="ttdeci">std::array&lt; float, MAX_MOVE_TYPE &gt; baseMoveSpeed</div><div class="ttdef"><b>Definition</b> Unit.cpp:292</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00103">baseMoveSpeed</a>, <a class="el" href="../../#l00090">DefaultMoveSpeed</a>, <a class="el" href="../../#l00368">MAX_MOVE_TYPE</a>, and <a class="el" href="../../#l00104">playerBaseMoveSpeed</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00292">baseMoveSpeed</a>, <a class="el" href="../../#l00279">DefaultMoveSpeed</a>, <a class="el" href="../../#l00369">MAX_MOVE_TYPE</a>, and <a class="el" href="../../#l00293">playerBaseMoveSpeed</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00171">World::LoadConfigSettings()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, and <a class="el" href="../../#l00033">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00172">World::LoadConfigSettings()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, and <a class="el" href="../../#l00033">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -289,12 +296,12 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">13895</span>{</div>
-<div class="line"><span class="lineno">13896</span>    var *= (<a class="code hl_function" href="../../db/d4a/namespaceByteConverter.html#a6177d7ac84a4ea6819c57a124345540e">apply</a> ? (100.0f + val) / 100.0f : 100.0f / (100.0f + val));</div>
-<div class="line"><span class="lineno">13897</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">14030</span>{</div>
+<div class="line"><span class="lineno">14031</span>    var *= (<a class="code hl_function" href="../../db/d4a/namespaceByteConverter.html#a6177d7ac84a4ea6819c57a124345540e">apply</a> ? (100.0f + val) / 100.0f : 100.0f / (100.0f + val));</div>
+<div class="line"><span class="lineno">14032</span>}</div>
 <div class="ttc" id="anamespaceByteConverter_html_a6177d7ac84a4ea6819c57a124345540e"><div class="ttname"><a href="../../db/d4a/namespaceByteConverter.html#a6177d7ac84a4ea6819c57a124345540e">ByteConverter::apply</a></div><div class="ttdeci">void apply(T *val)</div><div class="ttdef"><b>Definition</b> ByteConverter.h:40</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l13899">Unit::ApplyAttackTimePercentMod()</a>, and <a class="el" href="../../#l13918">Unit::ApplyCastTimePercentMod()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l14034">Unit::ApplyAttackTimePercentMod()</a>, and <a class="el" href="../../#l14053">Unit::ApplyCastTimePercentMod()</a>.</p>
 
 </div>
 </div>
@@ -341,105 +348,175 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">13104</span>{</div>
-<div class="line"><span class="lineno">13105</span>    <span class="keywordflow">if</span> (spellInfo)</div>
-<div class="line"><span class="lineno">13106</span>    {</div>
-<div class="line"><span class="lineno">13107</span>        <span class="keywordflow">switch</span> (spellInfo-&gt;DmgClass)</div>
-<div class="line"><span class="lineno">13108</span>        {</div>
-<div class="line"><span class="lineno">13109</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a>:</div>
-<div class="line"><span class="lineno">13110</span>                <span class="keywordflow">if</span> (positive)</div>
-<div class="line"><span class="lineno">13111</span>                {</div>
-<div class="line"><span class="lineno">13112</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a>;</div>
-<div class="line"><span class="lineno">13113</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a>;</div>
-<div class="line"><span class="lineno">13114</span>                }</div>
-<div class="line"><span class="lineno">13115</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">13116</span>                {</div>
-<div class="line"><span class="lineno">13117</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a>;</div>
-<div class="line"><span class="lineno">13118</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a>;</div>
-<div class="line"><span class="lineno">13119</span>                }</div>
-<div class="line"><span class="lineno">13120</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">13121</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a5aee25f13be5fe04f98537e1da06a615">SPELL_DAMAGE_CLASS_NONE</a>:</div>
-<div class="line"><span class="lineno">13122</span>                <span class="keywordflow">if</span> (positive)</div>
-<div class="line"><span class="lineno">13123</span>                {</div>
-<div class="line"><span class="lineno">13124</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a>;</div>
-<div class="line"><span class="lineno">13125</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a>;</div>
-<div class="line"><span class="lineno">13126</span>                }</div>
-<div class="line"><span class="lineno">13127</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">13128</span>                {</div>
-<div class="line"><span class="lineno">13129</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a>;</div>
-<div class="line"><span class="lineno">13130</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a>;</div>
-<div class="line"><span class="lineno">13131</span>                }</div>
-<div class="line"><span class="lineno">13132</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">13133</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3">SPELL_DAMAGE_CLASS_MELEE</a>:</div>
-<div class="line"><span class="lineno">13134</span>                procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a>;</div>
-<div class="line"><span class="lineno">13135</span>                <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>)</div>
-<div class="line"><span class="lineno">13136</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13137</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">13138</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13139</span>                procVictim = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a>;</div>
-<div class="line"><span class="lineno">13140</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">13141</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956">SPELL_DAMAGE_CLASS_RANGED</a>:</div>
-<div class="line"><span class="lineno">13142</span>                <span class="comment">// Auto attack</span></div>
-<div class="line"><span class="lineno">13143</span>                <span class="keywordflow">if</span> (spellInfo-&gt;HasAttribute(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a>))</div>
-<div class="line"><span class="lineno">13144</span>                {</div>
-<div class="line"><span class="lineno">13145</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13146</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13147</span>                }</div>
-<div class="line"><span class="lineno">13148</span>                <span class="keywordflow">else</span> <span class="comment">// Ranged spell attack</span></div>
-<div class="line"><span class="lineno">13149</span>                {</div>
-<div class="line"><span class="lineno">13150</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a>;</div>
-<div class="line"><span class="lineno">13151</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a>;</div>
-<div class="line"><span class="lineno">13152</span>                }</div>
-<div class="line"><span class="lineno">13153</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">13154</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">13155</span>                <span class="keywordflow">if</span> (spellInfo-&gt;IsWandAutoAttack())</div>
-<div class="line"><span class="lineno">13156</span>                {</div>
-<div class="line"><span class="lineno">13157</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13158</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13159</span>                }</div>
-<div class="line"><span class="lineno">13160</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">13161</span>        }</div>
-<div class="line"><span class="lineno">13162</span>    }</div>
-<div class="line"><span class="lineno">13163</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>)</div>
-<div class="line"><span class="lineno">13164</span>    {</div>
-<div class="line"><span class="lineno">13165</span>        procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13166</span>        procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13167</span>    }</div>
-<div class="line"><span class="lineno">13168</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>)</div>
-<div class="line"><span class="lineno">13169</span>    {</div>
-<div class="line"><span class="lineno">13170</span>        procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13171</span>        procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>;</div>
-<div class="line"><span class="lineno">13172</span>    }</div>
-<div class="line"><span class="lineno">13173</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">13239</span>{</div>
+<div class="line"><span class="lineno">13240</span>    <span class="keywordflow">if</span> (spellInfo)</div>
+<div class="line"><span class="lineno">13241</span>    {</div>
+<div class="line"><span class="lineno">13242</span>        <span class="keywordflow">switch</span> (spellInfo-&gt;DmgClass)</div>
+<div class="line"><span class="lineno">13243</span>        {</div>
+<div class="line"><span class="lineno">13244</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a>:</div>
+<div class="line"><span class="lineno">13245</span>                <span class="keywordflow">if</span> (positive)</div>
+<div class="line"><span class="lineno">13246</span>                {</div>
+<div class="line"><span class="lineno">13247</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a>;</div>
+<div class="line"><span class="lineno">13248</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a>;</div>
+<div class="line"><span class="lineno">13249</span>                }</div>
+<div class="line"><span class="lineno">13250</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">13251</span>                {</div>
+<div class="line"><span class="lineno">13252</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a>;</div>
+<div class="line"><span class="lineno">13253</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a>;</div>
+<div class="line"><span class="lineno">13254</span>                }</div>
+<div class="line"><span class="lineno">13255</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">13256</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a5aee25f13be5fe04f98537e1da06a615">SPELL_DAMAGE_CLASS_NONE</a>:</div>
+<div class="line"><span class="lineno">13257</span>                <span class="keywordflow">if</span> (positive)</div>
+<div class="line"><span class="lineno">13258</span>                {</div>
+<div class="line"><span class="lineno">13259</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a>;</div>
+<div class="line"><span class="lineno">13260</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a>;</div>
+<div class="line"><span class="lineno">13261</span>                }</div>
+<div class="line"><span class="lineno">13262</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">13263</span>                {</div>
+<div class="line"><span class="lineno">13264</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a>;</div>
+<div class="line"><span class="lineno">13265</span>                    procVictim   |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a>;</div>
+<div class="line"><span class="lineno">13266</span>                }</div>
+<div class="line"><span class="lineno">13267</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">13268</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3">SPELL_DAMAGE_CLASS_MELEE</a>:</div>
+<div class="line"><span class="lineno">13269</span>                procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a>;</div>
+<div class="line"><span class="lineno">13270</span>                <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>)</div>
+<div class="line"><span class="lineno">13271</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13272</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">13273</span>                    procAttacker |= <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13274</span>                procVictim = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a>;</div>
+<div class="line"><span class="lineno">13275</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">13276</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956">SPELL_DAMAGE_CLASS_RANGED</a>:</div>
+<div class="line"><span class="lineno">13277</span>                <span class="comment">// Auto attack</span></div>
+<div class="line"><span class="lineno">13278</span>                <span class="keywordflow">if</span> (spellInfo-&gt;HasAttribute(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a>))</div>
+<div class="line"><span class="lineno">13279</span>                {</div>
+<div class="line"><span class="lineno">13280</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13281</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13282</span>                }</div>
+<div class="line"><span class="lineno">13283</span>                <span class="keywordflow">else</span> <span class="comment">// Ranged spell attack</span></div>
+<div class="line"><span class="lineno">13284</span>                {</div>
+<div class="line"><span class="lineno">13285</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a>;</div>
+<div class="line"><span class="lineno">13286</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a>;</div>
+<div class="line"><span class="lineno">13287</span>                }</div>
+<div class="line"><span class="lineno">13288</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">13289</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">13290</span>                <span class="keywordflow">if</span> (spellInfo-&gt;IsWandAutoAttack())</div>
+<div class="line"><span class="lineno">13291</span>                {</div>
+<div class="line"><span class="lineno">13292</span>                    procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13293</span>                    procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13294</span>                }</div>
+<div class="line"><span class="lineno">13295</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">13296</span>        }</div>
+<div class="line"><span class="lineno">13297</span>    }</div>
+<div class="line"><span class="lineno">13298</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>)</div>
+<div class="line"><span class="lineno">13299</span>    {</div>
+<div class="line"><span class="lineno">13300</span>        procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13301</span>        procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13302</span>    }</div>
+<div class="line"><span class="lineno">13303</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (attackType == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a>)</div>
+<div class="line"><span class="lineno">13304</span>    {</div>
+<div class="line"><span class="lineno">13305</span>        procAttacker = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13306</span>        procVictim   = <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>;</div>
+<div class="line"><span class="lineno">13307</span>    }</div>
+<div class="line"><span class="lineno">13308</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a583cc1b9a8909370e4d51a890d897668a060a09d1c3e79f4d89e98c53d4a5aed6">SPELL_ATTR2_AUTO_REPEAT</a></div><div class="ttdeci">@ SPELL_ATTR2_AUTO_REPEAT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:449</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a26638bd2ee5365a4b278420b7dc66956">SPELL_DAMAGE_CLASS_RANGED</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_RANGED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1552</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a44c25232e532dcd5a47b225f2e531093">SPELL_DAMAGE_CLASS_MAGIC</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_MAGIC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1550</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4a5aee25f13be5fe04f98537e1da06a615"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4a5aee25f13be5fe04f98537e1da06a615">SPELL_DAMAGE_CLASS_NONE</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_NONE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1549</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a7443b708d5bd7312fc0a420679ae10a4ad6e0146bc0d96e2ff12e902b53a29fe3">SPELL_DAMAGE_CLASS_MELEE</a></div><div class="ttdeci">@ SPELL_DAMAGE_CLASS_MELEE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1551</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:121</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:130</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:119</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_MELEE_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:112</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:124</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:115</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:134</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:122</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_MAINHAND_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:142</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_RANGED_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:118</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:128</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:127</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:131</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:113</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:125</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:116</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_OFFHAND_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:143</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:133</div></div>
-<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a></div><div class="ttdeci">@ OFF_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:231</div></div>
-<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a></div><div class="ttdeci">@ BASE_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:230</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a2104a6deae3549ac25a6859286168d28">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:125</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3224fff7fa83c444aa33906a7a00a87b">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:134</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a3893c541596a829d5bc2dcbe9af2ecb7">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:123</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a62b453b99197db2931efaae9c3f7efbc">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_MELEE_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:116</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a6d76a272a9d09c21d6959afdccf27119">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:128</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a7986f32b9f36b5a364fda01d94accb26">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:119</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a83f7552203278e82d55d40034cea9105">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:138</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a92ea6e4f95430b1579ae29b233f1e1ed">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:126</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae5fc43a8846ce78d4f02d7fe2ca5ee8">PROC_FLAG_DONE_MAINHAND_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_MAINHAND_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:146</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aae60b02b6affab70347479b44a5a1c6a">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_RANGED_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:122</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6aaf9170997f464e7fb1c87b84bb38651a">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:132</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ab47347c9f4b3ba1255744ba7c0a1e007">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:131</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6abb4ec446733b29f5eaa67b5b5a6c8d73">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:135</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ac2692301ed7f56d167b080fd19942c12">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:117</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6acf742e65ebea270b541f0f374f54ece4">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:129</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6ad10b509b0f942337bade4b6e78aafa7c">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</div><div class="ttdef"><b>Definition</b> SpellMgr.h:120</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af35f6e787a7269cd40370e1d4b8d48d6">PROC_FLAG_DONE_OFFHAND_ATTACK</a></div><div class="ttdeci">@ PROC_FLAG_DONE_OFFHAND_ATTACK</div><div class="ttdef"><b>Definition</b> SpellMgr.h:147</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6afe7895d66dfe7eb26eb655d393b0cd67">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a></div><div class="ttdeci">@ PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</div><div class="ttdef"><b>Definition</b> SpellMgr.h:137</div></div>
+<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a052681ec165e5b5e3edcf2089607ae67">OFF_ATTACK</a></div><div class="ttdeci">@ OFF_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:233</div></div>
+<div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a></div><div class="ttdeci">@ BASE_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:232</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00230">BASE_ATTACK</a>, <a class="el" href="../../#l00413">SpellInfo::DmgClass</a>, <a class="el" href="../../#l00443">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l01336">SpellInfo::IsWandAutoAttack()</a>, <a class="el" href="../../#l00231">OFF_ATTACK</a>, <a class="el" href="../../#l00142">PROC_FLAG_DONE_MAINHAND_ATTACK</a>, <a class="el" href="../../#l00112">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a>, <a class="el" href="../../#l00143">PROC_FLAG_DONE_OFFHAND_ATTACK</a>, <a class="el" href="../../#l00118">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>, <a class="el" href="../../#l00133">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00130">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a>, <a class="el" href="../../#l00115">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a>, <a class="el" href="../../#l00127">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00124">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a>, <a class="el" href="../../#l00121">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a>, <a class="el" href="../../#l00113">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>, <a class="el" href="../../#l00119">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>, <a class="el" href="../../#l00134">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00131">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a>, <a class="el" href="../../#l00116">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a>, <a class="el" href="../../#l00128">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00125">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a>, <a class="el" href="../../#l00122">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a>, <a class="el" href="../../#l00449">SPELL_ATTR2_AUTO_REPEAT</a>, <a class="el" href="../../#l01550">SPELL_DAMAGE_CLASS_MAGIC</a>, <a class="el" href="../../#l01551">SPELL_DAMAGE_CLASS_MELEE</a>, <a class="el" href="../../#l01549">SPELL_DAMAGE_CLASS_NONE</a>, and <a class="el" href="../../#l01552">SPELL_DAMAGE_CLASS_RANGED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00232">BASE_ATTACK</a>, <a class="el" href="../../#l00413">SpellInfo::DmgClass</a>, <a class="el" href="../../#l00446">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l01337">SpellInfo::IsWandAutoAttack()</a>, <a class="el" href="../../#l00233">OFF_ATTACK</a>, <a class="el" href="../../#l00146">PROC_FLAG_DONE_MAINHAND_ATTACK</a>, <a class="el" href="../../#l00116">PROC_FLAG_DONE_MELEE_AUTO_ATTACK</a>, <a class="el" href="../../#l00147">PROC_FLAG_DONE_OFFHAND_ATTACK</a>, <a class="el" href="../../#l00122">PROC_FLAG_DONE_RANGED_AUTO_ATTACK</a>, <a class="el" href="../../#l00137">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00134">PROC_FLAG_DONE_SPELL_MAGIC_DMG_CLASS_POS</a>, <a class="el" href="../../#l00119">PROC_FLAG_DONE_SPELL_MELEE_DMG_CLASS</a>, <a class="el" href="../../#l00131">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00128">PROC_FLAG_DONE_SPELL_NONE_DMG_CLASS_POS</a>, <a class="el" href="../../#l00125">PROC_FLAG_DONE_SPELL_RANGED_DMG_CLASS</a>, <a class="el" href="../../#l00117">PROC_FLAG_TAKEN_MELEE_AUTO_ATTACK</a>, <a class="el" href="../../#l00123">PROC_FLAG_TAKEN_RANGED_AUTO_ATTACK</a>, <a class="el" href="../../#l00138">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00135">PROC_FLAG_TAKEN_SPELL_MAGIC_DMG_CLASS_POS</a>, <a class="el" href="../../#l00120">PROC_FLAG_TAKEN_SPELL_MELEE_DMG_CLASS</a>, <a class="el" href="../../#l00132">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_NEG</a>, <a class="el" href="../../#l00129">PROC_FLAG_TAKEN_SPELL_NONE_DMG_CLASS_POS</a>, <a class="el" href="../../#l00126">PROC_FLAG_TAKEN_SPELL_RANGED_DMG_CLASS</a>, <a class="el" href="../../#l00449">SPELL_ATTR2_AUTO_REPEAT</a>, <a class="el" href="../../#l01550">SPELL_DAMAGE_CLASS_MAGIC</a>, <a class="el" href="../../#l01551">SPELL_DAMAGE_CLASS_MELEE</a>, <a class="el" href="../../#l01549">SPELL_DAMAGE_CLASS_NONE</a>, and <a class="el" href="../../#l01552">SPELL_DAMAGE_CLASS_RANGED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02448">Unit::CalcAbsorbResist()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02636">Unit::CalcAbsorbResist()</a>.</p>
+
+</div>
+</div>
+<a id="ae67ed46cbcfa6ce27195bfc4906e27b4" name="ae67ed46cbcfa6ce27195bfc4906e27b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae67ed46cbcfa6ce27195bfc4906e27b4">&#9670;&#160;</a></span>HandleActiveAuraStatMods()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void HandleActiveAuraStatMods </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dd9/classUnit.html#a9bae7c416977c64167594f6ba09e2d6a">Unit::AuraApplicationMap</a> &amp;&#160;</td>
+          <td class="paramname"><em>appliedAuras</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>apply</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno"> 6223</span>{</div>
+<div class="line"><span class="lineno"> 6224</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; entry : appliedAuras)</div>
+<div class="line"><span class="lineno"> 6225</span>    {</div>
+<div class="line"><span class="lineno"> 6226</span>        <a class="code hl_class" href="../../d1/d61/classAuraApplication.html">AuraApplication</a>* aurApp = entry.second;</div>
+<div class="line"><span class="lineno"> 6227</span>        <span class="keywordflow">if</span> (!aurApp-&gt;<a class="code hl_function" href="../../d1/d61/classAuraApplication.html#a5f37e8e4c660272fa2e73721604b7e97">GetEffectMask</a>())</div>
+<div class="line"><span class="lineno"> 6228</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 6229</span> </div>
+<div class="line"><span class="lineno"> 6230</span>        <a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* aura = aurApp-&gt;<a class="code hl_function" href="../../d1/d61/classAuraApplication.html#a9b6b06314c8c0314cfb8e19ec4e27bfd">GetBase</a>();</div>
+<div class="line"><span class="lineno"> 6231</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(!aura-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a462457cadd52ba8a0edd5609c71ebbc0">IsRemoved</a>());</div>
+<div class="line"><span class="lineno"> 6232</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> eff = 0; eff &lt; <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#ac5733f5b58bf8a23a1919a005b5ec895">MAX_SPELL_EFFECTS</a>; ++eff)</div>
+<div class="line"><span class="lineno"> 6233</span>        {</div>
+<div class="line"><span class="lineno"> 6234</span>            <span class="keywordflow">if</span> (!aurApp-&gt;<a class="code hl_function" href="../../d1/d61/classAuraApplication.html#af3e44cda4fe299e5bf2ba8ca37142cba">HasEffect</a>(eff) || aura-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a462457cadd52ba8a0edd5609c71ebbc0">IsRemoved</a>())</div>
+<div class="line"><span class="lineno"> 6235</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 6236</span> </div>
+<div class="line"><span class="lineno"> 6237</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a>* aurEff = aura-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">GetEffect</a>(eff))</div>
+<div class="line"><span class="lineno"> 6238</span>                aurEff-&gt;HandleEffect(aurApp, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a82ebee9e3cf7eaf2ab892a6eb7796288a1ad8c6affd2f65e52f1a377b7ebf3d4f">AURA_EFFECT_HANDLE_STAT</a>, apply);</div>
+<div class="line"><span class="lineno"> 6239</span>        }</div>
+<div class="line"><span class="lineno"> 6240</span>    }</div>
+<div class="line"><span class="lineno"> 6241</span>}</div>
+<div class="ttc" id="aDBCStructure_8h_html_ac5733f5b58bf8a23a1919a005b5ec895"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#ac5733f5b58bf8a23a1919a005b5ec895">MAX_SPELL_EFFECTS</a></div><div class="ttdeci">#define MAX_SPELL_EFFECTS</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1705</div></div>
+<div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
+<div class="ttc" id="aSpellAuraDefines_8h_html_a82ebee9e3cf7eaf2ab892a6eb7796288a1ad8c6affd2f65e52f1a377b7ebf3d4f"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a82ebee9e3cf7eaf2ab892a6eb7796288a1ad8c6affd2f65e52f1a377b7ebf3d4f">AURA_EFFECT_HANDLE_STAT</a></div><div class="ttdeci">@ AURA_EFFECT_HANDLE_STAT</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:65</div></div>
+<div class="ttc" id="aclassAuraApplication_html"><div class="ttname"><a href="../../d1/d61/classAuraApplication.html">AuraApplication</a></div><div class="ttdef"><b>Definition</b> SpellAuras.h:37</div></div>
+<div class="ttc" id="aclassAuraApplication_html_a5f37e8e4c660272fa2e73721604b7e97"><div class="ttname"><a href="../../d1/d61/classAuraApplication.html#a5f37e8e4c660272fa2e73721604b7e97">AuraApplication::GetEffectMask</a></div><div class="ttdeci">uint8 GetEffectMask() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:69</div></div>
+<div class="ttc" id="aclassAuraApplication_html_a9b6b06314c8c0314cfb8e19ec4e27bfd"><div class="ttname"><a href="../../d1/d61/classAuraApplication.html#a9b6b06314c8c0314cfb8e19ec4e27bfd">AuraApplication::GetBase</a></div><div class="ttdeci">Aura * GetBase() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:65</div></div>
+<div class="ttc" id="aclassAuraApplication_html_af3e44cda4fe299e5bf2ba8ca37142cba"><div class="ttname"><a href="../../d1/d61/classAuraApplication.html#af3e44cda4fe299e5bf2ba8ca37142cba">AuraApplication::HasEffect</a></div><div class="ttdeci">bool HasEffect(uint8 effect) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:70</div></div>
+<div class="ttc" id="aclassAuraEffect_html"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html">AuraEffect</a></div><div class="ttdef"><b>Definition</b> SpellAuraEffects.h:40</div></div>
+<div class="ttc" id="aclassAura_html"><div class="ttname"><a href="../../db/dce/classAura.html">Aura</a></div><div class="ttdef"><b>Definition</b> SpellAuras.h:98</div></div>
+<div class="ttc" id="aclassAura_html_a462457cadd52ba8a0edd5609c71ebbc0"><div class="ttname"><a href="../../db/dce/classAura.html#a462457cadd52ba8a0edd5609c71ebbc0">Aura::IsRemoved</a></div><div class="ttdeci">bool IsRemoved() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:175</div></div>
+<div class="ttc" id="aclassAura_html_a6ee04786fcd54da7e3e2b7a0277adeb8"><div class="ttname"><a href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">Aura::GetEffect</a></div><div class="ttdeci">AuraEffect * GetEffect(uint8 effIndex) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:190</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00065">AURA_EFFECT_HANDLE_STAT</a>, <a class="el" href="../../#l00065">AuraApplication::GetBase()</a>, <a class="el" href="../../#l00190">Aura::GetEffect()</a>, <a class="el" href="../../#l00069">AuraApplication::GetEffectMask()</a>, <a class="el" href="../../#l00070">AuraApplication::HasEffect()</a>, <a class="el" href="../../#l00175">Aura::IsRemoved()</a>, and <a class="el" href="../../#l01705">MAX_SPELL_EFFECTS</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l06248">Unit::_ApplyAllAuraStatMods()</a>, and <a class="el" href="../../#l06243">Unit::_RemoveAllAuraStatMods()</a>.</p>
 
 </div>
 </div>
@@ -476,14 +553,61 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">11498</span>{</div>
-<div class="line"><span class="lineno">11499</span>    <span class="keywordflow">return</span> player-&gt;duel &amp;&amp; player-&gt;duel-&gt;State != <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a> &amp;&amp; player-&gt;duel-&gt;Opponent == opponent;</div>
-<div class="line"><span class="lineno">11500</span>}</div>
-<div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a></div><div class="ttdeci">@ DUEL_STATE_CHALLENGED</div><div class="ttdef"><b>Definition</b> Player.h:356</div></div>
+<div class="fragment"><div class="line"><span class="lineno">11628</span>{</div>
+<div class="line"><span class="lineno">11629</span>    <span class="keywordflow">return</span> player-&gt;duel &amp;&amp; player-&gt;duel-&gt;State != <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a> &amp;&amp; player-&gt;duel-&gt;Opponent == opponent;</div>
+<div class="line"><span class="lineno">11630</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a291ff120fe0e5e303522d6d4ded94cb0a116bf1dac6f95837a0d1f806786c19ed">DUEL_STATE_CHALLENGED</a></div><div class="ttdeci">@ DUEL_STATE_CHALLENGED</div><div class="ttdef"><b>Definition</b> Player.h:364</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01910">Player::duel</a>, and <a class="el" href="../../#l00356">DUEL_STATE_CHALLENGED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01916">Player::duel</a>, and <a class="el" href="../../#l00364">DUEL_STATE_CHALLENGED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11525">Unit::IsAlwaysDetectableFor()</a>, and <a class="el" href="../../#l11502">Unit::IsAlwaysVisibleFor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11655">Unit::IsAlwaysDetectableFor()</a>, and <a class="el" href="../../#l11632">Unit::IsAlwaysVisibleFor()</a>.</p>
+
+</div>
+</div>
+<a id="a5fa5b96e59b286f1ea3f727993b71661" name="a5fa5b96e59b286f1ea3f727993b71661"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fa5b96e59b286f1ea3f727993b71661">&#9670;&#160;</a></span>ShouldWaitForCasterAuraState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool ShouldWaitForCasterAuraState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *&#160;</td>
+          <td class="paramname"><em>target</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/dce/classAura.html">Aura</a> const *&#160;</td>
+          <td class="paramname"><em>aura</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno"> 5119</span>{</div>
+<div class="line"><span class="lineno"> 5120</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> casterAuraState = aura-&gt;GetSpellInfo()-&gt;CasterAuraState;</div>
+<div class="line"><span class="lineno"> 5121</span>    <span class="keywordflow">return</span> casterAuraState &amp;&amp; aura-&gt;IsPassive() &amp;&amp; aura-&gt;GetOwner() == target &amp;&amp;</div>
+<div class="line"><span class="lineno"> 5122</span>        !target-&gt;HasAuraState(<a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac94bd5b366099f43ad3260724e538ec3">AuraStateType</a>(casterAuraState));</div>
+<div class="line"><span class="lineno"> 5123</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_ac94bd5b366099f43ad3260724e538ec3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac94bd5b366099f43ad3260724e538ec3">AuraStateType</a></div><div class="ttdeci">AuraStateType</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1276</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00363">SpellInfo::CasterAuraState</a>, <a class="el" href="../../#l00119">Aura::GetOwner()</a>, <a class="el" href="../../#l00112">Aura::GetSpellInfo()</a>, <a class="el" href="../../#l08182">Unit::HasAuraState()</a>, and <a class="el" href="../../#l01172">Aura::IsPassive()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l05139">Unit::_ApplyAura()</a>, and <a class="el" href="../../#l05125">Unit::_ApplyAuraEffect()</a>.</p>
 
 </div>
 </div>
@@ -500,7 +624,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00106">ApplyMoveSpeedRates()</a>, <a class="el" href="../../#l01175">Spell::CalculateJumpSpeeds()</a>, <a class="el" href="../../#l11736">Unit::GetSpeed()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, <a class="el" href="../../#l00033">TEST_F()</a>, and <a class="el" href="../../#l11561">Unit::UpdateSpeed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00295">ApplyMoveSpeedRates()</a>, <a class="el" href="../../#l01176">Spell::CalculateJumpSpeeds()</a>, <a class="el" href="../../#l11866">Unit::GetSpeed()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, <a class="el" href="../../#l00033">TEST_F()</a>, and <a class="el" href="../../#l11691">Unit::UpdateSpeed()</a>.</p>
 
 </div>
 </div>
@@ -535,19 +659,19 @@ Variables</h2></td></tr>
 <div class="line">    4.5f,                  </div>
 <div class="line">    3.14f                  </div>
 <div class="line">}</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   91</span>{</div>
-<div class="line"><span class="lineno">   92</span>    2.5f,                  <span class="comment">// MOVE_WALK</span></div>
-<div class="line"><span class="lineno">   93</span>    7.0f,                  <span class="comment">// MOVE_RUN</span></div>
-<div class="line"><span class="lineno">   94</span>    4.5f,                  <span class="comment">// MOVE_RUN_BACK</span></div>
-<div class="line"><span class="lineno">   95</span>    4.722222f,             <span class="comment">// MOVE_SWIM</span></div>
-<div class="line"><span class="lineno">   96</span>    2.5f,                  <span class="comment">// MOVE_SWIM_BACK</span></div>
-<div class="line"><span class="lineno">   97</span>    3.141594f,             <span class="comment">// MOVE_TURN_RATE</span></div>
-<div class="line"><span class="lineno">   98</span>    7.0f,                  <span class="comment">// MOVE_FLIGHT</span></div>
-<div class="line"><span class="lineno">   99</span>    4.5f,                  <span class="comment">// MOVE_FLIGHT_BACK</span></div>
-<div class="line"><span class="lineno">  100</span>    3.14f                  <span class="comment">// MOVE_PITCH_RATE</span></div>
-<div class="line"><span class="lineno">  101</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  280</span>{</div>
+<div class="line"><span class="lineno">  281</span>    2.5f,                  <span class="comment">// MOVE_WALK</span></div>
+<div class="line"><span class="lineno">  282</span>    7.0f,                  <span class="comment">// MOVE_RUN</span></div>
+<div class="line"><span class="lineno">  283</span>    4.5f,                  <span class="comment">// MOVE_RUN_BACK</span></div>
+<div class="line"><span class="lineno">  284</span>    4.722222f,             <span class="comment">// MOVE_SWIM</span></div>
+<div class="line"><span class="lineno">  285</span>    2.5f,                  <span class="comment">// MOVE_SWIM_BACK</span></div>
+<div class="line"><span class="lineno">  286</span>    3.141594f,             <span class="comment">// MOVE_TURN_RATE</span></div>
+<div class="line"><span class="lineno">  287</span>    7.0f,                  <span class="comment">// MOVE_FLIGHT</span></div>
+<div class="line"><span class="lineno">  288</span>    4.5f,                  <span class="comment">// MOVE_FLIGHT_BACK</span></div>
+<div class="line"><span class="lineno">  289</span>    3.14f                  <span class="comment">// MOVE_PITCH_RATE</span></div>
+<div class="line"><span class="lineno">  290</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00106">ApplyMoveSpeedRates()</a>, and <a class="el" href="../../#l15534">Unit::CreateVehicleKit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00295">ApplyMoveSpeedRates()</a>, and <a class="el" href="../../#l15676">Unit::CreateVehicleKit()</a>.</p>
 
 </div>
 </div>
@@ -563,7 +687,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00106">ApplyMoveSpeedRates()</a>, <a class="el" href="../../#l01175">Spell::CalculateJumpSpeeds()</a>, <a class="el" href="../../#l11736">Unit::GetSpeed()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, <a class="el" href="../../#l00033">TEST_F()</a>, and <a class="el" href="../../#l11561">Unit::UpdateSpeed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00295">ApplyMoveSpeedRates()</a>, <a class="el" href="../../#l01176">Spell::CalculateJumpSpeeds()</a>, <a class="el" href="../../#l11866">Unit::GetSpeed()</a>, <a class="el" href="../../#l00045">TEST_F()</a>, <a class="el" href="../../#l00033">TEST_F()</a>, and <a class="el" href="../../#l11691">Unit::UpdateSpeed()</a>.</p>
 
 </div>
 </div>
@@ -573,7 +697,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_e83c9d0a1780a629eb22febc87da63b1.html">Entities</a></li><li class="navelem"><a class="el" href="../../dir_ac8643af82ea53313fd6af4324ac5b57.html">Unit</a></li><li class="navelem"><a class="el" href="../../d1/deb/Unit_8cpp.html">Unit.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:28 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:11 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

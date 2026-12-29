@@ -8,6 +8,5 @@ var structnpc__icc__spire__frostwyrm =
     [ "MovementInform", "d7/d70/structnpc__icc__spire__frostwyrm.html#a8e7f148580d91d42959e972ef18b271b", null ],
     [ "Reset", "d7/d70/structnpc__icc__spire__frostwyrm.html#a572add30e78af15a8d5d6918169802da", null ],
     [ "UpdateAI", "d7/d70/structnpc__icc__spire__frostwyrm.html#ad193a9355e11ea25792e6285d375a488", null ],
-    [ "_canResetFlyingEffects", "d7/d70/structnpc__icc__spire__frostwyrm.html#a262d843fcb13a444ae377729135ca14d", null ],
-    [ "_scheduler", "d7/d70/structnpc__icc__spire__frostwyrm.html#a822096df7b1803d92e05ca27d544bd26", null ]
+    [ "_canResetFlyingEffects", "d7/d70/structnpc__icc__spire__frostwyrm.html#a262d843fcb13a444ae377729135ca14d", null ]
 ];

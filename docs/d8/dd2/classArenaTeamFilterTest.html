@@ -166,34 +166,34 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   49</span>    {</div>
-<div class="line"><span class="lineno">   50</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
-<div class="line"><span class="lineno">   51</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
-<div class="line"><span class="lineno">   52</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(::testing::_)).WillByDefault(::testing::Return(0));</div>
-<div class="line"><span class="lineno">   53</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa62dd772af47b6e3ea1594c67ad215ad">CONFIG_LEGACY_ARENA_START_RATING</a>)).WillByDefault(::testing::Return(1500));</div>
-<div class="line"><span class="lineno">   54</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0cf89807ea66fd80478c5110224c2347">CONFIG_ARENA_START_RATING</a>)).WillByDefault(::testing::Return(0));</div>
-<div class="line"><span class="lineno">   55</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>);</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(2); <span class="comment">// 2v2</span></div>
-<div class="line"><span class="lineno">   58</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(3); <span class="comment">// 3v3</span></div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(5); <span class="comment">// 5v5</span></div>
-<div class="line"><span class="lineno">   60</span> </div>
-<div class="line"><span class="lineno">   61</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[1] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a>;</div>
-<div class="line"><span class="lineno">   62</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[2] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a>;</div>
-<div class="line"><span class="lineno">   63</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[3] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a>;</div>
-<div class="line"><span class="lineno">   64</span>    }</div>
-<div class="ttc" id="aArenaTeamFilterTest_8cpp_html_a9ce4d88bf97ee463db69de183769f18e"><div class="ttname"><a href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a></div><div class="ttdeci">ArenaTeam * ArenaTeamWithType(uint8 type)</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:37</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a0cf89807ea66fd80478c5110224c2347"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a0cf89807ea66fd80478c5110224c2347">CONFIG_ARENA_START_RATING</a></div><div class="ttdeci">@ CONFIG_ARENA_START_RATING</div><div class="ttdef"><b>Definition</b> WorldConfig.h:306</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aa62dd772af47b6e3ea1594c67ad215ad"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aa62dd772af47b6e3ea1594c67ad215ad">CONFIG_LEGACY_ARENA_START_RATING</a></div><div class="ttdeci">@ CONFIG_LEGACY_ARENA_START_RATING</div><div class="ttdef"><b>Definition</b> WorldConfig.h:307</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_a2633d21816e5aa3e4a649292f07a3369"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">ArenaTeamFilterTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:79</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_a325d8058950e53d17e16fd90cd105776"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">ArenaTeamFilterTest::team1</a></div><div class="ttdeci">ArenaTeam * team1</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:76</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_ab40dacafdb3c5de73cf66426d014a4fe"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">ArenaTeamFilterTest::arenaTeams</a></div><div class="ttdeci">ArenaTeamMgr::ArenaTeamContainer arenaTeams</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:75</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_ac6336ffa31e59a5d3acc227c674e9ea8"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">ArenaTeamFilterTest::team2</a></div><div class="ttdeci">ArenaTeam * team2</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:77</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_ae1629c69438e29ea7be460120132b68b"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">ArenaTeamFilterTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:80</div></div>
-<div class="ttc" id="aclassArenaTeamFilterTest_html_af3c2e86874e53ae812debbe1abfbcf05"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">ArenaTeamFilterTest::team3</a></div><div class="ttdeci">ArenaTeam * team3</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:78</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:336</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   50</span>    {</div>
+<div class="line"><span class="lineno">   51</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
+<div class="line"><span class="lineno">   52</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
+<div class="line"><span class="lineno">   53</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(::testing::_)).WillByDefault(::testing::Return(0));</div>
+<div class="line"><span class="lineno">   54</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aa62dd772af47b6e3ea1594c67ad215ad">CONFIG_LEGACY_ARENA_START_RATING</a>)).WillByDefault(::testing::Return(1500));</div>
+<div class="line"><span class="lineno">   55</span>        ON_CALL(*<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>, getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a0cf89807ea66fd80478c5110224c2347">CONFIG_ARENA_START_RATING</a>)).WillByDefault(::testing::Return(0));</div>
+<div class="line"><span class="lineno">   56</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">_worldMock</a>);</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(2); <span class="comment">// 2v2</span></div>
+<div class="line"><span class="lineno">   59</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(3); <span class="comment">// 3v3</span></div>
+<div class="line"><span class="lineno">   60</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a> = <a class="code hl_function" href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a>(5); <span class="comment">// 5v5</span></div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[1] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a>;</div>
+<div class="line"><span class="lineno">   63</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[2] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a>;</div>
+<div class="line"><span class="lineno">   64</span>        <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">arenaTeams</a>[3] = <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a>;</div>
+<div class="line"><span class="lineno">   65</span>    }</div>
+<div class="ttc" id="aArenaTeamFilterTest_8cpp_html_a9ce4d88bf97ee463db69de183769f18e"><div class="ttname"><a href="../../d8/df2/ArenaTeamFilterTest_8cpp.html#a9ce4d88bf97ee463db69de183769f18e">ArenaTeamWithType</a></div><div class="ttdeci">ArenaTeam * ArenaTeamWithType(uint8 type)</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:38</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a0cf89807ea66fd80478c5110224c2347"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a0cf89807ea66fd80478c5110224c2347">CONFIG_ARENA_START_RATING</a></div><div class="ttdeci">@ CONFIG_ARENA_START_RATING</div><div class="ttdef"><b>Definition</b> WorldConfig.h:306</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9aa62dd772af47b6e3ea1594c67ad215ad"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aa62dd772af47b6e3ea1594c67ad215ad">CONFIG_LEGACY_ARENA_START_RATING</a></div><div class="ttdeci">@ CONFIG_LEGACY_ARENA_START_RATING</div><div class="ttdef"><b>Definition</b> WorldConfig.h:307</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_a2633d21816e5aa3e4a649292f07a3369"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">ArenaTeamFilterTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:80</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_a325d8058950e53d17e16fd90cd105776"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">ArenaTeamFilterTest::team1</a></div><div class="ttdeci">ArenaTeam * team1</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:77</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_ab40dacafdb3c5de73cf66426d014a4fe"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ab40dacafdb3c5de73cf66426d014a4fe">ArenaTeamFilterTest::arenaTeams</a></div><div class="ttdeci">ArenaTeamMgr::ArenaTeamContainer arenaTeams</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:76</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_ac6336ffa31e59a5d3acc227c674e9ea8"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">ArenaTeamFilterTest::team2</a></div><div class="ttdeci">ArenaTeam * team2</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:78</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_ae1629c69438e29ea7be460120132b68b"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#ae1629c69438e29ea7be460120132b68b">ArenaTeamFilterTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:81</div></div>
+<div class="ttc" id="aclassArenaTeamFilterTest_html_af3c2e86874e53ae812debbe1abfbcf05"><div class="ttname"><a href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">ArenaTeamFilterTest::team3</a></div><div class="ttdeci">ArenaTeam * team3</div><div class="ttdef"><b>Definition</b> ArenaTeamFilterTest.cpp:79</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:334</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00079">_previousWorld</a>, <a class="el" href="../../#l00080">_worldMock</a>, <a class="el" href="../../#l00075">arenaTeams</a>, <a class="el" href="../../#l00037">ArenaTeamWithType()</a>, <a class="el" href="../../#l00306">CONFIG_ARENA_START_RATING</a>, <a class="el" href="../../#l00307">CONFIG_LEGACY_ARENA_START_RATING</a>, <a class="el" href="../../#l00336">sWorld</a>, <a class="el" href="../../#l00076">team1</a>, <a class="el" href="../../#l00077">team2</a>, and <a class="el" href="../../#l00078">team3</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">_previousWorld</a>, <a class="el" href="../../#l00081">_worldMock</a>, <a class="el" href="../../#l00076">arenaTeams</a>, <a class="el" href="../../#l00038">ArenaTeamWithType()</a>, <a class="el" href="../../#l00306">CONFIG_ARENA_START_RATING</a>, <a class="el" href="../../#l00307">CONFIG_LEGACY_ARENA_START_RATING</a>, <a class="el" href="../../#l00334">sWorld</a>, <a class="el" href="../../#l00077">team1</a>, <a class="el" href="../../#l00078">team2</a>, and <a class="el" href="../../#l00079">team3</a>.</p>
 
 </div>
 </div>
@@ -219,15 +219,15 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   67</span>    {</div>
-<div class="line"><span class="lineno">   68</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a>;</div>
-<div class="line"><span class="lineno">   69</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a>;</div>
-<div class="line"><span class="lineno">   70</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a>;</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">_previousWorld</a>);</div>
-<div class="line"><span class="lineno">   73</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>    {</div>
+<div class="line"><span class="lineno">   69</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a325d8058950e53d17e16fd90cd105776">team1</a>;</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#ac6336ffa31e59a5d3acc227c674e9ea8">team2</a>;</div>
+<div class="line"><span class="lineno">   71</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#af3c2e86874e53ae812debbe1abfbcf05">team3</a>;</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../d8/dd2/classArenaTeamFilterTest.html#a2633d21816e5aa3e4a649292f07a3369">_previousWorld</a>);</div>
+<div class="line"><span class="lineno">   74</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00079">_previousWorld</a>, <a class="el" href="../../#l00336">sWorld</a>, <a class="el" href="../../#l00076">team1</a>, <a class="el" href="../../#l00077">team2</a>, and <a class="el" href="../../#l00078">team3</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00080">_previousWorld</a>, <a class="el" href="../../#l00334">sWorld</a>, <a class="el" href="../../#l00077">team1</a>, <a class="el" href="../../#l00078">team2</a>, and <a class="el" href="../../#l00079">team3</a>.</p>
 
 </div>
 </div>
@@ -252,7 +252,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>, and <a class="el" href="../../#l00066">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>, and <a class="el" href="../../#l00067">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -276,7 +276,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -300,7 +300,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -324,7 +324,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>, and <a class="el" href="../../#l00066">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>, and <a class="el" href="../../#l00067">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -348,7 +348,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>, and <a class="el" href="../../#l00066">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>, and <a class="el" href="../../#l00067">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -372,7 +372,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">SetUp()</a>, and <a class="el" href="../../#l00066">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">SetUp()</a>, and <a class="el" href="../../#l00067">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -385,7 +385,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/dd2/classArenaTeamFilterTest.html">ArenaTeamFilterTest</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:34 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

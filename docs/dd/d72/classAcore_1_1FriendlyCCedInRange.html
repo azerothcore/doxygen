@@ -165,9 +165,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  910</span>: <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>(obj), <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">i_range</a>(range) {}</div>
-<div class="ttc" id="aclassAcore_1_1FriendlyCCedInRange_html_a49e79f3aea0c7e8c321c9f297b71a9b2"><div class="ttname"><a href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">Acore::FriendlyCCedInRange::i_range</a></div><div class="ttdeci">float i_range</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:922</div></div>
-<div class="ttc" id="aclassAcore_1_1FriendlyCCedInRange_html_a73d3e29bbdc7fd4aa162be3cb7ecbe08"><div class="ttname"><a href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">Acore::FriendlyCCedInRange::i_obj</a></div><div class="ttdeci">Unit const  * i_obj</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:921</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  909</span>: <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>(obj), <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">i_range</a>(range) {}</div>
+<div class="ttc" id="aclassAcore_1_1FriendlyCCedInRange_html_a49e79f3aea0c7e8c321c9f297b71a9b2"><div class="ttname"><a href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">Acore::FriendlyCCedInRange::i_range</a></div><div class="ttdeci">float i_range</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:921</div></div>
+<div class="ttc" id="aclassAcore_1_1FriendlyCCedInRange_html_a73d3e29bbdc7fd4aa162be3cb7ecbe08"><div class="ttname"><a href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">Acore::FriendlyCCedInRange::i_obj</a></div><div class="ttdeci">Unit const  * i_obj</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:920</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -195,26 +195,26 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  912</span>        {</div>
-<div class="line"><span class="lineno">  913</span>            <span class="keywordflow">if</span> (u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5ea3f54af571493f7889220724667189">IsAlive</a>() &amp;&amp; u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">IsInCombat</a>() &amp;&amp; !<a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae8d112bd8c9cc28d1186e773945291b6">IsHostileTo</a>(u) &amp;&amp; <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(u, <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">i_range</a>) &amp;&amp;</div>
-<div class="line"><span class="lineno">  914</span>                    (u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab6c6081f5c2fe7239f5433348e757799">HasFearAura</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0679821cba7b3361497706bc348d8d32">IsCharmed</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a35a2361f5a1b719e6032f564c4f9028b">isFrozen</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>) || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>)))</div>
-<div class="line"><span class="lineno">  915</span>            {</div>
-<div class="line"><span class="lineno">  916</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  917</span>            }</div>
-<div class="line"><span class="lineno">  918</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  919</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  911</span>        {</div>
+<div class="line"><span class="lineno">  912</span>            <span class="keywordflow">if</span> (u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5ea3f54af571493f7889220724667189">IsAlive</a>() &amp;&amp; u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">IsInCombat</a>() &amp;&amp; !<a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae8d112bd8c9cc28d1186e773945291b6">IsHostileTo</a>(u) &amp;&amp; <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08">i_obj</a>-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">IsWithinDistInMap</a>(u, <a class="code hl_variable" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html#a49e79f3aea0c7e8c321c9f297b71a9b2">i_range</a>) &amp;&amp;</div>
+<div class="line"><span class="lineno">  913</span>                    (u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab6c6081f5c2fe7239f5433348e757799">HasFearAura</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0679821cba7b3361497706bc348d8d32">IsCharmed</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a35a2361f5a1b719e6032f564c4f9028b">isFrozen</a>() || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>) || u-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">HasUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>)))</div>
+<div class="line"><span class="lineno">  914</span>            {</div>
+<div class="line"><span class="lineno">  915</span>                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  916</span>            }</div>
+<div class="line"><span class="lineno">  917</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  918</span>        }</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a></div><div class="ttdeci">@ UNIT_STATE_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:184</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a></div><div class="ttdeci">@ UNIT_STATE_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:176</div></div>
-<div class="ttc" id="aclassUnit_html_a0679821cba7b3361497706bc348d8d32"><div class="ttname"><a href="../../df/dd9/classUnit.html#a0679821cba7b3361497706bc348d8d32">Unit::IsCharmed</a></div><div class="ttdeci">bool IsCharmed() const</div><div class="ttdef"><b>Definition</b> Unit.h:1367</div></div>
-<div class="ttc" id="aclassUnit_html_a35a2361f5a1b719e6032f564c4f9028b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a35a2361f5a1b719e6032f564c4f9028b">Unit::isFrozen</a></div><div class="ttdeci">bool isFrozen() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:13098</div></div>
-<div class="ttc" id="aclassUnit_html_a5ea3f54af571493f7889220724667189"><div class="ttname"><a href="../../df/dd9/classUnit.html#a5ea3f54af571493f7889220724667189">Unit::IsAlive</a></div><div class="ttdeci">bool IsAlive() const</div><div class="ttdef"><b>Definition</b> Unit.h:1850</div></div>
-<div class="ttc" id="aclassUnit_html_ab6c6081f5c2fe7239f5433348e757799"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab6c6081f5c2fe7239f5433348e757799">Unit::HasFearAura</a></div><div class="ttdeci">bool HasFearAura() const</div><div class="ttdef"><b>Definition</b> Unit.h:1893</div></div>
-<div class="ttc" id="aclassUnit_html_ab78147cd520d2dac6be709b4c80a7de3"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">Unit::HasUnitState</a></div><div class="ttdeci">bool HasUnitState(const uint32 f) const</div><div class="ttdef"><b>Definition</b> Unit.h:752</div></div>
-<div class="ttc" id="aclassUnit_html_ae8d112bd8c9cc28d1186e773945291b6"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae8d112bd8c9cc28d1186e773945291b6">Unit::IsHostileTo</a></div><div class="ttdeci">bool IsHostileTo(Unit const *unit) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:7628</div></div>
-<div class="ttc" id="aclassUnit_html_af5e75d013dfa8a8b888d7714992e3f2a"><div class="ttname"><a href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">Unit::IsInCombat</a></div><div class="ttdeci">bool IsInCombat() const</div><div class="ttdef"><b>Definition</b> Unit.h:959</div></div>
-<div class="ttc" id="aclassWorldObject_html_aaeea293a6966a717f17113370d364168"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">WorldObject::IsWithinDistInMap</a></div><div class="ttdeci">bool IsWithinDistInMap(WorldObject const *obj, float dist2compare, bool is3D=true, bool incOwnRadius=true, bool incTargetRadius=true) const</div><div class="ttdef"><b>Definition</b> Object.cpp:1405</div></div>
+<div class="ttc" id="aclassUnit_html_a0679821cba7b3361497706bc348d8d32"><div class="ttname"><a href="../../df/dd9/classUnit.html#a0679821cba7b3361497706bc348d8d32">Unit::IsCharmed</a></div><div class="ttdeci">bool IsCharmed() const</div><div class="ttdef"><b>Definition</b> Unit.h:1369</div></div>
+<div class="ttc" id="aclassUnit_html_a35a2361f5a1b719e6032f564c4f9028b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a35a2361f5a1b719e6032f564c4f9028b">Unit::isFrozen</a></div><div class="ttdeci">bool isFrozen() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:13233</div></div>
+<div class="ttc" id="aclassUnit_html_a5ea3f54af571493f7889220724667189"><div class="ttname"><a href="../../df/dd9/classUnit.html#a5ea3f54af571493f7889220724667189">Unit::IsAlive</a></div><div class="ttdeci">bool IsAlive() const</div><div class="ttdef"><b>Definition</b> Unit.h:1853</div></div>
+<div class="ttc" id="aclassUnit_html_ab6c6081f5c2fe7239f5433348e757799"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab6c6081f5c2fe7239f5433348e757799">Unit::HasFearAura</a></div><div class="ttdeci">bool HasFearAura() const</div><div class="ttdef"><b>Definition</b> Unit.h:1896</div></div>
+<div class="ttc" id="aclassUnit_html_ab78147cd520d2dac6be709b4c80a7de3"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab78147cd520d2dac6be709b4c80a7de3">Unit::HasUnitState</a></div><div class="ttdeci">bool HasUnitState(const uint32 f) const</div><div class="ttdef"><b>Definition</b> Unit.h:754</div></div>
+<div class="ttc" id="aclassUnit_html_ae8d112bd8c9cc28d1186e773945291b6"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae8d112bd8c9cc28d1186e773945291b6">Unit::IsHostileTo</a></div><div class="ttdeci">bool IsHostileTo(Unit const *unit) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:7749</div></div>
+<div class="ttc" id="aclassUnit_html_af5e75d013dfa8a8b888d7714992e3f2a"><div class="ttname"><a href="../../df/dd9/classUnit.html#af5e75d013dfa8a8b888d7714992e3f2a">Unit::IsInCombat</a></div><div class="ttdeci">bool IsInCombat() const</div><div class="ttdef"><b>Definition</b> Unit.h:961</div></div>
+<div class="ttc" id="aclassWorldObject_html_aaeea293a6966a717f17113370d364168"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#aaeea293a6966a717f17113370d364168">WorldObject::IsWithinDistInMap</a></div><div class="ttdeci">bool IsWithinDistInMap(WorldObject const *obj, float dist2compare, bool is3D=true, bool incOwnRadius=true, bool incTargetRadius=true) const</div><div class="ttdef"><b>Definition</b> Object.cpp:1440</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01893">Unit::HasFearAura()</a>, <a class="el" href="../../#l00752">Unit::HasUnitState()</a>, <a class="el" href="../../#l00921">i_obj</a>, <a class="el" href="../../#l00922">i_range</a>, <a class="el" href="../../#l01850">Unit::IsAlive()</a>, <a class="el" href="../../#l01367">Unit::IsCharmed()</a>, <a class="el" href="../../#l13098">Unit::isFrozen()</a>, <a class="el" href="../../#l07628">Unit::IsHostileTo()</a>, <a class="el" href="../../#l00959">Unit::IsInCombat()</a>, <a class="el" href="../../#l01405">WorldObject::IsWithinDistInMap()</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01896">Unit::HasFearAura()</a>, <a class="el" href="../../#l00754">Unit::HasUnitState()</a>, <a class="el" href="../../#l00920">i_obj</a>, <a class="el" href="../../#l00921">i_range</a>, <a class="el" href="../../#l01853">Unit::IsAlive()</a>, <a class="el" href="../../#l01369">Unit::IsCharmed()</a>, <a class="el" href="../../#l13233">Unit::isFrozen()</a>, <a class="el" href="../../#l07749">Unit::IsHostileTo()</a>, <a class="el" href="../../#l00961">Unit::IsInCombat()</a>, <a class="el" href="../../#l01440">WorldObject::IsWithinDistInMap()</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
 
 </div>
 </div>
@@ -239,7 +239,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00911">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00910">operator()()</a>.</p>
 
 </div>
 </div>
@@ -263,7 +263,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00911">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00910">operator()()</a>.</p>
 
 </div>
 </div>
@@ -276,7 +276,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d0b/namespaceAcore.html">Acore</a></li><li class="navelem"><a class="el" href="../../dd/d72/classAcore_1_1FriendlyCCedInRange.html">FriendlyCCedInRange</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:37 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

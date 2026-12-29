@@ -4,6 +4,14 @@ var OutdoorPvPZM_8h =
     [ "OPvPCapturePointZM_Beacon", "d3/db1/classOPvPCapturePointZM__Beacon.html", "d3/db1/classOPvPCapturePointZM__Beacon" ],
     [ "OPvPCapturePointZM_Graveyard", "d2/d0b/classOPvPCapturePointZM__Graveyard.html", "d2/d0b/classOPvPCapturePointZM__Graveyard" ],
     [ "OutdoorPvPZM", "dc/d4c/classOutdoorPvPZM.html", "dc/d4c/classOutdoorPvPZM" ],
+    [ "OutdoorPvPZMBroadcastTexts", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5", [
+      [ "TEXT_WEST_BEACON_TAKEN_ALLIANCE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5a2a29fc1f97c67dcfa86bb5f50844ebb4", null ],
+      [ "TEXT_WEST_BEACON_TAKEN_HORDE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5ab990934dbf92293d102fde648514f934", null ],
+      [ "TEXT_EAST_BEACON_TAKEN_HORDE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5a7a7916395fe5491c2e9d5c9da6d8f135", null ],
+      [ "TEXT_EAST_BEACON_TAKEN_ALLIANCE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5a01d7b51cd5922a27c4e8855f3f214f36", null ],
+      [ "TEXT_TWIN_SPIRE_RUINS_TAKEN_HORDE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5a9f8f2188a22f95eb417c469f995dda79", null ],
+      [ "TEXT_TWIN_SPIRE_RUINS_TAKEN_ALLIANCE", "de/d90/OutdoorPvPZM_8h.html#a90fa86a1f42183d419704a4669be2ea5a1ece05ba459334955eeb55c7e6413f4a", null ]
+    ] ],
     [ "OutdoorPvPZMSpells", "de/d90/OutdoorPvPZM_8h.html#ac31cd7a23fe2f82e25ababd3a8b700a1", [
       [ "ZM_CAPTURE_BUFF", "de/d90/OutdoorPvPZM_8h.html#ac31cd7a23fe2f82e25ababd3a8b700a1a5039b0bd2a7689f857a4ecc871d5b16d", null ],
       [ "ZM_BATTLE_STANDARD_A", "de/d90/OutdoorPvPZM_8h.html#ac31cd7a23fe2f82e25ababd3a8b700a1a2b2887aade90aad310f6f859f8482aa5", null ],
@@ -43,7 +51,5 @@ var OutdoorPvPZM_8h =
     [ "ZMBeaconCaptureA", "de/d90/OutdoorPvPZM_8h.html#aefc7683d5c310d6513a4bc64e0562f24", null ],
     [ "ZMBeaconCaptureH", "de/d90/OutdoorPvPZM_8h.html#a3cf4b21d832f1993b7bbef74516f4690", null ],
     [ "ZMBeaconInfo", "de/d90/OutdoorPvPZM_8h.html#af392c2c0a8da38f6782ab0ed0501a448", null ],
-    [ "ZMBeaconLoseA", "de/d90/OutdoorPvPZM_8h.html#ace5e051bf69a2b4be978b04c832c5592", null ],
-    [ "ZMBeaconLoseH", "de/d90/OutdoorPvPZM_8h.html#a32e1a277d31ee3f4a23f291ccb4798e6", null ],
     [ "ZMCapturePoints", "de/d90/OutdoorPvPZM_8h.html#a397f5867c1a3f99cf044124a4a621324", null ]
 ];

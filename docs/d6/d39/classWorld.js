@@ -111,6 +111,6 @@ var classWorld =
     [ "_stopEvent", "d6/d39/classWorld.html#adb852fcd9fbb861b1bbd3d5c17c728fc", null ],
     [ "_stoppedByStopNow", "d6/d39/classWorld.html#af81fbdd5a4b24445f0bccfc5d099e268", null ],
     [ "_timers", "d6/d39/classWorld.html#a42e8e0b8ee52aa72e78e44de16253915", null ],
-    [ "_worldConfig", "d6/d39/classWorld.html#a360ddad136638c1371cc6e805b772b3d", null ],
+    [ "_worldConfig", "d6/d39/classWorld.html#a72e6c4459882d9a520ed635f0c535899", null ],
     [ "m_worldLoopCounter", "d6/d39/classWorld.html#aa63a63e8985fe0382c4df93b80eb661c", null ]
 ];

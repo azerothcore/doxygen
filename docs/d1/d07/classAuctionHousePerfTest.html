@@ -173,19 +173,19 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  175</span>    {</div>
-<div class="line"><span class="lineno">  176</span>        <span class="keyword">auto</span>* entry = <span class="keyword">new</span> <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>{};</div>
-<div class="line"><span class="lineno">  177</span>        entry-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a> = id;</div>
-<div class="line"><span class="lineno">  178</span>        entry-&gt;expire_time = expireTime;</div>
-<div class="line"><span class="lineno">  179</span>        house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>[id] = entry;</div>
-<div class="line"><span class="lineno">  180</span>        house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(entry);</div>
-<div class="line"><span class="lineno">  181</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  178</span>    {</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keyword">auto</span>* entry = <span class="keyword">new</span> <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>{};</div>
+<div class="line"><span class="lineno">  180</span>        entry-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a> = id;</div>
+<div class="line"><span class="lineno">  181</span>        entry-&gt;expire_time = expireTime;</div>
+<div class="line"><span class="lineno">  182</span>        house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>[id] = entry;</div>
+<div class="line"><span class="lineno">  183</span>        house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(entry);</div>
+<div class="line"><span class="lineno">  184</span>    }</div>
 <div class="ttc" id="aclassAuctionHouseObject_html_a92e8694ba6d22e26bedb19b2d0619a9f"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">AuctionHouseObject::_auctionsMap</a></div><div class="ttdeci">AuctionEntryMap _auctionsMap</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:185</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_ab4c4a4db5bb3e970b97edaff34df00a4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">AuctionHouseObject::PushExpiry</a></div><div class="ttdeci">void PushExpiry(AuctionEntry const *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:539</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_ab4c4a4db5bb3e970b97edaff34df00a4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">AuctionHouseObject::PushExpiry</a></div><div class="ttdeci">void PushExpiry(AuctionEntry const *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:541</div></div>
 <div class="ttc" id="astructAuctionEntry_html"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a></div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:99</div></div>
 <div class="ttc" id="astructAuctionEntry_html_aa65a8b6b8be81f705378e2f510196c48"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">AuctionEntry::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:100</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">AuctionHouseObject::_auctionsMap</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00539">AuctionHouseObject::PushExpiry()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00185">AuctionHouseObject::_auctionsMap</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00541">AuctionHouseObject::PushExpiry()</a>.</p>
 
 </div>
 </div>
@@ -212,10 +212,10 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  199</span>{ house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>(); }</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_aa35b71de8b3fdb3deeee1ddd1ae3e000"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">AuctionHouseObject::CompactExpiryHeapIfNeeded</a></div><div class="ttdeci">void CompactExpiryHeapIfNeeded()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:558</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>{ house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>(); }</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_aa35b71de8b3fdb3deeee1ddd1ae3e000"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">AuctionHouseObject::CompactExpiryHeapIfNeeded</a></div><div class="ttdeci">void CompactExpiryHeapIfNeeded()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:560</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00558">AuctionHouseObject::CompactExpiryHeapIfNeeded()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00560">AuctionHouseObject::CompactExpiryHeapIfNeeded()</a>.</p>
 
 </div>
 </div>
@@ -252,17 +252,17 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  184</span>    {</div>
-<div class="line"><span class="lineno">  185</span>        <span class="keyword">auto</span> itr = house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.find(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  186</span>        <span class="keywordflow">if</span> (itr == house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end())</div>
-<div class="line"><span class="lineno">  187</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  188</span> </div>
-<div class="line"><span class="lineno">  189</span>        <span class="keyword">delete</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  190</span>        house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.erase(itr);</div>
-<div class="line"><span class="lineno">  191</span>        house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
-<div class="line"><span class="lineno">  192</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  187</span>    {</div>
+<div class="line"><span class="lineno">  188</span>        <span class="keyword">auto</span> itr = house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.find(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  189</span>        <span class="keywordflow">if</span> (itr == house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end())</div>
+<div class="line"><span class="lineno">  190</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>        <span class="keyword">delete</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  193</span>        house.<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  194</span>        house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
+<div class="line"><span class="lineno">  195</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">AuctionHouseObject::_auctionsMap</a>, and <a class="el" href="../../#l00558">AuctionHouseObject::CompactExpiryHeapIfNeeded()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00185">AuctionHouseObject::_auctionsMap</a>, and <a class="el" href="../../#l00560">AuctionHouseObject::CompactExpiryHeapIfNeeded()</a>.</p>
 
 </div>
 </div>
@@ -289,7 +289,7 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  200</span>{ <span class="keywordflow">return</span> house._expiryHeap.size(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  203</span>{ <span class="keywordflow">return</span> house._expiryHeap.size(); }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00186">AuctionHouseObject::_expiryHeap</a>.</p>
 
@@ -328,12 +328,12 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  195</span>    {</div>
-<div class="line"><span class="lineno">  196</span>        <span class="keywordflow">return</span> house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">PopNextExpiredAuction</a>(checkTime);</div>
-<div class="line"><span class="lineno">  197</span>    }</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a1c857b7890ab83f2a979ed2c89ac16b4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">AuctionHouseObject::PopNextExpiredAuction</a></div><div class="ttdeci">AuctionEntry * PopNextExpiredAuction(time_t checkTime)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:570</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  198</span>    {</div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">return</span> house.<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">PopNextExpiredAuction</a>(checkTime);</div>
+<div class="line"><span class="lineno">  200</span>    }</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a1c857b7890ab83f2a979ed2c89ac16b4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">AuctionHouseObject::PopNextExpiredAuction</a></div><div class="ttdeci">AuctionEntry * PopNextExpiredAuction(time_t checkTime)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:572</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00570">AuctionHouseObject::PopNextExpiredAuction()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00572">AuctionHouseObject::PopNextExpiredAuction()</a>.</p>
 
 </div>
 </div>
@@ -346,7 +346,7 @@ Static Protected Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/d07/classAuctionHousePerfTest.html">AuctionHousePerfTest</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:35 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

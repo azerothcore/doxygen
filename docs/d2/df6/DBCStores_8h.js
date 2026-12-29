@@ -12,6 +12,7 @@ var DBCStores_8h =
       [ "CONTENT_61_70", "d2/df6/DBCStores_8h.html#adb4039320bbc363da97cee8d73c6cae3a0bd1720e4f1744924485f32a2425e314", null ],
       [ "CONTENT_71_80", "d2/df6/DBCStores_8h.html#adb4039320bbc363da97cee8d73c6cae3a4f68b502900171ba379179f367a2d6e5", null ]
     ] ],
+    [ "BuildLFGDungeonExpansionIndex", "d2/df6/DBCStores_8h.html#ae02ba7a4658d2ce7d5d3a87474c8b7dc", null ],
     [ "FindTextSoundEmoteFor", "d2/df6/DBCStores_8h.html#a45634cb42b7a7cead731c342ffbedaec", null ],
     [ "GetBattlegroundBracketById", "d2/df6/DBCStores_8h.html#a985e497bdaf99981b762999b19d0724c", null ],
     [ "GetBattlegroundBracketByLevel", "d2/df6/DBCStores_8h.html#a73d34d857e5e1ebc289eda1dc36e4d7e", null ],
@@ -23,6 +24,7 @@ var DBCStores_8h =
     [ "GetDownscaledMapDifficultyData", "d2/df6/DBCStores_8h.html#a2879747df040c70730409e55a89083fd", null ],
     [ "GetFactionTeamList", "d2/df6/DBCStores_8h.html#af00952046ad30fb52804f21bcf62d8c9", null ],
     [ "GetLFGDungeon", "d2/df6/DBCStores_8h.html#aad3b0ef853455cf1c8baf2b07c0f6d01", null ],
+    [ "GetLFGDungeonExpansion", "d2/df6/DBCStores_8h.html#a3740a4f96a75ddb6cbf0f95c265ab933", null ],
     [ "GetLiquidFlags", "d2/df6/DBCStores_8h.html#a60ccc706663a742ab1d59698f00be5fd", null ],
     [ "GetMapDifficultyData", "d2/df6/DBCStores_8h.html#a70a19d9511735cce2e1200aa9d695137", null ],
     [ "GetPetName", "d2/df6/DBCStores_8h.html#a3633181efb030254fb5a5c6779239e85", null ],
@@ -104,6 +106,7 @@ var DBCStores_8h =
     [ "sItemRandomSuffixStore", "d2/df6/DBCStores_8h.html#a8fad327db5cfa5d1208bb88e6567ecf7", null ],
     [ "sItemSetStore", "d2/df6/DBCStores_8h.html#ac4516e9785c8d2a553ae77098fb998a6", null ],
     [ "sItemStore", "d2/df6/DBCStores_8h.html#af01c29c525d4cac9994861f2233d3f78", null ],
+    [ "sLFGDungeonExpansionStore", "d2/df6/DBCStores_8h.html#a1b0d3c351e6ef2e97a9cd537190917ca", null ],
     [ "sLFGDungeonStore", "d2/df6/DBCStores_8h.html#adc55d123b0d45d7b26ee52be0db5cef1", null ],
     [ "sLiquidTypeStore", "d2/df6/DBCStores_8h.html#ad62a27eadcd4d4d5b3bb589df5265f1b", null ],
     [ "sLockStore", "d2/df6/DBCStores_8h.html#a57d7d32a14c67d2494311882fc65fdf2", null ],

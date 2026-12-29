@@ -1,14 +1,29 @@
 var classAuctionHouseSearcher =
 [
+    [ "PlayerPendingSearchCounts", "d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts.html", "d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts" ],
     [ "AuctionHouseSearcher", "d5/d7c/classAuctionHouseSearcher.html#adee77153a7b9efeac149e6c951082986", null ],
     [ "~AuctionHouseSearcher", "d5/d7c/classAuctionHouseSearcher.html#a84842935539c5ef8b02815cc8697e568", null ],
     [ "AddAuction", "d5/d7c/classAuctionHouseSearcher.html#a09e01dd8840a50f6b6dd5f70ad9ec10c", null ],
+    [ "GetInFlightCount", "d5/d7c/classAuctionHouseSearcher.html#a501d9b6c871235cd7be4f1116e2fa7ac", null ],
+    [ "HasInFlightCapacity", "d5/d7c/classAuctionHouseSearcher.html#a40d1d36ed84cc5490a0a5cf94cb2dfb1", null ],
     [ "NotifyAllWorkers", "d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1", null ],
+    [ "PruneExpiredGetAllQueries", "d5/d7c/classAuctionHouseSearcher.html#aaaccc18e2e78216190de03447005318e", null ],
+    [ "PruneExpiredGetAllQueriesLocked", "d5/d7c/classAuctionHouseSearcher.html#aec0260db25a7f4290ef981f8ede45756", null ],
     [ "QueueSearchRequest", "d5/d7c/classAuctionHouseSearcher.html#a53caf3298638d325a8b9e97584296ad3", null ],
+    [ "ReleaseInFlightRequest", "d5/d7c/classAuctionHouseSearcher.html#a5d84d9694250abf8afc7671eaaf914a7", null ],
     [ "RemoveAuction", "d5/d7c/classAuctionHouseSearcher.html#a145da4d009d9814a4e76fae0d02f33e4", null ],
+    [ "RequestTypeIndex", "d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514", null ],
+    [ "TryBeginGetAllQuery", "d5/d7c/classAuctionHouseSearcher.html#ab4327c5f35df5cd63dd19ada75f27afb", null ],
     [ "Update", "d5/d7c/classAuctionHouseSearcher.html#ac8c7b88346dc99bed5fe8d0efb28eebb", null ],
     [ "UpdateBid", "d5/d7c/classAuctionHouseSearcher.html#a7bb50e3e903c73a83469e7323917d40d", null ],
+    [ "_inFlightRequests", "d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8", null ],
+    [ "_lastGetAllQueryTime", "d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be", null ],
+    [ "_nextGetAllPruneTicks", "d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab", null ],
+    [ "_playerStateLock", "d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a", null ],
     [ "_requestQueue", "d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463", null ],
     [ "_responseQueue", "d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28", null ],
-    [ "_workerThreads", "d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949", null ]
+    [ "_workerThreads", "d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949", null ],
+    [ "GETALL_COOLDOWN", "d5/d7c/classAuctionHouseSearcher.html#a9230b0414adaaeab4b871e1bee7d45f6", null ],
+    [ "GETALL_COOLDOWN_PRUNE_INTERVAL", "d5/d7c/classAuctionHouseSearcher.html#a92d7e9195f5bdd8bf4d9b6a43ce53b01", null ],
+    [ "MAX_IN_FLIGHT_REQUESTS_PER_TYPE", "d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708", null ]
 ];

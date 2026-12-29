@@ -19,6 +19,7 @@ var classAuraScript =
     [ "ScriptStateStore", "df/d3d/classAuraScript_1_1ScriptStateStore.html", "df/d3d/classAuraScript_1_1ScriptStateStore" ],
     [ "ScriptStateStack", "d5/d0f/classAuraScript.html#a926652b8b5f116a13674f8b423db706c", null ],
     [ "AuraScript", "d5/d0f/classAuraScript.html#a5a3da42d2972877b470f6d6b48c6524c", null ],
+    [ "~AuraScript", "d5/d0f/classAuraScript.html#a92cf738f2f03c853b5d6e70a5eef03a6", null ],
     [ "_FinishScriptCall", "d5/d0f/classAuraScript.html#aeb118564a21b1c4a16c01463c59f6406", null ],
     [ "_IsDefaultActionPrevented", "d5/d0f/classAuraScript.html#aa243c674795b036eb0a59c7cda5da5b1", null ],
     [ "_Load", "d5/d0f/classAuraScript.html#ab8d29f3b759d2a05f502518feaed6398", null ],

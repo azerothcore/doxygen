@@ -118,6 +118,7 @@ $(document).ready(function(){initNavTree('dc/dff/ExplorationExperienceTest_8cpp.
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/PlayerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
@@ -163,47 +164,47 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
-<div class="line"><span class="lineno">  215</span>    Explorer-&gt;SetZoneAndAreaForTest(12, TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  216</span> </div>
-<div class="line"><span class="lineno">  217</span>    <span class="comment">// Normal player receives full XP; hooks run in order with expected arguments.</span></div>
-<div class="line"><span class="lineno">  218</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  219</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].AreaId, TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].Xp, TEST_EXPLORE_XP);</div>
-<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP);</div>
-<div class="line"><span class="lineno">  223</span>    ASSERT_GE(ExplorationXPHookSpy::Events.size(), 2u);</div>
-<div class="line"><span class="lineno">  224</span>    EXPECT_EQ(ExplorationXPHookSpy::Events[0], <span class="stringliteral">&quot;before_level&quot;</span>);</div>
-<div class="line"><span class="lineno">  225</span>    EXPECT_EQ(ExplorationXPHookSpy::Events[1], <span class="stringliteral">&quot;give_xp&quot;</span>);</div>
-<div class="line"><span class="lineno">  226</span>    EXPECT_EQ(ExplorationXPHookSpy::LastVictim, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(ExplorationXPHookSpy::LastSource, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24">PlayerXPSource::XPSOURCE_EXPLORE</a>));</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    <span class="comment">// XP-disabled player receives 0 XP and must be sent 0 in SMSG_EXPLORATION_EXPERIENCE.</span></div>
-<div class="line"><span class="lineno">  230</span>    ClearExploredBit(TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  231</span>    Explorer-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a>);</div>
-<div class="line"><span class="lineno">  232</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  233</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 2u);</div>
-<div class="line"><span class="lineno">  234</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[1].AreaId, TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  235</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[1].Xp, 0u);</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP);</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    <span class="comment">// Partial play-time halves awarded XP and reports the halved amount.</span></div>
-<div class="line"><span class="lineno">  239</span>    ClearExploredBit(TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  240</span>    Explorer-&gt;RemovePlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a>);</div>
-<div class="line"><span class="lineno">  241</span>    Explorer-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a>);</div>
-<div class="line"><span class="lineno">  242</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  243</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 3u);</div>
-<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[2].AreaId, TEST_AREA_GOLDSHIRE);</div>
-<div class="line"><span class="lineno">  245</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[2].Xp, TEST_EXPLORE_XP / 2);</div>
-<div class="line"><span class="lineno">  246</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP + TEST_EXPLORE_XP / 2);</div>
-<div class="line"><span class="lineno">  247</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  215</span>{</div>
+<div class="line"><span class="lineno">  216</span>    Explorer-&gt;SetZoneAndAreaForTest(12, TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>    <span class="comment">// Normal player receives full XP; hooks run in order with expected arguments.</span></div>
+<div class="line"><span class="lineno">  219</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  220</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].AreaId, TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].Xp, TEST_EXPLORE_XP);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP);</div>
+<div class="line"><span class="lineno">  224</span>    ASSERT_GE(ExplorationXPHookSpy::Events.size(), 2u);</div>
+<div class="line"><span class="lineno">  225</span>    EXPECT_EQ(ExplorationXPHookSpy::Events[0], <span class="stringliteral">&quot;before_level&quot;</span>);</div>
+<div class="line"><span class="lineno">  226</span>    EXPECT_EQ(ExplorationXPHookSpy::Events[1], <span class="stringliteral">&quot;give_xp&quot;</span>);</div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(ExplorationXPHookSpy::LastVictim, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  228</span>    EXPECT_EQ(ExplorationXPHookSpy::LastSource, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24">PlayerXPSource::XPSOURCE_EXPLORE</a>));</div>
+<div class="line"><span class="lineno">  229</span> </div>
+<div class="line"><span class="lineno">  230</span>    <span class="comment">// XP-disabled player receives 0 XP and must be sent 0 in SMSG_EXPLORATION_EXPERIENCE.</span></div>
+<div class="line"><span class="lineno">  231</span>    ClearExploredBit(TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  232</span>    Explorer-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a>);</div>
+<div class="line"><span class="lineno">  233</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  234</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 2u);</div>
+<div class="line"><span class="lineno">  235</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[1].AreaId, TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[1].Xp, 0u);</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP);</div>
+<div class="line"><span class="lineno">  238</span> </div>
+<div class="line"><span class="lineno">  239</span>    <span class="comment">// Partial play-time halves awarded XP and reports the halved amount.</span></div>
+<div class="line"><span class="lineno">  240</span>    ClearExploredBit(TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  241</span>    Explorer-&gt;RemovePlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a>);</div>
+<div class="line"><span class="lineno">  242</span>    Explorer-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a>);</div>
+<div class="line"><span class="lineno">  243</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  244</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 3u);</div>
+<div class="line"><span class="lineno">  245</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[2].AreaId, TEST_AREA_GOLDSHIRE);</div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[2].Xp, TEST_EXPLORE_XP / 2);</div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_EQ(Explorer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a>), TEST_EXPLORE_XP + TEST_EXPLORE_XP / 2);</div>
+<div class="line"><span class="lineno">  248</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a></div><div class="ttdeci">@ PLAYER_FLAGS_PARTIAL_PLAY_TIME</div><div class="ttdef"><b>Definition</b> Player.h:470</div></div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a></div><div class="ttdeci">@ PLAYER_FLAGS_NO_XP_GAIN</div><div class="ttdef"><b>Definition</b> Player.h:483</div></div>
-<div class="ttc" id="aPlayer_8h_html_a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24">XPSOURCE_EXPLORE</a></div><div class="ttdeci">@ XPSOURCE_EXPLORE</div><div class="ttdef"><b>Definition</b> Player.h:984</div></div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda50a32e5861a2313e3377fa1501483aca">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a></div><div class="ttdeci">@ PLAYER_FLAGS_PARTIAL_PLAY_TIME</div><div class="ttdef"><b>Definition</b> Player.h:478</div></div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda64495577dd93a1ecb57289c309bcce6b">PLAYER_FLAGS_NO_XP_GAIN</a></div><div class="ttdeci">@ PLAYER_FLAGS_NO_XP_GAIN</div><div class="ttdef"><b>Definition</b> Player.h:491</div></div>
+<div class="ttc" id="aPlayer_8h_html_a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a75f8edcec885477d69dc4642bc33d0c0ac32f530381d1dffef4d64471ab064f24">XPSOURCE_EXPLORE</a></div><div class="ttdeci">@ XPSOURCE_EXPLORE</div><div class="ttdef"><b>Definition</b> Player.h:992</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1db8815dc80cfb5e34ff4e09c9cecc86">PLAYER_XP</a></div><div class="ttdeci">@ PLAYER_XP</div><div class="ttdef"><b>Definition</b> UpdateFields.h:339</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00483">PLAYER_FLAGS_NO_XP_GAIN</a>, <a class="el" href="../../#l00470">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a>, <a class="el" href="../../#l00339">PLAYER_XP</a>, and <a class="el" href="../../#l00984">XPSOURCE_EXPLORE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00491">PLAYER_FLAGS_NO_XP_GAIN</a>, <a class="el" href="../../#l00478">PLAYER_FLAGS_PARTIAL_PLAY_TIME</a>, <a class="el" href="../../#l00339">PLAYER_XP</a>, and <a class="el" href="../../#l00992">XPSOURCE_EXPLORE</a>.</p>
 
 </div>
 </div>
@@ -232,26 +233,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  192</span>{</div>
-<div class="line"><span class="lineno">  193</span>    <span class="comment">// Negative area_level stays silent.</span></div>
-<div class="line"><span class="lineno">  194</span>    Explorer-&gt;SetZoneAndAreaForTest(357, TEST_AREA_VERDANTIS);</div>
-<div class="line"><span class="lineno">  195</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(HasExploredBit(TEST_AREA_VERDANTIS));</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(ExplorationPacketCapture::Packets.empty());</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    <span class="comment">// Zero area_level sends discovery with 0 XP and does not run XP hooks.</span></div>
-<div class="line"><span class="lineno">  200</span>    Explorer-&gt;SetZoneAndAreaForTest(12, TEST_AREA_NORTHSHIRE);</div>
-<div class="line"><span class="lineno">  201</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  202</span>    EXPECT_TRUE(HasExploredBit(TEST_AREA_NORTHSHIRE));</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(ExplorationXPHookSpy::Events.empty());</div>
-<div class="line"><span class="lineno">  204</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].AreaId, TEST_AREA_NORTHSHIRE);</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].Xp, 0u);</div>
-<div class="line"><span class="lineno">  207</span> </div>
-<div class="line"><span class="lineno">  208</span>    <span class="comment">// Revisiting an already explored area does not resend.</span></div>
-<div class="line"><span class="lineno">  209</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
-<div class="line"><span class="lineno">  210</span>    EXPECT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
-<div class="line"><span class="lineno">  211</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  193</span>{</div>
+<div class="line"><span class="lineno">  194</span>    <span class="comment">// Negative area_level stays silent.</span></div>
+<div class="line"><span class="lineno">  195</span>    Explorer-&gt;SetZoneAndAreaForTest(357, TEST_AREA_VERDANTIS);</div>
+<div class="line"><span class="lineno">  196</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(HasExploredBit(TEST_AREA_VERDANTIS));</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_TRUE(ExplorationPacketCapture::Packets.empty());</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <span class="comment">// Zero area_level sends discovery with 0 XP and does not run XP hooks.</span></div>
+<div class="line"><span class="lineno">  201</span>    Explorer-&gt;SetZoneAndAreaForTest(12, TEST_AREA_NORTHSHIRE);</div>
+<div class="line"><span class="lineno">  202</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(HasExploredBit(TEST_AREA_NORTHSHIRE));</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_TRUE(ExplorationXPHookSpy::Events.empty());</div>
+<div class="line"><span class="lineno">  205</span>    ASSERT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].AreaId, TEST_AREA_NORTHSHIRE);</div>
+<div class="line"><span class="lineno">  207</span>    EXPECT_EQ(ExplorationPacketCapture::Packets[0].Xp, 0u);</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>    <span class="comment">// Revisiting an already explored area does not resend.</span></div>
+<div class="line"><span class="lineno">  210</span>    Explorer-&gt;CheckAreaExploreAndOutdoor();</div>
+<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(ExplorationPacketCapture::Packets.size(), 1u);</div>
+<div class="line"><span class="lineno">  212</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -261,7 +262,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../dc/dff/ExplorationExperienceTest_8cpp.html">ExplorationExperienceTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

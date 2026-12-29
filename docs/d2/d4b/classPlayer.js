@@ -531,6 +531,7 @@ var classPlayer =
     [ "HasActivePowerType", "d2/d4b/classPlayer.html#af2f7e0ca5f73a84f43d5efbe13a19dfb", null ],
     [ "HasActiveSpell", "d2/d4b/classPlayer.html#a5832c15709e39ea6f54b3d243f6dcbd2", null ],
     [ "HasAtLoginFlag", "d2/d4b/classPlayer.html#acab761654ec528fb7c3bc77fc28a25bd", null ],
+    [ "HasBroadcastRecipients", "d2/d4b/classPlayer.html#a833cc67890fd0b494ba82e40623b3e47", null ],
     [ "HasBuiltInChannelJoined", "d2/d4b/classPlayer.html#a60db9ddaf01f64d2305102971f7de633", null ],
     [ "HasCasterSpec", "d2/d4b/classPlayer.html#aba3779e05542421f268a1d082518c415", null ],
     [ "HasCorpse", "d2/d4b/classPlayer.html#a50ace1b08f9b78f9c1f4def8e29c3d9e", null ],

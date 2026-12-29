@@ -159,28 +159,28 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   73</span>    {</div>
-<div class="line"><span class="lineno">   74</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> result;</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a96957242827fb6e9c0f1866bafddeef0">CHAR_SEL_CHAR_SETTINGS</a>);</div>
-<div class="line"><span class="lineno">   77</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerLowGuid);</div>
-<div class="line"><span class="lineno">   78</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> dbRes = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt);</div>
-<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">if</span> (!dbRes)</div>
-<div class="line"><span class="lineno">   80</span>            <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">   83</span>        {</div>
-<div class="line"><span class="lineno">   84</span>            <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = dbRes-&gt;Fetch();</div>
-<div class="line"><span class="lineno">   85</span>            std::string rowSource = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">   86</span>            <span class="keywordflow">if</span> (rowSource != source)</div>
-<div class="line"><span class="lineno">   87</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>            std::string data = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">   90</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#aeaa79bb46d98ab2f4f5f3674d52f6745">ParseSettingsData</a>(data);</div>
-<div class="line"><span class="lineno">   91</span>        } <span class="keywordflow">while</span> (dbRes-&gt;NextRow());</div>
-<div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">   94</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
+<div class="line"><span class="lineno">   75</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> result;</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a96957242827fb6e9c0f1866bafddeef0">CHAR_SEL_CHAR_SETTINGS</a>);</div>
+<div class="line"><span class="lineno">   78</span>        stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerLowGuid);</div>
+<div class="line"><span class="lineno">   79</span>        <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a> dbRes = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(stmt);</div>
+<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">if</span> (!dbRes)</div>
+<div class="line"><span class="lineno">   81</span>            <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">   82</span> </div>
+<div class="line"><span class="lineno">   83</span>        <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">   84</span>        {</div>
+<div class="line"><span class="lineno">   85</span>            <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = dbRes-&gt;Fetch();</div>
+<div class="line"><span class="lineno">   86</span>            std::string rowSource = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">   87</span>            <span class="keywordflow">if</span> (rowSource != source)</div>
+<div class="line"><span class="lineno">   88</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   89</span> </div>
+<div class="line"><span class="lineno">   90</span>            std::string data = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#aeaa79bb46d98ab2f4f5f3674d52f6745">ParseSettingsData</a>(data);</div>
+<div class="line"><span class="lineno">   92</span>        } <span class="keywordflow">while</span> (dbRes-&gt;NextRow());</div>
+<div class="line"><span class="lineno">   93</span> </div>
+<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">   95</span>    }</div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a96957242827fb6e9c0f1866bafddeef0"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a96957242827fb6e9c0f1866bafddeef0">CHAR_SEL_CHAR_SETTINGS</a></div><div class="ttdeci">@ CHAR_SEL_CHAR_SETTINGS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:548</div></div>
 <div class="ttc" id="aDatabaseEnvFwd_8h_html_ac6110b8d867b5f84f677555d07037acb"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; PreparedResultSet &gt; PreparedQueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:45</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
@@ -189,11 +189,11 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
 <div class="ttc" id="aclassPreparedStatementBase_html_a52fc2e65042c1db51f0923725a0f0ed0"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">PreparedStatementBase::SetData</a></div><div class="ttdeci">Acore::Types::is_default&lt; T &gt; SetData(const uint8 index, T value)</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:77</div></div>
 <div class="ttc" id="aclassPreparedStatement_html"><div class="ttname"><a href="../../d7/d0f/classPreparedStatement.html">PreparedStatement</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:157</div></div>
-<div class="ttc" id="anamespacePlayerSettingsStore_html_aeaa79bb46d98ab2f4f5f3674d52f6745"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#aeaa79bb46d98ab2f4f5f3674d52f6745">PlayerSettingsStore::ParseSettingsData</a></div><div class="ttdeci">PlayerSettingVector ParseSettingsData(std::string const &amp;data)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:39</div></div>
+<div class="ttc" id="anamespacePlayerSettingsStore_html_aeaa79bb46d98ab2f4f5f3674d52f6745"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#aeaa79bb46d98ab2f4f5f3674d52f6745">PlayerSettingsStore::ParseSettingsData</a></div><div class="ttdeci">PlayerSettingVector ParseSettingsData(std::string const &amp;data)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:40</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00548">CHAR_SEL_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00039">ParseSettingsData()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00548">CHAR_SEL_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00040">ParseSettingsData()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">UpdateSetting()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00097">UpdateSetting()</a>.</p>
 
 </div>
 </div>
@@ -212,24 +212,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   40</span>    {</div>
-<div class="line"><span class="lineno">   41</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> result;</div>
-<div class="line"><span class="lineno">   42</span>        std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(data, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">   43</span>        result.reserve(tokens.size());</div>
-<div class="line"><span class="lineno">   44</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; token : tokens)</div>
-<div class="line"><span class="lineno">   45</span>        {</div>
-<div class="line"><span class="lineno">   46</span>            <span class="keywordflow">if</span> (token.empty())</div>
-<div class="line"><span class="lineno">   47</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">if</span> (<span class="keyword">auto</span> parsed = Acore::StringTo&lt;uint32&gt;(token))</div>
-<div class="line"><span class="lineno">   49</span>                result.emplace_back(*parsed);</div>
-<div class="line"><span class="lineno">   50</span>        }</div>
-<div class="line"><span class="lineno">   51</span>        <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">   52</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>    {</div>
+<div class="line"><span class="lineno">   42</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> result;</div>
+<div class="line"><span class="lineno">   43</span>        std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(data, <span class="charliteral">&#39; &#39;</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">   44</span>        result.reserve(tokens.size());</div>
+<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; token : tokens)</div>
+<div class="line"><span class="lineno">   46</span>        {</div>
+<div class="line"><span class="lineno">   47</span>            <span class="keywordflow">if</span> (token.empty())</div>
+<div class="line"><span class="lineno">   48</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   49</span>            <span class="keywordflow">if</span> (<span class="keyword">auto</span> parsed = Acore::StringTo&lt;uint32&gt;(token))</div>
+<div class="line"><span class="lineno">   50</span>                result.emplace_back(*parsed);</div>
+<div class="line"><span class="lineno">   51</span>        }</div>
+<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">   53</span>    }</div>
 <div class="ttc" id="anamespaceAcore_html_a6b121485ace4118b9006db1fb89f90f2"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a></div><div class="ttdeci">std::vector&lt; std::string_view &gt; Tokenize(std::string_view str, char sep, bool keepEmpty)</div><div class="ttdef"><b>Definition</b> Tokenize.cpp:20</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00123">Player::_LoadCharacterSettings()</a>, and <a class="el" href="../../#l00072">LoadPlayerSettings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00124">Player::_LoadCharacterSettings()</a>, and <a class="el" href="../../#l00073">LoadPlayerSettings()</a>.</p>
 
 </div>
 </div>
@@ -264,19 +264,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  115</span>{</div>
-<div class="line"><span class="lineno">  116</span>    <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>);</div>
-<div class="line"><span class="lineno">  117</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerLowGuid);</div>
-<div class="line"><span class="lineno">  118</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, source);</div>
-<div class="line"><span class="lineno">  119</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">SerializeSettingsData</a>(settings));</div>
-<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">return</span> stmt;</div>
-<div class="line"><span class="lineno">  121</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
+<div class="line"><span class="lineno">  117</span>    <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.GetPreparedStatement(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>);</div>
+<div class="line"><span class="lineno">  118</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(0, playerLowGuid);</div>
+<div class="line"><span class="lineno">  119</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(1, source);</div>
+<div class="line"><span class="lineno">  120</span>    stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#a52fc2e65042c1db51f0923725a0f0ed0">SetData</a>(2, <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">SerializeSettingsData</a>(settings));</div>
+<div class="line"><span class="lineno">  121</span>    <span class="keywordflow">return</span> stmt;</div>
+<div class="line"><span class="lineno">  122</span>}</div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a></div><div class="ttdeci">@ CHAR_REP_CHAR_SETTINGS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:549</div></div>
-<div class="ttc" id="anamespacePlayerSettingsStore_html_a2e2d73056f0c30ed8b22419fed1c3d6a"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a></div><div class="ttdeci">std::string SerializeSettingsData(PlayerSettingVector const &amp;settings)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:55</div></div>
+<div class="ttc" id="anamespacePlayerSettingsStore_html_a2e2d73056f0c30ed8b22419fed1c3d6a"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a></div><div class="ttdeci">std::string SerializeSettingsData(PlayerSettingVector const &amp;settings)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:56</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00549">CHAR_REP_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00055">SerializeSettingsData()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00549">CHAR_REP_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00056">SerializeSettingsData()</a>, and <a class="el" href="../../#l00077">PreparedStatementBase::SetData()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00158">Player::_SavePlayerSettings()</a>, and <a class="el" href="../../#l00096">UpdateSetting()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00159">Player::_SavePlayerSettings()</a>, and <a class="el" href="../../#l00097">UpdateSetting()</a>.</p>
 
 </div>
 </div>
@@ -295,23 +295,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   56</span>    {</div>
-<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">if</span> (settings.empty())</div>
-<div class="line"><span class="lineno">   58</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>        fmt::memory_buffer buf;</div>
-<div class="line"><span class="lineno">   61</span>        <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a> <span class="keyword">const</span>&amp; setting : settings)</div>
-<div class="line"><span class="lineno">   62</span>        {</div>
-<div class="line"><span class="lineno">   63</span>            fmt::format_int formatted(setting.value);</div>
-<div class="line"><span class="lineno">   64</span>            buf.append(formatted.data(), formatted.data() + formatted.size());</div>
-<div class="line"><span class="lineno">   65</span>            buf.push_back(<span class="charliteral">&#39; &#39;</span>);</div>
-<div class="line"><span class="lineno">   66</span>        }</div>
-<div class="line"><span class="lineno">   67</span> </div>
-<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">return</span> std::string(buf.data(), buf.size());</div>
-<div class="line"><span class="lineno">   69</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   57</span>    {</div>
+<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">if</span> (settings.empty())</div>
+<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>        fmt::memory_buffer buf;</div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a> <span class="keyword">const</span>&amp; setting : settings)</div>
+<div class="line"><span class="lineno">   63</span>        {</div>
+<div class="line"><span class="lineno">   64</span>            fmt::format_int formatted(setting.value);</div>
+<div class="line"><span class="lineno">   65</span>            buf.append(formatted.data(), formatted.data() + formatted.size());</div>
+<div class="line"><span class="lineno">   66</span>            buf.push_back(<span class="charliteral">&#39; &#39;</span>);</div>
+<div class="line"><span class="lineno">   67</span>        }</div>
+<div class="line"><span class="lineno">   68</span> </div>
+<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span> std::string(buf.data(), buf.size());</div>
+<div class="line"><span class="lineno">   70</span>    }</div>
 <div class="ttc" id="astructPlayerSetting_html"><div class="ttname"><a href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a></div><div class="ttdef"><b>Definition</b> PlayerSettings.h:49</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00114">PrepareReplaceStatement()</a>, and <a class="el" href="../../#l00357">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00115">PrepareReplaceStatement()</a>, and <a class="el" href="../../#l00358">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -352,26 +352,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   97</span>    {</div>
-<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a>))</div>
-<div class="line"><span class="lineno">   99</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> settings = <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a070b072e62079e512137662a87d710f6">LoadPlayerSettings</a>(playerLowGuid, source);</div>
-<div class="line"><span class="lineno">  102</span>        <span class="keywordtype">size_t</span> <span class="keyword">const</span> requiredSize = <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(index) + 1;</div>
-<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">if</span> (settings.size() &lt; requiredSize)</div>
-<div class="line"><span class="lineno">  104</span>            settings.resize(requiredSize); <span class="comment">// zero-initialized PlayerSetting::value</span></div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>        settings[index].value = value;</div>
-<div class="line"><span class="lineno">  107</span> </div>
-<div class="line"><span class="lineno">  108</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a0d5c2c2c4a1dede6bfb6e9fb0763b641">PlayerSettingsStore::PrepareReplaceStatement</a>(playerLowGuid, source, settings);</div>
-<div class="line"><span class="lineno">  109</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Execute(stmt);</div>
-<div class="line"><span class="lineno">  110</span>    }</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0aae01e43352b5b919a55aed11c1bf1258"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a></div><div class="ttdeci">@ CONFIG_PLAYER_SETTINGS_ENABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:135</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:336</div></div>
-<div class="ttc" id="anamespacePlayerSettingsStore_html_a070b072e62079e512137662a87d710f6"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a070b072e62079e512137662a87d710f6">PlayerSettingsStore::LoadPlayerSettings</a></div><div class="ttdeci">static PlayerSettingVector LoadPlayerSettings(ObjectGuid::LowType playerLowGuid, std::string const &amp;source)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:72</div></div>
-<div class="ttc" id="anamespacePlayerSettingsStore_html_a0d5c2c2c4a1dede6bfb6e9fb0763b641"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a0d5c2c2c4a1dede6bfb6e9fb0763b641">PlayerSettingsStore::PrepareReplaceStatement</a></div><div class="ttdeci">CharacterDatabasePreparedStatement * PrepareReplaceStatement(ObjectGuid::LowType playerLowGuid, std::string const &amp;source, PlayerSettingVector const &amp;settings)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:114</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>    {</div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">if</span> (!<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a>))</div>
+<div class="line"><span class="lineno">  100</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>        <a class="code hl_typedef" href="../../d6/d48/PlayerSettings_8h.html#a5c88535ec12f87cc432b1c594bf05326">PlayerSettingVector</a> settings = <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a070b072e62079e512137662a87d710f6">LoadPlayerSettings</a>(playerLowGuid, source);</div>
+<div class="line"><span class="lineno">  103</span>        <span class="keywordtype">size_t</span> <span class="keyword">const</span> requiredSize = <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(index) + 1;</div>
+<div class="line"><span class="lineno">  104</span>        <span class="keywordflow">if</span> (settings.size() &lt; requiredSize)</div>
+<div class="line"><span class="lineno">  105</span>            settings.resize(requiredSize); <span class="comment">// zero-initialized PlayerSetting::value</span></div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>        settings[index].value = value;</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>        <a class="code hl_class" href="../../d7/d0f/classPreparedStatement.html">CharacterDatabasePreparedStatement</a>* stmt = <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a0d5c2c2c4a1dede6bfb6e9fb0763b641">PlayerSettingsStore::PrepareReplaceStatement</a>(playerLowGuid, source, settings);</div>
+<div class="line"><span class="lineno">  110</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Execute(stmt);</div>
+<div class="line"><span class="lineno">  111</span>    }</div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a></div><div class="ttdeci">@ CONFIG_PLAYER_SETTINGS_ENABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:135</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:334</div></div>
+<div class="ttc" id="anamespacePlayerSettingsStore_html_a070b072e62079e512137662a87d710f6"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a070b072e62079e512137662a87d710f6">PlayerSettingsStore::LoadPlayerSettings</a></div><div class="ttdeci">static PlayerSettingVector LoadPlayerSettings(ObjectGuid::LowType playerLowGuid, std::string const &amp;source)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:73</div></div>
+<div class="ttc" id="anamespacePlayerSettingsStore_html_a0d5c2c2c4a1dede6bfb6e9fb0763b641"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a0d5c2c2c4a1dede6bfb6e9fb0763b641">PlayerSettingsStore::PrepareReplaceStatement</a></div><div class="ttdeci">CharacterDatabasePreparedStatement * PrepareReplaceStatement(ObjectGuid::LowType playerLowGuid, std::string const &amp;source, PlayerSettingVector const &amp;settings)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:115</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00135">CONFIG_PLAYER_SETTINGS_ENABLED</a>, <a class="el" href="../../#l00072">LoadPlayerSettings()</a>, <a class="el" href="../../#l00114">PrepareReplaceStatement()</a>, and <a class="el" href="../../#l00336">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00135">CONFIG_PLAYER_SETTINGS_ENABLED</a>, <a class="el" href="../../#l00073">LoadPlayerSettings()</a>, <a class="el" href="../../#l00115">PrepareReplaceStatement()</a>, and <a class="el" href="../../#l00334">sWorld</a>.</p>
 
 </div>
 </div>
@@ -381,7 +381,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/dd0/namespacePlayerSettingsStore.html">PlayerSettingsStore</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,6 +35,7 @@ var classCreatureAI =
     [ "IsEscortNPC", "d5/d79/classCreatureAI.html#a5dc33b6a9106d1661b9d816558c48e62", null ],
     [ "IsInBoundary", "d5/d79/classCreatureAI.html#aded3c4896ed48811d276b356b9468b00", null ],
     [ "IsInBounds", "d5/d79/classCreatureAI.html#a39a72debf9a7ab05cd350c08eb463180", null ],
+    [ "IsRangedUnit", "d5/d79/classCreatureAI.html#a4ba03e57b7f63b9ecfa91f35011502a1", null ],
     [ "IsSummonedBy", "d5/d79/classCreatureAI.html#ae994802040dee85cb8b020d8629b9f94", null ],
     [ "JustDied", "d5/d79/classCreatureAI.html#a8c0eee7b55a8cf3cd5f99cf6fa41b00b", null ],
     [ "JustEngagedWith", "d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300", null ],

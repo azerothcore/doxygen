@@ -119,6 +119,7 @@ var classlfg_1_1LFGMgr =
     [ "UpdateRoleCheck", "d2/dbc/classlfg_1_1LFGMgr.html#a86cf02e4822d3c38fbf143846087e99f", null ],
     [ "::LFGDungeonCooldownTest", "d2/dbc/classlfg_1_1LFGMgr.html#ad2e04ea8be66a1c13054d43ae018bfbd", null ],
     [ "::LFGProposalAndRewardTest", "d2/dbc/classlfg_1_1LFGMgr.html#aa859dcb0fbf16e8aa3483bdc18f50692", null ],
+    [ "::LFGRaidBrowserAndLevelsTest", "d2/dbc/classlfg_1_1LFGMgr.html#a697528311e4475d1612a5af5f1fcf02a", null ],
     [ "LFGQueueJoinTest", "d2/dbc/classlfg_1_1LFGMgr.html#a79d0862516db7fb55d2077940b588ffb", null ],
     [ "_dungeonCooldownCleanupTimer", "d2/dbc/classlfg_1_1LFGMgr.html#a285bc67cb4ffa7b93e921d837c6bb22b", null ],
     [ "_rbBufferDeleted", "d2/dbc/classlfg_1_1LFGMgr.html#a49bb71f7f78a45906a1ba9cd64dda0f0", null ],

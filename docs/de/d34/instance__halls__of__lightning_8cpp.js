@@ -8,6 +8,7 @@ var instance__halls__of__lightning_8cpp =
       [ "SPELL_AWAKEN", "de/d34/instance__halls__of__lightning_8cpp.html#acb18ad00890035d01ae1c735f67fd0c8a76e1fd225869c359917096a4030f4799", null ]
     ] ],
     [ "AddSC_instance_halls_of_lightning", "de/d34/instance__halls__of__lightning_8cpp.html#acb5e7d848388449d05e307ed07fbcfc6", null ],
+    [ "creatureData", "de/d34/instance__halls__of__lightning_8cpp.html#a412286b689bd324fedd65ddd8dde8afb", null ],
     [ "doorData", "de/d34/instance__halls__of__lightning_8cpp.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],
     [ "gameObjectData", "de/d34/instance__halls__of__lightning_8cpp.html#a1461582839e3b7fdbb7397e5d2086e31", null ]
 ];

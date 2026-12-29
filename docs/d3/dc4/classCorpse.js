@@ -21,7 +21,7 @@ var classCorpse =
     [ "SetCellCoord", "d3/dc4/classCorpse.html#abc0a2bc92c1344f9af6b53e8ecdf70f1", null ],
     [ "_cellCoord", "d3/dc4/classCorpse.html#a0196d9ba2d908262a65ff8fa8f34b76b", null ],
     [ "loot", "d3/dc4/classCorpse.html#a7f839a667b4a10014760a0f4451298b1", null ],
-    [ "lootRecipient", "d3/dc4/classCorpse.html#a57a9b6a244d82265bd625bb465e6cc9d", null ],
+    [ "lootRecipient", "d3/dc4/classCorpse.html#abd4fc21b92d048455fa4d1d3cc37dc29", null ],
     [ "m_time", "d3/dc4/classCorpse.html#a97122518c52f502e7c38753805d76472", null ],
     [ "m_type", "d3/dc4/classCorpse.html#a6017c84645e7e633871c92786ed25838", null ]
 ];

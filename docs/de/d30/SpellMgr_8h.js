@@ -15,6 +15,7 @@ var SpellMgr_8h =
     [ "PetDefaultSpellsEntry", "d2/d00/structPetDefaultSpellsEntry.html", "d2/d00/structPetDefaultSpellsEntry" ],
     [ "SpellCooldownOverride", "d1/d1d/structSpellCooldownOverride.html", "d1/d1d/structSpellCooldownOverride" ],
     [ "SpellMgr", "da/d90/classSpellMgr.html", "da/d90/classSpellMgr" ],
+    [ "SpellMgr::SameEffectStackEntry", "d8/db4/structSpellMgr_1_1SameEffectStackEntry.html", "d8/db4/structSpellMgr_1_1SameEffectStackEntry" ],
     [ "AURA_SPELL_PROC_EX_MASK", "de/d30/SpellMgr_8h.html#a38a52b76af6f14f7d3ad3282be428da8", null ],
     [ "MELEE_BASED_TRIGGER_MASK", "de/d30/SpellMgr_8h.html#a324bcfedb9d45ed36bd7457067482db8", null ],
     [ "SPELL_GROUP_DB_RANGE_MIN", "de/d30/SpellMgr_8h.html#a0dc33f42e2cfb5fe14119c11ad2040c7", null ],

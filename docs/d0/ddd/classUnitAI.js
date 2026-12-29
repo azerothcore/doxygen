@@ -1,7 +1,7 @@
 var classUnitAI =
 [
     [ "UnitAI", "d0/ddd/classUnitAI.html#a47314b7b16464a57a8bfa010900ec032", null ],
-    [ "~UnitAI", "d0/ddd/classUnitAI.html#a3bf60ae9d2c16f842e97cba569d8ec01", null ],
+    [ "~UnitAI", "d0/ddd/classUnitAI.html#afb11f0278a414de67d18a9897dd99d3f", null ],
     [ "AttackStart", "d0/ddd/classUnitAI.html#ae120634c255d365f1567e341e2cf1feb", null ],
     [ "AttackStartCaster", "d0/ddd/classUnitAI.html#a187fc41350aa8d540512695ef2cbf73b", null ],
     [ "CanAIAttack", "d0/ddd/classUnitAI.html#a5a2ee2c8c34726e0dd7d2e7a25047690", null ],

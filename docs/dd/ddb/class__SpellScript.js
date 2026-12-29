@@ -4,7 +4,7 @@ var class__SpellScript =
     [ "EffectHook", "d0/d8c/class__SpellScript_1_1EffectHook.html", "d0/d8c/class__SpellScript_1_1EffectHook" ],
     [ "EffectNameCheck", "d5/de6/class__SpellScript_1_1EffectNameCheck.html", "d5/de6/class__SpellScript_1_1EffectNameCheck" ],
     [ "_SpellScript", "dd/ddb/class__SpellScript.html#a1094c9cbb65098fe0733ff54dce04388", null ],
-    [ "~_SpellScript", "dd/ddb/class__SpellScript.html#a6a2621e4aeda24af6ec55b9a8c461262", null ],
+    [ "~_SpellScript", "dd/ddb/class__SpellScript.html#a5dbf4746c229845d4dc9bd409fe290fe", null ],
     [ "_GetScriptName", "dd/ddb/class__SpellScript.html#ad3c16df6214a973fca3c62e4bc23f6a6", null ],
     [ "_Init", "dd/ddb/class__SpellScript.html#ae85c836ab2da173942a40b53561df1fb", null ],
     [ "_Register", "dd/ddb/class__SpellScript.html#ae22c1ed4b0e2742ee4c35de03c70d9d8", null ],

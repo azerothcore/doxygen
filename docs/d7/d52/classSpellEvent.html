@@ -167,14 +167,14 @@ Protected Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9419</span>                                   : <a class="code hl_function" href="../../d5/d22/classBasicEvent.html#a9c3cd17edab7fc410f88bb680d756975">BasicEvent</a>()</div>
-<div class="line"><span class="lineno"> 9420</span>{</div>
-<div class="line"><span class="lineno"> 9421</span>    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a> = spell;</div>
-<div class="line"><span class="lineno"> 9422</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9456</span>                                   : <a class="code hl_function" href="../../d5/d22/classBasicEvent.html#a9c3cd17edab7fc410f88bb680d756975">BasicEvent</a>()</div>
+<div class="line"><span class="lineno"> 9457</span>{</div>
+<div class="line"><span class="lineno"> 9458</span>    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a> = spell;</div>
+<div class="line"><span class="lineno"> 9459</span>}</div>
 <div class="ttc" id="aclassBasicEvent_html_a9c3cd17edab7fc410f88bb680d756975"><div class="ttname"><a href="../../d5/d22/classBasicEvent.html#a9c3cd17edab7fc410f88bb680d756975">BasicEvent::BasicEvent</a></div><div class="ttdeci">BasicEvent()=default</div></div>
-<div class="ttc" id="aclassSpellEvent_html_a22cce1d722f5086932ae3e97c58d2921"><div class="ttname"><a href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">SpellEvent::m_Spell</a></div><div class="ttdeci">Spell * m_Spell</div><div class="ttdef"><b>Definition</b> Spell.cpp:667</div></div>
+<div class="ttc" id="aclassSpellEvent_html_a22cce1d722f5086932ae3e97c58d2921"><div class="ttname"><a href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">SpellEvent::m_Spell</a></div><div class="ttdeci">Spell * m_Spell</div><div class="ttdef"><b>Definition</b> Spell.cpp:673</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00667">m_Spell</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00673">m_Spell</a>.</p>
 
 </div>
 </div>
@@ -192,32 +192,32 @@ Protected Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9425</span>{</div>
-<div class="line"><span class="lineno"> 9426</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
-<div class="line"><span class="lineno"> 9427</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">cancel</a>();</div>
-<div class="line"><span class="lineno"> 9428</span> </div>
-<div class="line"><span class="lineno"> 9429</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>())</div>
-<div class="line"><span class="lineno"> 9430</span>    {</div>
-<div class="line"><span class="lineno"> 9431</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>;</div>
-<div class="line"><span class="lineno"> 9432</span>    }</div>
-<div class="line"><span class="lineno"> 9433</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 9434</span>    {</div>
-<div class="line"><span class="lineno"> 9435</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;spells&quot;</span>, <span class="stringliteral">&quot;~SpellEvent: {} {} tried to delete non-deletable spell {}. Was not deleted, causes memory leak.&quot;</span>,</div>
-<div class="line"><span class="lineno"> 9436</span>                       (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">IsPlayer</a>() ? <span class="stringliteral">&quot;Player&quot;</span> : <span class="stringliteral">&quot;Creature&quot;</span>), <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;GetCaster()-&gt;GetGUID().<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#ac2cb308fb001c35fbaa90489ea6cf478">ToString</a>(), <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;m_spellInfo-&gt;Id);</div>
-<div class="line"><span class="lineno"> 9437</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#a5376571bbf4cdc9782683635f366f89a">ABORT</a>();</div>
-<div class="line"><span class="lineno"> 9438</span>    }</div>
-<div class="line"><span class="lineno"> 9439</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9462</span>{</div>
+<div class="line"><span class="lineno"> 9463</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
+<div class="line"><span class="lineno"> 9464</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">cancel</a>();</div>
+<div class="line"><span class="lineno"> 9465</span> </div>
+<div class="line"><span class="lineno"> 9466</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>())</div>
+<div class="line"><span class="lineno"> 9467</span>    {</div>
+<div class="line"><span class="lineno"> 9468</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>;</div>
+<div class="line"><span class="lineno"> 9469</span>    }</div>
+<div class="line"><span class="lineno"> 9470</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 9471</span>    {</div>
+<div class="line"><span class="lineno"> 9472</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;spells&quot;</span>, <span class="stringliteral">&quot;~SpellEvent: {} {} tried to delete non-deletable spell {}. Was not deleted, causes memory leak.&quot;</span>,</div>
+<div class="line"><span class="lineno"> 9473</span>                       (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">IsPlayer</a>() ? <span class="stringliteral">&quot;Player&quot;</span> : <span class="stringliteral">&quot;Creature&quot;</span>), <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;GetCaster()-&gt;GetGUID().<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#ac2cb308fb001c35fbaa90489ea6cf478">ToString</a>(), <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;m_spellInfo-&gt;Id);</div>
+<div class="line"><span class="lineno"> 9474</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#a5376571bbf4cdc9782683635f366f89a">ABORT</a>();</div>
+<div class="line"><span class="lineno"> 9475</span>    }</div>
+<div class="line"><span class="lineno"> 9476</span>}</div>
 <div class="ttc" id="aErrors_8h_html_a5376571bbf4cdc9782683635f366f89a"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#a5376571bbf4cdc9782683635f366f89a">ABORT</a></div><div class="ttdeci">#define ABORT</div><div class="ttdef"><b>Definition</b> Errors.h:76</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
 <div class="ttc" id="aSpell_8h_html_a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44"><div class="ttname"><a href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a></div><div class="ttdeci">@ SPELL_STATE_FINISHED</div><div class="ttdef"><b>Definition</b> Spell.h:243</div></div>
 <div class="ttc" id="aclassObject_html_a1b9ed00e8d7ac5fed698ef6431905296"><div class="ttname"><a href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">Object::IsPlayer</a></div><div class="ttdeci">bool IsPlayer() const</div><div class="ttdef"><b>Definition</b> Object.h:207</div></div>
-<div class="ttc" id="aclassSpell_html_a6032f8f164df1d6fc2607e4ca5c35ce5"><div class="ttname"><a href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">Spell::IsDeletable</a></div><div class="ttdeci">bool IsDeletable() const</div><div class="ttdef"><b>Definition</b> Spell.h:597</div></div>
+<div class="ttc" id="aclassSpell_html_a6032f8f164df1d6fc2607e4ca5c35ce5"><div class="ttname"><a href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">Spell::IsDeletable</a></div><div class="ttdeci">bool IsDeletable() const</div><div class="ttdef"><b>Definition</b> Spell.h:599</div></div>
 <div class="ttc" id="aclassSpell_html_a6fea183fab3cd5f8946923c3d8909f5a"><div class="ttname"><a href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">Spell::getState</a></div><div class="ttdeci">uint32 getState() const</div><div class="ttdef"><b>Definition</b> Spell.h:501</div></div>
-<div class="ttc" id="aclassSpell_html_a77ebded75e30f5242ccbd9db08dc93f6"><div class="ttname"><a href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">Spell::cancel</a></div><div class="ttdeci">void cancel(bool bySelf=false)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4070</div></div>
-<div class="ttc" id="aclassSpell_html_aa6b3f286ab915d146a2e10fcda068334"><div class="ttname"><a href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">Spell::GetCaster</a></div><div class="ttdeci">WorldObject * GetCaster() const</div><div class="ttdef"><b>Definition</b> Spell.h:614</div></div>
+<div class="ttc" id="aclassSpell_html_a77ebded75e30f5242ccbd9db08dc93f6"><div class="ttname"><a href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">Spell::cancel</a></div><div class="ttdeci">void cancel(bool bySelf=false)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4090</div></div>
+<div class="ttc" id="aclassSpell_html_aa6b3f286ab915d146a2e10fcda068334"><div class="ttname"><a href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">Spell::GetCaster</a></div><div class="ttdeci">WorldObject * GetCaster() const</div><div class="ttdef"><b>Definition</b> Spell.h:616</div></div>
 <div class="ttc" id="anamespaceAcore_html_ac2cb308fb001c35fbaa90489ea6cf478"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#ac2cb308fb001c35fbaa90489ea6cf478">Acore::ToString</a></div><div class="ttdeci">std::string ToString(Type &amp;&amp;val, Params &amp;&amp;... params)</div><div class="ttdef"><b>Definition</b> StringConvert.h:250</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l04070">Spell::cancel()</a>, <a class="el" href="../../#l00614">Spell::GetCaster()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00597">Spell::IsDeletable()</a>, <a class="el" href="../../#l00207">Object::IsPlayer()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00667">m_Spell</a>, <a class="el" href="../../#l00551">Spell::m_spellInfo</a>, <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l04090">Spell::cancel()</a>, <a class="el" href="../../#l00616">Spell::GetCaster()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00599">Spell::IsDeletable()</a>, <a class="el" href="../../#l00207">Object::IsPlayer()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00673">m_Spell</a>, <a class="el" href="../../#l00553">Spell::m_spellInfo</a>, <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
 
 </div>
 </div>
@@ -247,13 +247,13 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d22/classBasicEvent.html#a5584968148a48bd7ba072515bd489963">BasicEvent</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 9505</span>{</div>
-<div class="line"><span class="lineno"> 9506</span>    <span class="comment">// oops, the spell we try to do is aborted</span></div>
-<div class="line"><span class="lineno"> 9507</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
-<div class="line"><span class="lineno"> 9508</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">cancel</a>();</div>
-<div class="line"><span class="lineno"> 9509</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9542</span>{</div>
+<div class="line"><span class="lineno"> 9543</span>    <span class="comment">// oops, the spell we try to do is aborted</span></div>
+<div class="line"><span class="lineno"> 9544</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
+<div class="line"><span class="lineno"> 9545</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a77ebded75e30f5242ccbd9db08dc93f6">cancel</a>();</div>
+<div class="line"><span class="lineno"> 9546</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l04070">Spell::cancel()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l00667">m_Spell</a>, and <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l04090">Spell::cancel()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l00673">m_Spell</a>, and <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>.</p>
 
 </div>
 </div>
@@ -292,78 +292,78 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d22/classBasicEvent.html#a89297a10b64d01895332655122ed8ccb">BasicEvent</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 9442</span>{</div>
-<div class="line"><span class="lineno"> 9443</span>    <span class="comment">// update spell if it is not finished</span></div>
-<div class="line"><span class="lineno"> 9444</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
-<div class="line"><span class="lineno"> 9445</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">update</a>(p_time);</div>
-<div class="line"><span class="lineno"> 9446</span> </div>
-<div class="line"><span class="lineno"> 9447</span>    <span class="comment">// check spell state to process</span></div>
-<div class="line"><span class="lineno"> 9448</span>    <span class="keywordflow">switch</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>())</div>
-<div class="line"><span class="lineno"> 9449</span>    {</div>
-<div class="line"><span class="lineno"> 9450</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>:</div>
-<div class="line"><span class="lineno"> 9451</span>            {</div>
-<div class="line"><span class="lineno"> 9452</span>                <span class="comment">// spell was finished, check deletable state</span></div>
-<div class="line"><span class="lineno"> 9453</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>())</div>
-<div class="line"><span class="lineno"> 9454</span>                {</div>
-<div class="line"><span class="lineno"> 9455</span>                    <span class="comment">// check, if we do have unfinished triggered spells</span></div>
-<div class="line"><span class="lineno"> 9456</span>                    <span class="keywordflow">return</span> <span class="keyword">true</span>;                                <span class="comment">// spell is deletable, finish event</span></div>
-<div class="line"><span class="lineno"> 9457</span>                }</div>
-<div class="line"><span class="lineno"> 9458</span>                <span class="comment">// event will be re-added automatically at the end of routine)</span></div>
-<div class="line"><span class="lineno"> 9459</span>            }</div>
-<div class="line"><span class="lineno"> 9460</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 9461</span> </div>
-<div class="line"><span class="lineno"> 9462</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452">SPELL_STATE_DELAYED</a>:</div>
-<div class="line"><span class="lineno"> 9463</span>            {</div>
-<div class="line"><span class="lineno"> 9464</span>                <span class="comment">// first, check, if we have just started</span></div>
-<div class="line"><span class="lineno"> 9465</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>() != 0)</div>
-<div class="line"><span class="lineno"> 9466</span>                {</div>
-<div class="line"><span class="lineno"> 9467</span>                    {</div>
-<div class="line"><span class="lineno"> 9468</span>                        <span class="comment">// run the spell handler and think about what we can do next</span></div>
-<div class="line"><span class="lineno"> 9469</span>                        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> t_offset = e_time - <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>();</div>
-<div class="line"><span class="lineno"> 9470</span>                        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> n_offset = <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2">handle_delayed</a>(t_offset);</div>
-<div class="line"><span class="lineno"> 9471</span>                        <span class="keywordflow">if</span> (n_offset)</div>
-<div class="line"><span class="lineno"> 9472</span>                        {</div>
-<div class="line"><span class="lineno"> 9473</span>                            <span class="comment">// re-add us to the queue</span></div>
-<div class="line"><span class="lineno"> 9474</span>                            <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>() + n_offset, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno"> 9475</span>                            <span class="keywordflow">return</span> <span class="keyword">false</span>;                       <span class="comment">// event not complete</span></div>
-<div class="line"><span class="lineno"> 9476</span>                        }</div>
-<div class="line"><span class="lineno"> 9477</span>                        <span class="comment">// event complete</span></div>
-<div class="line"><span class="lineno"> 9478</span>                        <span class="comment">// finish update event will be re-added automatically at the end of routine)</span></div>
-<div class="line"><span class="lineno"> 9479</span>                    }</div>
-<div class="line"><span class="lineno"> 9480</span>                }</div>
-<div class="line"><span class="lineno"> 9481</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 9482</span>                {</div>
-<div class="line"><span class="lineno"> 9483</span>                    <span class="comment">// delaying had just started, record the moment</span></div>
-<div class="line"><span class="lineno"> 9484</span>                    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a9572cd3b12252c7c177b0f6151a1c57b">SetDelayStart</a>(e_time);</div>
-<div class="line"><span class="lineno"> 9485</span>                    <span class="comment">// re-plan the event for the delay moment</span></div>
-<div class="line"><span class="lineno"> 9486</span>                    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, e_time + <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#ad39149ba8f34185ed6c52c5782881250">GetDelayMoment</a>(), <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno"> 9487</span>                    <span class="keywordflow">return</span> <span class="keyword">false</span>;                               <span class="comment">// event not complete</span></div>
-<div class="line"><span class="lineno"> 9488</span>                }</div>
-<div class="line"><span class="lineno"> 9489</span>            }</div>
-<div class="line"><span class="lineno"> 9490</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 9491</span> </div>
-<div class="line"><span class="lineno"> 9492</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno"> 9493</span>            {</div>
-<div class="line"><span class="lineno"> 9494</span>                <span class="comment">// all other states</span></div>
+<div class="fragment"><div class="line"><span class="lineno"> 9479</span>{</div>
+<div class="line"><span class="lineno"> 9480</span>    <span class="comment">// update spell if it is not finished</span></div>
+<div class="line"><span class="lineno"> 9481</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>() != <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>)</div>
+<div class="line"><span class="lineno"> 9482</span>        <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">update</a>(p_time);</div>
+<div class="line"><span class="lineno"> 9483</span> </div>
+<div class="line"><span class="lineno"> 9484</span>    <span class="comment">// check spell state to process</span></div>
+<div class="line"><span class="lineno"> 9485</span>    <span class="keywordflow">switch</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6fea183fab3cd5f8946923c3d8909f5a">getState</a>())</div>
+<div class="line"><span class="lineno"> 9486</span>    {</div>
+<div class="line"><span class="lineno"> 9487</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa620ae87eec478ce64981cb346d628a44">SPELL_STATE_FINISHED</a>:</div>
+<div class="line"><span class="lineno"> 9488</span>            {</div>
+<div class="line"><span class="lineno"> 9489</span>                <span class="comment">// spell was finished, check deletable state</span></div>
+<div class="line"><span class="lineno"> 9490</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>())</div>
+<div class="line"><span class="lineno"> 9491</span>                {</div>
+<div class="line"><span class="lineno"> 9492</span>                    <span class="comment">// check, if we do have unfinished triggered spells</span></div>
+<div class="line"><span class="lineno"> 9493</span>                    <span class="keywordflow">return</span> <span class="keyword">true</span>;                                <span class="comment">// spell is deletable, finish event</span></div>
+<div class="line"><span class="lineno"> 9494</span>                }</div>
 <div class="line"><span class="lineno"> 9495</span>                <span class="comment">// event will be re-added automatically at the end of routine)</span></div>
-<div class="line"><span class="lineno"> 9496</span>            } <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 9497</span>    }</div>
+<div class="line"><span class="lineno"> 9496</span>            }</div>
+<div class="line"><span class="lineno"> 9497</span>            <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno"> 9498</span> </div>
-<div class="line"><span class="lineno"> 9499</span>    <span class="comment">// spell processing not complete, plan event on the next update interval</span></div>
-<div class="line"><span class="lineno"> 9500</span>    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, e_time + 1, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno"> 9501</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;                                           <span class="comment">// event not complete</span></div>
-<div class="line"><span class="lineno"> 9502</span>}</div>
+<div class="line"><span class="lineno"> 9499</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452">SPELL_STATE_DELAYED</a>:</div>
+<div class="line"><span class="lineno"> 9500</span>            {</div>
+<div class="line"><span class="lineno"> 9501</span>                <span class="comment">// first, check, if we have just started</span></div>
+<div class="line"><span class="lineno"> 9502</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>() != 0)</div>
+<div class="line"><span class="lineno"> 9503</span>                {</div>
+<div class="line"><span class="lineno"> 9504</span>                    {</div>
+<div class="line"><span class="lineno"> 9505</span>                        <span class="comment">// run the spell handler and think about what we can do next</span></div>
+<div class="line"><span class="lineno"> 9506</span>                        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> t_offset = e_time - <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>();</div>
+<div class="line"><span class="lineno"> 9507</span>                        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> n_offset = <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2">handle_delayed</a>(t_offset);</div>
+<div class="line"><span class="lineno"> 9508</span>                        <span class="keywordflow">if</span> (n_offset)</div>
+<div class="line"><span class="lineno"> 9509</span>                        {</div>
+<div class="line"><span class="lineno"> 9510</span>                            <span class="comment">// re-add us to the queue</span></div>
+<div class="line"><span class="lineno"> 9511</span>                            <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">GetDelayStart</a>() + n_offset, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno"> 9512</span>                            <span class="keywordflow">return</span> <span class="keyword">false</span>;                       <span class="comment">// event not complete</span></div>
+<div class="line"><span class="lineno"> 9513</span>                        }</div>
+<div class="line"><span class="lineno"> 9514</span>                        <span class="comment">// event complete</span></div>
+<div class="line"><span class="lineno"> 9515</span>                        <span class="comment">// finish update event will be re-added automatically at the end of routine)</span></div>
+<div class="line"><span class="lineno"> 9516</span>                    }</div>
+<div class="line"><span class="lineno"> 9517</span>                }</div>
+<div class="line"><span class="lineno"> 9518</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 9519</span>                {</div>
+<div class="line"><span class="lineno"> 9520</span>                    <span class="comment">// delaying had just started, record the moment</span></div>
+<div class="line"><span class="lineno"> 9521</span>                    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a9572cd3b12252c7c177b0f6151a1c57b">SetDelayStart</a>(e_time);</div>
+<div class="line"><span class="lineno"> 9522</span>                    <span class="comment">// re-plan the event for the delay moment</span></div>
+<div class="line"><span class="lineno"> 9523</span>                    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, e_time + <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#ad39149ba8f34185ed6c52c5782881250">GetDelayMoment</a>(), <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno"> 9524</span>                    <span class="keywordflow">return</span> <span class="keyword">false</span>;                               <span class="comment">// event not complete</span></div>
+<div class="line"><span class="lineno"> 9525</span>                }</div>
+<div class="line"><span class="lineno"> 9526</span>            }</div>
+<div class="line"><span class="lineno"> 9527</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 9528</span> </div>
+<div class="line"><span class="lineno"> 9529</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno"> 9530</span>            {</div>
+<div class="line"><span class="lineno"> 9531</span>                <span class="comment">// all other states</span></div>
+<div class="line"><span class="lineno"> 9532</span>                <span class="comment">// event will be re-added automatically at the end of routine)</span></div>
+<div class="line"><span class="lineno"> 9533</span>            } <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 9534</span>    }</div>
+<div class="line"><span class="lineno"> 9535</span> </div>
+<div class="line"><span class="lineno"> 9536</span>    <span class="comment">// spell processing not complete, plan event on the next update interval</span></div>
+<div class="line"><span class="lineno"> 9537</span>    <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#aa6b3f286ab915d146a2e10fcda068334">GetCaster</a>()-&gt;<a class="code hl_variable" href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">m_Events</a>.<a class="code hl_function" href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">AddEvent</a>(<span class="keyword">this</span>, e_time + 1, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno"> 9538</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;                                           <span class="comment">// event not complete</span></div>
+<div class="line"><span class="lineno"> 9539</span>}</div>
 <div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
 <div class="ttc" id="aSpell_8h_html_a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452"><div class="ttname"><a href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452">SPELL_STATE_DELAYED</a></div><div class="ttdeci">@ SPELL_STATE_DELAYED</div><div class="ttdef"><b>Definition</b> Spell.h:245</div></div>
 <div class="ttc" id="aclassEventProcessor_html_afd92abbbf10158540614eb615f7f2e2b"><div class="ttname"><a href="../../d2/d58/classEventProcessor.html#afd92abbbf10158540614eb615f7f2e2b">EventProcessor::AddEvent</a></div><div class="ttdeci">void AddEvent(BasicEvent *Event, uint64 e_time, bool set_addtime=true, uint8 eventGroup=0)</div><div class="ttdef"><b>Definition</b> EventProcessor.cpp:136</div></div>
-<div class="ttc" id="aclassSpell_html_a9572cd3b12252c7c177b0f6151a1c57b"><div class="ttname"><a href="../../d1/d16/classSpell.html#a9572cd3b12252c7c177b0f6151a1c57b">Spell::SetDelayStart</a></div><div class="ttdeci">void SetDelayStart(uint64 m_time)</div><div class="ttdef"><b>Definition</b> Spell.h:602</div></div>
-<div class="ttc" id="aclassSpell_html_a98e6d38fef38925272ed77fae54903b2"><div class="ttname"><a href="../../d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2">Spell::handle_delayed</a></div><div class="ttdeci">uint64 handle_delayed(uint64 t_offset)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4578</div></div>
-<div class="ttc" id="aclassSpell_html_acc435ce7ca5fc0510122e720a6aea580"><div class="ttname"><a href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">Spell::update</a></div><div class="ttdeci">void update(uint32 difftime)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4797</div></div>
-<div class="ttc" id="aclassSpell_html_acd106ca9dbe908ea1329c05d1fdbffc4"><div class="ttname"><a href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">Spell::GetDelayStart</a></div><div class="ttdeci">uint64 GetDelayStart() const</div><div class="ttdef"><b>Definition</b> Spell.h:601</div></div>
-<div class="ttc" id="aclassSpell_html_ad39149ba8f34185ed6c52c5782881250"><div class="ttname"><a href="../../d1/d16/classSpell.html#ad39149ba8f34185ed6c52c5782881250">Spell::GetDelayMoment</a></div><div class="ttdeci">uint64 GetDelayMoment() const</div><div class="ttdef"><b>Definition</b> Spell.h:603</div></div>
-<div class="ttc" id="aclassWorldObject_html_ab963446488123d34f39a32587d9720a6"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">WorldObject::m_Events</a></div><div class="ttdeci">EventProcessor m_Events</div><div class="ttdef"><b>Definition</b> Object.h:750</div></div>
+<div class="ttc" id="aclassSpell_html_a9572cd3b12252c7c177b0f6151a1c57b"><div class="ttname"><a href="../../d1/d16/classSpell.html#a9572cd3b12252c7c177b0f6151a1c57b">Spell::SetDelayStart</a></div><div class="ttdeci">void SetDelayStart(uint64 m_time)</div><div class="ttdef"><b>Definition</b> Spell.h:604</div></div>
+<div class="ttc" id="aclassSpell_html_a98e6d38fef38925272ed77fae54903b2"><div class="ttname"><a href="../../d1/d16/classSpell.html#a98e6d38fef38925272ed77fae54903b2">Spell::handle_delayed</a></div><div class="ttdeci">uint64 handle_delayed(uint64 t_offset)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4598</div></div>
+<div class="ttc" id="aclassSpell_html_acc435ce7ca5fc0510122e720a6aea580"><div class="ttname"><a href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">Spell::update</a></div><div class="ttdeci">void update(uint32 difftime)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4817</div></div>
+<div class="ttc" id="aclassSpell_html_acd106ca9dbe908ea1329c05d1fdbffc4"><div class="ttname"><a href="../../d1/d16/classSpell.html#acd106ca9dbe908ea1329c05d1fdbffc4">Spell::GetDelayStart</a></div><div class="ttdeci">uint64 GetDelayStart() const</div><div class="ttdef"><b>Definition</b> Spell.h:603</div></div>
+<div class="ttc" id="aclassSpell_html_ad39149ba8f34185ed6c52c5782881250"><div class="ttname"><a href="../../d1/d16/classSpell.html#ad39149ba8f34185ed6c52c5782881250">Spell::GetDelayMoment</a></div><div class="ttdeci">uint64 GetDelayMoment() const</div><div class="ttdef"><b>Definition</b> Spell.h:605</div></div>
+<div class="ttc" id="aclassWorldObject_html_ab963446488123d34f39a32587d9720a6"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ab963446488123d34f39a32587d9720a6">WorldObject::m_Events</a></div><div class="ttdeci">EventProcessor m_Events</div><div class="ttdef"><b>Definition</b> Object.h:752</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00136">EventProcessor::AddEvent()</a>, <a class="el" href="../../#l00614">Spell::GetCaster()</a>, <a class="el" href="../../#l00603">Spell::GetDelayMoment()</a>, <a class="el" href="../../#l00601">Spell::GetDelayStart()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l04578">Spell::handle_delayed()</a>, <a class="el" href="../../#l00597">Spell::IsDeletable()</a>, <a class="el" href="../../#l00750">WorldObject::m_Events</a>, <a class="el" href="../../#l00667">m_Spell</a>, <a class="el" href="../../#l00602">Spell::SetDelayStart()</a>, <a class="el" href="../../#l00245">SPELL_STATE_DELAYED</a>, <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>, and <a class="el" href="../../#l04797">Spell::update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00136">EventProcessor::AddEvent()</a>, <a class="el" href="../../#l00616">Spell::GetCaster()</a>, <a class="el" href="../../#l00605">Spell::GetDelayMoment()</a>, <a class="el" href="../../#l00603">Spell::GetDelayStart()</a>, <a class="el" href="../../#l00501">Spell::getState()</a>, <a class="el" href="../../#l04598">Spell::handle_delayed()</a>, <a class="el" href="../../#l00599">Spell::IsDeletable()</a>, <a class="el" href="../../#l00752">WorldObject::m_Events</a>, <a class="el" href="../../#l00673">m_Spell</a>, <a class="el" href="../../#l00604">Spell::SetDelayStart()</a>, <a class="el" href="../../#l00245">SPELL_STATE_DELAYED</a>, <a class="el" href="../../#l00243">SPELL_STATE_FINISHED</a>, and <a class="el" href="../../#l04817">Spell::update()</a>.</p>
 
 </div>
 </div>
@@ -389,11 +389,11 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  664</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  670</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00667">m_Spell</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00673">m_Spell</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01103">Spell::FindDelayedTrajectorySpell()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01119">Spell::FindDelayedTrajectorySpell()</a>.</p>
 
 </div>
 </div>
@@ -421,11 +421,11 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d22/classBasicEvent.html#a62c0483af9fd1885e779cf088a50eb02">BasicEvent</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 9512</span>{</div>
-<div class="line"><span class="lineno"> 9513</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>();</div>
-<div class="line"><span class="lineno"> 9514</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9549</span>{</div>
+<div class="line"><span class="lineno"> 9550</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d7/d52/classSpellEvent.html#a22cce1d722f5086932ae3e97c58d2921">m_Spell</a>-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a6032f8f164df1d6fc2607e4ca5c35ce5">IsDeletable</a>();</div>
+<div class="line"><span class="lineno"> 9551</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00597">Spell::IsDeletable()</a>, and <a class="el" href="../../#l00667">m_Spell</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00599">Spell::IsDeletable()</a>, and <a class="el" href="../../#l00673">m_Spell</a>.</p>
 
 </div>
 </div>
@@ -450,7 +450,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l09504">Abort()</a>, <a class="el" href="../../#l09441">Execute()</a>, <a class="el" href="../../#l00664">GetSpell()</a>, <a class="el" href="../../#l09511">IsDeletable()</a>, <a class="el" href="../../#l09419">SpellEvent()</a>, and <a class="el" href="../../#l09424">~SpellEvent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09541">Abort()</a>, <a class="el" href="../../#l09478">Execute()</a>, <a class="el" href="../../#l00670">GetSpell()</a>, <a class="el" href="../../#l09548">IsDeletable()</a>, <a class="el" href="../../#l09456">SpellEvent()</a>, and <a class="el" href="../../#l09461">~SpellEvent()</a>.</p>
 
 </div>
 </div>
@@ -463,7 +463,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d7/d52/classSpellEvent.html">SpellEvent</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:36 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

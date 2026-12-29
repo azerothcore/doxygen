@@ -116,9 +116,11 @@ $(document).ready(function(){initNavTree('dc/dcf/PartyAssignmentTest_8cpp.html',
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -129,8 +131,14 @@ $(document).ready(function(){initNavTree('dc/dcf/PartyAssignmentTest_8cpp.html',
 Functions</h2></td></tr>
 <tr class="memitem:aa9284da67ddb3cc65b442f22b49a86ab" id="r_aa9284da67ddb3cc65b442f22b49a86ab"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#aa9284da67ddb3cc65b442f22b49a86ab">TEST_F</a> (PartyAssignmentTest, MainTankAndMainAssistAllowedInFivePlayerParty)</td></tr>
 <tr class="separator:aa9284da67ddb3cc65b442f22b49a86ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a884f8349e0ba6d88dee281de9129ca90" id="r_a884f8349e0ba6d88dee281de9129ca90"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a884f8349e0ba6d88dee281de9129ca90">TEST_F</a> (PartyAssignmentTest, ReassignAndClearPersistMemberFlagRemovalToDatabase)</td></tr>
-<tr class="separator:a884f8349e0ba6d88dee281de9129ca90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affc6d01a89bcd1eaed5b6b7d188c5d36" id="r_affc6d01a89bcd1eaed5b6b7d188c5d36"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#affc6d01a89bcd1eaed5b6b7d188c5d36">TEST_F</a> (PartyAssignmentTest, MultipleMainTanksAndClearAllPersistToDatabase)</td></tr>
+<tr class="separator:affc6d01a89bcd1eaed5b6b7d188c5d36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ffc52ff54d534df65ffca7c11fb0dc5" id="r_a2ffc52ff54d534df65ffca7c11fb0dc5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a2ffc52ff54d534df65ffca7c11fb0dc5">TEST_F</a> (PartyAssignmentTest, MultipleMainAssistsAndClearAllPersistToDatabase)</td></tr>
+<tr class="separator:a2ffc52ff54d534df65ffca7c11fb0dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9af38dbcbcaf6ce8649da9bdbe5f6a57" id="r_a9af38dbcbcaf6ce8649da9bdbe5f6a57"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a9af38dbcbcaf6ce8649da9bdbe5f6a57">TEST_F</a> (PartyAssignmentTest, SwitchingBetweenMainTankAndMainAssistClearsOppositeFlag)</td></tr>
+<tr class="separator:a9af38dbcbcaf6ce8649da9bdbe5f6a57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a472f4287110e8cc62aeff442d0ef12fd" id="r_a472f4287110e8cc62aeff442d0ef12fd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a472f4287110e8cc62aeff442d0ef12fd">TEST_F</a> (PartyAssignmentTest, MultipleMainTanksAllowedInFivePlayerParty)</td></tr>
+<tr class="separator:a472f4287110e8cc62aeff442d0ef12fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6de1d0b61886995b7cb4260bfea7bf70" id="r_a6de1d0b61886995b7cb4260bfea7bf70"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a6de1d0b61886995b7cb4260bfea7bf70">TEST_F</a> (PartyAssignmentTest, AssigningTheHolderAgainWritesTheFlagOnce)</td></tr>
 <tr class="separator:a6de1d0b61886995b7cb4260bfea7bf70"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4f782039f5ed80821e6d7374e1300935" id="r_a4f782039f5ed80821e6d7374e1300935"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html#a4f782039f5ed80821e6d7374e1300935">TEST_F</a> (PartyAssignmentTest, ClearingNonHolderDoesNotStripActualMainTank)</td></tr>
@@ -140,7 +148,7 @@ Functions</h2></td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a6de1d0b61886995b7cb4260bfea7bf70" name="a6de1d0b61886995b7cb4260bfea7bf70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6de1d0b61886995b7cb4260bfea7bf70">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6de1d0b61886995b7cb4260bfea7bf70">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -164,20 +172,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
-<div class="line"><span class="lineno">  211</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91105, Leader);</div>
-<div class="line"><span class="lineno">  212</span>    grp.AddTestMember(Leader);</div>
-<div class="line"><span class="lineno">  213</span>    grp.AddTestMember(MemberA);</div>
-<div class="line"><span class="lineno">  214</span> </div>
-<div class="line"><span class="lineno">  215</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 2; ++i)</div>
-<div class="line"><span class="lineno">  216</span>    {</div>
-<div class="line"><span class="lineno">  217</span>        CountAndDrainQueuedCharacterOperations();</div>
-<div class="line"><span class="lineno">  218</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assign = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  219</span>        Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assign);</div>
-<div class="line"><span class="lineno">  220</span>        EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  221</span>        EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
-<div class="line"><span class="lineno">  222</span>    }</div>
-<div class="line"><span class="lineno">  223</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  320</span>{</div>
+<div class="line"><span class="lineno">  321</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91105, Leader);</div>
+<div class="line"><span class="lineno">  322</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  323</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  324</span> </div>
+<div class="line"><span class="lineno">  325</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 2; ++i)</div>
+<div class="line"><span class="lineno">  326</span>    {</div>
+<div class="line"><span class="lineno">  327</span>        CountAndDrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  328</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assign = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  329</span>        Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assign);</div>
+<div class="line"><span class="lineno">  330</span>        EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  331</span>        EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
+<div class="line"><span class="lineno">  332</span>    }</div>
+<div class="line"><span class="lineno">  333</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aGroup_8h_html_a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a></div><div class="ttdeci">@ GROUP_ASSIGN_MAINTANK</div><div class="ttdef"><b>Definition</b> Group.h:86</div></div>
 <div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a></div><div class="ttdeci">@ GROUPTYPE_RAID</div><div class="ttdef"><b>Definition</b> Group.h:94</div></div>
@@ -189,7 +197,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a9c70246dfd3d3252cc69f6ae5de0a576" name="a9c70246dfd3d3252cc69f6ae5de0a576"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c70246dfd3d3252cc69f6ae5de0a576">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c70246dfd3d3252cc69f6ae5de0a576">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -213,27 +221,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  247</span>{</div>
-<div class="line"><span class="lineno">  248</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918ae34858409fbfe501ddd8500da4154860">GROUPTYPE_BGRAID</a>, 91104, Leader);</div>
-<div class="line"><span class="lineno">  249</span>    grp.MarkAsBattlegroundGroup(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../df/da7/classBattleground.html">Battleground</a>*<span class="keyword">&gt;</span>(1));</div>
-<div class="line"><span class="lineno">  250</span>    grp.AddTestMember(Leader);</div>
-<div class="line"><span class="lineno">  251</span>    grp.AddTestMember(MemberA);</div>
-<div class="line"><span class="lineno">  252</span>    CountAndDrainQueuedCharacterOperations();</div>
-<div class="line"><span class="lineno">  253</span> </div>
-<div class="line"><span class="lineno">  254</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  255</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
-<div class="line"><span class="lineno">  256</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  257</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 0u);</div>
-<div class="line"><span class="lineno">  258</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  357</span>{</div>
+<div class="line"><span class="lineno">  358</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918ae34858409fbfe501ddd8500da4154860">GROUPTYPE_BGRAID</a>, 91104, Leader);</div>
+<div class="line"><span class="lineno">  359</span>    grp.MarkAsBattlegroundGroup(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../df/da7/classBattleground.html">Battleground</a>*<span class="keyword">&gt;</span>(1));</div>
+<div class="line"><span class="lineno">  360</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  361</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  362</span>    CountAndDrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  365</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
+<div class="line"><span class="lineno">  366</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  367</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  368</span> </div>
+<div class="line"><span class="lineno">  369</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearAll = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  370</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearAll);</div>
+<div class="line"><span class="lineno">  371</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  372</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  373</span>}</div>
 <div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918ae34858409fbfe501ddd8500da4154860"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918ae34858409fbfe501ddd8500da4154860">GROUPTYPE_BGRAID</a></div><div class="ttdeci">@ GROUPTYPE_BGRAID</div><div class="ttdef"><b>Definition</b> Group.h:95</div></div>
 <div class="ttc" id="aclassBattleground_html"><div class="ttname"><a href="../../df/da7/classBattleground.html">Battleground</a></div><div class="ttdef"><b>Definition</b> Battleground.h:307</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00095">GROUPTYPE_BGRAID</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00095">GROUPTYPE_BGRAID</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
 
 </div>
 </div>
 <a id="a4f782039f5ed80821e6d7374e1300935" name="a4f782039f5ed80821e6d7374e1300935"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4f782039f5ed80821e6d7374e1300935">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f782039f5ed80821e6d7374e1300935">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257,28 +271,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  228</span>{</div>
-<div class="line"><span class="lineno">  229</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91103, Leader);</div>
-<div class="line"><span class="lineno">  230</span>    grp.AddTestMember(Leader);</div>
-<div class="line"><span class="lineno">  231</span>    grp.AddTestMember(MemberA);</div>
-<div class="line"><span class="lineno">  232</span>    grp.AddTestMember(MemberB);</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  235</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
-<div class="line"><span class="lineno">  236</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, MemberB-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  239</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearB);</div>
-<div class="line"><span class="lineno">  240</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  241</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), 0u);</div>
-<div class="line"><span class="lineno">  242</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  338</span>{</div>
+<div class="line"><span class="lineno">  339</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91103, Leader);</div>
+<div class="line"><span class="lineno">  340</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  341</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  342</span>    grp.AddTestMember(MemberB);</div>
+<div class="line"><span class="lineno">  343</span> </div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  345</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
+<div class="line"><span class="lineno">  346</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, MemberB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  349</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearB);</div>
+<div class="line"><span class="lineno">  350</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  351</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  352</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00094">GROUPTYPE_RAID</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
 
 </div>
 </div>
 <a id="aa9284da67ddb3cc65b442f22b49a86ab" name="aa9284da67ddb3cc65b442f22b49a86ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa9284da67ddb3cc65b442f22b49a86ab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9284da67ddb3cc65b442f22b49a86ab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -302,26 +316,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  158</span>{</div>
-<div class="line"><span class="lineno">  159</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a>, 91101, Leader);</div>
-<div class="line"><span class="lineno">  160</span>    grp.AddTestMember(Leader);</div>
-<div class="line"><span class="lineno">  161</span>    grp.AddTestMember(MemberA);</div>
-<div class="line"><span class="lineno">  162</span>    grp.AddTestMember(MemberB);</div>
-<div class="line"><span class="lineno">  163</span> </div>
-<div class="line"><span class="lineno">  164</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignTank = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  165</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignTank);</div>
-<div class="line"><span class="lineno">  166</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  167</span> </div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignAssist = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  169</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignAssist);</div>
-<div class="line"><span class="lineno">  170</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
-<div class="line"><span class="lineno">  171</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> promoteAssistant(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4ceb6e280ff711fe3faa6dd9935272f3">CMSG_GROUP_ASSISTANT_LEADER</a>, 8 + 1);</div>
-<div class="line"><span class="lineno">  174</span>    promoteAssistant &lt;&lt; MemberA-&gt;GetGUID() &lt;&lt; <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  175</span>    Leader-&gt;GetSession()-&gt;HandleGroupAssistantLeaderOpcode(promoteAssistant);</div>
-<div class="line"><span class="lineno">  176</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()) &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a>, 0u);</div>
-<div class="line"><span class="lineno">  177</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>{</div>
+<div class="line"><span class="lineno">  178</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a>, 91101, Leader);</div>
+<div class="line"><span class="lineno">  179</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  180</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  181</span>    grp.AddTestMember(MemberB);</div>
+<div class="line"><span class="lineno">  182</span> </div>
+<div class="line"><span class="lineno">  183</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignTank = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  184</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignTank);</div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignAssist = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  188</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignAssist);</div>
+<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> promoteAssistant(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4ceb6e280ff711fe3faa6dd9935272f3">CMSG_GROUP_ASSISTANT_LEADER</a>, 8 + 1);</div>
+<div class="line"><span class="lineno">  193</span>    promoteAssistant &lt;&lt; MemberA-&gt;GetGUID() &lt;&lt; <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  194</span>    Leader-&gt;GetSession()-&gt;HandleGroupAssistantLeaderOpcode(promoteAssistant);</div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()) &amp; <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a>, 0u);</div>
+<div class="line"><span class="lineno">  196</span>}</div>
 <div class="ttc" id="aGroup_8h_html_a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a></div><div class="ttdeci">@ GROUP_ASSIGN_MAINASSIST</div><div class="ttdef"><b>Definition</b> Group.h:87</div></div>
 <div class="ttc" id="aGroup_8h_html_a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a></div><div class="ttdeci">@ GROUPTYPE_NORMAL</div><div class="ttdef"><b>Definition</b> Group.h:92</div></div>
 <div class="ttc" id="aGroup_8h_html_a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf"><div class="ttname"><a href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a></div><div class="ttdeci">@ MEMBER_FLAG_ASSISTANT</div><div class="ttdef"><b>Definition</b> Group.h:79</div></div>
@@ -332,8 +346,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a884f8349e0ba6d88dee281de9129ca90" name="a884f8349e0ba6d88dee281de9129ca90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a884f8349e0ba6d88dee281de9129ca90">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/5]</span></h2>
+<a id="a2ffc52ff54d534df65ffca7c11fb0dc5" name="a2ffc52ff54d534df65ffca7c11fb0dc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ffc52ff54d534df65ffca7c11fb0dc5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -347,7 +361,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">ReassignAndClearPersistMemberFlagRemovalToDatabase&#160;</td>
+          <td class="paramtype">MultipleMainAssistsAndClearAllPersistToDatabase&#160;</td>
           <td class="paramname">&#160;</td>
         </tr>
         <tr>
@@ -357,33 +371,201 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  182</span>{</div>
-<div class="line"><span class="lineno">  183</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91102, Leader);</div>
-<div class="line"><span class="lineno">  184</span>    grp.AddTestMember(Leader);</div>
-<div class="line"><span class="lineno">  185</span>    grp.AddTestMember(MemberA);</div>
-<div class="line"><span class="lineno">  186</span>    grp.AddTestMember(MemberB);</div>
-<div class="line"><span class="lineno">  187</span> </div>
-<div class="line"><span class="lineno">  188</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  189</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
-<div class="line"><span class="lineno">  190</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  191</span>    CountAndDrainQueuedCharacterOperations();</div>
-<div class="line"><span class="lineno">  192</span> </div>
-<div class="line"><span class="lineno">  193</span>    <span class="comment">// Reassigning to MemberB must persist both the clear on MemberA and the set on MemberB</span></div>
-<div class="line"><span class="lineno">  194</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  195</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignB);</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), 0u);</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 2u);</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>    <span class="comment">// Clearing with an empty guid must remove MemberB&#39;s flag in memory and persist that clear</span></div>
-<div class="line"><span class="lineno">  201</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearAll = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  202</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearAll);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), 0u);</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
-<div class="line"><span class="lineno">  205</span>}</div>
-<div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  238</span>{</div>
+<div class="line"><span class="lineno">  239</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91106, Leader);</div>
+<div class="line"><span class="lineno">  240</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  241</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  242</span>    grp.AddTestMember(MemberB);</div>
+<div class="line"><span class="lineno">  243</span> </div>
+<div class="line"><span class="lineno">  244</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignTank = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, Leader-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  245</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignTank);</div>
+<div class="line"><span class="lineno">  246</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignAssistA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  247</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignAssistA);</div>
+<div class="line"><span class="lineno">  248</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  249</span>    CountAndDrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignAssistB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  252</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignAssistB);</div>
+<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  254</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  255</span>    EXPECT_EQ(grp.GetTestMemberFlags(Leader-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  256</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearAllAssist = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">false</span>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  259</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearAllAssist);</div>
+<div class="line"><span class="lineno">  260</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_EQ(grp.GetTestMemberFlags(Leader-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  263</span>    QueuedCharacterOperations clearOps = DrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  264</span>    EXPECT_EQ(clearOps.Operations, 1u);</div>
+<div class="line"><span class="lineno">  265</span>    ASSERT_EQ(clearOps.TransactionSizes.size(), 1u);</div>
+<div class="line"><span class="lineno">  266</span>    EXPECT_EQ(clearOps.TransactionSizes[0], 2u);</div>
+<div class="line"><span class="lineno">  267</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00087">GROUP_ASSIGN_MAINASSIST</a>, <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00094">GROUPTYPE_RAID</a>, <a class="el" href="../../#l00081">MEMBER_FLAG_MAINASSIST</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
+
+</div>
+</div>
+<a id="a472f4287110e8cc62aeff442d0ef12fd" name="a472f4287110e8cc62aeff442d0ef12fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a472f4287110e8cc62aeff442d0ef12fd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PartyAssignmentTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MultipleMainTanksAllowedInFivePlayerParty&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
+<div class="line"><span class="lineno">  299</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71">GROUPTYPE_NORMAL</a>, 91108, Leader);</div>
+<div class="line"><span class="lineno">  300</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  301</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  302</span>    grp.AddTestMember(MemberB);</div>
+<div class="line"><span class="lineno">  303</span> </div>
+<div class="line"><span class="lineno">  304</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  305</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
+<div class="line"><span class="lineno">  306</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  307</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignB);</div>
+<div class="line"><span class="lineno">  308</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> swapA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  312</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(swapA);</div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  314</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  315</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00087">GROUP_ASSIGN_MAINASSIST</a>, <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00092">GROUPTYPE_NORMAL</a>, <a class="el" href="../../#l00081">MEMBER_FLAG_MAINASSIST</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
+
+</div>
+</div>
+<a id="affc6d01a89bcd1eaed5b6b7d188c5d36" name="affc6d01a89bcd1eaed5b6b7d188c5d36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affc6d01a89bcd1eaed5b6b7d188c5d36">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PartyAssignmentTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MultipleMainTanksAndClearAllPersistToDatabase&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  201</span>{</div>
+<div class="line"><span class="lineno">  202</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91102, Leader);</div>
+<div class="line"><span class="lineno">  203</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  204</span>    grp.AddTestMember(MemberA);</div>
+<div class="line"><span class="lineno">  205</span>    grp.AddTestMember(MemberB);</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  208</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignA);</div>
+<div class="line"><span class="lineno">  209</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  210</span>    CountAndDrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  211</span> </div>
+<div class="line"><span class="lineno">  212</span>    <span class="comment">// Assigning Main Tank to MemberB keeps MemberA as Main Tank and writes only MemberB&#39;s row</span></div>
+<div class="line"><span class="lineno">  213</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignB = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberB-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  214</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignB);</div>
+<div class="line"><span class="lineno">  215</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  216</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    <span class="comment">// Clearing with an empty guid removes Main Tank from every holder in one transaction</span></div>
+<div class="line"><span class="lineno">  220</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearAll = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  221</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearAll);</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberB-&gt;GetGUID()), 0u);</div>
+<div class="line"><span class="lineno">  224</span>    QueuedCharacterOperations clearOps = DrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  225</span>    EXPECT_EQ(clearOps.Operations, 1u);</div>
+<div class="line"><span class="lineno">  226</span>    ASSERT_EQ(clearOps.TransactionSizes.size(), 1u);</div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(clearOps.TransactionSizes[0], 2u);</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    <span class="comment">// Clearing again when no member holds Main Tank queues nothing</span></div>
+<div class="line"><span class="lineno">  230</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearNone = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">false</span>, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  231</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(clearNone);</div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 0u);</div>
+<div class="line"><span class="lineno">  233</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00094">GROUPTYPE_RAID</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
+
+</div>
+</div>
+<a id="a9af38dbcbcaf6ce8649da9bdbe5f6a57" name="a9af38dbcbcaf6ce8649da9bdbe5f6a57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9af38dbcbcaf6ce8649da9bdbe5f6a57">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PartyAssignmentTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SwitchingBetweenMainTankAndMainAssistClearsOppositeFlag&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  272</span>{</div>
+<div class="line"><span class="lineno">  273</span>    PartyAssignmentTestGroup grp(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a1d64f52216490e026252bf5be0ce72ea">GROUPTYPE_RAID</a>, 91107, Leader);</div>
+<div class="line"><span class="lineno">  274</span>    grp.AddTestMember(Leader);</div>
+<div class="line"><span class="lineno">  275</span>    grp.AddTestMember(MemberA, <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a>);</div>
+<div class="line"><span class="lineno">  276</span> </div>
+<div class="line"><span class="lineno">  277</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignTankA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  278</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignTankA);</div>
+<div class="line"><span class="lineno">  279</span>    ASSERT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a> | <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  280</span>    CountAndDrainQueuedCharacterOperations();</div>
+<div class="line"><span class="lineno">  281</span> </div>
+<div class="line"><span class="lineno">  282</span>    <span class="comment">// Switching MemberA to Main Assist clears Main Tank on MemberA without clearing Assistant</span></div>
+<div class="line"><span class="lineno">  283</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignAssistA = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a365361d3311869df05371342f7082143">GROUP_ASSIGN_MAINASSIST</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  284</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignAssistA);</div>
+<div class="line"><span class="lineno">  285</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a> | <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda5977481471e2d61bda65201ddf3db54a">MEMBER_FLAG_MAINASSIST</a>));</div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
+<div class="line"><span class="lineno">  287</span> </div>
+<div class="line"><span class="lineno">  288</span>    <span class="comment">// Switching MemberA back to Main Tank clears Main Assist on MemberA without clearing Assistant</span></div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> assignTankAgain = MakePartyAssignment(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a265440bc60acb489a6d25239d788b783a81801fe8320b2182ad7c70d0d028d192">GROUP_ASSIGN_MAINTANK</a>, <span class="keyword">true</span>, MemberA-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  290</span>    Leader-&gt;GetSession()-&gt;HandlePartyAssignmentOpcode(assignTankAgain);</div>
+<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(grp.GetTestMemberFlags(MemberA-&gt;GetGUID()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bda0b79d2026cebf021e0df83bf82e1e3bf">MEMBER_FLAG_ASSISTANT</a> | <a class="code hl_enumvalue" href="../../de/d3d/Group_8h.html#a7199c0fc3344f944250290234c6110bdab4244bc75cc8b303dab133abe583dd7b">MEMBER_FLAG_MAINTANK</a>));</div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(CountAndDrainQueuedCharacterOperations(), 1u);</div>
+<div class="line"><span class="lineno">  293</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00087">GROUP_ASSIGN_MAINASSIST</a>, <a class="el" href="../../#l00086">GROUP_ASSIGN_MAINTANK</a>, <a class="el" href="../../#l00094">GROUPTYPE_RAID</a>, <a class="el" href="../../#l00079">MEMBER_FLAG_ASSISTANT</a>, <a class="el" href="../../#l00081">MEMBER_FLAG_MAINASSIST</a>, and <a class="el" href="../../#l00080">MEMBER_FLAG_MAINTANK</a>.</p>
 
 </div>
 </div>
@@ -393,7 +575,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../dc/dcf/PartyAssignmentTest_8cpp.html">PartyAssignmentTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

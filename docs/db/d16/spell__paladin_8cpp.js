@@ -85,7 +85,6 @@ var spell__paladin_8cpp =
       [ "SPELL_PALADIN_HOLY_POWER_SPELL_POWER", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a3a630b8ffb80a2e4bf348dee0e9d9487", null ],
       [ "SPELL_PALADIN_HOLY_POWER_MP5", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a01760921e1ce9717bb061e5840bf14d6", null ],
       [ "SPELL_PALADIN_HOLY_MENDING", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a1f2acc4593cd362743d28f0062c8556f", null ],
-      [ "SPELL_PALADIN_GLYPH_OF_DIVINITY", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2aae61f0cb04bfe858c7c382d2ed620214", null ],
       [ "SPELL_PALADIN_GLYPH_OF_DIVINITY_PROC", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a61649b6799d14ab50dffdcc455e38d75", null ],
       [ "SPELL_PALADIN_HEART_OF_THE_CRUSADER_EFF_R1", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a670e417587f7cfee2aeeaf0ae0c648c7", null ],
       [ "SPELL_PALADIN_JUDGEMENTS_OF_THE_JUST_PROC", "db/d16/spell__paladin_8cpp.html#aebd260fe2268d412cac39b40bbde60b2a70e0e24076318a420a4cad7a063ab313", null ],

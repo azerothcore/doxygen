@@ -1,7 +1,7 @@
 var classScriptObject =
 [
     [ "ScriptObject", "d8/d9a/classScriptObject.html#a494e983ccabd1d2311fe3afe0c2afbe5", null ],
-    [ "~ScriptObject", "d8/d9a/classScriptObject.html#a80c704c939f54eee6655d68509598c42", null ],
+    [ "~ScriptObject", "d8/d9a/classScriptObject.html#a3b646f2d9f8e64d537ebde3484a75bf0", null ],
     [ "checkValidity", "d8/d9a/classScriptObject.html#a585e75e34aed7aa32205daad85f8fe08", null ],
     [ "GetName", "d8/d9a/classScriptObject.html#a3f66eb7597f020167b7d75202d28b83a", null ],
     [ "GetTotalAvailableHooks", "d8/d9a/classScriptObject.html#a69ee35ec7d54226264efef558022c1c0", null ],

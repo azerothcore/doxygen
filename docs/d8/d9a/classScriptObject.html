@@ -193,8 +193,8 @@ Public Member Functions</h2></td></tr>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a494e983ccabd1d2311fe3afe0c2afbe5" id="r_a494e983ccabd1d2311fe3afe0c2afbe5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a494e983ccabd1d2311fe3afe0c2afbe5">ScriptObject</a> (char const *name, <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> totalAvailableHooks=0)</td></tr>
 <tr class="separator:a494e983ccabd1d2311fe3afe0c2afbe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a80c704c939f54eee6655d68509598c42" id="r_a80c704c939f54eee6655d68509598c42"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a80c704c939f54eee6655d68509598c42">~ScriptObject</a> ()=default</td></tr>
-<tr class="separator:a80c704c939f54eee6655d68509598c42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b646f2d9f8e64d537ebde3484a75bf0" id="r_a3b646f2d9f8e64d537ebde3484a75bf0"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d9a/classScriptObject.html#a3b646f2d9f8e64d537ebde3484a75bf0">~ScriptObject</a> ()</td></tr>
+<tr class="separator:a3b646f2d9f8e64d537ebde3484a75bf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -239,20 +239,21 @@ Friends</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   57</span>                                                                   : <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">_name</a>(std::string(name)), <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#ab9ecac7620b4319c634d7e5f30c30f49">_totalAvailableHooks</a>(totalAvailableHooks)</div>
-<div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>    }</div>
-<div class="ttc" id="aclassScriptObject_html_a90b63e382cac17922ae57fe22b84718c"><div class="ttname"><a href="../../d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">ScriptObject::_name</a></div><div class="ttdeci">const std::string _name</div><div class="ttdef"><b>Definition</b> ScriptObject.h:64</div></div>
-<div class="ttc" id="aclassScriptObject_html_ab9ecac7620b4319c634d7e5f30c30f49"><div class="ttname"><a href="../../d8/d9a/classScriptObject.html#ab9ecac7620b4319c634d7e5f30c30f49">ScriptObject::_totalAvailableHooks</a></div><div class="ttdeci">const uint16 _totalAvailableHooks</div><div class="ttdef"><b>Definition</b> ScriptObject.h:65</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   22</span>                                                                       : <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">_name</a>(name),</div>
+<div class="line"><span class="lineno">   23</span>    <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#ab9ecac7620b4319c634d7e5f30c30f49">_totalAvailableHooks</a>(totalAvailableHooks)</div>
+<div class="line"><span class="lineno">   24</span>{</div>
+<div class="line"><span class="lineno">   25</span>}</div>
+<div class="ttc" id="aclassScriptObject_html_a90b63e382cac17922ae57fe22b84718c"><div class="ttname"><a href="../../d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">ScriptObject::_name</a></div><div class="ttdeci">const std::string _name</div><div class="ttdef"><b>Definition</b> ScriptObject.h:62</div></div>
+<div class="ttc" id="aclassScriptObject_html_ab9ecac7620b4319c634d7e5f30c30f49"><div class="ttname"><a href="../../d8/d9a/classScriptObject.html#ab9ecac7620b4319c634d7e5f30c30f49">ScriptObject::_totalAvailableHooks</a></div><div class="ttdeci">const uint16 _totalAvailableHooks</div><div class="ttdef"><b>Definition</b> ScriptObject.h:63</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a80c704c939f54eee6655d68509598c42" name="a80c704c939f54eee6655d68509598c42"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80c704c939f54eee6655d68509598c42">&#9670;&#160;</a></span>~ScriptObject()</h2>
+<a id="a3b646f2d9f8e64d537ebde3484a75bf0" name="a3b646f2d9f8e64d537ebde3484a75bf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b646f2d9f8e64d537ebde3484a75bf0">&#9670;&#160;</a></span>~ScriptObject()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -261,7 +262,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual ScriptObject::~ScriptObject </td>
+          <td class="memname">ScriptObject::~ScriptObject </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -329,7 +330,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   52</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">_name</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00064">_name</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00062">_name</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00044">ScriptMgr::CreateAuraScripts()</a>, and <a class="el" href="../../#l00023">ScriptMgr::CreateSpellScripts()</a>.</p>
 
@@ -359,7 +360,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   54</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d9a/classScriptObject.html#ab9ecac7620b4319c634d7e5f30c30f49">_totalAvailableHooks</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00065">_totalAvailableHooks</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00063">_totalAvailableHooks</a>.</p>
 
 </div>
 </div>
@@ -496,8 +497,9 @@ Friends</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following file:<ul>
+<hr/>The documentation for this class was generated from the following files:<ul>
 <li>azerothcore-wotlk/src/server/game/Scripting/<a class="el" href="../../">ScriptObject.h</a></li>
+<li>azerothcore-wotlk/src/server/game/Scripting/<a class="el" href="../../">ScriptObject.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -505,7 +507,7 @@ Friends</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d9a/classScriptObject.html">ScriptObject</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:12 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -107,7 +107,11 @@ $(document).ready(function(){initNavTree('d5/d7c/classAuctionHouseSearcher.html'
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="../../d9/dcf/classAuctionHouseSearcher-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">AuctionHouseSearcher Class Reference</div></div>
@@ -116,6 +120,11 @@ $(document).ready(function(){initNavTree('d5/d7c/classAuctionHouseSearcher.html'
 
 <p><code>#include &quot;<a class="el" href="../../">AuctionHouseSearcher.h</a>&quot;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts.html">PlayerPendingSearchCounts</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:adee77153a7b9efeac149e6c951082986" id="r_adee77153a7b9efeac149e6c951082986"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#adee77153a7b9efeac149e6c951082986">AuctionHouseSearcher</a> ()</td></tr>
@@ -126,6 +135,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ac8c7b88346dc99bed5fe8d0efb28eebb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53caf3298638d325a8b9e97584296ad3" id="r_a53caf3298638d325a8b9e97584296ad3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a53caf3298638d325a8b9e97584296ad3">QueueSearchRequest</a> (<a class="el" href="../../da/d27/structAuctionSearcherRequest.html">AuctionSearcherRequest</a> *searchRequestInfo)</td></tr>
 <tr class="separator:a53caf3298638d325a8b9e97584296ad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40d1d36ed84cc5490a0a5cf94cb2dfb1" id="r_a40d1d36ed84cc5490a0a5cf94cb2dfb1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a40d1d36ed84cc5490a0a5cf94cb2dfb1">HasInFlightCapacity</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid, <a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a> requestType) const</td></tr>
+<tr class="separator:a40d1d36ed84cc5490a0a5cf94cb2dfb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a501d9b6c871235cd7be4f1116e2fa7ac" id="r_a501d9b6c871235cd7be4f1116e2fa7ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a501d9b6c871235cd7be4f1116e2fa7ac">GetInFlightCount</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid, <a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a> requestType) const</td></tr>
+<tr class="separator:a501d9b6c871235cd7be4f1116e2fa7ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4327c5f35df5cd63dd19ada75f27afb" id="r_ab4327c5f35df5cd63dd19ada75f27afb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#ab4327c5f35df5cd63dd19ada75f27afb">TryBeginGetAllQuery</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid, std::chrono::steady_clock::time_point now=std::chrono::steady_clock::now())</td></tr>
+<tr class="separator:ab4327c5f35df5cd63dd19ada75f27afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a09e01dd8840a50f6b6dd5f70ad9ec10c" id="r_a09e01dd8840a50f6b6dd5f70ad9ec10c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a09e01dd8840a50f6b6dd5f70ad9ec10c">AddAuction</a> (<a class="el" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> const *auctionEntry)</td></tr>
 <tr class="separator:a09e01dd8840a50f6b6dd5f70ad9ec10c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a145da4d009d9814a4e76fae0d02f33e4" id="r_a145da4d009d9814a4e76fae0d02f33e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a145da4d009d9814a4e76fae0d02f33e4">RemoveAuction</a> (<a class="el" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a> const *auctionEntry)</td></tr>
@@ -135,6 +150,29 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a443577cfba0af003e7e0e8834474a6c1" id="r_a443577cfba0af003e7e0e8834474a6c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a> (std::shared_ptr&lt; <a class="el" href="../../d1/d8d/structAuctionSearcherUpdate.html">AuctionSearcherUpdate</a> &gt; const auctionSearchUpdate)</td></tr>
 <tr class="separator:a443577cfba0af003e7e0e8834474a6c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a9230b0414adaaeab4b871e1bee7d45f6" id="r_a9230b0414adaaeab4b871e1bee7d45f6"><td class="memItemLeft" align="right" valign="top">static constexpr std::chrono::seconds&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a9230b0414adaaeab4b871e1bee7d45f6">GETALL_COOLDOWN</a> { 15 * 60 - 5 }</td></tr>
+<tr class="separator:a9230b0414adaaeab4b871e1bee7d45f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92d7e9195f5bdd8bf4d9b6a43ce53b01" id="r_a92d7e9195f5bdd8bf4d9b6a43ce53b01"><td class="memItemLeft" align="right" valign="top">static constexpr std::chrono::seconds&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a92d7e9195f5bdd8bf4d9b6a43ce53b01">GETALL_COOLDOWN_PRUNE_INTERVAL</a> { 60 }</td></tr>
+<tr class="separator:a92d7e9195f5bdd8bf4d9b6a43ce53b01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a835d7a58fecb7ea39eb305b0c263f708" id="r_a835d7a58fecb7ea39eb305b0c263f708"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a> = 2</td></tr>
+<tr class="separator:a835d7a58fecb7ea39eb305b0c263f708"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a5d84d9694250abf8afc7671eaaf914a7" id="r_a5d84d9694250abf8afc7671eaaf914a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a5d84d9694250abf8afc7671eaaf914a7">ReleaseInFlightRequest</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> playerGuid, <a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a> requestType)</td></tr>
+<tr class="separator:a5d84d9694250abf8afc7671eaaf914a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaaccc18e2e78216190de03447005318e" id="r_aaaccc18e2e78216190de03447005318e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#aaaccc18e2e78216190de03447005318e">PruneExpiredGetAllQueries</a> (std::chrono::steady_clock::time_point now)</td></tr>
+<tr class="separator:aaaccc18e2e78216190de03447005318e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec0260db25a7f4290ef981f8ede45756" id="r_aec0260db25a7f4290ef981f8ede45756"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#aec0260db25a7f4290ef981f8ede45756">PruneExpiredGetAllQueriesLocked</a> (std::chrono::steady_clock::time_point now)</td></tr>
+<tr class="separator:aec0260db25a7f4290ef981f8ede45756"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Static Private Member Functions</h2></td></tr>
+<tr class="memitem:a435e9de25168761fd4453dc5e9d25514" id="r_a435e9de25168761fd4453dc5e9d25514"><td class="memItemLeft" align="right" valign="top">static std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514">RequestTypeIndex</a> (<a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a> requestType)</td></tr>
+<tr class="separator:a435e9de25168761fd4453dc5e9d25514"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:ac221abeb9a760c90d6110310970e6463" id="r_ac221abeb9a760c90d6110310970e6463"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d29/classProducerConsumerQueue.html">ProducerConsumerQueue</a>&lt; <a class="el" href="../../da/d27/structAuctionSearcherRequest.html">AuctionSearcherRequest</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a></td></tr>
@@ -143,6 +181,14 @@ Private Attributes</h2></td></tr>
 <tr class="separator:a772e65025ae498b8837222ae98f49c28"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa1cedd8cb22b840599b97bf7c7df0949" id="r_aa1cedd8cb22b840599b97bf7c7df0949"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::unique_ptr&lt; <a class="el" href="../../dc/d4a/classAuctionHouseWorkerThread.html">AuctionHouseWorkerThread</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a></td></tr>
 <tr class="separator:aa1cedd8cb22b840599b97bf7c7df0949"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af61d23d7bce6d8795a4b60925dabc94a" id="r_af61d23d7bce6d8795a4b60925dabc94a"><td class="memItemLeft" align="right" valign="top">std::mutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a></td></tr>
+<tr class="separator:af61d23d7bce6d8795a4b60925dabc94a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8f8c9c2631b60169be56f5a9bf80de8" id="r_ac8f8c9c2631b60169be56f5a9bf80de8"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, <a class="el" href="../../d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts.html">PlayerPendingSearchCounts</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a></td></tr>
+<tr class="separator:ac8f8c9c2631b60169be56f5a9bf80de8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaea6d92cdfa25da0db4db041cec4c2be" id="r_aaea6d92cdfa25da0db4db041cec4c2be"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, std::chrono::steady_clock::time_point &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a></td></tr>
+<tr class="separator:aaea6d92cdfa25da0db4db041cec4c2be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4add1d2b0fe1c2d47fc462a5a2ba7ab" id="r_ac4add1d2b0fe1c2d47fc462a5a2ba7ab"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; <a class="el" href="../../da/d97/Define_8h.html#ad7a3bd3be7bd59e7fb6337fcbc956eb1">int64</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">_nextGetAllPruneTicks</a> { 0 }</td></tr>
+<tr class="separator:ac4add1d2b0fe1c2d47fc462a5a2ba7ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -160,21 +206,21 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  457</span>{</div>
-<div class="line"><span class="lineno">  458</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> workerCount = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acbf04c7b237f0ea807ec2f3b3aa88de6">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a>);</div>
-<div class="line"><span class="lineno">  459</span>    <span class="keywordtype">bool</span> <span class="keyword">const</span> sharedEntries = workerCount &gt; 1;</div>
-<div class="line"><span class="lineno">  460</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; workerCount; ++i)</div>
-<div class="line"><span class="lineno">  461</span>        <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>.push_back(</div>
-<div class="line"><span class="lineno">  462</span>            std::make_unique&lt;AuctionHouseWorkerThread&gt;(&amp;<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>, &amp;<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">_responseQueue</a>, sharedEntries));</div>
-<div class="line"><span class="lineno">  463</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  484</span>{</div>
+<div class="line"><span class="lineno">  485</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> workerCount = <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9acbf04c7b237f0ea807ec2f3b3aa88de6">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a>);</div>
+<div class="line"><span class="lineno">  486</span>    <span class="keywordtype">bool</span> <span class="keyword">const</span> sharedEntries = workerCount &gt; 1;</div>
+<div class="line"><span class="lineno">  487</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; workerCount; ++i)</div>
+<div class="line"><span class="lineno">  488</span>        <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>.push_back(</div>
+<div class="line"><span class="lineno">  489</span>            std::make_unique&lt;AuctionHouseWorkerThread&gt;(&amp;<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>, &amp;<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">_responseQueue</a>, sharedEntries));</div>
+<div class="line"><span class="lineno">  490</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acbf04c7b237f0ea807ec2f3b3aa88de6"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acbf04c7b237f0ea807ec2f3b3aa88de6">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a></div><div class="ttdeci">@ CONFIG_AUCTIONHOUSE_WORKERTHREADS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:401</div></div>
-<div class="ttc" id="aclassAuctionHouseSearcher_html_a772e65025ae498b8837222ae98f49c28"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">AuctionHouseSearcher::_responseQueue</a></div><div class="ttdeci">MPSCQueue&lt; AuctionSearcherResponse &gt; _responseQueue</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:312</div></div>
-<div class="ttc" id="aclassAuctionHouseSearcher_html_aa1cedd8cb22b840599b97bf7c7df0949"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">AuctionHouseSearcher::_workerThreads</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; AuctionHouseWorkerThread &gt; &gt; _workerThreads</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:313</div></div>
-<div class="ttc" id="aclassAuctionHouseSearcher_html_ac221abeb9a760c90d6110310970e6463"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">AuctionHouseSearcher::_requestQueue</a></div><div class="ttdeci">ProducerConsumerQueue&lt; AuctionSearcherRequest * &gt; _requestQueue</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:311</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:336</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9acbf04c7b237f0ea807ec2f3b3aa88de6"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9acbf04c7b237f0ea807ec2f3b3aa88de6">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a></div><div class="ttdeci">@ CONFIG_AUCTIONHOUSE_WORKERTHREADS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:401</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a772e65025ae498b8837222ae98f49c28"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">AuctionHouseSearcher::_responseQueue</a></div><div class="ttdeci">MPSCQueue&lt; AuctionSearcherResponse &gt; _responseQueue</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:341</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_aa1cedd8cb22b840599b97bf7c7df0949"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">AuctionHouseSearcher::_workerThreads</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; AuctionHouseWorkerThread &gt; &gt; _workerThreads</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:342</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_ac221abeb9a760c90d6110310970e6463"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">AuctionHouseSearcher::_requestQueue</a></div><div class="ttdeci">ProducerConsumerQueue&lt; AuctionSearcherRequest * &gt; _requestQueue</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:340</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:334</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00311">_requestQueue</a>, <a class="el" href="../../#l00312">_responseQueue</a>, <a class="el" href="../../#l00313">_workerThreads</a>, <a class="el" href="../../#l00401">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a>, and <a class="el" href="../../#l00336">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00340">_requestQueue</a>, <a class="el" href="../../#l00341">_responseQueue</a>, <a class="el" href="../../#l00342">_workerThreads</a>, <a class="el" href="../../#l00401">CONFIG_AUCTIONHOUSE_WORKERTHREADS</a>, and <a class="el" href="../../#l00334">sWorld</a>.</p>
 
 </div>
 </div>
@@ -192,15 +238,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  466</span>{</div>
-<div class="line"><span class="lineno">  467</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>.<a class="code hl_function" href="../../d7/d29/classProducerConsumerQueue.html#a7e9de516e77945411ad4f8bfa161489d">Cancel</a>();</div>
-<div class="line"><span class="lineno">  468</span>    <span class="keywordflow">for</span> (std::unique_ptr&lt;AuctionHouseWorkerThread&gt; <span class="keyword">const</span>&amp; workerThread : <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>)</div>
-<div class="line"><span class="lineno">  469</span>        workerThread-&gt;<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a11a755d598c0c417f9a36758c3da7481">Stop</a>();</div>
-<div class="line"><span class="lineno">  470</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  493</span>{</div>
+<div class="line"><span class="lineno">  494</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>.<a class="code hl_function" href="../../d7/d29/classProducerConsumerQueue.html#a7e9de516e77945411ad4f8bfa161489d">Cancel</a>();</div>
+<div class="line"><span class="lineno">  495</span>    <span class="keywordflow">for</span> (std::unique_ptr&lt;AuctionHouseWorkerThread&gt; <span class="keyword">const</span>&amp; workerThread : <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>)</div>
+<div class="line"><span class="lineno">  496</span>        workerThread-&gt;<a class="code hl_enumvalue" href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a11a755d598c0c417f9a36758c3da7481">Stop</a>();</div>
+<div class="line"><span class="lineno">  497</span>}</div>
 <div class="ttc" id="aSocket_8h_html_a28a77649fbf17e65bca542516efff3e3a11a755d598c0c417f9a36758c3da7481"><div class="ttname"><a href="../../da/d75/Socket_8h.html#a28a77649fbf17e65bca542516efff3e3a11a755d598c0c417f9a36758c3da7481">SocketReadCallbackResult::Stop</a></div><div class="ttdeci">@ Stop</div></div>
 <div class="ttc" id="aclassProducerConsumerQueue_html_a7e9de516e77945411ad4f8bfa161489d"><div class="ttname"><a href="../../d7/d29/classProducerConsumerQueue.html#a7e9de516e77945411ad4f8bfa161489d">ProducerConsumerQueue::Cancel</a></div><div class="ttdeci">void Cancel()</div><div class="ttdef"><b>Definition</b> PCQueue.h:86</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00311">_requestQueue</a>, <a class="el" href="../../#l00313">_workerThreads</a>, and <a class="el" href="../../#l00086">ProducerConsumerQueue&lt; T &gt;::Cancel()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00340">_requestQueue</a>, <a class="el" href="../../#l00342">_workerThreads</a>, and <a class="el" href="../../#l00086">ProducerConsumerQueue&lt; T &gt;::Cancel()</a>.</p>
 
 </div>
 </div>
@@ -220,52 +266,52 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  491</span>{</div>
-<div class="line"><span class="lineno">  492</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAItem(auctionEntry-&gt;item_guid);</div>
-<div class="line"><span class="lineno">  493</span>    <span class="keywordflow">if</span> (!item)</div>
-<div class="line"><span class="lineno">  494</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  495</span> </div>
-<div class="line"><span class="lineno">  496</span>    <span class="comment">// SearchableAuctionEntry is a shared_ptr as it will be shared among all the worker threads and needs to be self-managed</span></div>
-<div class="line"><span class="lineno">  497</span>    std::shared_ptr&lt;SearchableAuctionEntry&gt; searchableAuctionEntry = std::make_shared&lt;SearchableAuctionEntry&gt;();</div>
-<div class="line"><span class="lineno">  498</span>    searchableAuctionEntry-&gt;Id = auctionEntry-&gt;Id;</div>
-<div class="line"><span class="lineno">  499</span> </div>
-<div class="line"><span class="lineno">  500</span>    <span class="comment">// Auction info</span></div>
-<div class="line"><span class="lineno">  501</span>    searchableAuctionEntry-&gt;ownerGuid = auctionEntry-&gt;owner;</div>
-<div class="line"><span class="lineno">  502</span>    <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;GetCharacterNameByGuid(auctionEntry-&gt;owner, searchableAuctionEntry-&gt;ownerName);</div>
-<div class="line"><span class="lineno">  503</span>    searchableAuctionEntry-&gt;startbid = auctionEntry-&gt;startbid;</div>
-<div class="line"><span class="lineno">  504</span>    searchableAuctionEntry-&gt;buyout = auctionEntry-&gt;buyout;</div>
-<div class="line"><span class="lineno">  505</span>    searchableAuctionEntry-&gt;expire_time = auctionEntry-&gt;expire_time;</div>
-<div class="line"><span class="lineno">  506</span>    searchableAuctionEntry-&gt;listFaction = auctionEntry-&gt;GetFactionId();</div>
-<div class="line"><span class="lineno">  507</span>    searchableAuctionEntry-&gt;bid = auctionEntry-&gt;bid;</div>
-<div class="line"><span class="lineno">  508</span>    searchableAuctionEntry-&gt;bidderGuid = auctionEntry-&gt;bidder;</div>
-<div class="line"><span class="lineno">  509</span> </div>
-<div class="line"><span class="lineno">  510</span>    <span class="comment">// Item info</span></div>
-<div class="line"><span class="lineno">  511</span>    searchableAuctionEntry-&gt;item.entry = item-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>();</div>
-<div class="line"><span class="lineno">  512</span> </div>
-<div class="line"><span class="lineno">  513</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593ac7ba72f08837b002efcd372d5ac6b4d0">MAX_INSPECTED_ENCHANTMENT_SLOT</a>; ++i)</div>
-<div class="line"><span class="lineno">  514</span>    {</div>
-<div class="line"><span class="lineno">  515</span>        searchableAuctionEntry-&gt;item.enchants[i].id = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
-<div class="line"><span class="lineno">  516</span>        searchableAuctionEntry-&gt;item.enchants[i].duration = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a40dc439415bfb4cafb9ac302a48fd578">GetEnchantmentDuration</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
-<div class="line"><span class="lineno">  517</span>        searchableAuctionEntry-&gt;item.enchants[i].charges = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ac27e7947dd9a6da1aca668d555b2184a">GetEnchantmentCharges</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
-<div class="line"><span class="lineno">  518</span>    }</div>
-<div class="line"><span class="lineno">  519</span> </div>
-<div class="line"><span class="lineno">  520</span>    searchableAuctionEntry-&gt;item.randomPropertyId = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a546cdd184abbcd798980164f34a939c4">GetItemRandomPropertyId</a>();</div>
-<div class="line"><span class="lineno">  521</span>    searchableAuctionEntry-&gt;item.suffixFactor = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65c26e0c034e413eef2c7a2f83aab7c8">GetItemSuffixFactor</a>();</div>
-<div class="line"><span class="lineno">  522</span>    searchableAuctionEntry-&gt;item.count = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>();</div>
-<div class="line"><span class="lineno">  523</span>    searchableAuctionEntry-&gt;item.spellCharges = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a345485448a4b18c8ef2e8805f16ce458">GetSpellCharges</a>();</div>
-<div class="line"><span class="lineno">  524</span>    searchableAuctionEntry-&gt;item.itemTemplate = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a55223032f2942a6f46b10053afe8c73c">GetTemplate</a>();</div>
-<div class="line"><span class="lineno">  525</span> </div>
-<div class="line"><span class="lineno">  526</span>    searchableAuctionEntry-&gt;SetItemNames();</div>
-<div class="line"><span class="lineno">  527</span> </div>
-<div class="line"><span class="lineno">  528</span>    <span class="comment">// Let the worker threads know we have a new auction</span></div>
-<div class="line"><span class="lineno">  529</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchAdd&gt;(searchableAuctionEntry));</div>
-<div class="line"><span class="lineno">  530</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  634</span>{</div>
+<div class="line"><span class="lineno">  635</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAItem(auctionEntry-&gt;item_guid);</div>
+<div class="line"><span class="lineno">  636</span>    <span class="keywordflow">if</span> (!item)</div>
+<div class="line"><span class="lineno">  637</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  638</span> </div>
+<div class="line"><span class="lineno">  639</span>    <span class="comment">// SearchableAuctionEntry is a shared_ptr as it will be shared among all the worker threads and needs to be self-managed</span></div>
+<div class="line"><span class="lineno">  640</span>    std::shared_ptr&lt;SearchableAuctionEntry&gt; searchableAuctionEntry = std::make_shared&lt;SearchableAuctionEntry&gt;();</div>
+<div class="line"><span class="lineno">  641</span>    searchableAuctionEntry-&gt;Id = auctionEntry-&gt;Id;</div>
+<div class="line"><span class="lineno">  642</span> </div>
+<div class="line"><span class="lineno">  643</span>    <span class="comment">// Auction info</span></div>
+<div class="line"><span class="lineno">  644</span>    searchableAuctionEntry-&gt;ownerGuid = auctionEntry-&gt;owner;</div>
+<div class="line"><span class="lineno">  645</span>    <a class="code hl_define" href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a>-&gt;GetCharacterNameByGuid(auctionEntry-&gt;owner, searchableAuctionEntry-&gt;ownerName);</div>
+<div class="line"><span class="lineno">  646</span>    searchableAuctionEntry-&gt;startbid = auctionEntry-&gt;startbid;</div>
+<div class="line"><span class="lineno">  647</span>    searchableAuctionEntry-&gt;buyout = auctionEntry-&gt;buyout;</div>
+<div class="line"><span class="lineno">  648</span>    searchableAuctionEntry-&gt;expire_time = auctionEntry-&gt;expire_time;</div>
+<div class="line"><span class="lineno">  649</span>    searchableAuctionEntry-&gt;listFaction = auctionEntry-&gt;GetFactionId();</div>
+<div class="line"><span class="lineno">  650</span>    searchableAuctionEntry-&gt;bid = auctionEntry-&gt;bid;</div>
+<div class="line"><span class="lineno">  651</span>    searchableAuctionEntry-&gt;bidderGuid = auctionEntry-&gt;bidder;</div>
+<div class="line"><span class="lineno">  652</span> </div>
+<div class="line"><span class="lineno">  653</span>    <span class="comment">// Item info</span></div>
+<div class="line"><span class="lineno">  654</span>    searchableAuctionEntry-&gt;item.entry = item-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>();</div>
+<div class="line"><span class="lineno">  655</span> </div>
+<div class="line"><span class="lineno">  656</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593ac7ba72f08837b002efcd372d5ac6b4d0">MAX_INSPECTED_ENCHANTMENT_SLOT</a>; ++i)</div>
+<div class="line"><span class="lineno">  657</span>    {</div>
+<div class="line"><span class="lineno">  658</span>        searchableAuctionEntry-&gt;item.enchants[i].id = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
+<div class="line"><span class="lineno">  659</span>        searchableAuctionEntry-&gt;item.enchants[i].duration = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a40dc439415bfb4cafb9ac302a48fd578">GetEnchantmentDuration</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
+<div class="line"><span class="lineno">  660</span>        searchableAuctionEntry-&gt;item.enchants[i].charges = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ac27e7947dd9a6da1aca668d555b2184a">GetEnchantmentCharges</a>(<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a>(i));</div>
+<div class="line"><span class="lineno">  661</span>    }</div>
+<div class="line"><span class="lineno">  662</span> </div>
+<div class="line"><span class="lineno">  663</span>    searchableAuctionEntry-&gt;item.randomPropertyId = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a546cdd184abbcd798980164f34a939c4">GetItemRandomPropertyId</a>();</div>
+<div class="line"><span class="lineno">  664</span>    searchableAuctionEntry-&gt;item.suffixFactor = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65c26e0c034e413eef2c7a2f83aab7c8">GetItemSuffixFactor</a>();</div>
+<div class="line"><span class="lineno">  665</span>    searchableAuctionEntry-&gt;item.count = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>();</div>
+<div class="line"><span class="lineno">  666</span>    searchableAuctionEntry-&gt;item.spellCharges = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a345485448a4b18c8ef2e8805f16ce458">GetSpellCharges</a>();</div>
+<div class="line"><span class="lineno">  667</span>    searchableAuctionEntry-&gt;item.itemTemplate = item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a55223032f2942a6f46b10053afe8c73c">GetTemplate</a>();</div>
+<div class="line"><span class="lineno">  668</span> </div>
+<div class="line"><span class="lineno">  669</span>    searchableAuctionEntry-&gt;SetItemNames();</div>
+<div class="line"><span class="lineno">  670</span> </div>
+<div class="line"><span class="lineno">  671</span>    <span class="comment">// Let the worker threads know we have a new auction</span></div>
+<div class="line"><span class="lineno">  672</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchAdd&gt;(searchableAuctionEntry));</div>
+<div class="line"><span class="lineno">  673</span>}</div>
 <div class="ttc" id="aAuctionHouseMgr_8h_html_ac3e168154709326e99ab24a7d1395906"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a></div><div class="ttdeci">#define sAuctionMgr</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:251</div></div>
 <div class="ttc" id="aCharacterCache_8h_html_a7a32c898b33d6163d83a32f46d58517c"><div class="ttname"><a href="../../d2/de0/CharacterCache_8h.html#a7a32c898b33d6163d83a32f46d58517c">sCharacterCache</a></div><div class="ttdeci">#define sCharacterCache</div><div class="ttdef"><b>Definition</b> CharacterCache.h:93</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593">EnchantmentSlot</a></div><div class="ttdeci">EnchantmentSlot</div><div class="ttdef"><b>Definition</b> Item.h:169</div></div>
 <div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593ac7ba72f08837b002efcd372d5ac6b4d0"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593ac7ba72f08837b002efcd372d5ac6b4d0">MAX_INSPECTED_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ MAX_INSPECTED_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:177</div></div>
-<div class="ttc" id="aclassAuctionHouseSearcher_html_a443577cfba0af003e7e0e8834474a6c1"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">AuctionHouseSearcher::NotifyAllWorkers</a></div><div class="ttdeci">void NotifyAllWorkers(std::shared_ptr&lt; AuctionSearcherUpdate &gt; const auctionSearchUpdate)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:544</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a443577cfba0af003e7e0e8834474a6c1"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">AuctionHouseSearcher::NotifyAllWorkers</a></div><div class="ttdeci">void NotifyAllWorkers(std::shared_ptr&lt; AuctionSearcherUpdate &gt; const auctionSearchUpdate)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:687</div></div>
 <div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
 <div class="ttc" id="aclassItem_html_a3101b3bc0f7feae75e77130da5f3b9a5"><div class="ttname"><a href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">Item::GetEnchantmentId</a></div><div class="ttdeci">uint32 GetEnchantmentId(EnchantmentSlot slot) const</div><div class="ttdef"><b>Definition</b> Item.h:305</div></div>
 <div class="ttc" id="aclassItem_html_a345485448a4b18c8ef2e8805f16ce458"><div class="ttname"><a href="../../d0/dae/classItem.html#a345485448a4b18c8ef2e8805f16ce458">Item::GetSpellCharges</a></div><div class="ttdeci">int32 GetSpellCharges(uint8 index=0) const</div><div class="ttdef"><b>Definition</b> Item.h:319</div></div>
@@ -277,7 +323,91 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassItem_html_acfce1d883f464dc73696f17c62d5ba5c"><div class="ttname"><a href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">Item::GetCount</a></div><div class="ttdeci">uint32 GetCount() const</div><div class="ttdef"><b>Definition</b> Item.h:273</div></div>
 <div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:123</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00107">AuctionEntry::bid</a>, <a class="el" href="../../#l00110">AuctionEntry::bidder</a>, <a class="el" href="../../#l00108">AuctionEntry::buyout</a>, <a class="el" href="../../#l00109">AuctionEntry::expire_time</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, <a class="el" href="../../#l00307">Item::GetEnchantmentCharges()</a>, <a class="el" href="../../#l00306">Item::GetEnchantmentDuration()</a>, <a class="el" href="../../#l00305">Item::GetEnchantmentId()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00665">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00296">Item::GetItemRandomPropertyId()</a>, <a class="el" href="../../#l00297">Item::GetItemSuffixFactor()</a>, <a class="el" href="../../#l00319">Item::GetSpellCharges()</a>, <a class="el" href="../../#l00552">Item::GetTemplate()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, <a class="el" href="../../#l00102">AuctionEntry::item_guid</a>, <a class="el" href="../../#l00177">MAX_INSPECTED_ENCHANTMENT_SLOT</a>, <a class="el" href="../../#l00544">NotifyAllWorkers()</a>, <a class="el" href="../../#l00105">AuctionEntry::owner</a>, <a class="el" href="../../#l00251">sAuctionMgr</a>, <a class="el" href="../../#l00093">sCharacterCache</a>, and <a class="el" href="../../#l00106">AuctionEntry::startbid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00107">AuctionEntry::bid</a>, <a class="el" href="../../#l00110">AuctionEntry::bidder</a>, <a class="el" href="../../#l00108">AuctionEntry::buyout</a>, <a class="el" href="../../#l00109">AuctionEntry::expire_time</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, <a class="el" href="../../#l00307">Item::GetEnchantmentCharges()</a>, <a class="el" href="../../#l00306">Item::GetEnchantmentDuration()</a>, <a class="el" href="../../#l00305">Item::GetEnchantmentId()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00667">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00296">Item::GetItemRandomPropertyId()</a>, <a class="el" href="../../#l00297">Item::GetItemSuffixFactor()</a>, <a class="el" href="../../#l00319">Item::GetSpellCharges()</a>, <a class="el" href="../../#l00552">Item::GetTemplate()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, <a class="el" href="../../#l00102">AuctionEntry::item_guid</a>, <a class="el" href="../../#l00177">MAX_INSPECTED_ENCHANTMENT_SLOT</a>, <a class="el" href="../../#l00687">NotifyAllWorkers()</a>, <a class="el" href="../../#l00105">AuctionEntry::owner</a>, <a class="el" href="../../#l00251">sAuctionMgr</a>, <a class="el" href="../../#l00093">sCharacterCache</a>, and <a class="el" href="../../#l00106">AuctionEntry::startbid</a>.</p>
+
+</div>
+</div>
+<a id="a501d9b6c871235cd7be4f1116e2fa7ac" name="a501d9b6c871235cd7be4f1116e2fa7ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a501d9b6c871235cd7be4f1116e2fa7ac">&#9670;&#160;</a></span>GetInFlightCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> AuctionHouseSearcher::GetInFlightCount </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a>&#160;</td>
+          <td class="paramname"><em>requestType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  527</span>{</div>
+<div class="line"><span class="lineno">  528</span>    std::size_t <span class="keyword">const</span> typeIdx = <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514">RequestTypeIndex</a>(requestType);</div>
+<div class="line"><span class="lineno">  529</span>    <span class="keywordflow">if</span> (typeIdx &gt;= 3)</div>
+<div class="line"><span class="lineno">  530</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>;</div>
+<div class="line"><span class="lineno">  531</span> </div>
+<div class="line"><span class="lineno">  532</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a>);</div>
+<div class="line"><span class="lineno">  533</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>.find(playerGuid);</div>
+<div class="line"><span class="lineno">  534</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>.end())</div>
+<div class="line"><span class="lineno">  535</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  536</span> </div>
+<div class="line"><span class="lineno">  537</span>    <span class="keywordflow">return</span> itr-&gt;second.byType[typeIdx];</div>
+<div class="line"><span class="lineno">  538</span>}</div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a435e9de25168761fd4453dc5e9d25514"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514">AuctionHouseSearcher::RequestTypeIndex</a></div><div class="ttdeci">static std::size_t RequestTypeIndex(AuctionSearcherRequest::Type requestType)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:516</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a835d7a58fecb7ea39eb305b0c263f708"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708">AuctionHouseSearcher::MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a></div><div class="ttdeci">static constexpr uint8 MAX_IN_FLIGHT_REQUESTS_PER_TYPE</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:310</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_ac8f8c9c2631b60169be56f5a9bf80de8"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">AuctionHouseSearcher::_inFlightRequests</a></div><div class="ttdeci">std::unordered_map&lt; ObjectGuid, PlayerPendingSearchCounts &gt; _inFlightRequests</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:345</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_af61d23d7bce6d8795a4b60925dabc94a"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">AuctionHouseSearcher::_playerStateLock</a></div><div class="ttdeci">std::mutex _playerStateLock</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:344</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00345">_inFlightRequests</a>, <a class="el" href="../../#l00344">_playerStateLock</a>, <a class="el" href="../../#l00310">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>, and <a class="el" href="../../#l00516">RequestTypeIndex()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00521">HasInFlightCapacity()</a>, and <a class="el" href="../../#l00620">TEST()</a>.</p>
+
+</div>
+</div>
+<a id="a40d1d36ed84cc5490a0a5cf94cb2dfb1" name="a40d1d36ed84cc5490a0a5cf94cb2dfb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40d1d36ed84cc5490a0a5cf94cb2dfb1">&#9670;&#160;</a></span>HasInFlightCapacity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool AuctionHouseSearcher::HasInFlightCapacity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a>&#160;</td>
+          <td class="paramname"><em>requestType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  522</span>{</div>
+<div class="line"><span class="lineno">  523</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a501d9b6c871235cd7be4f1116e2fa7ac">GetInFlightCount</a>(playerGuid, requestType) &lt; <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>;</div>
+<div class="line"><span class="lineno">  524</span>}</div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a501d9b6c871235cd7be4f1116e2fa7ac"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a501d9b6c871235cd7be4f1116e2fa7ac">AuctionHouseSearcher::GetInFlightCount</a></div><div class="ttdeci">uint8 GetInFlightCount(ObjectGuid playerGuid, AuctionSearcherRequest::Type requestType) const</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:526</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00526">GetInFlightCount()</a>, and <a class="el" href="../../#l00310">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00728">WorldSession::HandleAuctionListBidderItems()</a>, <a class="el" href="../../#l00819">WorldSession::HandleAuctionListItems()</a>, <a class="el" href="../../#l00788">WorldSession::HandleAuctionListOwnerItems()</a>, and <a class="el" href="../../#l00620">TEST()</a>.</p>
 
 </div>
 </div>
@@ -296,14 +426,104 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  545</span>{</div>
-<div class="line"><span class="lineno">  546</span>    <span class="keywordflow">for</span> (std::unique_ptr&lt;AuctionHouseWorkerThread&gt; <span class="keyword">const</span>&amp; workerThread : <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>)</div>
-<div class="line"><span class="lineno">  547</span>        workerThread-&gt;AddAuctionSearchUpdateToQueue(auctionSearchUpdate);</div>
-<div class="line"><span class="lineno">  548</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  688</span>{</div>
+<div class="line"><span class="lineno">  689</span>    <span class="keywordflow">for</span> (std::unique_ptr&lt;AuctionHouseWorkerThread&gt; <span class="keyword">const</span>&amp; workerThread : <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aa1cedd8cb22b840599b97bf7c7df0949">_workerThreads</a>)</div>
+<div class="line"><span class="lineno">  690</span>        workerThread-&gt;AddAuctionSearchUpdateToQueue(auctionSearchUpdate);</div>
+<div class="line"><span class="lineno">  691</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00313">_workerThreads</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00342">_workerThreads</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00490">AddAuction()</a>, <a class="el" href="../../#l00532">RemoveAuction()</a>, and <a class="el" href="../../#l00537">UpdateBid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00633">AddAuction()</a>, <a class="el" href="../../#l00675">RemoveAuction()</a>, and <a class="el" href="../../#l00680">UpdateBid()</a>.</p>
+
+</div>
+</div>
+<a id="aaaccc18e2e78216190de03447005318e" name="aaaccc18e2e78216190de03447005318e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaccc18e2e78216190de03447005318e">&#9670;&#160;</a></span>PruneExpiredGetAllQueries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AuctionHouseSearcher::PruneExpiredGetAllQueries </td>
+          <td>(</td>
+          <td class="paramtype">std::chrono::steady_clock::time_point&#160;</td>
+          <td class="paramname"><em>now</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  560</span>{</div>
+<div class="line"><span class="lineno">  561</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad7a3bd3be7bd59e7fb6337fcbc956eb1">int64</a> <span class="keyword">const</span> nowTicks = now.time_since_epoch().count();</div>
+<div class="line"><span class="lineno">  562</span>    <span class="keywordflow">if</span> (nowTicks &lt; <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">_nextGetAllPruneTicks</a>.load(std::memory_order_relaxed))</div>
+<div class="line"><span class="lineno">  563</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a>);</div>
+<div class="line"><span class="lineno">  566</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#aec0260db25a7f4290ef981f8ede45756">PruneExpiredGetAllQueriesLocked</a>(now);</div>
+<div class="line"><span class="lineno">  567</span>}</div>
+<div class="ttc" id="aDefine_8h_html_ad7a3bd3be7bd59e7fb6337fcbc956eb1"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad7a3bd3be7bd59e7fb6337fcbc956eb1">int64</a></div><div class="ttdeci">std::int64_t int64</div><div class="ttdef"><b>Definition</b> Define.h:102</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_ac4add1d2b0fe1c2d47fc462a5a2ba7ab"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">AuctionHouseSearcher::_nextGetAllPruneTicks</a></div><div class="ttdeci">std::atomic&lt; int64 &gt; _nextGetAllPruneTicks</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:347</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_aec0260db25a7f4290ef981f8ede45756"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#aec0260db25a7f4290ef981f8ede45756">AuctionHouseSearcher::PruneExpiredGetAllQueriesLocked</a></div><div class="ttdeci">void PruneExpiredGetAllQueriesLocked(std::chrono::steady_clock::time_point now)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:569</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00347">_nextGetAllPruneTicks</a>, <a class="el" href="../../#l00344">_playerStateLock</a>, and <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00499">Update()</a>.</p>
+
+</div>
+</div>
+<a id="aec0260db25a7f4290ef981f8ede45756" name="aec0260db25a7f4290ef981f8ede45756"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec0260db25a7f4290ef981f8ede45756">&#9670;&#160;</a></span>PruneExpiredGetAllQueriesLocked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AuctionHouseSearcher::PruneExpiredGetAllQueriesLocked </td>
+          <td>(</td>
+          <td class="paramtype">std::chrono::steady_clock::time_point&#160;</td>
+          <td class="paramname"><em>now</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  570</span>{</div>
+<div class="line"><span class="lineno">  571</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad7a3bd3be7bd59e7fb6337fcbc956eb1">int64</a> <span class="keyword">const</span> nowTicks = now.time_since_epoch().count();</div>
+<div class="line"><span class="lineno">  572</span>    <span class="keywordflow">if</span> (nowTicks &lt; <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">_nextGetAllPruneTicks</a>.load(std::memory_order_relaxed))</div>
+<div class="line"><span class="lineno">  573</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  574</span> </div>
+<div class="line"><span class="lineno">  575</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">_nextGetAllPruneTicks</a>.store((now + <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a92d7e9195f5bdd8bf4d9b6a43ce53b01">GETALL_COOLDOWN_PRUNE_INTERVAL</a>).time_since_epoch().count(),</div>
+<div class="line"><span class="lineno">  576</span>        std::memory_order_relaxed);</div>
+<div class="line"><span class="lineno">  577</span> </div>
+<div class="line"><span class="lineno">  578</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.begin(); itr != <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.end();)</div>
+<div class="line"><span class="lineno">  579</span>    {</div>
+<div class="line"><span class="lineno">  580</span>        <span class="keywordflow">if</span> (now - itr-&gt;second &gt;= <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a9230b0414adaaeab4b871e1bee7d45f6">GETALL_COOLDOWN</a>)</div>
+<div class="line"><span class="lineno">  581</span>            itr = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  582</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  583</span>            ++itr;</div>
+<div class="line"><span class="lineno">  584</span>    }</div>
+<div class="line"><span class="lineno">  585</span>}</div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a9230b0414adaaeab4b871e1bee7d45f6"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a9230b0414adaaeab4b871e1bee7d45f6">AuctionHouseSearcher::GETALL_COOLDOWN</a></div><div class="ttdeci">static constexpr std::chrono::seconds GETALL_COOLDOWN</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:308</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a92d7e9195f5bdd8bf4d9b6a43ce53b01"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a92d7e9195f5bdd8bf4d9b6a43ce53b01">AuctionHouseSearcher::GETALL_COOLDOWN_PRUNE_INTERVAL</a></div><div class="ttdeci">static constexpr std::chrono::seconds GETALL_COOLDOWN_PRUNE_INTERVAL</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:309</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_aaea6d92cdfa25da0db4db041cec4c2be"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">AuctionHouseSearcher::_lastGetAllQueryTime</a></div><div class="ttdeci">std::unordered_map&lt; ObjectGuid, std::chrono::steady_clock::time_point &gt; _lastGetAllQueryTime</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:346</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00346">_lastGetAllQueryTime</a>, <a class="el" href="../../#l00347">_nextGetAllPruneTicks</a>, <a class="el" href="../../#l00308">GETALL_COOLDOWN</a>, and <a class="el" href="../../#l00309">GETALL_COOLDOWN_PRUNE_INTERVAL</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00559">PruneExpiredGetAllQueries()</a>, and <a class="el" href="../../#l00587">TryBeginGetAllQuery()</a>.</p>
 
 </div>
 </div>
@@ -322,12 +542,96 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  486</span>{</div>
-<div class="line"><span class="lineno">  487</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>.<a class="code hl_function" href="../../d7/d29/classProducerConsumerQueue.html#ac7598291c31b28aaf95408ffe017c85a">Push</a>(searchRequestInfo);</div>
-<div class="line"><span class="lineno">  488</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  606</span>{</div>
+<div class="line"><span class="lineno">  607</span>    <span class="keywordflow">if</span> (!searchRequestInfo)</div>
+<div class="line"><span class="lineno">  608</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  609</span> </div>
+<div class="line"><span class="lineno">  610</span>    std::size_t <span class="keyword">const</span> typeIdx = <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514">RequestTypeIndex</a>(searchRequestInfo-&gt;<a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">requestType</a>);</div>
+<div class="line"><span class="lineno">  611</span>    <span class="keywordflow">if</span> (typeIdx &gt;= 3)</div>
+<div class="line"><span class="lineno">  612</span>    {</div>
+<div class="line"><span class="lineno">  613</span>        <span class="keyword">delete</span> searchRequestInfo;</div>
+<div class="line"><span class="lineno">  614</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  615</span>    }</div>
+<div class="line"><span class="lineno">  616</span> </div>
+<div class="line"><span class="lineno">  617</span>    <span class="keywordflow">if</span> (searchRequestInfo-&gt;<a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">playerGuid</a>)</div>
+<div class="line"><span class="lineno">  618</span>    {</div>
+<div class="line"><span class="lineno">  619</span>        std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a>);</div>
+<div class="line"><span class="lineno">  620</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&amp; count = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>[searchRequestInfo-&gt;<a class="code hl_variable" href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">playerGuid</a>].byType[typeIdx];</div>
+<div class="line"><span class="lineno">  621</span>        <span class="keywordflow">if</span> (count &gt;= <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a835d7a58fecb7ea39eb305b0c263f708">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>)</div>
+<div class="line"><span class="lineno">  622</span>        {</div>
+<div class="line"><span class="lineno">  623</span>            <span class="keyword">delete</span> searchRequestInfo;</div>
+<div class="line"><span class="lineno">  624</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  625</span>        }</div>
+<div class="line"><span class="lineno">  626</span> </div>
+<div class="line"><span class="lineno">  627</span>        ++count;</div>
+<div class="line"><span class="lineno">  628</span>    }</div>
+<div class="line"><span class="lineno">  629</span> </div>
+<div class="line"><span class="lineno">  630</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac221abeb9a760c90d6110310970e6463">_requestQueue</a>.<a class="code hl_function" href="../../d7/d29/classProducerConsumerQueue.html#ac7598291c31b28aaf95408ffe017c85a">Push</a>(searchRequestInfo);</div>
+<div class="line"><span class="lineno">  631</span>}</div>
 <div class="ttc" id="aclassProducerConsumerQueue_html_ac7598291c31b28aaf95408ffe017c85a"><div class="ttname"><a href="../../d7/d29/classProducerConsumerQueue.html#ac7598291c31b28aaf95408ffe017c85a">ProducerConsumerQueue::Push</a></div><div class="ttdeci">void Push(T const &amp;value)</div><div class="ttdef"><b>Definition</b> PCQueue.h:39</div></div>
+<div class="ttc" id="astructAuctionSearcherRequest_html_a5fe0de9804804628345dd63f32493c9f"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#a5fe0de9804804628345dd63f32493c9f">AuctionSearcherRequest::playerGuid</a></div><div class="ttdeci">ObjectGuid playerGuid</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:163</div></div>
+<div class="ttc" id="astructAuctionSearcherRequest_html_ad7006f42aafadfa07024e1d2a278be3d"><div class="ttname"><a href="../../da/d27/structAuctionSearcherRequest.html#ad7006f42aafadfa07024e1d2a278be3d">AuctionSearcherRequest::requestType</a></div><div class="ttdeci">Type requestType</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:161</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00311">_requestQueue</a>, and <a class="el" href="../../#l00039">ProducerConsumerQueue&lt; T &gt;::Push()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00345">_inFlightRequests</a>, <a class="el" href="../../#l00344">_playerStateLock</a>, <a class="el" href="../../#l00340">_requestQueue</a>, <a class="el" href="../../#l00310">MAX_IN_FLIGHT_REQUESTS_PER_TYPE</a>, <a class="el" href="../../#l00163">AuctionSearcherRequest::playerGuid</a>, <a class="el" href="../../#l00039">ProducerConsumerQueue&lt; T &gt;::Push()</a>, <a class="el" href="../../#l00161">AuctionSearcherRequest::requestType</a>, and <a class="el" href="../../#l00516">RequestTypeIndex()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00728">WorldSession::HandleAuctionListBidderItems()</a>, <a class="el" href="../../#l00819">WorldSession::HandleAuctionListItems()</a>, <a class="el" href="../../#l00788">WorldSession::HandleAuctionListOwnerItems()</a>, and <a class="el" href="../../#l00620">TEST()</a>.</p>
+
+</div>
+</div>
+<a id="a5d84d9694250abf8afc7671eaaf914a7" name="a5d84d9694250abf8afc7671eaaf914a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d84d9694250abf8afc7671eaaf914a7">&#9670;&#160;</a></span>ReleaseInFlightRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AuctionHouseSearcher::ReleaseInFlightRequest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a>&#160;</td>
+          <td class="paramname"><em>requestType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  541</span>{</div>
+<div class="line"><span class="lineno">  542</span>    std::size_t <span class="keyword">const</span> typeIdx = <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a435e9de25168761fd4453dc5e9d25514">RequestTypeIndex</a>(requestType);</div>
+<div class="line"><span class="lineno">  543</span>    <span class="keywordflow">if</span> (typeIdx &gt;= 3)</div>
+<div class="line"><span class="lineno">  544</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  545</span> </div>
+<div class="line"><span class="lineno">  546</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a>);</div>
+<div class="line"><span class="lineno">  547</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>.find(playerGuid);</div>
+<div class="line"><span class="lineno">  548</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>.end())</div>
+<div class="line"><span class="lineno">  549</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&amp; count = itr-&gt;second.byType[typeIdx];</div>
+<div class="line"><span class="lineno">  552</span>    <span class="keywordflow">if</span> (count &gt; 0)</div>
+<div class="line"><span class="lineno">  553</span>        --count;</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>    <span class="keywordflow">if</span> (itr-&gt;second.byType[0] == 0 &amp;&amp; itr-&gt;second.byType[1] == 0 &amp;&amp; itr-&gt;second.byType[2] == 0)</div>
+<div class="line"><span class="lineno">  556</span>        <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#ac8f8c9c2631b60169be56f5a9bf80de8">_inFlightRequests</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  557</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00345">_inFlightRequests</a>, <a class="el" href="../../#l00344">_playerStateLock</a>, and <a class="el" href="../../#l00516">RequestTypeIndex()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00499">Update()</a>.</p>
 
 </div>
 </div>
@@ -346,11 +650,90 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  533</span>{</div>
-<div class="line"><span class="lineno">  534</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchRemove&gt;(auctionEntry-&gt;Id, auctionEntry-&gt;GetFactionId()));</div>
-<div class="line"><span class="lineno">  535</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  676</span>{</div>
+<div class="line"><span class="lineno">  677</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchRemove&gt;(auctionEntry-&gt;Id, auctionEntry-&gt;GetFactionId()));</div>
+<div class="line"><span class="lineno">  678</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00665">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00544">NotifyAllWorkers()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00667">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00687">NotifyAllWorkers()</a>.</p>
+
+</div>
+</div>
+<a id="a435e9de25168761fd4453dc5e9d25514" name="a435e9de25168761fd4453dc5e9d25514"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a435e9de25168761fd4453dc5e9d25514">&#9670;&#160;</a></span>RequestTypeIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t AuctionHouseSearcher::RequestTypeIndex </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d27/structAuctionSearcherRequest.html#abfb75b18c4a43f1818cd78212c668109">AuctionSearcherRequest::Type</a>&#160;</td>
+          <td class="paramname"><em>requestType</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  517</span>{</div>
+<div class="line"><span class="lineno">  518</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(requestType);</div>
+<div class="line"><span class="lineno">  519</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00526">GetInFlightCount()</a>, <a class="el" href="../../#l00605">QueueSearchRequest()</a>, and <a class="el" href="../../#l00540">ReleaseInFlightRequest()</a>.</p>
+
+</div>
+</div>
+<a id="ab4327c5f35df5cd63dd19ada75f27afb" name="ab4327c5f35df5cd63dd19ada75f27afb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4327c5f35df5cd63dd19ada75f27afb">&#9670;&#160;</a></span>TryBeginGetAllQuery()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool AuctionHouseSearcher::TryBeginGetAllQuery </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>&#160;</td>
+          <td class="paramname"><em>playerGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::chrono::steady_clock::time_point&#160;</td>
+          <td class="paramname"><em>now</em> = <code>std::chrono::steady_clock::now()</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  588</span>{</div>
+<div class="line"><span class="lineno">  589</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#af61d23d7bce6d8795a4b60925dabc94a">_playerStateLock</a>);</div>
+<div class="line"><span class="lineno">  590</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#aec0260db25a7f4290ef981f8ede45756">PruneExpiredGetAllQueriesLocked</a>(now);</div>
+<div class="line"><span class="lineno">  591</span> </div>
+<div class="line"><span class="lineno">  592</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.find(playerGuid); itr != <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.end())</div>
+<div class="line"><span class="lineno">  593</span>    {</div>
+<div class="line"><span class="lineno">  594</span>        <span class="keywordflow">if</span> (now - itr-&gt;second &lt; <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a9230b0414adaaeab4b871e1bee7d45f6">GETALL_COOLDOWN</a>)</div>
+<div class="line"><span class="lineno">  595</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  596</span> </div>
+<div class="line"><span class="lineno">  597</span>        itr-&gt;second = now;</div>
+<div class="line"><span class="lineno">  598</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  599</span>    }</div>
+<div class="line"><span class="lineno">  600</span> </div>
+<div class="line"><span class="lineno">  601</span>    <a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#aaea6d92cdfa25da0db4db041cec4c2be">_lastGetAllQueryTime</a>.emplace(playerGuid, now);</div>
+<div class="line"><span class="lineno">  602</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  603</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00346">_lastGetAllQueryTime</a>, <a class="el" href="../../#l00344">_playerStateLock</a>, <a class="el" href="../../#l00308">GETALL_COOLDOWN</a>, and <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00819">WorldSession::HandleAuctionListItems()</a>, and <a class="el" href="../../#l00595">TEST()</a>.</p>
 
 </div>
 </div>
@@ -368,27 +751,34 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  473</span>{</div>
-<div class="line"><span class="lineno">  474</span>    <a class="code hl_struct" href="../../d7/db7/structAuctionSearcherResponse.html">AuctionSearcherResponse</a>* response = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  475</span>    <span class="keywordflow">while</span> (<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">_responseQueue</a>.Dequeue(response))</div>
-<div class="line"><span class="lineno">  476</span>    {</div>
-<div class="line"><span class="lineno">  477</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#a824393dda7676d4a5268d2d7d2e9d17b">playerGuid</a>);</div>
-<div class="line"><span class="lineno">  478</span>        <span class="keywordflow">if</span> (player)</div>
-<div class="line"><span class="lineno">  479</span>            player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#ad266cc5bd8e3637534055a7564047f87">packet</a>);</div>
-<div class="line"><span class="lineno">  480</span> </div>
-<div class="line"><span class="lineno">  481</span>        <span class="keyword">delete</span> response;</div>
-<div class="line"><span class="lineno">  482</span>    }</div>
-<div class="line"><span class="lineno">  483</span>}</div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1064</div></div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6090</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  500</span>{</div>
+<div class="line"><span class="lineno">  501</span>    <a class="code hl_struct" href="../../d7/db7/structAuctionSearcherResponse.html">AuctionSearcherResponse</a>* response = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  502</span>    <span class="keywordflow">while</span> (<a class="code hl_variable" href="../../d5/d7c/classAuctionHouseSearcher.html#a772e65025ae498b8837222ae98f49c28">_responseQueue</a>.Dequeue(response))</div>
+<div class="line"><span class="lineno">  503</span>    {</div>
+<div class="line"><span class="lineno">  504</span>        <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a5d84d9694250abf8afc7671eaaf914a7">ReleaseInFlightRequest</a>(response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#a824393dda7676d4a5268d2d7d2e9d17b">playerGuid</a>, response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#a6f280bb22f0c707751385c416a0887c1">requestType</a>);</div>
+<div class="line"><span class="lineno">  505</span> </div>
+<div class="line"><span class="lineno">  506</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#a824393dda7676d4a5268d2d7d2e9d17b">playerGuid</a>);</div>
+<div class="line"><span class="lineno">  507</span>        <span class="keywordflow">if</span> (player)</div>
+<div class="line"><span class="lineno">  508</span>            player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;response-&gt;<a class="code hl_variable" href="../../d7/db7/structAuctionSearcherResponse.html#ad266cc5bd8e3637534055a7564047f87">packet</a>);</div>
+<div class="line"><span class="lineno">  509</span> </div>
+<div class="line"><span class="lineno">  510</span>        <span class="keyword">delete</span> response;</div>
+<div class="line"><span class="lineno">  511</span>    }</div>
+<div class="line"><span class="lineno">  512</span> </div>
+<div class="line"><span class="lineno">  513</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#aaaccc18e2e78216190de03447005318e">PruneExpiredGetAllQueries</a>(std::chrono::steady_clock::now());</div>
+<div class="line"><span class="lineno">  514</span>}</div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_a5d84d9694250abf8afc7671eaaf914a7"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#a5d84d9694250abf8afc7671eaaf914a7">AuctionHouseSearcher::ReleaseInFlightRequest</a></div><div class="ttdeci">void ReleaseInFlightRequest(ObjectGuid playerGuid, AuctionSearcherRequest::Type requestType)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:540</div></div>
+<div class="ttc" id="aclassAuctionHouseSearcher_html_aaaccc18e2e78216190de03447005318e"><div class="ttname"><a href="../../d5/d7c/classAuctionHouseSearcher.html#aaaccc18e2e78216190de03447005318e">AuctionHouseSearcher::PruneExpiredGetAllQueries</a></div><div class="ttdeci">void PruneExpiredGetAllQueries(std::chrono::steady_clock::time_point now)</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.cpp:559</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1070</div></div>
+<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6108</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a354f7e7aaf4b12d6ad8fe8ef6291eaa0"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a></div><div class="ttdeci">Player * FindConnectedPlayer(ObjectGuid const guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:277</div></div>
-<div class="ttc" id="astructAuctionSearcherResponse_html"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html">AuctionSearcherResponse</a></div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:186</div></div>
-<div class="ttc" id="astructAuctionSearcherResponse_html_a824393dda7676d4a5268d2d7d2e9d17b"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html#a824393dda7676d4a5268d2d7d2e9d17b">AuctionSearcherResponse::playerGuid</a></div><div class="ttdeci">ObjectGuid playerGuid</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:187</div></div>
-<div class="ttc" id="astructAuctionSearcherResponse_html_ad266cc5bd8e3637534055a7564047f87"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html#ad266cc5bd8e3637534055a7564047f87">AuctionSearcherResponse::packet</a></div><div class="ttdeci">WorldPacket packet</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:188</div></div>
+<div class="ttc" id="astructAuctionSearcherResponse_html"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html">AuctionSearcherResponse</a></div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:195</div></div>
+<div class="ttc" id="astructAuctionSearcherResponse_html_a6f280bb22f0c707751385c416a0887c1"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html#a6f280bb22f0c707751385c416a0887c1">AuctionSearcherResponse::requestType</a></div><div class="ttdeci">AuctionSearcherRequest::Type requestType</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:197</div></div>
+<div class="ttc" id="astructAuctionSearcherResponse_html_a824393dda7676d4a5268d2d7d2e9d17b"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html#a824393dda7676d4a5268d2d7d2e9d17b">AuctionSearcherResponse::playerGuid</a></div><div class="ttdeci">ObjectGuid playerGuid</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:196</div></div>
+<div class="ttc" id="astructAuctionSearcherResponse_html_ad266cc5bd8e3637534055a7564047f87"><div class="ttname"><a href="../../d7/db7/structAuctionSearcherResponse.html#ad266cc5bd8e3637534055a7564047f87">AuctionSearcherResponse::packet</a></div><div class="ttdeci">WorldPacket packet</div><div class="ttdef"><b>Definition</b> AuctionHouseSearcher.h:198</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00312">_responseQueue</a>, <a class="el" href="../../#l00277">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00188">AuctionSearcherResponse::packet</a>, <a class="el" href="../../#l00187">AuctionSearcherResponse::playerGuid</a>, and <a class="el" href="../../#l06090">Player::SendDirectMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00341">_responseQueue</a>, <a class="el" href="../../#l00277">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00198">AuctionSearcherResponse::packet</a>, <a class="el" href="../../#l00196">AuctionSearcherResponse::playerGuid</a>, <a class="el" href="../../#l00559">PruneExpiredGetAllQueries()</a>, <a class="el" href="../../#l00540">ReleaseInFlightRequest()</a>, <a class="el" href="../../#l00197">AuctionSearcherResponse::requestType</a>, and <a class="el" href="../../#l06108">Player::SendDirectMessage()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00443">AuctionHouseMgr::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00620">TEST()</a>, and <a class="el" href="../../#l00445">AuctionHouseMgr::Update()</a>.</p>
 
 </div>
 </div>
@@ -407,17 +797,114 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  538</span>{</div>
-<div class="line"><span class="lineno">  539</span>    <span class="comment">// Notify all workers so every worker keeps its bidder secondary index and copy-on-write bid fields in sync.</span></div>
-<div class="line"><span class="lineno">  540</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchUpdateBid&gt;(auctionEntry-&gt;Id, auctionEntry-&gt;GetFactionId(),</div>
-<div class="line"><span class="lineno">  541</span>        auctionEntry-&gt;bid, auctionEntry-&gt;bidder));</div>
-<div class="line"><span class="lineno">  542</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  681</span>{</div>
+<div class="line"><span class="lineno">  682</span>    <span class="comment">// Notify all workers so every worker keeps its bidder secondary index and copy-on-write bid fields in sync.</span></div>
+<div class="line"><span class="lineno">  683</span>    <a class="code hl_function" href="../../d5/d7c/classAuctionHouseSearcher.html#a443577cfba0af003e7e0e8834474a6c1">NotifyAllWorkers</a>(std::make_shared&lt;AuctionSearchUpdateBid&gt;(auctionEntry-&gt;Id, auctionEntry-&gt;GetFactionId(),</div>
+<div class="line"><span class="lineno">  684</span>        auctionEntry-&gt;bid, auctionEntry-&gt;bidder));</div>
+<div class="line"><span class="lineno">  685</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00107">AuctionEntry::bid</a>, <a class="el" href="../../#l00110">AuctionEntry::bidder</a>, <a class="el" href="../../#l00665">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00544">NotifyAllWorkers()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00107">AuctionEntry::bid</a>, <a class="el" href="../../#l00110">AuctionEntry::bidder</a>, <a class="el" href="../../#l00667">AuctionEntry::GetFactionId()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, and <a class="el" href="../../#l00687">NotifyAllWorkers()</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="ac8f8c9c2631b60169be56f5a9bf80de8" name="ac8f8c9c2631b60169be56f5a9bf80de8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8f8c9c2631b60169be56f5a9bf80de8">&#9670;&#160;</a></span>_inFlightRequests</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, <a class="el" href="../../d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts.html">PlayerPendingSearchCounts</a>&gt; AuctionHouseSearcher::_inFlightRequests</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00526">GetInFlightCount()</a>, <a class="el" href="../../#l00605">QueueSearchRequest()</a>, and <a class="el" href="../../#l00540">ReleaseInFlightRequest()</a>.</p>
+
+</div>
+</div>
+<a id="aaea6d92cdfa25da0db4db041cec4c2be" name="aaea6d92cdfa25da0db4db041cec4c2be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaea6d92cdfa25da0db4db041cec4c2be">&#9670;&#160;</a></span>_lastGetAllQueryTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a>, std::chrono::steady_clock::time_point&gt; AuctionHouseSearcher::_lastGetAllQueryTime</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>, and <a class="el" href="../../#l00587">TryBeginGetAllQuery()</a>.</p>
+
+</div>
+</div>
+<a id="ac4add1d2b0fe1c2d47fc462a5a2ba7ab" name="ac4add1d2b0fe1c2d47fc462a5a2ba7ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4add1d2b0fe1c2d47fc462a5a2ba7ab">&#9670;&#160;</a></span>_nextGetAllPruneTicks</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;<a class="el" href="../../da/d97/Define_8h.html#ad7a3bd3be7bd59e7fb6337fcbc956eb1">int64</a>&gt; AuctionHouseSearcher::_nextGetAllPruneTicks { 0 }</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  347</span>{ 0 };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00559">PruneExpiredGetAllQueries()</a>, and <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>.</p>
+
+</div>
+</div>
+<a id="af61d23d7bce6d8795a4b60925dabc94a" name="af61d23d7bce6d8795a4b60925dabc94a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af61d23d7bce6d8795a4b60925dabc94a">&#9670;&#160;</a></span>_playerStateLock</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mutex AuctionHouseSearcher::_playerStateLock</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">mutable</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00526">GetInFlightCount()</a>, <a class="el" href="../../#l00559">PruneExpiredGetAllQueries()</a>, <a class="el" href="../../#l00605">QueueSearchRequest()</a>, <a class="el" href="../../#l00540">ReleaseInFlightRequest()</a>, and <a class="el" href="../../#l00587">TryBeginGetAllQuery()</a>.</p>
+
+</div>
+</div>
 <a id="ac221abeb9a760c90d6110310970e6463" name="ac221abeb9a760c90d6110310970e6463"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac221abeb9a760c90d6110310970e6463">&#9670;&#160;</a></span>_requestQueue</h2>
 
@@ -438,7 +925,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00456">AuctionHouseSearcher()</a>, <a class="el" href="../../#l00485">QueueSearchRequest()</a>, and <a class="el" href="../../#l00465">~AuctionHouseSearcher()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00483">AuctionHouseSearcher()</a>, <a class="el" href="../../#l00605">QueueSearchRequest()</a>, and <a class="el" href="../../#l00492">~AuctionHouseSearcher()</a>.</p>
 
 </div>
 </div>
@@ -462,7 +949,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00456">AuctionHouseSearcher()</a>, and <a class="el" href="../../#l00472">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00483">AuctionHouseSearcher()</a>, and <a class="el" href="../../#l00499">Update()</a>.</p>
 
 </div>
 </div>
@@ -486,7 +973,81 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00456">AuctionHouseSearcher()</a>, <a class="el" href="../../#l00544">NotifyAllWorkers()</a>, and <a class="el" href="../../#l00465">~AuctionHouseSearcher()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00483">AuctionHouseSearcher()</a>, <a class="el" href="../../#l00687">NotifyAllWorkers()</a>, and <a class="el" href="../../#l00492">~AuctionHouseSearcher()</a>.</p>
+
+</div>
+</div>
+<a id="a9230b0414adaaeab4b871e1bee7d45f6" name="a9230b0414adaaeab4b871e1bee7d45f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9230b0414adaaeab4b871e1bee7d45f6">&#9670;&#160;</a></span>GETALL_COOLDOWN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::chrono::seconds AuctionHouseSearcher::GETALL_COOLDOWN { 15 * 60 - 5 }</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  308</span>{ 15 * 60 - 5 };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>, <a class="el" href="../../#l00595">TEST()</a>, and <a class="el" href="../../#l00587">TryBeginGetAllQuery()</a>.</p>
+
+</div>
+</div>
+<a id="a92d7e9195f5bdd8bf4d9b6a43ce53b01" name="a92d7e9195f5bdd8bf4d9b6a43ce53b01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92d7e9195f5bdd8bf4d9b6a43ce53b01">&#9670;&#160;</a></span>GETALL_COOLDOWN_PRUNE_INTERVAL</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::chrono::seconds AuctionHouseSearcher::GETALL_COOLDOWN_PRUNE_INTERVAL { 60 }</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  309</span>{ 60 };</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00569">PruneExpiredGetAllQueriesLocked()</a>.</p>
+
+</div>
+</div>
+<a id="a835d7a58fecb7ea39eb305b0c263f708" name="a835d7a58fecb7ea39eb305b0c263f708"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a835d7a58fecb7ea39eb305b0c263f708">&#9670;&#160;</a></span>MAX_IN_FLIGHT_REQUESTS_PER_TYPE</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> AuctionHouseSearcher::MAX_IN_FLIGHT_REQUESTS_PER_TYPE = 2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00526">GetInFlightCount()</a>, <a class="el" href="../../#l00521">HasInFlightCapacity()</a>, <a class="el" href="../../#l00605">QueueSearchRequest()</a>, and <a class="el" href="../../#l00620">TEST()</a>.</p>
 
 </div>
 </div>
@@ -500,7 +1061,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d7c/classAuctionHouseSearcher.html">AuctionHouseSearcher</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:35 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

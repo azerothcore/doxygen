@@ -116,6 +116,7 @@ $(document).ready(function(){initNavTree('d1/de7/GuildCacheTimestampTest_8cpp.ht
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SocialMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">UpdateFields.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
@@ -163,27 +164,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  156</span>{</div>
-<div class="line"><span class="lineno">  157</span>    TestGuild guild(952);</div>
-<div class="line"><span class="lineno">  158</span>    SetUpGuild(guild);</div>
-<div class="line"><span class="lineno">  159</span>    Leader-&gt;SetMoney(50 * <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa61850c8cc16fdf9ea749bfde3adb448aa7790837e9c1f7cb78b55743b9a67623">GOLD</a>);</div>
-<div class="line"><span class="lineno">  160</span> </div>
-<div class="line"><span class="lineno">  161</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  162</span> </div>
-<div class="line"><span class="lineno">  163</span>    <a class="code hl_class" href="../../df/dd3/classEmblemInfo.html">EmblemInfo</a> firstEmblem(1, 2, 3, 4, 5);</div>
-<div class="line"><span class="lineno">  164</span>    guild.HandleSetEmblem(Leader-&gt;GetSession(), firstEmblem);</div>
-<div class="line"><span class="lineno">  165</span> </div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterFirst = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  167</span>    EXPECT_GT(afterFirst, initial);</div>
-<div class="line"><span class="lineno">  168</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterFirst);</div>
-<div class="line"><span class="lineno">  169</span> </div>
-<div class="line"><span class="lineno">  170</span>    <a class="code hl_class" href="../../df/dd3/classEmblemInfo.html">EmblemInfo</a> secondEmblem(2, 3, 4, 5, 6);</div>
-<div class="line"><span class="lineno">  171</span>    guild.HandleSetEmblem(Leader-&gt;GetSession(), secondEmblem);</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterSecond = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  174</span>    EXPECT_GT(afterSecond, afterFirst);</div>
-<div class="line"><span class="lineno">  175</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterSecond);</div>
-<div class="line"><span class="lineno">  176</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>{</div>
+<div class="line"><span class="lineno">  158</span>    TestGuild guild(952);</div>
+<div class="line"><span class="lineno">  159</span>    SetUpGuild(guild);</div>
+<div class="line"><span class="lineno">  160</span>    Leader-&gt;SetMoney(50 * <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa61850c8cc16fdf9ea749bfde3adb448aa7790837e9c1f7cb78b55743b9a67623">GOLD</a>);</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  163</span> </div>
+<div class="line"><span class="lineno">  164</span>    <a class="code hl_class" href="../../df/dd3/classEmblemInfo.html">EmblemInfo</a> firstEmblem(1, 2, 3, 4, 5);</div>
+<div class="line"><span class="lineno">  165</span>    guild.HandleSetEmblem(Leader-&gt;GetSession(), firstEmblem);</div>
+<div class="line"><span class="lineno">  166</span> </div>
+<div class="line"><span class="lineno">  167</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterFirst = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  168</span>    EXPECT_GT(afterFirst, initial);</div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterFirst);</div>
+<div class="line"><span class="lineno">  170</span> </div>
+<div class="line"><span class="lineno">  171</span>    <a class="code hl_class" href="../../df/dd3/classEmblemInfo.html">EmblemInfo</a> secondEmblem(2, 3, 4, 5, 6);</div>
+<div class="line"><span class="lineno">  172</span>    guild.HandleSetEmblem(Leader-&gt;GetSession(), secondEmblem);</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterSecond = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  175</span>    EXPECT_GT(afterSecond, afterFirst);</div>
+<div class="line"><span class="lineno">  176</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterSecond);</div>
+<div class="line"><span class="lineno">  177</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa61850c8cc16fdf9ea749bfde3adb448aa7790837e9c1f7cb78b55743b9a67623"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa61850c8cc16fdf9ea749bfde3adb448aa7790837e9c1f7cb78b55743b9a67623">GOLD</a></div><div class="ttdeci">@ GOLD</div><div class="ttdef"><b>Definition</b> SharedDefines.h:241</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a></div><div class="ttdeci">@ PLAYER_GUILD_TIMESTAMP</div><div class="ttdef"><b>Definition</b> UpdateFields.h:185</div></div>
@@ -218,17 +219,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  180</span>{</div>
-<div class="line"><span class="lineno">  181</span>    TestGuild guild(953);</div>
-<div class="line"><span class="lineno">  182</span>    SetUpGuild(guild);</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  185</span>    ASSERT_TRUE(guild.SetName(<span class="stringliteral">&quot;RenamedGuild&quot;</span>));</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRename = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_GT(afterRename, initial);</div>
-<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRename);</div>
-<div class="line"><span class="lineno">  190</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{</div>
+<div class="line"><span class="lineno">  182</span>    TestGuild guild(953);</div>
+<div class="line"><span class="lineno">  183</span>    SetUpGuild(guild);</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  186</span>    ASSERT_TRUE(guild.SetName(<span class="stringliteral">&quot;RenamedGuild&quot;</span>));</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRename = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  189</span>    EXPECT_GT(afterRename, initial);</div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRename);</div>
+<div class="line"><span class="lineno">  191</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00185">PLAYER_GUILD_TIMESTAMP</a>.</p>
 
@@ -259,24 +260,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  135</span>{</div>
-<div class="line"><span class="lineno">  136</span>    TestGuild guild(951);</div>
-<div class="line"><span class="lineno">  137</span>    SetUpGuild(guild);</div>
-<div class="line"><span class="lineno">  138</span> </div>
-<div class="line"><span class="lineno">  139</span>    EXPECT_EQ(Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), 0u);</div>
-<div class="line"><span class="lineno">  140</span>    ASSERT_TRUE(guild.SetName(<span class="stringliteral">&quot;RenamedGuild&quot;</span>));</div>
-<div class="line"><span class="lineno">  141</span> </div>
-<div class="line"><span class="lineno">  142</span>    <span class="comment">// The member was offline during the change</span></div>
-<div class="line"><span class="lineno">  143</span>    Member-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>, 0);</div>
-<div class="line"><span class="lineno">  144</span>    guild.SendLoginInfo(Member-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  145</span> </div>
-<div class="line"><span class="lineno">  146</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> leaderTs = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  147</span>    EXPECT_NE(leaderTs, 0u);</div>
-<div class="line"><span class="lineno">  148</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), leaderTs);</div>
-<div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>    Member-&gt;SetInGuild(0);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), 0u);</div>
-<div class="line"><span class="lineno">  152</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  136</span>{</div>
+<div class="line"><span class="lineno">  137</span>    TestGuild guild(951);</div>
+<div class="line"><span class="lineno">  138</span>    SetUpGuild(guild);</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>    EXPECT_EQ(Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), 0u);</div>
+<div class="line"><span class="lineno">  141</span>    ASSERT_TRUE(guild.SetName(<span class="stringliteral">&quot;RenamedGuild&quot;</span>));</div>
+<div class="line"><span class="lineno">  142</span> </div>
+<div class="line"><span class="lineno">  143</span>    <span class="comment">// The member was offline during the change</span></div>
+<div class="line"><span class="lineno">  144</span>    Member-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>, 0);</div>
+<div class="line"><span class="lineno">  145</span>    guild.SendLoginInfo(Member-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> leaderTs = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  148</span>    EXPECT_NE(leaderTs, 0u);</div>
+<div class="line"><span class="lineno">  149</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), leaderTs);</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    Member-&gt;SetInGuild(0);</div>
+<div class="line"><span class="lineno">  152</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), 0u);</div>
+<div class="line"><span class="lineno">  153</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00185">PLAYER_GUILD_TIMESTAMP</a>.</p>
 
@@ -307,36 +308,36 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
-<div class="line"><span class="lineno">  195</span>    TestGuild guild(954);</div>
-<div class="line"><span class="lineno">  196</span>    SetUpGuild(guild);</div>
-<div class="line"><span class="lineno">  197</span> </div>
-<div class="line"><span class="lineno">  198</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>    <span class="comment">// Changing only rights without changing the rank name does not invalidate cached guild info.</span></div>
-<div class="line"><span class="lineno">  201</span>    std::array&lt;GuildBankRightsAndSlots, GUILD_BANK_MAX_TABS&gt; bankRights{};</div>
-<div class="line"><span class="lineno">  202</span>    guild.HandleSetRankInfo(Leader-&gt;GetSession(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7">GR_MEMBER</a>, <span class="stringliteral">&quot;Member&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b">GR_RIGHT_GCHATLISTEN</a>, 0, bankRights);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), initial);</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), initial);</div>
-<div class="line"><span class="lineno">  205</span> </div>
-<div class="line"><span class="lineno">  206</span>    <span class="comment">// Renaming a rank advances the timestamp for online members.</span></div>
-<div class="line"><span class="lineno">  207</span>    guild.HandleSetRankInfo(Leader-&gt;GetSession(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7">GR_MEMBER</a>, <span class="stringliteral">&quot;Raider&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b">GR_RIGHT_GCHATLISTEN</a>, 0, bankRights);</div>
-<div class="line"><span class="lineno">  208</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankRename = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  209</span>    EXPECT_GT(afterRankRename, initial);</div>
-<div class="line"><span class="lineno">  210</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankRename);</div>
-<div class="line"><span class="lineno">  211</span> </div>
-<div class="line"><span class="lineno">  212</span>    <span class="comment">// Adding a rank advances the timestamp.</span></div>
-<div class="line"><span class="lineno">  213</span>    guild.HandleAddNewRank(Leader-&gt;GetSession(), <span class="stringliteral">&quot;Trial&quot;</span>);</div>
-<div class="line"><span class="lineno">  214</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankAdd = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  215</span>    EXPECT_GT(afterRankAdd, afterRankRename);</div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankAdd);</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    <span class="comment">// Removing a rank advances the timestamp.</span></div>
-<div class="line"><span class="lineno">  219</span>    guild.HandleRemoveRank(Leader-&gt;GetSession(), 5);</div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankRemove = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_GT(afterRankRemove, afterRankAdd);</div>
-<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankRemove);</div>
-<div class="line"><span class="lineno">  223</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  195</span>{</div>
+<div class="line"><span class="lineno">  196</span>    TestGuild guild(954);</div>
+<div class="line"><span class="lineno">  197</span>    SetUpGuild(guild);</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> initial = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <span class="comment">// Changing only rights without changing the rank name does not invalidate cached guild info.</span></div>
+<div class="line"><span class="lineno">  202</span>    std::array&lt;GuildBankRightsAndSlots, GUILD_BANK_MAX_TABS&gt; bankRights{};</div>
+<div class="line"><span class="lineno">  203</span>    guild.HandleSetRankInfo(Leader-&gt;GetSession(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7">GR_MEMBER</a>, <span class="stringliteral">&quot;Member&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b">GR_RIGHT_GCHATLISTEN</a>, 0, bankRights);</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), initial);</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), initial);</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>    <span class="comment">// Renaming a rank advances the timestamp for online members.</span></div>
+<div class="line"><span class="lineno">  208</span>    guild.HandleSetRankInfo(Leader-&gt;GetSession(), <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7">GR_MEMBER</a>, <span class="stringliteral">&quot;Raider&quot;</span>, <a class="code hl_enumvalue" href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b">GR_RIGHT_GCHATLISTEN</a>, 0, bankRights);</div>
+<div class="line"><span class="lineno">  209</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankRename = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  210</span>    EXPECT_GT(afterRankRename, initial);</div>
+<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankRename);</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>    <span class="comment">// Adding a rank advances the timestamp.</span></div>
+<div class="line"><span class="lineno">  214</span>    guild.HandleAddNewRank(Leader-&gt;GetSession(), <span class="stringliteral">&quot;Trial&quot;</span>);</div>
+<div class="line"><span class="lineno">  215</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankAdd = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  216</span>    EXPECT_GT(afterRankAdd, afterRankRename);</div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankAdd);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    <span class="comment">// Removing a rank advances the timestamp.</span></div>
+<div class="line"><span class="lineno">  220</span>    guild.HandleRemoveRank(Leader-&gt;GetSession(), 5);</div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> afterRankRemove = Leader-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>);</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_GT(afterRankRemove, afterRankAdd);</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(Member-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a0ff7d78ee790a0dfb2f59eb2297b954d">PLAYER_GUILD_TIMESTAMP</a>), afterRankRemove);</div>
+<div class="line"><span class="lineno">  224</span>}</div>
 <div class="ttc" id="aGuild_8h_html_a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#a6534fcf172d7fbe4a762e0479601acd4a2308a5860bcf26ee1f9e2e2cb84e3fd7">GR_MEMBER</a></div><div class="ttdeci">@ GR_MEMBER</div><div class="ttdef"><b>Definition</b> Guild.h:76</div></div>
 <div class="ttc" id="aGuild_8h_html_abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b"><div class="ttname"><a href="../../d2/dea/Guild_8h.html#abe65a5c09114479eec37ae55f24aaaa7a613b1d285b8e4bfd5b302d455a234e8b">GR_RIGHT_GCHATLISTEN</a></div><div class="ttdeci">@ GR_RIGHT_GCHATLISTEN</div><div class="ttdef"><b>Definition</b> Guild.h:85</div></div>
 </div><!-- fragment -->
@@ -350,7 +351,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_4e0edd39d86813d38b524dab686fc22d.html">Guilds</a></li><li class="navelem"><a class="el" href="../../d1/de7/GuildCacheTimestampTest_8cpp.html">GuildCacheTimestampTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

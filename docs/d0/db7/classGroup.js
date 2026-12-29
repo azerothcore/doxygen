@@ -93,7 +93,7 @@ var classGroup =
     [ "RemoveInvite", "d0/db7/classGroup.html#a78f89c90709d4d6eb2a68679067c0a9a", null ],
     [ "RemoveMember", "d0/db7/classGroup.html#abd755599fd2723b690e2aa9766e6aa4e", null ],
     [ "RemovePlayerFromRolls", "d0/db7/classGroup.html#ac61415d4a06851fdf5747a039ef2e41f", null ],
-    [ "RemoveUniqueGroupMemberFlag", "d0/db7/classGroup.html#aa32c8a06155e0032076b4a5b3a2870a7", null ],
+    [ "RemoveUniqueGroupMemberFlag", "d0/db7/classGroup.html#af7dc42bf9fa25408fca33ed7b0cf168c", null ],
     [ "ResetInstances", "d0/db7/classGroup.html#ab0c811d817dad5a3c5dab2c7ea830a9e", null ],
     [ "SameSubGroup", "d0/db7/classGroup.html#a5b59cd328a66f53b7573d1149b6d7ab0", null ],
     [ "SameSubGroup", "d0/db7/classGroup.html#ac1e40ceba44c8c1e9900b95fd4c221b0", null ],

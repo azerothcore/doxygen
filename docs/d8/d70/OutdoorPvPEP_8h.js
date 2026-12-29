@@ -36,6 +36,16 @@ var OutdoorPvPEP_8h =
       [ "EP_TS_A", "d8/d70/OutdoorPvPEP_8h.html#a803bc1884225e56dd663001b104aeb2ca19f979dcdacbc0d3bb1c4babb4fcbdf0", null ],
       [ "EP_TS_H", "d8/d70/OutdoorPvPEP_8h.html#a803bc1884225e56dd663001b104aeb2cab9edf90a3d5c3e17ecb71fe92672e57b", null ]
     ] ],
+    [ "OutdoorPvPEPBroadcastTexts", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5c", [
+      [ "TEXT_PLAGUEWOOD_TOWER_TAKEN_ALLIANCE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5ca2f9965ef6ea94e2f322726fb30643d01", null ],
+      [ "TEXT_NORTHPASS_TOWER_TAKEN_ALLIANCE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5ca57888048d9fbc5663e4cbe7c1099d8f4", null ],
+      [ "TEXT_EASTWALL_TOWER_TAKEN_ALLIANCE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5cacfbc05f17164eec1a4b82943b7dacbcc", null ],
+      [ "TEXT_CROWN_GUARD_TOWER_TAKEN_ALLIANCE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5ca8d311a83ff2b03c3eade424a356fe015", null ],
+      [ "TEXT_CROWN_GUARD_TOWER_TAKEN_HORDE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5ca4f6aea4e3543fc899fa29f2533b6095d", null ],
+      [ "TEXT_PLAGUEWOOD_TOWER_TAKEN_HORDE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5cafb3010936d7a41e087b322bbaae64cd6", null ],
+      [ "TEXT_NORTHPASS_TOWER_TAKEN_HORDE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5ca11ee02b80cab7bac77197cc5a4511238", null ],
+      [ "TEXT_EASTWALL_TOWER_TAKEN_HORDE", "d8/d70/OutdoorPvPEP_8h.html#a944267506e48cab581fc90ff91fb9a5cab688e0b0d0f058cac67f9a18b1395a99", null ]
+    ] ],
     [ "EP_AllianceBuffs", "d8/d70/OutdoorPvPEP_8h.html#a39190e48b2170e2d0d0628b06d6da8f1", null ],
     [ "EP_CGT_CM", "d8/d70/OutdoorPvPEP_8h.html#a4eb66c50d410c58b22546406eda37e5f", null ],
     [ "EP_EWT_CM", "d8/d70/OutdoorPvPEP_8h.html#a9bf83dc59a4ca7a56297e572ee782e9e", null ],

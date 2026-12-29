@@ -218,40 +218,46 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  447</span>        <span class="keywordflow">for</span> (std::size_t j = 0; j &lt; effects.size(); ++j)</div>
 <div class="line"><span class="lineno">  448</span>        {</div>
 <div class="line"><span class="lineno">  449</span>            <span class="keywordflow">if</span> (pred(effects[i], effects[j]))</div>
-<div class="line"><span class="lineno">  450</span>                EXPECT_FALSE(pred(effects[j], effects[i]));</div>
-<div class="line"><span class="lineno">  451</span>        }</div>
-<div class="line"><span class="lineno">  452</span>    }</div>
-<div class="line"><span class="lineno">  453</span> </div>
-<div class="line"><span class="lineno">  454</span>    <span class="comment">// 2. Transitivity and transitivity of equivalence</span></div>
-<div class="line"><span class="lineno">  455</span>    <span class="keyword">auto</span> equiv = [&amp;](<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* a, <a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* b) { <span class="keywordflow">return</span> !pred(a, b) &amp;&amp; !pred(b, a); };</div>
-<div class="line"><span class="lineno">  456</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* a : effects)</div>
-<div class="line"><span class="lineno">  457</span>    {</div>
-<div class="line"><span class="lineno">  458</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* b : effects)</div>
-<div class="line"><span class="lineno">  459</span>        {</div>
-<div class="line"><span class="lineno">  460</span>            <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* c : effects)</div>
-<div class="line"><span class="lineno">  461</span>            {</div>
-<div class="line"><span class="lineno">  462</span>                <span class="keywordflow">if</span> (pred(a, b) &amp;&amp; pred(b, c))</div>
-<div class="line"><span class="lineno">  463</span>                    EXPECT_TRUE(pred(a, c));</div>
-<div class="line"><span class="lineno">  464</span> </div>
-<div class="line"><span class="lineno">  465</span>                <span class="keywordflow">if</span> (equiv(a, b) &amp;&amp; equiv(b, c))</div>
-<div class="line"><span class="lineno">  466</span>                    EXPECT_TRUE(equiv(a, c));</div>
-<div class="line"><span class="lineno">  467</span>            }</div>
-<div class="line"><span class="lineno">  468</span>        }</div>
-<div class="line"><span class="lineno">  469</span>    }</div>
-<div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>    <span class="comment">// 3. std::sort produces exact tier order without UB</span></div>
-<div class="line"><span class="lineno">  472</span>    std::sort(effects.begin(), effects.end(), pred);</div>
-<div class="line"><span class="lineno">  473</span>    EXPECT_TRUE(std::is_sorted(effects.begin(), effects.end(), pred));</div>
-<div class="line"><span class="lineno">  474</span>    EXPECT_EQ(effects[0]-&gt;GetSpellInfo()-&gt;GetCategory(), 56u);</div>
-<div class="line"><span class="lineno">  475</span>    EXPECT_EQ(effects[1]-&gt;GetSpellInfo()-&gt;GetCategory(), 56u);</div>
-<div class="line"><span class="lineno">  476</span>    EXPECT_EQ(effects[2]-&gt;GetId(), 58597u);</div>
-<div class="line"><span class="lineno">  477</span>    EXPECT_EQ(effects[3]-&gt;GetId(), 58597u);</div>
-<div class="line"><span class="lineno">  478</span>    EXPECT_EQ(effects[4]-&gt;GetId(), 28527u);</div>
-<div class="line"><span class="lineno">  479</span>    EXPECT_EQ(effects[5]-&gt;GetId(), 47753u);</div>
-<div class="line"><span class="lineno">  480</span>    EXPECT_EQ(effects[6]-&gt;GetId(), 47753u);</div>
-<div class="line"><span class="lineno">  481</span>    EXPECT_EQ(effects[7]-&gt;GetSpellInfo()-&gt;GetCategory(), 471u);</div>
-<div class="line"><span class="lineno">  482</span>    EXPECT_EQ(effects[8]-&gt;GetSpellInfo()-&gt;SpellIconID, 693u);</div>
-<div class="line"><span class="lineno">  483</span>}</div>
+<div class="line"><span class="lineno">  450</span>            {</div>
+<div class="line"><span class="lineno">  451</span>                EXPECT_FALSE(pred(effects[j], effects[i]));</div>
+<div class="line"><span class="lineno">  452</span>            }</div>
+<div class="line"><span class="lineno">  453</span>        }</div>
+<div class="line"><span class="lineno">  454</span>    }</div>
+<div class="line"><span class="lineno">  455</span> </div>
+<div class="line"><span class="lineno">  456</span>    <span class="comment">// 2. Transitivity and transitivity of equivalence</span></div>
+<div class="line"><span class="lineno">  457</span>    <span class="keyword">auto</span> equiv = [&amp;](<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* a, <a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* b) { <span class="keywordflow">return</span> !pred(a, b) &amp;&amp; !pred(b, a); };</div>
+<div class="line"><span class="lineno">  458</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* a : effects)</div>
+<div class="line"><span class="lineno">  459</span>    {</div>
+<div class="line"><span class="lineno">  460</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* b : effects)</div>
+<div class="line"><span class="lineno">  461</span>        {</div>
+<div class="line"><span class="lineno">  462</span>            <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d7/d46/classAuraEffect.html">AuraEffect</a> <span class="keyword">const</span>* c : effects)</div>
+<div class="line"><span class="lineno">  463</span>            {</div>
+<div class="line"><span class="lineno">  464</span>                <span class="keywordflow">if</span> (pred(a, b) &amp;&amp; pred(b, c))</div>
+<div class="line"><span class="lineno">  465</span>                {</div>
+<div class="line"><span class="lineno">  466</span>                    EXPECT_TRUE(pred(a, c));</div>
+<div class="line"><span class="lineno">  467</span>                }</div>
+<div class="line"><span class="lineno">  468</span> </div>
+<div class="line"><span class="lineno">  469</span>                <span class="keywordflow">if</span> (equiv(a, b) &amp;&amp; equiv(b, c))</div>
+<div class="line"><span class="lineno">  470</span>                {</div>
+<div class="line"><span class="lineno">  471</span>                    EXPECT_TRUE(equiv(a, c));</div>
+<div class="line"><span class="lineno">  472</span>                }</div>
+<div class="line"><span class="lineno">  473</span>            }</div>
+<div class="line"><span class="lineno">  474</span>        }</div>
+<div class="line"><span class="lineno">  475</span>    }</div>
+<div class="line"><span class="lineno">  476</span> </div>
+<div class="line"><span class="lineno">  477</span>    <span class="comment">// 3. std::sort produces exact tier order without UB</span></div>
+<div class="line"><span class="lineno">  478</span>    std::sort(effects.begin(), effects.end(), pred);</div>
+<div class="line"><span class="lineno">  479</span>    EXPECT_TRUE(std::is_sorted(effects.begin(), effects.end(), pred));</div>
+<div class="line"><span class="lineno">  480</span>    EXPECT_EQ(effects[0]-&gt;GetSpellInfo()-&gt;GetCategory(), 56u);</div>
+<div class="line"><span class="lineno">  481</span>    EXPECT_EQ(effects[1]-&gt;GetSpellInfo()-&gt;GetCategory(), 56u);</div>
+<div class="line"><span class="lineno">  482</span>    EXPECT_EQ(effects[2]-&gt;GetId(), 58597u);</div>
+<div class="line"><span class="lineno">  483</span>    EXPECT_EQ(effects[3]-&gt;GetId(), 58597u);</div>
+<div class="line"><span class="lineno">  484</span>    EXPECT_EQ(effects[4]-&gt;GetId(), 28527u);</div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_EQ(effects[5]-&gt;GetId(), 47753u);</div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_EQ(effects[6]-&gt;GetId(), 47753u);</div>
+<div class="line"><span class="lineno">  487</span>    EXPECT_EQ(effects[7]-&gt;GetSpellInfo()-&gt;GetCategory(), 471u);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(effects[8]-&gt;GetSpellInfo()-&gt;SpellIconID, 693u);</div>
+<div class="line"><span class="lineno">  489</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a></div><div class="ttdeci">@ EFFECT_0</div><div class="ttdef"><b>Definition</b> SharedDefines.h:31</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0a134bc75d430da10f6c1df4977c29cf"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0a134bc75d430da10f6c1df4977c29cf">SPELLFAMILY_WARLOCK</a></div><div class="ttdeci">@ SPELLFAMILY_WARLOCK</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3790</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0e4b88db8be01ea5d62cc08d07b28aae"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0e4b88db8be01ea5d62cc08d07b28aae">SPELLFAMILY_MAGE</a></div><div class="ttdeci">@ SPELLFAMILY_MAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3788</div></div>
@@ -259,13 +265,13 @@ Functions</h2></td></tr>
 <div class="ttc" id="aboss__krystallus_8cpp_html_abdbd89eacbc02a7997082886574e8ec2"><div class="ttname"><a href="../../df/dab/boss__krystallus_8cpp.html#abdbd89eacbc02a7997082886574e8ec2">spells</a></div><div class="ttdeci">spells</div><div class="ttdef"><b>Definition</b> boss_krystallus.cpp:26</div></div>
 <div class="ttc" id="aclassAcore_1_1AbsorbAuraOrderPred_html"><div class="ttname"><a href="../../dd/df7/classAcore_1_1AbsorbAuraOrderPred.html">Acore::AbsorbAuraOrderPred</a></div><div class="ttdef"><b>Definition</b> SpellAuraEffects.h:360</div></div>
 <div class="ttc" id="aclassAuraEffect_html"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html">AuraEffect</a></div><div class="ttdef"><b>Definition</b> SpellAuraEffects.h:40</div></div>
-<div class="ttc" id="aclassAura_html"><div class="ttname"><a href="../../db/dce/classAura.html">Aura</a></div><div class="ttdef"><b>Definition</b> SpellAuras.h:96</div></div>
+<div class="ttc" id="aclassAura_html"><div class="ttname"><a href="../../db/dce/classAura.html">Aura</a></div><div class="ttdef"><b>Definition</b> SpellAuras.h:98</div></div>
 <div class="ttc" id="aclassAura_html_a3bbcbc2c658a2d959b20837e1e2c31b7"><div class="ttname"><a href="../../db/dce/classAura.html#a3bbcbc2c658a2d959b20837e1e2c31b7">Aura::TryCreate</a></div><div class="ttdeci">static Aura * TryCreate(SpellInfo const *spellproto, uint8 effMask, WorldObject *owner, Unit *caster, int32 *baseAmount=nullptr, Item *castItem=nullptr, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemGUID=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> SpellAuras.cpp:327</div></div>
-<div class="ttc" id="aclassAura_html_a6ee04786fcd54da7e3e2b7a0277adeb8"><div class="ttname"><a href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">Aura::GetEffect</a></div><div class="ttdeci">AuraEffect * GetEffect(uint8 effIndex) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:188</div></div>
-<div class="ttc" id="aclassAura_html_a8d8873578888c4c29200e3cba17d0502"><div class="ttname"><a href="../../db/dce/classAura.html#a8d8873578888c4c29200e3cba17d0502">Aura::ApplyForTargets</a></div><div class="ttdeci">void ApplyForTargets()</div><div class="ttdef"><b>Definition</b> SpellAuras.h:132</div></div>
+<div class="ttc" id="aclassAura_html_a6ee04786fcd54da7e3e2b7a0277adeb8"><div class="ttname"><a href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">Aura::GetEffect</a></div><div class="ttdeci">AuraEffect * GetEffect(uint8 effIndex) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:190</div></div>
+<div class="ttc" id="aclassAura_html_a8d8873578888c4c29200e3cba17d0502"><div class="ttname"><a href="../../db/dce/classAura.html#a8d8873578888c4c29200e3cba17d0502">Aura::ApplyForTargets</a></div><div class="ttdeci">void ApplyForTargets()</div><div class="ttdef"><b>Definition</b> SpellAuras.h:134</div></div>
 <div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:340</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00132">Aura::ApplyForTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00188">Aura::GetEffect()</a>, <a class="el" href="../../#l00303">SPELL_SCHOOL_MASK_ALL</a>, <a class="el" href="../../#l03788">SPELLFAMILY_MAGE</a>, <a class="el" href="../../#l03790">SPELLFAMILY_WARLOCK</a>, and <a class="el" href="../../#l00327">Aura::TryCreate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00134">Aura::ApplyForTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00190">Aura::GetEffect()</a>, <a class="el" href="../../#l00303">SPELL_SCHOOL_MASK_ALL</a>, <a class="el" href="../../#l03788">SPELLFAMILY_MAGE</a>, <a class="el" href="../../#l03790">SPELLFAMILY_WARLOCK</a>, and <a class="el" href="../../#l00327">Aura::TryCreate()</a>.</p>
 
 </div>
 </div>
@@ -294,31 +300,31 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  571</span>{</div>
-<div class="line"><span class="lineno">  572</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* multiEffectSpell = OwnSpell(<a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  573</span>        .WithId(TEST_BASE_SPELL_ID + 50)</div>
-<div class="line"><span class="lineno">  574</span>        .WithAttributesEx3(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6">SPELL_ATTR3_ALWAYS_HIT</a>)</div>
-<div class="line"><span class="lineno">  575</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799aed038a236cfbd568f8684cd1e35def27">SPELL_AURA_NONE</a>)</div>
-<div class="line"><span class="lineno">  576</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97af737ae1ce32d016e21279dfed355d63d">SPELL_EFFECT_APPLY_AURA</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a66cca11731d68512cb0bb652cb1e7caf">SPELL_AURA_DUMMY</a>)</div>
-<div class="line"><span class="lineno">  577</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799aed038a236cfbd568f8684cd1e35def27">SPELL_AURA_NONE</a>)</div>
-<div class="line"><span class="lineno">  578</span>        .BuildUnique());</div>
-<div class="line"><span class="lineno">  579</span>    multiEffectSpell-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#ab55f4d105d110657b75bd1c59309d27c">_spellSpecific</a> = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a967f80d0c19acebc2e322c73b7b16442a14b3a224998ba1e6ca256a9db862d6bb">SPELL_SPECIFIC_NORMAL</a>;</div>
-<div class="line"><span class="lineno">  580</span> </div>
-<div class="line"><span class="lineno">  581</span>    <span class="comment">// Adding with full 3-effect mask selects all 3 valid effects with single default LOS evaluation</span></div>
-<div class="line"><span class="lineno">  582</span>    FastpathTestSpell spellAll(Owner.get(), multiEffectSpell, <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  583</span>    spellAll.AddUnitTarget(Attacker.get(), <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>, <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  584</span>    <a class="code hl_struct" href="../../db/de6/structTargetInfo.html">TargetInfo</a> <span class="keyword">const</span>* infoAll = spellAll.GetTargetInfo(Attacker-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  585</span>    ASSERT_NE(infoAll, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  586</span>    EXPECT_EQ(infoAll-&gt;<a class="code hl_variable" href="../../db/de6/structTargetInfo.html#afb839b2b409a61e4d63de03dbce2abcb">effectMask</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>));</div>
-<div class="line"><span class="lineno">  587</span> </div>
-<div class="line"><span class="lineno">  588</span>    <span class="comment">// Adding with partial effect mask (only effect 0 and 2) preserves exact bitmask without touching effect 1</span></div>
-<div class="line"><span class="lineno">  589</span>    FastpathTestSpell spellPartial(Owner.get(), multiEffectSpell, <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  590</span>    spellPartial.AddUnitTarget(Attacker.get(), (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>) | (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>), <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  591</span>    <a class="code hl_struct" href="../../db/de6/structTargetInfo.html">TargetInfo</a> <span class="keyword">const</span>* infoPartial = spellPartial.GetTargetInfo(Attacker-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  592</span>    ASSERT_NE(infoPartial, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  593</span>    EXPECT_EQ(infoPartial-&gt;<a class="code hl_variable" href="../../db/de6/structTargetInfo.html#afb839b2b409a61e4d63de03dbce2abcb">effectMask</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>((1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>) | (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>)));</div>
-<div class="line"><span class="lineno">  594</span>}</div>
-<div class="ttc" id="aDBCStructure_8h_html_a3ac65d8635b4379f0d5b75a0e2dfd9c8"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a></div><div class="ttdeci">#define MAX_EFFECT_MASK</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1694</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  577</span>{</div>
+<div class="line"><span class="lineno">  578</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* multiEffectSpell = OwnSpell(<a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  579</span>        .WithId(TEST_BASE_SPELL_ID + 50)</div>
+<div class="line"><span class="lineno">  580</span>        .WithAttributesEx3(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6">SPELL_ATTR3_ALWAYS_HIT</a>)</div>
+<div class="line"><span class="lineno">  581</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799aed038a236cfbd568f8684cd1e35def27">SPELL_AURA_NONE</a>)</div>
+<div class="line"><span class="lineno">  582</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97af737ae1ce32d016e21279dfed355d63d">SPELL_EFFECT_APPLY_AURA</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a66cca11731d68512cb0bb652cb1e7caf">SPELL_AURA_DUMMY</a>)</div>
+<div class="line"><span class="lineno">  583</span>        .WithEffect(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799aed038a236cfbd568f8684cd1e35def27">SPELL_AURA_NONE</a>)</div>
+<div class="line"><span class="lineno">  584</span>        .BuildUnique());</div>
+<div class="line"><span class="lineno">  585</span>    multiEffectSpell-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#ab55f4d105d110657b75bd1c59309d27c">_spellSpecific</a> = <a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a967f80d0c19acebc2e322c73b7b16442a14b3a224998ba1e6ca256a9db862d6bb">SPELL_SPECIFIC_NORMAL</a>;</div>
+<div class="line"><span class="lineno">  586</span> </div>
+<div class="line"><span class="lineno">  587</span>    <span class="comment">// Adding with full 3-effect mask selects all 3 valid effects with single default LOS evaluation</span></div>
+<div class="line"><span class="lineno">  588</span>    FastpathTestSpell spellAll(Owner.get(), multiEffectSpell, <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  589</span>    spellAll.AddUnitTarget(Attacker.get(), <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>, <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  590</span>    <a class="code hl_struct" href="../../db/de6/structTargetInfo.html">TargetInfo</a> <span class="keyword">const</span>* infoAll = spellAll.GetTargetInfo(Attacker-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  591</span>    ASSERT_NE(infoAll, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  592</span>    EXPECT_EQ(infoAll-&gt;<a class="code hl_variable" href="../../db/de6/structTargetInfo.html#afb839b2b409a61e4d63de03dbce2abcb">effectMask</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>));</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>    <span class="comment">// Adding with partial effect mask (only effect 0 and 2) preserves exact bitmask without touching effect 1</span></div>
+<div class="line"><span class="lineno">  595</span>    FastpathTestSpell spellPartial(Owner.get(), multiEffectSpell, <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  596</span>    spellPartial.AddUnitTarget(Attacker.get(), (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>) | (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>), <span class="keyword">false</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  597</span>    <a class="code hl_struct" href="../../db/de6/structTargetInfo.html">TargetInfo</a> <span class="keyword">const</span>* infoPartial = spellPartial.GetTargetInfo(Attacker-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  598</span>    ASSERT_NE(infoPartial, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  599</span>    EXPECT_EQ(infoPartial-&gt;<a class="code hl_variable" href="../../db/de6/structTargetInfo.html#afb839b2b409a61e4d63de03dbce2abcb">effectMask</a>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>((1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>) | (1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a>)));</div>
+<div class="line"><span class="lineno">  600</span>}</div>
+<div class="ttc" id="aDBCStructure_8h_html_a3ac65d8635b4379f0d5b75a0e2dfd9c8"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a></div><div class="ttdeci">#define MAX_EFFECT_MASK</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1706</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffa8ad5debef66c8aadbaf13f97f522e791">EFFECT_1</a></div><div class="ttdeci">@ EFFECT_1</div><div class="ttdef"><b>Definition</b> SharedDefines.h:32</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffaf927c15d111e2212aaf1f8488ce751c1">EFFECT_2</a></div><div class="ttdeci">@ EFFECT_2</div><div class="ttdef"><b>Definition</b> SharedDefines.h:33</div></div>
@@ -330,11 +336,11 @@ Functions</h2></td></tr>
 <div class="ttc" id="aSpellDefines_8h_html_a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20"><div class="ttname"><a href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a></div><div class="ttdeci">@ TRIGGERED_NONE</div><div class="ttdef"><b>Definition</b> SpellDefines.h:141</div></div>
 <div class="ttc" id="aSpellInfo_8h_html_a967f80d0c19acebc2e322c73b7b16442a14b3a224998ba1e6ca256a9db862d6bb"><div class="ttname"><a href="../../d0/dba/SpellInfo_8h.html#a967f80d0c19acebc2e322c73b7b16442a14b3a224998ba1e6ca256a9db862d6bb">SPELL_SPECIFIC_NORMAL</a></div><div class="ttdeci">@ SPELL_SPECIFIC_NORMAL</div><div class="ttdef"><b>Definition</b> SpellInfo.h:151</div></div>
 <div class="ttc" id="aclassSpellInfoBuilder_html"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a></div><div class="ttdoc">Builder class for creating SpellInfo test instances.</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:180</div></div>
-<div class="ttc" id="aclassSpellInfo_html_ab55f4d105d110657b75bd1c59309d27c"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#ab55f4d105d110657b75bd1c59309d27c">SpellInfo::_spellSpecific</a></div><div class="ttdeci">SpellSpecificType _spellSpecific</div><div class="ttdef"><b>Definition</b> SpellInfo.h:425</div></div>
+<div class="ttc" id="aclassSpellInfo_html_ab55f4d105d110657b75bd1c59309d27c"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#ab55f4d105d110657b75bd1c59309d27c">SpellInfo::_spellSpecific</a></div><div class="ttdeci">SpellSpecificType _spellSpecific</div><div class="ttdef"><b>Definition</b> SpellInfo.h:428</div></div>
 <div class="ttc" id="astructTargetInfo_html"><div class="ttname"><a href="../../db/de6/structTargetInfo.html">TargetInfo</a></div><div class="ttdef"><b>Definition</b> Spell.h:271</div></div>
 <div class="ttc" id="astructTargetInfo_html_afb839b2b409a61e4d63de03dbce2abcb"><div class="ttname"><a href="../../db/de6/structTargetInfo.html#afb839b2b409a61e4d63de03dbce2abcb">TargetInfo::effectMask</a></div><div class="ttdeci">uint8 effectMask</div><div class="ttdef"><b>Definition</b> Spell.h:276</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00425">SpellInfo::_spellSpecific</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l00033">EFFECT_2</a>, <a class="el" href="../../#l00276">TargetInfo::effectMask</a>, <a class="el" href="../../#l01694">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l00499">SPELL_ATTR3_ALWAYS_HIT</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, <a class="el" href="../../#l00082">SPELL_AURA_NONE</a>, <a class="el" href="../../#l00772">SPELL_EFFECT_APPLY_AURA</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00151">SPELL_SPECIFIC_NORMAL</a>, and <a class="el" href="../../#l00141">TRIGGERED_NONE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00428">SpellInfo::_spellSpecific</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00032">EFFECT_1</a>, <a class="el" href="../../#l00033">EFFECT_2</a>, <a class="el" href="../../#l00276">TargetInfo::effectMask</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l00499">SPELL_ATTR3_ALWAYS_HIT</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, <a class="el" href="../../#l00082">SPELL_AURA_NONE</a>, <a class="el" href="../../#l00772">SPELL_EFFECT_APPLY_AURA</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00151">SPELL_SPECIFIC_NORMAL</a>, and <a class="el" href="../../#l00141">TRIGGERED_NONE</a>.</p>
 
 </div>
 </div>
@@ -363,74 +369,74 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  486</span>{</div>
-<div class="line"><span class="lineno">  487</span>    <span class="comment">// 0 shields: damage untouched</span></div>
-<div class="line"><span class="lineno">  488</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgZero(Attacker.get(), Owner.get(), 500, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  489</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgZero);</div>
-<div class="line"><span class="lineno">  490</span>    EXPECT_EQ(dmgZero.GetDamage(), 500u);</div>
-<div class="line"><span class="lineno">  491</span>    EXPECT_EQ(dmgZero.GetAbsorb(), 0u);</div>
-<div class="line"><span class="lineno">  492</span> </div>
-<div class="line"><span class="lineno">  493</span>    <span class="comment">// 1 shield: fast path partial absorb then full depletion &amp; removal</span></div>
-<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* singleShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 20, 300, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
-<div class="line"><span class="lineno">  495</span>    <a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* singleAura = Owner-&gt;AddAura(singleShield, 1, Owner.get());</div>
-<div class="line"><span class="lineno">  496</span>    ASSERT_NE(singleAura, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  497</span> </div>
-<div class="line"><span class="lineno">  498</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgPart(Attacker.get(), Owner.get(), 100, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  499</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgPart);</div>
-<div class="line"><span class="lineno">  500</span>    EXPECT_EQ(dmgPart.GetAbsorb(), 100u);</div>
-<div class="line"><span class="lineno">  501</span>    EXPECT_EQ(dmgPart.GetDamage(), 0u);</div>
-<div class="line"><span class="lineno">  502</span>    EXPECT_TRUE(Owner-&gt;HasAura(singleShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
-<div class="line"><span class="lineno">  503</span>    EXPECT_EQ(singleAura-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">GetEffect</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;<a class="code hl_function" href="../../d7/d46/classAuraEffect.html#afcf272bebf373ad3aebc03cce644cbee">GetAmount</a>(), 200);</div>
-<div class="line"><span class="lineno">  504</span> </div>
-<div class="line"><span class="lineno">  505</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgBreak(Attacker.get(), Owner.get(), 350, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  506</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgBreak);</div>
-<div class="line"><span class="lineno">  507</span>    EXPECT_EQ(dmgBreak.GetAbsorb(), 200u);</div>
-<div class="line"><span class="lineno">  508</span>    EXPECT_EQ(dmgBreak.GetDamage(), 150u);</div>
-<div class="line"><span class="lineno">  509</span>    EXPECT_FALSE(Owner-&gt;HasAura(singleShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="fragment"><div class="line"><span class="lineno">  492</span>{</div>
+<div class="line"><span class="lineno">  493</span>    <span class="comment">// 0 shields: damage untouched</span></div>
+<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgZero(Attacker.get(), Owner.get(), 500, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  495</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgZero);</div>
+<div class="line"><span class="lineno">  496</span>    EXPECT_EQ(dmgZero.GetDamage(), 500u);</div>
+<div class="line"><span class="lineno">  497</span>    EXPECT_EQ(dmgZero.GetAbsorb(), 0u);</div>
+<div class="line"><span class="lineno">  498</span> </div>
+<div class="line"><span class="lineno">  499</span>    <span class="comment">// 1 shield: fast path partial absorb then full depletion &amp; removal</span></div>
+<div class="line"><span class="lineno">  500</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* singleShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 20, 300, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
+<div class="line"><span class="lineno">  501</span>    <a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* singleAura = Owner-&gt;AddAura(singleShield, 1, Owner.get());</div>
+<div class="line"><span class="lineno">  502</span>    ASSERT_NE(singleAura, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  503</span> </div>
+<div class="line"><span class="lineno">  504</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgPart(Attacker.get(), Owner.get(), 100, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  505</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgPart);</div>
+<div class="line"><span class="lineno">  506</span>    EXPECT_EQ(dmgPart.GetAbsorb(), 100u);</div>
+<div class="line"><span class="lineno">  507</span>    EXPECT_EQ(dmgPart.GetDamage(), 0u);</div>
+<div class="line"><span class="lineno">  508</span>    EXPECT_TRUE(Owner-&gt;HasAura(singleShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  509</span>    EXPECT_EQ(singleAura-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">GetEffect</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;<a class="code hl_function" href="../../d7/d46/classAuraEffect.html#afcf272bebf373ad3aebc03cce644cbee">GetAmount</a>(), 200);</div>
 <div class="line"><span class="lineno">  510</span> </div>
-<div class="line"><span class="lineno">  511</span>    <span class="comment">// Multi-shield stack path (3 shields): consumed in strict priority order (Ward -&gt; Sacred Shield -&gt; Generic)</span></div>
-<div class="line"><span class="lineno">  512</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* genericShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 21, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
-<div class="line"><span class="lineno">  513</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* sacredShield = BuildSchoolAbsorbSpell(58597, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
-<div class="line"><span class="lineno">  514</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* wardShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 22, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0e4b88db8be01ea5d62cc08d07b28aae">SPELLFAMILY_MAGE</a>, 56);</div>
-<div class="line"><span class="lineno">  515</span> </div>
-<div class="line"><span class="lineno">  516</span>    Owner-&gt;AddAura(genericShield, 1, Owner.get());</div>
-<div class="line"><span class="lineno">  517</span>    Owner-&gt;AddAura(sacredShield, 1, Owner.get());</div>
-<div class="line"><span class="lineno">  518</span>    Owner-&gt;AddAura(wardShield, 1, Owner.get());</div>
-<div class="line"><span class="lineno">  519</span> </div>
-<div class="line"><span class="lineno">  520</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgOrder(Attacker.get(), Owner.get(), 150, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  521</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgOrder);</div>
-<div class="line"><span class="lineno">  522</span>    EXPECT_EQ(dmgOrder.GetAbsorb(), 150u);</div>
-<div class="line"><span class="lineno">  523</span>    EXPECT_EQ(dmgOrder.GetDamage(), 0u);</div>
-<div class="line"><span class="lineno">  524</span>    EXPECT_FALSE(Owner-&gt;HasAura(wardShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
-<div class="line"><span class="lineno">  525</span>    EXPECT_TRUE(Owner-&gt;HasAura(sacredShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
-<div class="line"><span class="lineno">  526</span>    EXPECT_EQ(Owner-&gt;GetAuraEffect(sacredShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;GetAmount(), 50);</div>
-<div class="line"><span class="lineno">  527</span>    EXPECT_TRUE(Owner-&gt;HasAura(genericShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
-<div class="line"><span class="lineno">  528</span>    EXPECT_EQ(Owner-&gt;GetAuraEffect(genericShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;GetAmount(), 100);</div>
-<div class="line"><span class="lineno">  529</span> </div>
-<div class="line"><span class="lineno">  530</span>    Owner-&gt;RemoveAllAuras();</div>
-<div class="line"><span class="lineno">  531</span>    Owner-&gt;RunUpdateSpells(50);</div>
-<div class="line"><span class="lineno">  532</span> </div>
-<div class="line"><span class="lineno">  533</span>    <span class="comment">// &gt;8 shields (heap fallback path): 10 generic shields of 50 each = 500 absorb</span></div>
-<div class="line"><span class="lineno">  534</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 10; ++i)</div>
-<div class="line"><span class="lineno">  535</span>    {</div>
-<div class="line"><span class="lineno">  536</span>        <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* shield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 30 + i, 50, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
-<div class="line"><span class="lineno">  537</span>        ASSERT_NE(Owner-&gt;AddAura(shield, 1, Owner.get()), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  538</span>    }</div>
-<div class="line"><span class="lineno">  539</span> </div>
-<div class="line"><span class="lineno">  540</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgMany(Attacker.get(), Owner.get(), 475, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  541</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgMany);</div>
-<div class="line"><span class="lineno">  542</span>    EXPECT_EQ(dmgMany.GetAbsorb(), 475u);</div>
-<div class="line"><span class="lineno">  543</span>    EXPECT_EQ(dmgMany.GetDamage(), 0u);</div>
-<div class="line"><span class="lineno">  544</span>}</div>
+<div class="line"><span class="lineno">  511</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgBreak(Attacker.get(), Owner.get(), 350, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  512</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgBreak);</div>
+<div class="line"><span class="lineno">  513</span>    EXPECT_EQ(dmgBreak.GetAbsorb(), 200u);</div>
+<div class="line"><span class="lineno">  514</span>    EXPECT_EQ(dmgBreak.GetDamage(), 150u);</div>
+<div class="line"><span class="lineno">  515</span>    EXPECT_FALSE(Owner-&gt;HasAura(singleShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  516</span> </div>
+<div class="line"><span class="lineno">  517</span>    <span class="comment">// Multi-shield stack path (3 shields): consumed in strict priority order (Ward -&gt; Sacred Shield -&gt; Generic)</span></div>
+<div class="line"><span class="lineno">  518</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* genericShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 21, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
+<div class="line"><span class="lineno">  519</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* sacredShield = BuildSchoolAbsorbSpell(58597, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
+<div class="line"><span class="lineno">  520</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* wardShield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 22, 100, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba0e4b88db8be01ea5d62cc08d07b28aae">SPELLFAMILY_MAGE</a>, 56);</div>
+<div class="line"><span class="lineno">  521</span> </div>
+<div class="line"><span class="lineno">  522</span>    Owner-&gt;AddAura(genericShield, 1, Owner.get());</div>
+<div class="line"><span class="lineno">  523</span>    Owner-&gt;AddAura(sacredShield, 1, Owner.get());</div>
+<div class="line"><span class="lineno">  524</span>    Owner-&gt;AddAura(wardShield, 1, Owner.get());</div>
+<div class="line"><span class="lineno">  525</span> </div>
+<div class="line"><span class="lineno">  526</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgOrder(Attacker.get(), Owner.get(), 150, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  527</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgOrder);</div>
+<div class="line"><span class="lineno">  528</span>    EXPECT_EQ(dmgOrder.GetAbsorb(), 150u);</div>
+<div class="line"><span class="lineno">  529</span>    EXPECT_EQ(dmgOrder.GetDamage(), 0u);</div>
+<div class="line"><span class="lineno">  530</span>    EXPECT_FALSE(Owner-&gt;HasAura(wardShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  531</span>    EXPECT_TRUE(Owner-&gt;HasAura(sacredShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_EQ(Owner-&gt;GetAuraEffect(sacredShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;GetAmount(), 50);</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_TRUE(Owner-&gt;HasAura(genericShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
+<div class="line"><span class="lineno">  534</span>    EXPECT_EQ(Owner-&gt;GetAuraEffect(genericShield-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;GetAmount(), 100);</div>
+<div class="line"><span class="lineno">  535</span> </div>
+<div class="line"><span class="lineno">  536</span>    Owner-&gt;RemoveAllAuras();</div>
+<div class="line"><span class="lineno">  537</span>    Owner-&gt;RunUpdateSpells(50);</div>
+<div class="line"><span class="lineno">  538</span> </div>
+<div class="line"><span class="lineno">  539</span>    <span class="comment">// &gt;8 shields (heap fallback path): 10 generic shields of 50 each = 500 absorb</span></div>
+<div class="line"><span class="lineno">  540</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 10; ++i)</div>
+<div class="line"><span class="lineno">  541</span>    {</div>
+<div class="line"><span class="lineno">  542</span>        <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* shield = BuildSchoolAbsorbSpell(TEST_BASE_SPELL_ID + 30 + i, 50, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>);</div>
+<div class="line"><span class="lineno">  543</span>        ASSERT_NE(Owner-&gt;AddAura(shield, 1, Owner.get()), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  544</span>    }</div>
+<div class="line"><span class="lineno">  545</span> </div>
+<div class="line"><span class="lineno">  546</span>    <a class="code hl_class" href="../../d2/d2d/classDamageInfo.html">DamageInfo</a> dmgMany(Attacker.get(), Owner.get(), 475, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a>, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  547</span>    <a class="code hl_function" href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a>(dmgMany);</div>
+<div class="line"><span class="lineno">  548</span>    EXPECT_EQ(dmgMany.GetAbsorb(), 475u);</div>
+<div class="line"><span class="lineno">  549</span>    EXPECT_EQ(dmgMany.GetDamage(), 0u);</div>
+<div class="line"><span class="lineno">  550</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa12667dd3f55738c93e1ddb1351779b42">SPELL_SCHOOL_MASK_NORMAL</a></div><div class="ttdeci">@ SPELL_SCHOOL_MASK_NORMAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:285</div></div>
-<div class="ttc" id="aUnit_8h_html_ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a></div><div class="ttdeci">@ DIRECT_DAMAGE</div><div class="ttdef"><b>Definition</b> Unit.h:269</div></div>
+<div class="ttc" id="aUnit_8h_html_ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab0b8a9de485ea928c497ac0b5f9040b1a471bd179f0ee161d55f1bb3dd5825336">DIRECT_DAMAGE</a></div><div class="ttdeci">@ DIRECT_DAMAGE</div><div class="ttdef"><b>Definition</b> Unit.h:271</div></div>
 <div class="ttc" id="aclassAuraEffect_html_afcf272bebf373ad3aebc03cce644cbee"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html#afcf272bebf373ad3aebc03cce644cbee">AuraEffect::GetAmount</a></div><div class="ttdeci">int32 GetAmount() const</div><div class="ttdef"><b>Definition</b> SpellAuraEffects.h:65</div></div>
-<div class="ttc" id="aclassDamageInfo_html"><div class="ttname"><a href="../../d2/d2d/classDamageInfo.html">DamageInfo</a></div><div class="ttdef"><b>Definition</b> Unit.h:351</div></div>
+<div class="ttc" id="aclassDamageInfo_html"><div class="ttname"><a href="../../d2/d2d/classDamageInfo.html">DamageInfo</a></div><div class="ttdef"><b>Definition</b> Unit.h:353</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a49bc14059c2bd3785231c52e0d54d382"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">SpellInfo::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> SpellInfo.h:344</div></div>
-<div class="ttc" id="aclassUnit_html_afee02684ed8309d7796335bdb1367a2d"><div class="ttname"><a href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a></div><div class="ttdeci">static void CalcAbsorbResist(DamageInfo &amp;dmgInfo, bool Splited=false, uint8 casterLevel=0)</div><div class="ttdef"><b>Definition</b> Unit.cpp:2448</div></div>
+<div class="ttc" id="aclassUnit_html_afee02684ed8309d7796335bdb1367a2d"><div class="ttname"><a href="../../df/dd9/classUnit.html#afee02684ed8309d7796335bdb1367a2d">Unit::CalcAbsorbResist</a></div><div class="ttdeci">static void CalcAbsorbResist(DamageInfo &amp;dmgInfo, bool Splited=false, uint8 casterLevel=0)</div><div class="ttdef"><b>Definition</b> Unit.cpp:2636</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l02448">Unit::CalcAbsorbResist()</a>, <a class="el" href="../../#l00269">DIRECT_DAMAGE</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00389">DamageInfo::GetAbsorb()</a>, <a class="el" href="../../#l00065">AuraEffect::GetAmount()</a>, <a class="el" href="../../#l00388">DamageInfo::GetDamage()</a>, <a class="el" href="../../#l00188">Aura::GetEffect()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, and <a class="el" href="../../#l03788">SPELLFAMILY_MAGE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l02636">Unit::CalcAbsorbResist()</a>, <a class="el" href="../../#l00271">DIRECT_DAMAGE</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00391">DamageInfo::GetAbsorb()</a>, <a class="el" href="../../#l00065">AuraEffect::GetAmount()</a>, <a class="el" href="../../#l00390">DamageInfo::GetDamage()</a>, <a class="el" href="../../#l00190">Aura::GetEffect()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00285">SPELL_SCHOOL_MASK_NORMAL</a>, and <a class="el" href="../../#l03788">SPELLFAMILY_MAGE</a>.</p>
 
 </div>
 </div>
@@ -481,12 +487,12 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  322</span>    EXPECT_FALSE(Owner-&gt;HasAura(channeledSpell-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
 <div class="line"><span class="lineno">  323</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a638f8f550e23b2e3180b481bb3f38076a493b6dc822a0de07fbd0dd07dbefb73a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a638f8f550e23b2e3180b481bb3f38076a493b6dc822a0de07fbd0dd07dbefb73a">SPELL_ATTR1_IS_CHANNELED</a></div><div class="ttdeci">@ SPELL_ATTR1_IS_CHANNELED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:409</div></div>
-<div class="ttc" id="aclassAura_html_a12bd6a502317b3d375117853da0fa4ed"><div class="ttname"><a href="../../db/dce/classAura.html#a12bd6a502317b3d375117853da0fa4ed">Aura::IsChanneled</a></div><div class="ttdeci">bool IsChanneled() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:174</div></div>
-<div class="ttc" id="aclassAura_html_a99930c42ad9f6e002ffe6de5e5fbe59b"><div class="ttname"><a href="../../db/dce/classAura.html#a99930c42ad9f6e002ffe6de5e5fbe59b">Aura::SetDuration</a></div><div class="ttdeci">void SetDuration(int32 duration, bool withMods=false)</div><div class="ttdef"><b>Definition</b> SpellAuras.cpp:938</div></div>
-<div class="ttc" id="aclassAura_html_abf0ff1d6e3be882ce7e8ddd7e935ab66"><div class="ttname"><a href="../../db/dce/classAura.html#abf0ff1d6e3be882ce7e8ddd7e935ab66">Aura::SetMaxDuration</a></div><div class="ttdeci">void SetMaxDuration(int32 duration)</div><div class="ttdef"><b>Definition</b> SpellAuras.h:141</div></div>
+<div class="ttc" id="aclassAura_html_a12bd6a502317b3d375117853da0fa4ed"><div class="ttname"><a href="../../db/dce/classAura.html#a12bd6a502317b3d375117853da0fa4ed">Aura::IsChanneled</a></div><div class="ttdeci">bool IsChanneled() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:176</div></div>
+<div class="ttc" id="aclassAura_html_a99930c42ad9f6e002ffe6de5e5fbe59b"><div class="ttname"><a href="../../db/dce/classAura.html#a99930c42ad9f6e002ffe6de5e5fbe59b">Aura::SetDuration</a></div><div class="ttdeci">void SetDuration(int32 duration, bool withMods=false)</div><div class="ttdef"><b>Definition</b> SpellAuras.cpp:947</div></div>
+<div class="ttc" id="aclassAura_html_abf0ff1d6e3be882ce7e8ddd7e935ab66"><div class="ttname"><a href="../../db/dce/classAura.html#abf0ff1d6e3be882ce7e8ddd7e935ab66">Aura::SetMaxDuration</a></div><div class="ttdeci">void SetMaxDuration(int32 duration)</div><div class="ttdef"><b>Definition</b> SpellAuras.h:143</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00174">Aura::IsChanneled()</a>, <a class="el" href="../../#l00938">Aura::SetDuration()</a>, <a class="el" href="../../#l00141">Aura::SetMaxDuration()</a>, and <a class="el" href="../../#l00409">SPELL_ATTR1_IS_CHANNELED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00176">Aura::IsChanneled()</a>, <a class="el" href="../../#l00947">Aura::SetDuration()</a>, <a class="el" href="../../#l00143">Aura::SetMaxDuration()</a>, and <a class="el" href="../../#l00409">SPELL_ATTR1_IS_CHANNELED</a>.</p>
 
 </div>
 </div>
@@ -515,32 +521,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  547</span>{</div>
-<div class="line"><span class="lineno">  548</span>    FastpathTestCreature* nearEnemy = SpawnExtraCreature(91520, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 8.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  549</span>    FastpathTestCreature* farEnemy = SpawnExtraCreature(91521, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 40.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  550</span>    FastpathTestCreature* deadEnemy = SpawnExtraCreature(91522, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 4.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  551</span>    deadEnemy-&gt;SetAlive(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  552</span> </div>
-<div class="line"><span class="lineno">  553</span>    FastpathTestCreature* nearAlly = SpawnExtraCreature(91523, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, 6.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  554</span>    FastpathTestCreature* farAlly = SpawnExtraCreature(91524, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, 35.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  555</span> </div>
-<div class="line"><span class="lineno">  556</span>    <a class="code hl_class" href="../../d5/d09/classAcore_1_1AnyAoETargetUnitInObjectRangeCheck.html">Acore::AnyAoETargetUnitInObjectRangeCheck</a> aoeCheck(Owner.get(), Owner.get(), 15.0f);</div>
-<div class="line"><span class="lineno">  557</span>    EXPECT_TRUE(aoeCheck(nearEnemy));</div>
-<div class="line"><span class="lineno">  558</span>    EXPECT_FALSE(aoeCheck(farEnemy));</div>
-<div class="line"><span class="lineno">  559</span>    EXPECT_FALSE(aoeCheck(deadEnemy));</div>
-<div class="line"><span class="lineno">  560</span>    EXPECT_FALSE(aoeCheck(nearAlly));</div>
+<div class="fragment"><div class="line"><span class="lineno">  553</span>{</div>
+<div class="line"><span class="lineno">  554</span>    FastpathTestCreature* nearEnemy = SpawnExtraCreature(91520, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 8.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  555</span>    FastpathTestCreature* farEnemy = SpawnExtraCreature(91521, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 40.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  556</span>    FastpathTestCreature* deadEnemy = SpawnExtraCreature(91522, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>, 4.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  557</span>    deadEnemy-&gt;SetAlive(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  558</span> </div>
+<div class="line"><span class="lineno">  559</span>    FastpathTestCreature* nearAlly = SpawnExtraCreature(91523, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, 6.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  560</span>    FastpathTestCreature* farAlly = SpawnExtraCreature(91524, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, 35.0f, 0.0f);</div>
 <div class="line"><span class="lineno">  561</span> </div>
-<div class="line"><span class="lineno">  562</span>    <a class="code hl_class" href="../../d4/d02/classAcore_1_1AnyGroupedUnitInObjectRangeCheck.html">Acore::AnyGroupedUnitInObjectRangeCheck</a> groupCheck(Owner.get(), Owner.get(), 15.0f, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  563</span>    EXPECT_FALSE(groupCheck(nearEnemy));</div>
-<div class="line"><span class="lineno">  564</span>    EXPECT_FALSE(groupCheck(farAlly));</div>
-<div class="line"><span class="lineno">  565</span>    EXPECT_FALSE(groupCheck(deadEnemy));</div>
-<div class="line"><span class="lineno">  566</span>    <span class="comment">// Uncontrolled same-faction creatures are treated as grouped in range by Unit::IsInRaidWith</span></div>
-<div class="line"><span class="lineno">  567</span>    EXPECT_TRUE(groupCheck(nearAlly));</div>
-<div class="line"><span class="lineno">  568</span>}</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_class" href="../../d5/d09/classAcore_1_1AnyAoETargetUnitInObjectRangeCheck.html">Acore::AnyAoETargetUnitInObjectRangeCheck</a> aoeCheck(Owner.get(), Owner.get(), 15.0f);</div>
+<div class="line"><span class="lineno">  563</span>    EXPECT_TRUE(aoeCheck(nearEnemy));</div>
+<div class="line"><span class="lineno">  564</span>    EXPECT_FALSE(aoeCheck(farEnemy));</div>
+<div class="line"><span class="lineno">  565</span>    EXPECT_FALSE(aoeCheck(deadEnemy));</div>
+<div class="line"><span class="lineno">  566</span>    EXPECT_FALSE(aoeCheck(nearAlly));</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    <a class="code hl_class" href="../../d4/d02/classAcore_1_1AnyGroupedUnitInObjectRangeCheck.html">Acore::AnyGroupedUnitInObjectRangeCheck</a> groupCheck(Owner.get(), Owner.get(), 15.0f, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  569</span>    EXPECT_FALSE(groupCheck(nearEnemy));</div>
+<div class="line"><span class="lineno">  570</span>    EXPECT_FALSE(groupCheck(farAlly));</div>
+<div class="line"><span class="lineno">  571</span>    EXPECT_FALSE(groupCheck(deadEnemy));</div>
+<div class="line"><span class="lineno">  572</span>    <span class="comment">// Uncontrolled same-faction creatures are treated as grouped in range by Unit::IsInRaidWith</span></div>
+<div class="line"><span class="lineno">  573</span>    EXPECT_TRUE(groupCheck(nearAlly));</div>
+<div class="line"><span class="lineno">  574</span>}</div>
 <div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:38</div></div>
 <div class="ttc" id="aIntegrationTestFixture_8h_html_af72a10157e381ef81a175a8ac4844d73"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_MONSTERS</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:37</div></div>
-<div class="ttc" id="aclassAcore_1_1AnyAoETargetUnitInObjectRangeCheck_html"><div class="ttname"><a href="../../d5/d09/classAcore_1_1AnyAoETargetUnitInObjectRangeCheck.html">Acore::AnyAoETargetUnitInObjectRangeCheck</a></div><div class="ttdef"><b>Definition</b> GridNotifiers.h:1180</div></div>
-<div class="ttc" id="aclassAcore_1_1AnyGroupedUnitInObjectRangeCheck_html"><div class="ttname"><a href="../../d4/d02/classAcore_1_1AnyGroupedUnitInObjectRangeCheck.html">Acore::AnyGroupedUnitInObjectRangeCheck</a></div><div class="ttdef"><b>Definition</b> GridNotifiers.h:1102</div></div>
+<div class="ttc" id="aclassAcore_1_1AnyAoETargetUnitInObjectRangeCheck_html"><div class="ttname"><a href="../../d5/d09/classAcore_1_1AnyAoETargetUnitInObjectRangeCheck.html">Acore::AnyAoETargetUnitInObjectRangeCheck</a></div><div class="ttdef"><b>Definition</b> GridNotifiers.h:1179</div></div>
+<div class="ttc" id="aclassAcore_1_1AnyGroupedUnitInObjectRangeCheck_html"><div class="ttname"><a href="../../d4/d02/classAcore_1_1AnyGroupedUnitInObjectRangeCheck.html">Acore::AnyGroupedUnitInObjectRangeCheck</a></div><div class="ttdef"><b>Definition</b> GridNotifiers.h:1101</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00038">TEST_FACTION_HOSTILE_TO_ALL</a>, and <a class="el" href="../../#l00037">TEST_FACTION_HOSTILE_TO_MONSTERS</a>.</p>
 
@@ -614,10 +620,10 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  407</span>    auraLarge-&gt;<a class="code hl_function" href="../../db/dce/classAura.html#a6ee04786fcd54da7e3e2b7a0277adeb8">GetEffect</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>)-&gt;<a class="code hl_function" href="../../d7/d46/classAuraEffect.html#a1e57c07b017695d76137b0d81074df1e">Update</a>(1000, Owner.get());</div>
 <div class="line"><span class="lineno">  408</span>    EXPECT_EQ(largeTicks, 36u);</div>
 <div class="line"><span class="lineno">  409</span>}</div>
-<div class="ttc" id="aclassAuraEffect_html_a1e57c07b017695d76137b0d81074df1e"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html#a1e57c07b017695d76137b0d81074df1e">AuraEffect::Update</a></div><div class="ttdeci">void Update(uint32 diff, Unit *caster)</div><div class="ttdef"><b>Definition</b> SpellAuraEffects.cpp:966</div></div>
-<div class="ttc" id="aclassAura_html_a2c50fc66f2336dabbc94f8ba8b564194"><div class="ttname"><a href="../../db/dce/classAura.html#a2c50fc66f2336dabbc94f8ba8b564194">Aura::GetApplicationOfTarget</a></div><div class="ttdeci">AuraApplication const * GetApplicationOfTarget(ObjectGuid guid) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:196</div></div>
+<div class="ttc" id="aclassAuraEffect_html_a1e57c07b017695d76137b0d81074df1e"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html#a1e57c07b017695d76137b0d81074df1e">AuraEffect::Update</a></div><div class="ttdeci">void Update(uint32 diff, Unit *caster)</div><div class="ttdef"><b>Definition</b> SpellAuraEffects.cpp:968</div></div>
+<div class="ttc" id="aclassAura_html_a2c50fc66f2336dabbc94f8ba8b564194"><div class="ttname"><a href="../../db/dce/classAura.html#a2c50fc66f2336dabbc94f8ba8b564194">Aura::GetApplicationOfTarget</a></div><div class="ttdeci">AuraApplication const * GetApplicationOfTarget(ObjectGuid guid) const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:198</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00132">Aura::ApplyForTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00196">Aura::GetApplicationOfTarget()</a>, <a class="el" href="../../#l00188">Aura::GetEffect()</a>, <a class="el" href="../../#l00938">Aura::SetDuration()</a>, <a class="el" href="../../#l00141">Aura::SetMaxDuration()</a>, <a class="el" href="../../#l00037">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, <a class="el" href="../../#l00327">Aura::TryCreate()</a>, and <a class="el" href="../../#l00966">AuraEffect::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00134">Aura::ApplyForTargets()</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00198">Aura::GetApplicationOfTarget()</a>, <a class="el" href="../../#l00190">Aura::GetEffect()</a>, <a class="el" href="../../#l00947">Aura::SetDuration()</a>, <a class="el" href="../../#l00143">Aura::SetMaxDuration()</a>, <a class="el" href="../../#l00037">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, <a class="el" href="../../#l00327">Aura::TryCreate()</a>, and <a class="el" href="../../#l00968">AuraEffect::Update()</a>.</p>
 
 </div>
 </div>
@@ -692,10 +698,10 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  299</span>    EXPECT_EQ(ticks, 2u);</div>
 <div class="line"><span class="lineno">  300</span>}</div>
 <div class="ttc" id="aclassAuraEffect_html_a8b39616fd9d0543194c9d6dbec186f55"><div class="ttname"><a href="../../d7/d46/classAuraEffect.html#a8b39616fd9d0543194c9d6dbec186f55">AuraEffect::SetPeriodic</a></div><div class="ttdeci">void SetPeriodic(bool isPeriodic)</div><div class="ttdef"><b>Definition</b> SpellAuraEffects.h:96</div></div>
-<div class="ttc" id="aclassAura_html_a462457cadd52ba8a0edd5609c71ebbc0"><div class="ttname"><a href="../../db/dce/classAura.html#a462457cadd52ba8a0edd5609c71ebbc0">Aura::IsRemoved</a></div><div class="ttdeci">bool IsRemoved() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:173</div></div>
-<div class="ttc" id="aclassAura_html_a5e79eaa33b5f9ae5aaa44a62d096d6fe"><div class="ttname"><a href="../../db/dce/classAura.html#a5e79eaa33b5f9ae5aaa44a62d096d6fe">Aura::GetDuration</a></div><div class="ttdeci">int32 GetDuration() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:144</div></div>
+<div class="ttc" id="aclassAura_html_a462457cadd52ba8a0edd5609c71ebbc0"><div class="ttname"><a href="../../db/dce/classAura.html#a462457cadd52ba8a0edd5609c71ebbc0">Aura::IsRemoved</a></div><div class="ttdeci">bool IsRemoved() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:175</div></div>
+<div class="ttc" id="aclassAura_html_a5e79eaa33b5f9ae5aaa44a62d096d6fe"><div class="ttname"><a href="../../db/dce/classAura.html#a5e79eaa33b5f9ae5aaa44a62d096d6fe">Aura::GetDuration</a></div><div class="ttdeci">int32 GetDuration() const</div><div class="ttdef"><b>Definition</b> SpellAuras.h:146</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00425">SpellInfo::_spellSpecific</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00144">Aura::GetDuration()</a>, <a class="el" href="../../#l00188">Aura::GetEffect()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00174">Aura::IsChanneled()</a>, <a class="el" href="../../#l00173">Aura::IsRemoved()</a>, <a class="el" href="../../#l00938">Aura::SetDuration()</a>, <a class="el" href="../../#l00141">Aura::SetMaxDuration()</a>, <a class="el" href="../../#l00096">AuraEffect::SetPeriodic()</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, <a class="el" href="../../#l00772">SPELL_EFFECT_APPLY_AURA</a>, and <a class="el" href="../../#l00151">SPELL_SPECIFIC_NORMAL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00428">SpellInfo::_spellSpecific</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00146">Aura::GetDuration()</a>, <a class="el" href="../../#l00190">Aura::GetEffect()</a>, <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00176">Aura::IsChanneled()</a>, <a class="el" href="../../#l00175">Aura::IsRemoved()</a>, <a class="el" href="../../#l00947">Aura::SetDuration()</a>, <a class="el" href="../../#l00143">Aura::SetMaxDuration()</a>, <a class="el" href="../../#l00096">AuraEffect::SetPeriodic()</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, <a class="el" href="../../#l00772">SPELL_EFFECT_APPLY_AURA</a>, and <a class="el" href="../../#l00151">SPELL_SPECIFIC_NORMAL</a>.</p>
 
 </div>
 </div>
@@ -764,7 +770,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  363</span>    EXPECT_FALSE(Owner-&gt;HasAura(selfRemoveSpell-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a49bc14059c2bd3785231c52e0d54d382">Id</a>));</div>
 <div class="line"><span class="lineno">  364</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00938">Aura::SetDuration()</a>, and <a class="el" href="../../#l00141">Aura::SetMaxDuration()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00344">SpellInfo::Id</a>, <a class="el" href="../../#l00947">Aura::SetDuration()</a>, and <a class="el" href="../../#l00143">Aura::SetMaxDuration()</a>.</p>
 
 </div>
 </div>
@@ -774,7 +780,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7ee4929d46277e5eb29eea0f8a31fa60.html">Spells</a></li><li class="navelem"><a class="el" href="../../db/dae/AuraUpdateFastpathTest_8cpp.html">AuraUpdateFastpathTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

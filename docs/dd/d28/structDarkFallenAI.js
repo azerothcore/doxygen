@@ -11,6 +11,5 @@ var structDarkFallenAI =
     [ "UpdateAI", "dd/d28/structDarkFallenAI.html#a3f5eedc3dc2acc99022986d60884db2f", null ],
     [ "AttackSpellId", "dd/d28/structDarkFallenAI.html#a9bca7b1181e8227009d6b6403cc319e5", null ],
     [ "IsDoingEmotes", "dd/d28/structDarkFallenAI.html#a458d3c30754219de8a4a0e9acd661d11", null ],
-    [ "Scheduler", "dd/d28/structDarkFallenAI.html#a3c91e48243ed3f35ba2951ed6e63b116", null ],
     [ "TriggerGuid", "dd/d28/structDarkFallenAI.html#a7ac28f3199786f5e75f11f19c8353cbc", null ]
 ];

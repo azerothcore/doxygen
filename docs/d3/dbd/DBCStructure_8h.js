@@ -60,6 +60,7 @@ var DBCStructure_8h =
     [ "ItemRandomPropertiesEntry", "d2/d0a/structItemRandomPropertiesEntry.html", "d2/d0a/structItemRandomPropertiesEntry" ],
     [ "ItemRandomSuffixEntry", "dd/d45/structItemRandomSuffixEntry.html", "dd/d45/structItemRandomSuffixEntry" ],
     [ "ItemSetEntry", "d8/d3a/structItemSetEntry.html", "d8/d3a/structItemSetEntry" ],
+    [ "LFGDungeonExpansionEntry", "d6/dd4/structLFGDungeonExpansionEntry.html", "d6/dd4/structLFGDungeonExpansionEntry" ],
     [ "LFGDungeonEntry", "d8/dbf/structLFGDungeonEntry.html", "d8/dbf/structLFGDungeonEntry" ],
     [ "LightEntry", "d2/d1e/structLightEntry.html", "d2/d1e/structLightEntry" ],
     [ "LiquidTypeEntry", "da/d20/structLiquidTypeEntry.html", "da/d20/structLiquidTypeEntry" ],

@@ -127,6 +127,7 @@ $(document).ready(function(){initNavTree('d4/d1c/PlayerDeathReleaseTest_8cpp.htm
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Spell.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
@@ -191,24 +192,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  345</span>{</div>
-<div class="line"><span class="lineno">  346</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> TEST_AREA_ID = 990010;</div>
-<div class="line"><span class="lineno">  347</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_HORDE, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  348</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_FAR, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  349</span> </div>
-<div class="line"><span class="lineno">  350</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* alliance = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(0, 100.0f, 100.0f, 0.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>,</div>
-<div class="line"><span class="lineno">  351</span>        TEST_AREA_ID, TEST_ZONE_ID);</div>
-<div class="line"><span class="lineno">  352</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* horde = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(0, 100.0f, 100.0f, 0.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>,</div>
-<div class="line"><span class="lineno">  353</span>        TEST_AREA_ID, TEST_ZONE_ID);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_HORDE, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  356</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_FAR, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  357</span> </div>
-<div class="line"><span class="lineno">  358</span>    ASSERT_NE(alliance, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  359</span>    EXPECT_EQ(alliance-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a>, GRAVEYARD_FAR);</div>
-<div class="line"><span class="lineno">  360</span>    ASSERT_NE(horde, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(horde-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a>, GRAVEYARD_HORDE);</div>
-<div class="line"><span class="lineno">  362</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  346</span>{</div>
+<div class="line"><span class="lineno">  347</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> TEST_AREA_ID = 990010;</div>
+<div class="line"><span class="lineno">  348</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_HORDE, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  349</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_FAR, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  350</span> </div>
+<div class="line"><span class="lineno">  351</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* alliance = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(0, 100.0f, 100.0f, 0.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>,</div>
+<div class="line"><span class="lineno">  352</span>        TEST_AREA_ID, TEST_ZONE_ID);</div>
+<div class="line"><span class="lineno">  353</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* horde = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(0, 100.0f, 100.0f, 0.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>,</div>
+<div class="line"><span class="lineno">  354</span>        TEST_AREA_ID, TEST_ZONE_ID);</div>
+<div class="line"><span class="lineno">  355</span> </div>
+<div class="line"><span class="lineno">  356</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_HORDE, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  357</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_FAR, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>    ASSERT_NE(alliance, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(alliance-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a>, GRAVEYARD_FAR);</div>
+<div class="line"><span class="lineno">  361</span>    ASSERT_NE(horde, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  362</span>    EXPECT_EQ(horde-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a>, GRAVEYARD_HORDE);</div>
+<div class="line"><span class="lineno">  363</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aGameGraveyard_8h_html_ac68c2a63982a6142e1931450d7b6115c"><div class="ttname"><a href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a></div><div class="ttdeci">#define sGraveyard</div><div class="ttdef"><b>Definition</b> GameGraveyard.h:85</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
@@ -245,17 +246,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  448</span>{</div>
-<div class="line"><span class="lineno">  449</span>    GraveyardRedirect::Active = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  450</span>    JoinBattleground(std::make_unique&lt;Battleground&gt;(), <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>    Die();</div>
-<div class="line"><span class="lineno">  453</span> </div>
-<div class="line"><span class="lineno">  454</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  455</span>    ASSERT_EQ(sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  456</span>    ExpectReleasePosition(sent[0], GRAVEYARD_HORDE);</div>
-<div class="line"><span class="lineno">  457</span>    EXPECT_EQ(GraveyardRedirect::Calls, 0u);</div>
-<div class="line"><span class="lineno">  458</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  449</span>{</div>
+<div class="line"><span class="lineno">  450</span>    GraveyardRedirect::Active = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  451</span>    JoinBattleground(std::make_unique&lt;Battleground&gt;(), <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a80bb98f9049563b07d3b738a0783366a">TEAM_HORDE</a>);</div>
+<div class="line"><span class="lineno">  452</span> </div>
+<div class="line"><span class="lineno">  453</span>    Die();</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  456</span>    ASSERT_EQ(sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  457</span>    ExpectReleasePosition(sent[0], GRAVEYARD_HORDE);</div>
+<div class="line"><span class="lineno">  458</span>    EXPECT_EQ(GraveyardRedirect::Calls, 0u);</div>
+<div class="line"><span class="lineno">  459</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a></div><div class="ttdeci">@ SMSG_DEATH_RELEASE_LOC</div><div class="ttdef"><b>Definition</b> Opcodes.h:918</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00918">SMSG_DEATH_RELEASE_LOC</a>, and <a class="el" href="../../#l00749">TEAM_HORDE</a>.</p>
@@ -287,19 +288,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  461</span>{</div>
-<div class="line"><span class="lineno">  462</span>    <span class="comment">// The battleground picks its own graveyard, not the one of the zone</span></div>
-<div class="line"><span class="lineno">  463</span>    AddGraveyard(<a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>], 300.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  464</span>    JoinBattleground(std::make_unique&lt;BattlegroundAB&gt;(), <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  465</span> </div>
-<div class="line"><span class="lineno">  466</span>    Die();</div>
-<div class="line"><span class="lineno">  467</span>    Actor-&gt;RepopAtGraveyard();</div>
-<div class="line"><span class="lineno">  468</span> </div>
-<div class="line"><span class="lineno">  469</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  470</span>    ASSERT_EQ(sent.size(), 2u);</div>
-<div class="line"><span class="lineno">  471</span>    ExpectReleasePosition(sent[0], <a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>]);</div>
-<div class="line"><span class="lineno">  472</span>    ExpectReleasePosition(sent[1], <a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>]);</div>
-<div class="line"><span class="lineno">  473</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  462</span>{</div>
+<div class="line"><span class="lineno">  463</span>    <span class="comment">// The battleground picks its own graveyard, not the one of the zone</span></div>
+<div class="line"><span class="lineno">  464</span>    AddGraveyard(<a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>], 300.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  465</span>    JoinBattleground(std::make_unique&lt;BattlegroundAB&gt;(), <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  466</span> </div>
+<div class="line"><span class="lineno">  467</span>    Die();</div>
+<div class="line"><span class="lineno">  468</span>    Actor-&gt;RepopAtGraveyard();</div>
+<div class="line"><span class="lineno">  469</span> </div>
+<div class="line"><span class="lineno">  470</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  471</span>    ASSERT_EQ(sent.size(), 2u);</div>
+<div class="line"><span class="lineno">  472</span>    ExpectReleasePosition(sent[0], <a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>]);</div>
+<div class="line"><span class="lineno">  473</span>    ExpectReleasePosition(sent[1], <a class="code hl_variable" href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a>[<a class="code hl_enumvalue" href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a>]);</div>
+<div class="line"><span class="lineno">  474</span>}</div>
 <div class="ttc" id="aBattlegroundAB_8h_html_a6f996d495e116848d3bd6384e501d51e"><div class="ttname"><a href="../../d2/d35/BattlegroundAB_8h.html#a6f996d495e116848d3bd6384e501d51e">BG_AB_GraveyardIds</a></div><div class="ttdeci">const uint32 BG_AB_GraveyardIds[BG_AB_ALL_NODES_COUNT]</div><div class="ttdef"><b>Definition</b> BattlegroundAB.h:179</div></div>
 <div class="ttc" id="aBattlegroundAB_8h_html_a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b"><div class="ttname"><a href="../../d2/d35/BattlegroundAB_8h.html#a7cb15f4d123cdbe557e15c7daaf014adaff156e654b47fd901f6fb6c8144b459b">BG_AB_SPIRIT_ALIANCE</a></div><div class="ttdeci">@ BG_AB_SPIRIT_ALIANCE</div><div class="ttdef"><b>Definition</b> BattlegroundAB.h:106</div></div>
 </div><!-- fragment -->
@@ -332,93 +333,93 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  525</span>{</div>
-<div class="line"><span class="lineno">  526</span>    <span class="keyword">struct </span>Case</div>
-<div class="line"><span class="lineno">  527</span>    {</div>
-<div class="line"><span class="lineno">  528</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> PvPState;</div>
-<div class="line"><span class="lineno">  529</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>;</div>
-<div class="line"><span class="lineno">  530</span>        <span class="keywordtype">bool</span> Lootable;</div>
-<div class="line"><span class="lineno">  531</span>        <span class="keywordtype">bool</span> Insignia;</div>
-<div class="line"><span class="lineno">  532</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <a class="code hl_enumeration" href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537c">CorpseFlags</a>;</div>
-<div class="line"><span class="lineno">  533</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> BonesFlags;</div>
-<div class="line"><span class="lineno">  534</span>    };</div>
-<div class="line"><span class="lineno">  535</span> </div>
-<div class="line"><span class="lineno">  536</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> PVP = <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a1f0f2b9eda2847916a986e6aab0b653a">UNIT_BYTE2_FLAG_PVP</a>;</div>
-<div class="line"><span class="lineno">  537</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FFA = <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a30e3d9f365bdf3a3c77f106080ab70cc">UNIT_BYTE2_FLAG_FFA_PVP</a>;</div>
-<div class="line"><span class="lineno">  538</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> HELM = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458">PLAYER_FLAGS_HIDE_HELM</a>;</div>
-<div class="line"><span class="lineno">  539</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> CLOAK = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88">PLAYER_FLAGS_HIDE_CLOAK</a>;</div>
-<div class="line"><span class="lineno">  540</span>    Case <span class="keyword">const</span> cases[] =</div>
-<div class="line"><span class="lineno">  541</span>    {</div>
-<div class="line"><span class="lineno">  542</span>        { 0,         0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x00, 0x01 },</div>
-<div class="line"><span class="lineno">  543</span>        { PVP,       0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x04, 0x05 },</div>
-<div class="line"><span class="lineno">  544</span>        { PVP | FFA, 0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x44, 0x45 },</div>
-<div class="line"><span class="lineno">  545</span>        { 0,         HELM,         <span class="keyword">false</span>, <span class="keyword">false</span>, 0x08, 0x09 },</div>
-<div class="line"><span class="lineno">  546</span>        { PVP,       CLOAK,        <span class="keyword">false</span>, <span class="keyword">false</span>, 0x14, 0x15 },</div>
-<div class="line"><span class="lineno">  547</span>        { PVP,       HELM | CLOAK, <span class="keyword">false</span>, <span class="keyword">false</span>, 0x1C, 0x1D },</div>
-<div class="line"><span class="lineno">  548</span>        { PVP,       0,            <span class="keyword">true</span>,  <span class="keyword">false</span>, 0x24, 0x25 },</div>
-<div class="line"><span class="lineno">  549</span>        { PVP,       0,            <span class="keyword">true</span>,  <span class="keyword">true</span>,  0x24, 0x05 },</div>
-<div class="line"><span class="lineno">  550</span>        { PVP,       HELM | CLOAK, <span class="keyword">true</span>,  <span class="keyword">true</span>,  0x3C, 0x1D }</div>
-<div class="line"><span class="lineno">  551</span>    };</div>
-<div class="line"><span class="lineno">  552</span> </div>
-<div class="line"><span class="lineno">  553</span>    <span class="comment">// Deleting a corpse queues a statement</span></div>
-<div class="line"><span class="lineno">  554</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
-<div class="line"><span class="lineno">  555</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
-<div class="line"><span class="lineno">  556</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
-<div class="line"><span class="lineno">  557</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6240cd023cd5f2d3d6239569cdc63a75">CONFIG_DEATH_BONES_BG_OR_ARENA</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  558</span>    <span class="comment">// Bones only appear in a loaded grid</span></div>
-<div class="line"><span class="lineno">  559</span>    GetTestMap()-&gt;LoadGrid(Actor-&gt;GetPositionX(), Actor-&gt;GetPositionY());</div>
-<div class="line"><span class="lineno">  560</span> </div>
-<div class="line"><span class="lineno">  561</span>    <span class="keywordflow">for</span> (Case <span class="keyword">const</span>&amp; test : cases)</div>
-<div class="line"><span class="lineno">  562</span>    {</div>
-<div class="line"><span class="lineno">  563</span>        SCOPED_TRACE(testing::Message() &lt;&lt; <span class="stringliteral">&quot;corpse flags &quot;</span> &lt;&lt; test.CorpseFlags &lt;&lt; <span class="stringliteral">&quot;, insignia &quot;</span> &lt;&lt; test.Insignia);</div>
-<div class="line"><span class="lineno">  564</span>        Actor-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 1, test.PvPState);</div>
-<div class="line"><span class="lineno">  565</span>        Actor-&gt;RemovePlayerFlag(<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>(HELM | CLOAK));</div>
-<div class="line"><span class="lineno">  566</span>        Actor-&gt;SetPlayerFlag(<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>(test.PlayerFlags));</div>
-<div class="line"><span class="lineno">  567</span>        Die();</div>
-<div class="line"><span class="lineno">  568</span>        Actor-&gt;BuildPlayerRepop();</div>
-<div class="line"><span class="lineno">  569</span>        <span class="comment">// Later changes of the owner don&#39;t matter</span></div>
-<div class="line"><span class="lineno">  570</span>        Actor-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 1, test.PvPState ? 0 : PVP);</div>
-<div class="line"><span class="lineno">  571</span> </div>
-<div class="line"><span class="lineno">  572</span>        <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>* corpse = Actor-&gt;GetCorpse();</div>
-<div class="line"><span class="lineno">  573</span>        ASSERT_NE(corpse, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  574</span>        <span class="comment">// The release sets it in battlegrounds and Wintergrasp</span></div>
-<div class="line"><span class="lineno">  575</span>        <span class="keywordflow">if</span> (test.Lootable)</div>
-<div class="line"><span class="lineno">  576</span>            corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a79a7a80acdec46961b4d8aaead4ae631">SetFlag</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80">CORPSE_FLAG_LOOTABLE</a>);</div>
-<div class="line"><span class="lineno">  577</span>        EXPECT_EQ(corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>), test.CorpseFlags);</div>
-<div class="line"><span class="lineno">  578</span>        EXPECT_EQ(IsRemoveInsigniaTarget(corpse), test.Lootable);</div>
-<div class="line"><span class="lineno">  579</span> </div>
-<div class="line"><span class="lineno">  580</span>        <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>* bones = GetTestMap()-&gt;ConvertCorpseToBones(Actor-&gt;GetGUID(), test.Insignia);</div>
-<div class="line"><span class="lineno">  581</span>        ASSERT_NE(bones, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  582</span>        EXPECT_EQ(bones-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>), test.BonesFlags);</div>
-<div class="line"><span class="lineno">  583</span>        EXPECT_FALSE(IsRemoveInsigniaTarget(bones));</div>
-<div class="line"><span class="lineno">  584</span> </div>
-<div class="line"><span class="lineno">  585</span>        GetTestMap()-&gt;RemoveCorpse(bones);</div>
-<div class="line"><span class="lineno">  586</span>        <span class="keyword">delete</span> bones;</div>
-<div class="line"><span class="lineno">  587</span>    }</div>
-<div class="line"><span class="lineno">  588</span> </div>
-<div class="line"><span class="lineno">  589</span>    <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* operation = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
-<div class="line"><span class="lineno">  590</span>        <span class="keyword">delete</span> operation;</div>
-<div class="line"><span class="lineno">  591</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  526</span>{</div>
+<div class="line"><span class="lineno">  527</span>    <span class="keyword">struct </span>Case</div>
+<div class="line"><span class="lineno">  528</span>    {</div>
+<div class="line"><span class="lineno">  529</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> PvPState;</div>
+<div class="line"><span class="lineno">  530</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>;</div>
+<div class="line"><span class="lineno">  531</span>        <span class="keywordtype">bool</span> Lootable;</div>
+<div class="line"><span class="lineno">  532</span>        <span class="keywordtype">bool</span> Insignia;</div>
+<div class="line"><span class="lineno">  533</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <a class="code hl_enumeration" href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537c">CorpseFlags</a>;</div>
+<div class="line"><span class="lineno">  534</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> BonesFlags;</div>
+<div class="line"><span class="lineno">  535</span>    };</div>
+<div class="line"><span class="lineno">  536</span> </div>
+<div class="line"><span class="lineno">  537</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> PVP = <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a1f0f2b9eda2847916a986e6aab0b653a">UNIT_BYTE2_FLAG_PVP</a>;</div>
+<div class="line"><span class="lineno">  538</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> FFA = <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a30e3d9f365bdf3a3c77f106080ab70cc">UNIT_BYTE2_FLAG_FFA_PVP</a>;</div>
+<div class="line"><span class="lineno">  539</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> HELM = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458">PLAYER_FLAGS_HIDE_HELM</a>;</div>
+<div class="line"><span class="lineno">  540</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> CLOAK = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88">PLAYER_FLAGS_HIDE_CLOAK</a>;</div>
+<div class="line"><span class="lineno">  541</span>    Case <span class="keyword">const</span> cases[] =</div>
+<div class="line"><span class="lineno">  542</span>    {</div>
+<div class="line"><span class="lineno">  543</span>        { 0,         0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x00, 0x01 },</div>
+<div class="line"><span class="lineno">  544</span>        { PVP,       0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x04, 0x05 },</div>
+<div class="line"><span class="lineno">  545</span>        { PVP | FFA, 0,            <span class="keyword">false</span>, <span class="keyword">false</span>, 0x44, 0x45 },</div>
+<div class="line"><span class="lineno">  546</span>        { 0,         HELM,         <span class="keyword">false</span>, <span class="keyword">false</span>, 0x08, 0x09 },</div>
+<div class="line"><span class="lineno">  547</span>        { PVP,       CLOAK,        <span class="keyword">false</span>, <span class="keyword">false</span>, 0x14, 0x15 },</div>
+<div class="line"><span class="lineno">  548</span>        { PVP,       HELM | CLOAK, <span class="keyword">false</span>, <span class="keyword">false</span>, 0x1C, 0x1D },</div>
+<div class="line"><span class="lineno">  549</span>        { PVP,       0,            <span class="keyword">true</span>,  <span class="keyword">false</span>, 0x24, 0x25 },</div>
+<div class="line"><span class="lineno">  550</span>        { PVP,       0,            <span class="keyword">true</span>,  <span class="keyword">true</span>,  0x24, 0x05 },</div>
+<div class="line"><span class="lineno">  551</span>        { PVP,       HELM | CLOAK, <span class="keyword">true</span>,  <span class="keyword">true</span>,  0x3C, 0x1D }</div>
+<div class="line"><span class="lineno">  552</span>    };</div>
+<div class="line"><span class="lineno">  553</span> </div>
+<div class="line"><span class="lineno">  554</span>    <span class="comment">// Deleting a corpse queues a statement</span></div>
+<div class="line"><span class="lineno">  555</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
+<div class="line"><span class="lineno">  556</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
+<div class="line"><span class="lineno">  557</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
+<div class="line"><span class="lineno">  558</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6240cd023cd5f2d3d6239569cdc63a75">CONFIG_DEATH_BONES_BG_OR_ARENA</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  559</span>    <span class="comment">// Bones only appear in a loaded grid</span></div>
+<div class="line"><span class="lineno">  560</span>    GetTestMap()-&gt;LoadGrid(Actor-&gt;GetPositionX(), Actor-&gt;GetPositionY());</div>
+<div class="line"><span class="lineno">  561</span> </div>
+<div class="line"><span class="lineno">  562</span>    <span class="keywordflow">for</span> (Case <span class="keyword">const</span>&amp; test : cases)</div>
+<div class="line"><span class="lineno">  563</span>    {</div>
+<div class="line"><span class="lineno">  564</span>        SCOPED_TRACE(testing::Message() &lt;&lt; <span class="stringliteral">&quot;corpse flags &quot;</span> &lt;&lt; test.CorpseFlags &lt;&lt; <span class="stringliteral">&quot;, insignia &quot;</span> &lt;&lt; test.Insignia);</div>
+<div class="line"><span class="lineno">  565</span>        Actor-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 1, test.PvPState);</div>
+<div class="line"><span class="lineno">  566</span>        Actor-&gt;RemovePlayerFlag(<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>(HELM | CLOAK));</div>
+<div class="line"><span class="lineno">  567</span>        Actor-&gt;SetPlayerFlag(<a class="code hl_enumeration" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a>(test.PlayerFlags));</div>
+<div class="line"><span class="lineno">  568</span>        Die();</div>
+<div class="line"><span class="lineno">  569</span>        Actor-&gt;BuildPlayerRepop();</div>
+<div class="line"><span class="lineno">  570</span>        <span class="comment">// Later changes of the owner don&#39;t matter</span></div>
+<div class="line"><span class="lineno">  571</span>        Actor-&gt;SetByteValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a>, 1, test.PvPState ? 0 : PVP);</div>
+<div class="line"><span class="lineno">  572</span> </div>
+<div class="line"><span class="lineno">  573</span>        <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>* corpse = Actor-&gt;GetCorpse();</div>
+<div class="line"><span class="lineno">  574</span>        ASSERT_NE(corpse, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  575</span>        <span class="comment">// The release sets it in battlegrounds and Wintergrasp</span></div>
+<div class="line"><span class="lineno">  576</span>        <span class="keywordflow">if</span> (test.Lootable)</div>
+<div class="line"><span class="lineno">  577</span>            corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a79a7a80acdec46961b4d8aaead4ae631">SetFlag</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80">CORPSE_FLAG_LOOTABLE</a>);</div>
+<div class="line"><span class="lineno">  578</span>        EXPECT_EQ(corpse-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>), test.CorpseFlags);</div>
+<div class="line"><span class="lineno">  579</span>        EXPECT_EQ(IsRemoveInsigniaTarget(corpse), test.Lootable);</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>        <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>* bones = GetTestMap()-&gt;ConvertCorpseToBones(Actor-&gt;GetGUID(), test.Insignia);</div>
+<div class="line"><span class="lineno">  582</span>        ASSERT_NE(bones, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  583</span>        EXPECT_EQ(bones-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a>), test.BonesFlags);</div>
+<div class="line"><span class="lineno">  584</span>        EXPECT_FALSE(IsRemoveInsigniaTarget(bones));</div>
+<div class="line"><span class="lineno">  585</span> </div>
+<div class="line"><span class="lineno">  586</span>        GetTestMap()-&gt;RemoveCorpse(bones);</div>
+<div class="line"><span class="lineno">  587</span>        <span class="keyword">delete</span> bones;</div>
+<div class="line"><span class="lineno">  588</span>    }</div>
+<div class="line"><span class="lineno">  589</span> </div>
+<div class="line"><span class="lineno">  590</span>    <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* operation = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
+<div class="line"><span class="lineno">  591</span>        <span class="keyword">delete</span> operation;</div>
+<div class="line"><span class="lineno">  592</span>}</div>
 <div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
-<div class="ttc" id="aCorpse_8h_html_ac7edfbd0ad6d8a44c4ac0fe7af8f537c"><div class="ttname"><a href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537c">CorpseFlags</a></div><div class="ttdeci">CorpseFlags</div><div class="ttdef"><b>Definition</b> Corpse.h:38</div></div>
-<div class="ttc" id="aCorpse_8h_html_ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80"><div class="ttname"><a href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80">CORPSE_FLAG_LOOTABLE</a></div><div class="ttdeci">@ CORPSE_FLAG_LOOTABLE</div><div class="ttdef"><b>Definition</b> Corpse.h:45</div></div>
+<div class="ttc" id="aCorpse_8h_html_ac7edfbd0ad6d8a44c4ac0fe7af8f537c"><div class="ttname"><a href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537c">CorpseFlags</a></div><div class="ttdeci">CorpseFlags</div><div class="ttdef"><b>Definition</b> Corpse.h:39</div></div>
+<div class="ttc" id="aCorpse_8h_html_ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80"><div class="ttname"><a href="../../dc/d1d/Corpse_8h.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80">CORPSE_FLAG_LOOTABLE</a></div><div class="ttdeci">@ CORPSE_FLAG_LOOTABLE</div><div class="ttdef"><b>Definition</b> Corpse.h:46</div></div>
 <div class="ttc" id="aDBCEnums_8h_html_a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a></div><div class="ttdeci">@ MAP_BATTLEGROUND</div><div class="ttdef"><b>Definition</b> DBCEnums.h:349</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcd"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a></div><div class="ttdeci">PlayerFlags</div><div class="ttdef"><b>Definition</b> Player.h:457</div></div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88">PLAYER_FLAGS_HIDE_CLOAK</a></div><div class="ttdeci">@ PLAYER_FLAGS_HIDE_CLOAK</div><div class="ttdef"><b>Definition</b> Player.h:469</div></div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458">PLAYER_FLAGS_HIDE_HELM</a></div><div class="ttdeci">@ PLAYER_FLAGS_HIDE_HELM</div><div class="ttdef"><b>Definition</b> Player.h:468</div></div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcd"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcd">PlayerFlags</a></div><div class="ttdeci">PlayerFlags</div><div class="ttdef"><b>Definition</b> Player.h:465</div></div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3bc0762eb887939b2925dc398760df88">PLAYER_FLAGS_HIDE_CLOAK</a></div><div class="ttdeci">@ PLAYER_FLAGS_HIDE_CLOAK</div><div class="ttdef"><b>Definition</b> Player.h:477</div></div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda9e11b33b95bd42aca29ab5133c3a1458">PLAYER_FLAGS_HIDE_HELM</a></div><div class="ttdeci">@ PLAYER_FLAGS_HIDE_HELM</div><div class="ttdef"><b>Definition</b> Player.h:476</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_adfd426d7c800ae9b37ca91f5f2fd5d01a1f0f2b9eda2847916a986e6aab0b653a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a1f0f2b9eda2847916a986e6aab0b653a">UNIT_BYTE2_FLAG_PVP</a></div><div class="ttdeci">@ UNIT_BYTE2_FLAG_PVP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:139</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_adfd426d7c800ae9b37ca91f5f2fd5d01a30e3d9f365bdf3a3c77f106080ab70cc"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#adfd426d7c800ae9b37ca91f5f2fd5d01a30e3d9f365bdf3a3c77f106080ab70cc">UNIT_BYTE2_FLAG_FFA_PVP</a></div><div class="ttdeci">@ UNIT_BYTE2_FLAG_FFA_PVP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:141</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a071ca2160f6a51b052044dd7103bc253a121aae267a52ee1a5a2528f774adf468">CORPSE_FIELD_FLAGS</a></div><div class="ttdeci">@ CORPSE_FIELD_FLAGS</div><div class="ttdef"><b>Definition</b> UpdateFields.h:427</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2d4e268d5842c9b63100cfa2876c8cd">UNIT_FIELD_BYTES_2</a></div><div class="ttdeci">@ UNIT_FIELD_BYTES_2</div><div class="ttdef"><b>Definition</b> UpdateFields.h:161</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a6240cd023cd5f2d3d6239569cdc63a75"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a6240cd023cd5f2d3d6239569cdc63a75">CONFIG_DEATH_BONES_BG_OR_ARENA</a></div><div class="ttdeci">@ CONFIG_DEATH_BONES_BG_OR_ARENA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:64</div></div>
-<div class="ttc" id="aclassCorpse_html"><div class="ttname"><a href="../../d3/dc4/classCorpse.html">Corpse</a></div><div class="ttdef"><b>Definition</b> Corpse.h:50</div></div>
-<div class="ttc" id="aclassObject_html_a3264388b9f92da9de7641477b3dc77f9"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">Object::GetUInt32Value</a></div><div class="ttdeci">uint32 GetUInt32Value(uint16 index) const</div><div class="ttdef"><b>Definition</b> Object.cpp:315</div></div>
-<div class="ttc" id="aclassObject_html_a79a7a80acdec46961b4d8aaead4ae631"><div class="ttname"><a href="../../d8/d4b/classObject.html#a79a7a80acdec46961b4d8aaead4ae631">Object::SetFlag</a></div><div class="ttdeci">void SetFlag(uint16 index, uint32 newFlag)</div><div class="ttdef"><b>Definition</b> Object.cpp:855</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a6240cd023cd5f2d3d6239569cdc63a75"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6240cd023cd5f2d3d6239569cdc63a75">CONFIG_DEATH_BONES_BG_OR_ARENA</a></div><div class="ttdeci">@ CONFIG_DEATH_BONES_BG_OR_ARENA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:64</div></div>
+<div class="ttc" id="aclassCorpse_html"><div class="ttname"><a href="../../d3/dc4/classCorpse.html">Corpse</a></div><div class="ttdef"><b>Definition</b> Corpse.h:51</div></div>
+<div class="ttc" id="aclassObject_html_a3264388b9f92da9de7641477b3dc77f9"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">Object::GetUInt32Value</a></div><div class="ttdeci">uint32 GetUInt32Value(uint16 index) const</div><div class="ttdef"><b>Definition</b> Object.cpp:329</div></div>
+<div class="ttc" id="aclassObject_html_a79a7a80acdec46961b4d8aaead4ae631"><div class="ttname"><a href="../../d8/d4b/classObject.html#a79a7a80acdec46961b4d8aaead4ae631">Object::SetFlag</a></div><div class="ttdeci">void SetFlag(uint16 index, uint32 newFlag)</div><div class="ttdef"><b>Definition</b> Object.cpp:885</div></div>
 <div class="ttc" id="aclassSQLOperation_html"><div class="ttname"><a href="../../da/d08/classSQLOperation.html">SQLOperation</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00064">CONFIG_DEATH_BONES_BG_OR_ARENA</a>, <a class="el" href="../../#l00427">CORPSE_FIELD_FLAGS</a>, <a class="el" href="../../#l00045">CORPSE_FLAG_LOOTABLE</a>, <a class="el" href="../../#l00315">Object::GetUInt32Value()</a>, <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00469">PLAYER_FLAGS_HIDE_CLOAK</a>, <a class="el" href="../../#l00468">PLAYER_FLAGS_HIDE_HELM</a>, <a class="el" href="../../#l00855">Object::SetFlag()</a>, <a class="el" href="../../#l00141">UNIT_BYTE2_FLAG_FFA_PVP</a>, <a class="el" href="../../#l00139">UNIT_BYTE2_FLAG_PVP</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00064">CONFIG_DEATH_BONES_BG_OR_ARENA</a>, <a class="el" href="../../#l00427">CORPSE_FIELD_FLAGS</a>, <a class="el" href="../../#l00046">CORPSE_FLAG_LOOTABLE</a>, <a class="el" href="../../#l00329">Object::GetUInt32Value()</a>, <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00477">PLAYER_FLAGS_HIDE_CLOAK</a>, <a class="el" href="../../#l00476">PLAYER_FLAGS_HIDE_HELM</a>, <a class="el" href="../../#l00885">Object::SetFlag()</a>, <a class="el" href="../../#l00141">UNIT_BYTE2_FLAG_FFA_PVP</a>, <a class="el" href="../../#l00139">UNIT_BYTE2_FLAG_PVP</a>, and <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>.</p>
 
 </div>
 </div>
@@ -447,14 +448,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
-<div class="line"><span class="lineno">  335</span>    Die();</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  338</span>    ASSERT_EQ(sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  339</span>    ExpectReleasePosition(sent[0], GRAVEYARD_NEAR);</div>
-<div class="line"><span class="lineno">  340</span>    EXPECT_TRUE(Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>).empty());</div>
-<div class="line"><span class="lineno">  341</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  335</span>{</div>
+<div class="line"><span class="lineno">  336</span>    Die();</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  339</span>    ASSERT_EQ(sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  340</span>    ExpectReleasePosition(sent[0], GRAVEYARD_NEAR);</div>
+<div class="line"><span class="lineno">  341</span>    EXPECT_TRUE(Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>).empty());</div>
+<div class="line"><span class="lineno">  342</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00918">SMSG_DEATH_RELEASE_LOC</a>.</p>
 
@@ -485,16 +486,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  417</span>{</div>
-<div class="line"><span class="lineno">  418</span>    AddGraveyard(GRAVEYARD_EBON_HOLD, 120.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5">TEAM_NEUTRAL</a>);</div>
-<div class="line"><span class="lineno">  419</span>    ASSERT_NE(Actor-&gt;getClass(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a>);</div>
-<div class="line"><span class="lineno">  420</span> </div>
-<div class="line"><span class="lineno">  421</span>    Die();</div>
-<div class="line"><span class="lineno">  422</span> </div>
-<div class="line"><span class="lineno">  423</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  424</span>    ASSERT_EQ(sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  425</span>    ExpectReleasePosition(sent[0], GRAVEYARD_EBON_HOLD);</div>
-<div class="line"><span class="lineno">  426</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  418</span>{</div>
+<div class="line"><span class="lineno">  419</span>    AddGraveyard(GRAVEYARD_EBON_HOLD, 120.0f, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5">TEAM_NEUTRAL</a>);</div>
+<div class="line"><span class="lineno">  420</span>    ASSERT_NE(Actor-&gt;getClass(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a>);</div>
+<div class="line"><span class="lineno">  421</span> </div>
+<div class="line"><span class="lineno">  422</span>    Die();</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>    std::vector&lt;WorldPacket&gt; <span class="keyword">const</span> sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  425</span>    ASSERT_EQ(sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  426</span>    ExpectReleasePosition(sent[0], GRAVEYARD_EBON_HOLD);</div>
+<div class="line"><span class="lineno">  427</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa7f7b30426fd386c181799196c1739058">CLASS_DEATH_KNIGHT</a></div><div class="ttdeci">@ CLASS_DEATH_KNIGHT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:131</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5">TEAM_NEUTRAL</a></div><div class="ttdeci">@ TEAM_NEUTRAL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:750</div></div>
 </div><!-- fragment -->
@@ -527,54 +528,54 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  366</span>{</div>
-<div class="line"><span class="lineno">  367</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> TEST_AREA_ID = 65002;</div>
-<div class="line"><span class="lineno">  368</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> GRAVEYARD_AREA = 990005;</div>
-<div class="line"><span class="lineno">  369</span> </div>
-<div class="line"><span class="lineno">  370</span>    <span class="keyword">auto</span>* area = <span class="keyword">new</span> <a class="code hl_struct" href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a>{};</div>
-<div class="line"><span class="lineno">  371</span>    area-&gt;<a class="code hl_variable" href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">ID</a> = TEST_AREA_ID;</div>
-<div class="line"><span class="lineno">  372</span>    area-&gt;zone = TEST_ZONE_ID;</div>
-<div class="line"><span class="lineno">  373</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_ID, area);</div>
-<div class="line"><span class="lineno">  374</span> </div>
-<div class="line"><span class="lineno">  375</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a>&amp; areaGraveyard = Graveyards()[GRAVEYARD_AREA];</div>
-<div class="line"><span class="lineno">  376</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> = GRAVEYARD_AREA;</div>
-<div class="line"><span class="lineno">  377</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#af4e60380e8434e5b8f573d2172ddf656">Map</a> = 0;</div>
-<div class="line"><span class="lineno">  378</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#ae8f23fc9e53f6357d56b3a25ed514330">x</a> = 800.0f;</div>
-<div class="line"><span class="lineno">  379</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#af2e239c4c76dff49090f8f1d8eb4d455">y</a> = 100.0f;</div>
-<div class="line"><span class="lineno">  380</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#adf56d09898752230a4fa1629849ac945">z</a> = 5.0f;</div>
-<div class="line"><span class="lineno">  381</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_AREA, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  382</span> </div>
-<div class="line"><span class="lineno">  383</span>    <span class="comment">// Map::GetAreaId falls back to linked_zone without map files; instanceable skips DB loads in CreateBaseMap</span></div>
-<div class="line"><span class="lineno">  384</span>    <a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>* mapEntry = <span class="keyword">const_cast&lt;</span><a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>*<span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#acbe166cef01fbaa320231e8ef42b25c6">sMapStore</a>.LookupEntry(0));</div>
-<div class="line"><span class="lineno">  385</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> oldMapType = mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a>;</div>
-<div class="line"><span class="lineno">  386</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> oldLinkedZone = mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a>;</div>
-<div class="line"><span class="lineno">  387</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a> = <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>;</div>
-<div class="line"><span class="lineno">  388</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a> = TEST_AREA_ID;</div>
-<div class="line"><span class="lineno">  389</span> </div>
-<div class="line"><span class="lineno">  390</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
-<div class="line"><span class="lineno">  391</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
-<div class="line"><span class="lineno">  392</span>    Die();</div>
-<div class="line"><span class="lineno">  393</span>    Actor-&gt;BuildPlayerRepop();</div>
-<div class="line"><span class="lineno">  394</span> </div>
-<div class="line"><span class="lineno">  395</span>    <span class="comment">// Move the ghost out of the area into the surrounding zone</span></div>
-<div class="line"><span class="lineno">  396</span>    Actor-&gt;Relocate(500.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  397</span>    Actor-&gt;SetZoneAndAreaForTest(TEST_ZONE_ID, TEST_ZONE_ID);</div>
-<div class="line"><span class="lineno">  398</span> </div>
-<div class="line"><span class="lineno">  399</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* nearCorpse = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(Actor, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  400</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* nearGhost = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(Actor, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  401</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> nearCorpseId = nearCorpse ? nearCorpse-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> : 0;</div>
-<div class="line"><span class="lineno">  402</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> nearGhostId = nearGhost ? nearGhost-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> : 0;</div>
-<div class="line"><span class="lineno">  403</span> </div>
-<div class="line"><span class="lineno">  404</span>    <a class="code hl_define" href="../../da/d7b/MapMgr_8h.html#a9132749f8376c48b0ca7212eb3293905">sMapMgr</a>-&gt;UnloadAll();</div>
-<div class="line"><span class="lineno">  405</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a> = oldMapType;</div>
-<div class="line"><span class="lineno">  406</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a> = oldLinkedZone;</div>
-<div class="line"><span class="lineno">  407</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_ID, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  408</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_AREA, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  409</span>    Graveyards().erase(GRAVEYARD_AREA);</div>
-<div class="line"><span class="lineno">  410</span> </div>
-<div class="line"><span class="lineno">  411</span>    EXPECT_EQ(nearCorpseId, GRAVEYARD_AREA);</div>
-<div class="line"><span class="lineno">  412</span>    EXPECT_EQ(nearGhostId, GRAVEYARD_SCRIPTED);</div>
-<div class="line"><span class="lineno">  413</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  367</span>{</div>
+<div class="line"><span class="lineno">  368</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> TEST_AREA_ID = 65002;</div>
+<div class="line"><span class="lineno">  369</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> GRAVEYARD_AREA = 990005;</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    <span class="keyword">auto</span>* area = <span class="keyword">new</span> <a class="code hl_struct" href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a>{};</div>
+<div class="line"><span class="lineno">  372</span>    area-&gt;<a class="code hl_variable" href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">ID</a> = TEST_AREA_ID;</div>
+<div class="line"><span class="lineno">  373</span>    area-&gt;zone = TEST_ZONE_ID;</div>
+<div class="line"><span class="lineno">  374</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_ID, area);</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a>&amp; areaGraveyard = Graveyards()[GRAVEYARD_AREA];</div>
+<div class="line"><span class="lineno">  377</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> = GRAVEYARD_AREA;</div>
+<div class="line"><span class="lineno">  378</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#af4e60380e8434e5b8f573d2172ddf656">Map</a> = 0;</div>
+<div class="line"><span class="lineno">  379</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#ae8f23fc9e53f6357d56b3a25ed514330">x</a> = 800.0f;</div>
+<div class="line"><span class="lineno">  380</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#af2e239c4c76dff49090f8f1d8eb4d455">y</a> = 100.0f;</div>
+<div class="line"><span class="lineno">  381</span>    areaGraveyard.<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#adf56d09898752230a4fa1629849ac945">z</a> = 5.0f;</div>
+<div class="line"><span class="lineno">  382</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;AddGraveyardLink(GRAVEYARD_AREA, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  383</span> </div>
+<div class="line"><span class="lineno">  384</span>    <span class="comment">// Map::GetAreaId falls back to linked_zone without map files; instanceable skips DB loads in CreateBaseMap</span></div>
+<div class="line"><span class="lineno">  385</span>    <a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>* mapEntry = <span class="keyword">const_cast&lt;</span><a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>*<span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#acbe166cef01fbaa320231e8ef42b25c6">sMapStore</a>.LookupEntry(0));</div>
+<div class="line"><span class="lineno">  386</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> oldMapType = mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a>;</div>
+<div class="line"><span class="lineno">  387</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> oldLinkedZone = mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a>;</div>
+<div class="line"><span class="lineno">  388</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a> = <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>;</div>
+<div class="line"><span class="lineno">  389</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a> = TEST_AREA_ID;</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
+<div class="line"><span class="lineno">  392</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
+<div class="line"><span class="lineno">  393</span>    Die();</div>
+<div class="line"><span class="lineno">  394</span>    Actor-&gt;BuildPlayerRepop();</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>    <span class="comment">// Move the ghost out of the area into the surrounding zone</span></div>
+<div class="line"><span class="lineno">  397</span>    Actor-&gt;Relocate(500.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  398</span>    Actor-&gt;SetZoneAndAreaForTest(TEST_ZONE_ID, TEST_ZONE_ID);</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* nearCorpse = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(Actor, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  401</span>    <a class="code hl_struct" href="../../db/d35/structGraveyardStruct.html">GraveyardStruct</a> <span class="keyword">const</span>* nearGhost = <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;GetClosestGraveyard(Actor, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  402</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> nearCorpseId = nearCorpse ? nearCorpse-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> : 0;</div>
+<div class="line"><span class="lineno">  403</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> nearGhostId = nearGhost ? nearGhost-&gt;<a class="code hl_variable" href="../../db/d35/structGraveyardStruct.html#a3bd2bf63526b6ee4a15cf7a2244ff06b">ID</a> : 0;</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    <a class="code hl_define" href="../../da/d7b/MapMgr_8h.html#a9132749f8376c48b0ca7212eb3293905">sMapMgr</a>-&gt;UnloadAll();</div>
+<div class="line"><span class="lineno">  406</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">map_type</a> = oldMapType;</div>
+<div class="line"><span class="lineno">  407</span>    mapEntry-&gt;<a class="code hl_variable" href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">linked_zone</a> = oldLinkedZone;</div>
+<div class="line"><span class="lineno">  408</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_AREA_ID, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  409</span>    <a class="code hl_define" href="../../d1/d89/GameGraveyard_8h.html#ac68c2a63982a6142e1931450d7b6115c">sGraveyard</a>-&gt;RemoveGraveyardLink(GRAVEYARD_AREA, TEST_AREA_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  410</span>    Graveyards().erase(GRAVEYARD_AREA);</div>
+<div class="line"><span class="lineno">  411</span> </div>
+<div class="line"><span class="lineno">  412</span>    EXPECT_EQ(nearCorpseId, GRAVEYARD_AREA);</div>
+<div class="line"><span class="lineno">  413</span>    EXPECT_EQ(nearGhostId, GRAVEYARD_SCRIPTED);</div>
+<div class="line"><span class="lineno">  414</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_acbe166cef01fbaa320231e8ef42b25c6"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#acbe166cef01fbaa320231e8ef42b25c6">sMapStore</a></div><div class="ttdeci">DBCStorage&lt; MapEntry &gt; sMapStore(MapEntryfmt)</div></div>
 <div class="ttc" id="aDBCStores_8cpp_html_aedcdbef7c215330459e17b2f224ff0e3"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a></div><div class="ttdeci">DBCStorage&lt; AreaTableEntry &gt; sAreaTableStore(AreaTableEntryfmt)</div></div>
 <div class="ttc" id="aMapMgr_8h_html_a9132749f8376c48b0ca7212eb3293905"><div class="ttname"><a href="../../da/d7b/MapMgr_8h.html#a9132749f8376c48b0ca7212eb3293905">sMapMgr</a></div><div class="ttdeci">#define sMapMgr</div><div class="ttdef"><b>Definition</b> MapMgr.h:223</div></div>
@@ -584,11 +585,11 @@ Functions</h2></td></tr>
 <div class="ttc" id="astructGraveyardStruct_html_ae8f23fc9e53f6357d56b3a25ed514330"><div class="ttname"><a href="../../db/d35/structGraveyardStruct.html#ae8f23fc9e53f6357d56b3a25ed514330">GraveyardStruct::x</a></div><div class="ttdeci">float x</div><div class="ttdef"><b>Definition</b> GameGraveyard.h:32</div></div>
 <div class="ttc" id="astructGraveyardStruct_html_af2e239c4c76dff49090f8f1d8eb4d455"><div class="ttname"><a href="../../db/d35/structGraveyardStruct.html#af2e239c4c76dff49090f8f1d8eb4d455">GraveyardStruct::y</a></div><div class="ttdeci">float y</div><div class="ttdef"><b>Definition</b> GameGraveyard.h:33</div></div>
 <div class="ttc" id="astructGraveyardStruct_html_af4e60380e8434e5b8f573d2172ddf656"><div class="ttname"><a href="../../db/d35/structGraveyardStruct.html#af4e60380e8434e5b8f573d2172ddf656">GraveyardStruct::Map</a></div><div class="ttdeci">uint32 Map</div><div class="ttdef"><b>Definition</b> GameGraveyard.h:31</div></div>
-<div class="ttc" id="astructMapEntry_html"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html">MapEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1374</div></div>
-<div class="ttc" id="astructMapEntry_html_a617a23fd33a5853f20a7b1cbda6f6e3a"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">MapEntry::linked_zone</a></div><div class="ttdeci">uint32 linked_zone</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1382</div></div>
-<div class="ttc" id="astructMapEntry_html_adc919dc1d095da8c0f1624abfcca2cf6"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">MapEntry::map_type</a></div><div class="ttdeci">uint32 map_type</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1377</div></div>
+<div class="ttc" id="astructMapEntry_html"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html">MapEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1386</div></div>
+<div class="ttc" id="astructMapEntry_html_a617a23fd33a5853f20a7b1cbda6f6e3a"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html#a617a23fd33a5853f20a7b1cbda6f6e3a">MapEntry::linked_zone</a></div><div class="ttdeci">uint32 linked_zone</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1394</div></div>
+<div class="ttc" id="astructMapEntry_html_adc919dc1d095da8c0f1624abfcca2cf6"><div class="ttname"><a href="../../d2/d1d/structMapEntry.html#adc919dc1d095da8c0f1624abfcca2cf6">MapEntry::map_type</a></div><div class="ttdeci">uint32 map_type</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1389</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00030">GraveyardStruct::ID</a>, <a class="el" href="../../#l00520">AreaTableEntry::ID</a>, <a class="el" href="../../#l01382">MapEntry::linked_zone</a>, <a class="el" href="../../#l00031">GraveyardStruct::Map</a>, <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l01377">MapEntry::map_type</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>, <a class="el" href="../../#l00085">sGraveyard</a>, <a class="el" href="../../#l00223">sMapMgr</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#acbe166cef01fbaa320231e8ef42b25c6">sMapStore</a>, <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>, <a class="el" href="../../#l00032">GraveyardStruct::x</a>, <a class="el" href="../../#l00033">GraveyardStruct::y</a>, and <a class="el" href="../../#l00034">GraveyardStruct::z</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00030">GraveyardStruct::ID</a>, <a class="el" href="../../#l00520">AreaTableEntry::ID</a>, <a class="el" href="../../#l01394">MapEntry::linked_zone</a>, <a class="el" href="../../#l00031">GraveyardStruct::Map</a>, <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l01389">MapEntry::map_type</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>, <a class="el" href="../../#l00085">sGraveyard</a>, <a class="el" href="../../#l00223">sMapMgr</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#acbe166cef01fbaa320231e8ef42b25c6">sMapStore</a>, <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>, <a class="el" href="../../#l00032">GraveyardStruct::x</a>, <a class="el" href="../../#l00033">GraveyardStruct::y</a>, and <a class="el" href="../../#l00034">GraveyardStruct::z</a>.</p>
 
 </div>
 </div>
@@ -617,23 +618,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  429</span>{</div>
-<div class="line"><span class="lineno">  430</span>    GraveyardRedirect::Active = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  431</span> </div>
-<div class="line"><span class="lineno">  432</span>    Die();</div>
-<div class="line"><span class="lineno">  433</span> </div>
-<div class="line"><span class="lineno">  434</span>    std::vector&lt;WorldPacket&gt; sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  435</span>    ASSERT_EQ(sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  436</span>    ExpectReleasePosition(sent[0], GRAVEYARD_NEAR);</div>
-<div class="line"><span class="lineno">  437</span>    EXPECT_EQ(GraveyardRedirect::Calls, 0u);</div>
-<div class="line"><span class="lineno">  438</span> </div>
-<div class="line"><span class="lineno">  439</span>    Actor-&gt;RepopAtGraveyard();</div>
-<div class="line"><span class="lineno">  440</span> </div>
-<div class="line"><span class="lineno">  441</span>    sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
-<div class="line"><span class="lineno">  442</span>    ASSERT_EQ(sent.size(), 2u);</div>
-<div class="line"><span class="lineno">  443</span>    ExpectReleasePosition(sent[1], GRAVEYARD_SCRIPTED);</div>
-<div class="line"><span class="lineno">  444</span>    EXPECT_EQ(GraveyardRedirect::Calls, 1u);</div>
-<div class="line"><span class="lineno">  445</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  430</span>{</div>
+<div class="line"><span class="lineno">  431</span>    GraveyardRedirect::Active = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>    Die();</div>
+<div class="line"><span class="lineno">  434</span> </div>
+<div class="line"><span class="lineno">  435</span>    std::vector&lt;WorldPacket&gt; sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  436</span>    ASSERT_EQ(sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  437</span>    ExpectReleasePosition(sent[0], GRAVEYARD_NEAR);</div>
+<div class="line"><span class="lineno">  438</span>    EXPECT_EQ(GraveyardRedirect::Calls, 0u);</div>
+<div class="line"><span class="lineno">  439</span> </div>
+<div class="line"><span class="lineno">  440</span>    Actor-&gt;RepopAtGraveyard();</div>
+<div class="line"><span class="lineno">  441</span> </div>
+<div class="line"><span class="lineno">  442</span>    sent = Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bae64058306aeed1536d8bb23c4e3eed4b">SMSG_DEATH_RELEASE_LOC</a>);</div>
+<div class="line"><span class="lineno">  443</span>    ASSERT_EQ(sent.size(), 2u);</div>
+<div class="line"><span class="lineno">  444</span>    ExpectReleasePosition(sent[1], GRAVEYARD_SCRIPTED);</div>
+<div class="line"><span class="lineno">  445</span>    EXPECT_EQ(GraveyardRedirect::Calls, 1u);</div>
+<div class="line"><span class="lineno">  446</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00918">SMSG_DEATH_RELEASE_LOC</a>.</p>
 
@@ -664,12 +665,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  506</span>{</div>
-<div class="line"><span class="lineno">  507</span>    Actor-&gt;Relocate(100.0f, 100.0f, -1000.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  508</span>    Actor-&gt;SetZoneAndAreaForTest(TEST_ZONE_ID, TEST_ZONE_ID);</div>
-<div class="line"><span class="lineno">  509</span> </div>
-<div class="line"><span class="lineno">  510</span>    ExpectReleaseLeavesNoBones();</div>
-<div class="line"><span class="lineno">  511</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  507</span>{</div>
+<div class="line"><span class="lineno">  508</span>    Actor-&gt;Relocate(100.0f, 100.0f, -1000.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  509</span>    Actor-&gt;SetZoneAndAreaForTest(TEST_ZONE_ID, TEST_ZONE_ID);</div>
+<div class="line"><span class="lineno">  510</span> </div>
+<div class="line"><span class="lineno">  511</span>    ExpectReleaseLeavesNoBones();</div>
+<div class="line"><span class="lineno">  512</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -698,15 +699,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  495</span>{</div>
-<div class="line"><span class="lineno">  496</span>    <span class="keyword">auto</span>* area = <span class="keyword">new</span> <a class="code hl_struct" href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a>{};</div>
-<div class="line"><span class="lineno">  497</span>    area-&gt;<a class="code hl_variable" href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">ID</a> = TEST_ZONE_ID;</div>
-<div class="line"><span class="lineno">  498</span>    area-&gt;flags = <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#ab8e24c5cd27834059bb62c245412fe72a7d5512e6746618c66f83355160ea3b53">AREA_FLAG_NEED_FLY</a>;</div>
-<div class="line"><span class="lineno">  499</span>    area-&gt;area_name[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>] = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">  500</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_ZONE_ID, area);</div>
-<div class="line"><span class="lineno">  501</span> </div>
-<div class="line"><span class="lineno">  502</span>    ExpectReleaseLeavesNoBones();</div>
-<div class="line"><span class="lineno">  503</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  496</span>{</div>
+<div class="line"><span class="lineno">  497</span>    <span class="keyword">auto</span>* area = <span class="keyword">new</span> <a class="code hl_struct" href="../../de/df5/structAreaTableEntry.html">AreaTableEntry</a>{};</div>
+<div class="line"><span class="lineno">  498</span>    area-&gt;<a class="code hl_variable" href="../../de/df5/structAreaTableEntry.html#ad02bb9fce21f464e38223581074a9e21">ID</a> = TEST_ZONE_ID;</div>
+<div class="line"><span class="lineno">  499</span>    area-&gt;flags = <a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#ab8e24c5cd27834059bb62c245412fe72a7d5512e6746618c66f83355160ea3b53">AREA_FLAG_NEED_FLY</a>;</div>
+<div class="line"><span class="lineno">  500</span>    area-&gt;area_name[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>] = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">  501</span>    <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#aedcdbef7c215330459e17b2f224ff0e3">sAreaTableStore</a>.SetEntry(TEST_ZONE_ID, area);</div>
+<div class="line"><span class="lineno">  502</span> </div>
+<div class="line"><span class="lineno">  503</span>    ExpectReleaseLeavesNoBones();</div>
+<div class="line"><span class="lineno">  504</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a></div><div class="ttdeci">@ LOCALE_enUS</div><div class="ttdef"><b>Definition</b> Common.h:126</div></div>
 <div class="ttc" id="aDBCEnums_8h_html_ab8e24c5cd27834059bb62c245412fe72a7d5512e6746618c66f83355160ea3b53"><div class="ttname"><a href="../../d3/dd1/DBCEnums_8h.html#ab8e24c5cd27834059bb62c245412fe72a7d5512e6746618c66f83355160ea3b53">AREA_FLAG_NEED_FLY</a></div><div class="ttdeci">@ AREA_FLAG_NEED_FLY</div><div class="ttdef"><b>Definition</b> DBCEnums.h:246</div></div>
 </div><!-- fragment -->
@@ -739,29 +740,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  476</span>{</div>
-<div class="line"><span class="lineno">  477</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
-<div class="line"><span class="lineno">  478</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
-<div class="line"><span class="lineno">  479</span>    Die();</div>
-<div class="line"><span class="lineno">  480</span>    Actor-&gt;BuildPlayerRepop();</div>
-<div class="line"><span class="lineno">  481</span>    Actor-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863">PLAYER_FLAGS_GHOST</a>);</div>
-<div class="line"><span class="lineno">  482</span>    <span class="comment">// Leaving the ghost form is no second pre-resurrect</span></div>
-<div class="line"><span class="lineno">  483</span>    Actor-&gt;ResurrectPlayer(0.5f);</div>
-<div class="line"><span class="lineno">  484</span> </div>
-<div class="line"><span class="lineno">  485</span>    std::vector&lt;WorldPacket&gt; sent = Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>);</div>
-<div class="line"><span class="lineno">  486</span>    ASSERT_EQ(sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  487</span> </div>
-<div class="line"><span class="lineno">  488</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  489</span>    sent[0] &gt;&gt; guid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
-<div class="line"><span class="lineno">  490</span>    EXPECT_EQ(guid, Actor-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  491</span>    EXPECT_EQ(Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
-<div class="line"><span class="lineno">  492</span>}</div>
-<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863">PLAYER_FLAGS_GHOST</a></div><div class="ttdeci">@ PLAYER_FLAGS_GHOST</div><div class="ttdef"><b>Definition</b> Player.h:462</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  477</span>{</div>
+<div class="line"><span class="lineno">  478</span>    <span class="comment">// Corpses are saved to the database elsewhere</span></div>
+<div class="line"><span class="lineno">  479</span>    GetTestMap()-&gt;SetMapType(<a class="code hl_enumvalue" href="../../d3/dd1/DBCEnums_8h.html#a28c252fd678ff644cdad7b1b835f24c9aa9a058d60db14ffc3f1cc5ef8339ff14">MAP_BATTLEGROUND</a>);</div>
+<div class="line"><span class="lineno">  480</span>    Die();</div>
+<div class="line"><span class="lineno">  481</span>    Actor-&gt;BuildPlayerRepop();</div>
+<div class="line"><span class="lineno">  482</span>    Actor-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863">PLAYER_FLAGS_GHOST</a>);</div>
+<div class="line"><span class="lineno">  483</span>    <span class="comment">// Leaving the ghost form is no second pre-resurrect</span></div>
+<div class="line"><span class="lineno">  484</span>    Actor-&gt;ResurrectPlayer(0.5f);</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    std::vector&lt;WorldPacket&gt; sent = Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>);</div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_EQ(sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  488</span> </div>
+<div class="line"><span class="lineno">  489</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  490</span>    sent[0] &gt;&gt; guid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
+<div class="line"><span class="lineno">  491</span>    EXPECT_EQ(guid, Actor-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  492</span>    EXPECT_EQ(Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
+<div class="line"><span class="lineno">  493</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8972cf61a8fe94379d50f9b737894863">PLAYER_FLAGS_GHOST</a></div><div class="ttdeci">@ PLAYER_FLAGS_GHOST</div><div class="ttdef"><b>Definition</b> Player.h:470</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
 <div class="ttc" id="aclassObjectGuid_html_af2b5cd8ff82b26233adb50a1d8b6cbd9"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ObjectGuid::ReadAsPacked</a></div><div class="ttdeci">PackedGuidReader ReadAsPacked()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a></div><div class="ttdeci">@ SMSG_PRE_RESURRECT</div><div class="ttdef"><b>Definition</b> Opcodes.h:1202</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l00462">PLAYER_FLAGS_GHOST</a>, <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>, and <a class="el" href="../../#l01202">SMSG_PRE_RESURRECT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00349">MAP_BATTLEGROUND</a>, <a class="el" href="../../#l00470">PLAYER_FLAGS_GHOST</a>, <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>, and <a class="el" href="../../#l01202">SMSG_PRE_RESURRECT</a>.</p>
 
 </div>
 </div>
@@ -790,13 +791,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  514</span>{</div>
-<div class="line"><span class="lineno">  515</span>    Die();</div>
-<div class="line"><span class="lineno">  516</span>    Actor-&gt;ResurrectPlayer(0.5f);</div>
-<div class="line"><span class="lineno">  517</span> </div>
-<div class="line"><span class="lineno">  518</span>    EXPECT_EQ(Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
-<div class="line"><span class="lineno">  519</span>    EXPECT_EQ(Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
-<div class="line"><span class="lineno">  520</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  515</span>{</div>
+<div class="line"><span class="lineno">  516</span>    Die();</div>
+<div class="line"><span class="lineno">  517</span>    Actor-&gt;ResurrectPlayer(0.5f);</div>
+<div class="line"><span class="lineno">  518</span> </div>
+<div class="line"><span class="lineno">  519</span>    EXPECT_EQ(Sent(Actor, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
+<div class="line"><span class="lineno">  520</span>    EXPECT_EQ(Sent(Viewer, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba618c56d3394ae916debc57eb1754fb66">SMSG_PRE_RESURRECT</a>).size(), 1u);</div>
+<div class="line"><span class="lineno">  521</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01202">SMSG_PRE_RESURRECT</a>.</p>
 
@@ -808,7 +809,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../d4/d1c/PlayerDeathReleaseTest_8cpp.html">PlayerDeathReleaseTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

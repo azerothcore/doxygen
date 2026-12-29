@@ -9,6 +9,7 @@ var classMessageBuffer =
     [ "GetActiveSize", "df/d9d/classMessageBuffer.html#a8ae995ff5da60ca581e3539a511780be", null ],
     [ "GetBasePointer", "df/d9d/classMessageBuffer.html#aff68a6f579650f642ef3919046583391", null ],
     [ "GetBufferSize", "df/d9d/classMessageBuffer.html#ad5765765420af77b236d61f3c7bdadfa", null ],
+    [ "GetCapacity", "df/d9d/classMessageBuffer.html#a5b4bc5f0d294b83dd757839bd60c0a3c", null ],
     [ "GetReadPointer", "df/d9d/classMessageBuffer.html#a78f07c4d5aaa7d405ddf8ca2c6d39f11", null ],
     [ "GetRemainingSpace", "df/d9d/classMessageBuffer.html#a3cfe272533d018af34b8e83cf7a05138", null ],
     [ "GetWritePointer", "df/d9d/classMessageBuffer.html#a960c58291dd38003298dbcf85d649568", null ],

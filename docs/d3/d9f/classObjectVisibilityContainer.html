@@ -179,10 +179,10 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   31</span>                                                                            :</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>(selfObject)</div>
-<div class="line"><span class="lineno">   33</span>{</div>
-<div class="line"><span class="lineno">   34</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>                                                                            :</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>(selfObject)</div>
+<div class="line"><span class="lineno">   34</span>{</div>
+<div class="line"><span class="lineno">   35</span>}</div>
 <div class="ttc" id="aclassObjectVisibilityContainer_html_a511c809d171be7e4e3a24f77838af445"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">ObjectVisibilityContainer::_selfObject</a></div><div class="ttdeci">WorldObject * _selfObject</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.h:101</div></div>
 </div><!-- fragment -->
 </div>
@@ -201,11 +201,11 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.empty());</div>
-<div class="line"><span class="lineno">   39</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
-<div class="line"><span class="lineno">   40</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>((*_visibleWorldObjectsMap).empty());</div>
-<div class="line"><span class="lineno">   41</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   38</span>{</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.empty());</div>
+<div class="line"><span class="lineno">   40</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
+<div class="line"><span class="lineno">   41</span>        <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>((*_visibleWorldObjectsMap).empty());</div>
+<div class="line"><span class="lineno">   42</span>}</div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 <div class="ttc" id="aclassObjectVisibilityContainer_html_aa12e3794e004f994f02263251d611708"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">ObjectVisibilityContainer::_visibleWorldObjectsMap</a></div><div class="ttdeci">std::unique_ptr&lt; VisibleWorldObjectsMap &gt; _visibleWorldObjectsMap</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.h:105</div></div>
 <div class="ttc" id="aclassObjectVisibilityContainer_html_ac2a417b5314139baf38ba1d7754bb5bb"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">ObjectVisibilityContainer::_visiblePlayersMap</a></div><div class="ttdeci">VisiblePlayersMap _visiblePlayersMap</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.h:109</div></div>
@@ -229,28 +229,28 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   49</span>{</div>
-<div class="line"><span class="lineno">   50</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; kvPair : <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>)</div>
-<div class="line"><span class="lineno">   51</span>        kvPair.second-&gt;GetObjectVisibilityContainer().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">DirectRemoveVisibilityReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">   52</span> </div>
-<div class="line"><span class="lineno">   53</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
-<div class="line"><span class="lineno">   54</span>    {</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; kvPair : *<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
-<div class="line"><span class="lineno">   56</span>            kvPair.second-&gt;GetObjectVisibilityContainer().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">   57</span> </div>
-<div class="line"><span class="lineno">   58</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;clear();</div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
-<div class="line"><span class="lineno">   60</span>    }</div>
-<div class="line"><span class="lineno">   61</span> </div>
-<div class="line"><span class="lineno">   62</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.clear();</div>
-<div class="line"><span class="lineno">   63</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.rehash(0);</div>
-<div class="line"><span class="lineno">   64</span>}</div>
-<div class="ttc" id="aclassObjectVisibilityContainer_html_a7d497bf0dcc4c9342fabd4cbb6e93d25"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">ObjectVisibilityContainer::DirectRemoveVisiblePlayerReference</a></div><div class="ttdeci">void DirectRemoveVisiblePlayerReference(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:128</div></div>
-<div class="ttc" id="aclassObjectVisibilityContainer_html_ac37e5bbcb2bcfe399bf59e782ef1e7b9"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">ObjectVisibilityContainer::DirectRemoveVisibilityReference</a></div><div class="ttdeci">void DirectRemoveVisibilityReference(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:115</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
+<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; kvPair : <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>)</div>
+<div class="line"><span class="lineno">   52</span>        kvPair.second-&gt;GetObjectVisibilityContainer().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">DirectRemoveVisibilityReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">   53</span> </div>
+<div class="line"><span class="lineno">   54</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
+<div class="line"><span class="lineno">   55</span>    {</div>
+<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; kvPair : *<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
+<div class="line"><span class="lineno">   57</span>            kvPair.second-&gt;GetObjectVisibilityContainer().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;clear();</div>
+<div class="line"><span class="lineno">   60</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
+<div class="line"><span class="lineno">   61</span>    }</div>
+<div class="line"><span class="lineno">   62</span> </div>
+<div class="line"><span class="lineno">   63</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.clear();</div>
+<div class="line"><span class="lineno">   64</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.rehash(0);</div>
+<div class="line"><span class="lineno">   65</span>}</div>
+<div class="ttc" id="aclassObjectVisibilityContainer_html_a7d497bf0dcc4c9342fabd4cbb6e93d25"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">ObjectVisibilityContainer::DirectRemoveVisiblePlayerReference</a></div><div class="ttdeci">void DirectRemoveVisiblePlayerReference(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:129</div></div>
+<div class="ttc" id="aclassObjectVisibilityContainer_html_ac37e5bbcb2bcfe399bf59e782ef1e7b9"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">ObjectVisibilityContainer::DirectRemoveVisibilityReference</a></div><div class="ttdeci">void DirectRemoveVisibilityReference(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:116</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00109">_visiblePlayersMap</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, and <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01252">WorldSession::HandlePlayerLoginToCharInWorld()</a>, <a class="el" href="../../#l01252">WorldObject::RemoveFromWorld()</a>, and <a class="el" href="../../#l00297">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01256">WorldSession::HandlePlayerLoginToCharInWorld()</a>, <a class="el" href="../../#l01287">WorldObject::RemoveFromWorld()</a>, and <a class="el" href="../../#l00304">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -277,14 +277,14 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  124</span>{</div>
-<div class="line"><span class="lineno">  125</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.emplace(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), player);</div>
-<div class="line"><span class="lineno">  126</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  125</span>{</div>
+<div class="line"><span class="lineno">  126</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.emplace(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), player);</div>
+<div class="line"><span class="lineno">  127</span>}</div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00109">_visiblePlayersMap</a>, and <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00066">LinkWorldObjectVisibility()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00067">LinkWorldObjectVisibility()</a>.</p>
 
 </div>
 </div>
@@ -311,16 +311,16 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
-<div class="line"><span class="lineno">  117</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>);</div>
-<div class="line"><span class="lineno">  118</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(guid);</div>
-<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;bucket_count() &gt; 0)</div>
-<div class="line"><span class="lineno">  120</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
-<div class="line"><span class="lineno">  121</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  117</span>{</div>
+<div class="line"><span class="lineno">  118</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>);</div>
+<div class="line"><span class="lineno">  119</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(guid);</div>
+<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;bucket_count() &gt; 0)</div>
+<div class="line"><span class="lineno">  121</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
+<div class="line"><span class="lineno">  122</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, and <a class="el" href="../../#l00068">ASSERT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00106">UnlinkVisibilityFromWorldObject()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00107">UnlinkVisibilityFromWorldObject()</a>.</p>
 
 </div>
 </div>
@@ -347,15 +347,15 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  129</span>{</div>
-<div class="line"><span class="lineno">  130</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.erase(guid);</div>
-<div class="line"><span class="lineno">  131</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.bucket_count() &gt; 0)</div>
-<div class="line"><span class="lineno">  132</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.rehash(0);</div>
-<div class="line"><span class="lineno">  133</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
+<div class="line"><span class="lineno">  131</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.erase(guid);</div>
+<div class="line"><span class="lineno">  132</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.bucket_count() &gt; 0)</div>
+<div class="line"><span class="lineno">  133</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.rehash(0);</div>
+<div class="line"><span class="lineno">  134</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00109">_visiblePlayersMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">UnlinkVisibilityFromPlayer()</a>, and <a class="el" href="../../#l00084">UnlinkWorldObjectVisibility()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00097">UnlinkVisibilityFromPlayer()</a>, and <a class="el" href="../../#l00085">UnlinkWorldObjectVisibility()</a>.</p>
 
 </div>
 </div>
@@ -385,7 +385,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00109">_visiblePlayersMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03091">WorldObject::DestroyForVisiblePlayers()</a>, <a class="el" href="../../#l00587">WorldObject::DoForAllVisiblePlayers()</a>, <a class="el" href="../../#l01607">debug_commandscript::HandleDebugVisibilityDataCommand()</a>, <a class="el" href="../../#l05328">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00249">TEST_F()</a>, <a class="el" href="../../#l00221">TEST_F()</a>, and <a class="el" href="../../#l00362">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03138">WorldObject::DestroyForVisiblePlayers()</a>, <a class="el" href="../../#l00588">WorldObject::DoForAllVisiblePlayers()</a>, <a class="el" href="../../#l01609">debug_commandscript::HandleDebugVisibilityDataCommand()</a>, <a class="el" href="../../#l02252">WorldObject::HasBroadcastRecipients()</a>, <a class="el" href="../../#l05348">Spell::SendSpellGo()</a>, <a class="el" href="../../#l00256">TEST_F()</a>, <a class="el" href="../../#l00228">TEST_F()</a>, and <a class="el" href="../../#l00369">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -448,7 +448,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00595">WorldObject::DoForAllVisibleWorldObjects()</a>, <a class="el" href="../../#l01607">debug_commandscript::HandleDebugVisibilityDataCommand()</a>, <a class="el" href="../../#l11834">Player::HaveAtClient()</a>, <a class="el" href="../../#l11819">Player::HaveAtClient()</a>, <a class="el" href="../../#l00107">Acore::VisibleNotifier::SendToSelf()</a>, <a class="el" href="../../#l00249">TEST_F()</a>, <a class="el" href="../../#l00297">TEST_F()</a>, and <a class="el" href="../../#l00221">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00596">WorldObject::DoForAllVisibleWorldObjects()</a>, <a class="el" href="../../#l01609">debug_commandscript::HandleDebugVisibilityDataCommand()</a>, <a class="el" href="../../#l11861">Player::HaveAtClient()</a>, <a class="el" href="../../#l11846">Player::HaveAtClient()</a>, <a class="el" href="../../#l00100">Acore::VisibleNotifier::SendToSelf()</a>, <a class="el" href="../../#l00256">TEST_F()</a>, <a class="el" href="../../#l00304">TEST_F()</a>, and <a class="el" href="../../#l00228">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -499,13 +499,13 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   44</span>{</div>
-<div class="line"><span class="lineno">   45</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a> = std::make_unique&lt;VisibleWorldObjectsMap&gt;();</div>
-<div class="line"><span class="lineno">   46</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a> = std::make_unique&lt;VisibleWorldObjectsMap&gt;();</div>
+<div class="line"><span class="lineno">   47</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00180">Player::Player()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00182">Player::Player()</a>.</p>
 
 </div>
 </div>
@@ -524,32 +524,32 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   67</span>{</div>
-<div class="line"><span class="lineno">   68</span>    <span class="comment">// Do not link self</span></div>
-<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">if</span> (worldObject == <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>)</div>
-<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>    <span class="comment">// Transports are special and should not be added to our visibility map</span></div>
-<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">if</span> (worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a85475682d62e51bfaf2133b51d41a619">IsGameObject</a>() &amp;&amp; worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a96b380b13acdb406d552053cf775180f">ToGameObject</a>()-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#afdc3efbef6b35704f49a634e258d6299">IsTransport</a>())</div>
-<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>    <span class="comment">// Only players can link visibility</span></div>
-<div class="line"><span class="lineno">   77</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
-<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   79</span> </div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;emplace(worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), worldObject);</div>
-<div class="line"><span class="lineno">   81</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ab719a4d7551d0166419d6ea2f036e610">DirectInsertVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>());</div>
-<div class="line"><span class="lineno">   82</span>}</div>
-<div class="ttc" id="aclassGameObject_html_afdc3efbef6b35704f49a634e258d6299"><div class="ttname"><a href="../../de/d1c/classGameObject.html#afdc3efbef6b35704f49a634e258d6299">GameObject::IsTransport</a></div><div class="ttdeci">bool IsTransport() const</div><div class="ttdef"><b>Definition</b> GameObject.cpp:1519</div></div>
-<div class="ttc" id="aclassObjectVisibilityContainer_html_ab719a4d7551d0166419d6ea2f036e610"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ab719a4d7551d0166419d6ea2f036e610">ObjectVisibilityContainer::DirectInsertVisiblePlayerReference</a></div><div class="ttdeci">void DirectInsertVisiblePlayerReference(Player *player)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:123</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
+<div class="line"><span class="lineno">   69</span>    <span class="comment">// Do not link self</span></div>
+<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">if</span> (worldObject == <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>)</div>
+<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>    <span class="comment">// Transports are special and should not be added to our visibility map</span></div>
+<div class="line"><span class="lineno">   74</span>    <span class="keywordflow">if</span> (worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a85475682d62e51bfaf2133b51d41a619">IsGameObject</a>() &amp;&amp; worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a96b380b13acdb406d552053cf775180f">ToGameObject</a>()-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#afdc3efbef6b35704f49a634e258d6299">IsTransport</a>())</div>
+<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>    <span class="comment">// Only players can link visibility</span></div>
+<div class="line"><span class="lineno">   78</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   80</span> </div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;emplace(worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), worldObject);</div>
+<div class="line"><span class="lineno">   82</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ab719a4d7551d0166419d6ea2f036e610">DirectInsertVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>());</div>
+<div class="line"><span class="lineno">   83</span>}</div>
+<div class="ttc" id="aclassGameObject_html_afdc3efbef6b35704f49a634e258d6299"><div class="ttname"><a href="../../de/d1c/classGameObject.html#afdc3efbef6b35704f49a634e258d6299">GameObject::IsTransport</a></div><div class="ttdeci">bool IsTransport() const</div><div class="ttdef"><b>Definition</b> GameObject.cpp:1520</div></div>
+<div class="ttc" id="aclassObjectVisibilityContainer_html_ab719a4d7551d0166419d6ea2f036e610"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ab719a4d7551d0166419d6ea2f036e610">ObjectVisibilityContainer::DirectInsertVisiblePlayerReference</a></div><div class="ttdeci">void DirectInsertVisiblePlayerReference(Player *player)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:124</div></div>
 <div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:208</div></div>
 <div class="ttc" id="aclassObject_html_a85475682d62e51bfaf2133b51d41a619"><div class="ttname"><a href="../../d8/d4b/classObject.html#a85475682d62e51bfaf2133b51d41a619">Object::IsGameObject</a></div><div class="ttdeci">bool IsGameObject() const</div><div class="ttdef"><b>Definition</b> Object.h:219</div></div>
 <div class="ttc" id="aclassObject_html_a96b380b13acdb406d552053cf775180f"><div class="ttname"><a href="../../d8/d4b/classObject.html#a96b380b13acdb406d552053cf775180f">Object::ToGameObject</a></div><div class="ttdeci">GameObject * ToGameObject()</div><div class="ttdef"><b>Definition</b> Object.h:220</div></div>
-<div class="ttc" id="aclassWorldObject_html_ac290821bbb0362b1fe15ba5857c727e7"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">WorldObject::GetObjectVisibilityContainer</a></div><div class="ttdeci">ObjectVisibilityContainer &amp; GetObjectVisibilityContainer()</div><div class="ttdef"><b>Definition</b> Object.h:745</div></div>
+<div class="ttc" id="aclassWorldObject_html_ac290821bbb0362b1fe15ba5857c727e7"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">WorldObject::GetObjectVisibilityContainer</a></div><div class="ttdeci">ObjectVisibilityContainer &amp; GetObjectVisibilityContainer()</div><div class="ttdef"><b>Definition</b> Object.h:747</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00123">DirectInsertVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00745">WorldObject::GetObjectVisibilityContainer()</a>, <a class="el" href="../../#l00219">Object::IsGameObject()</a>, <a class="el" href="../../#l01519">GameObject::IsTransport()</a>, <a class="el" href="../../#l00220">Object::ToGameObject()</a>, and <a class="el" href="../../#l00208">Object::ToPlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00124">DirectInsertVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00747">WorldObject::GetObjectVisibilityContainer()</a>, <a class="el" href="../../#l00219">Object::IsGameObject()</a>, <a class="el" href="../../#l01520">GameObject::IsTransport()</a>, <a class="el" href="../../#l00220">Object::ToGameObject()</a>, and <a class="el" href="../../#l00208">Object::ToPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00118">ItemWorldObjectUpdateTest::SetUp()</a>, <a class="el" href="../../#l00249">TEST_F()</a>, <a class="el" href="../../#l00297">TEST_F()</a>, <a class="el" href="../../#l00362">TEST_F()</a>, <a class="el" href="../../#l00407">TEST_F()</a>, <a class="el" href="../../#l00451">TEST_F()</a>, <a class="el" href="../../#l00491">TEST_F()</a>, <a class="el" href="../../#l00521">TEST_F()</a>, <a class="el" href="../../#l01884">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01913">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01815">UpdateVisibilityOf_helper()</a>, <a class="el" href="../../#l01808">UpdateVisibilityOf_helper()</a>, <a class="el" href="../../#l01823">UpdateVisibilityOf_helper()</a>, and <a class="el" href="../../#l01801">UpdateVisibilityOf_helper()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ItemWorldObjectUpdateTest::SetUp()</a>, <a class="el" href="../../#l00256">TEST_F()</a>, <a class="el" href="../../#l00304">TEST_F()</a>, <a class="el" href="../../#l00369">TEST_F()</a>, <a class="el" href="../../#l00414">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00528">TEST_F()</a>, <a class="el" href="../../#l01904">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01937">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01835">UpdateVisibilityOf_helper()</a>, <a class="el" href="../../#l01828">UpdateVisibilityOf_helper()</a>, <a class="el" href="../../#l01843">UpdateVisibilityOf_helper()</a>, and <a class="el" href="../../#l01821">UpdateVisibilityOf_helper()</a>.</p>
 
 </div>
 </div>
@@ -578,18 +578,18 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   97</span>{</div>
-<div class="line"><span class="lineno">   98</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>); <span class="comment">// Ensure we aren&#39;t for some reason calling this as a non-player object</span></div>
-<div class="line"><span class="lineno">   99</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  100</span>    <span class="comment">// boost::unordered_flat_map::erase(itr) returns void and keeps std::next(itr) valid.</span></div>
-<div class="line"><span class="lineno">  101</span>    VisibleWorldObjectsMap::iterator next = std::next(itr);</div>
-<div class="line"><span class="lineno">  102</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(itr);</div>
-<div class="line"><span class="lineno">  103</span>    <span class="keywordflow">return</span> next;</div>
-<div class="line"><span class="lineno">  104</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>{</div>
+<div class="line"><span class="lineno">   99</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>); <span class="comment">// Ensure we aren&#39;t for some reason calling this as a non-player object</span></div>
+<div class="line"><span class="lineno">  100</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  101</span>    <span class="comment">// boost::unordered_flat_map::erase(itr) returns void and keeps std::next(itr) valid.</span></div>
+<div class="line"><span class="lineno">  102</span>    VisibleWorldObjectsMap::iterator next = std::next(itr);</div>
+<div class="line"><span class="lineno">  103</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(itr);</div>
+<div class="line"><span class="lineno">  104</span>    <span class="keywordflow">return</span> next;</div>
+<div class="line"><span class="lineno">  105</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00128">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00745">WorldObject::GetObjectVisibilityContainer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00129">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00747">WorldObject::GetObjectVisibilityContainer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00107">Acore::VisibleNotifier::SendToSelf()</a>, and <a class="el" href="../../#l00297">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00100">Acore::VisibleNotifier::SendToSelf()</a>, and <a class="el" href="../../#l00304">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -618,17 +618,17 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  107</span>{</div>
-<div class="line"><span class="lineno">  108</span>    player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">DirectRemoveVisibilityReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  109</span>    <span class="comment">// boost::unordered_flat_map::erase(itr) returns void and keeps std::next(itr) valid.</span></div>
-<div class="line"><span class="lineno">  110</span>    VisiblePlayersMap::iterator next = std::next(itr);</div>
-<div class="line"><span class="lineno">  111</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.erase(itr);</div>
-<div class="line"><span class="lineno">  112</span>    <span class="keywordflow">return</span> next;</div>
-<div class="line"><span class="lineno">  113</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>{</div>
+<div class="line"><span class="lineno">  109</span>    player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ac37e5bbcb2bcfe399bf59e782ef1e7b9">DirectRemoveVisibilityReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  110</span>    <span class="comment">// boost::unordered_flat_map::erase(itr) returns void and keeps std::next(itr) valid.</span></div>
+<div class="line"><span class="lineno">  111</span>    VisiblePlayersMap::iterator next = std::next(itr);</div>
+<div class="line"><span class="lineno">  112</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#ac2a417b5314139baf38ba1d7754bb5bb">_visiblePlayersMap</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">return</span> next;</div>
+<div class="line"><span class="lineno">  114</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00109">_visiblePlayersMap</a>, <a class="el" href="../../#l00115">DirectRemoveVisibilityReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00745">WorldObject::GetObjectVisibilityContainer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00109">_visiblePlayersMap</a>, <a class="el" href="../../#l00116">DirectRemoveVisibilityReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00747">WorldObject::GetObjectVisibilityContainer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03091">WorldObject::DestroyForVisiblePlayers()</a>, and <a class="el" href="../../#l00362">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03138">WorldObject::DestroyForVisiblePlayers()</a>, and <a class="el" href="../../#l00369">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -647,20 +647,20 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   85</span>{</div>
-<div class="line"><span class="lineno">   86</span>    <span class="comment">// Only players can unlink visibility</span></div>
-<div class="line"><span class="lineno">   87</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
-<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;bucket_count() &gt; 0)</div>
-<div class="line"><span class="lineno">   93</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
-<div class="line"><span class="lineno">   94</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>{</div>
+<div class="line"><span class="lineno">   87</span>    <span class="comment">// Only players can unlink visibility</span></div>
+<div class="line"><span class="lineno">   88</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>)</div>
+<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>    worldObject-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a7d497bf0dcc4c9342fabd4cbb6e93d25">DirectRemoveVisiblePlayerReference</a>(<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#a511c809d171be7e4e3a24f77838af445">_selfObject</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">   92</span>    <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;erase(worldObject-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;empty() &amp;&amp; <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;bucket_count() &gt; 0)</div>
+<div class="line"><span class="lineno">   94</span>        <a class="code hl_variable" href="../../d3/d9f/classObjectVisibilityContainer.html#aa12e3794e004f994f02263251d611708">_visibleWorldObjectsMap</a>-&gt;rehash(0);</div>
+<div class="line"><span class="lineno">   95</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00128">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00745">WorldObject::GetObjectVisibilityContainer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">_selfObject</a>, <a class="el" href="../../#l00105">_visibleWorldObjectsMap</a>, <a class="el" href="../../#l00129">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00747">WorldObject::GetObjectVisibilityContainer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00158">ItemWorldObjectUpdateTest::TearDown()</a>, <a class="el" href="../../#l00249">TEST_F()</a>, <a class="el" href="../../#l00451">TEST_F()</a>, <a class="el" href="../../#l01843">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01884">Player::UpdateVisibilityOf()</a>, and <a class="el" href="../../#l01913">Player::UpdateVisibilityOf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00206">ItemWorldObjectUpdateTest::TearDown()</a>, <a class="el" href="../../#l00256">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l01863">Player::UpdateVisibilityOf()</a>, <a class="el" href="../../#l01904">Player::UpdateVisibilityOf()</a>, and <a class="el" href="../../#l01937">Player::UpdateVisibilityOf()</a>.</p>
 
 </div>
 </div>
@@ -685,7 +685,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00066">LinkWorldObjectVisibility()</a>, <a class="el" href="../../#l00096">UnlinkVisibilityFromPlayer()</a>, <a class="el" href="../../#l00106">UnlinkVisibilityFromWorldObject()</a>, and <a class="el" href="../../#l00084">UnlinkWorldObjectVisibility()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00067">LinkWorldObjectVisibility()</a>, <a class="el" href="../../#l00097">UnlinkVisibilityFromPlayer()</a>, <a class="el" href="../../#l00107">UnlinkVisibilityFromWorldObject()</a>, and <a class="el" href="../../#l00085">UnlinkWorldObjectVisibility()</a>.</p>
 
 </div>
 </div>
@@ -709,7 +709,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00123">DirectInsertVisiblePlayerReference()</a>, <a class="el" href="../../#l00128">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00065">GetVisiblePlayersMap()</a>, <a class="el" href="../../#l00066">GetVisiblePlayersMap()</a>, <a class="el" href="../../#l00106">UnlinkVisibilityFromWorldObject()</a>, and <a class="el" href="../../#l00036">~ObjectVisibilityContainer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00124">DirectInsertVisiblePlayerReference()</a>, <a class="el" href="../../#l00129">DirectRemoveVisiblePlayerReference()</a>, <a class="el" href="../../#l00065">GetVisiblePlayersMap()</a>, <a class="el" href="../../#l00066">GetVisiblePlayersMap()</a>, <a class="el" href="../../#l00107">UnlinkVisibilityFromWorldObject()</a>, and <a class="el" href="../../#l00037">~ObjectVisibilityContainer()</a>.</p>
 
 </div>
 </div>
@@ -733,7 +733,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00048">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00115">DirectRemoveVisibilityReference()</a>, <a class="el" href="../../#l00070">GetVisibleWorldObjectsMap()</a>, <a class="el" href="../../#l00078">GetVisibleWorldObjectsMap()</a>, <a class="el" href="../../#l00043">InitForPlayer()</a>, <a class="el" href="../../#l00066">LinkWorldObjectVisibility()</a>, <a class="el" href="../../#l00096">UnlinkVisibilityFromPlayer()</a>, <a class="el" href="../../#l00084">UnlinkWorldObjectVisibility()</a>, and <a class="el" href="../../#l00036">~ObjectVisibilityContainer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00049">CleanVisibilityReferences()</a>, <a class="el" href="../../#l00116">DirectRemoveVisibilityReference()</a>, <a class="el" href="../../#l00070">GetVisibleWorldObjectsMap()</a>, <a class="el" href="../../#l00078">GetVisibleWorldObjectsMap()</a>, <a class="el" href="../../#l00044">InitForPlayer()</a>, <a class="el" href="../../#l00067">LinkWorldObjectVisibility()</a>, <a class="el" href="../../#l00097">UnlinkVisibilityFromPlayer()</a>, <a class="el" href="../../#l00085">UnlinkWorldObjectVisibility()</a>, and <a class="el" href="../../#l00037">~ObjectVisibilityContainer()</a>.</p>
 
 </div>
 </div>
@@ -747,7 +747,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d9f/classObjectVisibilityContainer.html">ObjectVisibilityContainer</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

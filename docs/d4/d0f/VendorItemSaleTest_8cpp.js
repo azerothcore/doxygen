@@ -1,5 +1,7 @@
 var VendorItemSaleTest_8cpp =
 [
+    [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#a4725533da4be8d89f0ca9b83c1155fbf", null ],
+    [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#ac883315e96c7dc33e01a3d7a165a5366", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#abfd3f3141a6ac9a93b8c96699e17ec1c", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#a526900a311094639e68c0febbb854847", null ],
     [ "TEST_F", "d4/d0f/VendorItemSaleTest_8cpp.html#aaec28d3da2cc14375a9a12f6354ef33f", null ],

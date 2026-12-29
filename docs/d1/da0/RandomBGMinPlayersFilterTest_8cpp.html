@@ -115,6 +115,7 @@ $(document).ready(function(){initNavTree('d1/da0/RandomBGMinPlayersFilterTest_8c
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">BattlegroundMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">BattlegroundUtils.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 </div>
@@ -178,16 +179,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  184</span>{</div>
-<div class="line"><span class="lineno">  185</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2800s, 1800s), 9u);</div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2801s, 1800s), 4u);</div>
-<div class="line"><span class="lineno">  189</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_ab18bdcf84b1d7f1439eca702892b76a4"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGDemandPlayersPerTeam(uint32 matchedPlayersPerTeam, RandomBGDemand const &amp;demand, Seconds now, Seconds demandWindow)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:74</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  185</span>{</div>
+<div class="line"><span class="lineno">  186</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2800s, 1800s), 9u);</div>
+<div class="line"><span class="lineno">  189</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 2801s, 1800s), 4u);</div>
+<div class="line"><span class="lineno">  190</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_ab18bdcf84b1d7f1439eca702892b76a4"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGDemandPlayersPerTeam(uint32 matchedPlayersPerTeam, RandomBGDemand const &amp;demand, Seconds now, Seconds demandWindow)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:75</div></div>
 <div class="ttc" id="astructRandomBGDemand_html"><div class="ttname"><a href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a></div><div class="ttdef"><b>Definition</b> BattlegroundUtils.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -216,15 +217,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  114</span>{</div>
-<div class="line"><span class="lineno">  115</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  116</span> </div>
-<div class="line"><span class="lineno">  117</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
-<div class="line"><span class="lineno">  118</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_a4f1f14bf9f8aa1f20c72525eeaf88798"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a></div><div class="ttdeci">std::vector&lt; BattlegroundTemplate const * &gt; FilterRandomBGCandidates(std::vector&lt; BattlegroundTemplate const * &gt; const &amp;candidates, PvPDifficultyEntry const *bracketEntry, uint32 playersPerTeam, uint32 maxPlayersPerTeam)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:51</div></div>
-<div class="ttc" id="astructPvPDifficultyEntry_html"><div class="ttname"><a href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1487</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  115</span>{</div>
+<div class="line"><span class="lineno">  116</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  117</span> </div>
+<div class="line"><span class="lineno">  118</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  119</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_a4f1f14bf9f8aa1f20c72525eeaf88798"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a></div><div class="ttdeci">std::vector&lt; BattlegroundTemplate const * &gt; FilterRandomBGCandidates(std::vector&lt; BattlegroundTemplate const * &gt; const &amp;candidates, PvPDifficultyEntry const *bracketEntry, uint32 playersPerTeam, uint32 maxPlayersPerTeam)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:52</div></div>
+<div class="ttc" id="astructPvPDifficultyEntry_html"><div class="ttname"><a href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1499</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -253,15 +254,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
-<div class="line"><span class="lineno">  122</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  123</span>    WarsongGulch.Weight = 0;</div>
-<div class="line"><span class="lineno">  124</span>    ArathiBasin.Weight = 0;</div>
-<div class="line"><span class="lineno">  125</span> </div>
-<div class="line"><span class="lineno">  126</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
-<div class="line"><span class="lineno">  127</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
+<div class="line"><span class="lineno">  123</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  124</span>    WarsongGulch.Weight = 0;</div>
+<div class="line"><span class="lineno">  125</span>    ArathiBasin.Weight = 0;</div>
+<div class="line"><span class="lineno">  126</span> </div>
+<div class="line"><span class="lineno">  127</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  128</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -290,13 +291,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  107</span>{</div>
-<div class="line"><span class="lineno">  108</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 10, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
-<div class="line"><span class="lineno">  111</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>{</div>
+<div class="line"><span class="lineno">  109</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 10, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  112</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -325,16 +326,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  193</span>{</div>
-<div class="line"><span class="lineno">  194</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  195</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 10, 1000s };</div>
-<div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
-<div class="line"><span class="lineno">  199</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
+<div class="line"><span class="lineno">  195</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  196</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 10, 1000s };</div>
+<div class="line"><span class="lineno">  197</span> </div>
+<div class="line"><span class="lineno">  198</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
+<div class="line"><span class="lineno">  199</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  200</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00075">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -363,15 +364,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   97</span>{</div>
-<div class="line"><span class="lineno">   98</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">   99</span> </div>
-<div class="line"><span class="lineno">  100</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin, &amp;StrandOfTheAncients };</div>
-<div class="line"><span class="lineno">  101</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 5, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">  102</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 9, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">  103</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>{</div>
+<div class="line"><span class="lineno">   99</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin, &amp;StrandOfTheAncients };</div>
+<div class="line"><span class="lineno">  102</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 5, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  103</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 9, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  104</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -400,19 +401,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
-<div class="line"><span class="lineno">  141</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, 3);</div>
-<div class="line"><span class="lineno">  142</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  143</span> </div>
-<div class="line"><span class="lineno">  144</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 5u);</div>
-<div class="line"><span class="lineno">  145</span> </div>
-<div class="line"><span class="lineno">  146</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
-<div class="line"><span class="lineno">  147</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">  148</span>}</div>
-<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:44</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:273</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>{</div>
+<div class="line"><span class="lineno">  142</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, 3);</div>
+<div class="line"><span class="lineno">  143</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  144</span> </div>
+<div class="line"><span class="lineno">  145</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 5u);</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
+<div class="line"><span class="lineno">  148</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  149</span>}</div>
+<div class="ttc" id="aBattlegroundUtils_8cpp_html_af53c21824efaa861a3f953af0546b971"><div class="ttname"><a href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a></div><div class="ttdeci">uint32 GetRandomBGMinPlayersPerTeam(BattlegroundTemplate const *bgTemplate, PvPDifficultyEntry const *bracketEntry)</div><div class="ttdef"><b>Definition</b> BattlegroundUtils.cpp:45</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9acc35d8a8f61002583d1c994bd93592eb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</div><div class="ttdef"><b>Definition</b> WorldConfig.h:273</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00273">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00273">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00045">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -441,16 +442,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
-<div class="line"><span class="lineno">  131</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, 3);</div>
-<div class="line"><span class="lineno">  132</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(10, 19);</div>
-<div class="line"><span class="lineno">  133</span> </div>
-<div class="line"><span class="lineno">  134</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 3u);</div>
-<div class="line"><span class="lineno">  135</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;AlteracValley, &amp;bracket), 3u);</div>
-<div class="line"><span class="lineno">  136</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
-<div class="line"><span class="lineno">  137</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  131</span>{</div>
+<div class="line"><span class="lineno">  132</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9acc35d8a8f61002583d1c994bd93592eb">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, 3);</div>
+<div class="line"><span class="lineno">  133</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(10, 19);</div>
+<div class="line"><span class="lineno">  134</span> </div>
+<div class="line"><span class="lineno">  135</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 3u);</div>
+<div class="line"><span class="lineno">  136</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;AlteracValley, &amp;bracket), 3u);</div>
+<div class="line"><span class="lineno">  137</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 3, RandomBGMaxPlayersPerTeam), AllCandidates());</div>
+<div class="line"><span class="lineno">  138</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00273">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00273">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS</a>, <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00045">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -479,18 +480,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  153</span>{</div>
-<div class="line"><span class="lineno">  154</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, 2);</div>
-<div class="line"><span class="lineno">  155</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(10, 19);</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 5u);</div>
-<div class="line"><span class="lineno">  158</span> </div>
-<div class="line"><span class="lineno">  159</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
-<div class="line"><span class="lineno">  160</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">  161</span>}</div>
-<div class="ttc" id="aWorldConfig_8h_html_a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a468ad15992691eb97dd20680046832e0a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:278</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
+<div class="line"><span class="lineno">  155</span>    SetIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, 2);</div>
+<div class="line"><span class="lineno">  156</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(10, 19);</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#af53c21824efaa861a3f953af0546b971">GetRandomBGMinPlayersPerTeam</a>(&amp;StrandOfTheAncients, &amp;bracket), 5u);</div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  160</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
+<div class="line"><span class="lineno">  161</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  162</span>}</div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a8171724fe0ceedf3072673b2faa0a358"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a8171724fe0ceedf3072673b2faa0a358">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a></div><div class="ttdeci">@ CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</div><div class="ttdef"><b>Definition</b> WorldConfig.h:278</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00278">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00044">GetRandomBGMinPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00278">CONFIG_BATTLEGROUND_OVERRIDE_LOWLEVELS_MINPLAYERS_SA</a>, <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00045">GetRandomBGMinPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -519,14 +520,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  176</span>{</div>
-<div class="line"><span class="lineno">  177</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 4, 1000s };</div>
-<div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, demand, 1500s, 1800s), 6u);</div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a>{}, 1500s, 1800s), 6u);</div>
-<div class="line"><span class="lineno">  181</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>{</div>
+<div class="line"><span class="lineno">  178</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 4, 1000s };</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, demand, 1500s, 1800s), 6u);</div>
+<div class="line"><span class="lineno">  181</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(6, <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a>{}, 1500s, 1800s), 6u);</div>
+<div class="line"><span class="lineno">  182</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -555,18 +556,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
-<div class="line"><span class="lineno">  165</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
-<div class="line"><span class="lineno">  167</span> </div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
-<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(playersPerTeam, 9u);</div>
-<div class="line"><span class="lineno">  170</span> </div>
-<div class="line"><span class="lineno">  171</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin, &amp;StrandOfTheAncients };</div>
-<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">  173</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  165</span>{</div>
+<div class="line"><span class="lineno">  166</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">  167</span>    <a class="code hl_struct" href="../../d2/df9/structRandomBGDemand.html">RandomBGDemand</a> demand{ 9, 1000s };</div>
+<div class="line"><span class="lineno">  168</span> </div>
+<div class="line"><span class="lineno">  169</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> playersPerTeam = <a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#ab18bdcf84b1d7f1439eca702892b76a4">GetRandomBGDemandPlayersPerTeam</a>(4, demand, 1500s, 1800s);</div>
+<div class="line"><span class="lineno">  170</span>    EXPECT_EQ(playersPerTeam, 9u);</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin, &amp;StrandOfTheAncients };</div>
+<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, playersPerTeam, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">  174</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00074">GetRandomBGDemandPlayersPerTeam()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>, and <a class="el" href="../../#l00075">GetRandomBGDemandPlayersPerTeam()</a>.</p>
 
 </div>
 </div>
@@ -595,14 +596,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   89</span>{</div>
-<div class="line"><span class="lineno">   90</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
-<div class="line"><span class="lineno">   91</span> </div>
-<div class="line"><span class="lineno">   92</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
-<div class="line"><span class="lineno">   93</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
-<div class="line"><span class="lineno">   94</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_struct" href="../../db/d2f/structPvPDifficultyEntry.html">PvPDifficultyEntry</a> bracket = MakeBracket(71, 80);</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>    std::vector&lt;BattlegroundTemplate const*&gt; expected = { &amp;WarsongGulch, &amp;ArathiBasin };</div>
+<div class="line"><span class="lineno">   94</span>    EXPECT_EQ(<a class="code hl_function" href="../../d3/d36/BattlegroundUtils_8cpp.html#a4f1f14bf9f8aa1f20c72525eeaf88798">FilterRandomBGCandidates</a>(AllCandidates(), &amp;bracket, 4, RandomBGMaxPlayersPerTeam), expected);</div>
+<div class="line"><span class="lineno">   95</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00051">FilterRandomBGCandidates()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">FilterRandomBGCandidates()</a>.</p>
 
 </div>
 </div>
@@ -612,7 +613,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_d68c8764f6b69d1180b66c35742ddf05.html">Battlegrounds</a></li><li class="navelem"><a class="el" href="../../d1/da0/RandomBGMinPlayersFilterTest_8cpp.html">RandomBGMinPlayersFilterTest.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

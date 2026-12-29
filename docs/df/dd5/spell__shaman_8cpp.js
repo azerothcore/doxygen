@@ -68,6 +68,7 @@ var spell__shaman_8cpp =
     ] ],
     [ "ShamanSpellIcons", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186f", [
       [ "SHAMAN_ICON_ID_RESTORATIVE_TOTEMS", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186fa783b4ebd290063ab5c847a6496ff1ec6", null ],
+      [ "SHAMAN_ICON_ID_FLAMETONGUE_WEAPON", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186fa838c99725ae7bd708eb47d51e674bd75", null ],
       [ "SHAMAN_ICON_ID_SHAMAN_LAVA_FLOW", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186fa5e084adfa3518de5af6826a3e3c68090", null ],
       [ "SHAMAN_ICON_FROZEN_POWER", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186fadca6f1655cd140d0c79ed0641da19c62", null ],
       [ "SHAMAN_ICON_LIGHTNING_OVERLOAD", "df/dd5/spell__shaman_8cpp.html#a86df7d637744c5ff8f61c21d0ef4186fac1e54529e33af0de9c99ce45181740a9", null ],
@@ -86,7 +87,6 @@ var spell__shaman_8cpp =
       [ "SPELL_SHAMAN_EXHAUSTION", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019ab2ae14630088de8b52f391e14988b5e1", null ],
       [ "SPELL_SHAMAN_FIRE_NOVA_R1", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a79d48cc31cfe1b8e228bc9236fa48c3b", null ],
       [ "SPELL_SHAMAN_FIRE_NOVA_TRIGGERED_R1", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019ae4d68eb02284baf4168dd474f011a5b0", null ],
-      [ "SPELL_SHAMAN_GLYPH_OF_EARTH_SHIELD", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a71b0a26925bb4da743c652f284727ab1", null ],
       [ "SPELL_SHAMAN_GLYPH_OF_HEALING_STREAM_TOTEM", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a143ad7a35158a008ba877f4a3d2454e3", null ],
       [ "SPELL_SHAMAN_GLYPH_OF_MANA_TIDE", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a9a807b28eb58d2f4f4539bebd6dec4da", null ],
       [ "SPELL_SHAMAN_GLYPH_OF_STONECLAW_TOTEM", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019aaa3a917b9fd136fe368d54e320bd9578", null ],
@@ -110,7 +110,6 @@ var spell__shaman_8cpp =
       [ "SPELL_SHAMAN_BLESSING_OF_THE_ETERNALS_R1", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a40689e256ce60fa29f39b2804a5c5ae2", null ],
       [ "SPELL_SHAMAN_STORMSTRIKE", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a62dc8e40febbbc0eaa3cdb8de6c9a13f", null ],
       [ "SPELL_SHAMAN_LAVA_LASH", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a9d65d3bf8bf2cf95bcfcce2b8a50f5a6", null ],
-      [ "SPELL_SHAMAN_LIGHTNING_BOLT_OVERLOAD", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a6b6e0fd0d2236e9fe5d81342e366c3ad", null ],
       [ "SPELL_SHAMAN_TOTEMIC_MASTERY", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a8899dde676958a1c4ed50540c7761a47", null ],
       [ "SPELL_SHAMAN_TIDAL_FORCE_CRIT", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019ac8ef7c5754c0bb80e76854002cb7ed64", null ],
       [ "SPELL_SHAMAN_TOTEMIC_POWER_MP5", "df/dd5/spell__shaman_8cpp.html#aa87108001ed3860c7adcb67ee9e52019a6f2782ccadb2ef2e7d49e706fc9e6b9a", null ],

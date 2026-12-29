@@ -26,6 +26,7 @@ var classWaypointMovementGenerator_3_01Creature_01_4 =
     [ "_pauseTime", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a23f5561cba5a57f4286abf44e250a8e6", null ],
     [ "_recalculateSpeed", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#adc77f2d2ba7465f27f6dd023b779a059", null ],
     [ "_repeating", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#aaf8c25b3cd8b77dba7212b0ab3a65791", null ],
+    [ "_sharedPath", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a53d08c384a372c63e52c64c69706f8bb", null ],
     [ "_smoothSplineLaunched", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a2170c7ea053bd543f9ea9b04e2af94cb", null ],
     [ "_stalled", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a53cbe2e24386cf2e9ebe7c45f1c50582", null ],
     [ "_waypointDelay", "d6/d3e/classWaypointMovementGenerator_3_01Creature_01_4.html#a4247151e88db4991c97ad588ab73c82d", null ],

@@ -47,6 +47,7 @@ var dir_572b759f44e7b9e001fc06dd8a6b3a87 =
     [ "PartyMemberAurasTest.cpp", "d3/d3f/PartyMemberAurasTest_8cpp.html", "d3/d3f/PartyMemberAurasTest_8cpp" ],
     [ "PetAbandonTest.cpp", "d7/d21/PetAbandonTest_8cpp.html", "d7/d21/PetAbandonTest_8cpp" ],
     [ "PetActionReplyTest.cpp", "d2/d2b/PetActionReplyTest_8cpp.html", "d2/d2b/PetActionReplyTest_8cpp" ],
+    [ "PetCastRepliesTest.cpp", "d6/d8c/PetCastRepliesTest_8cpp.html", "d6/d8c/PetCastRepliesTest_8cpp" ],
     [ "PetitionDeclineTest.cpp", "db/d55/PetitionDeclineTest_8cpp.html", "db/d55/PetitionDeclineTest_8cpp" ],
     [ "PetitionResultsTest.cpp", "de/d53/PetitionResultsTest_8cpp.html", "de/d53/PetitionResultsTest_8cpp" ],
     [ "PreLoginDeadlineTest.cpp", "d3/def/PreLoginDeadlineTest_8cpp.html", "d3/def/PreLoginDeadlineTest_8cpp" ],

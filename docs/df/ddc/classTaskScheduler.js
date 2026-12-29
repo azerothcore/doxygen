@@ -14,6 +14,7 @@ var classTaskScheduler =
     [ "TaskContainer", "df/ddc/classTaskScheduler.html#a0c6c7a95026322208866b6b829e0b598", null ],
     [ "timepoint_t", "df/ddc/classTaskScheduler.html#a0e14d7b24d018a41c9dc849e1421d5e7", null ],
     [ "TaskScheduler", "df/ddc/classTaskScheduler.html#aa77a78c146ba0fd71d33c44f7f2825f2", null ],
+    [ "~TaskScheduler", "df/ddc/classTaskScheduler.html#a7cf71af0caa688c25fbb9aa0f0d24130", null ],
     [ "TaskScheduler", "df/ddc/classTaskScheduler.html#a7a4238b1a25be51166721ab89ecae50d", null ],
     [ "TaskScheduler", "df/ddc/classTaskScheduler.html#abdd7c9c3694ee4784b511bd622c5d1c3", null ],
     [ "TaskScheduler", "df/ddc/classTaskScheduler.html#a35107fe7973581813395a168025f4602", null ],

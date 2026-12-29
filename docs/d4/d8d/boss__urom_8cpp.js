@@ -16,7 +16,8 @@ var boss__urom_8cpp =
       [ "SPELL_TELEPORT", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298ca625ad0393d1c2c5e2c1c0b14e70eaae7", null ],
       [ "SPELL_FROSTBOMB", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298cae7064309a56b70687761304d06b42084", null ],
       [ "SPELL_TIME_BOMB", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298cafb862e19110e0baabcdcf78fec9e41f8", null ],
-      [ "SPELL_EMPOWERED_ARCANE_EXPLOSION", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298cac395dedf21c7c28c9457ceb51a2903f3", null ]
+      [ "SPELL_EMPOWERED_ARCANE_EXPLOSION", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298cac395dedf21c7c28c9457ceb51a2903f3", null ],
+      [ "SPELL_WEAR_CHRISTMAS_HAT", "d4/d8d/boss__urom_8cpp.html#a5bd342133be8c2137b831460acc9298cac71d3956d3230bfbb224513f0a317b7c", null ]
     ] ],
     [ "UromNPCs", "d4/d8d/boss__urom_8cpp.html#ad243c32a85c6d194ea6b8c6ec82f9da8", [
       [ "NPC_PHANTASMAL_CLOUDSCRAPER", "d4/d8d/boss__urom_8cpp.html#ad243c32a85c6d194ea6b8c6ec82f9da8af9a940bc6f5f4440ead1ad39a59b3de7", null ],

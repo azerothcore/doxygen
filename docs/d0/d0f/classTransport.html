@@ -611,6 +611,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ad3598e8524abd8b97d09123c19d4443e inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac0569aff3de139a408f235ac03a8da6c inherit pub_methods_classWorldObject" id="r_ac0569aff3de139a408f235ac03a8da6c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#ac0569aff3de139a408f235ac03a8da6c">SendMessageToSet</a> (<a class="el" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> const *data, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> const *skipped_rcvr) const</td></tr>
 <tr class="separator:ac0569aff3de139a408f235ac03a8da6c inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6669907672a266c485e9834c81f507e2 inherit pub_methods_classWorldObject" id="r_a6669907672a266c485e9834c81f507e2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a6669907672a266c485e9834c81f507e2">HasBroadcastRecipients</a> (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> const *skipped_rcvr) const</td></tr>
+<tr class="separator:a6669907672a266c485e9834c81f507e2 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf763bad217ff546f44a04b8c977d694 inherit pub_methods_classWorldObject" id="r_aaf763bad217ff546f44a04b8c977d694"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#aaf763bad217ff546f44a04b8c977d694">PlayDistanceSound</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> sound_id, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *target=nullptr)</td></tr>
 <tr class="separator:aaf763bad217ff546f44a04b8c977d694 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a40f0974be3005abb7313b4688e4cdfe3 inherit pub_methods_classWorldObject" id="r_a40f0974be3005abb7313b4688e4cdfe3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a40f0974be3005abb7313b4688e4cdfe3">PlayDirectSound</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> sound_id, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *target=nullptr)</td></tr>
@@ -699,12 +701,14 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a34cef8bcc6078f22e0482ac481fa2da8 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa95da5ea65fa0d7f7cd74c11b70b1ed2 inherit pub_methods_classWorldObject" id="r_aa95da5ea65fa0d7f7cd74c11b70b1ed2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#aa95da5ea65fa0d7f7cd74c11b70b1ed2">GetCreaturesWithEntryInRange</a> (std::list&lt; <a class="el" href="../../db/dd5/classCreature.html">Creature</a> * &gt; &amp;creatureList, float radius, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> entry)</td></tr>
 <tr class="separator:aa95da5ea65fa0d7f7cd74c11b70b1ed2 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a504d88056098c6678598e3b573fe2ada inherit pub_methods_classWorldObject" id="r_a504d88056098c6678598e3b573fe2ada"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a504d88056098c6678598e3b573fe2ada">SetPositionDataUpdate</a> ()</td></tr>
-<tr class="separator:a504d88056098c6678598e3b573fe2ada inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6816845df6e00488b9a2ef186a6611bb inherit pub_methods_classWorldObject" id="r_a6816845df6e00488b9a2ef186a6611bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a6816845df6e00488b9a2ef186a6611bb">SetPositionDataUpdate</a> (bool updateCharmed=true)</td></tr>
+<tr class="separator:a6816845df6e00488b9a2ef186a6611bb inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa91e2188593c3ecc4822cdc518d0519c inherit pub_methods_classWorldObject" id="r_aa91e2188593c3ecc4822cdc518d0519c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#aa91e2188593c3ecc4822cdc518d0519c">UpdatePositionData</a> ()</td></tr>
 <tr class="separator:aa91e2188593c3ecc4822cdc518d0519c inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a809c68e7ee86304408e8f44e63bfc819 inherit pub_methods_classWorldObject" id="r_a809c68e7ee86304408e8f44e63bfc819"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a809c68e7ee86304408e8f44e63bfc819">IsPositionDataUpdatePending</a> () const</td></tr>
 <tr class="separator:a809c68e7ee86304408e8f44e63bfc819 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab329646de7621bbb4293b64412d4dfb4 inherit pub_methods_classWorldObject" id="r_ab329646de7621bbb4293b64412d4dfb4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#ab329646de7621bbb4293b64412d4dfb4">GetLastPositionDataPhaseMask</a> () const</td></tr>
+<tr class="separator:ab329646de7621bbb4293b64412d4dfb4 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af2cf554ca7b015b374ade237f230e698 inherit pub_methods_classWorldObject" id="r_af2cf554ca7b015b374ade237f230e698"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#af2cf554ca7b015b374ade237f230e698">AddToObjectUpdate</a> () override</td></tr>
 <tr class="separator:af2cf554ca7b015b374ade237f230e698 inherit pub_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb0998855682f99a84683de812ae3dc4 inherit pub_methods_classWorldObject" id="r_afb0998855682f99a84683de812ae3dc4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#afb0998855682f99a84683de812ae3dc4">RemoveFromObjectUpdate</a> () override</td></tr>
@@ -1253,6 +1257,8 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:aa9e6a240121ff389ca82992905d3c306 inherit pro_attribs_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea3d44f1e61c20c8b296ce4e39800423 inherit pro_attribs_classWorldObject" id="r_aea3d44f1e61c20c8b296ce4e39800423"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/d14/ObjectDefines_8h.html#ae675d6469643e2aca0b1840013245a1d">VisibilityDistanceType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#aea3d44f1e61c20c8b296ce4e39800423">_visibilityDistanceOverrideType</a></td></tr>
 <tr class="separator:aea3d44f1e61c20c8b296ce4e39800423 inherit pro_attribs_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9458cf8b8daa815898afac9488b81487 inherit pro_attribs_classWorldObject" id="r_a9458cf8b8daa815898afac9488b81487"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a9458cf8b8daa815898afac9488b81487">_lastPositionDataPhaseMask</a></td></tr>
+<tr class="separator:a9458cf8b8daa815898afac9488b81487 inherit pro_attribs_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a776423905ffe3dc1a7aa1180439b7d2c inherit pro_attribs_classWorldObject" id="r_a776423905ffe3dc1a7aa1180439b7d2c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d7d/classZoneScript.html">ZoneScript</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a776423905ffe3dc1a7aa1180439b7d2c">m_zoneScript</a></td></tr>
 <tr class="separator:a776423905ffe3dc1a7aa1180439b7d2c inherit pro_attribs_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a37cbfdae47ed55fa8ed59578165cc8e3 inherit pro_attribs_classWorldObject" id="r_a37cbfdae47ed55fa8ed59578165cc8e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a37cbfdae47ed55fa8ed59578165cc8e3">_zoneId</a></td></tr>
@@ -1458,7 +1464,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   32</span>: <a class="code hl_function" href="../../de/d1c/classGameObject.html#a0348e3ee2e83d56eafca7a3547f432c4">GameObject</a>() {}</div>
-<div class="ttc" id="aclassGameObject_html_a0348e3ee2e83d56eafca7a3547f432c4"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a0348e3ee2e83d56eafca7a3547f432c4">GameObject::GameObject</a></div><div class="ttdeci">GameObject()</div><div class="ttdef"><b>Definition</b> GameObject.cpp:260</div></div>
+<div class="ttc" id="aclassGameObject_html_a0348e3ee2e83d56eafca7a3547f432c4"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a0348e3ee2e83d56eafca7a3547f432c4">GameObject::GameObject</a></div><div class="ttdeci">GameObject()</div><div class="ttdef"><b>Definition</b> GameObject.cpp:261</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1499,7 +1505,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../de/da9/classMotionTransport.html#a6f7fac08a333c9dc11f49ad62aad4850">MotionTransport</a>, and <a class="el" href="../../d8/d57/classStaticTransport.html#a2139a5fe8d531e332d6e12678fb3167b">StaticTransport</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05092">Player::LoadFromDB()</a>, and <a class="el" href="../../#l00712">Creature::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05094">Player::LoadFromDB()</a>, and <a class="el" href="../../#l00716">Creature::Update()</a>.</p>
 
 </div>
 </div>
@@ -1561,7 +1567,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../de/dcf/classTransportBase.html#aa4d00f15dc0e6c53b4a175b0ca53021b">TransportBase::CalculatePassengerOffset()</a>, <a class="el" href="../../#l00124">Position::GetOrientation()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00122">Position::GetPositionY()</a>, and <a class="el" href="../../#l00123">Position::GetPositionZ()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00349">MotionTransport::AddPassenger()</a>, <a class="el" href="../../#l01128">StaticTransport::AddPassenger()</a>, <a class="el" href="../../#l01608">npc_gunship_boarding_addAI::MovementInform()</a>, <a class="el" href="../../#l02057">spell_igb_teleport_to_enemy_ship::RelocateTransportOffset()</a>, and <a class="el" href="../../#l01533">Player::TeleportTo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00349">MotionTransport::AddPassenger()</a>, <a class="el" href="../../#l01128">StaticTransport::AddPassenger()</a>, <a class="el" href="../../#l01608">npc_gunship_boarding_addAI::MovementInform()</a>, <a class="el" href="../../#l02057">spell_igb_teleport_to_enemy_ship::RelocateTransportOffset()</a>, and <a class="el" href="../../#l01546">Player::TeleportTo()</a>.</p>
 
 </div>
 </div>
@@ -1619,7 +1625,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../de/dcf/classTransportBase.html#a328fbc464c56eca89138380182a0108c">TransportBase::CalculatePassengerPosition()</a>, <a class="el" href="../../#l00124">Position::GetOrientation()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00122">Position::GetPositionY()</a>, and <a class="el" href="../../#l00123">Position::GetPositionZ()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01627">Battleground::AddCreature()</a>, <a class="el" href="../../#l00454">MotionTransport::CreateGOPassenger()</a>, <a class="el" href="../../#l00403">MotionTransport::CreateNPCPassenger()</a>, <a class="el" href="../../#l00065">BattlegroundIC::DoAction()</a>, <a class="el" href="../../#l00095">go_commandscript::DoTeleportToTransport()</a>, <a class="el" href="../../#l00500">DelayedMovementEvent::Execute()</a>, <a class="el" href="../../#l05092">Player::LoadFromDB()</a>, <a class="el" href="../../#l01608">npc_gunship_boarding_addAI::MovementInform()</a>, <a class="el" href="../../#l00476">PassengerController::SelectSpawnPoint()</a>, <a class="el" href="../../#l01512">gunship_npc_AI::SetData()</a>, <a class="el" href="../../#l01547">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::SetData()</a>, <a class="el" href="../../#l01084">StaticTransport::UpdatePassengerPositions()</a>, and <a class="el" href="../../#l00727">MotionTransport::UpdatePassengerPositions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01644">Battleground::AddCreature()</a>, <a class="el" href="../../#l00454">MotionTransport::CreateGOPassenger()</a>, <a class="el" href="../../#l00403">MotionTransport::CreateNPCPassenger()</a>, <a class="el" href="../../#l00065">BattlegroundIC::DoAction()</a>, <a class="el" href="../../#l00095">go_commandscript::DoTeleportToTransport()</a>, <a class="el" href="../../#l00500">DelayedMovementEvent::Execute()</a>, <a class="el" href="../../#l05094">Player::LoadFromDB()</a>, <a class="el" href="../../#l01608">npc_gunship_boarding_addAI::MovementInform()</a>, <a class="el" href="../../#l00476">PassengerController::SelectSpawnPoint()</a>, <a class="el" href="../../#l01512">gunship_npc_AI::SetData()</a>, <a class="el" href="../../#l01547">instance_icecrown_citadel::instance_icecrown_citadel_InstanceMapScript::SetData()</a>, <a class="el" href="../../#l01084">StaticTransport::UpdatePassengerPositions()</a>, and <a class="el" href="../../#l00727">MotionTransport::UpdatePassengerPositions()</a>.</p>
 
 </div>
 </div>
@@ -1650,7 +1656,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented in <a class="el" href="../../de/da9/classMotionTransport.html#af2930d51e9a9406c6e9b903ba316fec2">MotionTransport</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   41</span>{}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01966">Map::DelayedUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02023">Map::DelayedUpdate()</a>.</p>
 
 </div>
 </div>
@@ -1712,7 +1718,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00144">GameObject::GetGOValue()</a>, <a class="el" href="../../#l00059">GameObjectValue::PathProgress</a>, and <a class="el" href="../../da/d37/unionGameObjectValue.html#a049255e30486113c3337079edbd80ff9">GameObjectValue::Transport</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00353">Object::BuildMovementUpdate()</a>, <a class="el" href="../../#l00168">GetWestguardZeppelinState()</a>, <a class="el" href="../../#l00216">MotionTransport::Update()</a>, and <a class="el" href="../../#l00969">StaticTransport::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00367">Object::BuildMovementUpdate()</a>, <a class="el" href="../../#l00168">GetWestguardZeppelinState()</a>, <a class="el" href="../../#l00216">MotionTransport::Update()</a>, and <a class="el" href="../../#l00969">StaticTransport::Update()</a>.</p>
 
 </div>
 </div>
@@ -1752,7 +1758,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implemented in <a class="el" href="../../de/da9/classMotionTransport.html#a828fbe7de6e25f06807c2a842ed65926">MotionTransport</a>, and <a class="el" href="../../d8/d57/classStaticTransport.html#ad4362ce7937c48ce0e5eb68ae97f789f">StaticTransport</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00323">GameObject::CleanupsBeforeDelete()</a>, <a class="el" href="../../#l13037">Unit::CleanupsBeforeDelete()</a>, <a class="el" href="../../#l00533">WorldSession::HandleMoverRelocation()</a>, <a class="el" href="../../#l01533">Player::TeleportTo()</a>, and <a class="el" href="../../#l00712">Creature::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00324">GameObject::CleanupsBeforeDelete()</a>, <a class="el" href="../../#l13172">Unit::CleanupsBeforeDelete()</a>, <a class="el" href="../../#l00537">WorldSession::HandleMoverRelocation()</a>, <a class="el" href="../../#l01546">Player::TeleportTo()</a>, and <a class="el" href="../../#l00716">Creature::Update()</a>.</p>
 
 </div>
 </div>
@@ -1822,7 +1828,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d0/d0f/classTransport.html">Transport</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:26:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:34:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

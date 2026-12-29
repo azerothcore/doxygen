@@ -77,7 +77,6 @@ var spell__dk_8cpp =
     ] ],
     [ "DeathKnightSpells", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499", [
       [ "SPELL_DK_DEATH_AND_DECAY_TRIGGER", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a7191b6581b1646481b0a8b306e9ce13b", null ],
-      [ "SPELL_DK_GLYPH_OF_SCOURGE_STRIKE", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499aa317dd781cd6aca5608aaa0b7c116909", null ],
       [ "SPELL_DK_WANDERING_PLAGUE_TRIGGER", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a234b494cc45b5d3addb18fa3dfb73e5c", null ],
       [ "SPELL_DK_GLYPH_OF_THE_GHOUL", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499a7bb62a89c9a4b0ef9c462557e6bebf06", null ],
       [ "SPELL_SHADOWMOURNE_CHAOS_BANE_DAMAGE", "d6/d51/spell__dk_8cpp.html#a70990262974db7bc1730b177eb17a499adbf51a3aa6d92d6721a086af53b4b14f", null ],

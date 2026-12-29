@@ -11,6 +11,7 @@ var dir_d68c8764f6b69d1180b66c35742ddf05 =
     [ "BattlegroundRewardsAndPortTest.cpp", "d5/dd3/BattlegroundRewardsAndPortTest_8cpp.html", "d5/dd3/BattlegroundRewardsAndPortTest_8cpp" ],
     [ "BattlegroundSATest.cpp", "da/dbd/BattlegroundSATest_8cpp.html", "da/dbd/BattlegroundSATest_8cpp" ],
     [ "BattlegroundWSWorldStatesTest.cpp", "d0/dc3/BattlegroundWSWorldStatesTest_8cpp.html", "d0/dc3/BattlegroundWSWorldStatesTest_8cpp" ],
+    [ "BattlemasterRangeChecksTest.cpp", "db/d33/BattlemasterRangeChecksTest_8cpp.html", "db/d33/BattlemasterRangeChecksTest_8cpp" ],
     [ "LowLevelsMinPlayersOverrideTest.cpp", "db/d3a/LowLevelsMinPlayersOverrideTest_8cpp.html", "db/d3a/LowLevelsMinPlayersOverrideTest_8cpp" ],
     [ "PendingInvitesCountTest.cpp", "d5/d16/PendingInvitesCountTest_8cpp.html", "d5/d16/PendingInvitesCountTest_8cpp" ],
     [ "RandomBGMinPlayersFilterTest.cpp", "d1/da0/RandomBGMinPlayersFilterTest_8cpp.html", "d1/da0/RandomBGMinPlayersFilterTest_8cpp" ]

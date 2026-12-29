@@ -8,6 +8,7 @@ var LootMgr_8h =
     [ "LootValidatorRef", "d7/dfe/classLootValidatorRef.html", "d7/dfe/classLootValidatorRef" ],
     [ "LootValidatorRefMgr", "dd/df6/classLootValidatorRefMgr.html", "dd/df6/classLootValidatorRefMgr" ],
     [ "Loot", "d8/d62/structLoot.html", "d8/d62/structLoot" ],
+    [ "Loot::LootingState", "d5/d3e/structLoot_1_1LootingState.html", "d5/d3e/structLoot_1_1LootingState" ],
     [ "LootView", "da/db3/structLootView.html", "da/db3/structLootView" ],
     [ "MAX_NR_LOOT_ITEMS", "d9/d84/LootMgr_8h.html#aab54e459c8a6d83039755f8b6c82a5e9", null ],
     [ "MAX_NR_QUEST_ITEMS", "d9/d84/LootMgr_8h.html#a25b596c39e8f5b0f7c7baf80a14027da", null ],

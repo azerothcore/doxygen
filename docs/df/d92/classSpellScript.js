@@ -9,6 +9,8 @@ var classSpellScript =
     [ "ObjectAreaTargetSelectHandler", "d4/d7a/classSpellScript_1_1ObjectAreaTargetSelectHandler.html", "d4/d7a/classSpellScript_1_1ObjectAreaTargetSelectHandler" ],
     [ "ObjectTargetSelectHandler", "d6/dbb/classSpellScript_1_1ObjectTargetSelectHandler.html", "d6/dbb/classSpellScript_1_1ObjectTargetSelectHandler" ],
     [ "TargetHook", "d5/ddd/classSpellScript_1_1TargetHook.html", "d5/ddd/classSpellScript_1_1TargetHook" ],
+    [ "SpellScript", "df/d92/classSpellScript.html#af1456a072c53e4fe15bd5937304c5992", null ],
+    [ "~SpellScript", "df/d92/classSpellScript.html#ac864b9cf195f4bf11ef952778d692758", null ],
     [ "_FinishScriptCall", "df/d92/classSpellScript.html#afd67b4fda44df03e43327c80bc2eacdc", null ],
     [ "_InitHit", "df/d92/classSpellScript.html#af5ed45bb5bb6861d998872bb8209e1f9", null ],
     [ "_IsDefaultEffectPrevented", "df/d92/classSpellScript.html#ac0fd1a4f71242c07aee200b98dda1295", null ],

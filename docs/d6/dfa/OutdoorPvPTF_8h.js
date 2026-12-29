@@ -12,6 +12,12 @@ var OutdoorPvPTF_8h =
       [ "TF_TOWER_S", "d6/dfa/OutdoorPvPTF_8h.html#a7a4347e10a530d56e3c3ae66a5eae999af3a17ac5cc35927939c90503027342f0", null ],
       [ "TF_TOWER_NUM", "d6/dfa/OutdoorPvPTF_8h.html#a7a4347e10a530d56e3c3ae66a5eae999ad6085f7af14a95c2f7331b50721ff5a3", null ]
     ] ],
+    [ "OutdoorPvPTFBroadcastTexts", "d6/dfa/OutdoorPvPTF_8h.html#a8823552cd3de1fc8c3e833139525a533", [
+      [ "TEXT_SPIRIT_TOWER_TAKEN_ALLIANCE", "d6/dfa/OutdoorPvPTF_8h.html#a8823552cd3de1fc8c3e833139525a533a26e05e94cb232279d5d7d6bd601d760e", null ],
+      [ "TEXT_SPIRIT_TOWER_TAKEN_HORDE", "d6/dfa/OutdoorPvPTF_8h.html#a8823552cd3de1fc8c3e833139525a533a7a052a785153cfd40a35560e35a0d1d7", null ],
+      [ "TEXT_SPIRIT_TOWER_LOST_HORDE", "d6/dfa/OutdoorPvPTF_8h.html#a8823552cd3de1fc8c3e833139525a533a6c1231715a1154d98d5b518e6683f8dc", null ],
+      [ "TEXT_SPIRIT_TOWER_LOST_ALLIANCE", "d6/dfa/OutdoorPvPTF_8h.html#a8823552cd3de1fc8c3e833139525a533ab588e9def90dfce7675a432c47bda23c", null ]
+    ] ],
     [ "TFTowerStates", "d6/dfa/OutdoorPvPTF_8h.html#a5815248809b8fd06bd664886846a7126", [
       [ "TF_TOWERSTATE_N", "d6/dfa/OutdoorPvPTF_8h.html#a5815248809b8fd06bd664886846a7126a1bf771ad2a93c40a6d0d5312167a046f", null ],
       [ "TF_TOWERSTATE_H", "d6/dfa/OutdoorPvPTF_8h.html#a5815248809b8fd06bd664886846a7126a133214fb55c09ba0030cc76b1d2082c1", null ],

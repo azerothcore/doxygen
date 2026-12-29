@@ -37,6 +37,7 @@ var searchData=
   ['movementgeneratorcreator_34',['MovementGeneratorCreator',['../da/d72/MovementGenerator_8h.html#ae7a6c44762ef974149bfb8d00247a013',1,'MovementGenerator.h']]],
   ['movementgeneratorregistry_35',['MovementGeneratorRegistry',['../da/d72/MovementGenerator_8h.html#ae78e82cd7b1aea7744a0dbb2e65f8e79',1,'MovementGenerator.h']]],
   ['mpscqueue_36',['MPSCQueue',['../d4/d67/MPSCQueue_8h.html#a6443361dced56bb64db991f954b2df47',1,'MPSCQueue.h']]],
-  ['myspline_37',['MySpline',['../d3/d68/classMovement_1_1MoveSpline.html#afcd29e3dbc84edbaac05c266ceb37ce9',1,'Movement::MoveSpline']]],
-  ['mysqlbool_38',['MySQLBool',['../df/d5a/MySQLHacks_8h.html#a9962b927652e90357369e67230dbc127',1,'MySQLHacks.h']]]
+  ['multischoolmodifiermap_37',['MultiSchoolModifierMap',['../d5/d1b/classThreatManager.html#a05f682321275eb45d17ad9f80aad74dc',1,'ThreatManager']]],
+  ['myspline_38',['MySpline',['../d3/d68/classMovement_1_1MoveSpline.html#afcd29e3dbc84edbaac05c266ceb37ce9',1,'Movement::MoveSpline']]],
+  ['mysqlbool_39',['MySQLBool',['../df/d5a/MySQLHacks_8h.html#a9962b927652e90357369e67230dbc127',1,'MySQLHacks.h']]]
 ];

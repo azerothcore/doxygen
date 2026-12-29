@@ -14,5 +14,6 @@ var classlearn__commandscript =
     [ "HandleLearnAllRecipesCommand", "d2/de1/classlearn__commandscript.html#a44b538a1031ad69bec762f1a791cf11f", null ],
     [ "HandleLearnCommand", "d2/de1/classlearn__commandscript.html#ab59da6873596596ee84509cb0060e760", null ],
     [ "HandleLearnSkillRecipesHelper", "d2/de1/classlearn__commandscript.html#ae8bd0389415fdeb70d369b694b953619", null ],
-    [ "HandleUnLearnCommand", "d2/de1/classlearn__commandscript.html#a2dc980af9662b3b1c783e3603732ca01", null ]
+    [ "HandleUnLearnCommand", "d2/de1/classlearn__commandscript.html#a2dc980af9662b3b1c783e3603732ca01", null ],
+    [ "LearnTrainerSpells", "d2/de1/classlearn__commandscript.html#a938204572ff6a7bc9547327457d6c83e", null ]
 ];

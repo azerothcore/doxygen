@@ -208,18 +208,18 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  145</span>{</div>
-<div class="line"><span class="lineno">  146</span>    <span class="keywordflow">if</span> (!spellInfo-&gt;Effects[effIndex].ApplyAuraName &amp;&amp; !<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>)</div>
-<div class="line"><span class="lineno">  147</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  148</span>    <span class="keywordflow">if</span> (!spellInfo-&gt;Effects[effIndex].ApplyAuraName)</div>
-<div class="line"><span class="lineno">  149</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a> == <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a>) || (spellInfo-&gt;Effects[effIndex].ApplyAuraName == <a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>);</div>
-<div class="line"><span class="lineno">  151</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>{</div>
+<div class="line"><span class="lineno">  152</span>    <span class="keywordflow">if</span> (!spellInfo-&gt;Effects[effIndex].ApplyAuraName &amp;&amp; !<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>)</div>
+<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  154</span>    <span class="keywordflow">if</span> (!spellInfo-&gt;Effects[effIndex].ApplyAuraName)</div>
+<div class="line"><span class="lineno">  155</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  156</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a> == <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a>) || (spellInfo-&gt;Effects[effIndex].ApplyAuraName == <a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>);</div>
+<div class="line"><span class="lineno">  157</span>}</div>
 <div class="ttc" id="aSpellScript_8h_html_adc2aca3aa7cbad44c23b542d6bc0162a"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a></div><div class="ttdeci">#define SPELL_AURA_ANY</div><div class="ttdef"><b>Definition</b> SpellScript.h:43</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00419">SpellInfo::Effects</a>, and <a class="el" href="../../#l00043">SPELL_AURA_ANY</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00834">AuraScript::EffectBase::CheckEffect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00853">AuraScript::EffectBase::CheckEffect()</a>.</p>
 
 </div>
 </div>
@@ -237,21 +237,21 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
-<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">switch</span> (<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>)</div>
-<div class="line"><span class="lineno">  156</span>    {</div>
-<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">case</span> <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a>:</div>
-<div class="line"><span class="lineno">  158</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;SPELL_AURA_ANY&quot;</span>;</div>
-<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  160</span>            <span class="keywordtype">char</span> num[10];</div>
-<div class="line"><span class="lineno">  161</span>            snprintf(num, <span class="keyword">sizeof</span>(num), <span class="stringliteral">&quot;%u&quot;</span>, <a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>);</div>
-<div class="line"><span class="lineno">  162</span>            <span class="keywordflow">return</span> num;</div>
-<div class="line"><span class="lineno">  163</span>    }</div>
-<div class="line"><span class="lineno">  164</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  160</span>{</div>
+<div class="line"><span class="lineno">  161</span>    <span class="keywordflow">switch</span> (<a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>)</div>
+<div class="line"><span class="lineno">  162</span>    {</div>
+<div class="line"><span class="lineno">  163</span>        <span class="keywordflow">case</span> <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a>:</div>
+<div class="line"><span class="lineno">  164</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;SPELL_AURA_ANY&quot;</span>;</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  166</span>            <span class="keywordtype">char</span> num[10];</div>
+<div class="line"><span class="lineno">  167</span>            snprintf(num, <span class="keyword">sizeof</span>(num), <span class="stringliteral">&quot;%u&quot;</span>, <a class="code hl_variable" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a>);</div>
+<div class="line"><span class="lineno">  168</span>            <span class="keywordflow">return</span> num;</div>
+<div class="line"><span class="lineno">  169</span>    }</div>
+<div class="line"><span class="lineno">  170</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00043">SPELL_AURA_ANY</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00839">AuraScript::EffectBase::ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00858">AuraScript::EffectBase::ToString()</a>.</p>
 
 </div>
 </div>
@@ -290,7 +290,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/ddb/class__SpellScript.html">_SpellScript</a></li><li class="navelem"><a class="el" href="../../dd/db1/class__SpellScript_1_1EffectAuraNameCheck.html">EffectAuraNameCheck</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:20 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

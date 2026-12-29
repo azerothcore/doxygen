@@ -114,6 +114,7 @@ $(document).ready(function(){initNavTree('db/d07/instance__obsidian__sanctum_8cp
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureAIImpl.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">GameObject.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">InstanceMapScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
@@ -153,10 +154,10 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
-<div class="line"><span class="lineno">  198</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d6f/classinstance__obsidian__sanctum.html">instance_obsidian_sanctum</a>();</div>
-<div class="line"><span class="lineno">  199</span>}</div>
-<div class="ttc" id="aclassinstance__obsidian__sanctum_html"><div class="ttname"><a href="../../d1/d6f/classinstance__obsidian__sanctum.html">instance_obsidian_sanctum</a></div><div class="ttdef"><b>Definition</b> instance_obsidian_sanctum.cpp:34</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  198</span>{</div>
+<div class="line"><span class="lineno">  199</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d6f/classinstance__obsidian__sanctum.html">instance_obsidian_sanctum</a>();</div>
+<div class="line"><span class="lineno">  200</span>}</div>
+<div class="ttc" id="aclassinstance__obsidian__sanctum_html"><div class="ttname"><a href="../../d1/d6f/classinstance__obsidian__sanctum.html">instance_obsidian_sanctum</a></div><div class="ttdef"><b>Definition</b> instance_obsidian_sanctum.cpp:35</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00182">AddNorthrendScripts()</a>.</p>
 
@@ -182,7 +183,7 @@ Variables</h2></td></tr>
 <div class="line">    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba43836753d3e84b4f37b41a99a4a3245e">NPC_VESPERON</a>,   <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba1050764ffa9f3d036267d687927c01b4">DATA_VESPERON</a>   },</div>
 <div class="line">    { 0,              0                }</div>
 <div class="line">}</div>
-<div class="ttc" id="aScriptedCreature_8cpp_html_abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10"><div class="ttname"><a href="../../dc/dc9/ScriptedCreature_8cpp.html#abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10">NPC_SARTHARION</a></div><div class="ttdeci">@ NPC_SARTHARION</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:587</div></div>
+<div class="ttc" id="aScriptedCreature_8cpp_html_abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10"><div class="ttname"><a href="../../dc/dc9/ScriptedCreature_8cpp.html#abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10">NPC_SARTHARION</a></div><div class="ttdeci">@ NPC_SARTHARION</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:590</div></div>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6ba1050764ffa9f3d036267d687927c01b4"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba1050764ffa9f3d036267d687927c01b4">DATA_VESPERON</a></div><div class="ttdeci">@ DATA_VESPERON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:32</div></div>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6ba2e7a9e77fa184759574ad6e526197ca2"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba2e7a9e77fa184759574ad6e526197ca2">DATA_TENEBRON</a></div><div class="ttdeci">@ DATA_TENEBRON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:31</div></div>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6ba43836753d3e84b4f37b41a99a4a3245e"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba43836753d3e84b4f37b41a99a4a3245e">NPC_VESPERON</a></div><div class="ttdeci">@ NPC_VESPERON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:44</div></div>
@@ -190,15 +191,15 @@ Variables</h2></td></tr>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6ba72509ccde0f82c1f684baf715e8983ac"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba72509ccde0f82c1f684baf715e8983ac">NPC_SHADRON</a></div><div class="ttdeci">@ NPC_SHADRON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:43</div></div>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6ba8ca4815f4c37140fa10966428c74a623"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba8ca4815f4c37140fa10966428c74a623">NPC_TENEBRON</a></div><div class="ttdeci">@ NPC_TENEBRON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:42</div></div>
 <div class="ttc" id="aobsidian__sanctum_8h_html_a5ddd2f4ab6b0acc94a78aa229927bd6baa2f0a4a8de58142833d1f54cbfc0d4d4"><div class="ttname"><a href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6baa2f0a4a8de58142833d1f54cbfc0d4d4">DATA_SHADRON</a></div><div class="ttdeci">@ DATA_SHADRON</div><div class="ttdef"><b>Definition</b> obsidian_sanctum.h:33</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
-<div class="line"><span class="lineno">   26</span>    { <a class="code hl_enumvalue" href="../../dc/dc9/ScriptedCreature_8cpp.html#abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10">NPC_SARTHARION</a>, <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba666020ca779618394caa87eab7d82c3c">DATA_SARTHARION</a> },</div>
-<div class="line"><span class="lineno">   27</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba8ca4815f4c37140fa10966428c74a623">NPC_TENEBRON</a>,   <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba2e7a9e77fa184759574ad6e526197ca2">DATA_TENEBRON</a>   },</div>
-<div class="line"><span class="lineno">   28</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba72509ccde0f82c1f684baf715e8983ac">NPC_SHADRON</a>,    <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6baa2f0a4a8de58142833d1f54cbfc0d4d4">DATA_SHADRON</a>    },</div>
-<div class="line"><span class="lineno">   29</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba43836753d3e84b4f37b41a99a4a3245e">NPC_VESPERON</a>,   <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba1050764ffa9f3d036267d687927c01b4">DATA_VESPERON</a>   },</div>
-<div class="line"><span class="lineno">   30</span>    { 0,              0                }</div>
-<div class="line"><span class="lineno">   31</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   26</span>{</div>
+<div class="line"><span class="lineno">   27</span>    { <a class="code hl_enumvalue" href="../../dc/dc9/ScriptedCreature_8cpp.html#abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10">NPC_SARTHARION</a>, <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba666020ca779618394caa87eab7d82c3c">DATA_SARTHARION</a> },</div>
+<div class="line"><span class="lineno">   28</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba8ca4815f4c37140fa10966428c74a623">NPC_TENEBRON</a>,   <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba2e7a9e77fa184759574ad6e526197ca2">DATA_TENEBRON</a>   },</div>
+<div class="line"><span class="lineno">   29</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba72509ccde0f82c1f684baf715e8983ac">NPC_SHADRON</a>,    <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6baa2f0a4a8de58142833d1f54cbfc0d4d4">DATA_SHADRON</a>    },</div>
+<div class="line"><span class="lineno">   30</span>    { <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba43836753d3e84b4f37b41a99a4a3245e">NPC_VESPERON</a>,   <a class="code hl_enumvalue" href="../../d7/dd5/obsidian__sanctum_8h.html#a5ddd2f4ab6b0acc94a78aa229927bd6ba1050764ffa9f3d036267d687927c01b4">DATA_VESPERON</a>   },</div>
+<div class="line"><span class="lineno">   31</span>    { 0,              0                }</div>
+<div class="line"><span class="lineno">   32</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00045">instance_obsidian_sanctum::instance_obsidian_sanctum_InstanceMapScript::instance_obsidian_sanctum_InstanceMapScript()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00046">instance_obsidian_sanctum::instance_obsidian_sanctum_InstanceMapScript::instance_obsidian_sanctum_InstanceMapScript()</a>.</p>
 
 </div>
 </div>
@@ -208,7 +209,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_719d04167aa7ea3db3432ca0946ea1bc.html">ChamberOfAspects</a></li><li class="navelem"><a class="el" href="../../dir_6113d9d9930adc0ab9dd36cb7d5aa748.html">ObsidianSanctum</a></li><li class="navelem"><a class="el" href="../../db/d07/instance__obsidian__sanctum_8cpp.html">instance_obsidian_sanctum.cpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 15:25:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 14:33:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

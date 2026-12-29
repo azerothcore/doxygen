@@ -3,6 +3,14 @@ var OutdoorPvPHP_8h =
     [ "OPvPCapturePointHP", "dd/daa/classOPvPCapturePointHP.html", "dd/daa/classOPvPCapturePointHP" ],
     [ "OutdoorPvPHP", "d5/d5f/classOutdoorPvPHP.html", "d5/d5f/classOutdoorPvPHP" ],
     [ "OutdoorPvPHPBuffZonesNum", "d4/d2b/OutdoorPvPHP_8h.html#a01aada98c8079ea71a361cba06e10640", null ],
+    [ "OutdoorPvPHPBroadcastTexts", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2", [
+      [ "TEXT_OVERLOOK_TAKEN_ALLIANCE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2a677928e8c53b30bd877339cd5e5bd05c", null ],
+      [ "TEXT_OVERLOOK_TAKEN_HORDE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2ab3b7f42c6cb1aa1183ec7b963274f00c", null ],
+      [ "TEXT_STADIUM_TAKEN_ALLIANCE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2a910b10a8391579c721a4508afa69fb13", null ],
+      [ "TEXT_STADIUM_TAKEN_HORDE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2ab1f70d36256c3e6e02ee4cce7524eb62", null ],
+      [ "TEXT_BROKEN_HILL_TAKEN_ALLIANCE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2ad7ba4d0c23fcbef222b2ad38019454bf", null ],
+      [ "TEXT_BROKEN_HILL_TAKEN_HORDE", "d4/d2b/OutdoorPvPHP_8h.html#af0368d76c0f0d46ef69f7b9f8e65f0b2a69cb20f06dc104433edb45106d15559b", null ]
+    ] ],
     [ "OutdoorPvPHPSpells", "d4/d2b/OutdoorPvPHP_8h.html#a09664100577cc20866b21589f3c1eb4a", [
       [ "AlliancePlayerKillReward", "d4/d2b/OutdoorPvPHP_8h.html#a09664100577cc20866b21589f3c1eb4aad472ab0479934282573d2a2b142ecddc", null ],
       [ "HordePlayerKillReward", "d4/d2b/OutdoorPvPHP_8h.html#a09664100577cc20866b21589f3c1eb4aa831169d26f4b6d47dc372629927d7e45", null ],

@@ -50,8 +50,11 @@ var searchData=
   ['visibilitydistancetype_47',['VisibilityDistanceType',['../df/d14/ObjectDefines_8h.html#ae675d6469643e2aca0b1840013245a1d',1,'ObjectDefines.h']]],
   ['vmap_5fload_5fresult_48',['VMAP_LOAD_RESULT',['../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18',1,'VMAP']]],
   ['voidreaver_49',['voidReaver',['../da/d1d/boss__void__reaver_8cpp.html#a28ac0e4c009a9641eced9517d2c0e8b6',1,'boss_void_reaver.cpp']]],
-  ['volkahnspells_50',['VolkahnSpells',['../d9/dc6/boss__volkhan_8cpp.html#a3d8eeb9f7fe68b166b8a2f065a81d72d',1,'boss_volkhan.cpp']]],
+  ['volkhanactions_50',['VolkhanActions',['../d9/dc6/boss__volkhan_8cpp.html#a33688d1d632c6535fe2b424800e160ae',1,'boss_volkhan.cpp']]],
   ['volkhanevents_51',['VolkhanEvents',['../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53',1,'boss_volkhan.cpp']]],
-  ['volkhanother_52',['VolkhanOther',['../d9/dc6/boss__volkhan_8cpp.html#aba5aeb4270d242e810be81cb7d9b34ec',1,'boss_volkhan.cpp']]],
-  ['voodoospells_53',['VoodooSpells',['../da/d1d/zone__durotar_8cpp.html#adfe70de7994d247de3e691c8ccd67273',1,'zone_durotar.cpp']]]
+  ['volkhannpcs_52',['VolkhanNPCs',['../d9/dc6/boss__volkhan_8cpp.html#a5904fcf0177e598c08121df1cc34dc25',1,'boss_volkhan.cpp']]],
+  ['volkhanpoints_53',['VolkhanPoints',['../d9/dc6/boss__volkhan_8cpp.html#acb40dd4f7eca696155139f2631d82ff0',1,'boss_volkhan.cpp']]],
+  ['volkhanspells_54',['VolkhanSpells',['../d9/dc6/boss__volkhan_8cpp.html#a94af45eb6d7c589ee3499d35511989d4',1,'boss_volkhan.cpp']]],
+  ['volkhantexts_55',['VolkhanTexts',['../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634a',1,'boss_volkhan.cpp']]],
+  ['voodoospells_56',['VoodooSpells',['../da/d1d/zone__durotar_8cpp.html#adfe70de7994d247de3e691c8ccd67273',1,'zone_durotar.cpp']]]
 ];

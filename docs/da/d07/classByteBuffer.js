@@ -15,6 +15,7 @@ var classByteBuffer =
     [ "AppendPackedTime", "da/d07/classByteBuffer.html#aa7b1246e84bc9010cf14a66385b85e07", null ],
     [ "appendPackGUID", "da/d07/classByteBuffer.html#a2dd5e1c2c674c3a0a4c368f6fa833dd6", null ],
     [ "appendPackXYZ", "da/d07/classByteBuffer.html#a1c3b7fe10221e5c32f3b542b37d453cf", null ],
+    [ "capacity", "da/d07/classByteBuffer.html#a4b7bb5710b21efcf38d80d71b7d555b8", null ],
     [ "clear", "da/d07/classByteBuffer.html#ab9fbbcf0abe4049e2016c1262795c97e", null ],
     [ "contents", "da/d07/classByteBuffer.html#af0e8fd90f17049711204ae51a4ac86e4", null ],
     [ "contents", "da/d07/classByteBuffer.html#a25bf7a7a4c55f915b7ae0eb221e54fef", null ],

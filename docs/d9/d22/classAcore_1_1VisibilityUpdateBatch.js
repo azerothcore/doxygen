@@ -6,7 +6,6 @@ var classAcore_1_1VisibilityUpdateBatch =
     [ "AppendCreate", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a92afe0e83816f1549184bff263f3e076", null ],
     [ "Empty", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#aaa76c3e4e0622072dc98a87565ff631e", null ],
     [ "FlushAll", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a4f55b3fa535bd07c85b71b8f1bae8acc", null ],
-    [ "FlushIfCreated", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a9b6d0054369377a91f3624ffe09f2187", null ],
     [ "FlushIfFull", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a2e36330237248ee5d082e92011fdc312", null ],
     [ "FlushObserver", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd", null ],
     [ "_entries", "d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6", null ],

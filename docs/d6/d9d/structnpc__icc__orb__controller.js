@@ -10,6 +10,5 @@ var structnpc__icc__orb__controller =
     [ "UpdateValidGuids", "d6/d9d/structnpc__icc__orb__controller.html#a4e9c20a096c6c0b6eab6499360afa580", null ],
     [ "_isInCombat", "d6/d9d/structnpc__icc__orb__controller.html#ad01a3b4fa5235ffe760da4bad32597b0", null ],
     [ "_isLongRepeat", "d6/d9d/structnpc__icc__orb__controller.html#a991b496578a1a527bc5852dea3d0b8b0", null ],
-    [ "_minionGuids", "d6/d9d/structnpc__icc__orb__controller.html#a75c655bb0bb9af2cded799caa5d437fa", null ],
-    [ "_scheduler", "d6/d9d/structnpc__icc__orb__controller.html#aca716eb91bed808919ac5bd415b36397", null ]
+    [ "_minionGuids", "d6/d9d/structnpc__icc__orb__controller.html#a75c655bb0bb9af2cded799caa5d437fa", null ]
 ];

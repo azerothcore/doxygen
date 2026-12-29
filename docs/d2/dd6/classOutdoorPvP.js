@@ -32,6 +32,7 @@ var classOutdoorPvP =
     [ "OnGameObjectCreate", "d2/dd6/classOutdoorPvP.html#a452f641672e9d30074f7dd76494d7742", null ],
     [ "OnGameObjectRemove", "d2/dd6/classOutdoorPvP.html#a3a6d0996b115463e69a015a2c96e660d", null ],
     [ "RegisterZone", "d2/dd6/classOutdoorPvP.html#a539169858316925b827a056d9ab2e0d1", null ],
+    [ "SendDefenseMessage", "d2/dd6/classOutdoorPvP.html#a71ffdca9aee9ef8830036c23ec048fb3", null ],
     [ "SendRemoveWorldStates", "d2/dd6/classOutdoorPvP.html#a552057a07ed4804930abfd7daf8d5431", null ],
     [ "SendUpdateWorldState", "d2/dd6/classOutdoorPvP.html#ab332e2eafab4a8ab3f0f19ba7fce4ad4", null ],
     [ "SetMapFromZone", "d2/dd6/classOutdoorPvP.html#ad321bced2cc1af3cf50b55a659f1d317", null ],
