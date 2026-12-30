@@ -21,7 +21,7 @@ var CharacterDatabase_8h =
       [ "CHAR_SEL_BANNED_NAME", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4742e06c654503a37ece991d6b04f759", null ],
       [ "CHAR_SEL_ENUM", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a70f199cea52f9a4213ecc6dc1df5d92a", null ],
       [ "CHAR_SEL_ENUM_DECLINED_NAME", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ac46bfe34daf7602d1313214a7d3f7f1d", null ],
-      [ "CHAR_SEL_FREE_NAME", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a6f350288bf7e380f8881934cd586906f", null ],
+      [ "CHAR_SEL_CHAR_RENAME_INFO", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aef2af18585e82dcb7e14a16cb34e9ccd", null ],
       [ "CHAR_SEL_CHAR_ZONE", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ae57851bfb5a683cd17dab0aacc13cc79", null ],
       [ "CHAR_SEL_CHARACTER_NAME_DATA", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a8abf3b5f7f1403dbf979c30f6614ba47", null ],
       [ "CHAR_SEL_CHAR_POSITION_XYZ", "de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a8b5b1d6188848b4f6b8f3007bab57a86", null ],

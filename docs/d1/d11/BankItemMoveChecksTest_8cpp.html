@@ -111,16 +111,20 @@ $(document).ready(function(){initNavTree('d1/d11/BankItemMoveChecksTest_8cpp.htm
   <div class="headertitle"><div class="title">BankItemMoveChecksTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">BankPackets.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Item.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemPackets.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -141,10 +145,75 @@ Functions</h2></td></tr>
 <tr class="separator:a4e4b0308d6f28c93471f83b8c42975e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae997c43cd51632314533385e4dc8e674" id="r_ae997c43cd51632314533385e4dc8e674"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html#ae997c43cd51632314533385e4dc8e674">TEST_F</a> (BankItemMoveChecksTest, EquipmentSetUseFromBankNeedsBanker)</td></tr>
 <tr class="separator:ae997c43cd51632314533385e4dc8e674"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ad26288a3b91732a6e969167a8dfbc3" id="r_a4ad26288a3b91732a6e969167a8dfbc3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html#a4ad26288a3b91732a6e969167a8dfbc3">TEST_F</a> (BankItemMoveChecksTest, AutoBankItemNeedsBanker)</td></tr>
+<tr class="separator:a4ad26288a3b91732a6e969167a8dfbc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e057c5c0fcd5ae22963fd716af2502b" id="r_a2e057c5c0fcd5ae22963fd716af2502b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html#a2e057c5c0fcd5ae22963fd716af2502b">TEST_F</a> (BankItemMoveChecksTest, AutoStoreBankItemNeedsBanker)</td></tr>
+<tr class="separator:a2e057c5c0fcd5ae22963fd716af2502b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1f5be9a68d65fee6887500a371120b5" id="r_aa1f5be9a68d65fee6887500a371120b5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html#aa1f5be9a68d65fee6887500a371120b5">TEST_F</a> (BankItemMoveChecksTest, SwapInvItemWithBankNeedsBanker)</td></tr>
+<tr class="separator:aa1f5be9a68d65fee6887500a371120b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92e2e17c27998230cfc5823d4ba75fb0" id="r_a92e2e17c27998230cfc5823d4ba75fb0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html#a92e2e17c27998230cfc5823d4ba75fb0">TEST_F</a> (BankItemMoveChecksTest, SwapBagItemWithBankNeedsBanker)</td></tr>
+<tr class="separator:a92e2e17c27998230cfc5823d4ba75fb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a4ad26288a3b91732a6e969167a8dfbc3" name="a4ad26288a3b91732a6e969167a8dfbc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ad26288a3b91732a6e969167a8dfbc3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">BankItemMoveChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AutoBankItemNeedsBanker&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  439</span>{</div>
+<div class="line"><span class="lineno">  440</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  441</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  442</span> </div>
+<div class="line"><span class="lineno">  443</span>    SendAutoBank(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  446</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  447</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  448</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, cloth-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  449</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  452</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  453</span>    SendAutoBank(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT);</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  456</span>    EXPECT_TRUE(<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ace5f1498a5a7822d30eba0585f27b11c">Player::IsBankPos</a>(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>()));</div>
+<div class="line"><span class="lineno">  457</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a></div><div class="ttdeci">@ EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</div><div class="ttdef"><b>Definition</b> Item.h:82</div></div>
+<div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:667</div></div>
+<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
+<div class="ttc" id="aclassItem_html_a99b0a6a75ee480ff3586f191bb64a19a"><div class="ttname"><a href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">Item::GetPos</a></div><div class="ttdeci">uint16 GetPos() const</div><div class="ttdef"><b>Definition</b> Item.h:286</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="ttc" id="aclassPlayer_html_ace5f1498a5a7822d30eba0585f27b11c"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ace5f1498a5a7822d30eba0585f27b11c">Player::IsBankPos</a></div><div class="ttdeci">static bool IsBankPos(uint16 pos)</div><div class="ttdef"><b>Definition</b> Player.h:1286</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l01286">Player::IsBankPos()</a>.</p>
+
+</div>
+</div>
 <a id="aef4481d22df8aa59a7ecf575dba09d6a" name="aef4481d22df8aa59a7ecf575dba09d6a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aef4481d22df8aa59a7ecf575dba09d6a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aef4481d22df8aa59a7ecf575dba09d6a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -168,34 +237,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  323</span>{</div>
-<div class="line"><span class="lineno">  324</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  325</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>    SendAutoEquip(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
-<div class="line"><span class="lineno">  328</span> </div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
-<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  331</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  332</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    OpenBank();</div>
-<div class="line"><span class="lineno">  335</span>    SendAutoEquip(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  338</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a></div><div class="ttdeci">@ EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</div><div class="ttdef"><b>Definition</b> Item.h:82</div></div>
-<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_HEAD</div><div class="ttdef"><b>Definition</b> Player.h:670</div></div>
-<div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:665</div></div>
-<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  377</span>{</div>
+<div class="line"><span class="lineno">  378</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  379</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  380</span> </div>
+<div class="line"><span class="lineno">  381</span>    SendAutoEquip(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
+<div class="line"><span class="lineno">  382</span> </div>
+<div class="line"><span class="lineno">  383</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  384</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  385</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  386</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  389</span>    SendAutoEquip(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  392</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_HEAD</div><div class="ttdef"><b>Definition</b> Player.h:672</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00670">EQUIPMENT_SLOT_HEAD</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00672">EQUIPMENT_SLOT_HEAD</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="a4e4b0308d6f28c93471f83b8c42975e9" name="a4e4b0308d6f28c93471f83b8c42975e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e4b0308d6f28c93471f83b8c42975e9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e4b0308d6f28c93471f83b8c42975e9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,30 +284,79 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  342</span>{</div>
-<div class="line"><span class="lineno">  343</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  344</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>    SendAutoEquipSlot(helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>);</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
-<div class="line"><span class="lineno">  349</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  350</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  351</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  352</span> </div>
-<div class="line"><span class="lineno">  353</span>    OpenBank();</div>
-<div class="line"><span class="lineno">  354</span>    SendAutoEquipSlot(helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>);</div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  357</span>}</div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  396</span>{</div>
+<div class="line"><span class="lineno">  397</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  398</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>    SendAutoEquipSlot(helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>);</div>
+<div class="line"><span class="lineno">  401</span> </div>
+<div class="line"><span class="lineno">  402</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  403</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  404</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  408</span>    SendAutoEquipSlot(helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>);</div>
+<div class="line"><span class="lineno">  409</span> </div>
+<div class="line"><span class="lineno">  410</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  411</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00670">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00672">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
+
+</div>
+</div>
+<a id="a2e057c5c0fcd5ae22963fd716af2502b" name="a2e057c5c0fcd5ae22963fd716af2502b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e057c5c0fcd5ae22963fd716af2502b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">BankItemMoveChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AutoStoreBankItemNeedsBanker&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  461</span>{</div>
+<div class="line"><span class="lineno">  462</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBank(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  463</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  464</span> </div>
+<div class="line"><span class="lineno">  465</span>    SendAutoStoreBank(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
+<div class="line"><span class="lineno">  466</span> </div>
+<div class="line"><span class="lineno">  467</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  468</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  469</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  470</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, cloth-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  471</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  474</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  475</span>    SendAutoStoreBank(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT);</div>
+<div class="line"><span class="lineno">  476</span> </div>
+<div class="line"><span class="lineno">  477</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  478</span>    EXPECT_TRUE(<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a7df3206203417e691b23720a3a7424c9">Player::IsInventoryPos</a>(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>()));</div>
+<div class="line"><span class="lineno">  479</span>}</div>
+<div class="ttc" id="aclassPlayer_html_a7df3206203417e691b23720a3a7424c9"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a7df3206203417e691b23720a3a7424c9">Player::IsInventoryPos</a></div><div class="ttdeci">static bool IsInventoryPos(uint16 pos)</div><div class="ttdef"><b>Definition</b> Player.h:1281</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l01281">Player::IsInventoryPos()</a>.</p>
 
 </div>
 </div>
 <a id="a50d52933ce99b5661ddfc3b4377e3172" name="a50d52933ce99b5661ddfc3b4377e3172"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50d52933ce99b5661ddfc3b4377e3172">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a50d52933ce99b5661ddfc3b4377e3172">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -266,31 +380,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  289</span>{</div>
-<div class="line"><span class="lineno">  290</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBank(TEST_BANK_CLOTH_ENTRY, 20);</div>
-<div class="line"><span class="lineno">  291</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  292</span> </div>
-<div class="line"><span class="lineno">  293</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>);</div>
-<div class="line"><span class="lineno">  294</span> </div>
-<div class="line"><span class="lineno">  295</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), cloth);</div>
-<div class="line"><span class="lineno">  296</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  297</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  298</span> </div>
-<div class="line"><span class="lineno">  299</span>    OpenBank();</div>
-<div class="line"><span class="lineno">  300</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>);</div>
-<div class="line"><span class="lineno">  301</span> </div>
-<div class="line"><span class="lineno">  302</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  303</span>    EXPECT_TRUE(<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a7df3206203417e691b23720a3a7424c9">Player::IsInventoryPos</a>(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>()));</div>
-<div class="line"><span class="lineno">  304</span>}</div>
-<div class="ttc" id="aclassItem_html_a99b0a6a75ee480ff3586f191bb64a19a"><div class="ttname"><a href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">Item::GetPos</a></div><div class="ttdeci">uint16 GetPos() const</div><div class="ttdef"><b>Definition</b> Item.h:286</div></div>
-<div class="ttc" id="aclassPlayer_html_a7df3206203417e691b23720a3a7424c9"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a7df3206203417e691b23720a3a7424c9">Player::IsInventoryPos</a></div><div class="ttdeci">static bool IsInventoryPos(uint16 pos)</div><div class="ttdef"><b>Definition</b> Player.h:1278</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  343</span>{</div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBank(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  345</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  346</span> </div>
+<div class="line"><span class="lineno">  347</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>);</div>
+<div class="line"><span class="lineno">  348</span> </div>
+<div class="line"><span class="lineno">  349</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  350</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  351</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  354</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>);</div>
+<div class="line"><span class="lineno">  355</span> </div>
+<div class="line"><span class="lineno">  356</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  357</span>    EXPECT_TRUE(<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a7df3206203417e691b23720a3a7424c9">Player::IsInventoryPos</a>(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>()));</div>
+<div class="line"><span class="lineno">  358</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l01278">Player::IsInventoryPos()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l01281">Player::IsInventoryPos()</a>.</p>
 
 </div>
 </div>
 <a id="a08aeb5fc6777b849cea93d15de905341" name="a08aeb5fc6777b849cea93d15de905341"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a08aeb5fc6777b849cea93d15de905341">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a08aeb5fc6777b849cea93d15de905341">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -314,25 +426,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  308</span>{</div>
-<div class="line"><span class="lineno">  309</span>    Tester-&gt;SetBankBagSlotCount(1);</div>
-<div class="line"><span class="lineno">  310</span>    ASSERT_NE(AddToBank(TEST_BANK_BAG_ENTRY, 1, BANK_BAG_SLOT), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  311</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
-<div class="line"><span class="lineno">  312</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  313</span> </div>
-<div class="line"><span class="lineno">  314</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, BANK_BAG_SLOT);</div>
-<div class="line"><span class="lineno">  315</span> </div>
-<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), cloth);</div>
-<div class="line"><span class="lineno">  317</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  318</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  319</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  362</span>{</div>
+<div class="line"><span class="lineno">  363</span>    Tester-&gt;SetBankBagSlotCount(1);</div>
+<div class="line"><span class="lineno">  364</span>    ASSERT_NE(AddToBank(TEST_BANK_BAG_ENTRY, 1, BANK_BAG_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  365</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  366</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>    SendAutoStoreBag(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, BANK_BAG_SLOT);</div>
+<div class="line"><span class="lineno">  369</span> </div>
+<div class="line"><span class="lineno">  370</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  371</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  372</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  373</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="ae997c43cd51632314533385e4dc8e674" name="ae997c43cd51632314533385e4dc8e674"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae997c43cd51632314533385e4dc8e674">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae997c43cd51632314533385e4dc8e674">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -356,32 +468,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  362</span>{</div>
-<div class="line"><span class="lineno">  363</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
-<div class="line"><span class="lineno">  364</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  365</span> </div>
-<div class="line"><span class="lineno">  366</span>    SendEquipmentSetUse(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  367</span> </div>
-<div class="line"><span class="lineno">  368</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
-<div class="line"><span class="lineno">  369</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  370</span>    ASSERT_EQ(BankMovePacketCapture::SetUseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  371</span>    EXPECT_EQ(BankMovePacketCapture::SetUseResults[0], 1u);</div>
-<div class="line"><span class="lineno">  372</span> </div>
-<div class="line"><span class="lineno">  373</span>    BankMovePacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  374</span>    OpenBank();</div>
-<div class="line"><span class="lineno">  375</span>    SendEquipmentSetUse(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  376</span> </div>
-<div class="line"><span class="lineno">  377</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
-<div class="line"><span class="lineno">  378</span>    ASSERT_EQ(BankMovePacketCapture::SetUseResults.size(), 1u);</div>
-<div class="line"><span class="lineno">  379</span>    EXPECT_EQ(BankMovePacketCapture::SetUseResults[0], 0u);</div>
-<div class="line"><span class="lineno">  380</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  416</span>{</div>
+<div class="line"><span class="lineno">  417</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  418</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    SendEquipmentSetUse(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  421</span> </div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  424</span>    ASSERT_EQ(BankMovePacketCapture::SetUseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  425</span>    EXPECT_EQ(BankMovePacketCapture::SetUseResults[0], 1u);</div>
+<div class="line"><span class="lineno">  426</span> </div>
+<div class="line"><span class="lineno">  427</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  428</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  429</span>    SendEquipmentSetUse(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  430</span> </div>
+<div class="line"><span class="lineno">  431</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afaa67c5ceeab0d56ffed28f3e533535c32">EQUIPMENT_SLOT_HEAD</a>), helm);</div>
+<div class="line"><span class="lineno">  432</span>    ASSERT_EQ(BankMovePacketCapture::SetUseResults.size(), 1u);</div>
+<div class="line"><span class="lineno">  433</span>    EXPECT_EQ(BankMovePacketCapture::SetUseResults[0], 0u);</div>
+<div class="line"><span class="lineno">  434</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00670">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00672">EQUIPMENT_SLOT_HEAD</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="a531ce873e4e91970f9716337a9aa3238" name="a531ce873e4e91970f9716337a9aa3238"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a531ce873e4e91970f9716337a9aa3238">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a531ce873e4e91970f9716337a9aa3238">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -405,33 +517,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  253</span>{</div>
-<div class="line"><span class="lineno">  254</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBank(TEST_BANK_CLOTH_ENTRY, 20);</div>
-<div class="line"><span class="lineno">  255</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, 1);</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 20u);</div>
-<div class="line"><span class="lineno">  260</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  261</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  262</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  263</span> </div>
-<div class="line"><span class="lineno">  264</span>    OpenBank();</div>
-<div class="line"><span class="lineno">  265</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, 1);</div>
-<div class="line"><span class="lineno">  266</span> </div>
-<div class="line"><span class="lineno">  267</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 19u);</div>
-<div class="line"><span class="lineno">  268</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* split = Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT);</div>
-<div class="line"><span class="lineno">  269</span>    ASSERT_NE(split, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(split-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 1u);</div>
-<div class="line"><span class="lineno">  271</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  307</span>{</div>
+<div class="line"><span class="lineno">  308</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBank(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  309</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, 1);</div>
+<div class="line"><span class="lineno">  312</span> </div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 20u);</div>
+<div class="line"><span class="lineno">  314</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  315</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  317</span> </div>
+<div class="line"><span class="lineno">  318</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  319</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, 1);</div>
+<div class="line"><span class="lineno">  320</span> </div>
+<div class="line"><span class="lineno">  321</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 19u);</div>
+<div class="line"><span class="lineno">  322</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* split = Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT);</div>
+<div class="line"><span class="lineno">  323</span>    ASSERT_NE(split, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  324</span>    EXPECT_EQ(split-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 1u);</div>
+<div class="line"><span class="lineno">  325</span>}</div>
 <div class="ttc" id="aclassItem_html_acfce1d883f464dc73696f17c62d5ba5c"><div class="ttname"><a href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">Item::GetCount</a></div><div class="ttdeci">uint32 GetCount() const</div><div class="ttdef"><b>Definition</b> Item.h:273</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
 <a id="aff00c91da8246a1396f0400d2ddd3811" name="aff00c91da8246a1396f0400d2ddd3811"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff00c91da8246a1396f0400d2ddd3811">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aff00c91da8246a1396f0400d2ddd3811">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -455,19 +567,151 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  275</span>{</div>
-<div class="line"><span class="lineno">  276</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
-<div class="line"><span class="lineno">  277</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, 1);</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 20u);</div>
-<div class="line"><span class="lineno">  282</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  283</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
-<div class="line"><span class="lineno">  284</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
-<div class="line"><span class="lineno">  285</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  329</span>{</div>
+<div class="line"><span class="lineno">  330</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  331</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    SendSplit(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT, <a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT, 1);</div>
+<div class="line"><span class="lineno">  334</span> </div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>(), 20u);</div>
+<div class="line"><span class="lineno">  336</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  337</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrors.size(), 1u);</div>
+<div class="line"><span class="lineno">  338</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrors[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  339</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, and <a class="el" href="../../#l00665">INVENTORY_SLOT_BAG_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
+
+</div>
+</div>
+<a id="a92e2e17c27998230cfc5823d4ba75fb0" name="a92e2e17c27998230cfc5823d4ba75fb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92e2e17c27998230cfc5823d4ba75fb0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">BankItemMoveChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SwapBagItemWithBankNeedsBanker&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  518</span>{</div>
+<div class="line"><span class="lineno">  519</span>    Tester-&gt;SetBankBagSlotCount(1);</div>
+<div class="line"><span class="lineno">  520</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* invBag = AddToBackpack(TEST_BANK_BAG_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  521</span>    ASSERT_NE(invBag, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  522</span>    Tester-&gt;SwapItem(invBag-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), Pos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, INV_BAG_SLOT));</div>
+<div class="line"><span class="lineno">  523</span>    ASSERT_NE(AddToBank(TEST_BANK_BAG_ENTRY, 1, BANK_BAG_SLOT), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  526</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  527</span>    Tester-&gt;SwapItem(cloth-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), Pos(INV_BAG_SLOT, 0));</div>
+<div class="line"><span class="lineno">  528</span> </div>
+<div class="line"><span class="lineno">  529</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBackpack(TEST_BANK_HELM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  530</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  531</span>    Tester-&gt;SwapItem(helm-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a99b0a6a75ee480ff3586f191bb64a19a">GetPos</a>(), Pos(BANK_BAG_SLOT, 0));</div>
+<div class="line"><span class="lineno">  532</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  533</span> </div>
+<div class="line"><span class="lineno">  534</span>    SendSwapItem(BANK_BAG_SLOT, 0, INV_BAG_SLOT, 0);</div>
+<div class="line"><span class="lineno">  535</span> </div>
+<div class="line"><span class="lineno">  536</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(INV_BAG_SLOT, 0), cloth);</div>
+<div class="line"><span class="lineno">  537</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(BANK_BAG_SLOT, 0), helm);</div>
+<div class="line"><span class="lineno">  538</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  539</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  540</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, cloth-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  541</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  542</span> </div>
+<div class="line"><span class="lineno">  543</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  544</span>    SendSwapItem(INV_BAG_SLOT, 1, BANK_BAG_SLOT, 0);</div>
+<div class="line"><span class="lineno">  545</span> </div>
+<div class="line"><span class="lineno">  546</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(BANK_BAG_SLOT, 0), helm);</div>
+<div class="line"><span class="lineno">  547</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  548</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  549</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  550</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  551</span> </div>
+<div class="line"><span class="lineno">  552</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  553</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  554</span>    SendSwapItem(BANK_BAG_SLOT, 0, INV_BAG_SLOT, 0);</div>
+<div class="line"><span class="lineno">  555</span> </div>
+<div class="line"><span class="lineno">  556</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(BANK_BAG_SLOT, 0), cloth);</div>
+<div class="line"><span class="lineno">  557</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(INV_BAG_SLOT, 0), helm);</div>
+<div class="line"><span class="lineno">  558</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00286">Item::GetPos()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
+
+</div>
+</div>
+<a id="aa1f5be9a68d65fee6887500a371120b5" name="aa1f5be9a68d65fee6887500a371120b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1f5be9a68d65fee6887500a371120b5">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">BankItemMoveChecksTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SwapInvItemWithBankNeedsBanker&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  484</span>{</div>
+<div class="line"><span class="lineno">  485</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* helm = AddToBank(TEST_BANK_HELM_ENTRY, 1);</div>
+<div class="line"><span class="lineno">  486</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* cloth = AddToBackpack(TEST_BANK_CLOTH_ENTRY, 20);</div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_NE(helm, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  488</span>    ASSERT_NE(cloth, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  489</span> </div>
+<div class="line"><span class="lineno">  490</span>    SendSwapInvItem(BANK_SLOT, BACKPACK_SLOT);</div>
+<div class="line"><span class="lineno">  491</span> </div>
+<div class="line"><span class="lineno">  492</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  493</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  494</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  495</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  496</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, cloth-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  497</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  498</span> </div>
+<div class="line"><span class="lineno">  499</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  500</span>    SendSwapInvItem(BACKPACK_SLOT + 1, BANK_SLOT);</div>
+<div class="line"><span class="lineno">  501</span> </div>
+<div class="line"><span class="lineno">  502</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  503</span>    ASSERT_EQ(BankMovePacketCapture::EquipErrorPackets.size(), 1u);</div>
+<div class="line"><span class="lineno">  504</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>));</div>
+<div class="line"><span class="lineno">  505</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item1, helm-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  506</span>    EXPECT_EQ(BankMovePacketCapture::EquipErrorPackets[0].Item2, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  507</span> </div>
+<div class="line"><span class="lineno">  508</span>    BankMovePacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  509</span>    OpenBank();</div>
+<div class="line"><span class="lineno">  510</span>    SendSwapInvItem(BANK_SLOT, BACKPACK_SLOT);</div>
+<div class="line"><span class="lineno">  511</span> </div>
+<div class="line"><span class="lineno">  512</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BANK_SLOT), cloth);</div>
+<div class="line"><span class="lineno">  513</span>    EXPECT_EQ(Tester-&gt;GetItemByPos(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, BACKPACK_SLOT), helm);</div>
+<div class="line"><span class="lineno">  514</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00082">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00667">INVENTORY_SLOT_BAG_0</a>.</p>
 
 </div>
 </div>
@@ -477,7 +721,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d1/d11/BankItemMoveChecksTest_8cpp.html">BankItemMoveChecksTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

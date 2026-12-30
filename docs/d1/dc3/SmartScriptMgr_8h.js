@@ -291,6 +291,7 @@ var SmartScriptMgr_8h =
       [ "SMART_EVENT_SCENE_CANCEL", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97a8012e9d256b0750989e91425898bcecd", null ],
       [ "SMART_EVENT_SCENE_COMPLETE", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97a2a9ee92426dbcda9cd2197366293a2f2", null ],
       [ "SMART_EVENT_SUMMONED_UNIT_DIES", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97ae4128c2237b54810cb4be792e18ad0f4", null ],
+      [ "SMART_EVENT_SEND_EVENT_TRIGGER", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97aeb44fc6741b7bbf8808d3a0b2597c714", null ],
       [ "SMART_EVENT_TC_END", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97a8ce98fb36db8f33f669f91a25a0576e7", null ],
       [ "SMART_EVENT_AC_START", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97a25526260db67537158f85024858dc824", null ],
       [ "SMART_EVENT_NEAR_PLAYERS", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97af6cc8daa86fd301a88bae2bf218bbaed", null ],

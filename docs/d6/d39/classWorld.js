@@ -4,6 +4,7 @@ var classWorld =
     [ "~World", "d6/d39/classWorld.html#adf5e8724afb4d083e566ee4e48905bf2", null ],
     [ "_UpdateGameTime", "d6/d39/classWorld.html#a283774abc7254563416653fbf43c0fe4", null ],
     [ "_UpdateRealmCharCount", "d6/d39/classWorld.html#a42dca1e9a4af3d1aa94c0f045ce41d8b", null ],
+    [ "CalculateRealmPopulation", "d6/d39/classWorld.html#aaa00c610406d502389753f873490ff53", null ],
     [ "CalendarDeleteOldEvents", "d6/d39/classWorld.html#aad1122b6c2a6998ba4dda6cfcbd6b1ca", null ],
     [ "DetectDBCLang", "d6/d39/classWorld.html#a7d2a0c47f64571892d543e1c21cbf7e3", null ],
     [ "FinalizePlayerWorldSession", "d6/d39/classWorld.html#a7f16c75d324c0f06d8cb72340534f929", null ],
@@ -79,6 +80,7 @@ var classWorld =
     [ "Update", "d6/d39/classWorld.html#aec9ec3b6210efe741d4617df4534c3a7", null ],
     [ "UpdateAreaDependentAuras", "d6/d39/classWorld.html#ad9e3127a9bee2e507ae8730364bf2799", null ],
     [ "UpdateRealmCharCount", "d6/d39/classWorld.html#a1c94ad9f439abf43ae374c6760519b52", null ],
+    [ "UpdateRealmStatus", "d6/d39/classWorld.html#ab5178e974f4e6aae458bf704b3df54ea", null ],
     [ "_allowedSecurityLevel", "d6/d39/classWorld.html#aefc904a17c8288178dfaeb17cc46d066", null ],
     [ "_allowMovement", "d6/d39/classWorld.html#ab8a4dc27659673c4a45f280c35de9a00", null ],
     [ "_availableDbcLocaleMask", "d6/d39/classWorld.html#a1a4d5e21370a098176816cad4678d677", null ],
@@ -112,5 +114,7 @@ var classWorld =
     [ "_stoppedByStopNow", "d6/d39/classWorld.html#af81fbdd5a4b24445f0bccfc5d099e268", null ],
     [ "_timers", "d6/d39/classWorld.html#a42e8e0b8ee52aa72e78e44de16253915", null ],
     [ "_worldConfig", "d6/d39/classWorld.html#a72e6c4459882d9a520ed635f0c535899", null ],
-    [ "m_worldLoopCounter", "d6/d39/classWorld.html#aa63a63e8985fe0382c4df93b80eb661c", null ]
+    [ "m_worldLoopCounter", "d6/d39/classWorld.html#aa63a63e8985fe0382c4df93b80eb661c", null ],
+    [ "REALM_POPULATION_FULL", "d6/d39/classWorld.html#ad73fd61e23b84118aafd63999bff3936", null ],
+    [ "REALM_STATUS_UPDATE_INTERVAL", "d6/d39/classWorld.html#ac709d654979ade4f11e75fd2f170d78b", null ]
 ];

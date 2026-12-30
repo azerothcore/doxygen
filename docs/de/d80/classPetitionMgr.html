@@ -148,6 +148,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a90db48e86ad855a4f3c33347dc2991e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5f18d9200b61cd5e84652c51206f1d7" id="r_af5f18d9200b61cd5e84652c51206f1d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/dad/PetitionMgr_8h.html#a541d3cf929662ff3a4ab97f63d54b16f">SignatureContainer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d80/classPetitionMgr.html#af5f18d9200b61cd5e84652c51206f1d7">GetSignatureStore</a> ()</td></tr>
 <tr class="separator:af5f18d9200b61cd5e84652c51206f1d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b638fca3862802b952a313e94ed4c93" id="r_a2b638fca3862802b952a313e94ed4c93"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d80/classPetitionMgr.html#a2b638fca3862802b952a313e94ed4c93">SyncCharterSignatures</a> (<a class="el" href="../../d0/dae/classItem.html">Item</a> *charter, <a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *owner) const</td></tr>
+<tr class="separator:a2b638fca3862802b952a313e94ed4c93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf63ac05499b814d0d8f560803f57be4" id="r_abf63ac05499b814d0d8f560803f57be4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d80/classPetitionMgr.html#abf63ac05499b814d0d8f560803f57be4">GeneratePetitionId</a> ()</td></tr>
 <tr class="separator:abf63ac05499b814d0d8f560803f57be4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8720d872b3d24c6d059555d0eaec6a24" id="r_a8720d872b3d24c6d059555d0eaec6a24"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d80/classPetitionMgr.html#a8720d872b3d24c6d059555d0eaec6a24">GetPetitionIdByItemGuid</a> (<a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> petitionItemGuid) const</td></tr>
@@ -202,8 +204,8 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
-<div class="line"><span class="lineno">   28</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
+<div class="line"><span class="lineno">   29</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -229,8 +231,8 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -278,33 +280,33 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  107</span>{</div>
-<div class="line"><span class="lineno">  108</span>    <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a>&amp; p = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>[petitionGUID];</div>
-<div class="line"><span class="lineno">  109</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a1bbf412a221b76c4a20765d9a6612182">petitionGuid</a> = petitionGUID;</div>
-<div class="line"><span class="lineno">  110</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">petitionId</a> = petitionId;</div>
-<div class="line"><span class="lineno">  111</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a7c66ffa9f54768a0e81f61e5bcdde014">ownerGuid</a> = ownerGuid;</div>
-<div class="line"><span class="lineno">  112</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a91c81356e9aa77641eaa881cd04af5af">petitionName</a> = name;</div>
-<div class="line"><span class="lineno">  113</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">petitionType</a> = type;</div>
-<div class="line"><span class="lineno">  114</span> </div>
-<div class="line"><span class="lineno">  115</span>    <a class="code hl_struct" href="../../d4/dfc/structSignatures.html">Signatures</a>&amp; s = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>[petitionGUID];</div>
-<div class="line"><span class="lineno">  116</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#adafc1020d722bd3885429041ce9a292c">petitionGuid</a> = petitionGUID;</div>
-<div class="line"><span class="lineno">  117</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">signatureMap</a>.clear();</div>
-<div class="line"><span class="lineno">  118</span>}</div>
-<div class="ttc" id="aclassPetitionMgr_html_a49bb11e33b39fa77f5394130e8405537"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionMgr::PetitionStore</a></div><div class="ttdeci">PetitionContainer PetitionStore</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:96</div></div>
-<div class="ttc" id="aclassPetitionMgr_html_a784ff7990f17d4cfdc4f24b6f863e88e"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">PetitionMgr::SignatureStore</a></div><div class="ttdeci">SignatureContainer SignatureStore</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:97</div></div>
-<div class="ttc" id="astructPetition_html"><div class="ttname"><a href="../../da/df4/structPetition.html">Petition</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:40</div></div>
-<div class="ttc" id="astructPetition_html_a1bbf412a221b76c4a20765d9a6612182"><div class="ttname"><a href="../../da/df4/structPetition.html#a1bbf412a221b76c4a20765d9a6612182">Petition::petitionGuid</a></div><div class="ttdeci">ObjectGuid petitionGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:42</div></div>
-<div class="ttc" id="astructPetition_html_a7c66ffa9f54768a0e81f61e5bcdde014"><div class="ttname"><a href="../../da/df4/structPetition.html#a7c66ffa9f54768a0e81f61e5bcdde014">Petition::ownerGuid</a></div><div class="ttdeci">ObjectGuid ownerGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:46</div></div>
-<div class="ttc" id="astructPetition_html_a91c81356e9aa77641eaa881cd04af5af"><div class="ttname"><a href="../../da/df4/structPetition.html#a91c81356e9aa77641eaa881cd04af5af">Petition::petitionName</a></div><div class="ttdeci">std::string petitionName</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:50</div></div>
-<div class="ttc" id="astructPetition_html_aeaf6c421d7545cf98d88b4e552dcff23"><div class="ttname"><a href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">Petition::petitionType</a></div><div class="ttdeci">uint8 petitionType</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:48</div></div>
-<div class="ttc" id="astructPetition_html_afa16859ac671ff0410204ea30ebcf429"><div class="ttname"><a href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">Petition::petitionId</a></div><div class="ttdeci">uint32 petitionId</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:44</div></div>
-<div class="ttc" id="astructSignatures_html"><div class="ttname"><a href="../../d4/dfc/structSignatures.html">Signatures</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:54</div></div>
-<div class="ttc" id="astructSignatures_html_a70bd865a5b11ffc0ceed08b683548b42"><div class="ttname"><a href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">Signatures::signatureMap</a></div><div class="ttdeci">SignatureMap signatureMap</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:57</div></div>
-<div class="ttc" id="astructSignatures_html_adafc1020d722bd3885429041ce9a292c"><div class="ttname"><a href="../../d4/dfc/structSignatures.html#adafc1020d722bd3885429041ce9a292c">Signatures::petitionGuid</a></div><div class="ttdeci">ObjectGuid petitionGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:56</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>{</div>
+<div class="line"><span class="lineno">  109</span>    <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a>&amp; p = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>[petitionGUID];</div>
+<div class="line"><span class="lineno">  110</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a1bbf412a221b76c4a20765d9a6612182">petitionGuid</a> = petitionGUID;</div>
+<div class="line"><span class="lineno">  111</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">petitionId</a> = petitionId;</div>
+<div class="line"><span class="lineno">  112</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a7c66ffa9f54768a0e81f61e5bcdde014">ownerGuid</a> = ownerGuid;</div>
+<div class="line"><span class="lineno">  113</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#a91c81356e9aa77641eaa881cd04af5af">petitionName</a> = name;</div>
+<div class="line"><span class="lineno">  114</span>    p.<a class="code hl_variable" href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">petitionType</a> = type;</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>    <a class="code hl_struct" href="../../d4/dfc/structSignatures.html">Signatures</a>&amp; s = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>[petitionGUID];</div>
+<div class="line"><span class="lineno">  117</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#adafc1020d722bd3885429041ce9a292c">petitionGuid</a> = petitionGUID;</div>
+<div class="line"><span class="lineno">  118</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">signatureMap</a>.clear();</div>
+<div class="line"><span class="lineno">  119</span>}</div>
+<div class="ttc" id="aclassPetitionMgr_html_a49bb11e33b39fa77f5394130e8405537"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionMgr::PetitionStore</a></div><div class="ttdeci">PetitionContainer PetitionStore</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:100</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a784ff7990f17d4cfdc4f24b6f863e88e"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">PetitionMgr::SignatureStore</a></div><div class="ttdeci">SignatureContainer SignatureStore</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:101</div></div>
+<div class="ttc" id="astructPetition_html"><div class="ttname"><a href="../../da/df4/structPetition.html">Petition</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:43</div></div>
+<div class="ttc" id="astructPetition_html_a1bbf412a221b76c4a20765d9a6612182"><div class="ttname"><a href="../../da/df4/structPetition.html#a1bbf412a221b76c4a20765d9a6612182">Petition::petitionGuid</a></div><div class="ttdeci">ObjectGuid petitionGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:45</div></div>
+<div class="ttc" id="astructPetition_html_a7c66ffa9f54768a0e81f61e5bcdde014"><div class="ttname"><a href="../../da/df4/structPetition.html#a7c66ffa9f54768a0e81f61e5bcdde014">Petition::ownerGuid</a></div><div class="ttdeci">ObjectGuid ownerGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:49</div></div>
+<div class="ttc" id="astructPetition_html_a91c81356e9aa77641eaa881cd04af5af"><div class="ttname"><a href="../../da/df4/structPetition.html#a91c81356e9aa77641eaa881cd04af5af">Petition::petitionName</a></div><div class="ttdeci">std::string petitionName</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:53</div></div>
+<div class="ttc" id="astructPetition_html_aeaf6c421d7545cf98d88b4e552dcff23"><div class="ttname"><a href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">Petition::petitionType</a></div><div class="ttdeci">uint8 petitionType</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:51</div></div>
+<div class="ttc" id="astructPetition_html_afa16859ac671ff0410204ea30ebcf429"><div class="ttname"><a href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">Petition::petitionId</a></div><div class="ttdeci">uint32 petitionId</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:47</div></div>
+<div class="ttc" id="astructSignatures_html"><div class="ttname"><a href="../../d4/dfc/structSignatures.html">Signatures</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:57</div></div>
+<div class="ttc" id="astructSignatures_html_a70bd865a5b11ffc0ceed08b683548b42"><div class="ttname"><a href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">Signatures::signatureMap</a></div><div class="ttdeci">SignatureMap signatureMap</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:60</div></div>
+<div class="ttc" id="astructSignatures_html_adafc1020d722bd3885429041ce9a292c"><div class="ttname"><a href="../../d4/dfc/structSignatures.html#adafc1020d722bd3885429041ce9a292c">Signatures::petitionGuid</a></div><div class="ttdeci">ObjectGuid petitionGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:59</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">Petition::ownerGuid</a>, <a class="el" href="../../#l00042">Petition::petitionGuid</a>, <a class="el" href="../../#l00056">Signatures::petitionGuid</a>, <a class="el" href="../../#l00044">Petition::petitionId</a>, <a class="el" href="../../#l00050">Petition::petitionName</a>, <a class="el" href="../../#l00096">PetitionStore</a>, <a class="el" href="../../#l00048">Petition::petitionType</a>, <a class="el" href="../../#l00057">Signatures::signatureMap</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00049">Petition::ownerGuid</a>, <a class="el" href="../../#l00045">Petition::petitionGuid</a>, <a class="el" href="../../#l00059">Signatures::petitionGuid</a>, <a class="el" href="../../#l00047">Petition::petitionId</a>, <a class="el" href="../../#l00053">Petition::petitionName</a>, <a class="el" href="../../#l00100">PetitionStore</a>, <a class="el" href="../../#l00051">Petition::petitionType</a>, <a class="el" href="../../#l00060">Signatures::signatureMap</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00040">LoadPetitions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00041">LoadPetitions()</a>.</p>
 
 </div>
 </div>
@@ -339,14 +341,14 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  187</span>{</div>
-<div class="line"><span class="lineno">  188</span>    <a class="code hl_struct" href="../../d4/dfc/structSignatures.html">Signatures</a>&amp; s = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>[petitionGUID];</div>
-<div class="line"><span class="lineno">  189</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">signatureMap</a>[playerGuid] = accountId;</div>
-<div class="line"><span class="lineno">  190</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
+<div class="line"><span class="lineno">  189</span>    <a class="code hl_struct" href="../../d4/dfc/structSignatures.html">Signatures</a>&amp; s = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>[petitionGUID];</div>
+<div class="line"><span class="lineno">  190</span>    s.<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">signatureMap</a>[playerGuid] = accountId;</div>
+<div class="line"><span class="lineno">  191</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00057">Signatures::signatureMap</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">Signatures::signatureMap</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00078">LoadSignatures()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00079">LoadSignatures()</a>.</p>
 
 </div>
 </div>
@@ -364,29 +366,29 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  225</span>{</div>
-<div class="line"><span class="lineno">  226</span>    <span class="comment">// ensure 31-bit range and avoid collisions with already loaded petitions</span></div>
-<div class="line"><span class="lineno">  227</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> == 0 || <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
-<div class="line"><span class="lineno">  228</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = 1;</div>
-<div class="line"><span class="lineno">  229</span> </div>
-<div class="line"><span class="lineno">  230</span>    <span class="comment">// find first free id</span></div>
-<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">while</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.count(<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>))</div>
-<div class="line"><span class="lineno">  232</span>    {</div>
-<div class="line"><span class="lineno">  233</span>        ++<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>;</div>
-<div class="line"><span class="lineno">  234</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
-<div class="line"><span class="lineno">  235</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = 1;</div>
-<div class="line"><span class="lineno">  236</span>    }</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>++;</div>
-<div class="line"><span class="lineno">  239</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
+<div class="fragment"><div class="line"><span class="lineno">  237</span>{</div>
+<div class="line"><span class="lineno">  238</span>    <span class="comment">// ensure 31-bit range and avoid collisions with already loaded petitions</span></div>
+<div class="line"><span class="lineno">  239</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> == 0 || <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
 <div class="line"><span class="lineno">  240</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = 1;</div>
-<div class="line"><span class="lineno">  241</span>    <span class="keywordflow">return</span> id;</div>
-<div class="line"><span class="lineno">  242</span>}</div>
+<div class="line"><span class="lineno">  241</span> </div>
+<div class="line"><span class="lineno">  242</span>    <span class="comment">// find first free id</span></div>
+<div class="line"><span class="lineno">  243</span>    <span class="keywordflow">while</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.count(<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>))</div>
+<div class="line"><span class="lineno">  244</span>    {</div>
+<div class="line"><span class="lineno">  245</span>        ++<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>;</div>
+<div class="line"><span class="lineno">  246</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
+<div class="line"><span class="lineno">  247</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = 1;</div>
+<div class="line"><span class="lineno">  248</span>    }</div>
+<div class="line"><span class="lineno">  249</span> </div>
+<div class="line"><span class="lineno">  250</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a>++;</div>
+<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> &gt;= 0x7FFFFFFF)</div>
+<div class="line"><span class="lineno">  252</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = 1;</div>
+<div class="line"><span class="lineno">  253</span>    <span class="keywordflow">return</span> id;</div>
+<div class="line"><span class="lineno">  254</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aclassPetitionMgr_html_a09d887738b93816dc68df39f3294b063"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionMgr::PetitionIdToItemGuid</a></div><div class="ttdeci">std::unordered_map&lt; uint32, ObjectGuid &gt; PetitionIdToItemGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:99</div></div>
-<div class="ttc" id="aclassPetitionMgr_html_a9fd355d25fbfb54c6e48334280adafae"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">PetitionMgr::_nextPetitionId</a></div><div class="ttdeci">uint32 _nextPetitionId</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:101</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a09d887738b93816dc68df39f3294b063"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionMgr::PetitionIdToItemGuid</a></div><div class="ttdeci">std::unordered_map&lt; uint32, ObjectGuid &gt; PetitionIdToItemGuid</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:103</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a9fd355d25fbfb54c6e48334280adafae"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">PetitionMgr::_nextPetitionId</a></div><div class="ttdeci">uint32 _nextPetitionId</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:105</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_nextPetitionId</a>, and <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00105">_nextPetitionId</a>, and <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>.</p>
 
 </div>
 </div>
@@ -405,15 +407,15 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
-<div class="line"><span class="lineno">  252</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
-<div class="line"><span class="lineno">  253</span>    <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
-<div class="line"><span class="lineno">  254</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
-<div class="line"><span class="lineno">  255</span>    <span class="keywordflow">return</span> it-&gt;second;</div>
-<div class="line"><span class="lineno">  256</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  263</span>{</div>
+<div class="line"><span class="lineno">  264</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
+<div class="line"><span class="lineno">  265</span>    <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
+<div class="line"><span class="lineno">  266</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>;</div>
+<div class="line"><span class="lineno">  267</span>    <span class="keywordflow">return</span> it-&gt;second;</div>
+<div class="line"><span class="lineno">  268</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, and <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, and <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>.</p>
 
 </div>
 </div>
@@ -432,16 +434,16 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  161</span>{</div>
-<div class="line"><span class="lineno">  162</span>    PetitionContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.find(petitionGUID);</div>
-<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end())</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
-<div class="line"><span class="lineno">  165</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  166</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  162</span>{</div>
+<div class="line"><span class="lineno">  163</span>    PetitionContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.find(petitionGUID);</div>
+<div class="line"><span class="lineno">  164</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end())</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
+<div class="line"><span class="lineno">  166</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  167</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">PetitionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00100">PetitionStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00168">GetPetitionById()</a>, and <a class="el" href="../../#l00244">GetPetitionIdByItemGuid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00169">GetPetitionById()</a>, and <a class="el" href="../../#l00256">GetPetitionIdByItemGuid()</a>.</p>
 
 </div>
 </div>
@@ -460,16 +462,16 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  169</span>{</div>
-<div class="line"><span class="lineno">  170</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
-<div class="line"><span class="lineno">  171</span>    <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
-<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">GetPetition</a>(it-&gt;second);</div>
-<div class="line"><span class="lineno">  175</span>}</div>
-<div class="ttc" id="aclassPetitionMgr_html_a6532eb8de34893d4f63ea68180ca9038"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">PetitionMgr::GetPetition</a></div><div class="ttdeci">Petition const * GetPetition(ObjectGuid petitionGUID) const</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:160</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  170</span>{</div>
+<div class="line"><span class="lineno">  171</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
+<div class="line"><span class="lineno">  172</span>    <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
+<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">GetPetition</a>(it-&gt;second);</div>
+<div class="line"><span class="lineno">  176</span>}</div>
+<div class="ttc" id="aclassPetitionMgr_html_a6532eb8de34893d4f63ea68180ca9038"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">PetitionMgr::GetPetition</a></div><div class="ttdeci">Petition const * GetPetition(ObjectGuid petitionGUID) const</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:161</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00160">GetPetition()</a>, and <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00161">GetPetition()</a>, and <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>.</p>
 
 </div>
 </div>
@@ -498,15 +500,15 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  178</span>{</div>
-<div class="line"><span class="lineno">  179</span>    <span class="keywordflow">for</span> (PetitionContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">  180</span>        <span class="keywordflow">if</span> (itr-&gt;second.ownerGuid == ownerGuid &amp;&amp; itr-&gt;second.petitionType == type)</div>
-<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  184</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  179</span>{</div>
+<div class="line"><span class="lineno">  180</span>    <span class="keywordflow">for</span> (PetitionContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">  181</span>        <span class="keywordflow">if</span> (itr-&gt;second.ownerGuid == ownerGuid &amp;&amp; itr-&gt;second.petitionType == type)</div>
+<div class="line"><span class="lineno">  182</span>            <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  185</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">PetitionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00100">PetitionStore</a>.</p>
 
 </div>
 </div>
@@ -525,12 +527,12 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  245</span>{</div>
-<div class="line"><span class="lineno">  246</span>    <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a> <span class="keyword">const</span>* p = <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">GetPetition</a>(petitionItemGuid);</div>
-<div class="line"><span class="lineno">  247</span>    <span class="keywordflow">return</span> p ? p-&gt;<a class="code hl_variable" href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">petitionId</a> : 0;</div>
-<div class="line"><span class="lineno">  248</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  257</span>{</div>
+<div class="line"><span class="lineno">  258</span>    <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a> <span class="keyword">const</span>* p = <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a6532eb8de34893d4f63ea68180ca9038">GetPetition</a>(petitionItemGuid);</div>
+<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">return</span> p ? p-&gt;<a class="code hl_variable" href="../../da/df4/structPetition.html#afa16859ac671ff0410204ea30ebcf429">petitionId</a> : 0;</div>
+<div class="line"><span class="lineno">  260</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00160">GetPetition()</a>, and <a class="el" href="../../#l00044">Petition::petitionId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00161">GetPetition()</a>, and <a class="el" href="../../#l00047">Petition::petitionId</a>.</p>
 
 </div>
 </div>
@@ -556,9 +558,9 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   82</span>{ <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>{ <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">PetitionStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00100">PetitionStore</a>.</p>
 
 </div>
 </div>
@@ -577,14 +579,16 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  193</span>{</div>
-<div class="line"><span class="lineno">  194</span>    SignatureContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.find(petitionGUID);</div>
-<div class="line"><span class="lineno">  195</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end())</div>
-<div class="line"><span class="lineno">  196</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
-<div class="line"><span class="lineno">  197</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  198</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
+<div class="line"><span class="lineno">  195</span>    SignatureContainer::const_iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.find(petitionGUID);</div>
+<div class="line"><span class="lineno">  196</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end())</div>
+<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">return</span> &amp;itr-&gt;second;</div>
+<div class="line"><span class="lineno">  198</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  199</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">SignatureStore</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00225">SyncCharterSignatures()</a>.</p>
 
 </div>
 </div>
@@ -610,9 +614,9 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   89</span>{ <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>{ <span class="keywordflow">return</span> &amp;<a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
 </div>
 </div>
@@ -638,16 +642,16 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   35</span>{</div>
-<div class="line"><span class="lineno">   36</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../de/d80/classPetitionMgr.html">PetitionMgr</a> <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">instance</a>;</div>
-<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">instance</a>;</div>
-<div class="line"><span class="lineno">   38</span>}</div>
-<div class="ttc" id="aclassPetitionMgr_html"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html">PetitionMgr</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:64</div></div>
-<div class="ttc" id="aclassPetitionMgr_html_a3bda5778fbc38fefedd463b0b12893cd"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">PetitionMgr::instance</a></div><div class="ttdeci">static PetitionMgr * instance()</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:34</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   36</span>{</div>
+<div class="line"><span class="lineno">   37</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../de/d80/classPetitionMgr.html">PetitionMgr</a> <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">instance</a>;</div>
+<div class="line"><span class="lineno">   38</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">instance</a>;</div>
+<div class="line"><span class="lineno">   39</span>}</div>
+<div class="ttc" id="aclassPetitionMgr_html"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html">PetitionMgr</a></div><div class="ttdef"><b>Definition</b> PetitionMgr.h:67</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a3bda5778fbc38fefedd463b0b12893cd"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a3bda5778fbc38fefedd463b0b12893cd">PetitionMgr::instance</a></div><div class="ttdeci">static PetitionMgr * instance()</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:35</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">instance()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00035">instance()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00034">instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00035">instance()</a>.</p>
 
 </div>
 </div>
@@ -665,42 +669,42 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">   43</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.clear();</div>
-<div class="line"><span class="lineno">   44</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.clear();</div>
-<div class="line"><span class="lineno">   45</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.clear();</div>
-<div class="line"><span class="lineno">   46</span> </div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT ownerguid, petitionguid, name, type, petition_id FROM petition&quot;</span>);</div>
-<div class="line"><span class="lineno">   48</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">   49</span>    {</div>
-<div class="line"><span class="lineno">   50</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Petitions!&quot;</span>);</div>
-<div class="line"><span class="lineno">   51</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
-<div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxId = 0;</div>
-<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">   60</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemLow = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   61</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> petitionId = fields[4].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   62</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> itemGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(itemLow);</div>
-<div class="line"><span class="lineno">   63</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> ownerGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[0].Get&lt;uint32&gt;());</div>
-<div class="line"><span class="lineno">   64</span>        <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a396e38c3e63d544d5b9bf56413fa28f0">AddPetition</a>(itemGuid, ownerGuid, fields[2].Get&lt;std::string&gt;(), fields[3].Get&lt;uint8&gt;(), petitionId);</div>
-<div class="line"><span class="lineno">   65</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>[petitionId] = itemGuid;</div>
-<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">if</span> (petitionId &gt; maxId)</div>
-<div class="line"><span class="lineno">   67</span>            maxId = petitionId;</div>
-<div class="line"><span class="lineno">   68</span>        ++count;</div>
-<div class="line"><span class="lineno">   69</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>    <span class="comment">// initialize next id (keep within 31-bit safe range)</span></div>
-<div class="line"><span class="lineno">   72</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = std::min&lt;uint32&gt;(std::max&lt;uint32&gt;(maxId + 1, 1), 0x7FFFFFFFu);</div>
-<div class="line"><span class="lineno">   73</span> </div>
-<div class="line"><span class="lineno">   74</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Petitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">   75</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">   76</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>{</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.clear();</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.clear();</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.clear();</div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT ownerguid, petitionguid, name, type, petition_id FROM petition&quot;</span>);</div>
+<div class="line"><span class="lineno">   49</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">   50</span>    {</div>
+<div class="line"><span class="lineno">   51</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Petitions!&quot;</span>);</div>
+<div class="line"><span class="lineno">   52</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxId = 0;</div>
+<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">   59</span>    {</div>
+<div class="line"><span class="lineno">   60</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">   61</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemLow = fields[1].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> petitionId = fields[4].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   63</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> itemGuid = ObjectGuid::Create&lt;HighGuid::Item&gt;(itemLow);</div>
+<div class="line"><span class="lineno">   64</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> ownerGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[0].Get&lt;uint32&gt;());</div>
+<div class="line"><span class="lineno">   65</span>        <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a396e38c3e63d544d5b9bf56413fa28f0">AddPetition</a>(itemGuid, ownerGuid, fields[2].Get&lt;std::string&gt;(), fields[3].Get&lt;uint8&gt;(), petitionId);</div>
+<div class="line"><span class="lineno">   66</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>[petitionId] = itemGuid;</div>
+<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">if</span> (petitionId &gt; maxId)</div>
+<div class="line"><span class="lineno">   68</span>            maxId = petitionId;</div>
+<div class="line"><span class="lineno">   69</span>        ++count;</div>
+<div class="line"><span class="lineno">   70</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">   71</span> </div>
+<div class="line"><span class="lineno">   72</span>    <span class="comment">// initialize next id (keep within 31-bit safe range)</span></div>
+<div class="line"><span class="lineno">   73</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae">_nextPetitionId</a> = std::min&lt;uint32&gt;(std::max&lt;uint32&gt;(maxId + 1, 1), 0x7FFFFFFFu);</div>
+<div class="line"><span class="lineno">   74</span> </div>
+<div class="line"><span class="lineno">   75</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Petitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">   76</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">   77</span>}</div>
 <div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:27</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:179</div></div>
@@ -710,9 +714,9 @@ Private Member Functions</h2></td></tr>
 <div class="ttc" id="aclassField_html"><div class="ttname"><a href="../../d7/d24/classField.html">Field</a></div><div class="ttdoc">Class used to access individual fields of database query result.</div><div class="ttdef"><b>Definition</b> Field.h:99</div></div>
 <div class="ttc" id="aclassField_html_aae507d21d3570ffdaf1643ba02946f01"><div class="ttname"><a href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Field::Get</a></div><div class="ttdeci">std::enable_if_t&lt; std::is_arithmetic_v&lt; T &gt;, T &gt; Get() const</div><div class="ttdef"><b>Definition</b> Field.h:113</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
-<div class="ttc" id="aclassPetitionMgr_html_a396e38c3e63d544d5b9bf56413fa28f0"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a396e38c3e63d544d5b9bf56413fa28f0">PetitionMgr::AddPetition</a></div><div class="ttdeci">void AddPetition(ObjectGuid petitionGUID, ObjectGuid ownerGuid, std::string const &amp;name, uint8 type, uint32 petitionId)</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:106</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a396e38c3e63d544d5b9bf56413fa28f0"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a396e38c3e63d544d5b9bf56413fa28f0">PetitionMgr::AddPetition</a></div><div class="ttdeci">void AddPetition(ObjectGuid petitionGUID, ObjectGuid ownerGuid, std::string const &amp;name, uint8 type, uint32 petitionId)</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:107</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00101">_nextPetitionId</a>, <a class="el" href="../../#l00106">AddPetition()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00179">LOG_INFO</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>, <a class="el" href="../../#l00096">PetitionStore</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00105">_nextPetitionId</a>, <a class="el" href="../../#l00107">AddPetition()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00179">LOG_INFO</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>, <a class="el" href="../../#l00100">PetitionStore</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
 </div>
 </div>
@@ -730,35 +734,35 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   79</span>{</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT petition_id, playerguid, player_account FROM petition_sign&quot;</span>);</div>
-<div class="line"><span class="lineno">   83</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">   84</span>    {</div>
-<div class="line"><span class="lineno">   85</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Petition signs!&quot;</span>);</div>
-<div class="line"><span class="lineno">   86</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   88</span>    }</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">   91</span>    <span class="keywordflow">do</span></div>
-<div class="line"><span class="lineno">   92</span>    {</div>
-<div class="line"><span class="lineno">   93</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
-<div class="line"><span class="lineno">   94</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> petitionId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
-<div class="line"><span class="lineno">   95</span>        <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
-<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
-<div class="line"><span class="lineno">   97</span>            <span class="keywordflow">continue</span>; <span class="comment">// orphan signature, skip</span></div>
-<div class="line"><span class="lineno">   98</span>        <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a00f47487f06ced804371e63427f4afdb">AddSignature</a>(it-&gt;second, fields[2].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[1].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;()));</div>
-<div class="line"><span class="lineno">   99</span>        ++count;</div>
-<div class="line"><span class="lineno">  100</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
-<div class="line"><span class="lineno">  101</span> </div>
-<div class="line"><span class="lineno">  102</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Petition signs in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  103</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  104</span>}</div>
-<div class="ttc" id="aclassPetitionMgr_html_a00f47487f06ced804371e63427f4afdb"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a00f47487f06ced804371e63427f4afdb">PetitionMgr::AddSignature</a></div><div class="ttdeci">void AddSignature(ObjectGuid petitionGUID, uint32 accountId, ObjectGuid playerGuid)</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:186</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   80</span>{</div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">   82</span> </div>
+<div class="line"><span class="lineno">   83</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.Query(<span class="stringliteral">&quot;SELECT petition_id, playerguid, player_account FROM petition_sign&quot;</span>);</div>
+<div class="line"><span class="lineno">   84</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">   85</span>    {</div>
+<div class="line"><span class="lineno">   86</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 Petition signs!&quot;</span>);</div>
+<div class="line"><span class="lineno">   87</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   89</span>    }</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno">   93</span>    {</div>
+<div class="line"><span class="lineno">   94</span>        <a class="code hl_class" href="../../d7/d24/classField.html">Field</a>* fields = result-&gt;Fetch();</div>
+<div class="line"><span class="lineno">   95</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> petitionId = fields[0].<a class="code hl_function" href="../../d7/d24/classField.html#aae507d21d3570ffdaf1643ba02946f01">Get</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;();</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.find(petitionId);</div>
+<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.end())</div>
+<div class="line"><span class="lineno">   98</span>            <span class="keywordflow">continue</span>; <span class="comment">// orphan signature, skip</span></div>
+<div class="line"><span class="lineno">   99</span>        <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a00f47487f06ced804371e63427f4afdb">AddSignature</a>(it-&gt;second, fields[2].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), ObjectGuid::Create&lt;HighGuid::Player&gt;(fields[1].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;()));</div>
+<div class="line"><span class="lineno">  100</span>        ++count;</div>
+<div class="line"><span class="lineno">  101</span>    } <span class="keywordflow">while</span> (result-&gt;NextRow());</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} Petition signs in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  104</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  105</span>}</div>
+<div class="ttc" id="aclassPetitionMgr_html_a00f47487f06ced804371e63427f4afdb"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a00f47487f06ced804371e63427f4afdb">PetitionMgr::AddSignature</a></div><div class="ttdeci">void AddSignature(ObjectGuid petitionGUID, uint32 accountId, ObjectGuid playerGuid)</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:187</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00186">AddSignature()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00179">LOG_INFO</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, and <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00187">AddSignature()</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00113">Field::Get()</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00179">LOG_INFO</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, and <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>.</p>
 
 </div>
 </div>
@@ -777,19 +781,19 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
-<div class="line"><span class="lineno">  122</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.find(petitionGUID);</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (it != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end())</div>
-<div class="line"><span class="lineno">  124</span>    {</div>
-<div class="line"><span class="lineno">  125</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.erase(it-&gt;second.petitionId);</div>
-<div class="line"><span class="lineno">  126</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.erase(it);</div>
-<div class="line"><span class="lineno">  127</span>    }</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>    <span class="comment">// remove signatures</span></div>
-<div class="line"><span class="lineno">  130</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.erase(petitionGUID);</div>
-<div class="line"><span class="lineno">  131</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
+<div class="line"><span class="lineno">  123</span>    <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.find(petitionGUID);</div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">if</span> (it != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end())</div>
+<div class="line"><span class="lineno">  125</span>    {</div>
+<div class="line"><span class="lineno">  126</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063">PetitionIdToItemGuid</a>.erase(it-&gt;second.petitionId);</div>
+<div class="line"><span class="lineno">  127</span>        <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.erase(it);</div>
+<div class="line"><span class="lineno">  128</span>    }</div>
+<div class="line"><span class="lineno">  129</span> </div>
+<div class="line"><span class="lineno">  130</span>    <span class="comment">// remove signatures</span></div>
+<div class="line"><span class="lineno">  131</span>    <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.erase(petitionGUID);</div>
+<div class="line"><span class="lineno">  132</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00099">PetitionIdToItemGuid</a>, <a class="el" href="../../#l00096">PetitionStore</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00103">PetitionIdToItemGuid</a>, <a class="el" href="../../#l00100">PetitionStore</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
 </div>
 </div>
@@ -818,36 +822,36 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{</div>
-<div class="line"><span class="lineno">  135</span>    <span class="keywordflow">for</span> (PetitionContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end();)</div>
-<div class="line"><span class="lineno">  136</span>    {</div>
-<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">if</span> (itr-&gt;second.ownerGuid == ownerGuid &amp;&amp; (!type || type == itr-&gt;second.petitionType))</div>
-<div class="line"><span class="lineno">  138</span>        {</div>
-<div class="line"><span class="lineno">  139</span>            <span class="comment">// Remove invalid charter item</span></div>
-<div class="line"><span class="lineno">  140</span>            <span class="keywordflow">if</span> (type == itr-&gt;second.petitionType)</div>
-<div class="line"><span class="lineno">  141</span>            {</div>
-<div class="line"><span class="lineno">  142</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* owner = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(ownerGuid))</div>
-<div class="line"><span class="lineno">  143</span>                {</div>
-<div class="line"><span class="lineno">  144</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = owner-&gt;GetItemByGuid(itr-&gt;first))</div>
-<div class="line"><span class="lineno">  145</span>                    {</div>
-<div class="line"><span class="lineno">  146</span>                        owner-&gt;DestroyItem(item-&gt;GetBagSlot(), item-&gt;GetSlot(), <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  147</span>                    }</div>
-<div class="line"><span class="lineno">  148</span>                }</div>
-<div class="line"><span class="lineno">  149</span>            }</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>            <span class="comment">// remove signatures</span></div>
-<div class="line"><span class="lineno">  152</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.erase(itr-&gt;first);</div>
-<div class="line"><span class="lineno">  153</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.erase(itr++);</div>
-<div class="line"><span class="lineno">  154</span>        }</div>
-<div class="line"><span class="lineno">  155</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  156</span>            ++itr;</div>
-<div class="line"><span class="lineno">  157</span>    }</div>
-<div class="line"><span class="lineno">  158</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  135</span>{</div>
+<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">for</span> (PetitionContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.end();)</div>
+<div class="line"><span class="lineno">  137</span>    {</div>
+<div class="line"><span class="lineno">  138</span>        <span class="keywordflow">if</span> (itr-&gt;second.ownerGuid == ownerGuid &amp;&amp; (!type || type == itr-&gt;second.petitionType))</div>
+<div class="line"><span class="lineno">  139</span>        {</div>
+<div class="line"><span class="lineno">  140</span>            <span class="comment">// Remove invalid charter item</span></div>
+<div class="line"><span class="lineno">  141</span>            <span class="keywordflow">if</span> (type == itr-&gt;second.petitionType)</div>
+<div class="line"><span class="lineno">  142</span>            {</div>
+<div class="line"><span class="lineno">  143</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* owner = <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a>(ownerGuid))</div>
+<div class="line"><span class="lineno">  144</span>                {</div>
+<div class="line"><span class="lineno">  145</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* item = owner-&gt;GetItemByGuid(itr-&gt;first))</div>
+<div class="line"><span class="lineno">  146</span>                    {</div>
+<div class="line"><span class="lineno">  147</span>                        owner-&gt;DestroyItem(item-&gt;GetBagSlot(), item-&gt;GetSlot(), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  148</span>                    }</div>
+<div class="line"><span class="lineno">  149</span>                }</div>
+<div class="line"><span class="lineno">  150</span>            }</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>            <span class="comment">// remove signatures</span></div>
+<div class="line"><span class="lineno">  153</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.erase(itr-&gt;first);</div>
+<div class="line"><span class="lineno">  154</span>            <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537">PetitionStore</a>.erase(itr++);</div>
+<div class="line"><span class="lineno">  155</span>        }</div>
+<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  157</span>            ++itr;</div>
+<div class="line"><span class="lineno">  158</span>    }</div>
+<div class="line"><span class="lineno">  159</span>}</div>
 <div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1070</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1072</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a354f7e7aaf4b12d6ad8fe8ef6291eaa0"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0">ObjectAccessor::FindConnectedPlayer</a></div><div class="ttdeci">Player * FindConnectedPlayer(ObjectGuid const guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:277</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00277">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00096">PetitionStore</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00277">ObjectAccessor::FindConnectedPlayer()</a>, <a class="el" href="../../#l00100">PetitionStore</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
 </div>
 </div>
@@ -866,16 +870,16 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  201</span>{</div>
-<div class="line"><span class="lineno">  202</span>    <span class="keywordflow">for</span> (SignatureContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">  203</span>    {</div>
-<div class="line"><span class="lineno">  204</span>        SignatureMap::iterator signItr = itr-&gt;second.signatureMap.find(playerGuid);</div>
-<div class="line"><span class="lineno">  205</span>        <span class="keywordflow">if</span> (signItr != itr-&gt;second.signatureMap.end())</div>
-<div class="line"><span class="lineno">  206</span>            itr-&gt;second.signatureMap.erase(signItr);</div>
-<div class="line"><span class="lineno">  207</span>    }</div>
-<div class="line"><span class="lineno">  208</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>{</div>
+<div class="line"><span class="lineno">  203</span>    <span class="keywordflow">for</span> (SignatureContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">  204</span>    {</div>
+<div class="line"><span class="lineno">  205</span>        SignatureMap::iterator signItr = itr-&gt;second.signatureMap.find(playerGuid);</div>
+<div class="line"><span class="lineno">  206</span>        <span class="keywordflow">if</span> (signItr != itr-&gt;second.signatureMap.end())</div>
+<div class="line"><span class="lineno">  207</span>            itr-&gt;second.signatureMap.erase(signItr);</div>
+<div class="line"><span class="lineno">  208</span>    }</div>
+<div class="line"><span class="lineno">  209</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00057">Signatures::signatureMap</a>, and <a class="el" href="../../#l00097">SignatureStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">Signatures::signatureMap</a>, and <a class="el" href="../../#l00101">SignatureStore</a>.</p>
 
 </div>
 </div>
@@ -904,21 +908,64 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  211</span>{</div>
-<div class="line"><span class="lineno">  212</span>    <span class="keywordflow">for</span> (SignatureContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">  213</span>    {</div>
-<div class="line"><span class="lineno">  214</span>        <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a> <span class="keyword">const</span>* petition = <a class="code hl_define" href="../../dd/dad/PetitionMgr_8h.html#a2910b9c8b8c58925b562acf66b3e46d2">sPetitionMgr</a>-&gt;GetPetition(itr-&gt;first);</div>
-<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">if</span> (!petition || petition-&gt;<a class="code hl_variable" href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">petitionType</a> != type)</div>
-<div class="line"><span class="lineno">  216</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>        SignatureMap::iterator signItr = itr-&gt;second.signatureMap.find(playerGuid);</div>
-<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">if</span> (signItr != itr-&gt;second.signatureMap.end())</div>
-<div class="line"><span class="lineno">  220</span>            itr-&gt;second.signatureMap.erase(signItr);</div>
-<div class="line"><span class="lineno">  221</span>    }</div>
-<div class="line"><span class="lineno">  222</span>}</div>
-<div class="ttc" id="aPetitionMgr_8h_html_a2910b9c8b8c58925b562acf66b3e46d2"><div class="ttname"><a href="../../dd/dad/PetitionMgr_8h.html#a2910b9c8b8c58925b562acf66b3e46d2">sPetitionMgr</a></div><div class="ttdeci">#define sPetitionMgr</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:104</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  212</span>{</div>
+<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">for</span> (SignatureContainer::iterator itr = <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.begin(); itr != <a class="code hl_variable" href="../../de/d80/classPetitionMgr.html#a784ff7990f17d4cfdc4f24b6f863e88e">SignatureStore</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">  214</span>    {</div>
+<div class="line"><span class="lineno">  215</span>        <a class="code hl_struct" href="../../da/df4/structPetition.html">Petition</a> <span class="keyword">const</span>* petition = <a class="code hl_define" href="../../dd/dad/PetitionMgr_8h.html#a2910b9c8b8c58925b562acf66b3e46d2">sPetitionMgr</a>-&gt;GetPetition(itr-&gt;first);</div>
+<div class="line"><span class="lineno">  216</span>        <span class="keywordflow">if</span> (!petition || petition-&gt;<a class="code hl_variable" href="../../da/df4/structPetition.html#aeaf6c421d7545cf98d88b4e552dcff23">petitionType</a> != type)</div>
+<div class="line"><span class="lineno">  217</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>        SignatureMap::iterator signItr = itr-&gt;second.signatureMap.find(playerGuid);</div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">if</span> (signItr != itr-&gt;second.signatureMap.end())</div>
+<div class="line"><span class="lineno">  221</span>            itr-&gt;second.signatureMap.erase(signItr);</div>
+<div class="line"><span class="lineno">  222</span>    }</div>
+<div class="line"><span class="lineno">  223</span>}</div>
+<div class="ttc" id="aPetitionMgr_8h_html_a2910b9c8b8c58925b562acf66b3e46d2"><div class="ttname"><a href="../../dd/dad/PetitionMgr_8h.html#a2910b9c8b8c58925b562acf66b3e46d2">sPetitionMgr</a></div><div class="ttdeci">#define sPetitionMgr</div><div class="ttdef"><b>Definition</b> PetitionMgr.h:108</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">Petition::petitionType</a>, <a class="el" href="../../#l00097">SignatureStore</a>, and <a class="el" href="../../#l00104">sPetitionMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00051">Petition::petitionType</a>, <a class="el" href="../../#l00101">SignatureStore</a>, and <a class="el" href="../../#l00108">sPetitionMgr</a>.</p>
+
+</div>
+</div>
+<a id="a2b638fca3862802b952a313e94ed4c93" name="a2b638fca3862802b952a313e94ed4c93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b638fca3862802b952a313e94ed4c93">&#9670;&#160;</a></span>SyncCharterSignatures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PetitionMgr::SyncCharterSignatures </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/dae/classItem.html">Item</a> *&#160;</td>
+          <td class="paramname"><em>charter</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d4b/classPlayer.html">Player</a> *&#160;</td>
+          <td class="paramname"><em>owner</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  226</span>{</div>
+<div class="line"><span class="lineno">  227</span>    <span class="keywordflow">if</span> (!charter)</div>
+<div class="line"><span class="lineno">  228</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  229</span> </div>
+<div class="line"><span class="lineno">  230</span>    <a class="code hl_struct" href="../../d4/dfc/structSignatures.html">Signatures</a> <span class="keyword">const</span>* signatures = <a class="code hl_function" href="../../de/d80/classPetitionMgr.html#a90db48e86ad855a4f3c33347dc2991e6">GetSignature</a>(charter-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  231</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> count = signatures ? <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(signatures-&gt;<a class="code hl_variable" href="../../d4/dfc/structSignatures.html#a70bd865a5b11ffc0ceed08b683548b42">signatureMap</a>.size()) : 0;</div>
+<div class="line"><span class="lineno">  232</span>    <span class="comment">// The client reads a charter&#39;s signature count from enchantment slot 0 duration.</span></div>
+<div class="line"><span class="lineno">  233</span>    charter-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#abfd15edb21b49c7c4221870e601b5d4f">SetEnchantmentDuration</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a17b1fa67b859ce7552711df33a676f13">PERM_ENCHANTMENT_SLOT</a>, count, owner);</div>
+<div class="line"><span class="lineno">  234</span>}</div>
+<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a17b1fa67b859ce7552711df33a676f13"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a17b1fa67b859ce7552711df33a676f13">PERM_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ PERM_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:170</div></div>
+<div class="ttc" id="aclassItem_html_abfd15edb21b49c7c4221870e601b5d4f"><div class="ttname"><a href="../../d0/dae/classItem.html#abfd15edb21b49c7c4221870e601b5d4f">Item::SetEnchantmentDuration</a></div><div class="ttdeci">void SetEnchantmentDuration(EnchantmentSlot slot, uint32 duration, Player *owner)</div><div class="ttdef"><b>Definition</b> Item.cpp:1003</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="ttc" id="aclassPetitionMgr_html_a90db48e86ad855a4f3c33347dc2991e6"><div class="ttname"><a href="../../de/d80/classPetitionMgr.html#a90db48e86ad855a4f3c33347dc2991e6">PetitionMgr::GetSignature</a></div><div class="ttdeci">Signatures const * GetSignature(ObjectGuid petitionGUID) const</div><div class="ttdef"><b>Definition</b> PetitionMgr.cpp:193</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00193">GetSignature()</a>, <a class="el" href="../../#l00170">PERM_ENCHANTMENT_SLOT</a>, <a class="el" href="../../#l01003">Item::SetEnchantmentDuration()</a>, and <a class="el" href="../../#l00060">Signatures::signatureMap</a>.</p>
 
 </div>
 </div>
@@ -943,7 +990,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00224">GeneratePetitionId()</a>, and <a class="el" href="../../#l00040">LoadPetitions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00236">GeneratePetitionId()</a>, and <a class="el" href="../../#l00041">LoadPetitions()</a>.</p>
 
 </div>
 </div>
@@ -967,7 +1014,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00224">GeneratePetitionId()</a>, <a class="el" href="../../#l00250">GetItemGuidByPetitionId()</a>, <a class="el" href="../../#l00168">GetPetitionById()</a>, <a class="el" href="../../#l00040">LoadPetitions()</a>, <a class="el" href="../../#l00078">LoadSignatures()</a>, and <a class="el" href="../../#l00120">RemovePetition()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00236">GeneratePetitionId()</a>, <a class="el" href="../../#l00262">GetItemGuidByPetitionId()</a>, <a class="el" href="../../#l00169">GetPetitionById()</a>, <a class="el" href="../../#l00041">LoadPetitions()</a>, <a class="el" href="../../#l00079">LoadSignatures()</a>, and <a class="el" href="../../#l00121">RemovePetition()</a>.</p>
 
 </div>
 </div>
@@ -991,7 +1038,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00106">AddPetition()</a>, <a class="el" href="../../#l00160">GetPetition()</a>, <a class="el" href="../../#l00177">GetPetitionByOwnerWithType()</a>, <a class="el" href="../../#l00082">GetPetitionStore()</a>, <a class="el" href="../../#l00040">LoadPetitions()</a>, <a class="el" href="../../#l00120">RemovePetition()</a>, and <a class="el" href="../../#l00133">RemovePetitionByOwnerAndType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00107">AddPetition()</a>, <a class="el" href="../../#l00161">GetPetition()</a>, <a class="el" href="../../#l00178">GetPetitionByOwnerWithType()</a>, <a class="el" href="../../#l00085">GetPetitionStore()</a>, <a class="el" href="../../#l00041">LoadPetitions()</a>, <a class="el" href="../../#l00121">RemovePetition()</a>, and <a class="el" href="../../#l00134">RemovePetitionByOwnerAndType()</a>.</p>
 
 </div>
 </div>
@@ -1015,7 +1062,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00106">AddPetition()</a>, <a class="el" href="../../#l00186">AddSignature()</a>, <a class="el" href="../../#l00192">GetSignature()</a>, <a class="el" href="../../#l00089">GetSignatureStore()</a>, <a class="el" href="../../#l00040">LoadPetitions()</a>, <a class="el" href="../../#l00120">RemovePetition()</a>, <a class="el" href="../../#l00133">RemovePetitionByOwnerAndType()</a>, <a class="el" href="../../#l00200">RemoveSignaturesByPlayer()</a>, and <a class="el" href="../../#l00210">RemoveSignaturesByPlayerAndType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00107">AddPetition()</a>, <a class="el" href="../../#l00187">AddSignature()</a>, <a class="el" href="../../#l00193">GetSignature()</a>, <a class="el" href="../../#l00092">GetSignatureStore()</a>, <a class="el" href="../../#l00041">LoadPetitions()</a>, <a class="el" href="../../#l00121">RemovePetition()</a>, <a class="el" href="../../#l00134">RemovePetitionByOwnerAndType()</a>, <a class="el" href="../../#l00201">RemoveSignaturesByPlayer()</a>, and <a class="el" href="../../#l00211">RemoveSignaturesByPlayerAndType()</a>.</p>
 
 </div>
 </div>
@@ -1029,7 +1076,7 @@ Private Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d80/classPetitionMgr.html">PetitionMgr</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:34:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:36:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

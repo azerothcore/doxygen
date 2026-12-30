@@ -81,7 +81,7 @@ var searchData=
   ['map2zonecoordinates_78',['map2zonecoordinates',['../d2/df6/DBCStores_8h.html#a3102be8c4050f49639a6748f21fa55a1',1,'Map2ZoneCoordinates(float &amp;x, float &amp;y, uint32 zone):&#160;DBCStores.cpp'],['../dd/d8d/DBCStores_8cpp.html#a3102be8c4050f49639a6748f21fa55a1',1,'Map2ZoneCoordinates(float &amp;x, float &amp;y, uint32 zone):&#160;DBCStores.cpp']]],
   ['mapbuilder_79',['MapBuilder',['../d4/dab/classMMAP_1_1MapBuilder.html#a4d5a8361c8b6be5dd0d229aaf6d64f97',1,'MMAP::MapBuilder']]],
   ['mapcollisiondata_80',['MapCollisionData',['../d6/db7/classMapCollisionData.html#a4e894d4a959f3295d1e2c5245b9996a7',1,'MapCollisionData']]],
-  ['mapdifficulty_81',['mapdifficulty',['../dd/d59/structMapDifficulty.html#abf514d1105541d5c5aaf52a91330a1e2',1,'MapDifficulty::MapDifficulty()=default'],['../dd/d59/structMapDifficulty.html#a227aec55b5b774076882ea34f70d5d88',1,'MapDifficulty::MapDifficulty(uint32 _resetTime, uint32 _maxPlayers, bool _hasErrorMessage)']]],
+  ['mapdifficulty_81',['mapdifficulty',['../dd/d59/structMapDifficulty.html#abf514d1105541d5c5aaf52a91330a1e2',1,'MapDifficulty::MapDifficulty()=default'],['../dd/d59/structMapDifficulty.html#a5504ad41eaac4aafeb973c3f25e2b48c',1,'MapDifficulty::MapDifficulty(uint32 _resetTime, uint32 _maxPlayers, bool _hasErrorMessage, uint32 _id=0)']]],
   ['mapequalrange_82',['MapEqualRange',['../d0/d65/namespaceAcore_1_1Containers.html#a8700eb31c04be5cf6c6ecc86e76cadad',1,'Acore::Containers']]],
   ['mapgetvalueptr_83',['MapGetValuePtr',['../d0/d65/namespaceAcore_1_1Containers.html#a288324cfca487d8ecc2eab8a6014c513',1,'Acore::Containers']]],
   ['mapgrid_84',['MapGrid',['../da/d7e/classMapGrid.html#ae103a04e02748031619fae50906a1385',1,'MapGrid']]],

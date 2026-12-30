@@ -112,10 +112,14 @@ $(document).ready(function(){initNavTree('d9/d98/CharScreenGuardsTest_8cpp.html'
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CharacterCache.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Field.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">QueryResult.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
@@ -125,6 +129,7 @@ $(document).ready(function(){initNavTree('d9/d98/CharScreenGuardsTest_8cpp.html'
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;variant&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -155,10 +160,12 @@ Functions</h2></td></tr>
 <tr class="separator:a6f1679db8f9b6a9454dcc793a9cba55a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac21511c89f5ff0a89a4233b396c68a2d" id="r_ac21511c89f5ff0a89a4233b396c68a2d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d98/CharScreenGuardsTest_8cpp.html#ac21511c89f5ff0a89a4233b396c68a2d">TEST_F</a> (CharScreenGuardsTest, RenameCallbackRefusedWhenSessionHasPlayer)</td></tr>
 <tr class="separator:ac21511c89f5ff0a89a4233b396c68a2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ea2b70291b5e7254e186e596e16d8a8" id="r_a2ea2b70291b5e7254e186e596e16d8a8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d98/CharScreenGuardsTest_8cpp.html#a2ea2b70291b5e7254e186e596e16d8a8">TEST_F</a> (CharScreenGuardsTest, RenameReportsNameInUseOnlyWhenFlaggedAndTaken)</td></tr>
+<tr class="separator:a2ea2b70291b5e7254e186e596e16d8a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="acf7779ca807716a1d28afad51f990dfd" name="acf7779ca807716a1d28afad51f990dfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acf7779ca807716a1d28afad51f990dfd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acf7779ca807716a1d28afad51f990dfd">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,46 +189,46 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  225</span>{</div>
-<div class="line"><span class="lineno">  226</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  227</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    <span class="comment">// Disable Alliance creation so an unguarded handler returns CHAR_CREATE_DISABLED instead of CHAR_CREATE_ERROR.</span></div>
-<div class="line"><span class="lineno">  230</span>    ON_CALL(*GetWorldMock(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26">CONFIG_CHARACTER_CREATING_DISABLED</a>))</div>
-<div class="line"><span class="lineno">  231</span>        .WillByDefault(Return(1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>));</div>
-<div class="line"><span class="lineno">  232</span> </div>
-<div class="line"><span class="lineno">  233</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac58a9fd487e5796deeaa762c8c83d9b6">CMSG_CHAR_CREATE</a>, 32);</div>
-<div class="line"><span class="lineno">  234</span>    pkt &lt;&lt; std::string(<span class="stringliteral">&quot;Newhero&quot;</span>);</div>
-<div class="line"><span class="lineno">  235</span>    pkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a3667e3c5ec056737c8789615a989324fa8f9913149a2518b5548e5125495a01c3">GENDER_MALE</a>);</div>
-<div class="line"><span class="lineno">  236</span>    pkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
-<div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">HandleCharCreateOpcode</a>(pkt);</div>
-<div class="line"><span class="lineno">  239</span> </div>
-<div class="line"><span class="lineno">  240</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  241</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1d84124a3d18181fdb53f5ebd6507ade">SMSG_CHAR_CREATE</a>);</div>
-<div class="line"><span class="lineno">  243</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  245</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  294</span>{</div>
+<div class="line"><span class="lineno">  295</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  296</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  297</span> </div>
+<div class="line"><span class="lineno">  298</span>    <span class="comment">// Disable Alliance creation so an unguarded handler returns CHAR_CREATE_DISABLED instead of CHAR_CREATE_ERROR.</span></div>
+<div class="line"><span class="lineno">  299</span>    ON_CALL(*GetWorldMock(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26">CONFIG_CHARACTER_CREATING_DISABLED</a>))</div>
+<div class="line"><span class="lineno">  300</span>        .WillByDefault(Return(1u &lt;&lt; <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>));</div>
+<div class="line"><span class="lineno">  301</span> </div>
+<div class="line"><span class="lineno">  302</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac58a9fd487e5796deeaa762c8c83d9b6">CMSG_CHAR_CREATE</a>, 32);</div>
+<div class="line"><span class="lineno">  303</span>    pkt &lt;&lt; std::string(<span class="stringliteral">&quot;Newhero&quot;</span>);</div>
+<div class="line"><span class="lineno">  304</span>    pkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a3667e3c5ec056737c8789615a989324fa8f9913149a2518b5548e5125495a01c3">GENDER_MALE</a>);</div>
+<div class="line"><span class="lineno">  305</span>    pkt &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">HandleCharCreateOpcode</a>(pkt);</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  310</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  311</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1d84124a3d18181fdb53f5ebd6507ade">SMSG_CHAR_CREATE</a>);</div>
+<div class="line"><span class="lineno">  312</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  314</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a3667e3c5ec056737c8789615a989324fa8f9913149a2518b5548e5125495a01c3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a3667e3c5ec056737c8789615a989324fa8f9913149a2518b5548e5125495a01c3">GENDER_MALE</a></div><div class="ttdeci">@ GENDER_MALE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:61</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a></div><div class="ttdeci">@ CHAR_CREATE_ERROR</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3625</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a></div><div class="ttdeci">@ CLASS_PRIEST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:130</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a></div><div class="ttdeci">@ RACE_HUMAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:71</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
-<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26">CONFIG_CHARACTER_CREATING_DISABLED</a></div><div class="ttdeci">@ CONFIG_CHARACTER_CREATING_DISABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:191</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a2bf831a9d9696815cb5c6f47e921af26">CONFIG_CHARACTER_CREATING_DISABLED</a></div><div class="ttdeci">@ CONFIG_CHARACTER_CREATING_DISABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:192</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
-<div class="ttc" id="aclassWorldSession_html"><div class="ttname"><a href="../../d8/d74/classWorldSession.html">WorldSession</a></div><div class="ttdoc">Player session in the World.</div><div class="ttdef"><b>Definition</b> WorldSession.h:447</div></div>
-<div class="ttc" id="aclassWorldSession_html_abb51ac5b8c3910c53d21fb22f7b95557"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">WorldSession::HandleCharCreateOpcode</a></div><div class="ttdeci">void HandleCharCreateOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:317</div></div>
+<div class="ttc" id="aclassWorldSession_html"><div class="ttname"><a href="../../d8/d74/classWorldSession.html">WorldSession</a></div><div class="ttdoc">Player session in the World.</div><div class="ttdef"><b>Definition</b> WorldSession.h:449</div></div>
+<div class="ttc" id="aclassWorldSession_html_abb51ac5b8c3910c53d21fb22f7b95557"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#abb51ac5b8c3910c53d21fb22f7b95557">WorldSession::HandleCharCreateOpcode</a></div><div class="ttdeci">void HandleCharCreateOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:319</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba1d84124a3d18181fdb53f5ebd6507ade"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba1d84124a3d18181fdb53f5ebd6507ade">SMSG_CHAR_CREATE</a></div><div class="ttdeci">@ SMSG_CHAR_CREATE</div><div class="ttdef"><b>Definition</b> Opcodes.h:88</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac58a9fd487e5796deeaa762c8c83d9b6"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac58a9fd487e5796deeaa762c8c83d9b6">CMSG_CHAR_CREATE</a></div><div class="ttdeci">@ CMSG_CHAR_CREATE</div><div class="ttdef"><b>Definition</b> Opcodes.h:84</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00084">CMSG_CHAR_CREATE</a>, <a class="el" href="../../#l00191">CONFIG_CHARACTER_CREATING_DISABLED</a>, <a class="el" href="../../#l00061">GENDER_MALE</a>, <a class="el" href="../../#l00317">WorldSession::HandleCharCreateOpcode()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00088">SMSG_CHAR_CREATE</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00084">CMSG_CHAR_CREATE</a>, <a class="el" href="../../#l00192">CONFIG_CHARACTER_CREATING_DISABLED</a>, <a class="el" href="../../#l00061">GENDER_MALE</a>, <a class="el" href="../../#l00319">WorldSession::HandleCharCreateOpcode()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00088">SMSG_CHAR_CREATE</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
 
 </div>
 </div>
 <a id="a6f1679db8f9b6a9454dcc793a9cba55a" name="a6f1679db8f9b6a9454dcc793a9cba55a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f1679db8f9b6a9454dcc793a9cba55a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f1679db8f9b6a9454dcc793a9cba55a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -245,32 +252,32 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  408</span>{</div>
-<div class="line"><span class="lineno">  409</span>    AddCacheEntry(InWorldPlayer-&gt;GetGUID(), InWorldPlayer-&gt;GetSession()-&gt;GetAccountId(), <span class="stringliteral">&quot;InWorldHero&quot;</span>);</div>
-<div class="line"><span class="lineno">  410</span> </div>
-<div class="line"><span class="lineno">  411</span>    std::shared_ptr&lt;CharacterCustomizeInfo&gt; info =</div>
-<div class="line"><span class="lineno">  412</span>        std::make_shared&lt;TestCustomizeInfo&gt;(InWorldPlayer-&gt;GetGUID(), <span class="stringliteral">&quot;RenamedHero&quot;</span>);</div>
-<div class="line"><span class="lineno">  413</span> </div>
-<div class="line"><span class="lineno">  414</span>    <span class="comment">// Case 1: callback arrives after the same session already has a player.</span></div>
-<div class="line"><span class="lineno">  415</span>    CharScreenPacketCapture::Session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  416</span>    InWorldPlayer-&gt;GetSession()-&gt;HandleCharCustomizeCallback(info, MakeEmptySentinelResult());</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  419</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
-<div class="line"><span class="lineno">  420</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  421</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  422</span> </div>
-<div class="line"><span class="lineno">  423</span>    <span class="comment">// Case 2: character-select session, target character is already connected.</span></div>
-<div class="line"><span class="lineno">  424</span>    RegisterInAccessor(InWorldPlayer);</div>
-<div class="line"><span class="lineno">  425</span>    CharScreenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  426</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
-<div class="line"><span class="lineno">  427</span>    CharSelectSession-&gt;HandleCharCustomizeCallback(info, MakeEmptySentinelResult());</div>
-<div class="line"><span class="lineno">  428</span> </div>
-<div class="line"><span class="lineno">  429</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  430</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
-<div class="line"><span class="lineno">  431</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  432</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  433</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  477</span>{</div>
+<div class="line"><span class="lineno">  478</span>    AddCacheEntry(InWorldPlayer-&gt;GetGUID(), InWorldPlayer-&gt;GetSession()-&gt;GetAccountId(), <span class="stringliteral">&quot;InWorldHero&quot;</span>);</div>
+<div class="line"><span class="lineno">  479</span> </div>
+<div class="line"><span class="lineno">  480</span>    std::shared_ptr&lt;CharacterCustomizeInfo&gt; info =</div>
+<div class="line"><span class="lineno">  481</span>        std::make_shared&lt;TestCustomizeInfo&gt;(InWorldPlayer-&gt;GetGUID(), <span class="stringliteral">&quot;RenamedHero&quot;</span>);</div>
+<div class="line"><span class="lineno">  482</span> </div>
+<div class="line"><span class="lineno">  483</span>    <span class="comment">// Case 1: callback arrives after the same session already has a player.</span></div>
+<div class="line"><span class="lineno">  484</span>    CharScreenPacketCapture::Session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  485</span>    InWorldPlayer-&gt;GetSession()-&gt;HandleCharCustomizeCallback(info, MakeEmptySentinelResult());</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
+<div class="line"><span class="lineno">  489</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  490</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  491</span> </div>
+<div class="line"><span class="lineno">  492</span>    <span class="comment">// Case 2: character-select session, target character is already connected.</span></div>
+<div class="line"><span class="lineno">  493</span>    RegisterInAccessor(InWorldPlayer);</div>
+<div class="line"><span class="lineno">  494</span>    CharScreenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  495</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  496</span>    CharSelectSession-&gt;HandleCharCustomizeCallback(info, MakeEmptySentinelResult());</div>
+<div class="line"><span class="lineno">  497</span> </div>
+<div class="line"><span class="lineno">  498</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  499</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
+<div class="line"><span class="lineno">  500</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  501</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  502</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a></div><div class="ttdeci">@ SMSG_CHAR_CUSTOMIZE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1170</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, and <a class="el" href="../../#l01170">SMSG_CHAR_CUSTOMIZE</a>.</p>
@@ -278,7 +285,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ada15f87fb4d8dcae761a8f868830fea1" name="ada15f87fb4d8dcae761a8f868830fea1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada15f87fb4d8dcae761a8f868830fea1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ada15f87fb4d8dcae761a8f868830fea1">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -302,36 +309,36 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  324</span>{</div>
-<div class="line"><span class="lineno">  325</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  326</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  327</span> </div>
-<div class="line"><span class="lineno">  328</span>    <span class="comment">// Character owned by another account: an unguarded handler kicks without sending SMSG_CHAR_CUSTOMIZE.</span></div>
-<div class="line"><span class="lineno">  329</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> otherGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9993);</div>
-<div class="line"><span class="lineno">  330</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba836660bab60e855bb0e604f61572c762">CMSG_CHAR_CUSTOMIZE</a>, 32);</div>
-<div class="line"><span class="lineno">  331</span>    pkt &lt;&lt; otherGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Newname&quot;</span>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0)</div>
-<div class="line"><span class="lineno">  332</span>        &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a0aebc1b652257c35b387bdbfd995c28b">HandleCharCustomize</a>(pkt);</div>
-<div class="line"><span class="lineno">  335</span> </div>
-<div class="line"><span class="lineno">  336</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  337</span>    EXPECT_FALSE(session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">IsKicked</a>());</div>
-<div class="line"><span class="lineno">  338</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  339</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
-<div class="line"><span class="lineno">  340</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  341</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  342</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  393</span>{</div>
+<div class="line"><span class="lineno">  394</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  395</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>    <span class="comment">// Character owned by another account: an unguarded handler kicks without sending SMSG_CHAR_CUSTOMIZE.</span></div>
+<div class="line"><span class="lineno">  398</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> otherGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9993);</div>
+<div class="line"><span class="lineno">  399</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba836660bab60e855bb0e604f61572c762">CMSG_CHAR_CUSTOMIZE</a>, 32);</div>
+<div class="line"><span class="lineno">  400</span>    pkt &lt;&lt; otherGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Newname&quot;</span>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0)</div>
+<div class="line"><span class="lineno">  401</span>        &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0);</div>
+<div class="line"><span class="lineno">  402</span> </div>
+<div class="line"><span class="lineno">  403</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a0aebc1b652257c35b387bdbfd995c28b">HandleCharCustomize</a>(pkt);</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  406</span>    EXPECT_FALSE(session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">IsKicked</a>());</div>
+<div class="line"><span class="lineno">  407</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  408</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bacc595f421e93024b09b7c5767c977456">SMSG_CHAR_CUSTOMIZE</a>);</div>
+<div class="line"><span class="lineno">  409</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  410</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  411</span>}</div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
-<div class="ttc" id="aclassWorldSession_html_a0aebc1b652257c35b387bdbfd995c28b"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a0aebc1b652257c35b387bdbfd995c28b">WorldSession::HandleCharCustomize</a></div><div class="ttdeci">void HandleCharCustomize(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1858</div></div>
-<div class="ttc" id="aclassWorldSession_html_afd519a2ae4f8deb94208a71b23a33aaf"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">WorldSession::IsKicked</a></div><div class="ttdeci">bool IsKicked() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:1293</div></div>
+<div class="ttc" id="aclassWorldSession_html_a0aebc1b652257c35b387bdbfd995c28b"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a0aebc1b652257c35b387bdbfd995c28b">WorldSession::HandleCharCustomize</a></div><div class="ttdeci">void HandleCharCustomize(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1886</div></div>
+<div class="ttc" id="aclassWorldSession_html_afd519a2ae4f8deb94208a71b23a33aaf"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">WorldSession::IsKicked</a></div><div class="ttdeci">bool IsKicked() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:1298</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba836660bab60e855bb0e604f61572c762"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba836660bab60e855bb0e604f61572c762">CMSG_CHAR_CUSTOMIZE</a></div><div class="ttdeci">@ CMSG_CHAR_CUSTOMIZE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1169</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l01169">CMSG_CHAR_CUSTOMIZE</a>, <a class="el" href="../../#l01858">WorldSession::HandleCharCustomize()</a>, <a class="el" href="../../#l01293">WorldSession::IsKicked()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01170">SMSG_CHAR_CUSTOMIZE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l01169">CMSG_CHAR_CUSTOMIZE</a>, <a class="el" href="../../#l01886">WorldSession::HandleCharCustomize()</a>, <a class="el" href="../../#l01298">WorldSession::IsKicked()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01170">SMSG_CHAR_CUSTOMIZE</a>.</p>
 
 </div>
 </div>
 <a id="a3c152d417de32edbb15ae2dd926bb056" name="a3c152d417de32edbb15ae2dd926bb056"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3c152d417de32edbb15ae2dd926bb056">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c152d417de32edbb15ae2dd926bb056">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -355,25 +362,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  297</span>{</div>
-<div class="line"><span class="lineno">  298</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
-<div class="line"><span class="lineno">  299</span> </div>
-<div class="line"><span class="lineno">  300</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  301</span> </div>
-<div class="line"><span class="lineno">  302</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9994);</div>
-<div class="line"><span class="lineno">  303</span>    SendDeclinedNames(guid);</div>
-<div class="line"><span class="lineno">  304</span> </div>
-<div class="line"><span class="lineno">  305</span>    ExpectDeclinedNamesResult(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267">DECLINED_NAMES_RESULT_SUCCESS</a>, guid);</div>
-<div class="line"><span class="lineno">  306</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  366</span>{</div>
+<div class="line"><span class="lineno">  367</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  368</span> </div>
+<div class="line"><span class="lineno">  369</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9994);</div>
+<div class="line"><span class="lineno">  372</span>    SendDeclinedNames(guid);</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>    ExpectDeclinedNamesResult(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267">DECLINED_NAMES_RESULT_SUCCESS</a>, guid);</div>
+<div class="line"><span class="lineno">  375</span>}</div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a></div><div class="ttdeci">@ CONFIG_DECLINED_NAMES_USED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:66</div></div>
-<div class="ttc" id="agroup__u2w_html_gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267">DECLINED_NAMES_RESULT_SUCCESS</a></div><div class="ttdeci">@ DECLINED_NAMES_RESULT_SUCCESS</div><div class="ttdef"><b>Definition</b> WorldSession.h:298</div></div>
+<div class="ttc" id="agroup__u2w_html_gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406add610d06699db29b6f69db8b69d87267">DECLINED_NAMES_RESULT_SUCCESS</a></div><div class="ttdeci">@ DECLINED_NAMES_RESULT_SUCCESS</div><div class="ttdef"><b>Definition</b> WorldSession.h:300</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, and <a class="el" href="../../#l00298">DECLINED_NAMES_RESULT_SUCCESS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, and <a class="el" href="../../#l00300">DECLINED_NAMES_RESULT_SUCCESS</a>.</p>
 
 </div>
 </div>
 <a id="a18c0e7ba32d7d800b61aa4935d50c14f" name="a18c0e7ba32d7d800b61aa4935d50c14f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a18c0e7ba32d7d800b61aa4935d50c14f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a18c0e7ba32d7d800b61aa4935d50c14f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -397,25 +404,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  310</span>{</div>
-<div class="line"><span class="lineno">  311</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
-<div class="line"><span class="lineno">  312</span> </div>
-<div class="line"><span class="lineno">  313</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  314</span> </div>
-<div class="line"><span class="lineno">  315</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9995);</div>
-<div class="line"><span class="lineno">  316</span>    AddCacheEntry(guid, 303, <span class="stringliteral">&quot;Арта&quot;</span>);</div>
-<div class="line"><span class="lineno">  317</span>    SendDeclinedNames(guid);</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>    ExpectDeclinedNamesResult(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a>, guid);</div>
-<div class="line"><span class="lineno">  320</span>}</div>
-<div class="ttc" id="agroup__u2w_html_gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a></div><div class="ttdeci">@ DECLINED_NAMES_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> WorldSession.h:299</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  379</span>{</div>
+<div class="line"><span class="lineno">  380</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  383</span> </div>
+<div class="line"><span class="lineno">  384</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9995);</div>
+<div class="line"><span class="lineno">  385</span>    AddCacheEntry(guid, 303, <span class="stringliteral">&quot;Арта&quot;</span>);</div>
+<div class="line"><span class="lineno">  386</span>    SendDeclinedNames(guid);</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>    ExpectDeclinedNamesResult(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a>, guid);</div>
+<div class="line"><span class="lineno">  389</span>}</div>
+<div class="ttc" id="agroup__u2w_html_gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a></div><div class="ttdeci">@ DECLINED_NAMES_RESULT_ERROR</div><div class="ttdef"><b>Definition</b> WorldSession.h:301</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, and <a class="el" href="../../#l00299">DECLINED_NAMES_RESULT_ERROR</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, and <a class="el" href="../../#l00301">DECLINED_NAMES_RESULT_ERROR</a>.</p>
 
 </div>
 </div>
 <a id="ac77563139e7975f3c6149e0254945f3b" name="ac77563139e7975f3c6149e0254945f3b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac77563139e7975f3c6149e0254945f3b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac77563139e7975f3c6149e0254945f3b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -439,46 +446,46 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  268</span>{</div>
-<div class="line"><span class="lineno">  269</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  270</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  273</span> </div>
-<div class="line"><span class="lineno">  274</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> targetGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9992);</div>
-<div class="line"><span class="lineno">  275</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba7a38655bfbe2c3d2758e0e30b4794d33">CMSG_SET_PLAYER_DECLINED_NAMES</a>, 32);</div>
-<div class="line"><span class="lineno">  276</span>    pkt &lt;&lt; targetGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Name&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;A&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;B&quot;</span>)</div>
-<div class="line"><span class="lineno">  277</span>        &lt;&lt; std::string(<span class="stringliteral">&quot;C&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;D&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;E&quot;</span>);</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#acc00c470e98121301ce448829af2aec0">HandleSetPlayerDeclinedNames</a>(pkt);</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  282</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  283</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba45996e7b0a1054cb166b98ea7c1924e6">SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</a>);</div>
-<div class="line"><span class="lineno">  284</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 12u);</div>
-<div class="line"><span class="lineno">  285</span> </div>
-<div class="line"><span class="lineno">  286</span>    <a class="code hl_class" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> reply;</div>
-<div class="line"><span class="lineno">  287</span>    reply.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a5811e6da355e8c3d0f45997a557a666b">append</a>(CharScreenPacketCapture::Sent[0].Body.data(), CharScreenPacketCapture::Sent[0].Body.size());</div>
-<div class="line"><span class="lineno">  288</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> result = 0;</div>
-<div class="line"><span class="lineno">  289</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> replyGuid;</div>
-<div class="line"><span class="lineno">  290</span>    reply &gt;&gt; result &gt;&gt; replyGuid;</div>
-<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a>));</div>
-<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(replyGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  293</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  337</span>{</div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  339</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  340</span> </div>
+<div class="line"><span class="lineno">  341</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a348eba054e85517a5fcb009355d7556f">CONFIG_DECLINED_NAMES_USED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  342</span> </div>
+<div class="line"><span class="lineno">  343</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> targetGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9992);</div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba7a38655bfbe2c3d2758e0e30b4794d33">CMSG_SET_PLAYER_DECLINED_NAMES</a>, 32);</div>
+<div class="line"><span class="lineno">  345</span>    pkt &lt;&lt; targetGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Name&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;A&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;B&quot;</span>)</div>
+<div class="line"><span class="lineno">  346</span>        &lt;&lt; std::string(<span class="stringliteral">&quot;C&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;D&quot;</span>) &lt;&lt; std::string(<span class="stringliteral">&quot;E&quot;</span>);</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#acc00c470e98121301ce448829af2aec0">HandleSetPlayerDeclinedNames</a>(pkt);</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  351</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  352</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba45996e7b0a1054cb166b98ea7c1924e6">SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</a>);</div>
+<div class="line"><span class="lineno">  353</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 12u);</div>
+<div class="line"><span class="lineno">  354</span> </div>
+<div class="line"><span class="lineno">  355</span>    <a class="code hl_class" href="../../da/d07/classByteBuffer.html">ByteBuffer</a> reply;</div>
+<div class="line"><span class="lineno">  356</span>    reply.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a5811e6da355e8c3d0f45997a557a666b">append</a>(CharScreenPacketCapture::Sent[0].Body.data(), CharScreenPacketCapture::Sent[0].Body.size());</div>
+<div class="line"><span class="lineno">  357</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> result = 0;</div>
+<div class="line"><span class="lineno">  358</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> replyGuid;</div>
+<div class="line"><span class="lineno">  359</span>    reply &gt;&gt; result &gt;&gt; replyGuid;</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(result, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga98490641bb011ba9187ee1ed5c94b406ae7ea9b45868387cbcd0f7aff13476683">DECLINED_NAMES_RESULT_ERROR</a>));</div>
+<div class="line"><span class="lineno">  361</span>    EXPECT_EQ(replyGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  362</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassByteBuffer_html"><div class="ttname"><a href="../../da/d07/classByteBuffer.html">ByteBuffer</a></div><div class="ttdef"><b>Definition</b> ByteBuffer.h:70</div></div>
 <div class="ttc" id="aclassByteBuffer_html_a5811e6da355e8c3d0f45997a557a666b"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a5811e6da355e8c3d0f45997a557a666b">ByteBuffer::append</a></div><div class="ttdeci">void append(T value)</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:129</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
-<div class="ttc" id="aclassWorldSession_html_acc00c470e98121301ce448829af2aec0"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#acc00c470e98121301ce448829af2aec0">WorldSession::HandleSetPlayerDeclinedNames</a></div><div class="ttdeci">void HandleSetPlayerDeclinedNames(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1650</div></div>
+<div class="ttc" id="aclassWorldSession_html_acc00c470e98121301ce448829af2aec0"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#acc00c470e98121301ce448829af2aec0">WorldSession::HandleSetPlayerDeclinedNames</a></div><div class="ttdeci">void HandleSetPlayerDeclinedNames(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1678</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba45996e7b0a1054cb166b98ea7c1924e6"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba45996e7b0a1054cb166b98ea7c1924e6">SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</a></div><div class="ttdeci">@ SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</div><div class="ttdef"><b>Definition</b> Opcodes.h:1080</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba7a38655bfbe2c3d2758e0e30b4794d33"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba7a38655bfbe2c3d2758e0e30b4794d33">CMSG_SET_PLAYER_DECLINED_NAMES</a></div><div class="ttdeci">@ CMSG_SET_PLAYER_DECLINED_NAMES</div><div class="ttdef"><b>Definition</b> Opcodes.h:1079</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l01079">CMSG_SET_PLAYER_DECLINED_NAMES</a>, <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, <a class="el" href="../../#l00299">DECLINED_NAMES_RESULT_ERROR</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01650">WorldSession::HandleSetPlayerDeclinedNames()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01080">SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, <a class="el" href="../../#l01079">CMSG_SET_PLAYER_DECLINED_NAMES</a>, <a class="el" href="../../#l00066">CONFIG_DECLINED_NAMES_USED</a>, <a class="el" href="../../#l00301">DECLINED_NAMES_RESULT_ERROR</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01678">WorldSession::HandleSetPlayerDeclinedNames()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01080">SMSG_SET_PLAYER_DECLINED_NAMES_RESULT</a>.</p>
 
 </div>
 </div>
 <a id="aca28597714fd77404582e62c90b58e6c" name="aca28597714fd77404582e62c90b58e6c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca28597714fd77404582e62c90b58e6c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aca28597714fd77404582e62c90b58e6c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -502,20 +509,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  373</span>{</div>
-<div class="line"><span class="lineno">  374</span>    RegisterInAccessor(InWorldPlayer);</div>
-<div class="line"><span class="lineno">  375</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
-<div class="line"><span class="lineno">  376</span> </div>
-<div class="line"><span class="lineno">  377</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
-<div class="line"><span class="lineno">  378</span>    pkt &lt;&lt; InWorldPlayer-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  379</span> </div>
-<div class="line"><span class="lineno">  380</span>    CharSelectSession-&gt;HandleCharDeleteOpcode(pkt);</div>
-<div class="line"><span class="lineno">  381</span> </div>
-<div class="line"><span class="lineno">  382</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  383</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
-<div class="line"><span class="lineno">  384</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  385</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
-<div class="line"><span class="lineno">  386</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  442</span>{</div>
+<div class="line"><span class="lineno">  443</span>    RegisterInAccessor(InWorldPlayer);</div>
+<div class="line"><span class="lineno">  444</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  445</span> </div>
+<div class="line"><span class="lineno">  446</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
+<div class="line"><span class="lineno">  447</span>    pkt &lt;&lt; InWorldPlayer-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>    CharSelectSession-&gt;HandleCharDeleteOpcode(pkt);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
+<div class="line"><span class="lineno">  453</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  454</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
+<div class="line"><span class="lineno">  455</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a></div><div class="ttdeci">@ CHAR_DELETE_FAILED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3652</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a></div><div class="ttdeci">@ CMSG_CHAR_DELETE</div><div class="ttdef"><b>Definition</b> Opcodes.h:86</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a></div><div class="ttdeci">@ SMSG_CHAR_DELETE</div><div class="ttdef"><b>Definition</b> Opcodes.h:90</div></div>
@@ -525,7 +532,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a8ba86070a92270f6a58b9331de0918eb" name="a8ba86070a92270f6a58b9331de0918eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ba86070a92270f6a58b9331de0918eb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ba86070a92270f6a58b9331de0918eb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -549,28 +556,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  390</span>{</div>
-<div class="line"><span class="lineno">  391</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> foreignGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9995);</div>
-<div class="line"><span class="lineno">  392</span>    AddCacheEntry(foreignGuid, 9999, <span class="stringliteral">&quot;ForeignHero&quot;</span>);</div>
-<div class="line"><span class="lineno">  393</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
-<div class="line"><span class="lineno">  394</span> </div>
-<div class="line"><span class="lineno">  395</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
-<div class="line"><span class="lineno">  396</span>    pkt &lt;&lt; foreignGuid;</div>
-<div class="line"><span class="lineno">  397</span> </div>
-<div class="line"><span class="lineno">  398</span>    CharSelectSession-&gt;HandleCharDeleteOpcode(pkt);</div>
-<div class="line"><span class="lineno">  399</span> </div>
-<div class="line"><span class="lineno">  400</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  401</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
-<div class="line"><span class="lineno">  402</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  403</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
-<div class="line"><span class="lineno">  404</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
+<div class="line"><span class="lineno">  460</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> foreignGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9995);</div>
+<div class="line"><span class="lineno">  461</span>    AddCacheEntry(foreignGuid, 9999, <span class="stringliteral">&quot;ForeignHero&quot;</span>);</div>
+<div class="line"><span class="lineno">  462</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
+<div class="line"><span class="lineno">  465</span>    pkt &lt;&lt; foreignGuid;</div>
+<div class="line"><span class="lineno">  466</span> </div>
+<div class="line"><span class="lineno">  467</span>    CharSelectSession-&gt;HandleCharDeleteOpcode(pkt);</div>
+<div class="line"><span class="lineno">  468</span> </div>
+<div class="line"><span class="lineno">  469</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  470</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
+<div class="line"><span class="lineno">  471</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  472</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
+<div class="line"><span class="lineno">  473</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03652">CHAR_DELETE_FAILED</a>, <a class="el" href="../../#l00086">CMSG_CHAR_DELETE</a>, and <a class="el" href="../../#l00090">SMSG_CHAR_DELETE</a>.</p>
 
 </div>
 </div>
 <a id="ad1be9c5dd2d1d050ced244195607ac10" name="ad1be9c5dd2d1d050ced244195607ac10"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad1be9c5dd2d1d050ced244195607ac10">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1be9c5dd2d1d050ced244195607ac10">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -594,35 +601,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  202</span>{</div>
-<div class="line"><span class="lineno">  203</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  204</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  205</span> </div>
-<div class="line"><span class="lineno">  206</span>    <span class="comment">// Owned by the same account and not registered in ObjectAccessor: without the entry guard</span></div>
-<div class="line"><span class="lineno">  207</span>    <span class="comment">// HandleCharDeleteOpcode proceeds into deletion instead of replying CHAR_DELETE_FAILED.</span></div>
-<div class="line"><span class="lineno">  208</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> altGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9991);</div>
-<div class="line"><span class="lineno">  209</span>    AddCacheEntry(altGuid, session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), <span class="stringliteral">&quot;SameAcctAlt&quot;</span>);</div>
-<div class="line"><span class="lineno">  210</span> </div>
-<div class="line"><span class="lineno">  211</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
-<div class="line"><span class="lineno">  212</span>    pkt &lt;&lt; altGuid;</div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a8f345b81d0c9953a3f75ac8e278a9e05">HandleCharDeleteOpcode</a>(pkt);</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  217</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  218</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
-<div class="line"><span class="lineno">  219</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
-<div class="line"><span class="lineno">  221</span>}</div>
-<div class="ttc" id="aclassWorldSession_html_a8f345b81d0c9953a3f75ac8e278a9e05"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a8f345b81d0c9953a3f75ac8e278a9e05">WorldSession::HandleCharDeleteOpcode</a></div><div class="ttdeci">void HandleCharDeleteOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:718</div></div>
-<div class="ttc" id="aclassWorldSession_html_a9fa5510daf576fe281d1961430902dd9"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">WorldSession::GetAccountId</a></div><div class="ttdeci">uint32 GetAccountId() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:524</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  271</span>{</div>
+<div class="line"><span class="lineno">  272</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  273</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  274</span> </div>
+<div class="line"><span class="lineno">  275</span>    <span class="comment">// Owned by the same account and not registered in ObjectAccessor: without the entry guard</span></div>
+<div class="line"><span class="lineno">  276</span>    <span class="comment">// HandleCharDeleteOpcode proceeds into deletion instead of replying CHAR_DELETE_FAILED.</span></div>
+<div class="line"><span class="lineno">  277</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> altGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9991);</div>
+<div class="line"><span class="lineno">  278</span>    AddCacheEntry(altGuid, session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">GetAccountId</a>(), <span class="stringliteral">&quot;SameAcctAlt&quot;</span>);</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba76343949af5941ce53a82e75e8b19ebb">CMSG_CHAR_DELETE</a>, 8);</div>
+<div class="line"><span class="lineno">  281</span>    pkt &lt;&lt; altGuid;</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a8f345b81d0c9953a3f75ac8e278a9e05">HandleCharDeleteOpcode</a>(pkt);</div>
+<div class="line"><span class="lineno">  284</span> </div>
+<div class="line"><span class="lineno">  285</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  286</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babcf2ae25c2f92e7c6d1fb57afa197320">SMSG_CHAR_DELETE</a>);</div>
+<div class="line"><span class="lineno">  288</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  289</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aa41c7096afb52a1b33a11372081f69dea">CHAR_DELETE_FAILED</a>));</div>
+<div class="line"><span class="lineno">  290</span>}</div>
+<div class="ttc" id="aclassWorldSession_html_a8f345b81d0c9953a3f75ac8e278a9e05"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a8f345b81d0c9953a3f75ac8e278a9e05">WorldSession::HandleCharDeleteOpcode</a></div><div class="ttdeci">void HandleCharDeleteOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:720</div></div>
+<div class="ttc" id="aclassWorldSession_html_a9fa5510daf576fe281d1961430902dd9"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a9fa5510daf576fe281d1961430902dd9">WorldSession::GetAccountId</a></div><div class="ttdeci">uint32 GetAccountId() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:526</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03652">CHAR_DELETE_FAILED</a>, <a class="el" href="../../#l00086">CMSG_CHAR_DELETE</a>, <a class="el" href="../../#l00524">WorldSession::GetAccountId()</a>, <a class="el" href="../../#l00718">WorldSession::HandleCharDeleteOpcode()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l00090">SMSG_CHAR_DELETE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03652">CHAR_DELETE_FAILED</a>, <a class="el" href="../../#l00086">CMSG_CHAR_DELETE</a>, <a class="el" href="../../#l00526">WorldSession::GetAccountId()</a>, <a class="el" href="../../#l00720">WorldSession::HandleCharDeleteOpcode()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l00090">SMSG_CHAR_DELETE</a>.</p>
 
 </div>
 </div>
 <a id="a69798a910a0dfd8961e03e54748cef31" name="a69798a910a0dfd8961e03e54748cef31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a69798a910a0dfd8961e03e54748cef31">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a69798a910a0dfd8961e03e54748cef31">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -646,43 +653,43 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  346</span>{</div>
-<div class="line"><span class="lineno">  347</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  348</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  349</span> </div>
-<div class="line"><span class="lineno">  350</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> otherGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9994);</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">Opcodes</a> opcode : { <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecb4801a3cadfc359af5c7aa663394d5">CMSG_CHAR_FACTION_CHANGE</a>, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4d2bb553776feb45f58877c4da81da6c">CMSG_CHAR_RACE_CHANGE</a> })</div>
-<div class="line"><span class="lineno">  353</span>    {</div>
-<div class="line"><span class="lineno">  354</span>        CharScreenPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(opcode, 32);</div>
-<div class="line"><span class="lineno">  357</span>        pkt &lt;&lt; otherGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Newname&quot;</span>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0)</div>
-<div class="line"><span class="lineno">  358</span>            &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167">RACE_UNDEAD_PLAYER</a>);</div>
-<div class="line"><span class="lineno">  359</span> </div>
-<div class="line"><span class="lineno">  360</span>        session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a399900066eb248e1c4e0cfe27c1de0f4">HandleCharFactionOrRaceChange</a>(pkt);</div>
-<div class="line"><span class="lineno">  361</span> </div>
-<div class="line"><span class="lineno">  362</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  363</span>        EXPECT_FALSE(session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">IsKicked</a>());</div>
-<div class="line"><span class="lineno">  364</span>        ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  365</span>        EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba218397395817b6f7b54bf5699a230293">SMSG_CHAR_FACTION_CHANGE</a>);</div>
-<div class="line"><span class="lineno">  366</span>        ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  367</span>        EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  368</span>    }</div>
-<div class="line"><span class="lineno">  369</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  415</span>{</div>
+<div class="line"><span class="lineno">  416</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  417</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> otherGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9994);</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">Opcodes</a> opcode : { <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecb4801a3cadfc359af5c7aa663394d5">CMSG_CHAR_FACTION_CHANGE</a>, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4d2bb553776feb45f58877c4da81da6c">CMSG_CHAR_RACE_CHANGE</a> })</div>
+<div class="line"><span class="lineno">  422</span>    {</div>
+<div class="line"><span class="lineno">  423</span>        CharScreenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  424</span> </div>
+<div class="line"><span class="lineno">  425</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(opcode, 32);</div>
+<div class="line"><span class="lineno">  426</span>        pkt &lt;&lt; otherGuid &lt;&lt; std::string(<span class="stringliteral">&quot;Newname&quot;</span>) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0)</div>
+<div class="line"><span class="lineno">  427</span>            &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167">RACE_UNDEAD_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  428</span> </div>
+<div class="line"><span class="lineno">  429</span>        session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a399900066eb248e1c4e0cfe27c1de0f4">HandleCharFactionOrRaceChange</a>(pkt);</div>
+<div class="line"><span class="lineno">  430</span> </div>
+<div class="line"><span class="lineno">  431</span>        EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  432</span>        EXPECT_FALSE(session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#afd519a2ae4f8deb94208a71b23a33aaf">IsKicked</a>());</div>
+<div class="line"><span class="lineno">  433</span>        ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  434</span>        EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba218397395817b6f7b54bf5699a230293">SMSG_CHAR_FACTION_CHANGE</a>);</div>
+<div class="line"><span class="lineno">  435</span>        ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  436</span>        EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  437</span>    }</div>
+<div class="line"><span class="lineno">  438</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80a2b9d8ca3a451a2bd60b29614cbc6b167">RACE_UNDEAD_PLAYER</a></div><div class="ttdeci">@ RACE_UNDEAD_PLAYER</div><div class="ttdef"><b>Definition</b> SharedDefines.h:75</div></div>
-<div class="ttc" id="aclassWorldSession_html_a399900066eb248e1c4e0cfe27c1de0f4"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a399900066eb248e1c4e0cfe27c1de0f4">WorldSession::HandleCharFactionOrRaceChange</a></div><div class="ttdeci">void HandleCharFactionOrRaceChange(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:2210</div></div>
+<div class="ttc" id="aclassWorldSession_html_a399900066eb248e1c4e0cfe27c1de0f4"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a399900066eb248e1c4e0cfe27c1de0f4">WorldSession::HandleCharFactionOrRaceChange</a></div><div class="ttdeci">void HandleCharFactionOrRaceChange(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:2238</div></div>
 <div class="ttc" id="agroup__u2w_html_ga1073b6abb3a749f18bf1633020879e9b"><div class="ttname"><a href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">Opcodes</a></div><div class="ttdeci">Opcodes</div><div class="ttdoc">List of Opcodes.</div><div class="ttdef"><b>Definition</b> Opcodes.h:30</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba218397395817b6f7b54bf5699a230293"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba218397395817b6f7b54bf5699a230293">SMSG_CHAR_FACTION_CHANGE</a></div><div class="ttdeci">@ SMSG_CHAR_FACTION_CHANGE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1272</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4d2bb553776feb45f58877c4da81da6c"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4d2bb553776feb45f58877c4da81da6c">CMSG_CHAR_RACE_CHANGE</a></div><div class="ttdeci">@ CMSG_CHAR_RACE_CHANGE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1302</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baecb4801a3cadfc359af5c7aa663394d5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baecb4801a3cadfc359af5c7aa663394d5">CMSG_CHAR_FACTION_CHANGE</a></div><div class="ttdeci">@ CMSG_CHAR_FACTION_CHANGE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1271</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l01271">CMSG_CHAR_FACTION_CHANGE</a>, <a class="el" href="../../#l01302">CMSG_CHAR_RACE_CHANGE</a>, <a class="el" href="../../#l02210">WorldSession::HandleCharFactionOrRaceChange()</a>, <a class="el" href="../../#l01293">WorldSession::IsKicked()</a>, <a class="el" href="../../#l00075">RACE_UNDEAD_PLAYER</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01272">SMSG_CHAR_FACTION_CHANGE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l01271">CMSG_CHAR_FACTION_CHANGE</a>, <a class="el" href="../../#l01302">CMSG_CHAR_RACE_CHANGE</a>, <a class="el" href="../../#l02238">WorldSession::HandleCharFactionOrRaceChange()</a>, <a class="el" href="../../#l01298">WorldSession::IsKicked()</a>, <a class="el" href="../../#l00075">RACE_UNDEAD_PLAYER</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l01272">SMSG_CHAR_FACTION_CHANGE</a>.</p>
 
 </div>
 </div>
 <a id="ac21511c89f5ff0a89a4233b396c68a2d" name="ac21511c89f5ff0a89a4233b396c68a2d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac21511c89f5ff0a89a4233b396c68a2d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac21511c89f5ff0a89a4233b396c68a2d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -706,18 +713,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  437</span>{</div>
-<div class="line"><span class="lineno">  438</span>    std::shared_ptr&lt;CharacterRenameInfo&gt; info =</div>
-<div class="line"><span class="lineno">  439</span>        std::make_shared&lt;TestRenameInfo&gt;(InWorldPlayer-&gt;GetGUID(), <span class="stringliteral">&quot;RenamedHero&quot;</span>);</div>
-<div class="line"><span class="lineno">  440</span> </div>
-<div class="line"><span class="lineno">  441</span>    CharScreenPacketCapture::Session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  442</span>    InWorldPlayer-&gt;GetSession()-&gt;HandleCharRenameCallBack(info, MakeEmptySentinelResult());</div>
-<div class="line"><span class="lineno">  443</span> </div>
-<div class="line"><span class="lineno">  444</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  445</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
-<div class="line"><span class="lineno">  446</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  447</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  448</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  506</span>{</div>
+<div class="line"><span class="lineno">  507</span>    std::shared_ptr&lt;CharacterRenameInfo&gt; info =</div>
+<div class="line"><span class="lineno">  508</span>        std::make_shared&lt;TestRenameInfo&gt;(InWorldPlayer-&gt;GetGUID(), <span class="stringliteral">&quot;RenamedHero&quot;</span>);</div>
+<div class="line"><span class="lineno">  509</span> </div>
+<div class="line"><span class="lineno">  510</span>    CharScreenPacketCapture::Session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  511</span>    InWorldPlayer-&gt;GetSession()-&gt;HandleCharRenameCallBack(info, MakeEmptySentinelResult());</div>
+<div class="line"><span class="lineno">  512</span> </div>
+<div class="line"><span class="lineno">  513</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  514</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
+<div class="line"><span class="lineno">  515</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  516</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  517</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a></div><div class="ttdeci">@ SMSG_CHAR_RENAME</div><div class="ttdef"><b>Definition</b> Opcodes.h:742</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, and <a class="el" href="../../#l00742">SMSG_CHAR_RENAME</a>.</p>
@@ -725,7 +732,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a9ec76f83cd137165ca6cac2a1c9fd203" name="a9ec76f83cd137165ca6cac2a1c9fd203"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9ec76f83cd137165ca6cac2a1c9fd203">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec76f83cd137165ca6cac2a1c9fd203">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -749,26 +756,132 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  249</span>{</div>
-<div class="line"><span class="lineno">  250</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
-<div class="line"><span class="lineno">  251</span>    CharScreenPacketCapture::Session = session;</div>
-<div class="line"><span class="lineno">  252</span> </div>
-<div class="line"><span class="lineno">  253</span>    <span class="comment">// Empty name causes an unguarded handler to answer CHAR_NAME_NO_NAME instead of CHAR_CREATE_ERROR.</span></div>
-<div class="line"><span class="lineno">  254</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba934013505944c47194ca2e3c323950d2">CMSG_CHAR_RENAME</a>, 16);</div>
-<div class="line"><span class="lineno">  255</span>    pkt &lt;&lt; InWorldPlayer-&gt;GetGUID() &lt;&lt; std::string(<span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#aea40f102906b583298f39964d7895bc5">HandleCharRenameOpcode</a>(pkt);</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
-<div class="line"><span class="lineno">  260</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
-<div class="line"><span class="lineno">  262</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
-<div class="line"><span class="lineno">  263</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
-<div class="line"><span class="lineno">  264</span>}</div>
-<div class="ttc" id="aclassWorldSession_html_aea40f102906b583298f39964d7895bc5"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#aea40f102906b583298f39964d7895bc5">WorldSession::HandleCharRenameOpcode</a></div><div class="ttdeci">void HandleCharRenameOpcode(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1553</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
+<div class="line"><span class="lineno">  319</span>    <a class="code hl_class" href="../../d8/d74/classWorldSession.html">WorldSession</a>* session = InWorldPlayer-&gt;GetSession();</div>
+<div class="line"><span class="lineno">  320</span>    CharScreenPacketCapture::Session = session;</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    <span class="comment">// Empty name causes an unguarded handler to answer CHAR_NAME_NO_NAME instead of CHAR_CREATE_ERROR.</span></div>
+<div class="line"><span class="lineno">  323</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba934013505944c47194ca2e3c323950d2">CMSG_CHAR_RENAME</a>, 16);</div>
+<div class="line"><span class="lineno">  324</span>    pkt &lt;&lt; InWorldPlayer-&gt;GetGUID() &lt;&lt; std::string(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  325</span> </div>
+<div class="line"><span class="lineno">  326</span>    session-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#aea40f102906b583298f39964d7895bc5">HandleCharRenameOpcode</a>(pkt);</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>    EXPECT_EQ(pkt.rpos(), pkt.size());</div>
+<div class="line"><span class="lineno">  329</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
+<div class="line"><span class="lineno">  331</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  332</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  333</span>}</div>
+<div class="ttc" id="aclassWorldSession_html_aea40f102906b583298f39964d7895bc5"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#aea40f102906b583298f39964d7895bc5">WorldSession::HandleCharRenameOpcode</a></div><div class="ttdeci">void HandleCharRenameOpcode(WorldPacket &amp;recvData)</div><div class="ttdef"><b>Definition</b> CharacterHandler.cpp:1576</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba934013505944c47194ca2e3c323950d2"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba934013505944c47194ca2e3c323950d2">CMSG_CHAR_RENAME</a></div><div class="ttdeci">@ CMSG_CHAR_RENAME</div><div class="ttdef"><b>Definition</b> Opcodes.h:741</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l00741">CMSG_CHAR_RENAME</a>, <a class="el" href="../../#l01553">WorldSession::HandleCharRenameOpcode()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l00742">SMSG_CHAR_RENAME</a>.</p>
+<p class="reference">References <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l00741">CMSG_CHAR_RENAME</a>, <a class="el" href="../../#l01576">WorldSession::HandleCharRenameOpcode()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, and <a class="el" href="../../#l00742">SMSG_CHAR_RENAME</a>.</p>
+
+</div>
+</div>
+<a id="a2ea2b70291b5e7254e186e596e16d8a8" name="a2ea2b70291b5e7254e186e596e16d8a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ea2b70291b5e7254e186e596e16d8a8">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">CharScreenGuardsTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RenameReportsNameInUseOnlyWhenFlaggedAndTaken&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  521</span>{</div>
+<div class="line"><span class="lineno">  522</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> ownGuid = ObjectGuid::Create&lt;HighGuid::Player&gt;(9996);</div>
+<div class="line"><span class="lineno">  523</span>    CharScreenPacketCapture::Session = CharSelectSession;</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>    <span class="comment">// Handler binds (normalized name, guid, account) to CHAR_SEL_CHAR_RENAME_INFO.</span></div>
+<div class="line"><span class="lineno">  526</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba934013505944c47194ca2e3c323950d2">CMSG_CHAR_RENAME</a>, 24);</div>
+<div class="line"><span class="lineno">  527</span>    pkt &lt;&lt; ownGuid &lt;&lt; std::string(<span class="stringliteral">&quot;takenHero&quot;</span>);</div>
+<div class="line"><span class="lineno">  528</span>    CharSelectSession-&gt;HandleCharRenameOpcode(pkt);</div>
+<div class="line"><span class="lineno">  529</span> </div>
+<div class="line"><span class="lineno">  530</span>    std::unique_ptr&lt;SQLOperation&gt; op(<a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest());</div>
+<div class="line"><span class="lineno">  531</span>    <span class="keyword">auto</span>* task = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="../../d2/d1c/classPreparedStatementTask.html">PreparedStatementTask</a>*<span class="keyword">&gt;</span>(op.get());</div>
+<div class="line"><span class="lineno">  532</span>    ASSERT_NE(task, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  533</span> </div>
+<div class="line"><span class="lineno">  534</span>    <a class="code hl_class" href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a> <span class="keyword">const</span>* stmt = task-&gt;GetStatementForTest();</div>
+<div class="line"><span class="lineno">  535</span>    ASSERT_NE(stmt, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  536</span>    EXPECT_EQ(stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#ac5e94130932a8975a95cd830051cbeab">GetIndex</a>(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aef2af18585e82dcb7e14a16cb34e9ccd">CHAR_SEL_CHAR_RENAME_INFO</a>));</div>
+<div class="line"><span class="lineno">  537</span> </div>
+<div class="line"><span class="lineno">  538</span>    <span class="keyword">auto</span> <span class="keyword">const</span>&amp; params = stmt-&gt;<a class="code hl_function" href="../../de/db4/classPreparedStatementBase.html#add343f1f2017791df2434463f6114c68">GetParameters</a>();</div>
+<div class="line"><span class="lineno">  539</span>    ASSERT_GE(params.size(), 3u);</div>
+<div class="line"><span class="lineno">  540</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> <span class="keyword">const</span>* boundName = std::get_if&lt;std::string&gt;(&amp;params[0].data))</div>
+<div class="line"><span class="lineno">  541</span>        EXPECT_EQ(*boundName, <span class="stringliteral">&quot;Takenhero&quot;</span>);</div>
+<div class="line"><span class="lineno">  542</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  543</span>        ADD_FAILURE() &lt;&lt; <span class="stringliteral">&quot;Parameter 0 should be the normalized name&quot;</span>;</div>
+<div class="line"><span class="lineno">  544</span> </div>
+<div class="line"><span class="lineno">  545</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> <span class="keyword">const</span>* boundGuid = std::get_if&lt;uint32&gt;(&amp;params[1].data))</div>
+<div class="line"><span class="lineno">  546</span>        EXPECT_EQ(*boundGuid, ownGuid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>());</div>
+<div class="line"><span class="lineno">  547</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  548</span>        ADD_FAILURE() &lt;&lt; <span class="stringliteral">&quot;Parameter 1 should be the character guid&quot;</span>;</div>
+<div class="line"><span class="lineno">  549</span> </div>
+<div class="line"><span class="lineno">  550</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> <span class="keyword">const</span>* boundAccount = std::get_if&lt;uint32&gt;(&amp;params[2].data))</div>
+<div class="line"><span class="lineno">  551</span>        EXPECT_EQ(*boundAccount, CharSelectSession-&gt;GetAccountId());</div>
+<div class="line"><span class="lineno">  552</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  553</span>        ADD_FAILURE() &lt;&lt; <span class="stringliteral">&quot;Parameter 2 should be the account id&quot;</span>;</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>    <span class="comment">// Rename flag set and requested name already taken -&gt; CHAR_CREATE_NAME_IN_USE, no DB update.</span></div>
+<div class="line"><span class="lineno">  556</span>    task-&gt;SetResultForTest(std::make_shared&lt;InMemoryRenameInfoResultSet&gt;(</div>
+<div class="line"><span class="lineno">  557</span>        ownGuid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>(), <span class="stringliteral">&quot;OldHero&quot;</span>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#aa6b2dcfd7e0c4f62b238241afe792fcba8785c6f27dffe91968bf6635024169eb">AT_LOGIN_RENAME</a>, 1));</div>
+<div class="line"><span class="lineno">  558</span>    CharSelectSession-&gt;GetQueryProcessor().ProcessReadyCallbacks();</div>
+<div class="line"><span class="lineno">  559</span> </div>
+<div class="line"><span class="lineno">  560</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  561</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
+<div class="line"><span class="lineno">  562</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  563</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aaca4b04bb07e94f4bb4445b24fabedca7">CHAR_CREATE_NAME_IN_USE</a>));</div>
+<div class="line"><span class="lineno">  564</span>    EXPECT_EQ(DrainQueuedOperations(<a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>), 0u);</div>
+<div class="line"><span class="lineno">  565</span> </div>
+<div class="line"><span class="lineno">  566</span>    std::shared_ptr&lt;CharacterRenameInfo&gt; info = std::make_shared&lt;TestRenameInfo&gt;(ownGuid, <span class="stringliteral">&quot;Takenhero&quot;</span>);</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    <span class="comment">// Only a character that has to be renamed gets this answer.</span></div>
+<div class="line"><span class="lineno">  569</span>    CharScreenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  570</span>    CharSelectSession-&gt;HandleCharRenameCallBack(</div>
+<div class="line"><span class="lineno">  571</span>        info, std::make_shared&lt;InMemoryRenameInfoResultSet&gt;(ownGuid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">GetCounter</a>(), <span class="stringliteral">&quot;OldHero&quot;</span>, 0, 1));</div>
+<div class="line"><span class="lineno">  572</span> </div>
+<div class="line"><span class="lineno">  573</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
+<div class="line"><span class="lineno">  575</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  576</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  577</span> </div>
+<div class="line"><span class="lineno">  578</span>    <span class="comment">// No matching character row keeps CHAR_CREATE_ERROR.</span></div>
+<div class="line"><span class="lineno">  579</span>    CharScreenPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  580</span>    CharSelectSession-&gt;HandleCharRenameCallBack(info, <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a>(<span class="keyword">nullptr</span>));</div>
+<div class="line"><span class="lineno">  581</span> </div>
+<div class="line"><span class="lineno">  582</span>    ASSERT_EQ(CharScreenPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  583</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Opcode, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba16dd9f8d323296427754d5fac22d22ec">SMSG_CHAR_RENAME</a>);</div>
+<div class="line"><span class="lineno">  584</span>    ASSERT_EQ(CharScreenPacketCapture::Sent[0].Body.size(), 1u);</div>
+<div class="line"><span class="lineno">  585</span>    EXPECT_EQ(CharScreenPacketCapture::Sent[0].Body[0], <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aab3ed2d1de06c181e73e923e49c604552">CHAR_CREATE_ERROR</a>));</div>
+<div class="line"><span class="lineno">  586</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aef2af18585e82dcb7e14a16cb34e9ccd"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aef2af18585e82dcb7e14a16cb34e9ccd">CHAR_SEL_CHAR_RENAME_INFO</a></div><div class="ttdeci">@ CHAR_SEL_CHAR_RENAME_INFO</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:50</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_ac6110b8d867b5f84f677555d07037acb"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; PreparedResultSet &gt; PreparedQueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:45</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aPlayer_8h_html_aa6b2dcfd7e0c4f62b238241afe792fcba8785c6f27dffe91968bf6635024169eb"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aa6b2dcfd7e0c4f62b238241afe792fcba8785c6f27dffe91968bf6635024169eb">AT_LOGIN_RENAME</a></div><div class="ttdeci">@ AT_LOGIN_RENAME</div><div class="ttdef"><b>Definition</b> Player.h:597</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a42e167e83e1f0229d501a09e3f1d2b1aaca4b04bb07e94f4bb4445b24fabedca7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a42e167e83e1f0229d501a09e3f1d2b1aaca4b04bb07e94f4bb4445b24fabedca7">CHAR_CREATE_NAME_IN_USE</a></div><div class="ttdeci">@ CHAR_CREATE_NAME_IN_USE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3627</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a0df27b85c91a2c619e8f1d9c2cb31677"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a0df27b85c91a2c619e8f1d9c2cb31677">ObjectGuid::GetCounter</a></div><div class="ttdeci">LowType GetCounter() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:152</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html">PreparedStatementBase</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:68</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html_ac5e94130932a8975a95cd830051cbeab"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#ac5e94130932a8975a95cd830051cbeab">PreparedStatementBase::GetIndex</a></div><div class="ttdeci">uint32 GetIndex() const</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:123</div></div>
+<div class="ttc" id="aclassPreparedStatementBase_html_add343f1f2017791df2434463f6114c68"><div class="ttname"><a href="../../de/db4/classPreparedStatementBase.html#add343f1f2017791df2434463f6114c68">PreparedStatementBase::GetParameters</a></div><div class="ttdeci">std::vector&lt; PreparedStatementData &gt; const &amp; GetParameters() const</div><div class="ttdef"><b>Definition</b> PreparedStatement.h:124</div></div>
+<div class="ttc" id="aclassPreparedStatementTask_html"><div class="ttname"><a href="../../d2/d1c/classPreparedStatementTask.html">PreparedStatementTask</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:170</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00597">AT_LOGIN_RENAME</a>, <a class="el" href="../../#l03625">CHAR_CREATE_ERROR</a>, <a class="el" href="../../#l03627">CHAR_CREATE_NAME_IN_USE</a>, <a class="el" href="../../#l00050">CHAR_SEL_CHAR_RENAME_INFO</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00741">CMSG_CHAR_RENAME</a>, <a class="el" href="../../#l00152">ObjectGuid::GetCounter()</a>, <a class="el" href="../../#l00123">PreparedStatementBase::GetIndex()</a>, <a class="el" href="../../#l00124">PreparedStatementBase::GetParameters()</a>, and <a class="el" href="../../#l00742">SMSG_CHAR_RENAME</a>.</p>
 
 </div>
 </div>
@@ -778,7 +891,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d9/d98/CharScreenGuardsTest_8cpp.html">CharScreenGuardsTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

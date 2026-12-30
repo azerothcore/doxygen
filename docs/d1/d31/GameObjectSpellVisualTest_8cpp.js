@@ -1,5 +1,6 @@
 var GameObjectSpellVisualTest_8cpp =
 [
+    [ "TEST_F", "d1/d31/GameObjectSpellVisualTest_8cpp.html#a1423ec670ca3a7ad962aebf552f5c907", null ],
     [ "TEST_F", "d1/d31/GameObjectSpellVisualTest_8cpp.html#a48ab3e1bf9a378430482e61f292f5e0c", null ],
     [ "TEST_F", "d1/d31/GameObjectSpellVisualTest_8cpp.html#abb4e44fdcd3a0ee892159b6a4718cfb6", null ],
     [ "TEST_F", "d1/d31/GameObjectSpellVisualTest_8cpp.html#a51267c6625733df362ed6fb88ec4fbe6", null ],

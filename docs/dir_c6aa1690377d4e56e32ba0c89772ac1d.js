@@ -7,7 +7,7 @@ var dir_c6aa1690377d4e56e32ba0c89772ac1d =
     [ "AuthHandler.cpp", "d7/d88/AuthHandler_8cpp.html", null ],
     [ "BankHandler.cpp", "d1/dd0/BankHandler_8cpp.html", null ],
     [ "BattleGroundHandler.cpp", "d7/d65/BattleGroundHandler_8cpp.html", null ],
-    [ "CalendarHandler.cpp", "dd/d8d/CalendarHandler_8cpp.html", "dd/d8d/CalendarHandler_8cpp" ],
+    [ "CalendarHandler.cpp", "dd/d8d/CalendarHandler_8cpp.html", null ],
     [ "ChannelHandler.cpp", "dc/d36/ChannelHandler_8cpp.html", null ],
     [ "CharacterHandler.cpp", "d9/de6/CharacterHandler_8cpp.html", null ],
     [ "ChatHandler.cpp", "dc/d77/ChatHandler_8cpp.html", "dc/d77/ChatHandler_8cpp" ],

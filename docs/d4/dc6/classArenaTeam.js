@@ -57,6 +57,7 @@ var classArenaTeam =
     [ "SetPreviousOpponents", "d4/dc6/classArenaTeam.html#a56223273ffb19f1f39d6a9dd2a1fe109", null ],
     [ "SetRatingForAll", "d4/dc6/classArenaTeam.html#aaa7ac1f7a799b21f118d516628096c31", null ],
     [ "UpdateArenaPointsHelper", "d4/dc6/classArenaTeam.html#a776eeb54510c41d5cf2547ae3be0aadb", null ],
+    [ "UpdateRank", "d4/dc6/classArenaTeam.html#a78e3ed2528f4c09e65e6dbe55f792938", null ],
     [ "WonAgainst", "d4/dc6/classArenaTeam.html#a97063cedd1c9ca316dfe940e3f47e06a", null ],
     [ "ArenaReqPlayersForType", "d4/dc6/classArenaTeam.html#a5612b3f07b59a7c12b1a4becfc09cb41", null ],
     [ "ArenaSlotByType", "d4/dc6/classArenaTeam.html#ada070c3f2679009d506b11acdbe63606", null ],

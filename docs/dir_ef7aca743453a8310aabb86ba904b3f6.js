@@ -3,6 +3,8 @@ var dir_ef7aca743453a8310aabb86ba904b3f6 =
     [ "Auras", "dir_8af33554ddafa3432455437cc558c9c8.html", "dir_8af33554ddafa3432455437cc558c9c8" ],
     [ "Spell.cpp", "d4/d0e/Spell_8cpp.html", "d4/d0e/Spell_8cpp" ],
     [ "Spell.h", "d0/d78/Spell_8h.html", "d0/d78/Spell_8h" ],
+    [ "SpellBatching.cpp", "d6/dfb/SpellBatching_8cpp.html", null ],
+    [ "SpellBatching.h", "de/d84/SpellBatching_8h.html", "de/d84/SpellBatching_8h" ],
     [ "SpellDefines.h", "d0/d60/SpellDefines_8h.html", "d0/d60/SpellDefines_8h" ],
     [ "SpellEffects.cpp", "d5/d43/SpellEffects_8cpp.html", "d5/d43/SpellEffects_8cpp" ],
     [ "SpellHistory.cpp", "d0/d9b/SpellHistory_8cpp.html", "d0/d9b/SpellHistory_8cpp" ],

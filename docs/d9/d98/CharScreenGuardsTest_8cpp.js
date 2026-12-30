@@ -11,5 +11,6 @@ var CharScreenGuardsTest_8cpp =
     [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#ad1be9c5dd2d1d050ced244195607ac10", null ],
     [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#a69798a910a0dfd8961e03e54748cef31", null ],
     [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#ac21511c89f5ff0a89a4233b396c68a2d", null ],
-    [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#a9ec76f83cd137165ca6cac2a1c9fd203", null ]
+    [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#a9ec76f83cd137165ca6cac2a1c9fd203", null ],
+    [ "TEST_F", "d9/d98/CharScreenGuardsTest_8cpp.html#a2ea2b70291b5e7254e186e596e16d8a8", null ]
 ];

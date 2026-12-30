@@ -7,6 +7,7 @@ var Unit_8h =
     [ "HealInfo", "db/df2/classHealInfo.html", "db/df2/classHealInfo" ],
     [ "ProcEventInfo", "d0/dde/classProcEventInfo.html", "d0/dde/classProcEventInfo" ],
     [ "CalcDamageInfo", "d9/de2/structCalcDamageInfo.html", "d9/de2/structCalcDamageInfo" ],
+    [ "BatchedSwing", "de/d6c/structBatchedSwing.html", "de/d6c/structBatchedSwing" ],
     [ "SpellNonMeleeDamage", "d4/d18/structSpellNonMeleeDamage.html", "d4/d18/structSpellNonMeleeDamage" ],
     [ "SpellPeriodicAuraLogInfo", "d8/ddd/structSpellPeriodicAuraLogInfo.html", "d8/ddd/structSpellPeriodicAuraLogInfo" ],
     [ "DeclinedName", "d1/d97/structDeclinedName.html", "d1/d97/structDeclinedName" ],

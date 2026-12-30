@@ -21,6 +21,7 @@ var classLootStore =
     [ "ResetConditions", "d1/de0/classLootStore.html#a4f258b3698a2a0a77a28b3b8a885e579", null ],
     [ "Verify", "d1/de0/classLootStore.html#afd0762a7391f530009b44bf6b4a3a3be", null ],
     [ "LootItemStorageTest", "d1/de0/classLootStore.html#aabb4ab67356b88211bccb462ff5bbb50", null ],
+    [ "LootQuestReferenceTest", "d1/de0/classLootStore.html#a12b23408b50012b4234d9ee71bec5918", null ],
     [ "LootTemplateCollectItemIdsTest", "d1/de0/classLootStore.html#aa4842b8d406d71295c5bff2aaf0ab6dd", null ],
     [ "SpellExecuteLogTest", "d1/de0/classLootStore.html#a47f9f1a42ad71c3d43abff4c56cba90d", null ],
     [ "m_entryName", "d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5", null ],

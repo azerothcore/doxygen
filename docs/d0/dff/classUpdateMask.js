@@ -15,6 +15,7 @@ var classUpdateMask =
     [ "Data", "d0/dff/classUpdateMask.html#a93184d55a3a94aab3b36ff2740209449", null ],
     [ "GetBit", "d0/dff/classUpdateMask.html#a69f7c72de49699d5730f3a10d55f30e2", null ],
     [ "GetBlockCount", "d0/dff/classUpdateMask.html#a5c0d2086346e4522e422add9622e1117", null ],
+    [ "GetBlocks", "d0/dff/classUpdateMask.html#a2ebfe1810a32958cf637a43ab9a96f13", null ],
     [ "GetCount", "d0/dff/classUpdateMask.html#a1f6e2b930533b303c173166bf3588613", null ],
     [ "IsHeap", "d0/dff/classUpdateMask.html#a987bd4fbed1747b87ca363a9636019b0", null ],
     [ "operator!=", "d0/dff/classUpdateMask.html#ada51e41ecdf085ffbb0de61666a6e19a", null ],

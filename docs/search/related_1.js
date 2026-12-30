@@ -6,5 +6,6 @@ var searchData=
   ['aura_3',['Aura',['../d1/d61/classAuraApplication.html#a97964cf84b9d24d3a7be4057811c4885',1,'AuraApplication']]],
   ['aura_3a_3a_5finiteffects_4',['_InitEffects',['../d7/d46/classAuraEffect.html#a80ab74fb057cffbba01f0b5bd038ccf2',1,'AuraEffect']]],
   ['aura_3a_3acreate_5',['aura::create',['../d8/d9f/classUnitAura.html#ae2c0fdfb409846fec5e861de60797112',1,'UnitAura::Create'],['../d1/d3f/classDynObjAura.html#ae2c0fdfb409846fec5e861de60797112',1,'DynObjAura::Create']]],
-  ['auraeffect_6',['AuraEffect',['../db/dce/classAura.html#a38e1afc022c6322122783c4b20b3fea6',1,'Aura']]]
+  ['aurachargeresettest_6',['AuraChargeResetTest',['../db/dce/classAura.html#aa7a50e7034076f8763ec7f382a5fe0ea',1,'Aura']]],
+  ['auraeffect_7',['AuraEffect',['../db/dce/classAura.html#a38e1afc022c6322122783c4b20b3fea6',1,'Aura']]]
 ];

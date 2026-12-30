@@ -2111,6 +2111,7 @@ var hierarchy =
       [ "AuraRemoveEvent", "db/df8/classAuraRemoveEvent.html", null ],
       [ "BGQueueInviteEvent", "d8/dcb/classBGQueueInviteEvent.html", null ],
       [ "BGQueueRemoveEvent", "db/d90/classBGQueueRemoveEvent.html", null ],
+      [ "BatchedMeleeHitEvent", "d7/dba/classBatchedMeleeHitEvent.html", null ],
       [ "BattleExperienceEvent", "d0/dfe/classBattleExperienceEvent.html", null ],
       [ "CaptainSurviveTalk", "d0/d54/classCaptainSurviveTalk.html", null ],
       [ "CastArmageddon", "da/d4b/classCastArmageddon.html", null ],
@@ -2165,6 +2166,7 @@ var hierarchy =
       [ "VileSpiritActivateEvent", "d9/db6/classVileSpiritActivateEvent.html", null ],
       [ "lapseTeleport", "dd/d60/classlapseTeleport.html", null ]
     ] ],
+    [ "BatchedSwing", "de/d6c/structBatchedSwing.html", null ],
     [ "BattlefieldMgr", "d3/df7/classBattlefieldMgr.html", null ],
     [ "Battleground", "df/da7/classBattleground.html", [
       [ "Arena", "d6/d32/classArena.html", [
@@ -2211,6 +2213,7 @@ var hierarchy =
     [ "BfWGCoordGY", "df/d4e/structBfWGCoordGY.html", null ],
     [ "BfWGGameObjectBuilding", "dd/d5a/structBfWGGameObjectBuilding.html", null ],
     [ "BG_AV_NodeInfo", "de/d6e/structBG__AV__NodeInfo.html", null ],
+    [ "BG_AV_PatrolInfo", "dc/d07/structBG__AV__PatrolInfo.html", null ],
     [ "BG_SA_RoundScore", "df/d3e/structBG__SA__RoundScore.html", null ],
     [ "Player::BgBattlegroundQueueID_Rec", "db/d5b/structPlayer_1_1BgBattlegroundQueueID__Rec.html", null ],
     [ "BGData", "d0/d50/structBGData.html", null ],
@@ -3425,6 +3428,7 @@ var hierarchy =
         [ "WorldPackets::Guild::GuildUpdateMotdText", "dd/d7b/classWorldPackets_1_1Guild_1_1GuildUpdateMotdText.html", null ],
         [ "WorldPackets::Guild::QueryGuildInfo", "d5/d9b/classWorldPackets_1_1Guild_1_1QueryGuildInfo.html", null ],
         [ "WorldPackets::Guild::SaveGuildEmblem", "dc/d2a/classWorldPackets_1_1Guild_1_1SaveGuildEmblem.html", null ],
+        [ "WorldPackets::Instance::ChangePlayerDifficulty", "d2/de1/classWorldPackets_1_1Instance_1_1ChangePlayerDifficulty.html", null ],
         [ "WorldPackets::Instance::InstanceLockResponse", "dd/d4b/classWorldPackets_1_1Instance_1_1InstanceLockResponse.html", null ],
         [ "WorldPackets::Instance::ResetInstances", "db/dc7/classWorldPackets_1_1Instance_1_1ResetInstances.html", null ],
         [ "WorldPackets::Instance::SetDungeonDifficultyClient", "db/df8/classWorldPackets_1_1Instance_1_1SetDungeonDifficultyClient.html", null ],
@@ -3504,6 +3508,7 @@ var hierarchy =
         [ "WorldPackets::Guild::GuildRoster", "de/d9a/classWorldPackets_1_1Guild_1_1GuildRoster.html", null ],
         [ "WorldPackets::Guild::PlayerSaveGuildEmblem", "df/db9/classWorldPackets_1_1Guild_1_1PlayerSaveGuildEmblem.html", null ],
         [ "WorldPackets::Guild::QueryGuildInfoResponse", "d5/d53/classWorldPackets_1_1Guild_1_1QueryGuildInfoResponse.html", null ],
+        [ "WorldPackets::Instance::ChangePlayerDifficultyResult", "da/d55/classWorldPackets_1_1Instance_1_1ChangePlayerDifficultyResult.html", null ],
         [ "WorldPackets::Instance::InstanceReset", "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html", null ],
         [ "WorldPackets::Instance::InstanceResetFailed", "dc/d22/classWorldPackets_1_1Instance_1_1InstanceResetFailed.html", null ],
         [ "WorldPackets::Instance::ResetFailedNotify", "dc/dd4/classWorldPackets_1_1Instance_1_1ResetFailedNotify.html", null ],
@@ -3527,6 +3532,7 @@ var hierarchy =
         [ "WorldPackets::Misc::PlayerSkinned", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned.html", null ],
         [ "WorldPackets::Misc::Playsound", "d0/d72/classWorldPackets_1_1Misc_1_1Playsound.html", null ],
         [ "WorldPackets::Misc::RandomRoll", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll.html", null ],
+        [ "WorldPackets::Misc::RemovedFromPvPQueue", "db/d70/classWorldPackets_1_1Misc_1_1RemovedFromPvPQueue.html", null ],
         [ "WorldPackets::Misc::StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", null ],
         [ "WorldPackets::Misc::StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", null ],
         [ "WorldPackets::Misc::UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", null ],
@@ -4454,6 +4460,9 @@ var hierarchy =
       ] ],
       [ "DatabaseScript", "d6/d6e/classDatabaseScript.html", null ],
       [ "DynamicObjectScript", "d7/db2/classDynamicObjectScript.html", null ],
+      [ "EventScript", "d8/d14/classEventScript.html", [
+        [ "SmartEventTrigger", "d6/d3b/classSmartEventTrigger.html", null ]
+      ] ],
       [ "FormulaScript", "d8/d09/classFormulaScript.html", null ],
       [ "GameEventScript", "d2/d48/classGameEventScript.html", null ],
       [ "GameObjectScript", "dd/de9/classGameObjectScript.html", [
@@ -4728,6 +4737,7 @@ var hierarchy =
     ] ],
     [ "Trainer::Spell", "d8/de1/structTrainer_1_1Spell.html", null ],
     [ "SpellArea", "d5/d27/structSpellArea.html", null ],
+    [ "SpellBatchContext", "d1/ddc/structSpellBatchContext.html", null ],
     [ "SpellBonusEntry", "db/d90/structSpellBonusEntry.html", null ],
     [ "SpellCastTargets", "d4/d3a/classSpellCastTargets.html", null ],
     [ "SpellCastTimesEntry", "d7/da1/structSpellCastTimesEntry.html", null ],
@@ -4875,11 +4885,13 @@ var hierarchy =
       [ "GameObjectSummonGroupTest", "de/d0c/classGameObjectSummonGroupTest.html", null ],
       [ "HolidayDateCalculatorTest", "d5/d72/classHolidayDateCalculatorTest.html", null ],
       [ "IntegrationTestFixture", "d2/de4/classIntegrationTestFixture.html", [
+        [ "AuraChargeResetTest", "dc/dc3/classAuraChargeResetTest.html", null ],
         [ "CharCreateRulesTest", "d1/d56/classCharCreateRulesTest.html", null ],
         [ "ItemWorldObjectUpdateTest", "d4/d95/classItemWorldObjectUpdateTest.html", null ],
         [ "LFGProposalAndRewardTest", "d1/def/classLFGProposalAndRewardTest.html", null ],
         [ "LFGRaidBrowserAndLevelsTest", "d0/d80/classLFGRaidBrowserAndLevelsTest.html", null ],
         [ "LootItemStorageTest", "d5/d18/classLootItemStorageTest.html", null ],
+        [ "LootQuestReferenceTest", "da/dea/classLootQuestReferenceTest.html", null ],
         [ "PlayerCanFlyControlLossTest", "d1/dae/classPlayerCanFlyControlLossTest.html", null ],
         [ "PlayerSpecActivationTest", "df/d42/classPlayerSpecActivationTest.html", null ],
         [ "SkillConditionEvaluationTest", "db/d4b/classSkillConditionEvaluationTest.html", null ],

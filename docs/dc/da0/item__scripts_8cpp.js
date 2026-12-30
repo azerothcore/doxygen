@@ -12,7 +12,8 @@ var item__scripts_8cpp =
       [ "NPC_VANIRAS_SENTRY_TOTEM", "dc/da0/item__scripts_8cpp.html#a3a51d3f5cfd1964cbec23fcba5046ccaac387e8b467655f50a7dbaa8bcd0de57f", null ]
     ] ],
     [ "OnlyForFlight", "dc/da0/item__scripts_8cpp.html#afa5a0f3082f0a49fcc796209c7828151", [
-      [ "SPELL_ARCANE_CHARGES", "dc/da0/item__scripts_8cpp.html#afa5a0f3082f0a49fcc796209c7828151aeefbb491736447da40481cf5a8742e2d", null ]
+      [ "ITEM_FIRE_BOMB", "dc/da0/item__scripts_8cpp.html#afa5a0f3082f0a49fcc796209c7828151a78ec635c3fce45ebc3ff2b3febebe38d", null ],
+      [ "ITEM_FLAMING_OIL", "dc/da0/item__scripts_8cpp.html#afa5a0f3082f0a49fcc796209c7828151a8a1e864cf7f2a01c9eeb59e87ea311d0", null ]
     ] ],
     [ "PetrovClusterBombs", "dc/da0/item__scripts_8cpp.html#a5481d2bf1b9efa370833eed302f6f94c", [
       [ "SPELL_PETROV_BOMB", "dc/da0/item__scripts_8cpp.html#a5481d2bf1b9efa370833eed302f6f94ca52897b7254f1ac012c7e278d8dcbd8b6", null ]

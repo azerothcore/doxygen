@@ -31,7 +31,9 @@ var Group_8h =
       [ "MEMBER_STATUS_PVP_FFA", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9daff365b501c0206847eac2c3d02b21961", null ],
       [ "MEMBER_STATUS_UNK3", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9da795eafeca5cb33a35458e5d646975039", null ],
       [ "MEMBER_STATUS_AFK", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9da0fd180911ad96ed8d444b6dfc6fd8777", null ],
-      [ "MEMBER_STATUS_DND", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9dacd9a792ab0f7517ea210ea164e3f8b9f", null ]
+      [ "MEMBER_STATUS_DND", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9dacd9a792ab0f7517ea210ea164e3f8b9f", null ],
+      [ "MEMBER_STATUS_RAF", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9dafa18bb76ccc3f33e364aac4731f012c7", null ],
+      [ "MEMBER_STATUS_VEHICLE", "de/d3d/Group_8h.html#a330da2ab05c167f677e54f82a222ef9da525c0f3e7408798842bc55598eee1542", null ]
     ] ],
     [ "GroupType", "de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918", [
       [ "GROUPTYPE_NORMAL", "de/d3d/Group_8h.html#a3de1267c3b87dda21863fd739439d918a06d2671866631d30309707bd4a233b71", null ],

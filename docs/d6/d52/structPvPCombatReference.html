@@ -140,11 +140,17 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:a88d3291f9e29fa72f610b6c2a224fa4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad8d05318d995aca2196c06768695b48e" id="r_ad8d05318d995aca2196c06768695b48e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d52/structPvPCombatReference.html#ad8d05318d995aca2196c06768695b48e">RefreshTimer</a> ()</td></tr>
 <tr class="separator:ad8d05318d995aca2196c06768695b48e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e8df76522954911fff3e4e026d25cbf" id="r_a5e8df76522954911fff3e4e026d25cbf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d52/structPvPCombatReference.html#a5e8df76522954911fff3e4e026d25cbf">HasEndedFor</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *who) const</td></tr>
+<tr class="separator:a5e8df76522954911fff3e4e026d25cbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:accd9e37fa63f110daebb0086027f8ab6" id="r_accd9e37fa63f110daebb0086027f8ab6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> = <a class="el" href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PVP_COMBAT_TIMEOUT</a></td></tr>
 <tr class="separator:accd9e37fa63f110daebb0086027f8ab6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70a792572620093eaddfd4efd25cc1cf" id="r_a70a792572620093eaddfd4efd25cc1cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a> = 0</td></tr>
+<tr class="separator:a70a792572620093eaddfd4efd25cc1cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a9ce07b4cb83b2c19ce26c73e5c358c" id="r_a6a9ce07b4cb83b2c19ce26c73e5c358c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">_endSecond</a> = 0</td></tr>
+<tr class="separator:a6a9ce07b4cb83b2c19ce26c73e5c358c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -219,18 +225,62 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  100</span>: <a class="code hl_struct" href="../../da/d9b/structCombatReference.html">CombatReference</a>(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>, <a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">second</a>, <span class="keyword">true</span>) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">  161</span>                                                                : <a class="code hl_struct" href="../../da/d9b/structCombatReference.html">CombatReference</a>(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>, <a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">second</a>, <span class="keyword">true</span>)</div>
+<div class="line"><span class="lineno">  162</span>{</div>
+<div class="line"><span class="lineno">  163</span>    <a class="code hl_function" href="../../d6/d52/structPvPCombatReference.html#ad8d05318d995aca2196c06768695b48e">RefreshTimer</a>();</div>
+<div class="line"><span class="lineno">  164</span>}</div>
 <div class="ttc" id="astructCombatReference_html"><div class="ttname"><a href="../../da/d9b/structCombatReference.html">CombatReference</a></div><div class="ttdef"><b>Definition</b> CombatManager.h:66</div></div>
 <div class="ttc" id="astructCombatReference_html_a226199d73dab2ac6b939a1900b338e09"><div class="ttname"><a href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">CombatReference::second</a></div><div class="ttdeci">Unit *const second</div><div class="ttdef"><b>Definition</b> CombatManager.h:68</div></div>
 <div class="ttc" id="astructCombatReference_html_a353dd1fb9729fadb3dc6f3356f27373b"><div class="ttname"><a href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">CombatReference::first</a></div><div class="ttdeci">Unit *const first</div><div class="ttdef"><b>Definition</b> CombatManager.h:67</div></div>
+<div class="ttc" id="astructPvPCombatReference_html_ad8d05318d995aca2196c06768695b48e"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#ad8d05318d995aca2196c06768695b48e">PvPCombatReference::RefreshTimer</a></div><div class="ttdeci">void RefreshTimer()</div><div class="ttdef"><b>Definition</b> CombatManager.cpp:180</div></div>
 </div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00180">RefreshTimer()</a>.</p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a5e8df76522954911fff3e4e026d25cbf" name="a5e8df76522954911fff3e4e026d25cbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e8df76522954911fff3e4e026d25cbf">&#9670;&#160;</a></span>HasEndedFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PvPCombatReference::HasEndedFor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *&#160;</td>
+          <td class="paramname"><em>who</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  195</span>{</div>
+<div class="line"><span class="lineno">  196</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> end = (who == <a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>) ? <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a> : <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">_endSecond</a>;</div>
+<div class="line"><span class="lineno">  197</span>    <span class="keywordflow">return</span> end &amp;&amp; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a6d0d49f37e25e497391157b2a2ec90c1">GameTime::GetGameTimeMS</a>().count()) &gt;= end;</div>
+<div class="line"><span class="lineno">  198</span>}</div>
+<div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
+<div class="ttc" id="anamespaceGameTime_html_a6d0d49f37e25e497391157b2a2ec90c1"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#a6d0d49f37e25e497391157b2a2ec90c1">GameTime::GetGameTimeMS</a></div><div class="ttdeci">Milliseconds GetGameTimeMS()</div><div class="ttdef"><b>Definition</b> GameTime.cpp:44</div></div>
+<div class="ttc" id="astructPvPCombatReference_html_a6a9ce07b4cb83b2c19ce26c73e5c358c"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">PvPCombatReference::_endSecond</a></div><div class="ttdeci">uint64 _endSecond</div><div class="ttdef"><b>Definition</b> CombatManager.h:111</div></div>
+<div class="ttc" id="astructPvPCombatReference_html_a70a792572620093eaddfd4efd25cc1cf"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">PvPCombatReference::_endFirst</a></div><div class="ttdeci">uint64 _endFirst</div><div class="ttdef"><b>Definition</b> CombatManager.h:110</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00110">_endFirst</a>, <a class="el" href="../../#l00111">_endSecond</a>, <a class="el" href="../../#l00067">CombatReference::first</a>, and <a class="el" href="../../#l00044">GameTime::GetGameTimeMS()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00206">CombatManager::Update()</a>.</p>
+
+</div>
+</div>
 <a id="ad8d05318d995aca2196c06768695b48e" name="ad8d05318d995aca2196c06768695b48e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad8d05318d995aca2196c06768695b48e">&#9670;&#160;</a></span>RefreshTimer()</h2>
 
@@ -253,15 +303,26 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
-<div class="line"><span class="lineno">  155</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> = <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PVP_COMBAT_TIMEOUT</a>;</div>
-<div class="line"><span class="lineno">  156</span>}</div>
-<div class="ttc" id="astructPvPCombatReference_html_accd9e37fa63f110daebb0086027f8ab6"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">PvPCombatReference::_combatTimer</a></div><div class="ttdeci">uint32 _combatTimer</div><div class="ttdef"><b>Definition</b> CombatManager.h:105</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{</div>
+<div class="line"><span class="lineno">  182</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> = <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PVP_COMBAT_TIMEOUT</a>;</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> window = <a class="code hl_function" href="../../d1/d64/namespaceSpellBatching.html#a99da28d590493f378aa16cff843e406f">SpellBatching::GetWindow</a>())</div>
+<div class="line"><span class="lineno">  185</span>    {</div>
+<div class="line"><span class="lineno">  186</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a6d0d49f37e25e497391157b2a2ec90c1">GameTime::GetGameTimeMS</a>().count();</div>
+<div class="line"><span class="lineno">  187</span>        <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a> = GetBatchedPvPCombatEnd(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a353dd1fb9729fadb3dc6f3356f27373b">first</a>, now, window);</div>
+<div class="line"><span class="lineno">  188</span>        <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">_endSecond</a> = GetBatchedPvPCombatEnd(<a class="code hl_variable" href="../../da/d9b/structCombatReference.html#a226199d73dab2ac6b939a1900b338e09">second</a>, now, window);</div>
+<div class="line"><span class="lineno">  189</span>    }</div>
+<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  191</span>        <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a> = <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">_endSecond</a> = 0;</div>
+<div class="line"><span class="lineno">  192</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="anamespaceSpellBatching_html_a99da28d590493f378aa16cff843e406f"><div class="ttname"><a href="../../d1/d64/namespaceSpellBatching.html#a99da28d590493f378aa16cff843e406f">SpellBatching::GetWindow</a></div><div class="ttdeci">AC_GAME_API uint32 GetWindow()</div><div class="ttdef"><b>Definition</b> SpellBatching.cpp:46</div></div>
+<div class="ttc" id="astructPvPCombatReference_html_accd9e37fa63f110daebb0086027f8ab6"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">PvPCombatReference::_combatTimer</a></div><div class="ttdeci">uint32 _combatTimer</div><div class="ttdef"><b>Definition</b> CombatManager.h:107</div></div>
 <div class="ttc" id="astructPvPCombatReference_html_ae7026b02e2701be7a84d6da26bd3a432"><div class="ttname"><a href="../../d6/d52/structPvPCombatReference.html#ae7026b02e2701be7a84d6da26bd3a432">PvPCombatReference::PVP_COMBAT_TIMEOUT</a></div><div class="ttdeci">static const uint32 PVP_COMBAT_TIMEOUT</div><div class="ttdef"><b>Definition</b> CombatManager.h:97</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00105">_combatTimer</a>, and <a class="el" href="../../#l00097">PVP_COMBAT_TIMEOUT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00107">_combatTimer</a>, <a class="el" href="../../#l00110">_endFirst</a>, <a class="el" href="../../#l00111">_endSecond</a>, <a class="el" href="../../#l00067">CombatReference::first</a>, <a class="el" href="../../#l00044">GameTime::GetGameTimeMS()</a>, <a class="el" href="../../#l00046">SpellBatching::GetWindow()</a>, <a class="el" href="../../#l00097">PVP_COMBAT_TIMEOUT</a>, and <a class="el" href="../../#l00068">CombatReference::second</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00289">CombatManager::InheritCombatStatesFrom()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00346">CombatManager::InheritCombatStatesFrom()</a>, and <a class="el" href="../../#l00161">PvPCombatReference()</a>.</p>
 
 </div>
 </div>
@@ -288,16 +349,22 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  146</span>{</div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> &lt;= tdiff)</div>
-<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  149</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> -= tdiff;</div>
-<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  151</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
+<div class="line"><span class="lineno">  168</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a>)</div>
+<div class="line"><span class="lineno">  169</span>    {</div>
+<div class="line"><span class="lineno">  170</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a6d0d49f37e25e497391157b2a2ec90c1">GameTime::GetGameTimeMS</a>().count();</div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">return</span> now &lt; <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a70a792572620093eaddfd4efd25cc1cf">_endFirst</a> || now &lt; <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#a6a9ce07b4cb83b2c19ce26c73e5c358c">_endSecond</a>;</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> &lt;= tdiff)</div>
+<div class="line"><span class="lineno">  175</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  176</span>    <a class="code hl_variable" href="../../d6/d52/structPvPCombatReference.html#accd9e37fa63f110daebb0086027f8ab6">_combatTimer</a> -= tdiff;</div>
+<div class="line"><span class="lineno">  177</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  178</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00105">_combatTimer</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00107">_combatTimer</a>, <a class="el" href="../../#l00110">_endFirst</a>, <a class="el" href="../../#l00111">_endSecond</a>, and <a class="el" href="../../#l00044">GameTime::GetGameTimeMS()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00164">CombatManager::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00206">CombatManager::Update()</a>.</p>
 
 </div>
 </div>
@@ -345,7 +412,55 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00153">RefreshTimer()</a>, and <a class="el" href="../../#l00145">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00180">RefreshTimer()</a>, and <a class="el" href="../../#l00166">Update()</a>.</p>
+
+</div>
+</div>
+<a id="a70a792572620093eaddfd4efd25cc1cf" name="a70a792572620093eaddfd4efd25cc1cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70a792572620093eaddfd4efd25cc1cf">&#9670;&#160;</a></span>_endFirst</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> PvPCombatReference::_endFirst = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00194">HasEndedFor()</a>, <a class="el" href="../../#l00180">RefreshTimer()</a>, and <a class="el" href="../../#l00166">Update()</a>.</p>
+
+</div>
+</div>
+<a id="a6a9ce07b4cb83b2c19ce26c73e5c358c" name="a6a9ce07b4cb83b2c19ce26c73e5c358c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a9ce07b4cb83b2c19ce26c73e5c358c">&#9670;&#160;</a></span>_endSecond</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> PvPCombatReference::_endSecond = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00194">HasEndedFor()</a>, <a class="el" href="../../#l00180">RefreshTimer()</a>, and <a class="el" href="../../#l00166">Update()</a>.</p>
 
 </div>
 </div>
@@ -369,7 +484,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00153">RefreshTimer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00180">RefreshTimer()</a>.</p>
 
 </div>
 </div>
@@ -383,7 +498,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d6/d52/structPvPCombatReference.html">PvPCombatReference</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:34:11 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:36:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

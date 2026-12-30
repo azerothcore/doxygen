@@ -10,5 +10,9 @@ var BattlegroundMgr_8h =
     [ "BGFreeSlotQueueContainer", "dd/d3a/BattlegroundMgr_8h.html#a356842317f4215b2ee31abb25b4d54e7", null ],
     [ "bgMapRef", "dd/d3a/BattlegroundMgr_8h.html#a91490e6276f571e959bcc65a1a7e4007", null ],
     [ "bgRef", "dd/d3a/BattlegroundMgr_8h.html#a1d8c1781106a97335f700c82ac98e915", null ],
-    [ "bgTypeRef", "dd/d3a/BattlegroundMgr_8h.html#ab13257a97cde6f35eb3aed651e61e20c", null ]
+    [ "bgTypeRef", "dd/d3a/BattlegroundMgr_8h.html#ab13257a97cde6f35eb3aed651e61e20c", null ],
+    [ "PvPQueueRemovalReason", "dd/d3a/BattlegroundMgr_8h.html#a374c20d0af86318dbe853869250b498e", [
+      [ "PVP_QUEUE_REMOVAL_GRANT_LEVEL", "dd/d3a/BattlegroundMgr_8h.html#a374c20d0af86318dbe853869250b498ea3a5565d93ee002345d026bf655d0c672", null ],
+      [ "PVP_QUEUE_REMOVAL_XP_GAIN", "dd/d3a/BattlegroundMgr_8h.html#a374c20d0af86318dbe853869250b498eaeec6093aa171b15841d0e4b47fea7b32", null ]
+    ] ]
 ];

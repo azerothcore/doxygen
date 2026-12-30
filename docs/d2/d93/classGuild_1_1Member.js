@@ -34,7 +34,7 @@ var classGuild_1_1Member =
     [ "SetOfficerNote", "d2/d93/classGuild_1_1Member.html#a55942b73baacc1fdf1f9c6465e894117", null ],
     [ "SetPublicNote", "d2/d93/classGuild_1_1Member.html#a358debd5881d7c513f7dd51f19eaa401", null ],
     [ "SetStats", "d2/d93/classGuild_1_1Member.html#afa43b716e30e66244db9b5be04a7bc95", null ],
-    [ "SetStats", "d2/d93/classGuild_1_1Member.html#a2cae93898b49ce236226dd39a4937c71", null ],
+    [ "SetStats", "d2/d93/classGuild_1_1Member.html#a8aada120b5c7420e9d07d05f7a329d90", null ],
     [ "SetZoneID", "d2/d93/classGuild_1_1Member.html#a667017449cd63e97c3115ea2dfc12dd8", null ],
     [ "UpdateBankWithdrawValue", "d2/d93/classGuild_1_1Member.html#a14f60bb7c1ee48893a4b0499c9365d27", null ],
     [ "UpdateLogoutTime", "d2/d93/classGuild_1_1Member.html#a38920a6026acaef4b85163b96d07be9e", null ],

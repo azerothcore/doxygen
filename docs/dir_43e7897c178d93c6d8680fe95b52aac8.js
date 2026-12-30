@@ -9,6 +9,7 @@ var dir_43e7897c178d93c6d8680fe95b52aac8 =
     [ "CreatureLeashSwingTest.cpp", "d0/de4/CreatureLeashSwingTest_8cpp.html", null ],
     [ "DamageCombatTest.cpp", "d5/d5a/DamageCombatTest_8cpp.html", null ],
     [ "DamageShieldResilienceTest.cpp", "df/d1e/DamageShieldResilienceTest_8cpp.html", "df/d1e/DamageShieldResilienceTest_8cpp" ],
+    [ "DuelAssistTest.cpp", "d9/d8b/DuelAssistTest_8cpp.html", "d9/d8b/DuelAssistTest_8cpp" ],
     [ "DuelEndCombatTest.cpp", "d6/dc1/DuelEndCombatTest_8cpp.html", "d6/dc1/DuelEndCombatTest_8cpp" ],
     [ "DuelValidationTest.cpp", "dd/d04/DuelValidationTest_8cpp.html", "dd/d04/DuelValidationTest_8cpp" ],
     [ "MeleeRageGainTest.cpp", "d7/da8/MeleeRageGainTest_8cpp.html", "d7/da8/MeleeRageGainTest_8cpp" ],

@@ -118,9 +118,11 @@ $(document).ready(function(){initNavTree('d6/da4/QuestQueryResponseTest_8cpp.htm
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -129,10 +131,154 @@ $(document).ready(function(){initNavTree('d6/da4/QuestQueryResponseTest_8cpp.htm
 Functions</h2></td></tr>
 <tr class="memitem:a83a270208d18f97d3741a0c5b5d31b8f" id="r_a83a270208d18f97d3741a0c5b5d31b8f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da4/QuestQueryResponseTest_8cpp.html#a83a270208d18f97d3741a0c5b5d31b8f">TEST_F</a> (QuestQueryResponseTest, SendsItemDropQuantities)</td></tr>
 <tr class="separator:a83a270208d18f97d3741a0c5b5d31b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef66a85c05a86a0a37144e63358b9a6f" id="r_aef66a85c05a86a0a37144e63358b9a6f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da4/QuestQueryResponseTest_8cpp.html#aef66a85c05a86a0a37144e63358b9a6f">TEST_F</a> (QuestQueryResponseTest, KeepsTrackerItemAndObjectiveTextFlags)</td></tr>
+<tr class="separator:aef66a85c05a86a0a37144e63358b9a6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51ccd018a0593cee4740ae62fe5d6391" id="r_a51ccd018a0593cee4740ae62fe5d6391"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da4/QuestQueryResponseTest_8cpp.html#a51ccd018a0593cee4740ae62fe5d6391">TEST_F</a> (QuestQueryResponseTest, RepliesToUnknownQuestQueryWithEmptyRecord)</td></tr>
+<tr class="separator:a51ccd018a0593cee4740ae62fe5d6391"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dc188ba52b245203a9df3b3526e40e2" id="r_a6dc188ba52b245203a9df3b3526e40e2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da4/QuestQueryResponseTest_8cpp.html#a6dc188ba52b245203a9df3b3526e40e2">TEST_F</a> (QuestQueryResponseTest, SendsReputationMask)</td></tr>
+<tr class="separator:a6dc188ba52b245203a9df3b3526e40e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="aef66a85c05a86a0a37144e63358b9a6f" name="aef66a85c05a86a0a37144e63358b9a6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef66a85c05a86a0a37144e63358b9a6f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">QuestQueryResponseTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">KeepsTrackerItemAndObjectiveTextFlags&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  194</span>{</div>
+<div class="line"><span class="lineno">  195</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = CreateTestPlayer(9202, <span class="stringliteral">&quot;Questflags&quot;</span>);</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>    <a class="code hl_class" href="../../d1/d4f/classQuest.html">Quest</a> trackerQuest = MakeQuest();</div>
+<div class="line"><span class="lineno">  198</span>    trackerQuest.<a class="code hl_function" href="../../d1/d4f/classQuest.html#ae7c01e06f1111dc8d8d982bd9a5958d0">SetFlag</a>(0x2108A);</div>
+<div class="line"><span class="lineno">  199</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;trackerQuest);</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_class" href="../../d1/d4f/classQuest.html">Quest</a> objTextQuest = MakeQuest();</div>
+<div class="line"><span class="lineno">  202</span>    objTextQuest.<a class="code hl_function" href="../../d1/d4f/classQuest.html#ae7c01e06f1111dc8d8d982bd9a5958d0">SetFlag</a>(0x4000C);</div>
+<div class="line"><span class="lineno">  203</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;objTextQuest);</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>    <a class="code hl_class" href="../../d1/d4f/classQuest.html">Quest</a> mixedQuest = MakeQuest();</div>
+<div class="line"><span class="lineno">  206</span>    mixedQuest.<a class="code hl_function" href="../../d1/d4f/classQuest.html#ae7c01e06f1111dc8d8d982bd9a5958d0">SetFlag</a>(<a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caad03215b00fda5ef5b3a3b55d0181582">QUEST_FLAGS_SHARABLE</a> | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47cadef159ece479025cc836ab3d7669d3de">QUEST_FLAGS_AUTOCOMPLETE</a> | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47ca6080b447633f803d20f393db3c4664c5">QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER</a></div>
+<div class="line"><span class="lineno">  207</span>        | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caf59321e9f829b067cac1226dc68d610f">QUEST_FLAGS_OBJ_TEXT</a> | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47ca6f96ed412e49f476cfc660a4b13fb22d">QUEST_FLAGS_AUTO_ACCEPT</a>);</div>
+<div class="line"><span class="lineno">  208</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;mixedQuest);</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>    ASSERT_EQ(QuestQueryPacketCapture::Sent.size(), 3u);</div>
+<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(ReadUInt32At(QuestQueryPacketCapture::Sent[0], QUEST_QUERY_FLAGS_OFFSET), 0x2108Au);</div>
+<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(ReadUInt32At(QuestQueryPacketCapture::Sent[1], QUEST_QUERY_FLAGS_OFFSET), 0x4000Cu);</div>
+<div class="line"><span class="lineno">  213</span>    EXPECT_EQ(ReadUInt32At(QuestQueryPacketCapture::Sent[2], QUEST_QUERY_FLAGS_OFFSET),</div>
+<div class="line"><span class="lineno">  214</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caad03215b00fda5ef5b3a3b55d0181582">QUEST_FLAGS_SHARABLE</a> | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47ca6080b447633f803d20f393db3c4664c5">QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER</a> | <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caf59321e9f829b067cac1226dc68d610f">QUEST_FLAGS_OBJ_TEXT</a>));</div>
+<div class="line"><span class="lineno">  215</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a881ebe30fbf0f088d54bfa959cefe47ca6080b447633f803d20f393db3c4664c5"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47ca6080b447633f803d20f393db3c4664c5">QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER</a></div><div class="ttdeci">@ QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER</div><div class="ttdef"><b>Definition</b> QuestDef.h:149</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a881ebe30fbf0f088d54bfa959cefe47ca6f96ed412e49f476cfc660a4b13fb22d"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47ca6f96ed412e49f476cfc660a4b13fb22d">QUEST_FLAGS_AUTO_ACCEPT</a></div><div class="ttdeci">@ QUEST_FLAGS_AUTO_ACCEPT</div><div class="ttdef"><b>Definition</b> QuestDef.h:151</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a881ebe30fbf0f088d54bfa959cefe47caad03215b00fda5ef5b3a3b55d0181582"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caad03215b00fda5ef5b3a3b55d0181582">QUEST_FLAGS_SHARABLE</a></div><div class="ttdeci">@ QUEST_FLAGS_SHARABLE</div><div class="ttdef"><b>Definition</b> QuestDef.h:135</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a881ebe30fbf0f088d54bfa959cefe47cadef159ece479025cc836ab3d7669d3de"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47cadef159ece479025cc836ab3d7669d3de">QUEST_FLAGS_AUTOCOMPLETE</a></div><div class="ttdeci">@ QUEST_FLAGS_AUTOCOMPLETE</div><div class="ttdef"><b>Definition</b> QuestDef.h:148</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a881ebe30fbf0f088d54bfa959cefe47caf59321e9f829b067cac1226dc68d610f"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a881ebe30fbf0f088d54bfa959cefe47caf59321e9f829b067cac1226dc68d610f">QUEST_FLAGS_OBJ_TEXT</a></div><div class="ttdeci">@ QUEST_FLAGS_OBJ_TEXT</div><div class="ttdef"><b>Definition</b> QuestDef.h:150</div></div>
+<div class="ttc" id="aclassPlayerMenu_html_a950ed922c39040db8a1fe16588c7c65a"><div class="ttname"><a href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">PlayerMenu::SendQuestQueryResponse</a></div><div class="ttdeci">void SendQuestQueryResponse(Quest const *quest) const</div><div class="ttdef"><b>Definition</b> GossipDef.cpp:504</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1072</div></div>
+<div class="ttc" id="aclassPlayer_html_af9651858db4302e3dff8ec5bff131f72"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">Player::PlayerTalkClass</a></div><div class="ttdeci">PlayerMenu * PlayerTalkClass</div><div class="ttdef"><b>Definition</b> Player.h:2327</div></div>
+<div class="ttc" id="aclassQuest_html"><div class="ttname"><a href="../../d1/d4f/classQuest.html">Quest</a></div><div class="ttdef"><b>Definition</b> QuestDef.h:211</div></div>
+<div class="ttc" id="aclassQuest_html_ae7c01e06f1111dc8d8d982bd9a5958d0"><div class="ttname"><a href="../../d1/d4f/classQuest.html#ae7c01e06f1111dc8d8d982bd9a5958d0">Quest::SetFlag</a></div><div class="ttdeci">void SetFlag(uint32 flag)</div><div class="ttdef"><b>Definition</b> QuestDef.h:223</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l02327">Player::PlayerTalkClass</a>, <a class="el" href="../../#l00151">QUEST_FLAGS_AUTO_ACCEPT</a>, <a class="el" href="../../#l00148">QUEST_FLAGS_AUTOCOMPLETE</a>, <a class="el" href="../../#l00149">QUEST_FLAGS_DISPLAY_ITEM_IN_TRACKER</a>, <a class="el" href="../../#l00150">QUEST_FLAGS_OBJ_TEXT</a>, <a class="el" href="../../#l00135">QUEST_FLAGS_SHARABLE</a>, <a class="el" href="../../#l00504">PlayerMenu::SendQuestQueryResponse()</a>, and <a class="el" href="../../#l00223">Quest::SetFlag()</a>.</p>
+
+</div>
+</div>
+<a id="a51ccd018a0593cee4740ae62fe5d6391" name="a51ccd018a0593cee4740ae62fe5d6391"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51ccd018a0593cee4740ae62fe5d6391">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">QuestQueryResponseTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RepliesToUnknownQuestQueryWithEmptyRecord&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  220</span>{</div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = CreateTestPlayer(9204, <span class="stringliteral">&quot;Questunk&quot;</span>);</div>
+<div class="line"><span class="lineno">  222</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> unknownQuestId = 999999;</div>
+<div class="line"><span class="lineno">  223</span> </div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recv(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0e6fe08e62a105a86df400e8daa8eba0">CMSG_QUEST_QUERY</a>, <span class="keyword">sizeof</span>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>));</div>
+<div class="line"><span class="lineno">  225</span>    recv &lt;&lt; unknownQuestId;</div>
+<div class="line"><span class="lineno">  226</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a59345aa8c375d146d252f98a384c2f76">HandleQuestQueryOpcode</a>(recv);</div>
+<div class="line"><span class="lineno">  227</span> </div>
+<div class="line"><span class="lineno">  228</span>    ASSERT_EQ(QuestQueryPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  229</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = QuestQueryPacketCapture::Sent[0];</div>
+<div class="line"><span class="lineno">  230</span>    ASSERT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>(), EMPTY_QUEST_QUERY_SIZE);</div>
+<div class="line"><span class="lineno">  231</span> </div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), unknownQuestId);</div>
+<div class="line"><span class="lineno">  233</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 1; i &lt; 65; ++i)</div>
+<div class="line"><span class="lineno">  234</span>        EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 5; ++i)</div>
+<div class="line"><span class="lineno">  237</span>    {</div>
+<div class="line"><span class="lineno">  238</span>        std::string text;</div>
+<div class="line"><span class="lineno">  239</span>        packet &gt;&gt; text;</div>
+<div class="line"><span class="lineno">  240</span>        EXPECT_TRUE(text.empty());</div>
+<div class="line"><span class="lineno">  241</span>    }</div>
+<div class="line"><span class="lineno">  242</span> </div>
+<div class="line"><span class="lineno">  243</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../d2/d27/QuestDef_8h.html#a7dab6182ee1bbabf205ed30f9c2d6c8b">QUEST_OBJECTIVES_COUNT</a> * 4 + <a class="code hl_define" href="../../d2/d27/QuestDef_8h.html#a5b538720bd7de8c4468dc6d21b412f10">QUEST_ITEM_OBJECTIVES_COUNT</a> * 2; ++i)</div>
+<div class="line"><span class="lineno">  244</span>        EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  245</span> </div>
+<div class="line"><span class="lineno">  246</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_define" href="../../d2/d27/QuestDef_8h.html#a7dab6182ee1bbabf205ed30f9c2d6c8b">QUEST_OBJECTIVES_COUNT</a>; ++i)</div>
+<div class="line"><span class="lineno">  247</span>    {</div>
+<div class="line"><span class="lineno">  248</span>        std::string objectiveText;</div>
+<div class="line"><span class="lineno">  249</span>        packet &gt;&gt; objectiveText;</div>
+<div class="line"><span class="lineno">  250</span>        EXPECT_TRUE(objectiveText.empty());</div>
+<div class="line"><span class="lineno">  251</span>    }</div>
+<div class="line"><span class="lineno">  252</span> </div>
+<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">rpos</a>(), packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">size</a>());</div>
+<div class="line"><span class="lineno">  254</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a5b538720bd7de8c4468dc6d21b412f10"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a5b538720bd7de8c4468dc6d21b412f10">QUEST_ITEM_OBJECTIVES_COUNT</a></div><div class="ttdeci">#define QUEST_ITEM_OBJECTIVES_COUNT</div><div class="ttdef"><b>Definition</b> QuestDef.h:36</div></div>
+<div class="ttc" id="aQuestDef_8h_html_a7dab6182ee1bbabf205ed30f9c2d6c8b"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a7dab6182ee1bbabf205ed30f9c2d6c8b">QUEST_OBJECTIVES_COUNT</a></div><div class="ttdeci">#define QUEST_OBJECTIVES_COUNT</div><div class="ttdef"><b>Definition</b> QuestDef.h:35</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a0be375370879a95ef6ec68cc8916ab61"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a0be375370879a95ef6ec68cc8916ab61">ByteBuffer::size</a></div><div class="ttdeci">std::size_t size() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:444</div></div>
+<div class="ttc" id="aclassByteBuffer_html_a7077cbe8c1b3983a4f3faa4b1f61af29"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a7077cbe8c1b3983a4f3faa4b1f61af29">ByteBuffer::rpos</a></div><div class="ttdeci">std::size_t rpos() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:317</div></div>
+<div class="ttc" id="aclassByteBuffer_html_afab3484e1af821859f16b7bdacf2af9c"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">ByteBuffer::read</a></div><div class="ttdeci">T read()</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:351</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2056</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="aclassWorldSession_html_a59345aa8c375d146d252f98a384c2f76"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a59345aa8c375d146d252f98a384c2f76">WorldSession::HandleQuestQueryOpcode</a></div><div class="ttdeci">void HandleQuestQueryOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> QuestHandler.cpp:257</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba0e6fe08e62a105a86df400e8daa8eba0"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba0e6fe08e62a105a86df400e8daa8eba0">CMSG_QUEST_QUERY</a></div><div class="ttdeci">@ CMSG_QUEST_QUERY</div><div class="ttdef"><b>Definition</b> Opcodes.h:122</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00122">CMSG_QUEST_QUERY</a>, <a class="el" href="../../#l02056">Player::GetSession()</a>, <a class="el" href="../../#l00257">WorldSession::HandleQuestQueryOpcode()</a>, <a class="el" href="../../#l00036">QUEST_ITEM_OBJECTIVES_COUNT</a>, <a class="el" href="../../#l00035">QUEST_OBJECTIVES_COUNT</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00317">ByteBuffer::rpos()</a>, and <a class="el" href="../../#l00444">ByteBuffer::size()</a>.</p>
+
+</div>
+</div>
 <a id="a83a270208d18f97d3741a0c5b5d31b8f" name="a83a270208d18f97d3741a0c5b5d31b8f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a83a270208d18f97d3741a0c5b5d31b8f">&#9670;&#160;</a></span>TEST_F()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a83a270208d18f97d3741a0c5b5d31b8f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -156,47 +302,89 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
-<div class="line"><span class="lineno">  122</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = CreateTestPlayer(9201, <span class="stringliteral">&quot;Questquery&quot;</span>);</div>
-<div class="line"><span class="lineno">  123</span> </div>
-<div class="line"><span class="lineno">  124</span>    <span class="comment">// NULL fields: an empty quest</span></div>
-<div class="line"><span class="lineno">  125</span>    std::vector&lt;::Field&gt; fields(QUEST_TEMPLATE_FIELDS);</div>
-<div class="line"><span class="lineno">  126</span>    <a class="code hl_class" href="../../d1/d4f/classQuest.html">Quest</a> quest(fields.data());</div>
-<div class="line"><span class="lineno">  127</span>    quest.RequiredNpcOrGo[0] = 2152;</div>
-<div class="line"><span class="lineno">  128</span>    quest.RequiredNpcOrGoCount[0] = 7;</div>
-<div class="line"><span class="lineno">  129</span>    quest.ItemDrop[0] = 8049;</div>
-<div class="line"><span class="lineno">  130</span>    quest.ItemDropQuantity[0] = 1;</div>
-<div class="line"><span class="lineno">  131</span>    quest.ItemDrop[2] = 5165;</div>
-<div class="line"><span class="lineno">  132</span>    quest.ItemDropQuantity[2] = 3;</div>
-<div class="line"><span class="lineno">  133</span>    quest.RequiredItemId[0] = 8050;</div>
-<div class="line"><span class="lineno">  134</span>    quest.RequiredItemCount[0] = 1;</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;quest);</div>
-<div class="line"><span class="lineno">  137</span> </div>
-<div class="line"><span class="lineno">  138</span>    ASSERT_EQ(QuestQueryPacketCapture::Sent.size(), 1u);</div>
-<div class="line"><span class="lineno">  139</span>    QuestQueryObjectives read = ReadQuestQueryObjectives(QuestQueryPacketCapture::Sent[0]);</div>
-<div class="line"><span class="lineno">  140</span>    EXPECT_TRUE(read.ReadToEnd);</div>
-<div class="line"><span class="lineno">  141</span> </div>
-<div class="line"><span class="lineno">  142</span>    EXPECT_EQ(read.Objectives[0].NpcOrGo, 2152u);</div>
-<div class="line"><span class="lineno">  143</span>    EXPECT_EQ(read.Objectives[0].NpcOrGoCount, 7u);</div>
-<div class="line"><span class="lineno">  144</span>    EXPECT_EQ(read.Objectives[0].ItemDrop, 8049u);</div>
-<div class="line"><span class="lineno">  145</span>    EXPECT_EQ(read.Objectives[0].ItemDropCount, 1u);</div>
-<div class="line"><span class="lineno">  146</span>    EXPECT_EQ(read.Objectives[1].ItemDrop, 0u);</div>
-<div class="line"><span class="lineno">  147</span>    EXPECT_EQ(read.Objectives[1].ItemDropCount, 0u);</div>
-<div class="line"><span class="lineno">  148</span>    EXPECT_EQ(read.Objectives[2].ItemDrop, 5165u);</div>
-<div class="line"><span class="lineno">  149</span>    EXPECT_EQ(read.Objectives[2].ItemDropCount, 3u);</div>
-<div class="line"><span class="lineno">  150</span>    EXPECT_EQ(read.Objectives[3].ItemDrop, 0u);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(read.Objectives[3].ItemDropCount, 0u);</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>    EXPECT_EQ(read.RequiredItems[0], 8050u);</div>
-<div class="line"><span class="lineno">  154</span>    EXPECT_EQ(read.RequiredItems[1], 1u);</div>
-<div class="line"><span class="lineno">  155</span>}</div>
-<div class="ttc" id="aclassPlayerMenu_html_a950ed922c39040db8a1fe16588c7c65a"><div class="ttname"><a href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">PlayerMenu::SendQuestQueryResponse</a></div><div class="ttdeci">void SendQuestQueryResponse(Quest const *quest) const</div><div class="ttdef"><b>Definition</b> GossipDef.cpp:503</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1070</div></div>
-<div class="ttc" id="aclassPlayer_html_af9651858db4302e3dff8ec5bff131f72"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">Player::PlayerTalkClass</a></div><div class="ttdeci">PlayerMenu * PlayerTalkClass</div><div class="ttdef"><b>Definition</b> Player.h:2308</div></div>
-<div class="ttc" id="aclassQuest_html"><div class="ttname"><a href="../../d1/d4f/classQuest.html">Quest</a></div><div class="ttdef"><b>Definition</b> QuestDef.h:211</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>{</div>
+<div class="line"><span class="lineno">  158</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = CreateTestPlayer(9201, <span class="stringliteral">&quot;Questquery&quot;</span>);</div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../d1/d4f/classQuest.html">Quest</a> quest = MakeQuest();</div>
+<div class="line"><span class="lineno">  161</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a136c35d22865c4d7a8199f754977c768">RequiredNpcOrGo</a>[0] = 2152;</div>
+<div class="line"><span class="lineno">  162</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a26795fa9c5daf20043c08171c75672c9">RequiredNpcOrGoCount</a>[0] = 7;</div>
+<div class="line"><span class="lineno">  163</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a5f22941fdb30fd269c0cf7ddab97e918">ItemDrop</a>[0] = 8049;</div>
+<div class="line"><span class="lineno">  164</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a05de2206c2a4c7761851f87c81842ace">ItemDropQuantity</a>[0] = 1;</div>
+<div class="line"><span class="lineno">  165</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a5f22941fdb30fd269c0cf7ddab97e918">ItemDrop</a>[2] = 5165;</div>
+<div class="line"><span class="lineno">  166</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#a05de2206c2a4c7761851f87c81842ace">ItemDropQuantity</a>[2] = 3;</div>
+<div class="line"><span class="lineno">  167</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#abff147587981d28f9e8034031696a91d">RequiredItemId</a>[0] = 8050;</div>
+<div class="line"><span class="lineno">  168</span>    quest.<a class="code hl_variable" href="../../d1/d4f/classQuest.html#aaacce83fe56a29eee3663836d784c4bb">RequiredItemCount</a>[0] = 1;</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;quest);</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>    ASSERT_EQ(QuestQueryPacketCapture::Sent.size(), 1u);</div>
+<div class="line"><span class="lineno">  173</span>    QuestQueryObjectives read = ReadQuestQueryObjectives(QuestQueryPacketCapture::Sent[0]);</div>
+<div class="line"><span class="lineno">  174</span>    EXPECT_TRUE(read.ReadToEnd);</div>
+<div class="line"><span class="lineno">  175</span> </div>
+<div class="line"><span class="lineno">  176</span>    EXPECT_EQ(read.Objectives[0].NpcOrGo, 2152u);</div>
+<div class="line"><span class="lineno">  177</span>    EXPECT_EQ(read.Objectives[0].NpcOrGoCount, 7u);</div>
+<div class="line"><span class="lineno">  178</span>    EXPECT_EQ(read.Objectives[0].ItemDrop, 8049u);</div>
+<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(read.Objectives[0].ItemDropCount, 1u);</div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(read.Objectives[1].ItemDrop, 0u);</div>
+<div class="line"><span class="lineno">  181</span>    EXPECT_EQ(read.Objectives[1].ItemDropCount, 0u);</div>
+<div class="line"><span class="lineno">  182</span>    EXPECT_EQ(read.Objectives[2].ItemDrop, 5165u);</div>
+<div class="line"><span class="lineno">  183</span>    EXPECT_EQ(read.Objectives[2].ItemDropCount, 3u);</div>
+<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(read.Objectives[3].ItemDrop, 0u);</div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(read.Objectives[3].ItemDropCount, 0u);</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>    EXPECT_EQ(read.RequiredItems[0], 8050u);</div>
+<div class="line"><span class="lineno">  188</span>    EXPECT_EQ(read.RequiredItems[1], 1u);</div>
+<div class="line"><span class="lineno">  189</span>}</div>
+<div class="ttc" id="aclassQuest_html_a05de2206c2a4c7761851f87c81842ace"><div class="ttname"><a href="../../d1/d4f/classQuest.html#a05de2206c2a4c7761851f87c81842ace">Quest::ItemDropQuantity</a></div><div class="ttdeci">uint32 ItemDropQuantity[QUEST_SOURCE_ITEM_IDS_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:306</div></div>
+<div class="ttc" id="aclassQuest_html_a136c35d22865c4d7a8199f754977c768"><div class="ttname"><a href="../../d1/d4f/classQuest.html#a136c35d22865c4d7a8199f754977c768">Quest::RequiredNpcOrGo</a></div><div class="ttdeci">int32 RequiredNpcOrGo[QUEST_OBJECTIVES_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:307</div></div>
+<div class="ttc" id="aclassQuest_html_a26795fa9c5daf20043c08171c75672c9"><div class="ttname"><a href="../../d1/d4f/classQuest.html#a26795fa9c5daf20043c08171c75672c9">Quest::RequiredNpcOrGoCount</a></div><div class="ttdeci">uint32 RequiredNpcOrGoCount[QUEST_OBJECTIVES_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:308</div></div>
+<div class="ttc" id="aclassQuest_html_a5f22941fdb30fd269c0cf7ddab97e918"><div class="ttname"><a href="../../d1/d4f/classQuest.html#a5f22941fdb30fd269c0cf7ddab97e918">Quest::ItemDrop</a></div><div class="ttdeci">uint32 ItemDrop[QUEST_SOURCE_ITEM_IDS_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:305</div></div>
+<div class="ttc" id="aclassQuest_html_aaacce83fe56a29eee3663836d784c4bb"><div class="ttname"><a href="../../d1/d4f/classQuest.html#aaacce83fe56a29eee3663836d784c4bb">Quest::RequiredItemCount</a></div><div class="ttdeci">uint32 RequiredItemCount[QUEST_ITEM_OBJECTIVES_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:304</div></div>
+<div class="ttc" id="aclassQuest_html_abff147587981d28f9e8034031696a91d"><div class="ttname"><a href="../../d1/d4f/classQuest.html#abff147587981d28f9e8034031696a91d">Quest::RequiredItemId</a></div><div class="ttdeci">uint32 RequiredItemId[QUEST_ITEM_OBJECTIVES_COUNT]</div><div class="ttdef"><b>Definition</b> QuestDef.h:303</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00304">Quest::ItemDrop</a>, <a class="el" href="../../#l00305">Quest::ItemDropQuantity</a>, <a class="el" href="../../#l02308">Player::PlayerTalkClass</a>, <a class="el" href="../../#l00303">Quest::RequiredItemCount</a>, <a class="el" href="../../#l00302">Quest::RequiredItemId</a>, <a class="el" href="../../#l00306">Quest::RequiredNpcOrGo</a>, <a class="el" href="../../#l00307">Quest::RequiredNpcOrGoCount</a>, and <a class="el" href="../../#l00503">PlayerMenu::SendQuestQueryResponse()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00305">Quest::ItemDrop</a>, <a class="el" href="../../#l00306">Quest::ItemDropQuantity</a>, <a class="el" href="../../#l02327">Player::PlayerTalkClass</a>, <a class="el" href="../../#l00304">Quest::RequiredItemCount</a>, <a class="el" href="../../#l00303">Quest::RequiredItemId</a>, <a class="el" href="../../#l00307">Quest::RequiredNpcOrGo</a>, <a class="el" href="../../#l00308">Quest::RequiredNpcOrGoCount</a>, and <a class="el" href="../../#l00504">PlayerMenu::SendQuestQueryResponse()</a>.</p>
+
+</div>
+</div>
+<a id="a6dc188ba52b245203a9df3b3526e40e2" name="a6dc188ba52b245203a9df3b3526e40e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dc188ba52b245203a9df3b3526e40e2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">QuestQueryResponseTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SendsReputationMask&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  258</span>{</div>
+<div class="line"><span class="lineno">  259</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = CreateTestPlayer(9201, <span class="stringliteral">&quot;Questquery&quot;</span>);</div>
+<div class="line"><span class="lineno">  260</span> </div>
+<div class="line"><span class="lineno">  261</span>    ReputationMaskQuest unmarked(0);</div>
+<div class="line"><span class="lineno">  262</span>    ReputationMaskQuest marked(0b101);</div>
+<div class="line"><span class="lineno">  263</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;unmarked);</div>
+<div class="line"><span class="lineno">  264</span>    player-&gt;<a class="code hl_variable" href="../../d2/d4b/classPlayer.html#af9651858db4302e3dff8ec5bff131f72">PlayerTalkClass</a>-&gt;<a class="code hl_function" href="../../d7/dd6/classPlayerMenu.html#a950ed922c39040db8a1fe16588c7c65a">SendQuestQueryResponse</a>(&amp;marked);</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>    ASSERT_EQ(QuestQueryPacketCapture::Sent.size(), 2u);</div>
+<div class="line"><span class="lineno">  267</span>    EXPECT_EQ(ReadReputationMask(QuestQueryPacketCapture::Sent[0]), 0u);</div>
+<div class="line"><span class="lineno">  268</span>    EXPECT_EQ(ReadReputationMask(QuestQueryPacketCapture::Sent[1]), 0b101u);</div>
+<div class="line"><span class="lineno">  269</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l02327">Player::PlayerTalkClass</a>, and <a class="el" href="../../#l00504">PlayerMenu::SendQuestQueryResponse()</a>.</p>
 
 </div>
 </div>
@@ -206,7 +394,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_9866721590646587eefd18ee795b893a.html">Quests</a></li><li class="navelem"><a class="el" href="../../d6/da4/QuestQueryResponseTest_8cpp.html">QuestQueryResponseTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

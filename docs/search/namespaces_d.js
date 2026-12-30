@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['std_0',['std',['../d8/dcc/namespacestd.html',1,'']]]
+  ['spellbatching_0',['SpellBatching',['../d1/d64/namespaceSpellBatching.html',1,'']]],
+  ['std_1',['std',['../d8/dcc/namespacestd.html',1,'']]]
 ];

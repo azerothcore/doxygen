@@ -197,7 +197,7 @@ Public Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00072">packedData</a>, and <a class="el" href="../../#l00031">UNIT_ACTION_BUTTON_ACTION</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10349">Player::CharmSpellInitialize()</a>, <a class="el" href="../../#l02440">Pet::GenerateActionBarData()</a>, <a class="el" href="../../#l00317">Creature::GetPetAutoSpellOnPos()</a>, <a class="el" href="../../#l01060">WorldSession::HandlePetCastSpellOpcode()</a>, <a class="el" href="../../#l00728">WorldSession::HandlePetSetAction()</a>, <a class="el" href="../../#l02557">SavePetAutocast()</a>, <a class="el" href="../../#l00257">CharmInfo::SetSpellAutocast()</a>, <a class="el" href="../../#l01092">TEST_F()</a>, and <a class="el" href="../../#l00196">CharmInfo::ToggleCreatureAutocast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10423">Player::CharmSpellInitialize()</a>, <a class="el" href="../../#l02424">Pet::GenerateActionBarData()</a>, <a class="el" href="../../#l00319">Creature::GetPetAutoSpellOnPos()</a>, <a class="el" href="../../#l01076">WorldSession::HandlePetCastSpellOpcode()</a>, <a class="el" href="../../#l00746">WorldSession::HandlePetSetAction()</a>, <a class="el" href="../../#l02541">SavePetAutocast()</a>, <a class="el" href="../../#l00261">CharmInfo::SetSpellAutocast()</a>, <a class="el" href="../../#l01092">TEST_F()</a>, and <a class="el" href="../../#l00200">CharmInfo::ToggleCreatureAutocast()</a>.</p>
 
 </div>
 </div>
@@ -229,7 +229,7 @@ Public Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00072">packedData</a>, and <a class="el" href="../../#l00032">UNIT_ACTION_BUTTON_TYPE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02440">Pet::GenerateActionBarData()</a>, <a class="el" href="../../#l00317">Creature::GetPetAutoSpellOnPos()</a>, <a class="el" href="../../#l00728">WorldSession::HandlePetSetAction()</a>, <a class="el" href="../../#l00077">IsActionBarForSpell()</a>, <a class="el" href="../../#l02557">SavePetAutocast()</a>, and <a class="el" href="../../#l01092">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02424">Pet::GenerateActionBarData()</a>, <a class="el" href="../../#l00319">Creature::GetPetAutoSpellOnPos()</a>, <a class="el" href="../../#l00746">WorldSession::HandlePetSetAction()</a>, <a class="el" href="../../#l00077">IsActionBarForSpell()</a>, <a class="el" href="../../#l02541">SavePetAutocast()</a>, and <a class="el" href="../../#l01092">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -257,16 +257,19 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
 <div class="line"><span class="lineno">   79</span>        <a class="code hl_enumeration" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46da">ActiveStates</a> <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> = <a class="code hl_function" href="../../dd/d00/structUnitActionBarEntry.html#a0615e6ad9cf5523d6dc85bd529e65f32">GetType</a>();</div>
-<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">return</span> <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17">ACT_DISABLED</a> || <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a> || <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>;</div>
-<div class="line"><span class="lineno">   81</span>    }</div>
+<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">return</span> <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17">ACT_DISABLED</a> || <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a> || <a class="code hl_enumeration" href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Type</a> == <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a></div>
+<div class="line"><span class="lineno">   81</span>            || (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(Type) &gt;= 8 &amp;&amp; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(Type) &lt; 8 + <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#af3f4a89bfde2856dbf998cc7d89f8c51">MAX_SPELL_CONTROL_BAR</a>);</div>
+<div class="line"><span class="lineno">   82</span>    }</div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a></div><div class="ttdeci">@ ACT_ENABLED</div><div class="ttdef"><b>Definition</b> CharmInfo.h:62</div></div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a></div><div class="ttdeci">@ ACT_PASSIVE</div><div class="ttdef"><b>Definition</b> CharmInfo.h:60</div></div>
+<div class="ttc" id="aCharmInfo_8h_html_af3f4a89bfde2856dbf998cc7d89f8c51"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#af3f4a89bfde2856dbf998cc7d89f8c51">MAX_SPELL_CONTROL_BAR</a></div><div class="ttdeci">#define MAX_SPELL_CONTROL_BAR</div><div class="ttdef"><b>Definition</b> CharmInfo.h:27</div></div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="anamespaceTrainer_html_a636cc62a0635fc1566fb574ebe9941a9"><div class="ttname"><a href="../../d1/d9f/namespaceTrainer.html#a636cc62a0635fc1566fb574ebe9941a9">Trainer::Type</a></div><div class="ttdeci">Type</div><div class="ttdef"><b>Definition</b> Trainer.h:32</div></div>
 <div class="ttc" id="astructUnitActionBarEntry_html_a0615e6ad9cf5523d6dc85bd529e65f32"><div class="ttname"><a href="../../dd/d00/structUnitActionBarEntry.html#a0615e6ad9cf5523d6dc85bd529e65f32">UnitActionBarEntry::GetType</a></div><div class="ttdeci">ActiveStates GetType() const</div><div class="ttdef"><b>Definition</b> CharmInfo.h:75</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00061">ACT_DISABLED</a>, <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00060">ACT_PASSIVE</a>, and <a class="el" href="../../#l00075">GetType()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">ACT_DISABLED</a>, <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00060">ACT_PASSIVE</a>, <a class="el" href="../../#l00075">GetType()</a>, and <a class="el" href="../../#l00027">MAX_SPELL_CONTROL_BAR</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01060">WorldSession::HandlePetCastSpellOpcode()</a>, and <a class="el" href="../../#l00257">CharmInfo::SetSpellAutocast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01076">WorldSession::HandlePetCastSpellOpcode()</a>, and <a class="el" href="../../#l00261">CharmInfo::SetSpellAutocast()</a>.</p>
 
 </div>
 </div>
@@ -293,13 +296,13 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   94</span>    {</div>
-<div class="line"><span class="lineno">   95</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = (<a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> &amp; 0xFF000000) | <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a>(action);</div>
-<div class="line"><span class="lineno">   96</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   95</span>    {</div>
+<div class="line"><span class="lineno">   96</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = (<a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> &amp; 0xFF000000) | <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a>(action);</div>
+<div class="line"><span class="lineno">   97</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00072">packedData</a>, and <a class="el" href="../../#l00031">UNIT_ACTION_BUTTON_ACTION</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00131">CharmInfo::AddSpellToActionBar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00135">CharmInfo::AddSpellToActionBar()</a>.</p>
 
 </div>
 </div>
@@ -336,14 +339,14 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   84</span>    {</div>
-<div class="line"><span class="lineno">   85</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(action, type);</div>
-<div class="line"><span class="lineno">   86</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>    {</div>
+<div class="line"><span class="lineno">   86</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(action, type);</div>
+<div class="line"><span class="lineno">   87</span>    }</div>
 <div class="ttc" id="aCharmInfo_8h_html_aa4580ef0cb84c2cc5983e75cb92e3ed1"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a></div><div class="ttdeci">#define MAKE_UNIT_ACTION_BUTTON(A, T)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:33</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">MAKE_UNIT_ACTION_BUTTON</a>, and <a class="el" href="../../#l00072">packedData</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00098">CharmInfo::InitCharmCreateSpells()</a>, <a class="el" href="../../#l00215">CharmInfo::LoadPetActionBar()</a>, and <a class="el" href="../../#l00124">CharmInfo::SetActionBar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00102">CharmInfo::InitCharmCreateSpells()</a>, <a class="el" href="../../#l00219">CharmInfo::LoadPetActionBar()</a>, and <a class="el" href="../../#l00125">CharmInfo::SetActionBar()</a>.</p>
 
 </div>
 </div>
@@ -370,13 +373,13 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   89</span>    {</div>
-<div class="line"><span class="lineno">   90</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(<a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a>(<a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a>), type);</div>
-<div class="line"><span class="lineno">   91</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>    {</div>
+<div class="line"><span class="lineno">   91</span>        <a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a> = <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(<a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a>(<a class="code hl_variable" href="../../dd/d00/structUnitActionBarEntry.html#aa50957a4c707ce3dbdfd62a75e3cb8eb">packedData</a>), type);</div>
+<div class="line"><span class="lineno">   92</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00033">MAKE_UNIT_ACTION_BUTTON</a>, <a class="el" href="../../#l00072">packedData</a>, and <a class="el" href="../../#l00031">UNIT_ACTION_BUTTON_ACTION</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00257">CharmInfo::SetSpellAutocast()</a>, and <a class="el" href="../../#l00196">CharmInfo::ToggleCreatureAutocast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00261">CharmInfo::SetSpellAutocast()</a>, and <a class="el" href="../../#l00200">CharmInfo::ToggleCreatureAutocast()</a>.</p>
 
 </div>
 </div>
@@ -393,7 +396,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l10349">Player::CharmSpellInitialize()</a>, <a class="el" href="../../#l00076">GetAction()</a>, <a class="el" href="../../#l00075">GetType()</a>, <a class="el" href="../../#l00093">SetAction()</a>, <a class="el" href="../../#l00083">SetActionAndType()</a>, and <a class="el" href="../../#l00088">SetType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10423">Player::CharmSpellInitialize()</a>, <a class="el" href="../../#l00076">GetAction()</a>, <a class="el" href="../../#l00075">GetType()</a>, <a class="el" href="../../#l00094">SetAction()</a>, <a class="el" href="../../#l00084">SetActionAndType()</a>, and <a class="el" href="../../#l00089">SetType()</a>.</p>
 
 </div>
 </div>
@@ -406,7 +409,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/d00/structUnitActionBarEntry.html">UnitActionBarEntry</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:34:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:36:56 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

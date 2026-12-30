@@ -116,6 +116,7 @@ $(document).ready(function(){initNavTree('df/d01/CharmBarTest_8cpp.html','../../
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CharmInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Creature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Object.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
@@ -160,6 +161,12 @@ Functions</h2></td></tr>
 <tr class="separator:afc0d460be3c9ea26b415162a85e87967"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71201120fc151b47d48319cd4d45bafe" id="r_a71201120fc151b47d48319cd4d45bafe"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d01/CharmBarTest_8cpp.html#a71201120fc151b47d48319cd4d45bafe">TEST_F</a> (CharmBarTest, PossessBarCarriesRemainingSummonDuration)</td></tr>
 <tr class="separator:a71201120fc151b47d48319cd4d45bafe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6f54f13d70172bd01d3ba7fa16fa1ec" id="r_ad6f54f13d70172bd01d3ba7fa16fa1ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d01/CharmBarTest_8cpp.html#ad6f54f13d70172bd01d3ba7fa16fa1ec">TEST_F</a> (CharmBarTest, PossessCreateSpellsUsesSlotActionTypesAndSkipsPassives)</td></tr>
+<tr class="separator:ad6f54f13d70172bd01d3ba7fa16fa1ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6fd407166ac31918051c7101777006ca" id="r_a6fd407166ac31918051c7101777006ca"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d01/CharmBarTest_8cpp.html#a6fd407166ac31918051c7101777006ca">TEST_F</a> (CharmBarTest, RemoveCharmedByRestoresPetBarWhenPetRemains)</td></tr>
+<tr class="separator:a6fd407166ac31918051c7101777006ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfc2d20c8e7c8135d92f60a192a63d27" id="r_acfc2d20c8e7c8135d92f60a192a63d27"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d01/CharmBarTest_8cpp.html#acfc2d20c8e7c8135d92f60a192a63d27">TEST_F</a> (CharmBarTest, RemoveCharmedByRestoresGuardianBarWhenGuardianRemains)</td></tr>
+<tr class="separator:acfc2d20c8e7c8135d92f60a192a63d27"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The bar of a possessed or charmed unit. </p>
@@ -168,7 +175,7 @@ Functions</h2></td></tr>
 <p class="definition">Definition in file <a class="el" href="../../">CharmBarTest.cpp</a>.</p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a63fb892f1061c4e886fdad0359a29cba" name="a63fb892f1061c4e886fdad0359a29cba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63fb892f1061c4e886fdad0359a29cba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a63fb892f1061c4e886fdad0359a29cba">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -192,14 +199,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  411</span>{</div>
-<div class="line"><span class="lineno">  412</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  413</span>    Charm-&gt;GetSpellHistory()-&gt;AddCooldown(COOLDOWN_SPELL_ID, 0, <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(COOLDOWN_MS));</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    Controller-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  416</span> </div>
-<div class="line"><span class="lineno">  417</span>    ExpectCooldownOnBar(ReadBar());</div>
-<div class="line"><span class="lineno">  418</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  429</span>{</div>
+<div class="line"><span class="lineno">  430</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  431</span>    Charm-&gt;GetSpellHistory()-&gt;AddCooldown(COOLDOWN_SPELL_ID, 0, <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(COOLDOWN_MS));</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>    Controller-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  434</span> </div>
+<div class="line"><span class="lineno">  435</span>    ExpectCooldownOnBar(ReadBar());</div>
+<div class="line"><span class="lineno">  436</span>}</div>
 <div class="ttc" id="aDuration_8h_html_a1c3834b9e3853535027d58bf21bec81f"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds Milliseconds</div><div class="ttdoc">Milliseconds shorthand typedef.</div><div class="ttdef"><b>Definition</b> Duration.h:27</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a></div><div class="ttdeci">@ UNIT_FIELD_CHARM</div><div class="ttdef"><b>Definition</b> UpdateFields.h:86</div></div>
 </div><!-- fragment -->
@@ -208,7 +215,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="afc0d460be3c9ea26b415162a85e87967" name="afc0d460be3c9ea26b415162a85e87967"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afc0d460be3c9ea26b415162a85e87967">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afc0d460be3c9ea26b415162a85e87967">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -232,25 +239,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  522</span>{</div>
-<div class="line"><span class="lineno">  523</span>    TestCharmGuardian* guardian = SpawnGuardian(90717, TEST_GUARDIAN_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
-<div class="line"><span class="lineno">  524</span>        TEST_SUMMON_DURATION_MS);</div>
-<div class="line"><span class="lineno">  525</span> </div>
-<div class="line"><span class="lineno">  526</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  527</span>    Controller-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  528</span> </div>
-<div class="line"><span class="lineno">  529</span>    Bar <span class="keyword">const</span> timedBar = ReadBar();</div>
-<div class="line"><span class="lineno">  530</span>    EXPECT_EQ(timedBar.Guid, guardian-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  531</span>    EXPECT_EQ(timedBar.Duration, TEST_SUMMON_DURATION_MS);</div>
-<div class="line"><span class="lineno">  532</span> </div>
-<div class="line"><span class="lineno">  533</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148">TempSummonType</a> type : { <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148ae10d0bfbb29fbbfe0e3c50203548d01a">TEMPSUMMON_CORPSE_TIMED_DESPAWN</a>, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a792ae85af0a6c91140415668fdfef99a">TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT</a> })</div>
-<div class="line"><span class="lineno">  534</span>    {</div>
-<div class="line"><span class="lineno">  535</span>        guardian-&gt;SetTempSummonType(type);</div>
-<div class="line"><span class="lineno">  536</span>        CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  537</span>        Controller-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  538</span>        EXPECT_EQ(ReadBar().Duration, 0u);</div>
-<div class="line"><span class="lineno">  539</span>    }</div>
-<div class="line"><span class="lineno">  540</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  540</span>{</div>
+<div class="line"><span class="lineno">  541</span>    TestCharmGuardian* guardian = SpawnGuardian(90717, TEST_GUARDIAN_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
+<div class="line"><span class="lineno">  542</span>        TEST_SUMMON_DURATION_MS);</div>
+<div class="line"><span class="lineno">  543</span> </div>
+<div class="line"><span class="lineno">  544</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  545</span>    Controller-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  546</span> </div>
+<div class="line"><span class="lineno">  547</span>    Bar <span class="keyword">const</span> timedBar = ReadBar();</div>
+<div class="line"><span class="lineno">  548</span>    EXPECT_EQ(timedBar.Guid, guardian-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  549</span>    EXPECT_EQ(timedBar.Duration, TEST_SUMMON_DURATION_MS);</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148">TempSummonType</a> type : { <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148ae10d0bfbb29fbbfe0e3c50203548d01a">TEMPSUMMON_CORPSE_TIMED_DESPAWN</a>, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a792ae85af0a6c91140415668fdfef99a">TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT</a> })</div>
+<div class="line"><span class="lineno">  552</span>    {</div>
+<div class="line"><span class="lineno">  553</span>        guardian-&gt;SetTempSummonType(type);</div>
+<div class="line"><span class="lineno">  554</span>        CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  555</span>        Controller-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  556</span>        EXPECT_EQ(ReadBar().Duration, 0u);</div>
+<div class="line"><span class="lineno">  557</span>    }</div>
+<div class="line"><span class="lineno">  558</span>}</div>
 <div class="ttc" id="aObject_8h_html_a38c6d8d01cbe0c49b035f348f7724148"><div class="ttname"><a href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148">TempSummonType</a></div><div class="ttdeci">TempSummonType</div><div class="ttdef"><b>Definition</b> Object.h:48</div></div>
 <div class="ttc" id="aObject_8h_html_a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2"><div class="ttname"><a href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a></div><div class="ttdeci">@ TEMPSUMMON_TIMED_DESPAWN</div><div class="ttdef"><b>Definition</b> Object.h:51</div></div>
 <div class="ttc" id="aObject_8h_html_a38c6d8d01cbe0c49b035f348f7724148a792ae85af0a6c91140415668fdfef99a"><div class="ttname"><a href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a792ae85af0a6c91140415668fdfef99a">TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT</a></div><div class="ttdeci">@ TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT</div><div class="ttdef"><b>Definition</b> Object.h:52</div></div>
@@ -261,7 +268,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a72ab79838645e76805bcfa66b4b82611" name="a72ab79838645e76805bcfa66b4b82611"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72ab79838645e76805bcfa66b4b82611">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a72ab79838645e76805bcfa66b4b82611">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -285,38 +292,38 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  423</span>{</div>
-<div class="line"><span class="lineno">  424</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* charmed = CreateTestPlayer(90713, <span class="stringliteral">&quot;Charmed&quot;</span>);</div>
-<div class="line"><span class="lineno">  425</span>    ObjectAccessor::AddObject&lt;Player&gt;(charmed);</div>
-<div class="line"><span class="lineno">  426</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac0c368d938ea43adbd1a25bafd369313">InitCharmInfo</a>();</div>
-<div class="line"><span class="lineno">  427</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9e8fa563bc89879d70ca81feaa92f2e7">SetPlayerReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  428</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, charmed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  429</span> </div>
-<div class="line"><span class="lineno">  430</span>    Controller-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  431</span> </div>
-<div class="line"><span class="lineno">  432</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  433</span>    EXPECT_EQ(bar.Guid, charmed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
-<div class="line"><span class="lineno">  434</span>    EXPECT_EQ(bar.ReactState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
-<div class="line"><span class="lineno">  435</span>    EXPECT_EQ(bar.CommandState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
-<div class="line"><span class="lineno">  436</span> </div>
-<div class="line"><span class="lineno">  437</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(charmed);</div>
-<div class="line"><span class="lineno">  438</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  441</span>{</div>
+<div class="line"><span class="lineno">  442</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* charmed = CreateTestPlayer(90713, <span class="stringliteral">&quot;Charmed&quot;</span>);</div>
+<div class="line"><span class="lineno">  443</span>    ObjectAccessor::AddObject&lt;Player&gt;(charmed);</div>
+<div class="line"><span class="lineno">  444</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac0c368d938ea43adbd1a25bafd369313">InitCharmInfo</a>();</div>
+<div class="line"><span class="lineno">  445</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9e8fa563bc89879d70ca81feaa92f2e7">SetPlayerReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  446</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, charmed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  447</span> </div>
+<div class="line"><span class="lineno">  448</span>    Controller-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  449</span> </div>
+<div class="line"><span class="lineno">  450</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  451</span>    EXPECT_EQ(bar.Guid, charmed-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_EQ(bar.ReactState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
+<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(bar.CommandState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>    ObjectAccessor::RemoveObject&lt;Player&gt;(charmed);</div>
+<div class="line"><span class="lineno">  456</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a></div><div class="ttdeci">@ REACT_DEFENSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:586</div></div>
-<div class="ttc" id="aUnit_8h_html_af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a></div><div class="ttdeci">@ COMMAND_FOLLOW</div><div class="ttdef"><b>Definition</b> Unit.h:593</div></div>
+<div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a></div><div class="ttdeci">@ REACT_DEFENSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:605</div></div>
+<div class="ttc" id="aUnit_8h_html_af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a></div><div class="ttdeci">@ COMMAND_FOLLOW</div><div class="ttdef"><b>Definition</b> Unit.h:612</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a65626f4640cb4f79c66ce9d5dda8ab27"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">ObjectGuid::GetRawValue</a></div><div class="ttdeci">uint64 GetRawValue() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:148</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
-<div class="ttc" id="aclassUnit_html_a66f99d0d7cdf9c7013788fe6265a5c3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">Unit::GetCharmInfo</a></div><div class="ttdeci">CharmInfo * GetCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.h:1340</div></div>
-<div class="ttc" id="aclassUnit_html_ac0c368d938ea43adbd1a25bafd369313"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac0c368d938ea43adbd1a25bafd369313">Unit::InitCharmInfo</a></div><div class="ttdeci">CharmInfo * InitCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.cpp:13215</div></div>
-<div class="ttc" id="astructCharmInfo_html_a9e8fa563bc89879d70ca81feaa92f2e7"><div class="ttname"><a href="../../dd/d80/structCharmInfo.html#a9e8fa563bc89879d70ca81feaa92f2e7">CharmInfo::SetPlayerReactState</a></div><div class="ttdeci">void SetPlayerReactState(ReactStates s)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:155</div></div>
+<div class="ttc" id="aclassUnit_html_a66f99d0d7cdf9c7013788fe6265a5c3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">Unit::GetCharmInfo</a></div><div class="ttdeci">CharmInfo * GetCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.h:1364</div></div>
+<div class="ttc" id="aclassUnit_html_ac0c368d938ea43adbd1a25bafd369313"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac0c368d938ea43adbd1a25bafd369313">Unit::InitCharmInfo</a></div><div class="ttdeci">CharmInfo * InitCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.cpp:13368</div></div>
+<div class="ttc" id="astructCharmInfo_html_a9e8fa563bc89879d70ca81feaa92f2e7"><div class="ttname"><a href="../../dd/d80/structCharmInfo.html#a9e8fa563bc89879d70ca81feaa92f2e7">CharmInfo::SetPlayerReactState</a></div><div class="ttdeci">void SetPlayerReactState(ReactStates s)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:156</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00593">COMMAND_FOLLOW</a>, <a class="el" href="../../#l01340">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00148">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l13215">Unit::InitCharmInfo()</a>, <a class="el" href="../../#l00586">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00155">CharmInfo::SetPlayerReactState()</a>, and <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00612">COMMAND_FOLLOW</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00148">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l13368">Unit::InitCharmInfo()</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00156">CharmInfo::SetPlayerReactState()</a>, and <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
 
 </div>
 </div>
 <a id="a061b38fe9b97cbd0e0c60ec6070bc839" name="a061b38fe9b97cbd0e0c60ec6070bc839"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a061b38fe9b97cbd0e0c60ec6070bc839">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a061b38fe9b97cbd0e0c60ec6070bc839">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -340,52 +347,52 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  491</span>{</div>
-<div class="line"><span class="lineno">  492</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* autoSpell = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_AUTOCAST_SPELL_ID).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
-<div class="line"><span class="lineno">  493</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* noAutoSpell = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_NO_AUTOCAST_SPELL_ID)</div>
-<div class="line"><span class="lineno">  494</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ad72634aed9f5bc6b5b577159a88767db">WithAttributesEx</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a638f8f550e23b2e3180b481bb3f38076a8ab72d1704c20a07952a6b1cdc329473">SPELL_ATTR1_NO_AUTOCAST_AI</a>).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
-<div class="line"><span class="lineno">  495</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_AUTOCAST_SPELL_ID, autoSpell);</div>
-<div class="line"><span class="lineno">  496</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_NO_AUTOCAST_SPELL_ID, noAutoSpell);</div>
-<div class="line"><span class="lineno">  497</span> </div>
-<div class="line"><span class="lineno">  498</span>    Charm-&gt;m_spells[0] = TEST_AUTOCAST_SPELL_ID;</div>
-<div class="line"><span class="lineno">  499</span>    Charm-&gt;m_spells[1] = TEST_NO_AUTOCAST_SPELL_ID;</div>
-<div class="line"><span class="lineno">  500</span>    Charm-&gt;GetCharmInfo()-&gt;InitCharmCreateSpells();</div>
-<div class="line"><span class="lineno">  501</span> </div>
-<div class="line"><span class="lineno">  502</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetCharmSpell(0)-&gt;GetType()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
-<div class="line"><span class="lineno">  503</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetCharmSpell(1)-&gt;GetType()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
-<div class="line"><span class="lineno">  504</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9">ACTION_BAR_INDEX_PET_SPELL_START</a>)-&gt;GetType()),</div>
-<div class="line"><span class="lineno">  505</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
-<div class="line"><span class="lineno">  506</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9">ACTION_BAR_INDEX_PET_SPELL_START</a> + 1)-&gt;GetType()),</div>
-<div class="line"><span class="lineno">  507</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
-<div class="line"><span class="lineno">  508</span> </div>
-<div class="line"><span class="lineno">  509</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  510</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  511</span>    Controller-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  512</span> </div>
-<div class="line"><span class="lineno">  513</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  514</span>    ASSERT_EQ(bar.Spells.size(), 2u);</div>
-<div class="line"><span class="lineno">  515</span>    EXPECT_EQ(bar.Spells[0], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_AUTOCAST_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
-<div class="line"><span class="lineno">  516</span>    EXPECT_EQ(bar.Spells[1], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_NO_AUTOCAST_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
-<div class="line"><span class="lineno">  517</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  509</span>{</div>
+<div class="line"><span class="lineno">  510</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* autoSpell = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_AUTOCAST_SPELL_ID).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
+<div class="line"><span class="lineno">  511</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* noAutoSpell = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_NO_AUTOCAST_SPELL_ID)</div>
+<div class="line"><span class="lineno">  512</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ad72634aed9f5bc6b5b577159a88767db">WithAttributesEx</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a638f8f550e23b2e3180b481bb3f38076a8ab72d1704c20a07952a6b1cdc329473">SPELL_ATTR1_NO_AUTOCAST_AI</a>).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
+<div class="line"><span class="lineno">  513</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_AUTOCAST_SPELL_ID, autoSpell);</div>
+<div class="line"><span class="lineno">  514</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_NO_AUTOCAST_SPELL_ID, noAutoSpell);</div>
+<div class="line"><span class="lineno">  515</span> </div>
+<div class="line"><span class="lineno">  516</span>    Charm-&gt;m_spells[0] = TEST_AUTOCAST_SPELL_ID;</div>
+<div class="line"><span class="lineno">  517</span>    Charm-&gt;m_spells[1] = TEST_NO_AUTOCAST_SPELL_ID;</div>
+<div class="line"><span class="lineno">  518</span>    Charm-&gt;GetCharmInfo()-&gt;InitCharmCreateSpells();</div>
+<div class="line"><span class="lineno">  519</span> </div>
+<div class="line"><span class="lineno">  520</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetCharmSpell(0)-&gt;GetType()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
+<div class="line"><span class="lineno">  521</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetCharmSpell(1)-&gt;GetType()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
+<div class="line"><span class="lineno">  522</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9">ACTION_BAR_INDEX_PET_SPELL_START</a>)-&gt;GetType()),</div>
+<div class="line"><span class="lineno">  523</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
+<div class="line"><span class="lineno">  524</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9">ACTION_BAR_INDEX_PET_SPELL_START</a> + 1)-&gt;GetType()),</div>
+<div class="line"><span class="lineno">  525</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
+<div class="line"><span class="lineno">  526</span> </div>
+<div class="line"><span class="lineno">  527</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  528</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  529</span>    Controller-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  532</span>    ASSERT_EQ(bar.Spells.size(), 2u);</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_EQ(bar.Spells[0], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_AUTOCAST_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>));</div>
+<div class="line"><span class="lineno">  534</span>    EXPECT_EQ(bar.Spells[1], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_NO_AUTOCAST_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>));</div>
+<div class="line"><span class="lineno">  535</span>}</div>
 <div class="ttc" id="aCharmInfo_8h_html_a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9">ACTION_BAR_INDEX_PET_SPELL_START</a></div><div class="ttdeci">@ ACTION_BAR_INDEX_PET_SPELL_START</div><div class="ttdef"><b>Definition</b> CharmInfo.h:53</div></div>
 <div class="ttc" id="aCharmInfo_8h_html_aa4580ef0cb84c2cc5983e75cb92e3ed1"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a></div><div class="ttdeci">#define MAKE_UNIT_ACTION_BUTTON(A, T)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:33</div></div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a></div><div class="ttdeci">@ ACT_ENABLED</div><div class="ttdef"><b>Definition</b> CharmInfo.h:62</div></div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a></div><div class="ttdeci">@ ACT_PASSIVE</div><div class="ttdef"><b>Definition</b> CharmInfo.h:60</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a638f8f550e23b2e3180b481bb3f38076a8ab72d1704c20a07952a6b1cdc329473"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a638f8f550e23b2e3180b481bb3f38076a8ab72d1704c20a07952a6b1cdc329473">SPELL_ATTR1_NO_AUTOCAST_AI</a></div><div class="ttdeci">@ SPELL_ATTR1_NO_AUTOCAST_AI</div><div class="ttdef"><b>Definition</b> SharedDefines.h:424</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:886</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a></div><div class="ttdoc">Builder class for creating SpellInfo test instances.</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:180</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_a1f23f2372b8fd2e7ce8e6aad99868892"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">SpellInfoBuilder::WithId</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithId(uint32 id)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:184</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_ab8ba5082d8c0d5d98837e7df20229906"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">SpellInfoBuilder::Build</a></div><div class="ttdeci">SpellInfo * Build()</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:288</div></div>
-<div class="ttc" id="aclassSpellInfoBuilder_html_ad72634aed9f5bc6b5b577159a88767db"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#ad72634aed9f5bc6b5b577159a88767db">SpellInfoBuilder::WithAttributesEx</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithAttributesEx(uint32 attr)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:238</div></div>
-<div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:340</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:899</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a></div><div class="ttdoc">Builder class for creating SpellInfo test instances.</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:186</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_a1f23f2372b8fd2e7ce8e6aad99868892"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">SpellInfoBuilder::WithId</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithId(uint32 id)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:190</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_ab8ba5082d8c0d5d98837e7df20229906"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">SpellInfoBuilder::Build</a></div><div class="ttdeci">SpellInfo * Build()</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:300</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_ad72634aed9f5bc6b5b577159a88767db"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#ad72634aed9f5bc6b5b577159a88767db">SpellInfoBuilder::WithAttributesEx</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithAttributesEx(uint32 attr)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:244</div></div>
+<div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:342</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00060">ACT_PASSIVE</a>, <a class="el" href="../../#l00053">ACTION_BAR_INDEX_PET_SPELL_START</a>, <a class="el" href="../../#l00288">SpellInfoBuilder::Build()</a>, <a class="el" href="../../#l00033">MAKE_UNIT_ACTION_BUTTON</a>, <a class="el" href="../../#l00424">SPELL_ATTR1_NO_AUTOCAST_AI</a>, <a class="el" href="../../#l00886">sSpellMgr</a>, <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>, <a class="el" href="../../#l00238">SpellInfoBuilder::WithAttributesEx()</a>, and <a class="el" href="../../#l00184">SpellInfoBuilder::WithId()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00060">ACT_PASSIVE</a>, <a class="el" href="../../#l00053">ACTION_BAR_INDEX_PET_SPELL_START</a>, <a class="el" href="../../#l00300">SpellInfoBuilder::Build()</a>, <a class="el" href="../../#l00033">MAKE_UNIT_ACTION_BUTTON</a>, <a class="el" href="../../#l00424">SPELL_ATTR1_NO_AUTOCAST_AI</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>, <a class="el" href="../../#l00244">SpellInfoBuilder::WithAttributesEx()</a>, and <a class="el" href="../../#l00190">SpellInfoBuilder::WithId()</a>.</p>
 
 </div>
 </div>
 <a id="a4173abf2a5c9eebbe62c0f9812ba8005" name="a4173abf2a5c9eebbe62c0f9812ba8005"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4173abf2a5c9eebbe62c0f9812ba8005">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4173abf2a5c9eebbe62c0f9812ba8005">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -409,21 +416,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
-<div class="line"><span class="lineno">  384</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  385</span>    Charm-&gt;GetSpellHistory()-&gt;AddCooldown(COOLDOWN_SPELL_ID, 0, <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(COOLDOWN_MS));</div>
-<div class="line"><span class="lineno">  386</span> </div>
-<div class="line"><span class="lineno">  387</span>    Controller-&gt;PossessSpellInitialize();</div>
-<div class="line"><span class="lineno">  388</span> </div>
-<div class="line"><span class="lineno">  389</span>    ExpectCooldownOnBar(ReadBar());</div>
-<div class="line"><span class="lineno">  390</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  401</span>{</div>
+<div class="line"><span class="lineno">  402</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  403</span>    Charm-&gt;GetSpellHistory()-&gt;AddCooldown(COOLDOWN_SPELL_ID, 0, <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a1c3834b9e3853535027d58bf21bec81f">Milliseconds</a>(COOLDOWN_MS));</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    Controller-&gt;PossessSpellInitialize();</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    ExpectCooldownOnBar(ReadBar());</div>
+<div class="line"><span class="lineno">  408</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
 
 </div>
 </div>
 <a id="ac04eaa434cafab6c7b0693b2562d3d78" name="ac04eaa434cafab6c7b0693b2562d3d78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac04eaa434cafab6c7b0693b2562d3d78">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac04eaa434cafab6c7b0693b2562d3d78">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -447,25 +454,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  395</span>{</div>
-<div class="line"><span class="lineno">  396</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  397</span>    Charm-&gt;SetReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  398</span>    Charm-&gt;GetCharmInfo()-&gt;SetCommandState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>);</div>
-<div class="line"><span class="lineno">  399</span> </div>
-<div class="line"><span class="lineno">  400</span>    Controller-&gt;PossessSpellInitialize();</div>
-<div class="line"><span class="lineno">  401</span> </div>
-<div class="line"><span class="lineno">  402</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  403</span>    EXPECT_EQ(bar.ReactState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
-<div class="line"><span class="lineno">  404</span>    EXPECT_EQ(bar.CommandState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
-<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(bar.Flags, 0u);</div>
-<div class="line"><span class="lineno">  406</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  413</span>{</div>
+<div class="line"><span class="lineno">  414</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  415</span>    Charm-&gt;SetReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  416</span>    Charm-&gt;GetCharmInfo()-&gt;SetCommandState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>);</div>
+<div class="line"><span class="lineno">  417</span> </div>
+<div class="line"><span class="lineno">  418</span>    Controller-&gt;PossessSpellInitialize();</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  421</span>    EXPECT_EQ(bar.ReactState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
+<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(bar.CommandState, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_EQ(bar.Flags, 0u);</div>
+<div class="line"><span class="lineno">  424</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00593">COMMAND_FOLLOW</a>, <a class="el" href="../../#l00586">REACT_DEFENSIVE</a>, and <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00612">COMMAND_FOLLOW</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, and <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
 
 </div>
 </div>
 <a id="a71201120fc151b47d48319cd4d45bafe" name="a71201120fc151b47d48319cd4d45bafe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a71201120fc151b47d48319cd4d45bafe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a71201120fc151b47d48319cd4d45bafe">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -489,25 +496,102 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  545</span>{</div>
-<div class="line"><span class="lineno">  546</span>    TestCharmPuppet* puppet = SpawnPuppet(90718, TEST_PUPPET_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
-<div class="line"><span class="lineno">  547</span>        TEST_PUPPET_DURATION_MS);</div>
-<div class="line"><span class="lineno">  548</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, puppet-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  549</span> </div>
-<div class="line"><span class="lineno">  550</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  551</span>    Controller-&gt;PossessSpellInitialize();</div>
-<div class="line"><span class="lineno">  552</span> </div>
-<div class="line"><span class="lineno">  553</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  554</span>    EXPECT_EQ(bar.Guid, puppet-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  555</span>    EXPECT_EQ(bar.Duration, TEST_PUPPET_DURATION_MS);</div>
-<div class="line"><span class="lineno">  556</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  563</span>{</div>
+<div class="line"><span class="lineno">  564</span>    TestCharmPuppet* puppet = SpawnPuppet(90718, TEST_PUPPET_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
+<div class="line"><span class="lineno">  565</span>        TEST_PUPPET_DURATION_MS);</div>
+<div class="line"><span class="lineno">  566</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, puppet-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  569</span>    Controller-&gt;PossessSpellInitialize();</div>
+<div class="line"><span class="lineno">  570</span> </div>
+<div class="line"><span class="lineno">  571</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  572</span>    EXPECT_EQ(bar.Guid, puppet-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  573</span>    EXPECT_EQ(bar.Duration, TEST_PUPPET_DURATION_MS);</div>
+<div class="line"><span class="lineno">  574</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00051">TEMPSUMMON_TIMED_DESPAWN</a>, and <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>.</p>
 
 </div>
 </div>
+<a id="ad6f54f13d70172bd01d3ba7fa16fa1ec" name="ad6f54f13d70172bd01d3ba7fa16fa1ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6f54f13d70172bd01d3ba7fa16fa1ec">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">CharmBarTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PossessCreateSpellsUsesSlotActionTypesAndSkipsPassives&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  579</span>{</div>
+<div class="line"><span class="lineno">  580</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* activeSpell1 = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_POSSESS_SPELL_1).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
+<div class="line"><span class="lineno">  581</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* activeSpell2 = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_POSSESS_SPELL_2).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
+<div class="line"><span class="lineno">  582</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* passiveSpell = <a class="code hl_class" href="../../d0/d14/classSpellInfoBuilder.html">SpellInfoBuilder</a>().<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#a1f23f2372b8fd2e7ce8e6aad99868892">WithId</a>(TEST_POSSESS_PASSIVE_SPELL)</div>
+<div class="line"><span class="lineno">  583</span>        .<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ad08396120fbe9b27e7ae6e156b338e95">WithAttributes</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada407e023ed336f3c64aa20f11dd49f6bd">SPELL_ATTR0_PASSIVE</a>).<a class="code hl_function" href="../../d0/d14/classSpellInfoBuilder.html#ab8ba5082d8c0d5d98837e7df20229906">Build</a>();</div>
+<div class="line"><span class="lineno">  584</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_POSSESS_SPELL_1, activeSpell1);</div>
+<div class="line"><span class="lineno">  585</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_POSSESS_SPELL_2, activeSpell2);</div>
+<div class="line"><span class="lineno">  586</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(TEST_POSSESS_PASSIVE_SPELL, passiveSpell);</div>
+<div class="line"><span class="lineno">  587</span> </div>
+<div class="line"><span class="lineno">  588</span>    Charm-&gt;m_spells[0] = 0;</div>
+<div class="line"><span class="lineno">  589</span>    Charm-&gt;m_spells[1] = TEST_POSSESS_SPELL_1;</div>
+<div class="line"><span class="lineno">  590</span>    Charm-&gt;m_spells[2] = TEST_POSSESS_PASSIVE_SPELL;</div>
+<div class="line"><span class="lineno">  591</span>    Charm-&gt;m_spells[3] = TEST_POSSESS_SPELL_2;</div>
+<div class="line"><span class="lineno">  592</span>    Charm-&gt;GetCharmInfo()-&gt;InitPossessCreateSpells();</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(0)-&gt;GetAction(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257a0ad8b8f2e03da995c7b131bb43d126f2">COMMAND_ATTACK</a>));</div>
+<div class="line"><span class="lineno">  595</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(0)-&gt;GetType(), <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8">ACT_COMMAND</a>);</div>
+<div class="line"><span class="lineno">  596</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(1)-&gt;GetAction(), TEST_POSSESS_SPELL_1);</div>
+<div class="line"><span class="lineno">  597</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(1)-&gt;GetType()), 9u);</div>
+<div class="line"><span class="lineno">  598</span>    EXPECT_TRUE(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(1)-&gt;IsActionBarForSpell());</div>
+<div class="line"><span class="lineno">  599</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(2)-&gt;GetAction(), 0u);</div>
+<div class="line"><span class="lineno">  600</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(3)-&gt;GetAction(), TEST_POSSESS_SPELL_2);</div>
+<div class="line"><span class="lineno">  601</span>    EXPECT_EQ(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(3)-&gt;GetType()), 11u);</div>
+<div class="line"><span class="lineno">  602</span>    EXPECT_TRUE(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(3)-&gt;IsActionBarForSpell());</div>
+<div class="line"><span class="lineno">  603</span>    EXPECT_TRUE(Charm-&gt;GetCharmInfo()-&gt;RemoveSpellFromActionBar(TEST_POSSESS_SPELL_2));</div>
+<div class="line"><span class="lineno">  604</span>    EXPECT_EQ(Charm-&gt;GetCharmInfo()-&gt;GetActionBarEntry(3)-&gt;GetAction(), 0u);</div>
+<div class="line"><span class="lineno">  605</span> </div>
+<div class="line"><span class="lineno">  606</span>    Charm-&gt;m_spells[0] = TEST_POSSESS_SPELL_1;</div>
+<div class="line"><span class="lineno">  607</span>    Charm-&gt;m_spells[1] = TEST_POSSESS_PASSIVE_SPELL;</div>
+<div class="line"><span class="lineno">  608</span>    Charm-&gt;m_spells[2] = TEST_POSSESS_SPELL_2;</div>
+<div class="line"><span class="lineno">  609</span>    Charm-&gt;m_spells[3] = 0;</div>
+<div class="line"><span class="lineno">  610</span>    Charm-&gt;GetCharmInfo()-&gt;InitPossessCreateSpells();</div>
+<div class="line"><span class="lineno">  611</span> </div>
+<div class="line"><span class="lineno">  612</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  613</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  614</span>    Controller-&gt;PossessSpellInitialize();</div>
+<div class="line"><span class="lineno">  615</span> </div>
+<div class="line"><span class="lineno">  616</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  617</span>    EXPECT_EQ(bar.ActionBar[0], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_POSSESS_SPELL_1, 8));</div>
+<div class="line"><span class="lineno">  618</span>    EXPECT_EQ(<a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a>(bar.ActionBar[1]), 0u);</div>
+<div class="line"><span class="lineno">  619</span>    EXPECT_EQ(bar.ActionBar[2], <a class="code hl_define" href="../../da/d1e/CharmInfo_8h.html#aa4580ef0cb84c2cc5983e75cb92e3ed1">MAKE_UNIT_ACTION_BUTTON</a>(TEST_POSSESS_SPELL_2, 10));</div>
+<div class="line"><span class="lineno">  620</span>}</div>
+<div class="ttc" id="aCharmInfo_8h_html_a374f41406d42023d52c29bb269ccb2b3"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#a374f41406d42023d52c29bb269ccb2b3">UNIT_ACTION_BUTTON_ACTION</a></div><div class="ttdeci">#define UNIT_ACTION_BUTTON_ACTION(X)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:31</div></div>
+<div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8">ACT_COMMAND</a></div><div class="ttdeci">@ ACT_COMMAND</div><div class="ttdef"><b>Definition</b> CharmInfo.h:63</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a9dcd0ba8d94905ba214797c12e7c44ada407e023ed336f3c64aa20f11dd49f6bd"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada407e023ed336f3c64aa20f11dd49f6bd">SPELL_ATTR0_PASSIVE</a></div><div class="ttdeci">@ SPELL_ATTR0_PASSIVE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:376</div></div>
+<div class="ttc" id="aUnit_8h_html_af147d8054b617fd731305de8a69bd257a0ad8b8f2e03da995c7b131bb43d126f2"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257a0ad8b8f2e03da995c7b131bb43d126f2">COMMAND_ATTACK</a></div><div class="ttdeci">@ COMMAND_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:613</div></div>
+<div class="ttc" id="aclassSpellInfoBuilder_html_ad08396120fbe9b27e7ae6e156b338e95"><div class="ttname"><a href="../../d0/d14/classSpellInfoBuilder.html#ad08396120fbe9b27e7ae6e156b338e95">SpellInfoBuilder::WithAttributes</a></div><div class="ttdeci">SpellInfoBuilder &amp; WithAttributes(uint32 attr)</div><div class="ttdef"><b>Definition</b> SpellInfoTestHelper.h:286</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00063">ACT_COMMAND</a>, <a class="el" href="../../#l00300">SpellInfoBuilder::Build()</a>, <a class="el" href="../../#l00613">COMMAND_ATTACK</a>, <a class="el" href="../../#l00033">MAKE_UNIT_ACTION_BUTTON</a>, <a class="el" href="../../#l00376">SPELL_ATTR0_PASSIVE</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00031">UNIT_ACTION_BUTTON_ACTION</a>, <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>, <a class="el" href="../../#l00286">SpellInfoBuilder::WithAttributes()</a>, and <a class="el" href="../../#l00190">SpellInfoBuilder::WithId()</a>.</p>
+
+</div>
+</div>
 <a id="a82c3dd335c426b783979681ffd03265f" name="a82c3dd335c426b783979681ffd03265f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a82c3dd335c426b783979681ffd03265f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a82c3dd335c426b783979681ffd03265f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -531,24 +615,105 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  477</span>{</div>
-<div class="line"><span class="lineno">  478</span>    SpawnPet(90716, TEST_PET_ENTRY);</div>
-<div class="line"><span class="lineno">  479</span>    Charm-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79">UNIT_STATE_POSSESSED</a>);</div>
-<div class="line"><span class="lineno">  480</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  481</span> </div>
-<div class="line"><span class="lineno">  482</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  483</span>    Controller-&gt;GetSession()-&gt;HandlePlayerLoginToCharInWorld(Controller);</div>
-<div class="line"><span class="lineno">  484</span> </div>
-<div class="line"><span class="lineno">  485</span>    EXPECT_TRUE(CharmBarCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  486</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  495</span>{</div>
+<div class="line"><span class="lineno">  496</span>    SpawnPet(90716, TEST_PET_ENTRY);</div>
+<div class="line"><span class="lineno">  497</span>    Charm-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79">UNIT_STATE_POSSESSED</a>);</div>
+<div class="line"><span class="lineno">  498</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  501</span>    Controller-&gt;GetSession()-&gt;HandlePlayerLoginToCharInWorld(Controller);</div>
+<div class="line"><span class="lineno">  502</span> </div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_TRUE(CharmBarCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  504</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79">UNIT_STATE_POSSESSED</a></div><div class="ttdeci">@ UNIT_STATE_POSSESSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:189</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00086">UNIT_FIELD_CHARM</a>, and <a class="el" href="../../#l00189">UNIT_STATE_POSSESSED</a>.</p>
 
 </div>
 </div>
+<a id="acfc2d20c8e7c8135d92f60a192a63d27" name="acfc2d20c8e7c8135d92f60a192a63d27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfc2d20c8e7c8135d92f60a192a63d27">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">CharmBarTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RemoveCharmedByRestoresGuardianBarWhenGuardianRemains&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  640</span>{</div>
+<div class="line"><span class="lineno">  641</span>    TestCharmGuardian* guardian = SpawnGuardian(90720, TEST_GUARDIAN_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
+<div class="line"><span class="lineno">  642</span>        TEST_SUMMON_DURATION_MS);</div>
+<div class="line"><span class="lineno">  643</span>    Controller-&gt;SetCharm(Charm, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  644</span> </div>
+<div class="line"><span class="lineno">  645</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  646</span>    Charm-&gt;RemoveCharmedBy(Controller);</div>
+<div class="line"><span class="lineno">  647</span> </div>
+<div class="line"><span class="lineno">  648</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  649</span>    EXPECT_EQ(bar.Guid, guardian-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  650</span>    EXPECT_EQ(bar.Duration, TEST_SUMMON_DURATION_MS);</div>
+<div class="line"><span class="lineno">  651</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00051">TEMPSUMMON_TIMED_DESPAWN</a>.</p>
+
+</div>
+</div>
+<a id="a6fd407166ac31918051c7101777006ca" name="a6fd407166ac31918051c7101777006ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fd407166ac31918051c7101777006ca">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">CharmBarTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">RemoveCharmedByRestoresPetBarWhenPetRemains&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  625</span>{</div>
+<div class="line"><span class="lineno">  626</span>    TestCharmPet* pet = SpawnPet(90719, TEST_PET_ENTRY);</div>
+<div class="line"><span class="lineno">  627</span>    Controller-&gt;SetCharm(Charm, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  628</span> </div>
+<div class="line"><span class="lineno">  629</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  630</span>    Charm-&gt;RemoveCharmedBy(Controller);</div>
+<div class="line"><span class="lineno">  631</span> </div>
+<div class="line"><span class="lineno">  632</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  633</span>    EXPECT_EQ(bar.Guid, pet-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  634</span>    EXPECT_EQ(bar.Family, TEST_PET_FAMILY);</div>
+<div class="line"><span class="lineno">  635</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="af0628ee077ae573564bc49db8959af88" name="af0628ee077ae573564bc49db8959af88"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0628ee077ae573564bc49db8959af88">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af0628ee077ae573564bc49db8959af88">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -572,20 +737,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
-<div class="line"><span class="lineno">  460</span>    SpawnPet(90715, TEST_PET_ENTRY);</div>
-<div class="line"><span class="lineno">  461</span>    Charm-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79">UNIT_STATE_POSSESSED</a>);</div>
-<div class="line"><span class="lineno">  462</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  463</span> </div>
-<div class="line"><span class="lineno">  464</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  465</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4">CMSG_REQUEST_PET_INFO</a>, 0);</div>
-<div class="line"><span class="lineno">  466</span>    <a class="code hl_class" href="../../da/df6/classWorldPackets_1_1Pet_1_1RequestPetInfo.html">WorldPackets::Pet::RequestPetInfo</a> packet(std::move(raw));</div>
-<div class="line"><span class="lineno">  467</span>    Controller-&gt;GetSession()-&gt;HandleRequestPetInfo(packet);</div>
-<div class="line"><span class="lineno">  468</span> </div>
-<div class="line"><span class="lineno">  469</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  470</span>    EXPECT_EQ(bar.Guid, Charm-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  471</span>    EXPECT_EQ(bar.Family, 0u);</div>
-<div class="line"><span class="lineno">  472</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  477</span>{</div>
+<div class="line"><span class="lineno">  478</span>    SpawnPet(90715, TEST_PET_ENTRY);</div>
+<div class="line"><span class="lineno">  479</span>    Charm-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a26762a66b52e7a046b7b50be2745fd79">UNIT_STATE_POSSESSED</a>);</div>
+<div class="line"><span class="lineno">  480</span>    Controller-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a863a74d6c8210563e247ec37f1870592">UNIT_FIELD_CHARM</a>, Charm-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  483</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4">CMSG_REQUEST_PET_INFO</a>, 0);</div>
+<div class="line"><span class="lineno">  484</span>    <a class="code hl_class" href="../../da/df6/classWorldPackets_1_1Pet_1_1RequestPetInfo.html">WorldPackets::Pet::RequestPetInfo</a> packet(std::move(raw));</div>
+<div class="line"><span class="lineno">  485</span>    Controller-&gt;GetSession()-&gt;HandleRequestPetInfo(packet);</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(bar.Guid, Charm-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  489</span>    EXPECT_EQ(bar.Family, 0u);</div>
+<div class="line"><span class="lineno">  490</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="aclassWorldPackets_1_1Pet_1_1RequestPetInfo_html"><div class="ttname"><a href="../../da/df6/classWorldPackets_1_1Pet_1_1RequestPetInfo.html">WorldPackets::Pet::RequestPetInfo</a></div><div class="ttdef"><b>Definition</b> PetPackets.h:92</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4">CMSG_REQUEST_PET_INFO</a></div><div class="ttdeci">@ CMSG_REQUEST_PET_INFO</div><div class="ttdef"><b>Definition</b> Opcodes.h:663</div></div>
@@ -595,7 +760,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a3a6e0076fb6447c5db98aafe05ce1492" name="a3a6e0076fb6447c5db98aafe05ce1492"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a6e0076fb6447c5db98aafe05ce1492">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a6e0076fb6447c5db98aafe05ce1492">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -619,18 +784,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  443</span>{</div>
-<div class="line"><span class="lineno">  444</span>    TestCharmGuardian* guardian = SpawnGuardian(90714, TEST_GUARDIAN_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
-<div class="line"><span class="lineno">  445</span>        TEST_SUMMON_DURATION_MS);</div>
-<div class="line"><span class="lineno">  446</span> </div>
-<div class="line"><span class="lineno">  447</span>    CharmBarCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  448</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4">CMSG_REQUEST_PET_INFO</a>, 0);</div>
-<div class="line"><span class="lineno">  449</span>    <a class="code hl_class" href="../../da/df6/classWorldPackets_1_1Pet_1_1RequestPetInfo.html">WorldPackets::Pet::RequestPetInfo</a> packet(std::move(raw));</div>
-<div class="line"><span class="lineno">  450</span>    Controller-&gt;GetSession()-&gt;HandleRequestPetInfo(packet);</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
-<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(bar.Guid, guardian-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  454</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  461</span>{</div>
+<div class="line"><span class="lineno">  462</span>    TestCharmGuardian* guardian = SpawnGuardian(90714, TEST_GUARDIAN_ENTRY, <a class="code hl_enumvalue" href="../../db/dbf/Object_8h.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2">TEMPSUMMON_TIMED_DESPAWN</a>,</div>
+<div class="line"><span class="lineno">  463</span>        TEST_SUMMON_DURATION_MS);</div>
+<div class="line"><span class="lineno">  464</span> </div>
+<div class="line"><span class="lineno">  465</span>    CharmBarCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  466</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> raw(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2039424c5321d2d75d5fa9908d1c4c4">CMSG_REQUEST_PET_INFO</a>, 0);</div>
+<div class="line"><span class="lineno">  467</span>    <a class="code hl_class" href="../../da/df6/classWorldPackets_1_1Pet_1_1RequestPetInfo.html">WorldPackets::Pet::RequestPetInfo</a> packet(std::move(raw));</div>
+<div class="line"><span class="lineno">  468</span>    Controller-&gt;GetSession()-&gt;HandleRequestPetInfo(packet);</div>
+<div class="line"><span class="lineno">  469</span> </div>
+<div class="line"><span class="lineno">  470</span>    Bar <span class="keyword">const</span> bar = ReadBar();</div>
+<div class="line"><span class="lineno">  471</span>    EXPECT_EQ(bar.Guid, guardian-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  472</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00663">CMSG_REQUEST_PET_INFO</a>, and <a class="el" href="../../#l00051">TEMPSUMMON_TIMED_DESPAWN</a>.</p>
 
@@ -642,7 +807,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../df/d01/CharmBarTest_8cpp.html">CharmBarTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:16 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

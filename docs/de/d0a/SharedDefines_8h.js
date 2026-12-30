@@ -1588,6 +1588,7 @@ var SharedDefines_8h =
       [ "MAIL_ERR_MAIL_AND_CHAT_SUSPENDED", "de/d0a/SharedDefines_8h.html#a947504654d93f31f9921334b037790eca752066134338189340c5a53f22c841e3", null ],
       [ "MAIL_ERR_TOO_MANY_ATTACHMENTS", "de/d0a/SharedDefines_8h.html#a947504654d93f31f9921334b037790ecaa8783ab9f9b27532cedbd7ce86c62c71", null ],
       [ "MAIL_ERR_MAIL_ATTACHMENT_INVALID", "de/d0a/SharedDefines_8h.html#a947504654d93f31f9921334b037790ecab7c351043ff219828252d6e6b41a1177", null ],
+      [ "MAIL_ERR_NO_MESSAGE", "de/d0a/SharedDefines_8h.html#a947504654d93f31f9921334b037790eca68cd6c303d6e0c3ed4bf8b0d4d4fef74", null ],
       [ "MAIL_ERR_ITEM_HAS_EXPIRED", "de/d0a/SharedDefines_8h.html#a947504654d93f31f9921334b037790eca39ffd637107a973f810ab9f0cbf55d57", null ]
     ] ],
     [ "MailResponseType", "de/d0a/SharedDefines_8h.html#a34d634cc40ed5ce8a012b6b50de445b7", [

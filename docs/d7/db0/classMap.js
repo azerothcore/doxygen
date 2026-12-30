@@ -261,6 +261,7 @@ var classMap =
     [ "ToInstanceMap", "d7/db0/classMap.html#a21c6166319040063a8d058a26aabeb05", null ],
     [ "ToMapInstanced", "d7/db0/classMap.html#ae759ebefcfc853ac1e057f18cae43da6", null ],
     [ "ToMapInstanced", "d7/db0/classMap.html#a68a00fc34cec216bcf1f59e69d230a10", null ],
+    [ "TriggerEvent", "d7/db0/classMap.html#a2fdbc20ac67201c026a2880e483b0039", null ],
     [ "UnloadAll", "d7/db0/classMap.html#a58340824b6724c3127220d733487456b", null ],
     [ "UnloadGrid", "d7/db0/classMap.html#a974696541a26b3c4ca92d2b9f663cbe4", null ],
     [ "Update", "d7/db0/classMap.html#a82b23cb8410250818f16fc840067df50", null ],

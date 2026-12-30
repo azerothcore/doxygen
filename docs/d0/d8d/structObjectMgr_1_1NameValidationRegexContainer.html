@@ -173,40 +173,40 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9463</span>{</div>
-<div class="line"><span class="lineno"> 9464</span>    <span class="keywordflow">if</span> (!pattern || !*pattern)</div>
-<div class="line"><span class="lineno"> 9465</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9466</span> </div>
-<div class="line"><span class="lineno"> 9467</span>    <span class="keywordflow">if</span> (language != -1 &amp;&amp; (language &lt; 0 || language &gt;= <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>))</div>
-<div class="line"><span class="lineno"> 9468</span>    {</div>
-<div class="line"><span class="lineno"> 9469</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has pattern \&quot;{}\&quot; with invalid language {}&quot;</span>, dbcName, pattern, language);</div>
-<div class="line"><span class="lineno"> 9470</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9471</span>    }</div>
-<div class="line"><span class="lineno"> 9472</span> </div>
-<div class="line"><span class="lineno"> 9473</span>    std::wstring wpattern;</div>
-<div class="line"><span class="lineno"> 9474</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(pattern, wpattern))</div>
-<div class="line"><span class="lineno"> 9475</span>    {</div>
-<div class="line"><span class="lineno"> 9476</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has invalid UTF-8 pattern \&quot;{}\&quot;&quot;</span>, dbcName, pattern);</div>
-<div class="line"><span class="lineno"> 9477</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9478</span>    }</div>
-<div class="line"><span class="lineno"> 9479</span> </div>
-<div class="line"><span class="lineno"> 9480</span>    std::size_t <span class="keyword">const</span> bucket = language == -1</div>
-<div class="line"><span class="lineno"> 9481</span>        ? <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>)</div>
-<div class="line"><span class="lineno"> 9482</span>        : static_cast&lt;<a class="code hl_namespace" href="../../d8/dcc/namespacestd.html">std</a>::size_t&gt;(language);</div>
-<div class="line"><span class="lineno"> 9483</span> </div>
-<div class="line"><span class="lineno"> 9484</span>    <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno"> 9485</span>    {</div>
-<div class="line"><span class="lineno"> 9486</span>        <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].emplace_back(</div>
-<div class="line"><span class="lineno"> 9487</span>            PrepareNameFilterPattern(wpattern),</div>
-<div class="line"><span class="lineno"> 9488</span>            boost::regex::perl | boost::regex::icase | boost::regex::optimize);</div>
-<div class="line"><span class="lineno"> 9489</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9490</span>    }</div>
-<div class="line"><span class="lineno"> 9491</span>    <span class="keywordflow">catch</span> (boost::regex_error <span class="keyword">const</span>&amp; e)</div>
-<div class="line"><span class="lineno"> 9492</span>    {</div>
-<div class="line"><span class="lineno"> 9493</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has invalid regex pattern \&quot;{}\&quot;: {}&quot;</span>, dbcName, pattern, e.what());</div>
-<div class="line"><span class="lineno"> 9494</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9495</span>    }</div>
-<div class="line"><span class="lineno"> 9496</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9504</span>{</div>
+<div class="line"><span class="lineno"> 9505</span>    <span class="keywordflow">if</span> (!pattern || !*pattern)</div>
+<div class="line"><span class="lineno"> 9506</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9507</span> </div>
+<div class="line"><span class="lineno"> 9508</span>    <span class="keywordflow">if</span> (language != -1 &amp;&amp; (language &lt; 0 || language &gt;= <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>))</div>
+<div class="line"><span class="lineno"> 9509</span>    {</div>
+<div class="line"><span class="lineno"> 9510</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has pattern \&quot;{}\&quot; with invalid language {}&quot;</span>, dbcName, pattern, language);</div>
+<div class="line"><span class="lineno"> 9511</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9512</span>    }</div>
+<div class="line"><span class="lineno"> 9513</span> </div>
+<div class="line"><span class="lineno"> 9514</span>    std::wstring wpattern;</div>
+<div class="line"><span class="lineno"> 9515</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a>(pattern, wpattern))</div>
+<div class="line"><span class="lineno"> 9516</span>    {</div>
+<div class="line"><span class="lineno"> 9517</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has invalid UTF-8 pattern \&quot;{}\&quot;&quot;</span>, dbcName, pattern);</div>
+<div class="line"><span class="lineno"> 9518</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9519</span>    }</div>
+<div class="line"><span class="lineno"> 9520</span> </div>
+<div class="line"><span class="lineno"> 9521</span>    std::size_t <span class="keyword">const</span> bucket = language == -1</div>
+<div class="line"><span class="lineno"> 9522</span>        ? <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>)</div>
+<div class="line"><span class="lineno"> 9523</span>        : static_cast&lt;<a class="code hl_namespace" href="../../d8/dcc/namespacestd.html">std</a>::size_t&gt;(language);</div>
+<div class="line"><span class="lineno"> 9524</span> </div>
+<div class="line"><span class="lineno"> 9525</span>    <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno"> 9526</span>    {</div>
+<div class="line"><span class="lineno"> 9527</span>        <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].emplace_back(</div>
+<div class="line"><span class="lineno"> 9528</span>            PrepareNameFilterPattern(wpattern),</div>
+<div class="line"><span class="lineno"> 9529</span>            boost::regex::perl | boost::regex::icase | boost::regex::optimize);</div>
+<div class="line"><span class="lineno"> 9530</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9531</span>    }</div>
+<div class="line"><span class="lineno"> 9532</span>    <span class="keywordflow">catch</span> (boost::regex_error <span class="keyword">const</span>&amp; e)</div>
+<div class="line"><span class="lineno"> 9533</span>    {</div>
+<div class="line"><span class="lineno"> 9534</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;{} has invalid regex pattern \&quot;{}\&quot;: {}&quot;</span>, dbcName, pattern, e.what());</div>
+<div class="line"><span class="lineno"> 9535</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9536</span>    }</div>
+<div class="line"><span class="lineno"> 9537</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a></div><div class="ttdeci">@ TOTAL_LOCALES</div><div class="ttdef"><b>Definition</b> Common.h:137</div></div>
 <div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
 <div class="ttc" id="aUtil_8cpp_html_a096388bd1034eb78e43e5d60cc4f657a"><div class="ttname"><a href="../../d9/da5/Util_8cpp.html#a096388bd1034eb78e43e5d60cc4f657a">Utf8toWStr</a></div><div class="ttdeci">bool Utf8toWStr(char const *utf8str, std::size_t csize, wchar_t *wstr, std::size_t &amp;wsize)</div><div class="ttdef"><b>Definition</b> Util.cpp:284</div></div>
@@ -240,12 +240,12 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9499</span>{</div>
-<div class="line"><span class="lineno"> 9500</span>    <span class="comment">// Less than a tenth of the reference list means the DBC has no real list for this locale (ruRU has a</span></div>
-<div class="line"><span class="lineno"> 9501</span>    <span class="comment">// single NamesReserved.dbc row; locales registered by modules, 9 to 15, are kept as they are and have</span></div>
-<div class="line"><span class="lineno"> 9502</span>    <span class="comment">// no rows). The TOTAL_LOCALES check is only a bounds guard: Match() callers map larger values to DBC.Locale.</span></div>
-<div class="line"><span class="lineno"> 9503</span>    <span class="keywordflow">return</span> bucket &gt;= <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a> || <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].size() * 10 &lt; <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#a1349ef144c344c3aeeb8d50e61fbdec7">ReferenceSize</a>;</div>
-<div class="line"><span class="lineno"> 9504</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9540</span>{</div>
+<div class="line"><span class="lineno"> 9541</span>    <span class="comment">// Less than a tenth of the reference list means the DBC has no real list for this locale (ruRU has a</span></div>
+<div class="line"><span class="lineno"> 9542</span>    <span class="comment">// single NamesReserved.dbc row; locales registered by modules, 9 to 15, are kept as they are and have</span></div>
+<div class="line"><span class="lineno"> 9543</span>    <span class="comment">// no rows). The TOTAL_LOCALES check is only a bounds guard: Match() callers map larger values to DBC.Locale.</span></div>
+<div class="line"><span class="lineno"> 9544</span>    <span class="keywordflow">return</span> bucket &gt;= <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a> || <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].size() * 10 &lt; <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#a1349ef144c344c3aeeb8d50e61fbdec7">ReferenceSize</a>;</div>
+<div class="line"><span class="lineno"> 9545</span>}</div>
 <div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_a1349ef144c344c3aeeb8d50e61fbdec7"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#a1349ef144c344c3aeeb8d50e61fbdec7">ObjectMgr::NameValidationRegexContainer::ReferenceSize</a></div><div class="ttdeci">std::size_t ReferenceSize</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:312</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00137">TOTAL_LOCALES</a>.</p>
@@ -277,22 +277,22 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9538</span>{</div>
-<div class="line"><span class="lineno"> 9539</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>))</div>
-<div class="line"><span class="lineno"> 9540</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9541</span> </div>
-<div class="line"><span class="lineno"> 9542</span>    std::size_t <span class="keyword">const</span> localeBucket = <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(locale);</div>
-<div class="line"><span class="lineno"> 9543</span>    <span class="keywordflow">if</span> (localeBucket &lt; <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a> &amp;&amp; <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, localeBucket))</div>
-<div class="line"><span class="lineno"> 9544</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 9545</span> </div>
-<div class="line"><span class="lineno"> 9546</span>    <span class="comment">// A locale without a real list of its own also uses the fallback locale&#39;s patterns</span></div>
-<div class="line"><span class="lineno"> 9547</span>    <span class="keywordflow">if</span> (localeBucket != <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> &amp;&amp; <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">HasNoRealList</a>(localeBucket))</div>
-<div class="line"><span class="lineno"> 9548</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a>);</div>
-<div class="line"><span class="lineno"> 9549</span> </div>
-<div class="line"><span class="lineno"> 9550</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9551</span>}</div>
-<div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_ab4baf750ca2c2723413ffbba1d03cb70"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">ObjectMgr::NameValidationRegexContainer::MatchBucket</a></div><div class="ttdeci">bool MatchBucket(std::wstring const &amp;wname, std::size_t bucket) const</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9528</div></div>
-<div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_acf075315aef3081ae4d077459972cf5a"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">ObjectMgr::NameValidationRegexContainer::HasNoRealList</a></div><div class="ttdeci">bool HasNoRealList(std::size_t bucket) const</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9498</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 9579</span>{</div>
+<div class="line"><span class="lineno"> 9580</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>))</div>
+<div class="line"><span class="lineno"> 9581</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9582</span> </div>
+<div class="line"><span class="lineno"> 9583</span>    std::size_t <span class="keyword">const</span> localeBucket = <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(locale);</div>
+<div class="line"><span class="lineno"> 9584</span>    <span class="keywordflow">if</span> (localeBucket &lt; <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a> &amp;&amp; <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, localeBucket))</div>
+<div class="line"><span class="lineno"> 9585</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 9586</span> </div>
+<div class="line"><span class="lineno"> 9587</span>    <span class="comment">// A locale without a real list of its own also uses the fallback locale&#39;s patterns</span></div>
+<div class="line"><span class="lineno"> 9588</span>    <span class="keywordflow">if</span> (localeBucket != <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> &amp;&amp; <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">HasNoRealList</a>(localeBucket))</div>
+<div class="line"><span class="lineno"> 9589</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">MatchBucket</a>(wname, <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a>);</div>
+<div class="line"><span class="lineno"> 9590</span> </div>
+<div class="line"><span class="lineno"> 9591</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9592</span>}</div>
+<div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_ab4baf750ca2c2723413ffbba1d03cb70"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ab4baf750ca2c2723413ffbba1d03cb70">ObjectMgr::NameValidationRegexContainer::MatchBucket</a></div><div class="ttdeci">bool MatchBucket(std::wstring const &amp;wname, std::size_t bucket) const</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9569</div></div>
+<div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_acf075315aef3081ae4d077459972cf5a"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">ObjectMgr::NameValidationRegexContainer::HasNoRealList</a></div><div class="ttdeci">bool HasNoRealList(std::size_t bucket) const</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9539</div></div>
 <div class="ttc" id="astructObjectMgr_1_1NameValidationRegexContainer_html_ad58e2cc7790e5d779f1f8e5037f8e301"><div class="ttname"><a href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">ObjectMgr::NameValidationRegexContainer::FallbackBucket</a></div><div class="ttdeci">std::size_t FallbackBucket</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:313</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00137">TOTAL_LOCALES</a>.</p>
@@ -332,13 +332,13 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9529</span>{</div>
-<div class="line"><span class="lineno"> 9530</span>    <span class="keywordflow">for</span> (boost::wregex <span class="keyword">const</span>&amp; regex : <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket])</div>
-<div class="line"><span class="lineno"> 9531</span>        if (<a class="code hl_namespace" href="../../d4/da9/namespaceboost.html">boost</a>::regex_search(wname, regex))</div>
-<div class="line"><span class="lineno"> 9532</span>            return true;</div>
-<div class="line"><span class="lineno"> 9533</span> </div>
-<div class="line"><span class="lineno"> 9534</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 9535</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9570</span>{</div>
+<div class="line"><span class="lineno"> 9571</span>    <span class="keywordflow">for</span> (boost::wregex <span class="keyword">const</span>&amp; regex : <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket])</div>
+<div class="line"><span class="lineno"> 9572</span>        if (<a class="code hl_namespace" href="../../d4/da9/namespaceboost.html">boost</a>::regex_search(wname, regex))</div>
+<div class="line"><span class="lineno"> 9573</span>            return true;</div>
+<div class="line"><span class="lineno"> 9574</span> </div>
+<div class="line"><span class="lineno"> 9575</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 9576</span>}</div>
 <div class="ttc" id="anamespaceboost_html"><div class="ttname"><a href="../../d4/da9/namespaceboost.html">boost</a></div><div class="ttdef"><b>Definition</b> AsioHacksFwd.h:25</div></div>
 </div><!-- fragment -->
 </div>
@@ -358,26 +358,26 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 9507</span>{</div>
-<div class="line"><span class="lineno"> 9508</span>    std::size_t largestBucket = 0;</div>
-<div class="line"><span class="lineno"> 9509</span>    <span class="keywordflow">for</span> (std::size_t bucket = 1; bucket &lt; <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>; ++bucket)</div>
-<div class="line"><span class="lineno"> 9510</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].size() &gt; <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[largestBucket].size())</div>
-<div class="line"><span class="lineno"> 9511</span>            largestBucket = bucket;</div>
-<div class="line"><span class="lineno"> 9512</span> </div>
-<div class="line"><span class="lineno"> 9513</span>    <span class="comment">// Compare against the enUS list, or against the largest list if the DBC has no enUS rows</span></div>
-<div class="line"><span class="lineno"> 9514</span>    <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#a1349ef144c344c3aeeb8d50e61fbdec7">ReferenceSize</a> = <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>].empty() ? <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[largestBucket].size() : <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>].size();</div>
-<div class="line"><span class="lineno"> 9515</span> </div>
-<div class="line"><span class="lineno"> 9516</span>    <span class="comment">// Use the default DBC locale; if it has no real list either, enUS, then the locale with the largest list</span></div>
-<div class="line"><span class="lineno"> 9517</span>    <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> = largestBucket;</div>
-<div class="line"><span class="lineno"> 9518</span>    <span class="keywordflow">for</span> (std::size_t bucket : { <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(defaultLocale), <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>) })</div>
-<div class="line"><span class="lineno"> 9519</span>    {</div>
-<div class="line"><span class="lineno"> 9520</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">HasNoRealList</a>(bucket))</div>
-<div class="line"><span class="lineno"> 9521</span>        {</div>
-<div class="line"><span class="lineno"> 9522</span>            <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> = bucket;</div>
-<div class="line"><span class="lineno"> 9523</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 9524</span>        }</div>
-<div class="line"><span class="lineno"> 9525</span>    }</div>
-<div class="line"><span class="lineno"> 9526</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 9548</span>{</div>
+<div class="line"><span class="lineno"> 9549</span>    std::size_t largestBucket = 0;</div>
+<div class="line"><span class="lineno"> 9550</span>    <span class="keywordflow">for</span> (std::size_t bucket = 1; bucket &lt; <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332a7f84fea169b93e300da83986234a30d8">TOTAL_LOCALES</a>; ++bucket)</div>
+<div class="line"><span class="lineno"> 9551</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[bucket].size() &gt; <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[largestBucket].size())</div>
+<div class="line"><span class="lineno"> 9552</span>            largestBucket = bucket;</div>
+<div class="line"><span class="lineno"> 9553</span> </div>
+<div class="line"><span class="lineno"> 9554</span>    <span class="comment">// Compare against the enUS list, or against the largest list if the DBC has no enUS rows</span></div>
+<div class="line"><span class="lineno"> 9555</span>    <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#a1349ef144c344c3aeeb8d50e61fbdec7">ReferenceSize</a> = <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>].empty() ? <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[largestBucket].size() : <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ac8113c71df6d53d28eb08520b01186d0">Patterns</a>[<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>].size();</div>
+<div class="line"><span class="lineno"> 9556</span> </div>
+<div class="line"><span class="lineno"> 9557</span>    <span class="comment">// Use the default DBC locale; if it has no real list either, enUS, then the locale with the largest list</span></div>
+<div class="line"><span class="lineno"> 9558</span>    <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> = largestBucket;</div>
+<div class="line"><span class="lineno"> 9559</span>    <span class="keywordflow">for</span> (std::size_t bucket : { <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(defaultLocale), <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a>) })</div>
+<div class="line"><span class="lineno"> 9560</span>    {</div>
+<div class="line"><span class="lineno"> 9561</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#acf075315aef3081ae4d077459972cf5a">HasNoRealList</a>(bucket))</div>
+<div class="line"><span class="lineno"> 9562</span>        {</div>
+<div class="line"><span class="lineno"> 9563</span>            <a class="code hl_variable" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html#ad58e2cc7790e5d779f1f8e5037f8e301">FallbackBucket</a> = bucket;</div>
+<div class="line"><span class="lineno"> 9564</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 9565</span>        }</div>
+<div class="line"><span class="lineno"> 9566</span>    }</div>
+<div class="line"><span class="lineno"> 9567</span>}</div>
 <div class="ttc" id="aCommon_8h_html_a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a54c9b637be7283ba1a04fb5215594332ac07b7e8b5def3b0907685ac6c3566de3">LOCALE_enUS</a></div><div class="ttdeci">@ LOCALE_enUS</div><div class="ttdef"><b>Definition</b> Common.h:126</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00126">LOCALE_enUS</a>, and <a class="el" href="../../#l00137">TOTAL_LOCALES</a>.</p>
@@ -411,7 +411,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l09462">AddPattern()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l09503">AddPattern()</a>.</p>
 
 </div>
 </div>
@@ -438,7 +438,7 @@ Private Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/dfb/classObjectMgr.html">ObjectMgr</a></li><li class="navelem"><a class="el" href="../../d0/d8d/structObjectMgr_1_1NameValidationRegexContainer.html">NameValidationRegexContainer</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:34:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:36:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

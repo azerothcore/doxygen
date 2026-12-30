@@ -145,6 +145,7 @@ var classCreature =
     [ "IsNotReachableAndNeedRegen", "db/dd5/classCreature.html#ace89e418941106b58020309c3ad029f3", null ],
     [ "IsRacialLeader", "db/dd5/classCreature.html#ae3be7c21f2ff4393c63c8e1a82aeabaf", null ],
     [ "isRegeneratingHealth", "db/dd5/classCreature.html#a7923faf4b93b1a03ff75bf275c4eb083", null ],
+    [ "IsRemovedAsDead", "db/dd5/classCreature.html#a0f4dc028e01442904d792a9920ff0e09", null ],
     [ "IsReputationRewardDisabled", "db/dd5/classCreature.html#abfbabc7c59e5920bb7635becbc0194fd", null ],
     [ "IsRespawnCompatibilityMode", "db/dd5/classCreature.html#ac9022c099c1b1e06cdf0756445b6b3dd", null ],
     [ "IsRooted", "db/dd5/classCreature.html#a88e69585fa6f15f2b98335cd8db20812", null ],

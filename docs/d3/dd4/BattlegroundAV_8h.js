@@ -1,5 +1,6 @@
 var BattlegroundAV_8h =
 [
+    [ "BG_AV_PatrolInfo", "dc/d07/structBG__AV__PatrolInfo.html", "dc/d07/structBG__AV__PatrolInfo" ],
     [ "BG_AV_NodeInfo", "de/d6e/structBG__AV__NodeInfo.html", "de/d6e/structBG__AV__NodeInfo" ],
     [ "BattlegroundAVScore", "dc/dc0/structBattlegroundAVScore.html", "dc/dc0/structBattlegroundAVScore" ],
     [ "BattlegroundAV", "d2/d04/classBattlegroundAV.html", "d2/d04/classBattlegroundAV" ],
@@ -516,6 +517,9 @@ var BattlegroundAV_8h =
       [ "POINT_DESTROYED", "d3/dd4/BattlegroundAV_8h.html#a23824ee1e7417b878a226ed31bdf1972a28d4c4c48370e9edebe1157f7c74b33a", null ],
       [ "POINT_CONTROLLED", "d3/dd4/BattlegroundAV_8h.html#a23824ee1e7417b878a226ed31bdf1972a36ef9f87538e4f5cd8c35ca9e63dd5ca", null ]
     ] ],
+    [ "BG_AV_WildCreatures", "d3/dd4/BattlegroundAV_8h.html#a5c8138c298642029ea7ba2ad0db0ecd0", [
+      [ "NPC_AV_SNOWBLIND_AMBUSHER", "d3/dd4/BattlegroundAV_8h.html#a5c8138c298642029ea7ba2ad0db0ecd0a058e2ff40ef749b8b4b96623604d0301", null ]
+    ] ],
     [ "operator++", "d3/dd4/BattlegroundAV_8h.html#ab5c9c507ee29145635eab1eebe05643f", null ],
     [ "BG_AV_CreatureInfo", "d3/dd4/BattlegroundAV_8h.html#aca858a4b6c9af5391a8b2b422974ce25", null ],
     [ "BG_AV_CreaturePos", "d3/dd4/BattlegroundAV_8h.html#a483216d9a59634d6667e5d0097af4ce8", null ],
@@ -526,6 +530,7 @@ var BattlegroundAV_8h =
     [ "BG_AV_MineWorldStates", "d3/dd4/BattlegroundAV_8h.html#a552f560affc1d12b6058a73e9d765409", null ],
     [ "BG_AV_NodeWorldStates", "d3/dd4/BattlegroundAV_8h.html#ab4cc2631b7670ab602dcbbd1ae9a1f85", null ],
     [ "BG_AV_ObjectPos", "d3/dd4/BattlegroundAV_8h.html#a3917afeeab3648052e9b297e78183caa", null ],
+    [ "BG_AV_Patrols", "d3/dd4/BattlegroundAV_8h.html#ace1596dc643a8dfdc3ba88f799ff05d8", null ],
     [ "BG_AV_StaticCreatureInfo", "d3/dd4/BattlegroundAV_8h.html#a3337b9a14beaca8ae9232cfcaa8f6e4f", null ],
     [ "BG_AV_StaticCreaturePos", "d3/dd4/BattlegroundAV_8h.html#a9abd6ef851d2367e0cf5eecb1d4f3437", null ]
 ];

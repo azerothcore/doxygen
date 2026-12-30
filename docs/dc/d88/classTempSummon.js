@@ -20,6 +20,7 @@ var classTempSummon =
     [ "SetTimer", "dc/d88/classTempSummon.html#ab4a878bb7338a3b3a20b35a44a910235", null ],
     [ "SetVisibleBySummonerOnly", "dc/d88/classTempSummon.html#a976f9dc646a72b1e642458f7f9943657", null ],
     [ "UnSummon", "dc/d88/classTempSummon.html#a5181f042a68a54c93797fc9afa7a4440", null ],
+    [ "UnSummonAfterBatch", "dc/d88/classTempSummon.html#aeec3517366d78c1654138f3dc495de15", null ],
     [ "Update", "dc/d88/classTempSummon.html#a7340f280c2550fc495d3045a06ef5536", null ],
     [ "UpdateObjectVisibilityOnCreate", "dc/d88/classTempSummon.html#ac246039218939b5dab563277617d4227", null ],
     [ "_visibleBySummonerOnly", "dc/d88/classTempSummon.html#a24a10d9b92e125eb90b2edbd5158ce25", null ],

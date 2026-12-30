@@ -163,7 +163,7 @@ var classBattleground =
     [ "SetupBattleground", "df/da7/classBattleground.html#a28880ae21f1a5e399313a59fb7cde617", null ],
     [ "SetWinner", "df/da7/classBattleground.html#a7069a6a0c423667739380b827d5826e8", null ],
     [ "SpawnBGObject", "df/da7/classBattleground.html#a2a95a5fd228a54ee854d0e08218c8a4e", null ],
-    [ "SpectatorsSendPacket", "df/da7/classBattleground.html#a502c46b68ba64405f9eb6d6090af42d2", null ],
+    [ "SpectatorsSendPacket", "df/da7/classBattleground.html#a22539f7c71e5e9df2c19c1907e0cb398", null ],
     [ "SpiritOfCompetitionEvent", "df/da7/classBattleground.html#a0da7cf3c47f49da20ce93c4bd4bc9970", null ],
     [ "StartBattleground", "df/da7/classBattleground.html#a62e1be9947c1a233100269969a5a8508", null ],
     [ "StartingEventCloseDoors", "df/da7/classBattleground.html#a899679fefc6ec036466c4abe2e71d25b", null ],

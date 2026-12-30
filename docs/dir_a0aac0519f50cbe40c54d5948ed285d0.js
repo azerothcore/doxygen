@@ -47,6 +47,8 @@ var dir_a0aac0519f50cbe40c54d5948ed285d0 =
     [ "DatabaseScript.h", "d1/d1b/DatabaseScript_8h.html", "d1/d1b/DatabaseScript_8h" ],
     [ "DynamicObjectScript.cpp", "d7/dbb/DynamicObjectScript_8cpp.html", "d7/dbb/DynamicObjectScript_8cpp" ],
     [ "DynamicObjectScript.h", "d6/da3/DynamicObjectScript_8h.html", "d6/da3/DynamicObjectScript_8h" ],
+    [ "EventScript.cpp", "d6/de8/EventScript_8cpp.html", "d6/de8/EventScript_8cpp" ],
+    [ "EventScript.h", "d7/d40/EventScript_8h.html", "d7/d40/EventScript_8h" ],
     [ "FormulaScript.cpp", "de/d9d/FormulaScript_8cpp.html", "de/d9d/FormulaScript_8cpp" ],
     [ "FormulaScript.h", "de/d45/FormulaScript_8h.html", "de/d45/FormulaScript_8h" ],
     [ "GameEventScript.cpp", "d3/deb/GameEventScript_8cpp.html", "d3/deb/GameEventScript_8cpp" ],

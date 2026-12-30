@@ -117,9 +117,14 @@ $(document).ready(function(){initNavTree('d7/d23/ControlledMoverRelayTest_8cpp.h
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/MovementHandlerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellAuraDefines.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">UnitDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellInfoTestHelper.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
+<code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -134,10 +139,120 @@ Functions</h2></td></tr>
 <tr class="separator:a3c98bb5acfdeb1099c66371ac8025f0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abb13c07c975f2d8fe4c3a46071a22336" id="r_abb13c07c975f2d8fe4c3a46071a22336"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d23/ControlledMoverRelayTest_8cpp.html#abb13c07c975f2d8fe4c3a46071a22336">TEST_F</a> (ControlledMoverRelayTest, SkippedTimeOfPossessedCreatureSentAroundTheCreature)</td></tr>
 <tr class="separator:abb13c07c975f2d8fe4c3a46071a22336"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9ddde003c075dca5ed25a7fec9999f7" id="r_aa9ddde003c075dca5ed25a7fec9999f7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d23/ControlledMoverRelayTest_8cpp.html#aa9ddde003c075dca5ed25a7fec9999f7">TEST_F</a> (ControlledMoverRelayTest, KnockbackOfFlyingCreatureRestoresFlightAfterRelay)</td></tr>
+<tr class="separator:aa9ddde003c075dca5ed25a7fec9999f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f0fc05362817ac3778b67e672dd82c7" id="r_a5f0fc05362817ac3778b67e672dd82c7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d23/ControlledMoverRelayTest_8cpp.html#a5f0fc05362817ac3778b67e672dd82c7">TEST_F</a> (ControlledMoverRelayTest, KnockbackOfFlyAuraCreatureRestoresFlightToController)</td></tr>
+<tr class="separator:a5f0fc05362817ac3778b67e672dd82c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2028b2e105e36c9285ecea098374356d" id="r_a2028b2e105e36c9285ecea098374356d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d23/ControlledMoverRelayTest_8cpp.html#a2028b2e105e36c9285ecea098374356d">TEST_F</a> (ControlledMoverRelayTest, NormalPlayerMovementOnFlyingVehicleKeepsFlightFlagsForObservers)</td></tr>
+<tr class="separator:a2028b2e105e36c9285ecea098374356d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a5f0fc05362817ac3778b67e672dd82c7" name="a5f0fc05362817ac3778b67e672dd82c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f0fc05362817ac3778b67e672dd82c7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ControlledMoverRelayTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">KnockbackOfFlyAuraCreatureRestoresFlightToController&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  333</span>{</div>
+<div class="line"><span class="lineno">  334</span>    PossessPet();</div>
+<div class="line"><span class="lineno">  335</span>    ASSERT_NE(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a51d433dde350cd94d7c3c43e30ca997f">AddAura</a>(FlySpell.get(), <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>, <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>);</div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> expectedFlightCounter = Controller-&gt;GetSession()-&gt;GetOrderCounter();</div>
+<div class="line"><span class="lineno">  339</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c">SMSG_MOVE_SET_CAN_FLY</a>);</div>
+<div class="line"><span class="lineno">  340</span>    SendKnockBackAck(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, counter);</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ Controller });</div>
+<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
+<div class="line"><span class="lineno">  344</span>    EXPECT_EQ(Controller-&gt;GetPendingFlightChange(), expectedFlightCounter);</div>
+<div class="line"><span class="lineno">  345</span>}</div>
+<div class="ttc" id="aDBCStructure_8h_html_a3ac65d8635b4379f0d5b75a0e2dfd9c8"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a></div><div class="ttdeci">#define MAX_EFFECT_MASK</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1706</div></div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="ttc" id="aclassPet_html"><div class="ttname"><a href="../../df/d14/classPet.html">Pet</a></div><div class="ttdef"><b>Definition</b> Pet.h:53</div></div>
+<div class="ttc" id="aclassUnit_html_a51d433dde350cd94d7c3c43e30ca997f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a51d433dde350cd94d7c3c43e30ca997f">Unit::AddAura</a></div><div class="ttdeci">Aura * AddAura(uint32 spellId, Unit *target)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16116</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c">SMSG_MOVE_SET_CAN_FLY</a></div><div class="ttdeci">@ SMSG_MOVE_SET_CAN_FLY</div><div class="ttdef"><b>Definition</b> Opcodes.h:865</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l16116">Unit::AddAura()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, and <a class="el" href="../../#l00865">SMSG_MOVE_SET_CAN_FLY</a>.</p>
+
+</div>
+</div>
+<a id="aa9ddde003c075dca5ed25a7fec9999f7" name="aa9ddde003c075dca5ed25a7fec9999f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9ddde003c075dca5ed25a7fec9999f7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ControlledMoverRelayTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">KnockbackOfFlyingCreatureRestoresFlightAfterRelay&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  307</span>{</div>
+<div class="line"><span class="lineno">  308</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a70430c45bdb96d66a3dcbadf5a18d527">SetCanFly</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  309</span>    PossessPet();</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>);</div>
+<div class="line"><span class="lineno">  312</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> expectedFlightCounter = Controller-&gt;GetSession()-&gt;GetOrderCounter();</div>
+<div class="line"><span class="lineno">  313</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c">SMSG_MOVE_SET_CAN_FLY</a>);</div>
+<div class="line"><span class="lineno">  314</span>    SendKnockBackAck(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, counter);</div>
+<div class="line"><span class="lineno">  315</span> </div>
+<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(ControlledMoverRelayCapture::Opcodes,</div>
+<div class="line"><span class="lineno">  317</span>        (std::vector&lt;uint16&gt;{ <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c">SMSG_MOVE_SET_CAN_FLY</a> }));</div>
+<div class="line"><span class="lineno">  318</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, (std::vector&lt;Player*&gt;{ NearUnit, Controller }));</div>
+<div class="line"><span class="lineno">  319</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, (std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() }));</div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_EQ(Controller-&gt;GetPendingFlightChange(), expectedFlightCounter);</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    <span class="comment">// If the server revoked flight before the knockback ack arrives, flight is not restored</span></div>
+<div class="line"><span class="lineno">  323</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> revokedCounter = KnockBack(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>);</div>
+<div class="line"><span class="lineno">  324</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a70430c45bdb96d66a3dcbadf5a18d527">SetCanFly</a>(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  325</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baba2f494d2a79317c9baeba596d8bd66c">SMSG_MOVE_SET_CAN_FLY</a>);</div>
+<div class="line"><span class="lineno">  326</span>    SendKnockBackAck(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, revokedCounter);</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>    EXPECT_TRUE(ControlledMoverRelayCapture::Receivers.empty());</div>
+<div class="line"><span class="lineno">  329</span>}</div>
+<div class="ttc" id="aclassUnit_html_a70430c45bdb96d66a3dcbadf5a18d527"><div class="ttname"><a href="../../df/dd9/classUnit.html#a70430c45bdb96d66a3dcbadf5a18d527">Unit::SetCanFly</a></div><div class="ttdeci">void SetCanFly(bool enable)</div><div class="ttdoc">Add the movement flag: MOVEMENTFLAGCAN_FLY. Generaly only use by players, allowing them to fly by pre...</div><div class="ttdef"><b>Definition</b> Unit.cpp:17657</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a></div><div class="ttdeci">@ MSG_MOVE_KNOCK_BACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:271</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00271">MSG_MOVE_KNOCK_BACK</a>, <a class="el" href="../../#l17657">Unit::SetCanFly()</a>, and <a class="el" href="../../#l00865">SMSG_MOVE_SET_CAN_FLY</a>.</p>
+
+</div>
+</div>
 <a id="a4a32a746e6337919ffb24ff043e207b7" name="a4a32a746e6337919ffb24ff043e207b7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a32a746e6337919ffb24ff043e207b7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a32a746e6337919ffb24ff043e207b7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161,14 +276,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  207</span>{</div>
-<div class="line"><span class="lineno">  208</span>    MindControlVictim();</div>
-<div class="line"><span class="lineno">  209</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba3a5f26e1bbd3c35e01dd0deb4ccfd8f3">SMSG_MOVE_KNOCK_BACK</a>);</div>
-<div class="line"><span class="lineno">  210</span>    KnockBack(Victim);</div>
-<div class="line"><span class="lineno">  211</span> </div>
-<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ Controller });</div>
-<div class="line"><span class="lineno">  213</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ Victim-&gt;GetGUID() });</div>
-<div class="line"><span class="lineno">  214</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  250</span>{</div>
+<div class="line"><span class="lineno">  251</span>    MindControlVictim();</div>
+<div class="line"><span class="lineno">  252</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba3a5f26e1bbd3c35e01dd0deb4ccfd8f3">SMSG_MOVE_KNOCK_BACK</a>);</div>
+<div class="line"><span class="lineno">  253</span>    KnockBack(Victim);</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ Controller });</div>
+<div class="line"><span class="lineno">  256</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ Victim-&gt;GetGUID() });</div>
+<div class="line"><span class="lineno">  257</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba3a5f26e1bbd3c35e01dd0deb4ccfd8f3"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba3a5f26e1bbd3c35e01dd0deb4ccfd8f3">SMSG_MOVE_KNOCK_BACK</a></div><div class="ttdeci">@ SMSG_MOVE_KNOCK_BACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:269</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00269">SMSG_MOVE_KNOCK_BACK</a>.</p>
@@ -176,7 +291,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a393217ad7738186d08ebf255ce983d83" name="a393217ad7738186d08ebf255ce983d83"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a393217ad7738186d08ebf255ce983d83">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a393217ad7738186d08ebf255ce983d83">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -200,30 +315,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  218</span>{</div>
-<div class="line"><span class="lineno">  219</span>    MindControlVictim();</div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(Victim);</div>
-<div class="line"><span class="lineno">  221</span>    Victim-&gt;SetCanTeleport(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  222</span>    Controller-&gt;SetCanTeleport(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  223</span> </div>
-<div class="line"><span class="lineno">  224</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>);</div>
-<div class="line"><span class="lineno">  225</span>    SendKnockBackAck(Victim, counter);</div>
-<div class="line"><span class="lineno">  226</span> </div>
-<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, (std::vector&lt;Player*&gt;{ Victim, NearUnit }));</div>
-<div class="line"><span class="lineno">  228</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), LaunchPos.GetPositionX());</div>
-<div class="line"><span class="lineno">  229</span>    <span class="comment">// The player that flies through the air is the one whose movement may look like a teleport</span></div>
-<div class="line"><span class="lineno">  230</span>    EXPECT_TRUE(Victim-&gt;CanTeleport());</div>
-<div class="line"><span class="lineno">  231</span>    EXPECT_FALSE(Controller-&gt;CanTeleport());</div>
-<div class="line"><span class="lineno">  232</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a></div><div class="ttdeci">@ MSG_MOVE_KNOCK_BACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:271</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  261</span>{</div>
+<div class="line"><span class="lineno">  262</span>    MindControlVictim();</div>
+<div class="line"><span class="lineno">  263</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(Victim);</div>
+<div class="line"><span class="lineno">  264</span>    Victim-&gt;SetCanTeleport(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  265</span>    Controller-&gt;SetCanTeleport(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>);</div>
+<div class="line"><span class="lineno">  268</span>    SendKnockBackAck(Victim, counter);</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, (std::vector&lt;Player*&gt;{ Victim, NearUnit }));</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), LaunchPos.GetPositionX());</div>
+<div class="line"><span class="lineno">  272</span>    <span class="comment">// The player that flies through the air is the one whose movement may look like a teleport</span></div>
+<div class="line"><span class="lineno">  273</span>    EXPECT_TRUE(Victim-&gt;CanTeleport());</div>
+<div class="line"><span class="lineno">  274</span>    EXPECT_FALSE(Controller-&gt;CanTeleport());</div>
+<div class="line"><span class="lineno">  275</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00271">MSG_MOVE_KNOCK_BACK</a>.</p>
 
 </div>
 </div>
 <a id="a3c98bb5acfdeb1099c66371ac8025f0a" name="a3c98bb5acfdeb1099c66371ac8025f0a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3c98bb5acfdeb1099c66371ac8025f0a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c98bb5acfdeb1099c66371ac8025f0a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -247,25 +360,78 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  236</span>{</div>
-<div class="line"><span class="lineno">  237</span>    PossessPet();</div>
-<div class="line"><span class="lineno">  238</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>);</div>
-<div class="line"><span class="lineno">  239</span> </div>
-<div class="line"><span class="lineno">  240</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>);</div>
-<div class="line"><span class="lineno">  241</span>    SendKnockBackAck(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, counter);</div>
-<div class="line"><span class="lineno">  242</span> </div>
-<div class="line"><span class="lineno">  243</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearUnit });</div>
-<div class="line"><span class="lineno">  244</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
-<div class="line"><span class="lineno">  245</span>}</div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassPet_html"><div class="ttname"><a href="../../df/d14/classPet.html">Pet</a></div><div class="ttdef"><b>Definition</b> Pet.h:53</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  279</span>{</div>
+<div class="line"><span class="lineno">  280</span>    PossessPet();</div>
+<div class="line"><span class="lineno">  281</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> counter = KnockBack(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba49da580e834ffdf7a60e5d683ed35b02">MSG_MOVE_KNOCK_BACK</a>);</div>
+<div class="line"><span class="lineno">  284</span>    SendKnockBackAck(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, counter);</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearUnit });</div>
+<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
+<div class="line"><span class="lineno">  288</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00271">MSG_MOVE_KNOCK_BACK</a>.</p>
 
 </div>
 </div>
+<a id="a2028b2e105e36c9285ecea098374356d" name="a2028b2e105e36c9285ecea098374356d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2028b2e105e36c9285ecea098374356d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ControlledMoverRelayTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">NormalPlayerMovementOnFlyingVehicleKeepsFlightFlagsForObservers&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  349</span>{</div>
+<div class="line"><span class="lineno">  350</span>    ASSERT_EQ(Controller-&gt;GetSession()-&gt;GetSecurity(), <a class="code hl_enumvalue" href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a>);</div>
+<div class="line"><span class="lineno">  351</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a70430c45bdb96d66a3dcbadf5a18d527">SetCanFly</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  352</span>    PossessPet();</div>
+<div class="line"><span class="lineno">  353</span> </div>
+<div class="line"><span class="lineno">  354</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keyword">const</span> flightFlags = <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a>;</div>
+<div class="line"><span class="lineno">  355</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  356</span>    SendHeartbeat(<a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>, flightFlags);</div>
+<div class="line"><span class="lineno">  357</span> </div>
+<div class="line"><span class="lineno">  358</span>    ASSERT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearUnit });</div>
+<div class="line"><span class="lineno">  359</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
+<div class="line"><span class="lineno">  360</span>    EXPECT_EQ(ControlledMoverRelayCapture::MoveFlags[0] &amp; flightFlags, flightFlags);</div>
+<div class="line"><span class="lineno">  361</span> </div>
+<div class="line"><span class="lineno">  362</span>    <span class="comment">// Moving the player themselves without a flight aura still strips the flight flags</span></div>
+<div class="line"><span class="lineno">  363</span>    Controller-&gt;SetMover(Controller);</div>
+<div class="line"><span class="lineno">  364</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  365</span>    SendHeartbeat(Controller, flightFlags);</div>
+<div class="line"><span class="lineno">  366</span> </div>
+<div class="line"><span class="lineno">  367</span>    ASSERT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearController });</div>
+<div class="line"><span class="lineno">  368</span>    EXPECT_EQ(ControlledMoverRelayCapture::MoveFlags[0] &amp; flightFlags, 0u);</div>
+<div class="line"><span class="lineno">  369</span>}</div>
+<div class="ttc" id="aCommon_8h_html_adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0"><div class="ttname"><a href="../../dc/d33/Common_8h.html#adaa1cabfe05f8df3c272bdcfd89cdac7a5d534fd54528d86d0f997fa130159df0">SEC_PLAYER</a></div><div class="ttdeci">@ SEC_PLAYER</div><div class="ttdef"><b>Definition</b> Common.h:57</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a></div><div class="ttdeci">@ MOVEMENTFLAG_FLYING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:399</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a></div><div class="ttdeci">@ MOVEMENTFLAG_CAN_FLY</div><div class="ttdef"><b>Definition</b> UnitDefines.h:398</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a></div><div class="ttdeci">@ MSG_MOVE_HEARTBEAT</div><div class="ttdef"><b>Definition</b> Opcodes.h:268</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00398">MOVEMENTFLAG_CAN_FLY</a>, <a class="el" href="../../#l00399">MOVEMENTFLAG_FLYING</a>, <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>, <a class="el" href="../../#l00057">SEC_PLAYER</a>, and <a class="el" href="../../#l17657">Unit::SetCanFly()</a>.</p>
+
+</div>
+</div>
 <a id="abb13c07c975f2d8fe4c3a46071a22336" name="abb13c07c975f2d8fe4c3a46071a22336"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abb13c07c975f2d8fe4c3a46071a22336">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abb13c07c975f2d8fe4c3a46071a22336">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -289,18 +455,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  249</span>{</div>
-<div class="line"><span class="lineno">  250</span>    PossessPet();</div>
-<div class="line"><span class="lineno">  251</span> </div>
-<div class="line"><span class="lineno">  252</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baee53d43c2669825934ef6be3e51c3c21">MSG_MOVE_TIME_SKIPPED</a>);</div>
-<div class="line"><span class="lineno">  253</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4670bedebf12e64dad96137edc6434a0">CMSG_MOVE_TIME_SKIPPED</a>, 16);</div>
-<div class="line"><span class="lineno">  254</span>    packet &lt;&lt; <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a27858daca373d521d26feea68d1906a8">GetPackGUID</a>();</div>
-<div class="line"><span class="lineno">  255</span>    packet &lt;&lt; TIME_SKIPPED;</div>
-<div class="line"><span class="lineno">  256</span>    Controller-&gt;GetSession()-&gt;HandleMoveTimeSkippedOpcode(packet);</div>
-<div class="line"><span class="lineno">  257</span> </div>
-<div class="line"><span class="lineno">  258</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearUnit });</div>
-<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
-<div class="line"><span class="lineno">  260</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  292</span>{</div>
+<div class="line"><span class="lineno">  293</span>    PossessPet();</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>    ControlledMoverRelayCapture::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baee53d43c2669825934ef6be3e51c3c21">MSG_MOVE_TIME_SKIPPED</a>);</div>
+<div class="line"><span class="lineno">  296</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4670bedebf12e64dad96137edc6434a0">CMSG_MOVE_TIME_SKIPPED</a>, 16);</div>
+<div class="line"><span class="lineno">  297</span>    packet &lt;&lt; <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a27858daca373d521d26feea68d1906a8">GetPackGUID</a>();</div>
+<div class="line"><span class="lineno">  298</span>    packet &lt;&lt; TIME_SKIPPED;</div>
+<div class="line"><span class="lineno">  299</span>    Controller-&gt;GetSession()-&gt;HandleMoveTimeSkippedOpcode(packet);</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    EXPECT_EQ(ControlledMoverRelayCapture::Receivers, std::vector&lt;Player*&gt;{ NearUnit });</div>
+<div class="line"><span class="lineno">  302</span>    EXPECT_EQ(ControlledMoverRelayCapture::Units, std::vector&lt;ObjectGuid&gt;{ <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>() });</div>
+<div class="line"><span class="lineno">  303</span>}</div>
 <div class="ttc" id="aclassObject_html_a27858daca373d521d26feea68d1906a8"><div class="ttname"><a href="../../d8/d4b/classObject.html#a27858daca373d521d26feea68d1906a8">Object::GetPackGUID</a></div><div class="ttdeci">PackedGuid const &amp; GetPackGUID() const</div><div class="ttdef"><b>Definition</b> Object.h:122</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4670bedebf12e64dad96137edc6434a0"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4670bedebf12e64dad96137edc6434a0">CMSG_MOVE_TIME_SKIPPED</a></div><div class="ttdeci">@ CMSG_MOVE_TIME_SKIPPED</div><div class="ttdef"><b>Definition</b> Opcodes.h:748</div></div>
@@ -316,7 +482,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_8f096f42f179db04da5af9aebd0ca7a7.html">Movement</a></li><li class="navelem"><a class="el" href="../../d7/d23/ControlledMoverRelayTest_8cpp.html">ControlledMoverRelayTest.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:17 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

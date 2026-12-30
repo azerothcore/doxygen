@@ -2,6 +2,7 @@ var classSmartAIMgr =
 [
     [ "SmartAIMgr", "da/d9e/classSmartAIMgr.html#af0d63c3897cd3f3520d4f4f8cd709d19", null ],
     [ "~SmartAIMgr", "da/d9e/classSmartAIMgr.html#abfe39315c88150e426ce1e421a739a14", null ],
+    [ "AddScriptForTest", "da/d9e/classSmartAIMgr.html#a96400bdd98c614f16c93d2e691f1ae67", null ],
     [ "CheckIfSmartAIInDatabaseExists", "da/d9e/classSmartAIMgr.html#a5d1a87fe89c2db59bacf496766304f3c", null ],
     [ "CheckUnusedActionParams", "da/d9e/classSmartAIMgr.html#ada782861c6465b53febcb835c201b46b", null ],
     [ "CheckUnusedEventParams", "da/d9e/classSmartAIMgr.html#ac8bd37889f7c8cd41359f0d81110a42f", null ],
@@ -25,5 +26,6 @@ var classSmartAIMgr =
     [ "IsTextValid", "da/d9e/classSmartAIMgr.html#ab17b5915ed93c9238e1db244af053313", null ],
     [ "LoadSmartAIFromDB", "da/d9e/classSmartAIMgr.html#ad29edf0f46841b176529e386a669cba0", null ],
     [ "NotNULL", "da/d9e/classSmartAIMgr.html#a2faf54e12bcca4f2b293927f83519ceb", null ],
+    [ "RemoveScriptForTest", "da/d9e/classSmartAIMgr.html#ae26465e60d4064a78159c88bf035a1e9", null ],
     [ "mEventMap", "da/d9e/classSmartAIMgr.html#a058fc520249afed73a0800f881feabd5", null ]
 ];

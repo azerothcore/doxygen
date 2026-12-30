@@ -2,6 +2,7 @@ var structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapS
 [
     [ "instance_halls_of_stone_InstanceMapScript", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#abf1e566b7cff32561a68c7ad59783126", null ],
     [ "CheckAchievementCriteriaMeet", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#a0cb02aa1c1e2147eac7f925173a045ff", null ],
+    [ "CheckRequiredBosses", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#a7e6809ca780ce9d935c0787a3b49f1f4", null ],
     [ "GetData", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#ae12e593786124d9151b06a8aa35a9024", null ],
     [ "GetGuidData", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#ae1a1acdf4eace32ad37e3556c35e3ca2", null ],
     [ "Initialize", "d0/d75/structinstance__halls__of__stone_1_1instance__halls__of__stone__InstanceMapScript.html#a62feee8bc5d28c3361a62a77188c4dd0", null ],

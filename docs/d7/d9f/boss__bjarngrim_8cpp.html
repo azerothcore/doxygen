@@ -113,9 +113,20 @@ $(document).ready(function(){initNavTree('d7/d9f/boss__bjarngrim_8cpp.html','../
   <div class="headertitle"><div class="title">boss_bjarngrim.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">Creature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">CreatureAI.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Duration.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">EventMap.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MotionMaster.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Random.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedEscortAI.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TemporarySummon.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Unit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">halls_of_lightning.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -134,9 +145,7 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c">SPELL_DEFENSIVE_AURA</a> = 41105
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0">SPELL_BJARNGRIM_REFLETION</a> = 36096
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a> = 12555
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c">SPELL_BJARNGRIM_REFLECTION</a> = 36096
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa">SPELL_KNOCK_AWAY</a> = 52029
 , <br />
@@ -146,7 +155,9 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2">SPELL_BERSERKER_AURA</a> = 41107
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a> = 16856
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a> = 58769
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a> = 15284
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801">SPELL_WHIRLWIND</a> = 52027
 , <br />
@@ -154,9 +165,9 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2">SPELL_BATTLE_AURA</a> = 41106
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a> = 58769
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a> = 12555
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a> = 15284
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a> = 16856
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1">SPELL_SLAM</a> = 52026
 , <br />
@@ -170,41 +181,45 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:ae8475905b6004061a8bb5371742fd9c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa75a1bce0a129dd575456252cf7c20e7" id="r_aa75a1bce0a129dd575456252cf7c20e7"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7">BjarngrimOther</a> { <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a> = 1
+<tr class="memitem:a1969dca95182bddf5ece49e0fe894e94" id="r_a1969dca95182bddf5ece49e0fe894e94"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94">BjarngrimStances</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a> = 1
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a> = 2
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a> = 2
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a> = 3
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a> = 29240
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a> = 37871
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a> = 35642
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a> = 43623
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a> = 3
 <br />
  }</td></tr>
-<tr class="separator:aa75a1bce0a129dd575456252cf7c20e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a1969dca95182bddf5ece49e0fe894e94"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a730a27ba2b65b1724671dad557b7c05e" id="r_a730a27ba2b65b1724671dad557b7c05e"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a730a27ba2b65b1724671dad557b7c05e">BjarngrimNPCs</a> { <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a> = 29240
+ }</td></tr>
+<tr class="separator:a730a27ba2b65b1724671dad557b7c05e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0cde1e52cf202db0a56084bc5b6321c" id="r_ab0cde1e52cf202db0a56084bc5b6321c"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321c">BjarngrimEquipment</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a> = 37871
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a> = 35642
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a> = 43623
+<br />
+ }</td></tr>
+<tr class="separator:ab0cde1e52cf202db0a56084bc5b6321c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa8c3e344bed87b5cb609d644244a84dc" id="r_aa8c3e344bed87b5cb609d644244a84dc"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dc">BjarngrimEvents</a> { <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688">EVENT_BJARNGRIM_CHANGE_STANCE</a> = 1
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b">EVENT_BJARNGRIM_REFLECTION</a> = 11
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a> = 12
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a> = 12
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a> = 13
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a> = 13
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a> = 14
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a> = 21
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a> = 21
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a> = 22
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a> = 22
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a> = 23
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a> = 31
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a> = 31
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a> = 32
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a> = 32
 , <br />
 &#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43">EVENT_BJARNGRIM_SLAM</a> = 33
 , <br />
@@ -216,27 +231,38 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:aa8c3e344bed87b5cb609d644244a84dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34a1b224b8db54cacd01d75b910f04e3" id="r_a34a1b224b8db54cacd01d75b910f04e3"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3">Yells</a> { <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a> = 0
+<tr class="memitem:af6ebe83edb41a3dcc12899de2f98a868" id="r_af6ebe83edb41a3dcc12899de2f98a868"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868">BjarngrimWaypoints</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8">WAYPOINT_FIRST_CHARGE_UP</a> = 1
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a> = 1
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50">WAYPOINT_FIRST_PLATFORM</a> = 2
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a> = 2
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e">WAYPOINT_FIRST_DISCHARGE</a> = 3
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a> = 3
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84">WAYPOINT_SECOND_CHARGE_UP</a> = 4
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a> = 4
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90">WAYPOINT_SECOND_PLATFORM</a> = 5
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a> = 5
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f">WAYPOINT_SECOND_DISCHARGE</a> = 6
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec">EMOTE_DEFENSIVE_STANCE</a> = 6
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8">EMOTE_BATTLE_STANCE</a> = 7
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b">EMOTE_BERSEKER_STANCE</a> = 8
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2">WAYPOINT_PATH_END</a> = 7
 <br />
  }</td></tr>
-<tr class="separator:a34a1b224b8db54cacd01d75b910f04e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:af6ebe83edb41a3dcc12899de2f98a868"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb3a7a73a6d1f2534dd0e39066f6f150" id="r_abb3a7a73a6d1f2534dd0e39066f6f150"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150">BjarngrimTexts</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a> = 0
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a> = 1
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a> = 2
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a> = 4
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a> = 5
+<br />
+ }</td></tr>
+<tr class="separator:abb3a7a73a6d1f2534dd0e39066f6f150"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -244,6 +270,33 @@ Functions</h2></td></tr>
 <tr class="separator:a98d5cb494be126bd533ec544a2230472"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="ab0cde1e52cf202db0a56084bc5b6321c" name="ab0cde1e52cf202db0a56084bc5b6321c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0cde1e52cf202db0a56084bc5b6321c">&#9670;&#160;</a></span>BjarngrimEquipment</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321c">BjarngrimEquipment</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7" name="ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7"></a>EQUIP_SWORD&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2" name="ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2"></a>EQUIP_SHIELD&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8" name="ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8"></a>EQUIP_MACE&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   79</span>{</div>
+<div class="line"><span class="lineno">   80</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a>                         = 37871,</div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a>                        = 35642,</div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a>                          = 43623,</div>
+<div class="line"><span class="lineno">   83</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321ca1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a></div><div class="ttdeci">@ EQUIP_SWORD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:80</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321cadf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a></div><div class="ttdeci">@ EQUIP_SHIELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:81</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ab0cde1e52cf202db0a56084bc5b6321caea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a></div><div class="ttdeci">@ EQUIP_MACE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:82</div></div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="aa8c3e344bed87b5cb609d644244a84dc" name="aa8c3e344bed87b5cb609d644244a84dc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa8c3e344bed87b5cb609d644244a84dc">&#9670;&#160;</a></span>BjarngrimEvents</h2>
 
@@ -258,100 +311,77 @@ Functions</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688" name="aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688"></a>EVENT_BJARNGRIM_CHANGE_STANCE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b" name="aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b"></a>EVENT_BJARNGRIM_REFLECTION&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611" name="aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611"></a>EVENT_BJARNGRIM_PUMMEL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd" name="aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd"></a>EVENT_BJARNGRIM_KNOCK&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15" name="aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15"></a>EVENT_BJARNGRIM_IRONFORM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e" name="aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e"></a>EVENT_BJARNGRIM_MORTAL_STRIKE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862" name="aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862"></a>EVENT_BJARNGRIM_WHIRLWIND&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a" name="aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a"></a>EVENT_BJARNGRIM_INTERCEPT&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a" name="aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a"></a>EVENT_BJARNGRIM_CLEAVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862" name="aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862"></a>EVENT_BJARNGRIM_WHIRLWIND&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611" name="aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611"></a>EVENT_BJARNGRIM_PUMMEL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e" name="aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e"></a>EVENT_BJARNGRIM_MORTAL_STRIKE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43" name="aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43"></a>EVENT_BJARNGRIM_SLAM&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9" name="aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9"></a>EVENT_ARC_WELD&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4" name="aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4"></a>EVENT_RENEW_STEEL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993" name="aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993"></a>EVENT_CHARGE_UP&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   72</span>{</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688">EVENT_BJARNGRIM_CHANGE_STANCE</a>       = 1,</div>
-<div class="line"><span class="lineno">   74</span> </div>
-<div class="line"><span class="lineno">   75</span>    <span class="comment">// DEFENSIVE STANCE</span></div>
-<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b">EVENT_BJARNGRIM_REFLECTION</a>          = 11,</div>
-<div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a>              = 12,</div>
-<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a>               = 13,</div>
-<div class="line"><span class="lineno">   79</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a>            = 14,</div>
-<div class="line"><span class="lineno">   80</span> </div>
-<div class="line"><span class="lineno">   81</span>    <span class="comment">// BERSERKER STANCE</span></div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a>       = 21,</div>
-<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a>           = 22,</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>    <span class="comment">// BATTLE STANCE</span></div>
-<div class="line"><span class="lineno">   86</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a>           = 31,</div>
-<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a>              = 32,</div>
-<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43">EVENT_BJARNGRIM_SLAM</a>                = 33,</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>    <span class="comment">// STORMFORGED LIEUTENANT</span></div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9">EVENT_ARC_WELD</a>                      = 41,</div>
-<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4">EVENT_RENEW_STEEL</a>                   = 42,</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>{</div>
+<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688">EVENT_BJARNGRIM_CHANGE_STANCE</a>       = 1,</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>    <span class="comment">// DEFENSIVE STANCE</span></div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b">EVENT_BJARNGRIM_REFLECTION</a>          = 11,</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a>               = 12,</div>
+<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a>            = 13,</div>
 <div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>    <span class="comment">// CHARGE UP</span></div>
-<div class="line"><span class="lineno">   95</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993">EVENT_CHARGE_UP</a>                     = 51,</div>
-<div class="line"><span class="lineno">   96</span>};</div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b">EVENT_BJARNGRIM_REFLECTION</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_REFLECTION</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:76</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_KNOCK</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:78</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_PUMMEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:77</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_CLEAVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:87</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43">EVENT_BJARNGRIM_SLAM</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_SLAM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:88</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688">EVENT_BJARNGRIM_CHANGE_STANCE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_CHANGE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:73</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993">EVENT_CHARGE_UP</a></div><div class="ttdeci">@ EVENT_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:95</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9">EVENT_ARC_WELD</a></div><div class="ttdeci">@ EVENT_ARC_WELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:91</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_INTERCEPT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:86</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4">EVENT_RENEW_STEEL</a></div><div class="ttdeci">@ EVENT_RENEW_STEEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:92</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_IRONFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:79</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_MORTAL_STRIKE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:82</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_WHIRLWIND</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:83</div></div>
+<div class="line"><span class="lineno">   94</span>    <span class="comment">// BERSERKER STANCE</span></div>
+<div class="line"><span class="lineno">   95</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a>           = 21,</div>
+<div class="line"><span class="lineno">   96</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a>              = 22,</div>
+<div class="line"><span class="lineno">   97</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a>           = 23,</div>
+<div class="line"><span class="lineno">   98</span> </div>
+<div class="line"><span class="lineno">   99</span>    <span class="comment">// BATTLE STANCE</span></div>
+<div class="line"><span class="lineno">  100</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a>              = 31,</div>
+<div class="line"><span class="lineno">  101</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a>       = 32,</div>
+<div class="line"><span class="lineno">  102</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43">EVENT_BJARNGRIM_SLAM</a>                = 33,</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>    <span class="comment">// STORMFORGED LIEUTENANT</span></div>
+<div class="line"><span class="lineno">  105</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9">EVENT_ARC_WELD</a>                      = 41,</div>
+<div class="line"><span class="lineno">  106</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4">EVENT_RENEW_STEEL</a>                   = 42,</div>
+<div class="line"><span class="lineno">  107</span> </div>
+<div class="line"><span class="lineno">  108</span>    <span class="comment">// CHARGE UP</span></div>
+<div class="line"><span class="lineno">  109</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993">EVENT_CHARGE_UP</a>                     = 51,</div>
+<div class="line"><span class="lineno">  110</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca248b5d28ba71eaca7bebb2db0e87af8b">EVENT_BJARNGRIM_REFLECTION</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_REFLECTION</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:90</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca24f4f4bac6cecf0e43425b68d2b615cd">EVENT_BJARNGRIM_KNOCK</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_KNOCK</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:91</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca4830af31d137d05b4c666ec8f1aaf611">EVENT_BJARNGRIM_PUMMEL</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_PUMMEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:100</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca57bfe9818949e1d4da58a470d31fba8a">EVENT_BJARNGRIM_CLEAVE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_CLEAVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:96</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca6ef3d3176238bc6f7a078dd18b7a7d43">EVENT_BJARNGRIM_SLAM</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_SLAM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:102</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca86c4301f1389fc68ef05ba6f2fcec688">EVENT_BJARNGRIM_CHANGE_STANCE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_CHANGE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:87</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8810dd09ce40935945293f7d0c4a7993">EVENT_CHARGE_UP</a></div><div class="ttdeci">@ EVENT_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:109</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca8f1e729a2691ae197dd2e50093d7cef9">EVENT_ARC_WELD</a></div><div class="ttdeci">@ EVENT_ARC_WELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:105</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9141549f0f2af9036ec564fc86f02f9a">EVENT_BJARNGRIM_INTERCEPT</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_INTERCEPT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:95</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca92fa70f34449aff6e5f446edfbf17db4">EVENT_RENEW_STEEL</a></div><div class="ttdeci">@ EVENT_RENEW_STEEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:106</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dca9f7b79338b81736f4c09a76aef4bee15">EVENT_BJARNGRIM_IRONFORM</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_IRONFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:92</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcac5deb5b1814a6648fd46b7769f9b061e">EVENT_BJARNGRIM_MORTAL_STRIKE</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_MORTAL_STRIKE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:101</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa8c3e344bed87b5cb609d644244a84dcaca71c4efbc2a36db2583131534dd0862">EVENT_BJARNGRIM_WHIRLWIND</a></div><div class="ttdeci">@ EVENT_BJARNGRIM_WHIRLWIND</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:97</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="aa75a1bce0a129dd575456252cf7c20e7" name="aa75a1bce0a129dd575456252cf7c20e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa75a1bce0a129dd575456252cf7c20e7">&#9670;&#160;</a></span>BjarngrimOther</h2>
+<a id="a730a27ba2b65b1724671dad557b7c05e" name="a730a27ba2b65b1724671dad557b7c05e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a730a27ba2b65b1724671dad557b7c05e">&#9670;&#160;</a></span>BjarngrimNPCs</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7">BjarngrimOther</a></td>
+          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a730a27ba2b65b1724671dad557b7c05e">BjarngrimNPCs</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4" name="aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4"></a>STANCE_DEFENSIVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717" name="aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717"></a>STANCE_BERSERKER&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c" name="aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c"></a>STANCE_BATTLE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b" name="aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b"></a>NPC_STORMFORGED_LIEUTENANT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7" name="aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7"></a>EQUIP_SWORD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2" name="aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2"></a>EQUIP_SHIELD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8" name="aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8"></a>EQUIP_MACE&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b" name="a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b"></a>NPC_STORMFORGED_LIEUTENANT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   56</span>{</div>
-<div class="line"><span class="lineno">   57</span>    <span class="comment">// Stances</span></div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a>                    = 1,</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a>                    = 2,</div>
-<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a>                       = 3,</div>
-<div class="line"><span class="lineno">   61</span> </div>
-<div class="line"><span class="lineno">   62</span>    <span class="comment">// NPCs</span></div>
-<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a>          = 29240,</div>
-<div class="line"><span class="lineno">   64</span> </div>
-<div class="line"><span class="lineno">   65</span>    <span class="comment">// Models</span></div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a>                         = 37871,</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a>                        = 35642,</div>
-<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a>                          = 43623,</div>
-<div class="line"><span class="lineno">   69</span>};</div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a1bf81c2232a2868696971030a104f9e7">EQUIP_SWORD</a></div><div class="ttdeci">@ EQUIP_SWORD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:66</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a></div><div class="ttdeci">@ STANCE_BERSERKER</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:59</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a></div><div class="ttdeci">@ STANCE_BATTLE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:60</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7a4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a></div><div class="ttdeci">@ NPC_STORMFORGED_LIEUTENANT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:63</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a></div><div class="ttdeci">@ STANCE_DEFENSIVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:58</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7adf5a36766d0b90662b724540a47496f2">EQUIP_SHIELD</a></div><div class="ttdeci">@ EQUIP_SHIELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:67</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#aa75a1bce0a129dd575456252cf7c20e7aea8347fd982a7c0147d20184f2a64be8">EQUIP_MACE</a></div><div class="ttdeci">@ EQUIP_MACE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:68</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   74</span>{</div>
+<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a>          = 29240,</div>
+<div class="line"><span class="lineno">   76</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a730a27ba2b65b1724671dad557b7c05ea4cf21743b9e570bb5074274340ba435b">NPC_STORMFORGED_LIEUTENANT</a></div><div class="ttdeci">@ NPC_STORMFORGED_LIEUTENANT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:75</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -369,118 +399,175 @@ Functions</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888" name="ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888"></a>SPELL_DEFENSIVE_STANCE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c" name="ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c"></a>SPELL_DEFENSIVE_AURA&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0" name="ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0"></a>SPELL_BJARNGRIM_REFLETION&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2" name="ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2"></a>SPELL_PUMMEL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c" name="ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c"></a>SPELL_BJARNGRIM_REFLECTION&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa" name="ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa"></a>SPELL_KNOCK_AWAY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880" name="ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880"></a>SPELL_IRONFORM&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb" name="ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb"></a>SPELL_BERSERKER_STANCE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2" name="ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2"></a>SPELL_BERSERKER_AURA&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110" name="ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110"></a>SPELL_MORTAL_STRIKE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe" name="ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe"></a>SPELL_INTERCEPT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb" name="ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb"></a>SPELL_CLEAVE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801" name="ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801"></a>SPELL_WHIRLWIND&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67" name="ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67"></a>SPELL_BATTLE_STANCE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2" name="ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2"></a>SPELL_BATTLE_AURA&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe" name="ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe"></a>SPELL_INTERCEPT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb" name="ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb"></a>SPELL_CLEAVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2" name="ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2"></a>SPELL_PUMMEL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110" name="ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110"></a>SPELL_MORTAL_STRIKE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1" name="ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1"></a>SPELL_SLAM&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947" name="ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947"></a>SPELL_CHARGE_UP&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf" name="ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf"></a>SPELL_TEMPORARY_ELECTRICAL_CHARGE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636" name="ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636"></a>SPELL_ARC_WELD&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464" name="ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464"></a>SPELL_RENEW_STEEL&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
-<div class="line"><span class="lineno">   25</span>    <span class="comment">// DEFENSIVE STANCE</span></div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888">SPELL_DEFENSIVE_STANCE</a>              = 53790,</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c">SPELL_DEFENSIVE_AURA</a>                = 41105,</div>
-<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0">SPELL_BJARNGRIM_REFLETION</a>           = 36096,</div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a>                        = 12555,</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa">SPELL_KNOCK_AWAY</a>                    = 52029,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880">SPELL_IRONFORM</a>                      = 52022,</div>
-<div class="line"><span class="lineno">   32</span> </div>
-<div class="line"><span class="lineno">   33</span>    <span class="comment">// BERSERKER STANCE</span></div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb">SPELL_BERSERKER_STANCE</a>              = 53791,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2">SPELL_BERSERKER_AURA</a>                = 41107,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a>                 = 16856,</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801">SPELL_WHIRLWIND</a>                     = 52027,</div>
-<div class="line"><span class="lineno">   38</span> </div>
-<div class="line"><span class="lineno">   39</span>    <span class="comment">// BATTLE STANCE</span></div>
-<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67">SPELL_BATTLE_STANCE</a>                 = 53792,</div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2">SPELL_BATTLE_AURA</a>                   = 41106,</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a>                     = 58769,</div>
-<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a>                        = 15284,</div>
-<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1">SPELL_SLAM</a>                          = 52026,</div>
-<div class="line"><span class="lineno">   45</span> </div>
-<div class="line"><span class="lineno">   46</span>    <span class="comment">//OTHER SPELLS</span></div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947">SPELL_CHARGE_UP</a>                     = 52098,      <span class="comment">// only used when starting walk from one platform to the other</span></div>
-<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf">SPELL_TEMPORARY_ELECTRICAL_CHARGE</a>   = 52092,      <span class="comment">// triggered part of above</span></div>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>{</div>
+<div class="line"><span class="lineno">   36</span>    <span class="comment">// DEFENSIVE STANCE</span></div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888">SPELL_DEFENSIVE_STANCE</a>              = 53790,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c">SPELL_DEFENSIVE_AURA</a>                = 41105,</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c">SPELL_BJARNGRIM_REFLECTION</a>          = 36096,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa">SPELL_KNOCK_AWAY</a>                    = 52029,</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880">SPELL_IRONFORM</a>                      = 52022,</div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>    <span class="comment">// BERSERKER STANCE</span></div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb">SPELL_BERSERKER_STANCE</a>              = 53791,</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2">SPELL_BERSERKER_AURA</a>                = 41107,</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a>                     = 58769,</div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a>                        = 15284,</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801">SPELL_WHIRLWIND</a>                     = 52027,</div>
 <div class="line"><span class="lineno">   49</span> </div>
-<div class="line"><span class="lineno">   50</span>    <span class="comment">// STORMFORGED LIEUTENANT</span></div>
-<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636">SPELL_ARC_WELD</a>                      = 59085,</div>
-<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464">SPELL_RENEW_STEEL</a>                   = 52774,</div>
-<div class="line"><span class="lineno">   53</span>};</div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a></div><div class="ttdeci">@ SPELL_CLEAVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:43</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67">SPELL_BATTLE_STANCE</a></div><div class="ttdeci">@ SPELL_BATTLE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:40</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888">SPELL_DEFENSIVE_STANCE</a></div><div class="ttdeci">@ SPELL_DEFENSIVE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:26</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a></div><div class="ttdeci">@ SPELL_PUMMEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:29</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2">SPELL_BATTLE_AURA</a></div><div class="ttdeci">@ SPELL_BATTLE_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:41</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf">SPELL_TEMPORARY_ELECTRICAL_CHARGE</a></div><div class="ttdeci">@ SPELL_TEMPORARY_ELECTRICAL_CHARGE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:48</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464">SPELL_RENEW_STEEL</a></div><div class="ttdeci">@ SPELL_RENEW_STEEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:52</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1">SPELL_SLAM</a></div><div class="ttdeci">@ SPELL_SLAM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:44</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a></div><div class="ttdeci">@ SPELL_MORTAL_STRIKE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:36</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880">SPELL_IRONFORM</a></div><div class="ttdeci">@ SPELL_IRONFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:31</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a></div><div class="ttdeci">@ SPELL_INTERCEPT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:42</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c">SPELL_DEFENSIVE_AURA</a></div><div class="ttdeci">@ SPELL_DEFENSIVE_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:27</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636">SPELL_ARC_WELD</a></div><div class="ttdeci">@ SPELL_ARC_WELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:51</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947">SPELL_CHARGE_UP</a></div><div class="ttdeci">@ SPELL_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:47</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa">SPELL_KNOCK_AWAY</a></div><div class="ttdeci">@ SPELL_KNOCK_AWAY</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:30</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2">SPELL_BERSERKER_AURA</a></div><div class="ttdeci">@ SPELL_BERSERKER_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:35</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aeca77366f50fdf9b5942c955a1dd3ab0">SPELL_BJARNGRIM_REFLETION</a></div><div class="ttdeci">@ SPELL_BJARNGRIM_REFLETION</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:28</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801">SPELL_WHIRLWIND</a></div><div class="ttdeci">@ SPELL_WHIRLWIND</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:37</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb">SPELL_BERSERKER_STANCE</a></div><div class="ttdeci">@ SPELL_BERSERKER_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:34</div></div>
+<div class="line"><span class="lineno">   50</span>    <span class="comment">// BATTLE STANCE</span></div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67">SPELL_BATTLE_STANCE</a>                 = 53792,</div>
+<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2">SPELL_BATTLE_AURA</a>                   = 41106,</div>
+<div class="line"><span class="lineno">   53</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a>                        = 12555,</div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a>                 = 16856,</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1">SPELL_SLAM</a>                          = 52026,</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>    <span class="comment">// OTHER SPELLS</span></div>
+<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947">SPELL_CHARGE_UP</a>                     = 52098,      <span class="comment">// only used when starting walk from one platform to the other</span></div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf">SPELL_TEMPORARY_ELECTRICAL_CHARGE</a>   = 52092,      <span class="comment">// also cast by spell_linked_spell when Charge Up ends</span></div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>    <span class="comment">// STORMFORGED LIEUTENANT</span></div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636">SPELL_ARC_WELD</a>                      = 59085,</div>
+<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464">SPELL_RENEW_STEEL</a>                   = 52774,</div>
+<div class="line"><span class="lineno">   64</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a0de0a536dbf18ec5c2e76cfee1d751eb">SPELL_CLEAVE</a></div><div class="ttdeci">@ SPELL_CLEAVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:47</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a41ce71340ee83e54f79b23f481841b67">SPELL_BATTLE_STANCE</a></div><div class="ttdeci">@ SPELL_BATTLE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:51</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a42ad843e027997c6d45d536ead4be888">SPELL_DEFENSIVE_STANCE</a></div><div class="ttdeci">@ SPELL_DEFENSIVE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:37</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a519a01b082bf9c3f4ed0feed5286cab2">SPELL_PUMMEL</a></div><div class="ttdeci">@ SPELL_PUMMEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:53</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a524f66194de47aa0a5bcf1fcbb87f90c">SPELL_BJARNGRIM_REFLECTION</a></div><div class="ttdeci">@ SPELL_BJARNGRIM_REFLECTION</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:39</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a53e671d5bc5bcf6bcdd48980363e25a2">SPELL_BATTLE_AURA</a></div><div class="ttdeci">@ SPELL_BATTLE_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:52</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a5b02476a1ed7cf751a23a52c425e89bf">SPELL_TEMPORARY_ELECTRICAL_CHARGE</a></div><div class="ttdeci">@ SPELL_TEMPORARY_ELECTRICAL_CHARGE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:59</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a736a3648d8f424db19db6f22f30c8464">SPELL_RENEW_STEEL</a></div><div class="ttdeci">@ SPELL_RENEW_STEEL</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:63</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7460cd0689ffc4b009eb78d8096e1af1">SPELL_SLAM</a></div><div class="ttdeci">@ SPELL_SLAM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:55</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a></div><div class="ttdeci">@ SPELL_MORTAL_STRIKE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:54</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7e16eba213ddf13353328efd8a454880">SPELL_IRONFORM</a></div><div class="ttdeci">@ SPELL_IRONFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:41</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a></div><div class="ttdeci">@ SPELL_INTERCEPT</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:46</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a85efe8f391c1cb84a8d0e46e4a8cc48c">SPELL_DEFENSIVE_AURA</a></div><div class="ttdeci">@ SPELL_DEFENSIVE_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:38</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8847aff455d18589d5c90f2e5e4a9636">SPELL_ARC_WELD</a></div><div class="ttdeci">@ SPELL_ARC_WELD</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:62</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2a8ae77f940b180dd102e8592e6981c947">SPELL_CHARGE_UP</a></div><div class="ttdeci">@ SPELL_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:58</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aa72ede58fa3714726fab8d4b7252f5fa">SPELL_KNOCK_AWAY</a></div><div class="ttdeci">@ SPELL_KNOCK_AWAY</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:40</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2ae97cb1be902d185d951cd35c513003c2">SPELL_BERSERKER_AURA</a></div><div class="ttdeci">@ SPELL_BERSERKER_AURA</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:45</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2aed3f27157e41ec7644a53b6f9a827801">SPELL_WHIRLWIND</a></div><div class="ttdeci">@ SPELL_WHIRLWIND</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:48</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#ae8475905b6004061a8bb5371742fd9c2afeadac8f44ad469cd2825322c233e2fb">SPELL_BERSERKER_STANCE</a></div><div class="ttdeci">@ SPELL_BERSERKER_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:44</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a34a1b224b8db54cacd01d75b910f04e3" name="a34a1b224b8db54cacd01d75b910f04e3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a34a1b224b8db54cacd01d75b910f04e3">&#9670;&#160;</a></span>Yells</h2>
+<a id="a1969dca95182bddf5ece49e0fe894e94" name="a1969dca95182bddf5ece49e0fe894e94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1969dca95182bddf5ece49e0fe894e94">&#9670;&#160;</a></span>BjarngrimStances</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d2/dff/boss__balinda_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3">Yells</a></td>
+          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94">BjarngrimStances</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe" name="a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe"></a>SAY_AGGRO&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38" name="a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38"></a>SAY_DEFENSIVE_STANCE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd" name="a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd"></a>SAY_BATTLE_STANCE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe" name="a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe"></a>SAY_BERSERKER_STANCE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75" name="a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75"></a>SAY_SLAY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e" name="a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e"></a>SAY_DEATH&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec" name="a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec"></a>EMOTE_DEFENSIVE_STANCE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8" name="a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8"></a>EMOTE_BATTLE_STANCE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b" name="a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b"></a>EMOTE_BERSEKER_STANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4" name="a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4"></a>STANCE_DEFENSIVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717" name="a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717"></a>STANCE_BERSERKER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c" name="a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c"></a>STANCE_BATTLE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   99</span>{</div>
-<div class="line"><span class="lineno">  100</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                               = 0,</div>
-<div class="line"><span class="lineno">  101</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a>                    = 1,</div>
-<div class="line"><span class="lineno">  102</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a>                       = 2,</div>
-<div class="line"><span class="lineno">  103</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a>                    = 3,</div>
-<div class="line"><span class="lineno">  104</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                                = 4,</div>
-<div class="line"><span class="lineno">  105</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                               = 5,</div>
-<div class="line"><span class="lineno">  106</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec">EMOTE_DEFENSIVE_STANCE</a>                  = 6,</div>
-<div class="line"><span class="lineno">  107</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8">EMOTE_BATTLE_STANCE</a>                     = 7,</div>
-<div class="line"><span class="lineno">  108</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b">EMOTE_BERSEKER_STANCE</a>                   = 8,</div>
-<div class="line"><span class="lineno">  109</span>};</div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:105</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a085ef5f3f2013f01c6a98651cdbdb4ec">EMOTE_DEFENSIVE_STANCE</a></div><div class="ttdeci">@ EMOTE_DEFENSIVE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:106</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:100</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6cc32e84f3c98592679f9bedfa4f941b">EMOTE_BERSEKER_STANCE</a></div><div class="ttdeci">@ EMOTE_BERSEKER_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:108</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:104</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac2691ab143f9bb78ee98b70d877f1ba8">EMOTE_BATTLE_STANCE</a></div><div class="ttdeci">@ EMOTE_BATTLE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:107</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a></div><div class="ttdeci">@ SAY_BATTLE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:102</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a></div><div class="ttdeci">@ SAY_DEFENSIVE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:101</div></div>
-<div class="ttc" id="aboss__bjarngrim_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a></div><div class="ttdeci">@ SAY_BERSERKER_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:103</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   67</span>{</div>
+<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a>                    = 1,</div>
+<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a>                    = 2,</div>
+<div class="line"><span class="lineno">   70</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a>                       = 3,</div>
+<div class="line"><span class="lineno">   71</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a397719d2732cc9abdd7ac7a78a3ff717">STANCE_BERSERKER</a></div><div class="ttdeci">@ STANCE_BERSERKER</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:69</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94a3d175a026839e65699a35a497251c23c">STANCE_BATTLE</a></div><div class="ttdeci">@ STANCE_BATTLE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:70</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#a1969dca95182bddf5ece49e0fe894e94aac986ab2c07e75b57574a663f640bcb4">STANCE_DEFENSIVE</a></div><div class="ttdeci">@ STANCE_DEFENSIVE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:68</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="abb3a7a73a6d1f2534dd0e39066f6f150" name="abb3a7a73a6d1f2534dd0e39066f6f150"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb3a7a73a6d1f2534dd0e39066f6f150">&#9670;&#160;</a></span>BjarngrimTexts</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150">BjarngrimTexts</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe" name="abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe"></a>SAY_AGGRO&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38" name="abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38"></a>SAY_DEFENSIVE_STANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd" name="abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd"></a>SAY_BATTLE_STANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe" name="abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe"></a>SAY_BERSERKER_STANCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75" name="abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75"></a>SAY_SLAY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e" name="abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e"></a>SAY_DEATH&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  124</span>{</div>
+<div class="line"><span class="lineno">  125</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                           = 0,</div>
+<div class="line"><span class="lineno">  126</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a>                = 1,</div>
+<div class="line"><span class="lineno">  127</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a>                   = 2,</div>
+<div class="line"><span class="lineno">  128</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a>                = 3,</div>
+<div class="line"><span class="lineno">  129</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                            = 4,</div>
+<div class="line"><span class="lineno">  130</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                           = 5,</div>
+<div class="line"><span class="lineno">  131</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:130</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:125</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:129</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ac928b4da502001c93dc9b64cdffa16fd">SAY_BATTLE_STANCE</a></div><div class="ttdeci">@ SAY_BATTLE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:127</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150ad5e41eb8a74de8dc0075aeea76a5ae38">SAY_DEFENSIVE_STANCE</a></div><div class="ttdeci">@ SAY_DEFENSIVE_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:126</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#abb3a7a73a6d1f2534dd0e39066f6f150afe17baf35275d083b65e062ff37baafe">SAY_BERSERKER_STANCE</a></div><div class="ttdeci">@ SAY_BERSERKER_STANCE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:128</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="af6ebe83edb41a3dcc12899de2f98a868" name="af6ebe83edb41a3dcc12899de2f98a868"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6ebe83edb41a3dcc12899de2f98a868">&#9670;&#160;</a></span>BjarngrimWaypoints</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868">BjarngrimWaypoints</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8" name="af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8"></a>WAYPOINT_FIRST_CHARGE_UP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50" name="af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50"></a>WAYPOINT_FIRST_PLATFORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e" name="af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e"></a>WAYPOINT_FIRST_DISCHARGE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84" name="af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84"></a>WAYPOINT_SECOND_CHARGE_UP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90" name="af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90"></a>WAYPOINT_SECOND_PLATFORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f" name="af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f"></a>WAYPOINT_SECOND_DISCHARGE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2" name="af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2"></a>WAYPOINT_PATH_END&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>{</div>
+<div class="line"><span class="lineno">  114</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8">WAYPOINT_FIRST_CHARGE_UP</a>            = 1,</div>
+<div class="line"><span class="lineno">  115</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50">WAYPOINT_FIRST_PLATFORM</a>             = 2,</div>
+<div class="line"><span class="lineno">  116</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e">WAYPOINT_FIRST_DISCHARGE</a>            = 3,</div>
+<div class="line"><span class="lineno">  117</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84">WAYPOINT_SECOND_CHARGE_UP</a>           = 4,</div>
+<div class="line"><span class="lineno">  118</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90">WAYPOINT_SECOND_PLATFORM</a>            = 5,</div>
+<div class="line"><span class="lineno">  119</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f">WAYPOINT_SECOND_DISCHARGE</a>           = 6,</div>
+<div class="line"><span class="lineno">  120</span>    <a class="code hl_enumvalue" href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2">WAYPOINT_PATH_END</a>                   = 7,</div>
+<div class="line"><span class="lineno">  121</span>};</div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a2222cc8a3ae6839f9b28f55e70ff2c90">WAYPOINT_SECOND_PLATFORM</a></div><div class="ttdeci">@ WAYPOINT_SECOND_PLATFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:118</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a266295bb2ef563a2568af54ea7145de2">WAYPOINT_PATH_END</a></div><div class="ttdeci">@ WAYPOINT_PATH_END</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:120</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a339d7b2e0fee1c867eb730bdd9b25c84">WAYPOINT_SECOND_CHARGE_UP</a></div><div class="ttdeci">@ WAYPOINT_SECOND_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:117</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a33a7fd6deb7abe1a84b54f70ae5cdb6f">WAYPOINT_SECOND_DISCHARGE</a></div><div class="ttdeci">@ WAYPOINT_SECOND_DISCHARGE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:119</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868a3bb5b9f81980bf7e7fb1b129af304a0e">WAYPOINT_FIRST_DISCHARGE</a></div><div class="ttdeci">@ WAYPOINT_FIRST_DISCHARGE</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:116</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868aca847a6cec53e8e36dd6ad43eb50ef50">WAYPOINT_FIRST_PLATFORM</a></div><div class="ttdeci">@ WAYPOINT_FIRST_PLATFORM</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:115</div></div>
+<div class="ttc" id="aboss__bjarngrim_8cpp_html_af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8"><div class="ttname"><a href="../../d7/d9f/boss__bjarngrim_8cpp.html#af6ebe83edb41a3dcc12899de2f98a868adc20d5d2e7487231de488f2b97cf49e8">WAYPOINT_FIRST_CHARGE_UP</a></div><div class="ttdeci">@ WAYPOINT_FIRST_CHARGE_UP</div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:114</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -499,13 +586,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
-<div class="line"><span class="lineno">  460</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../df/dda/structboss__bjarngrim.html">boss_bjarngrim</a>);</div>
-<div class="line"><span class="lineno">  461</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../de/d00/structnpc__stormforged__lieutenant.html">npc_stormforged_lieutenant</a>);</div>
-<div class="line"><span class="lineno">  462</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  466</span>{</div>
+<div class="line"><span class="lineno">  467</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../df/dda/structboss__bjarngrim.html">boss_bjarngrim</a>);</div>
+<div class="line"><span class="lineno">  468</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../de/d00/structnpc__stormforged__lieutenant.html">npc_stormforged_lieutenant</a>);</div>
+<div class="line"><span class="lineno">  469</span>}</div>
 <div class="ttc" id="ahalls__of__lightning_8h_html_abc0f895e75d83443d4864eac025f5ccf"><div class="ttname"><a href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a></div><div class="ttdeci">#define RegisterHallOfLightningCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> halls_of_lightning.h:71</div></div>
-<div class="ttc" id="astructboss__bjarngrim_html"><div class="ttname"><a href="../../df/dda/structboss__bjarngrim.html">boss_bjarngrim</a></div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:112</div></div>
-<div class="ttc" id="astructnpc__stormforged__lieutenant_html"><div class="ttname"><a href="../../de/d00/structnpc__stormforged__lieutenant.html">npc_stormforged_lieutenant</a></div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:405</div></div>
+<div class="ttc" id="astructboss__bjarngrim_html"><div class="ttname"><a href="../../df/dda/structboss__bjarngrim.html">boss_bjarngrim</a></div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:134</div></div>
+<div class="ttc" id="astructnpc__stormforged__lieutenant_html"><div class="ttname"><a href="../../de/d00/structnpc__stormforged__lieutenant.html">npc_stormforged_lieutenant</a></div><div class="ttdef"><b>Definition</b> boss_bjarngrim.cpp:412</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00071">RegisterHallOfLightningCreatureAI</a>.</p>
 
@@ -519,7 +606,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_fd35eb90f0e73b64930f951fffa7a603.html">Ulduar</a></li><li class="navelem"><a class="el" href="../../dir_7e58d5bd8d8b82079418e9e537265afd.html">HallsOfLightning</a></li><li class="navelem"><a class="el" href="../../d7/d9f/boss__bjarngrim_8cpp.html">boss_bjarngrim.cpp</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:33:14 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:35:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

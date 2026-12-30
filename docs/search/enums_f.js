@@ -117,8 +117,9 @@ var searchData=
   ['putressmisc_114',['PutressMisc',['../d1/d2d/zone__undercity_8cpp.html#ab042849081acbe9247b6a85e4c0e5c1b',1,'zone_undercity.cpp']]],
   ['putricidedata_115',['PutricideData',['../d8/ddf/boss__professor__putricide_8cpp.html#a8f56f5cb018750500db4cb4b6a615b1a',1,'boss_professor_putricide.cpp']]],
   ['putricideeventflags_116',['PutricideEventFlags',['../d9/d6a/icecrown__citadel_8h.html#a989a95c23ce97d7e58e88901e11bfd52',1,'icecrown_citadel.h']]],
-  ['pvpteamid_117',['PvPTeamId',['../de/d0a/SharedDefines_8h.html#a3ecdba667f7bdd0fe68f7e211cd980d6',1,'SharedDefines.h']]],
-  ['pvptrinkettriggeredspells_118',['PvPTrinketTriggeredSpells',['../d1/de4/spell__generic_8cpp.html#a155ff1af7ce3a813622a1986e88fd17a',1,'spell_generic.cpp']]],
-  ['pygmyoil_119',['PygmyOil',['../db/d6e/spell__item_8cpp.html#adf705bab0ed398c1490b5f1cf79c5a48',1,'spell_item.cpp']]],
-  ['pyrewoodambush_120',['PyrewoodAmbush',['../d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026',1,'zone_silverpine_forest.cpp']]]
+  ['pvpqueueremovalreason_117',['PvPQueueRemovalReason',['../dd/d3a/BattlegroundMgr_8h.html#a374c20d0af86318dbe853869250b498e',1,'BattlegroundMgr.h']]],
+  ['pvpteamid_118',['PvPTeamId',['../de/d0a/SharedDefines_8h.html#a3ecdba667f7bdd0fe68f7e211cd980d6',1,'SharedDefines.h']]],
+  ['pvptrinkettriggeredspells_119',['PvPTrinketTriggeredSpells',['../d1/de4/spell__generic_8cpp.html#a155ff1af7ce3a813622a1986e88fd17a',1,'spell_generic.cpp']]],
+  ['pygmyoil_120',['PygmyOil',['../db/d6e/spell__item_8cpp.html#adf705bab0ed398c1490b5f1cf79c5a48',1,'spell_item.cpp']]],
+  ['pyrewoodambush_121',['PyrewoodAmbush',['../d2/d5b/zone__silverpine__forest_8cpp.html#a877721d69d53f57a970e68fafa98f026',1,'zone_silverpine_forest.cpp']]]
 ];

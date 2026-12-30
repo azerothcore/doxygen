@@ -5,7 +5,7 @@ var structboss__ionar =
     [ "JustEngagedWith", "de/df1/structboss__ionar.html#afdcb8ffa5bfefb8dd3bf98c2c6bac075", null ],
     [ "KilledUnit", "de/df1/structboss__ionar.html#ae6b1225147bc146066185d4d21c19f14", null ],
     [ "Reset", "de/df1/structboss__ionar.html#ac37b88ca61994d12f731e50b5ddbbb0f", null ],
-    [ "ScheduleEvents", "de/df1/structboss__ionar.html#af74dda7ad9cd156036689694b3bb9986", null ],
+    [ "ScheduleEvents", "de/df1/structboss__ionar.html#a83684a553d82bae018dce43758956ade", null ],
     [ "SpellHit", "de/df1/structboss__ionar.html#a85c0ba28de5a684435246539d2106dcd", null ],
     [ "Split", "de/df1/structboss__ionar.html#a6ec30b8222b887ff51c8f41b8a9bdeef", null ],
     [ "UpdateAI", "de/df1/structboss__ionar.html#ad6fb218e743bad9fec357ea7d862744d", null ]

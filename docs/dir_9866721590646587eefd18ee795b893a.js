@@ -6,8 +6,10 @@ var dir_9866721590646587eefd18ee795b893a =
     [ "QuestFrameFollowUpTest.cpp", "d4/d17/QuestFrameFollowUpTest_8cpp.html", "d4/d17/QuestFrameFollowUpTest_8cpp" ],
     [ "QuestGiverChecksTest.cpp", "d9/dc7/QuestGiverChecksTest_8cpp.html", "d9/dc7/QuestGiverChecksTest_8cpp" ],
     [ "QuestQueryResponseTest.cpp", "d6/da4/QuestQueryResponseTest_8cpp.html", "d6/da4/QuestQueryResponseTest_8cpp" ],
+    [ "QuestReputationSpilloverTest.cpp", "dc/d4d/QuestReputationSpilloverTest_8cpp.html", "dc/d4d/QuestReputationSpilloverTest_8cpp" ],
     [ "QuestRewardDisplayTest.cpp", "d3/d3d/QuestRewardDisplayTest_8cpp.html", "d3/d3d/QuestRewardDisplayTest_8cpp" ],
     [ "QuestStatusResultsTest.cpp", "da/da6/QuestStatusResultsTest_8cpp.html", "da/da6/QuestStatusResultsTest_8cpp" ],
     [ "QuestWindowAnswersTest.cpp", "d0/da0/QuestWindowAnswersTest_8cpp.html", "d0/da0/QuestWindowAnswersTest_8cpp" ],
-    [ "TimedQuestExpiryTest.cpp", "d8/da2/TimedQuestExpiryTest_8cpp.html", "d8/da2/TimedQuestExpiryTest_8cpp" ]
+    [ "TimedQuestExpiryTest.cpp", "d8/da2/TimedQuestExpiryTest_8cpp.html", "d8/da2/TimedQuestExpiryTest_8cpp" ],
+    [ "UnfriendlyQuestGiverStatusTest.cpp", "de/d9c/UnfriendlyQuestGiverStatusTest_8cpp.html", "de/d9c/UnfriendlyQuestGiverStatusTest_8cpp" ]
 ];

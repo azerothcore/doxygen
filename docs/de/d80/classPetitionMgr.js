@@ -20,6 +20,7 @@ var classPetitionMgr =
     [ "RemovePetitionByOwnerAndType", "de/d80/classPetitionMgr.html#ab4284c466ee19dfb7d5214c598289441", null ],
     [ "RemoveSignaturesByPlayer", "de/d80/classPetitionMgr.html#a289f09d808c81b5ada9b26e98260f5be", null ],
     [ "RemoveSignaturesByPlayerAndType", "de/d80/classPetitionMgr.html#a8d30eb7c2d048ada34765193ee823a96", null ],
+    [ "SyncCharterSignatures", "de/d80/classPetitionMgr.html#a2b638fca3862802b952a313e94ed4c93", null ],
     [ "_nextPetitionId", "de/d80/classPetitionMgr.html#a9fd355d25fbfb54c6e48334280adafae", null ],
     [ "PetitionIdToItemGuid", "de/d80/classPetitionMgr.html#a09d887738b93816dc68df39f3294b063", null ],
     [ "PetitionStore", "de/d80/classPetitionMgr.html#a49bb11e33b39fa77f5394130e8405537", null ],

@@ -47,6 +47,7 @@ var classBattlegroundMgr =
     [ "RecordRandomBGDemand", "d1/d1a/classBattlegroundMgr.html#ad117b20511179e2158db408ae0e0121f", null ],
     [ "RemoveBattleground", "d1/d1a/classBattlegroundMgr.html#a3a9649b24b97e40657d7b7e57f0ba4e2", null ],
     [ "RemoveFromBGFreeSlotQueue", "d1/d1a/classBattlegroundMgr.html#a7c0fbb3bf811a9e9c7d20315fd6da963", null ],
+    [ "RemovePlayerFromAllQueues", "d1/d1a/classBattlegroundMgr.html#a9f91e81283af55cb62a86c9cbf90aa71", null ],
     [ "ScheduleQueueUpdate", "d1/d1a/classBattlegroundMgr.html#a949d69b99a2e520468819600c2e472ee", null ],
     [ "SendAreaSpiritHealerQueryOpcode", "d1/d1a/classBattlegroundMgr.html#ad43f54b2e4d2a71995268778a8831f57", null ],
     [ "SendToBattleground", "d1/d1a/classBattlegroundMgr.html#a3eb3065e3760de24e4352f735d79888c", null ],

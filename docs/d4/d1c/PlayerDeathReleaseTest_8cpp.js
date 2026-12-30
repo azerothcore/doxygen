@@ -10,6 +10,8 @@ var PlayerDeathReleaseTest_8cpp =
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#ab64c62b579eb8d04f9623d636e0f2582", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a6be00579fe2c0b5ec2e52b4645ac9a2b", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a8c9f32a116b4d76127e5e4a2cba361af", null ],
+    [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a188be0d62913ca7fcaf846c0bd7b00e5", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#aad7063e70f926dd478f140fbdd44615f", null ],
-    [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a3243d0db047eb6d6f7ebcd06ed0ea7e6", null ]
+    [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a3243d0db047eb6d6f7ebcd06ed0ea7e6", null ],
+    [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a257894fbb90df4e43f085e87dbc89f32", null ]
 ];

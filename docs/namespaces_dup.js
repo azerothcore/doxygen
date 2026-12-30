@@ -195,6 +195,18 @@ var namespaces_dup =
       [ "UpdateSetting", "da/dd0/namespacePlayerSettingsStore.html#ab725e991f09f03e0413ffe44fa807ead", null ]
     ] ],
     [ "rbac", "dc/d36/namespacerbac.html", "dc/d36/namespacerbac" ],
+    [ "SpellBatching", "d1/d64/namespaceSpellBatching.html", [
+      [ "CalculateEventTime", "d1/d64/namespaceSpellBatching.html#a46e13e035aeb06e7a2bfa7816036dd16", null ],
+      [ "GetCasterType", "d1/d64/namespaceSpellBatching.html#a24a0cc0b3f3aaf25f6e415f478da0fe9", null ],
+      [ "GetDelayToNextBatch", "d1/d64/namespaceSpellBatching.html#aaf858cb83e4a750bfd7de644654be153", null ],
+      [ "GetDelayToNextBatch", "d1/d64/namespaceSpellBatching.html#a54187e5ae7f3df43c36e2c2c853b9633", null ],
+      [ "GetPvPCombatEnd", "d1/d64/namespaceSpellBatching.html#ad84d8a7bb293d6d41cfb98eeab804ce9", null ],
+      [ "GetWindow", "d1/d64/namespaceSpellBatching.html#a99da28d590493f378aa16cff843e406f", null ],
+      [ "IsAbsorbedBySanctuary", "d1/d64/namespaceSpellBatching.html#a7147fca7fa902e3be30746b83ea35804", null ],
+      [ "IsAbsorbedBySanctuary", "d1/d64/namespaceSpellBatching.html#a6a85ea0d8db03a4749acdd6c3b5ec933", null ],
+      [ "IsBatchedHit", "d1/d64/namespaceSpellBatching.html#ac5c05228e40791056e9a860c513f8c08", null ],
+      [ "IsEnabled", "d1/d64/namespaceSpellBatching.html#a5ed6b5197c874beb2622b5ea580e82a1", null ]
+    ] ],
     [ "std", "d8/dcc/namespacestd.html", "d8/dcc/namespacestd" ],
     [ "Trainer", "d1/d9f/namespaceTrainer.html", "d1/d9f/namespaceTrainer" ],
     [ "VMAP", "dd/d34/namespaceVMAP.html", "dd/d34/namespaceVMAP" ],

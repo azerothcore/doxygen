@@ -7,6 +7,7 @@ var classTestPlayer =
     [ "RemoveFromWorld", "d6/d8b/classTestPlayer.html#aa69937d52e60e235f35a48e9d80d65ce", null ],
     [ "SaveToDB", "d6/d8b/classTestPlayer.html#a21d71f7f913da0213b98cfe2e0d1b832", null ],
     [ "SaveToDB", "d6/d8b/classTestPlayer.html#a74818d35eddf0c5ccea7693ba455cff2", null ],
+    [ "SetDeathTimerForTest", "d6/d8b/classTestPlayer.html#a4e333de52d0f5838b9813d326a8bd9bb", null ],
     [ "SetGuidForTest", "d6/d8b/classTestPlayer.html#ac6ef6f155be6be93a8e609d6d0bc6576", null ],
     [ "SetRaceForTest", "d6/d8b/classTestPlayer.html#a636a3a30b9468266515377f4100f5964", null ],
     [ "SetRegenTimerForTest", "d6/d8b/classTestPlayer.html#a1588f37071bf0f644433e36dec813dbb", null ],

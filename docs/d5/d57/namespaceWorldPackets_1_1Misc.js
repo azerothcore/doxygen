@@ -16,6 +16,7 @@ var namespaceWorldPackets_1_1Misc =
     [ "PlayTimeWarning", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning" ],
     [ "RandomRoll", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll.html", "dd/d26/classWorldPackets_1_1Misc_1_1RandomRoll" ],
     [ "RandomRollClient", "d3/d65/classWorldPackets_1_1Misc_1_1RandomRollClient.html", "d3/d65/classWorldPackets_1_1Misc_1_1RandomRollClient" ],
+    [ "RemovedFromPvPQueue", "db/d70/classWorldPackets_1_1Misc_1_1RemovedFromPvPQueue.html", "db/d70/classWorldPackets_1_1Misc_1_1RemovedFromPvPQueue" ],
     [ "StartMirrorTimer", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer.html", "dd/d75/classWorldPackets_1_1Misc_1_1StartMirrorTimer" ],
     [ "StopMirrorTimer", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer.html", "df/d3d/classWorldPackets_1_1Misc_1_1StopMirrorTimer" ],
     [ "UITime", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime.html", "d0/dc2/classWorldPackets_1_1Misc_1_1UITime" ],

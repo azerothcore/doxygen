@@ -69,6 +69,7 @@ var World_8h =
       [ "WUPDATE_MAILBOXQUEUE", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a24504584cc49b4459dc084dd0af67e69", null ],
       [ "WUPDATE_PINGDB", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a4561c29a80e9042cfd1fb7c5ccde1c4a", null ],
       [ "WUPDATE_5_SECS", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a81759ebc68e35638c5d56ee97fb7afc0", null ],
+      [ "WUPDATE_REALM_STATUS", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520ae91575f130ae4e70bdb8215318ccf3b7", null ],
       [ "WUPDATE_COUNT", "df/d17/group__world.html#gga4dcd824b4592ac27595e16471efe0520a1c180839188a9324a906a5602833f604", null ]
     ] ],
     [ "getWorldInstance", "df/d17/group__world.html#ga6bf640d0ef6703c32d9fa1618826319b", null ],

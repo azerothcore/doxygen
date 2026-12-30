@@ -17,6 +17,7 @@ var classTestSpellEntryHelper =
     [ "WithProcCharges", "db/d01/classTestSpellEntryHelper.html#a88f8f08b3f6e6c81afdc47516798052d", null ],
     [ "WithProcFlags", "db/d01/classTestSpellEntryHelper.html#a639ff4b1423de03e6430d43c6097bef6", null ],
     [ "WithSchoolMask", "db/d01/classTestSpellEntryHelper.html#ac9fe293e3223a216131083e2a03d6a14", null ],
+    [ "WithSpeed", "db/d01/classTestSpellEntryHelper.html#acceb2c1bd28d821e69dacb91e3767407", null ],
     [ "WithSpellFamilyFlags", "db/d01/classTestSpellEntryHelper.html#a43d22d9da0f5ad65a570e06c6d0879b6", null ],
     [ "WithSpellFamilyName", "db/d01/classTestSpellEntryHelper.html#a241f5b1cd4d2303e39ca65909a99312e", null ],
     [ "_entry", "db/d01/classTestSpellEntryHelper.html#a37bfa11482f013bdc5014dc11bd955df", null ]

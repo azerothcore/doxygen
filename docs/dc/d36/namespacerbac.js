@@ -669,6 +669,7 @@ var namespacerbac =
       [ "RBAC_PERM_COMMAND_BG_TEMPLATE_LIST", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ae6305f4a6ca70be7490553a57f930784", null ],
       [ "RBAC_PERM_COMMAND_BG_TEMPLATE_SHOW", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a22f505f3c2cf8461ae6c66422c07f835", null ],
       [ "RBAC_PERM_COMMAND_BG_TEMPLATE_SET", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab4e9c30f17faab7500bb903948166524", null ],
+      [ "RBAC_PERM_COMMAND_RELOAD_SPELL_BATCHING", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04ab2530c6c81c6946c878e2a2817a930d9", null ],
       [ "RBAC_PERM_MAX", "dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a3008e1acaafec3f062b9e4303e84cead", null ]
     ] ],
     [ "GetDebugPermissionString", "dc/d36/namespacerbac.html#ad45fe4229235a57fc4952a69ede78410", null ]

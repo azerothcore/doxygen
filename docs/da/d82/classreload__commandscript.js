@@ -99,6 +99,7 @@ var classreload__commandscript =
     [ "HandleReloadSmartScripts", "da/d82/classreload__commandscript.html#a22ae11e711607f4acc1773cfd9d00e36", null ],
     [ "HandleReloadSpawnGroupCommand", "da/d82/classreload__commandscript.html#a15858218fa8a65f464a5a9b4d75b7ea6", null ],
     [ "HandleReloadSpellAreaCommand", "da/d82/classreload__commandscript.html#a2d25c38339213f9bf0099a41d553ee12", null ],
+    [ "HandleReloadSpellBatchingCommand", "da/d82/classreload__commandscript.html#a15024526c86e64c77047f637bff7758f", null ],
     [ "HandleReloadSpellBonusesCommand", "da/d82/classreload__commandscript.html#a5e5a84123b47479f294baabed9bb7cbb", null ],
     [ "HandleReloadSpellClickSpellsCommand", "da/d82/classreload__commandscript.html#a69ddcfec1a61975ccfb202eb401714fc", null ],
     [ "HandleReloadSpellConeCommand", "da/d82/classreload__commandscript.html#a56e9cfbdf2c82db41a76a57f5995ce03", null ],

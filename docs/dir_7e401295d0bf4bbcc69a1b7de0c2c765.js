@@ -6,6 +6,7 @@ var dir_7e401295d0bf4bbcc69a1b7de0c2c765 =
     [ "LootedCorpseDecayTest.cpp", "d5/df2/LootedCorpseDecayTest_8cpp.html", "d5/df2/LootedCorpseDecayTest_8cpp" ],
     [ "LootItemStorageTest.cpp", "d5/d1c/LootItemStorageTest_8cpp.html", "d5/d1c/LootItemStorageTest_8cpp" ],
     [ "LootMgrTest.cpp", "d3/d4b/LootMgrTest_8cpp.html", "d3/d4b/LootMgrTest_8cpp" ],
+    [ "LootMoneyTest.cpp", "d6/d05/LootMoneyTest_8cpp.html", "d6/d05/LootMoneyTest_8cpp" ],
     [ "LootOpenValidationTest.cpp", "de/d92/LootOpenValidationTest_8cpp.html", "de/d92/LootOpenValidationTest_8cpp" ],
     [ "LootRollStartTest.cpp", "df/d99/LootRollStartTest_8cpp.html", "df/d99/LootRollStartTest_8cpp" ],
     [ "LootRollTimeoutDeferralTest.cpp", "d4/dd6/LootRollTimeoutDeferralTest_8cpp.html", "d4/dd6/LootRollTimeoutDeferralTest_8cpp" ],

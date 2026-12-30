@@ -18,6 +18,7 @@ var classSpellInfoBuilder =
     [ "WithProcCharges", "d0/d14/classSpellInfoBuilder.html#a49152801fbf954772dfdf6c94cb91fb8", null ],
     [ "WithProcFlags", "d0/d14/classSpellInfoBuilder.html#a76fd05f8130f02bba9b159e9e09c4f52", null ],
     [ "WithSchoolMask", "d0/d14/classSpellInfoBuilder.html#adbc655e188cade9675943e2f57a4a242", null ],
+    [ "WithSpeed", "d0/d14/classSpellInfoBuilder.html#ae442bd02203eaa79add967d77c7472eb", null ],
     [ "WithSpellFamilyFlags", "d0/d14/classSpellInfoBuilder.html#aa4f184402512fd50c6066910787c4595", null ],
     [ "WithSpellFamilyName", "d0/d14/classSpellInfoBuilder.html#ae64bb11a8877c42ed63addc210fae8cc", null ],
     [ "_entryHelper", "d0/d14/classSpellInfoBuilder.html#a764a57f15f5383d3555b7763c0dc718b", null ]

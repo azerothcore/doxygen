@@ -50,5 +50,6 @@ var SocialMgr_8h =
       [ "SOCIAL_FLAG_MUTED", "dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea0b36405a0edd700f5f7fa0d80f0d75fe", null ],
       [ "SOCIAL_FLAG_UNK", "dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6eab3af33ac2cf3fe32495daff66469e7f1", null ],
       [ "SOCIAL_FLAG_ALL", "dc/da6/SocialMgr_8h.html#ad0ac931a69e6d8885728cb1fca06fc6ea81eab5ed1dd452c57d07a29eac0043cc", null ]
-    ] ]
+    ] ],
+    [ "AreAccountsRafLinked", "dc/da6/SocialMgr_8h.html#afda6f3234c3b3f169c17e1be77d81cc6", null ]
 ];

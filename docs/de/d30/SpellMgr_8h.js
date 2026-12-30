@@ -139,7 +139,8 @@ var SpellMgr_8h =
       [ "PROC_ATTR_REQ_SPELLMOD", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aab159732a2ad05b51e240bb9860b72876", null ],
       [ "PROC_ATTR_USE_STACKS_FOR_CHARGES", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aa689b2d43ebd5bf9a80c4bc523663aa74", null ],
       [ "PROC_ATTR_REDUCE_PROC_60", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aa7732c93397a4a12523155c5f4c719efc", null ],
-      [ "PROC_ATTR_CANT_PROC_FROM_ITEM_CAST", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aa59658af2a6f300facab883172b0cca94", null ]
+      [ "PROC_ATTR_CANT_PROC_FROM_ITEM_CAST", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aa59658af2a6f300facab883172b0cca94", null ],
+      [ "PROC_ATTR_DELAYED_CHARGE_DROP", "de/d30/SpellMgr_8h.html#a7fd74f5d829c140285ca6ed18c0e136aab5a939d1cdd1dc8ba4dc75dce89205e7", null ]
     ] ],
     [ "ProcFlags", "de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6", [
       [ "PROC_FLAG_NONE", "de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6af765023e3e3f58d814e32d66d0f8fe45", null ],

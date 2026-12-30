@@ -118,6 +118,7 @@ var menudata={children:[
 {text:"Enumerator",url:"namespacemembers_eval.html",children:[
 {text:"b",url:"namespacemembers_eval.html#index_b"},
 {text:"c",url:"namespacemembers_eval_c.html#index_c"},
+{text:"d",url:"namespacemembers_eval_d.html#index_d"},
 {text:"e",url:"namespacemembers_eval_e.html#index_e"},
 {text:"g",url:"namespacemembers_eval_g.html#index_g"},
 {text:"l",url:"namespacemembers_eval_l.html#index_l"},

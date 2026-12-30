@@ -49,8 +49,9 @@ var searchData=
   ['eventlogentry_46',['EventLogEntry',['../d6/de7/classGuild_1_1EventLogEntry.html',1,'Guild']]],
   ['eventmap_47',['EventMap',['../d1/d2e/classEventMap.html',1,'']]],
   ['eventprocessor_48',['EventProcessor',['../d2/d58/classEventProcessor.html',1,'']]],
-  ['exactsequence_49',['ExactSequence',['../d0/dbd/structAcore_1_1ChatCommands_1_1ExactSequence.html',1,'Acore::ChatCommands']]],
-  ['exception_50',['Exception',['../dd/d96/classDBCFile_1_1Exception.html',1,'DBCFile']]],
-  ['extraattackchainproctest_51',['ExtraAttackChainProcTest',['../d0/d17/classExtraAttackChainProcTest.html',1,'']]],
-  ['extraattackprocconfig_52',['ExtraAttackProcConfig',['../d5/d8f/structProcChanceTestHelper_1_1ExtraAttackProcConfig.html',1,'ProcChanceTestHelper']]]
+  ['eventscript_49',['EventScript',['../d8/d14/classEventScript.html',1,'']]],
+  ['exactsequence_50',['ExactSequence',['../d0/dbd/structAcore_1_1ChatCommands_1_1ExactSequence.html',1,'Acore::ChatCommands']]],
+  ['exception_51',['Exception',['../dd/d96/classDBCFile_1_1Exception.html',1,'DBCFile']]],
+  ['extraattackchainproctest_52',['ExtraAttackChainProcTest',['../d0/d17/classExtraAttackChainProcTest.html',1,'']]],
+  ['extraattackprocconfig_53',['ExtraAttackProcConfig',['../d5/d8f/structProcChanceTestHelper_1_1ExtraAttackProcConfig.html',1,'ProcChanceTestHelper']]]
 ];

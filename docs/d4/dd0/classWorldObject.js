@@ -24,7 +24,7 @@ var classWorldObject =
     [ "CastSpell", "d4/dd0/classWorldObject.html#a3c2e6f90e1053441c5d356f4a7a7693b", null ],
     [ "CleanupsBeforeDelete", "d4/dd0/classWorldObject.html#afaa66ed9f285255b1a24e06eb7b4d6b7", null ],
     [ "ClearZoneScript", "d4/dd0/classWorldObject.html#a3d373cd0c0cb072f225ef4ed79cf5095", null ],
-    [ "DestroyForVisiblePlayers", "d4/dd0/classWorldObject.html#a427232fadbffe7fede5c3318dd02b039", null ],
+    [ "DestroyForVisiblePlayers", "d4/dd0/classWorldObject.html#ad58f194ece4c1de3df0626d2663715e9", null ],
     [ "DoForAllVisiblePlayers", "d4/dd0/classWorldObject.html#ae6f63e2c70d88d37bd91abae69d142a4", null ],
     [ "DoForAllVisibleWorldObjects", "d4/dd0/classWorldObject.html#a614cf4777738bec24cdaa0e3043b0c8b", null ],
     [ "FindMap", "d4/dd0/classWorldObject.html#a1e43fee59e696ae47ed06191ae3b1b82", null ],

@@ -289,31 +289,31 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
-<div class="line"><span class="lineno">  167</span>    <span class="keywordtype">bool</span> anyCleared = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  168</span>    <span class="keywordtype">bool</span> traderSpellCleared = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  169</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>; ++i)</div>
-<div class="line"><span class="lineno">  170</span>    {</div>
-<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[i] &amp;&amp; !<a class="code hl_function" href="../../d8/d94/classTradeData.html#a6c769042535c69e89bdc19234dd680e4">GetItem</a>(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(i)))</div>
-<div class="line"><span class="lineno">  172</span>        {</div>
-<div class="line"><span class="lineno">  173</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[i].<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
-<div class="line"><span class="lineno">  174</span>            anyCleared = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  175</span>            <span class="keywordflow">if</span> (i == <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>)</div>
-<div class="line"><span class="lineno">  176</span>            {</div>
-<div class="line"><span class="lineno">  177</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d8/d94/classTradeData.html">TradeData</a>* traderData = <a class="code hl_function" href="../../d8/d94/classTradeData.html#a91911ad105b24d6055a65b07ab6c269f">GetTraderData</a>(); traderData &amp;&amp; traderData-&gt;<a class="code hl_function" href="../../d8/d94/classTradeData.html#a99272f794179b17c50c722ae90ea78bf">GetSpell</a>())</div>
-<div class="line"><span class="lineno">  178</span>                {</div>
-<div class="line"><span class="lineno">  179</span>                    traderData-&gt;ClearSpell();</div>
-<div class="line"><span class="lineno">  180</span>                    traderSpellCleared = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  181</span>                }</div>
-<div class="line"><span class="lineno">  182</span>            }</div>
-<div class="line"><span class="lineno">  183</span>        }</div>
-<div class="line"><span class="lineno">  184</span>    }</div>
-<div class="line"><span class="lineno">  185</span> </div>
-<div class="line"><span class="lineno">  186</span>    <span class="keywordflow">if</span> (anyCleared &amp;&amp; <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a291fdc4207d594982a780485b960f6fa">m_spell</a>)</div>
-<div class="line"><span class="lineno">  187</span>        <a class="code hl_function" href="../../d8/d94/classTradeData.html#a67a2894fa1c2c5c545a9e0174b8440b3">ClearSpell</a>();</div>
-<div class="line"><span class="lineno">  188</span> </div>
-<div class="line"><span class="lineno">  189</span>    <span class="keywordflow">return</span> traderSpellCleared;</div>
-<div class="line"><span class="lineno">  190</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
+<div class="line"><span class="lineno">  168</span>    <span class="keywordtype">bool</span> anyCleared = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  169</span>    <span class="keywordtype">bool</span> traderSpellCleared = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  170</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>; ++i)</div>
+<div class="line"><span class="lineno">  171</span>    {</div>
+<div class="line"><span class="lineno">  172</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[i] &amp;&amp; !<a class="code hl_function" href="../../d8/d94/classTradeData.html#a6c769042535c69e89bdc19234dd680e4">GetItem</a>(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(i)))</div>
+<div class="line"><span class="lineno">  173</span>        {</div>
+<div class="line"><span class="lineno">  174</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[i].<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>();</div>
+<div class="line"><span class="lineno">  175</span>            anyCleared = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  176</span>            <span class="keywordflow">if</span> (i == <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62abdab7c30065c4b145dd2e6ce0e27c45f">TRADE_SLOT_NONTRADED</a>)</div>
+<div class="line"><span class="lineno">  177</span>            {</div>
+<div class="line"><span class="lineno">  178</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d8/d94/classTradeData.html">TradeData</a>* traderData = <a class="code hl_function" href="../../d8/d94/classTradeData.html#a91911ad105b24d6055a65b07ab6c269f">GetTraderData</a>(); traderData &amp;&amp; traderData-&gt;<a class="code hl_function" href="../../d8/d94/classTradeData.html#a99272f794179b17c50c722ae90ea78bf">GetSpell</a>())</div>
+<div class="line"><span class="lineno">  179</span>                {</div>
+<div class="line"><span class="lineno">  180</span>                    traderData-&gt;ClearSpell();</div>
+<div class="line"><span class="lineno">  181</span>                    traderSpellCleared = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  182</span>                }</div>
+<div class="line"><span class="lineno">  183</span>            }</div>
+<div class="line"><span class="lineno">  184</span>        }</div>
+<div class="line"><span class="lineno">  185</span>    }</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>    <span class="keywordflow">if</span> (anyCleared &amp;&amp; <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a291fdc4207d594982a780485b960f6fa">m_spell</a>)</div>
+<div class="line"><span class="lineno">  188</span>        <a class="code hl_function" href="../../d8/d94/classTradeData.html#a67a2894fa1c2c5c545a9e0174b8440b3">ClearSpell</a>();</div>
+<div class="line"><span class="lineno">  189</span> </div>
+<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">return</span> traderSpellCleared;</div>
+<div class="line"><span class="lineno">  191</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a></div><div class="ttdeci">TradeSlots</div><div class="ttdef"><b>Definition</b> TradeData.h:28</div></div>
 <div class="ttc" id="aTradeData_8h_html_ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488"><div class="ttname"><a href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a></div><div class="ttdeci">@ TRADE_SLOT_COUNT</div><div class="ttdef"><b>Definition</b> TradeData.h:29</div></div>
@@ -357,7 +357,7 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   85</span>{ <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a291fdc4207d594982a780485b960f6fa">m_spell</a> = 0; <a class="code hl_variable" href="../../d8/d94/classTradeData.html#adb76e2e7f01cc6f1ee4579ee177ba9c1">m_spellCastItem</a>.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af6aafb4610723c7f14523fef243b1b65">Clear</a>(); }</div>
 <div class="ttc" id="aclassTradeData_html_adb76e2e7f01cc6f1ee4579ee177ba9c1"><div class="ttname"><a href="../../d8/d94/classTradeData.html#adb76e2e7f01cc6f1ee4579ee177ba9c1">TradeData::m_spellCastItem</a></div><div class="ttdeci">ObjectGuid m_spellCastItem</div><div class="ttdef"><b>Definition</b> TradeData.h:105</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00165">ClearMissingItems()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ClearMissingItems()</a>.</p>
 
 </div>
 </div>
@@ -385,7 +385,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   72</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a5ea487e41d6f679f8e8abf6e73cae505">_clientStateIndex</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00634">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00641">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -407,11 +407,11 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
 <div class="line"><span class="lineno">   30</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[slot] ? <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#adf5d2bf68d3caad2202caeb25daadc8e">GetItemByGuid</a>(<a class="code hl_variable" href="../../d8/d94/classTradeData.html#ac27f6047b7585f8b3ef069af68851965">m_items</a>[slot]) : <span class="keyword">nullptr</span>;</div>
 <div class="line"><span class="lineno">   31</span>}</div>
-<div class="ttc" id="aclassPlayer_html_adf5d2bf68d3caad2202caeb25daadc8e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#adf5d2bf68d3caad2202caeb25daadc8e">Player::GetItemByGuid</a></div><div class="ttdeci">Item * GetItemByGuid(ObjectGuid guid) const</div><div class="ttdef"><b>Definition</b> PlayerStorage.cpp:426</div></div>
+<div class="ttc" id="aclassPlayer_html_adf5d2bf68d3caad2202caeb25daadc8e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#adf5d2bf68d3caad2202caeb25daadc8e">Player::GetItemByGuid</a></div><div class="ttdeci">Item * GetItemByGuid(ObjectGuid guid) const</div><div class="ttdef"><b>Definition</b> PlayerStorage.cpp:428</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00426">Player::GetItemByGuid()</a>, and <a class="el" href="../../#l00107">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00428">Player::GetItemByGuid()</a>, and <a class="el" href="../../#l00107">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00165">ClearMissingItems()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00151">HasSentOfferChanged()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, <a class="el" href="../../#l00202">setAcceptTradeMode()</a>, <a class="el" href="../../#l00410">TEST_F()</a>, <a class="el" href="../../#l00671">TEST_F()</a>, and <a class="el" href="../../#l00634">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ClearMissingItems()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00152">HasSentOfferChanged()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, <a class="el" href="../../#l00202">setAcceptTradeMode()</a>, <a class="el" href="../../#l00417">TEST_F()</a>, <a class="el" href="../../#l00678">TEST_F()</a>, and <a class="el" href="../../#l00641">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -439,7 +439,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   57</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#aade15c8c3f6b2a72349026a9acc85168">_money</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00634">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00641">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -467,7 +467,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   76</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a45412ea7f073744a385ba76b1498d147">_serverStateIndex</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00634">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00641">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -495,7 +495,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   51</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a291fdc4207d594982a780485b960f6fa">m_spell</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l06418">Spell::CheckCast()</a>, <a class="el" href="../../#l00165">ClearMissingItems()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00671">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06600">Spell::CheckCast()</a>, <a class="el" href="../../#l00166">ClearMissingItems()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00678">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -517,7 +517,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   53</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#adb76e2e7f01cc6f1ee4579ee177ba9c1">m_spellCastItem</a> ? <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#adf5d2bf68d3caad2202caeb25daadc8e">GetItemByGuid</a>(<a class="code hl_variable" href="../../d8/d94/classTradeData.html#adb76e2e7f01cc6f1ee4579ee177ba9c1">m_spellCastItem</a>) : <span class="keyword">nullptr</span>;</div>
 <div class="line"><span class="lineno">   54</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00426">Player::GetItemByGuid()</a>, and <a class="el" href="../../#l00105">m_spellCastItem</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00428">Player::GetItemByGuid()</a>, and <a class="el" href="../../#l00105">m_spellCastItem</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>.</p>
 
@@ -547,7 +547,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   43</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01405">Player::GetTrader()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00738">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00927">WorldSession::HandleSetTradeItemOpcode()</a>, and <a class="el" href="../../#l04262">Player::TradeCancel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01409">Player::GetTrader()</a>, <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00736">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00925">WorldSession::HandleSetTradeItemOpcode()</a>, and <a class="el" href="../../#l04267">Player::TradeCancel()</a>.</p>
 
 </div>
 </div>
@@ -568,11 +568,11 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
 <div class="line"><span class="lineno">   25</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a9866cfe24c371353d49f86972cfd8c1b">GetTradeData</a>();</div>
 <div class="line"><span class="lineno">   26</span>}</div>
-<div class="ttc" id="aclassPlayer_html_a9866cfe24c371353d49f86972cfd8c1b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a9866cfe24c371353d49f86972cfd8c1b">Player::GetTradeData</a></div><div class="ttdeci">TradeData * GetTradeData() const</div><div class="ttdef"><b>Definition</b> Player.h:1406</div></div>
+<div class="ttc" id="aclassPlayer_html_a9866cfe24c371353d49f86972cfd8c1b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a9866cfe24c371353d49f86972cfd8c1b">Player::GetTradeData</a></div><div class="ttdeci">TradeData * GetTradeData() const</div><div class="ttdef"><b>Definition</b> Player.h:1410</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00095">_trader</a>, and <a class="el" href="../../#l01406">Player::GetTradeData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_trader</a>, and <a class="el" href="../../#l01410">Player::GetTradeData()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00165">ClearMissingItems()</a>, <a class="el" href="../../#l00738">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, <a class="el" href="../../#l00056">SetItem()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ClearMissingItems()</a>, <a class="el" href="../../#l00736">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, <a class="el" href="../../#l00056">SetItem()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
 
 </div>
 </div>
@@ -629,7 +629,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00107">m_items</a>, and <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00927">WorldSession::HandleSetTradeItemOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00925">WorldSession::HandleSetTradeItemOpcode()</a>, and <a class="el" href="../../#l03676">Player::SwapItem()</a>.</p>
 
 </div>
 </div>
@@ -647,18 +647,18 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  152</span>{</div>
-<div class="line"><span class="lineno">  153</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>; ++i)</div>
-<div class="line"><span class="lineno">  154</span>    {</div>
-<div class="line"><span class="lineno">  155</span>        <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a> <span class="keyword">const</span>* item = <a class="code hl_function" href="../../d8/d94/classTradeData.html#a6c769042535c69e89bdc19234dd680e4">GetItem</a>(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(i));</div>
-<div class="line"><span class="lineno">  156</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> entry = item ? item-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() : 0;</div>
-<div class="line"><span class="lineno">  157</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = item ? item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>() : 0;</div>
-<div class="line"><span class="lineno">  158</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[i].<a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a> != entry || <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[i].Count != count)</div>
-<div class="line"><span class="lineno">  159</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  160</span>    }</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  163</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  153</span>{</div>
+<div class="line"><span class="lineno">  154</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>; ++i)</div>
+<div class="line"><span class="lineno">  155</span>    {</div>
+<div class="line"><span class="lineno">  156</span>        <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a> <span class="keyword">const</span>* item = <a class="code hl_function" href="../../d8/d94/classTradeData.html#a6c769042535c69e89bdc19234dd680e4">GetItem</a>(<a class="code hl_enumeration" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62">TradeSlots</a>(i));</div>
+<div class="line"><span class="lineno">  157</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> entry = item ? item-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() : 0;</div>
+<div class="line"><span class="lineno">  158</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = item ? item-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">GetCount</a>() : 0;</div>
+<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[i].<a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a> != entry || <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[i].Count != count)</div>
+<div class="line"><span class="lineno">  160</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  161</span>    }</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  164</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
 <div class="ttc" id="aclassItem_html_acfce1d883f464dc73696f17c62d5ba5c"><div class="ttname"><a href="../../d0/dae/classItem.html#acfce1d883f464dc73696f17c62d5ba5c">Item::GetCount</a></div><div class="ttdeci">uint32 GetCount() const</div><div class="ttdef"><b>Definition</b> Item.h:273</div></div>
@@ -668,7 +668,7 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00108">_sentSlots</a>, <a class="el" href="../../#l00073">Entry</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l00028">GetItem()</a>, and <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, and <a class="el" href="../../#l00671">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, and <a class="el" href="../../#l00678">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -724,7 +724,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   60</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a83714687d004cf506b8478ab9fef03ec">_accepted</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00437">TEST_F()</a>, <a class="el" href="../../#l00508">TEST_F()</a>, <a class="el" href="../../#l00559">TEST_F()</a>, <a class="el" href="../../#l00480">TEST_F()</a>, and <a class="el" href="../../#l00634">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00444">TEST_F()</a>, <a class="el" href="../../#l00515">TEST_F()</a>, <a class="el" href="../../#l00566">TEST_F()</a>, <a class="el" href="../../#l00487">TEST_F()</a>, and <a class="el" href="../../#l00641">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -778,7 +778,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   66</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a10a1fbc2f4f6302e8b604c8fcf424ddb">_isInitiator</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00738">WorldSession::HandleBeginTradeOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00736">WorldSession::HandleBeginTradeOpcode()</a>.</p>
 
 </div>
 </div>
@@ -806,7 +806,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   68</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a20efe78b11cda6ec558ab349da66154c">_windowOpen</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00738">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00995">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00914">WorldSession::HandleSetTradeGoldOpcode()</a>, <a class="el" href="../../#l00927">WorldSession::HandleSetTradeItemOpcode()</a>, and <a class="el" href="../../#l00729">WorldSession::HandleUnacceptTradeOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00736">WorldSession::HandleBeginTradeOpcode()</a>, <a class="el" href="../../#l00993">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00912">WorldSession::HandleSetTradeGoldOpcode()</a>, <a class="el" href="../../#l00925">WorldSession::HandleSetTradeItemOpcode()</a>, and <a class="el" href="../../#l00727">WorldSession::HandleUnacceptTradeOpcode()</a>.</p>
 
 </div>
 </div>
@@ -835,16 +835,16 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  144</span>{</div>
-<div class="line"><span class="lineno">  145</span>    <span class="keywordflow">if</span> (slot &lt; 0 || slot &gt;= <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>)</div>
-<div class="line"><span class="lineno">  146</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[slot] = item ? SentSlot{ item-&gt;GetEntry(), item-&gt;GetCount() } : SentSlot{};</div>
-<div class="line"><span class="lineno">  149</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  145</span>{</div>
+<div class="line"><span class="lineno">  146</span>    <span class="keywordflow">if</span> (slot &lt; 0 || slot &gt;= <a class="code hl_enumvalue" href="../../de/d31/TradeData_8h.html#ad8fd978c4198825d89a1f02643d20c62a1e8d56a5a22d784c5d388fd8bd206488">TRADE_SLOT_COUNT</a>)</div>
+<div class="line"><span class="lineno">  147</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#ab01fde6a7aee4dad42a30064fc5d2e8b">_sentSlots</a>[slot] = item ? SentSlot{ item-&gt;GetEntry(), item-&gt;GetCount() } : SentSlot{};</div>
+<div class="line"><span class="lineno">  150</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00108">_sentSlots</a>, <a class="el" href="../../#l00273">Item::GetCount()</a>, <a class="el" href="../../#l00123">Object::GetEntry()</a>, and <a class="el" href="../../#l00029">TRADE_SLOT_COUNT</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00671">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>, and <a class="el" href="../../#l00678">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -873,28 +873,28 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  129</span>{</div>
-<div class="line"><span class="lineno">  130</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a83714687d004cf506b8478ab9fef03ec">_accepted</a> = state;</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>    <span class="keywordflow">if</span> (!state)</div>
-<div class="line"><span class="lineno">  133</span>    {</div>
-<div class="line"><span class="lineno">  134</span>        <a class="code hl_struct" href="../../d7/d48/structTradeStatusInfo.html">TradeStatusInfo</a> info;</div>
-<div class="line"><span class="lineno">  135</span>        info.<a class="code hl_variable" href="../../d7/d48/structTradeStatusInfo.html#a265172d89cdc4c6fc4df20ad5df45c64">Status</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>;</div>
-<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">if</span> (forTrader)</div>
-<div class="line"><span class="lineno">  137</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">SendTradeStatus</a>(info);</div>
-<div class="line"><span class="lineno">  138</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  139</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">SendTradeStatus</a>(info);</div>
-<div class="line"><span class="lineno">  140</span>    }</div>
-<div class="line"><span class="lineno">  141</span>}</div>
-<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a></div><div class="ttdeci">@ TRADE_STATUS_BACK_TO_TRADE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3814</div></div>
-<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2041</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
+<div class="line"><span class="lineno">  131</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a83714687d004cf506b8478ab9fef03ec">_accepted</a> = state;</div>
+<div class="line"><span class="lineno">  132</span> </div>
+<div class="line"><span class="lineno">  133</span>    <span class="keywordflow">if</span> (!state)</div>
+<div class="line"><span class="lineno">  134</span>    {</div>
+<div class="line"><span class="lineno">  135</span>        <a class="code hl_struct" href="../../d7/d48/structTradeStatusInfo.html">TradeStatusInfo</a> info;</div>
+<div class="line"><span class="lineno">  136</span>        info.<a class="code hl_variable" href="../../d7/d48/structTradeStatusInfo.html#a265172d89cdc4c6fc4df20ad5df45c64">Status</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a>;</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">if</span> (forTrader)</div>
+<div class="line"><span class="lineno">  138</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">SendTradeStatus</a>(info);</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  140</span>            <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">SendTradeStatus</a>(info);</div>
+<div class="line"><span class="lineno">  141</span>    }</div>
+<div class="line"><span class="lineno">  142</span>}</div>
+<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0a7a15a69e793317aa8a871df1af37e881">TRADE_STATUS_BACK_TO_TRADE</a></div><div class="ttdeci">@ TRADE_STATUS_BACK_TO_TRADE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3815</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2056</div></div>
 <div class="ttc" id="aclassWorldSession_html_adf8e1304afaa710c8d57d2b9c0477cd1"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">WorldSession::SendTradeStatus</a></div><div class="ttdeci">void SendTradeStatus(TradeStatusInfo const &amp;info)</div><div class="ttdef"><b>Definition</b> TradeHandler.cpp:36</div></div>
-<div class="ttc" id="astructTradeStatusInfo_html"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html">TradeStatusInfo</a></div><div class="ttdef"><b>Definition</b> Player.h:1044</div></div>
-<div class="ttc" id="astructTradeStatusInfo_html_a265172d89cdc4c6fc4df20ad5df45c64"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html#a265172d89cdc4c6fc4df20ad5df45c64">TradeStatusInfo::Status</a></div><div class="ttdeci">TradeStatus Status</div><div class="ttdef"><b>Definition</b> Player.h:1047</div></div>
+<div class="ttc" id="astructTradeStatusInfo_html"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html">TradeStatusInfo</a></div><div class="ttdef"><b>Definition</b> Player.h:1046</div></div>
+<div class="ttc" id="astructTradeStatusInfo_html_a265172d89cdc4c6fc4df20ad5df45c64"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html#a265172d89cdc4c6fc4df20ad5df45c64">TradeStatusInfo::Status</a></div><div class="ttdeci">TradeStatus Status</div><div class="ttdef"><b>Definition</b> Player.h:1049</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00097">_accepted</a>, <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00095">_trader</a>, <a class="el" href="../../#l02041">Player::GetSession()</a>, <a class="el" href="../../#l00036">WorldSession::SendTradeStatus()</a>, <a class="el" href="../../#l01047">TradeStatusInfo::Status</a>, and <a class="el" href="../../#l03814">TRADE_STATUS_BACK_TO_TRADE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00097">_accepted</a>, <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00095">_trader</a>, <a class="el" href="../../#l02056">Player::GetSession()</a>, <a class="el" href="../../#l00036">WorldSession::SendTradeStatus()</a>, <a class="el" href="../../#l01049">TradeStatusInfo::Status</a>, and <a class="el" href="../../#l03815">TRADE_STATUS_BACK_TO_TRADE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00729">WorldSession::HandleUnacceptTradeOpcode()</a>, <a class="el" href="../../#l00056">SetItem()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00727">WorldSession::HandleUnacceptTradeOpcode()</a>, <a class="el" href="../../#l00056">SetItem()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
 
 </div>
 </div>
@@ -977,12 +977,12 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
 <div class="ttc" id="aclassTradeData_html_a2afa4c75d1fe0b8a712f270166f838ef"><div class="ttname"><a href="../../d8/d94/classTradeData.html#a2afa4c75d1fe0b8a712f270166f838ef">TradeData::SetSpell</a></div><div class="ttdeci">void SetSpell(uint32 spell_id, Item *castItem=nullptr)</div><div class="ttdef"><b>Definition</b> TradeData.cpp:79</div></div>
-<div class="ttc" id="aclassTradeData_html_a6bc7a8ef2633aaff03381e3eeeb0b2af"><div class="ttname"><a href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">TradeData::SetAccepted</a></div><div class="ttdeci">void SetAccepted(bool state, bool forTrader=false)</div><div class="ttdef"><b>Definition</b> TradeData.cpp:128</div></div>
-<div class="ttc" id="aclassTradeData_html_a970e3a0d295495973bda1ff5b4732055"><div class="ttname"><a href="../../d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055">TradeData::Update</a></div><div class="ttdeci">void Update(bool for_trader=true)</div><div class="ttdef"><b>Definition</b> TradeData.cpp:120</div></div>
+<div class="ttc" id="aclassTradeData_html_a6bc7a8ef2633aaff03381e3eeeb0b2af"><div class="ttname"><a href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">TradeData::SetAccepted</a></div><div class="ttdeci">void SetAccepted(bool state, bool forTrader=false)</div><div class="ttdef"><b>Definition</b> TradeData.cpp:129</div></div>
+<div class="ttc" id="aclassTradeData_html_a970e3a0d295495973bda1ff5b4732055"><div class="ttname"><a href="../../d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055">TradeData::Update</a></div><div class="ttdeci">void Update(bool for_trader=true)</div><div class="ttdef"><b>Definition</b> TradeData.cpp:121</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00107">m_items</a>, <a class="el" href="../../#l00128">SetAccepted()</a>, <a class="el" href="../../#l00079">SetSpell()</a>, <a class="el" href="../../#l00031">TRADE_SLOT_NONTRADED</a>, and <a class="el" href="../../#l00120">Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00107">m_items</a>, <a class="el" href="../../#l00129">SetAccepted()</a>, <a class="el" href="../../#l00079">SetSpell()</a>, <a class="el" href="../../#l00031">TRADE_SLOT_NONTRADED</a>, and <a class="el" href="../../#l00121">Update()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00995">WorldSession::HandleClearTradeItemOpcode()</a>, and <a class="el" href="../../#l00927">WorldSession::HandleSetTradeItemOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00993">WorldSession::HandleClearTradeItemOpcode()</a>, and <a class="el" href="../../#l00925">WorldSession::HandleSetTradeItemOpcode()</a>.</p>
 
 </div>
 </div>
@@ -1011,25 +1011,27 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  105</span>        info.<a class="code hl_variable" href="../../d7/d48/structTradeStatusInfo.html#a265172d89cdc4c6fc4df20ad5df45c64">Status</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a>;</div>
 <div class="line"><span class="lineno">  106</span>        info.<a class="code hl_variable" href="../../d7/d48/structTradeStatusInfo.html#ac90552353a0fb8ff175fec99bf573981">Result</a> = <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf326dffde695da47e69254c043c2c55">EQUIP_ERR_NOT_ENOUGH_MONEY</a>;</div>
 <div class="line"><span class="lineno">  107</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#adf8e1304afaa710c8d57d2b9c0477cd1">SendTradeStatus</a>(info);</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  109</span>    }</div>
-<div class="line"><span class="lineno">  110</span> </div>
-<div class="line"><span class="lineno">  111</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#aade15c8c3f6b2a72349026a9acc85168">_money</a> = money;</div>
-<div class="line"><span class="lineno">  112</span> </div>
-<div class="line"><span class="lineno">  113</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">SetAccepted</a>(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  114</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a91911ad105b24d6055a65b07ab6c269f">GetTraderData</a>()-&gt;<a class="code hl_function" href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">SetAccepted</a>(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  115</span> </div>
-<div class="line"><span class="lineno">  116</span>    ++<a class="code hl_variable" href="../../d8/d94/classTradeData.html#a45412ea7f073744a385ba76b1498d147">_serverStateIndex</a>;</div>
-<div class="line"><span class="lineno">  117</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055">Update</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  118</span>}</div>
+<div class="line"><span class="lineno">  108</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a72d1127cbcf86d680ba7f730c06943e7">TradeCancel</a>(<span class="keyword">false</span>);                        <span class="comment">// deletes this</span></div>
+<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  110</span>    }</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>    <a class="code hl_variable" href="../../d8/d94/classTradeData.html#aade15c8c3f6b2a72349026a9acc85168">_money</a> = money;</div>
+<div class="line"><span class="lineno">  113</span> </div>
+<div class="line"><span class="lineno">  114</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">SetAccepted</a>(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  115</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a91911ad105b24d6055a65b07ab6c269f">GetTraderData</a>()-&gt;<a class="code hl_function" href="../../d8/d94/classTradeData.html#a6bc7a8ef2633aaff03381e3eeeb0b2af">SetAccepted</a>(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    ++<a class="code hl_variable" href="../../d8/d94/classTradeData.html#a45412ea7f073744a385ba76b1498d147">_serverStateIndex</a>;</div>
+<div class="line"><span class="lineno">  118</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055">Update</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  119</span>}</div>
 <div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaaf326dffde695da47e69254c043c2c55"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf326dffde695da47e69254c043c2c55">EQUIP_ERR_NOT_ENOUGH_MONEY</a></div><div class="ttdeci">@ EQUIP_ERR_NOT_ENOUGH_MONEY</div><div class="ttdef"><b>Definition</b> Item.h:76</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a></div><div class="ttdeci">@ TRADE_STATUS_CLOSE_WINDOW</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3819</div></div>
-<div class="ttc" id="aclassPlayer_html_a77b52bf6fc7a0ac6ad37bf836aaf5c7b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a77b52bf6fc7a0ac6ad37bf836aaf5c7b">Player::HasEnoughMoney</a></div><div class="ttdeci">bool HasEnoughMoney(uint32 amount) const</div><div class="ttdef"><b>Definition</b> Player.h:1654</div></div>
-<div class="ttc" id="astructTradeStatusInfo_html_ac90552353a0fb8ff175fec99bf573981"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html#ac90552353a0fb8ff175fec99bf573981">TradeStatusInfo::Result</a></div><div class="ttdeci">InventoryResult Result</div><div class="ttdef"><b>Definition</b> Player.h:1049</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a4d14fbf24745aec4ec29280851d99dc0afe58155fb5030d74225cf275b7e27c6c">TRADE_STATUS_CLOSE_WINDOW</a></div><div class="ttdeci">@ TRADE_STATUS_CLOSE_WINDOW</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3820</div></div>
+<div class="ttc" id="aclassPlayer_html_a72d1127cbcf86d680ba7f730c06943e7"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a72d1127cbcf86d680ba7f730c06943e7">Player::TradeCancel</a></div><div class="ttdeci">void TradeCancel(bool sendback, TradeStatus status=TRADE_STATUS_TRADE_CANCELED)</div><div class="ttdef"><b>Definition</b> PlayerStorage.cpp:4267</div></div>
+<div class="ttc" id="aclassPlayer_html_a77b52bf6fc7a0ac6ad37bf836aaf5c7b"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a77b52bf6fc7a0ac6ad37bf836aaf5c7b">Player::HasEnoughMoney</a></div><div class="ttdeci">bool HasEnoughMoney(uint32 amount) const</div><div class="ttdef"><b>Definition</b> Player.h:1667</div></div>
+<div class="ttc" id="astructTradeStatusInfo_html_ac90552353a0fb8ff175fec99bf573981"><div class="ttname"><a href="../../d7/d48/structTradeStatusInfo.html#ac90552353a0fb8ff175fec99bf573981">TradeStatusInfo::Result</a></div><div class="ttdeci">InventoryResult Result</div><div class="ttdef"><b>Definition</b> Player.h:1051</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00102">_money</a>, <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00076">EQUIP_ERR_NOT_ENOUGH_MONEY</a>, <a class="el" href="../../#l02041">Player::GetSession()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l01654">Player::HasEnoughMoney()</a>, <a class="el" href="../../#l01049">TradeStatusInfo::Result</a>, <a class="el" href="../../#l00036">WorldSession::SendTradeStatus()</a>, <a class="el" href="../../#l00128">SetAccepted()</a>, <a class="el" href="../../#l01047">TradeStatusInfo::Status</a>, <a class="el" href="../../#l03819">TRADE_STATUS_CLOSE_WINDOW</a>, and <a class="el" href="../../#l00120">Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00102">_money</a>, <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00076">EQUIP_ERR_NOT_ENOUGH_MONEY</a>, <a class="el" href="../../#l02056">Player::GetSession()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l01667">Player::HasEnoughMoney()</a>, <a class="el" href="../../#l01051">TradeStatusInfo::Result</a>, <a class="el" href="../../#l00036">WorldSession::SendTradeStatus()</a>, <a class="el" href="../../#l00129">SetAccepted()</a>, <a class="el" href="../../#l01049">TradeStatusInfo::Status</a>, <a class="el" href="../../#l03820">TRADE_STATUS_CLOSE_WINDOW</a>, <a class="el" href="../../#l04267">Player::TradeCancel()</a>, and <a class="el" href="../../#l00121">Update()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00914">WorldSession::HandleSetTradeGoldOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00912">WorldSession::HandleSetTradeGoldOpcode()</a>.</p>
 
 </div>
 </div>
@@ -1075,9 +1077,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   94</span>    <a class="code hl_function" href="../../d8/d94/classTradeData.html#a970e3a0d295495973bda1ff5b4732055">Update</a>(<span class="keyword">false</span>);                                          <span class="comment">// send spell info to caster self</span></div>
 <div class="line"><span class="lineno">   95</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00104">m_spell</a>, <a class="el" href="../../#l00105">m_spellCastItem</a>, <a class="el" href="../../#l00128">SetAccepted()</a>, and <a class="el" href="../../#l00120">Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00111">_serverStateIndex</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00104">m_spell</a>, <a class="el" href="../../#l00105">m_spellCastItem</a>, <a class="el" href="../../#l00129">SetAccepted()</a>, and <a class="el" href="../../#l00121">Update()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00056">SetItem()</a>, and <a class="el" href="../../#l00671">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00245">WorldSession::HandleAcceptTradeOpcode()</a>, <a class="el" href="../../#l00056">SetItem()</a>, and <a class="el" href="../../#l00678">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1105,7 +1107,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   69</span>{ <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a20efe78b11cda6ec558ab349da66154c">_windowOpen</a> = <span class="keyword">true</span>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00738">WorldSession::HandleBeginTradeOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00736">WorldSession::HandleBeginTradeOpcode()</a>.</p>
 
 </div>
 </div>
@@ -1132,15 +1134,15 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
-<div class="line"><span class="lineno">  122</span>    <span class="keywordflow">if</span> (forTarget)</div>
-<div class="line"><span class="lineno">  123</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ada77032a1b7ad5a8d43e257a117239b9">SendUpdateTrade</a>(<span class="keyword">true</span>);      <span class="comment">// player state for trader</span></div>
-<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  125</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ada77032a1b7ad5a8d43e257a117239b9">SendUpdateTrade</a>(<span class="keyword">false</span>);     <span class="comment">// player state for player</span></div>
-<div class="line"><span class="lineno">  126</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
+<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (forTarget)</div>
+<div class="line"><span class="lineno">  124</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#af1d6f26bafd7c56c35517ac81409b22c">_trader</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ada77032a1b7ad5a8d43e257a117239b9">SendUpdateTrade</a>(<span class="keyword">true</span>);      <span class="comment">// player state for trader</span></div>
+<div class="line"><span class="lineno">  125</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  126</span>        <a class="code hl_variable" href="../../d8/d94/classTradeData.html#a4d2719632d13db74da5f8246c48039e5">_player</a>-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#ada77032a1b7ad5a8d43e257a117239b9">SendUpdateTrade</a>(<span class="keyword">false</span>);     <span class="comment">// player state for player</span></div>
+<div class="line"><span class="lineno">  127</span>}</div>
 <div class="ttc" id="aclassWorldSession_html_ada77032a1b7ad5a8d43e257a117239b9"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#ada77032a1b7ad5a8d43e257a117239b9">WorldSession::SendUpdateTrade</a></div><div class="ttdeci">void SendUpdateTrade(bool trader_data=true)</div><div class="ttdef"><b>Definition</b> TradeHandler.cpp:78</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00095">_trader</a>, <a class="el" href="../../#l02041">Player::GetSession()</a>, and <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00094">_player</a>, <a class="el" href="../../#l00095">_trader</a>, <a class="el" href="../../#l02056">Player::GetSession()</a>, and <a class="el" href="../../#l00078">WorldSession::SendUpdateTrade()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00056">SetItem()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
 
@@ -1170,7 +1172,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   73</span>{ ++<a class="code hl_variable" href="../../d8/d94/classTradeData.html#a5ea487e41d6f679f8e8abf6e73cae505">_clientStateIndex</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00995">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00914">WorldSession::HandleSetTradeGoldOpcode()</a>, and <a class="el" href="../../#l00927">WorldSession::HandleSetTradeItemOpcode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00993">WorldSession::HandleClearTradeItemOpcode()</a>, <a class="el" href="../../#l00912">WorldSession::HandleSetTradeGoldOpcode()</a>, and <a class="el" href="../../#l00925">WorldSession::HandleSetTradeItemOpcode()</a>.</p>
 
 </div>
 </div>
@@ -1223,7 +1225,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00128">SetAccepted()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00129">SetAccepted()</a>.</p>
 
 </div>
 </div>
@@ -1315,7 +1317,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00028">GetItem()</a>, <a class="el" href="../../#l00051">GetSpellCastItem()</a>, <a class="el" href="../../#l00128">SetAccepted()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00120">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00028">GetItem()</a>, <a class="el" href="../../#l00051">GetSpellCastItem()</a>, <a class="el" href="../../#l00129">SetAccepted()</a>, <a class="el" href="../../#l00097">SetMoney()</a>, and <a class="el" href="../../#l00121">Update()</a>.</p>
 
 </div>
 </div>
@@ -1340,7 +1342,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">  108</span>{};      <span class="comment">// entry and stack count last sent to the partner per slot</span></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00151">HasSentOfferChanged()</a>, and <a class="el" href="../../#l00143">RecordSentSlot()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00152">HasSentOfferChanged()</a>, and <a class="el" href="../../#l00144">RecordSentSlot()</a>.</p>
 
 </div>
 </div>
@@ -1388,7 +1390,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00128">SetAccepted()</a>, and <a class="el" href="../../#l00120">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00023">GetTraderData()</a>, <a class="el" href="../../#l00129">SetAccepted()</a>, and <a class="el" href="../../#l00121">Update()</a>.</p>
 
 </div>
 </div>
@@ -1456,7 +1458,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00165">ClearMissingItems()</a>, <a class="el" href="../../#l00028">GetItem()</a>, <a class="el" href="../../#l00042">GetTradeSlotForItem()</a>, <a class="el" href="../../#l00033">HasItem()</a>, and <a class="el" href="../../#l00056">SetItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ClearMissingItems()</a>, <a class="el" href="../../#l00028">GetItem()</a>, <a class="el" href="../../#l00042">GetTradeSlotForItem()</a>, <a class="el" href="../../#l00033">HasItem()</a>, and <a class="el" href="../../#l00056">SetItem()</a>.</p>
 
 </div>
 </div>
@@ -1480,7 +1482,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00165">ClearMissingItems()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00166">ClearMissingItems()</a>, and <a class="el" href="../../#l00079">SetSpell()</a>.</p>
 
 </div>
 </div>
@@ -1518,7 +1520,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d94/classTradeData.html">TradeData</a></li>
-    <li class="footer">Generated on Tue Dec 29 2026 14:34:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Wed Dec 30 2026 13:36:54 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

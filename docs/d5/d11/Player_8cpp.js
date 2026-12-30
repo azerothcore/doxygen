@@ -49,6 +49,7 @@ var Player_8cpp =
     [ "FALL_DMG_EQU_SLOPE", "d5/d11/Player_8cpp.html#ad4d1960f0531122cdfa132782de41164", null ],
     [ "FALL_TIME_TOLERANCE", "d5/d11/Player_8cpp.html#a3c9f30973167bd54730444e147b4ef3a", null ],
     [ "MIN_FALL_DMG_DIST", "d5/d11/Player_8cpp.html#ac6348ab1205dfbd9510236ae4f14d02e", null ],
+    [ "NPC_RISEN_ALLY", "d5/d11/Player_8cpp.html#a5b8b660c170fb9c01255d41c4fc08458", null ],
     [ "runeSlotTypes", "d5/d11/Player_8cpp.html#a3c9e0541a7758d9d6e543e883b89d62f", null ],
     [ "SPELL_DIVINE_PROTECTION", "d5/d11/Player_8cpp.html#a1d068feb6f7e09d87a98c1eba867596e", null ],
     [ "SPELL_DK_RAISE_ALLY", "d5/d11/Player_8cpp.html#a7c0e36197952a3c588e3e87a476a0ef9", null ],

@@ -21,6 +21,7 @@ var MiscPackets_8h =
     [ "WorldPackets::Misc::PlayTimeWarning", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning.html", "d6/df6/classWorldPackets_1_1Misc_1_1PlayTimeWarning" ],
     [ "WorldPackets::Misc::PlayerSkinned", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned.html", "d4/dfd/classWorldPackets_1_1Misc_1_1PlayerSkinned" ],
     [ "WorldPackets::Misc::DefenseMessage", "d5/da1/classWorldPackets_1_1Misc_1_1DefenseMessage.html", "d5/da1/classWorldPackets_1_1Misc_1_1DefenseMessage" ],
+    [ "WorldPackets::Misc::RemovedFromPvPQueue", "db/d70/classWorldPackets_1_1Misc_1_1RemovedFromPvPQueue.html", "db/d70/classWorldPackets_1_1Misc_1_1RemovedFromPvPQueue" ],
     [ "ComplainResultType", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447a", [
       [ "COMPLAIN_RESULT_CHAT", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aa46f820ccdd4a8bbacd64e781a0b52c24", null ],
       [ "COMPLAIN_RESULT_CALENDAR", "d0/d55/MiscPackets_8h.html#a97604b02780c4b33d01e51139394447aac79fe33b41e911b7575b95ba955c9dc6", null ]
