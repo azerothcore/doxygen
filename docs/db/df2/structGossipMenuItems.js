@@ -6,7 +6,7 @@ var structGossipMenuItems =
     [ "BoxCoded", "db/df2/structGossipMenuItems.html#a4f7ba04e2d1078909d9587569504f4cd", null ],
     [ "BoxMoney", "db/df2/structGossipMenuItems.html#ab00c368181ccaba98e878d49de6138e2", null ],
     [ "BoxText", "db/df2/structGossipMenuItems.html#ad794b3c4e84dedce43ff2c80d3c38d4a", null ],
-    [ "Conditions", "db/df2/structGossipMenuItems.html#aa1632404bbc869b17dab8833f660c52b", null ],
+    [ "Conditions", "db/df2/structGossipMenuItems.html#a2bd9626a501277cb72e28bcadd4d9158", null ],
     [ "MenuID", "db/df2/structGossipMenuItems.html#a6e5b1b2c86bd05b81626a7230349be9a", null ],
     [ "OptionBroadcastTextID", "db/df2/structGossipMenuItems.html#af8af4b4c27405908482db73797cd2d49", null ],
     [ "OptionIcon", "db/df2/structGossipMenuItems.html#a0b73f7ce36e7703725e6b0d01c2a4564", null ],

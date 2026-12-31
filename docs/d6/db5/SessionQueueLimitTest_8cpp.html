@@ -115,6 +115,7 @@ $(document).ready(function(){initNavTree('d6/db5/SessionQueueLimitTest_8cpp.html
 <code>#include &quot;<a class="el" href="../../">MessageBuffer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Socket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
@@ -194,30 +195,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  350</span>{</div>
-<div class="line"><span class="lineno">  351</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  352</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  353</span>    sock-&gt;SetMaxWriteQueueBytes(128 * 1024);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    <span class="keyword">auto</span> makeOversizedBuffer = []()</div>
-<div class="line"><span class="lineno">  356</span>    {</div>
-<div class="line"><span class="lineno">  357</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a> buf(65536);</div>
-<div class="line"><span class="lineno">  358</span>        std::vector&lt;uint8&gt; payload(20, 0x33);</div>
-<div class="line"><span class="lineno">  359</span>        buf.Write(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  360</span>        <span class="keywordflow">return</span> buf;</div>
-<div class="line"><span class="lineno">  361</span>    };</div>
-<div class="line"><span class="lineno">  362</span> </div>
-<div class="line"><span class="lineno">  363</span>    <span class="comment">// Two 64 KiB buffers fit within 128 KiB even though only 20 bytes are active in each.</span></div>
-<div class="line"><span class="lineno">  364</span>    sock-&gt;QueuePacket(makeOversizedBuffer());</div>
+<div class="fragment"><div class="line"><span class="lineno">  351</span>{</div>
+<div class="line"><span class="lineno">  352</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  353</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  354</span>    sock-&gt;SetMaxWriteQueueBytes(128 * 1024);</div>
+<div class="line"><span class="lineno">  355</span> </div>
+<div class="line"><span class="lineno">  356</span>    <span class="keyword">auto</span> makeOversizedBuffer = []()</div>
+<div class="line"><span class="lineno">  357</span>    {</div>
+<div class="line"><span class="lineno">  358</span>        <a class="code hl_class" href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a> buf(65536);</div>
+<div class="line"><span class="lineno">  359</span>        std::vector&lt;uint8&gt; payload(20, 0x33);</div>
+<div class="line"><span class="lineno">  360</span>        buf.Write(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  361</span>        <span class="keywordflow">return</span> buf;</div>
+<div class="line"><span class="lineno">  362</span>    };</div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>    <span class="comment">// Two 64 KiB buffers fit within 128 KiB even though only 20 bytes are active in each.</span></div>
 <div class="line"><span class="lineno">  365</span>    sock-&gt;QueuePacket(makeOversizedBuffer());</div>
-<div class="line"><span class="lineno">  366</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  367</span>    EXPECT_GE(sock-&gt;GetWriteQueueBytes(), 2u * 65536u);</div>
-<div class="line"><span class="lineno">  368</span> </div>
-<div class="line"><span class="lineno">  369</span>    <span class="comment">// A third 64 KiB buffer pushes allocated queue memory to 192 KiB &gt; 128 KiB and must close.</span></div>
-<div class="line"><span class="lineno">  370</span>    sock-&gt;QueuePacket(makeOversizedBuffer());</div>
-<div class="line"><span class="lineno">  371</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  372</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
-<div class="line"><span class="lineno">  373</span>}</div>
+<div class="line"><span class="lineno">  366</span>    sock-&gt;QueuePacket(makeOversizedBuffer());</div>
+<div class="line"><span class="lineno">  367</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  368</span>    EXPECT_GE(sock-&gt;GetWriteQueueBytes(), 2u * 65536u);</div>
+<div class="line"><span class="lineno">  369</span> </div>
+<div class="line"><span class="lineno">  370</span>    <span class="comment">// A third 64 KiB buffer pushes allocated queue memory to 192 KiB &gt; 128 KiB and must close.</span></div>
+<div class="line"><span class="lineno">  371</span>    sock-&gt;QueuePacket(makeOversizedBuffer());</div>
+<div class="line"><span class="lineno">  372</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  373</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
+<div class="line"><span class="lineno">  374</span>}</div>
 <div class="ttc" id="aclassMessageBuffer_html"><div class="ttname"><a href="../../df/d9d/classMessageBuffer.html">MessageBuffer</a></div><div class="ttdef"><b>Definition</b> MessageBuffer.h:26</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00094">MessageBuffer::Write()</a>.</p>
@@ -249,20 +250,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  224</span>{</div>
-<div class="line"><span class="lineno">  225</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  226</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  227</span>    sock-&gt;SetMaxWriteQueueBytes(512);</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    sock-&gt;QueuePacket(MakeFilledBuffer(512));</div>
-<div class="line"><span class="lineno">  230</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  231</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
-<div class="line"><span class="lineno">  232</span> </div>
-<div class="line"><span class="lineno">  233</span>    sock-&gt;QueuePacket(MakeFilledBuffer(1));</div>
-<div class="line"><span class="lineno">  234</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  235</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
-<div class="line"><span class="lineno">  237</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  225</span>{</div>
+<div class="line"><span class="lineno">  226</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  227</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  228</span>    sock-&gt;SetMaxWriteQueueBytes(512);</div>
+<div class="line"><span class="lineno">  229</span> </div>
+<div class="line"><span class="lineno">  230</span>    sock-&gt;QueuePacket(MakeFilledBuffer(512));</div>
+<div class="line"><span class="lineno">  231</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>    sock-&gt;QueuePacket(MakeFilledBuffer(1));</div>
+<div class="line"><span class="lineno">  235</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  236</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
+<div class="line"><span class="lineno">  238</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -291,19 +292,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  252</span>{</div>
-<div class="line"><span class="lineno">  253</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  254</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  255</span> </div>
-<div class="line"><span class="lineno">  256</span>    <span class="comment">// Queue 17 MiB without draining the write queue (default cap is 16 MiB).</span></div>
-<div class="line"><span class="lineno">  257</span>    <span class="keyword">constexpr</span> std::size_t chunkSize = 65536;</div>
-<div class="line"><span class="lineno">  258</span>    <span class="keyword">constexpr</span> std::size_t totalChunks = (17 * 1024 * 1024) / chunkSize;</div>
-<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; totalChunks &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
-<div class="line"><span class="lineno">  260</span>        sock-&gt;QueuePacket(MakeFilledBuffer(chunkSize));</div>
-<div class="line"><span class="lineno">  261</span> </div>
-<div class="line"><span class="lineno">  262</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  263</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
-<div class="line"><span class="lineno">  264</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  253</span>{</div>
+<div class="line"><span class="lineno">  254</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  255</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>    <span class="comment">// Queue 17 MiB without draining the write queue (default cap is 16 MiB).</span></div>
+<div class="line"><span class="lineno">  258</span>    <span class="keyword">constexpr</span> std::size_t chunkSize = 65536;</div>
+<div class="line"><span class="lineno">  259</span>    <span class="keyword">constexpr</span> std::size_t totalChunks = (17 * 1024 * 1024) / chunkSize;</div>
+<div class="line"><span class="lineno">  260</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; totalChunks &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
+<div class="line"><span class="lineno">  261</span>        sock-&gt;QueuePacket(MakeFilledBuffer(chunkSize));</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  264</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
+<div class="line"><span class="lineno">  265</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -332,25 +333,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  203</span>{</div>
-<div class="line"><span class="lineno">  204</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  205</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  206</span>    sock-&gt;SetMaxWriteQueueBytes(1024);</div>
-<div class="line"><span class="lineno">  207</span> </div>
-<div class="line"><span class="lineno">  208</span>    sock-&gt;QueuePacket(MakeFilledBuffer(256));</div>
+<div class="fragment"><div class="line"><span class="lineno">  204</span>{</div>
+<div class="line"><span class="lineno">  205</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  206</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  207</span>    sock-&gt;SetMaxWriteQueueBytes(1024);</div>
+<div class="line"><span class="lineno">  208</span> </div>
 <div class="line"><span class="lineno">  209</span>    sock-&gt;QueuePacket(MakeFilledBuffer(256));</div>
-<div class="line"><span class="lineno">  210</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>    EXPECT_TRUE(sock-&gt;Update());</div>
-<div class="line"><span class="lineno">  214</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
-<div class="line"><span class="lineno">  215</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    std::vector&lt;uint8&gt; received(512);</div>
-<div class="line"><span class="lineno">  219</span>    std::size_t bytesRead = boost::asio::read(pair.ClientSocket, boost::asio::buffer(received));</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(bytesRead, 512u);</div>
-<div class="line"><span class="lineno">  221</span>}</div>
+<div class="line"><span class="lineno">  210</span>    sock-&gt;QueuePacket(MakeFilledBuffer(256));</div>
+<div class="line"><span class="lineno">  211</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 512u);</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    EXPECT_TRUE(sock-&gt;Update());</div>
+<div class="line"><span class="lineno">  215</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
+<div class="line"><span class="lineno">  216</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    std::vector&lt;uint8&gt; received(512);</div>
+<div class="line"><span class="lineno">  220</span>    std::size_t bytesRead = boost::asio::read(pair.ClientSocket, boost::asio::buffer(received));</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(bytesRead, 512u);</div>
+<div class="line"><span class="lineno">  222</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -379,16 +380,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  240</span>{</div>
-<div class="line"><span class="lineno">  241</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  242</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  243</span>    sock-&gt;SetMaxWriteQueueBytes(0);</div>
-<div class="line"><span class="lineno">  244</span> </div>
-<div class="line"><span class="lineno">  245</span>    sock-&gt;QueuePacket(MakeFilledBuffer(2048));</div>
+<div class="fragment"><div class="line"><span class="lineno">  241</span>{</div>
+<div class="line"><span class="lineno">  242</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  243</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;LoopbackTestSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  244</span>    sock-&gt;SetMaxWriteQueueBytes(0);</div>
+<div class="line"><span class="lineno">  245</span> </div>
 <div class="line"><span class="lineno">  246</span>    sock-&gt;QueuePacket(MakeFilledBuffer(2048));</div>
-<div class="line"><span class="lineno">  247</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  248</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 4096u);</div>
-<div class="line"><span class="lineno">  249</span>}</div>
+<div class="line"><span class="lineno">  247</span>    sock-&gt;QueuePacket(MakeFilledBuffer(2048));</div>
+<div class="line"><span class="lineno">  248</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  249</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 4096u);</div>
+<div class="line"><span class="lineno">  250</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -417,24 +418,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  448</span>{</div>
-<div class="line"><span class="lineno">  449</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  450</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  451</span>    sock-&gt;SetMaxSendQueueBytes(256);</div>
-<div class="line"><span class="lineno">  452</span> </div>
-<div class="line"><span class="lineno">  453</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 252);</div>
-<div class="line"><span class="lineno">  454</span>    std::vector&lt;uint8&gt; payload(252, 0x2B);</div>
-<div class="line"><span class="lineno">  455</span>    pkt.append(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  456</span> </div>
-<div class="line"><span class="lineno">  457</span>    sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  458</span>    ASSERT_TRUE(sock-&gt;Update());</div>
-<div class="line"><span class="lineno">  459</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  460</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
-<div class="line"><span class="lineno">  461</span> </div>
-<div class="line"><span class="lineno">  462</span>    std::vector&lt;uint8&gt; received(256);</div>
-<div class="line"><span class="lineno">  463</span>    ASSERT_EQ(boost::asio::read(pair.ClientSocket, boost::asio::buffer(received)), 256u);</div>
-<div class="line"><span class="lineno">  464</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  465</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  449</span>{</div>
+<div class="line"><span class="lineno">  450</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  451</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  452</span>    sock-&gt;SetMaxSendQueueBytes(256);</div>
+<div class="line"><span class="lineno">  453</span> </div>
+<div class="line"><span class="lineno">  454</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 252);</div>
+<div class="line"><span class="lineno">  455</span>    std::vector&lt;uint8&gt; payload(252, 0x2B);</div>
+<div class="line"><span class="lineno">  456</span>    pkt.append(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>    sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  459</span>    ASSERT_TRUE(sock-&gt;Update());</div>
+<div class="line"><span class="lineno">  460</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  461</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>    std::vector&lt;uint8&gt; received(256);</div>
+<div class="line"><span class="lineno">  464</span>    ASSERT_EQ(boost::asio::read(pair.ClientSocket, boost::asio::buffer(received)), 256u);</div>
+<div class="line"><span class="lineno">  465</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  466</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a></div><div class="ttdeci">@ SMSG_PONG</div><div class="ttdef"><b>Definition</b> Opcodes.h:507</div></div>
 </div><!-- fragment -->
@@ -467,27 +468,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  267</span>{</div>
-<div class="line"><span class="lineno">  268</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  269</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  270</span>    sock-&gt;SetMaxSendQueueBytes(256);</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 120);</div>
-<div class="line"><span class="lineno">  273</span>    std::vector&lt;uint8&gt; payload(120, 0x2A);</div>
-<div class="line"><span class="lineno">  274</span>    pkt.append(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  275</span> </div>
-<div class="line"><span class="lineno">  276</span>    <span class="comment">// Each packet accounts for 120 + 4 = 124 bytes.</span></div>
-<div class="line"><span class="lineno">  277</span>    sock-&gt;SendPacket(pkt);</div>
+<div class="fragment"><div class="line"><span class="lineno">  268</span>{</div>
+<div class="line"><span class="lineno">  269</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  270</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  271</span>    sock-&gt;SetMaxSendQueueBytes(256);</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 120);</div>
+<div class="line"><span class="lineno">  274</span>    std::vector&lt;uint8&gt; payload(120, 0x2A);</div>
+<div class="line"><span class="lineno">  275</span>    pkt.append(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  276</span> </div>
+<div class="line"><span class="lineno">  277</span>    <span class="comment">// Each packet accounts for 120 + 4 = 124 bytes.</span></div>
 <div class="line"><span class="lineno">  278</span>    sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 248u);</div>
-<div class="line"><span class="lineno">  281</span> </div>
-<div class="line"><span class="lineno">  282</span>    <span class="comment">// Next packet pushes total to 372 &gt; 256 bytes and closes the socket.</span></div>
-<div class="line"><span class="lineno">  283</span>    sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  284</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  285</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
-<div class="line"><span class="lineno">  286</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 248u);</div>
-<div class="line"><span class="lineno">  287</span>}</div>
+<div class="line"><span class="lineno">  279</span>    sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 248u);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    <span class="comment">// Next packet pushes total to 372 &gt; 256 bytes and closes the socket.</span></div>
+<div class="line"><span class="lineno">  284</span>    sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  285</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
+<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 248u);</div>
+<div class="line"><span class="lineno">  288</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -518,22 +519,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  332</span>{</div>
-<div class="line"><span class="lineno">  333</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  334</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  335</span> </div>
-<div class="line"><span class="lineno">  336</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 16384);</div>
-<div class="line"><span class="lineno">  337</span>    std::vector&lt;uint8&gt; payload(16384, 0x2A);</div>
-<div class="line"><span class="lineno">  338</span>    pkt.append(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  339</span> </div>
-<div class="line"><span class="lineno">  340</span>    <span class="comment">// Enqueue 17 MiB without calling Update() (default cap is 16 MiB).</span></div>
-<div class="line"><span class="lineno">  341</span>    <span class="keyword">constexpr</span> std::size_t totalPackets = (17 * 1024 * 1024) / 16384;</div>
-<div class="line"><span class="lineno">  342</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; totalPackets &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
-<div class="line"><span class="lineno">  343</span>        sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  346</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
-<div class="line"><span class="lineno">  347</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  333</span>{</div>
+<div class="line"><span class="lineno">  334</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  335</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 16384);</div>
+<div class="line"><span class="lineno">  338</span>    std::vector&lt;uint8&gt; payload(16384, 0x2A);</div>
+<div class="line"><span class="lineno">  339</span>    pkt.append(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  340</span> </div>
+<div class="line"><span class="lineno">  341</span>    <span class="comment">// Enqueue 17 MiB without calling Update() (default cap is 16 MiB).</span></div>
+<div class="line"><span class="lineno">  342</span>    <span class="keyword">constexpr</span> std::size_t totalPackets = (17 * 1024 * 1024) / 16384;</div>
+<div class="line"><span class="lineno">  343</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; totalPackets &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
+<div class="line"><span class="lineno">  344</span>        sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    EXPECT_FALSE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  347</span>    EXPECT_TRUE(sock-&gt;IsClosed());</div>
+<div class="line"><span class="lineno">  348</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -564,29 +565,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  290</span>{</div>
-<div class="line"><span class="lineno">  291</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  292</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  293</span>    sock-&gt;SetMaxSendQueueBytes(512);</div>
-<div class="line"><span class="lineno">  294</span> </div>
-<div class="line"><span class="lineno">  295</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 200);</div>
-<div class="line"><span class="lineno">  296</span>    std::vector&lt;uint8&gt; payload(200, 0x3C);</div>
-<div class="line"><span class="lineno">  297</span>    pkt.append(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  298</span> </div>
-<div class="line"><span class="lineno">  299</span>    std::vector&lt;uint8&gt; recvBuf(204);</div>
-<div class="line"><span class="lineno">  300</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 20; ++i)</div>
-<div class="line"><span class="lineno">  301</span>    {</div>
-<div class="line"><span class="lineno">  302</span>        sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  303</span>        ASSERT_TRUE(sock-&gt;Update());</div>
-<div class="line"><span class="lineno">  304</span>        DrainWriteQueue(pair.IoContext, *sock);</div>
-<div class="line"><span class="lineno">  305</span>        std::size_t bytesRead = boost::asio::read(pair.ClientSocket, boost::asio::buffer(recvBuf));</div>
-<div class="line"><span class="lineno">  306</span>        ASSERT_EQ(bytesRead, 204u);</div>
-<div class="line"><span class="lineno">  307</span>    }</div>
-<div class="line"><span class="lineno">  308</span> </div>
-<div class="line"><span class="lineno">  309</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  310</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  311</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  312</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  291</span>{</div>
+<div class="line"><span class="lineno">  292</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  293</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  294</span>    sock-&gt;SetMaxSendQueueBytes(512);</div>
+<div class="line"><span class="lineno">  295</span> </div>
+<div class="line"><span class="lineno">  296</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 200);</div>
+<div class="line"><span class="lineno">  297</span>    std::vector&lt;uint8&gt; payload(200, 0x3C);</div>
+<div class="line"><span class="lineno">  298</span>    pkt.append(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  299</span> </div>
+<div class="line"><span class="lineno">  300</span>    std::vector&lt;uint8&gt; recvBuf(204);</div>
+<div class="line"><span class="lineno">  301</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 20; ++i)</div>
+<div class="line"><span class="lineno">  302</span>    {</div>
+<div class="line"><span class="lineno">  303</span>        sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  304</span>        ASSERT_TRUE(sock-&gt;Update());</div>
+<div class="line"><span class="lineno">  305</span>        DrainWriteQueue(pair.IoContext, *sock);</div>
+<div class="line"><span class="lineno">  306</span>        std::size_t bytesRead = boost::asio::read(pair.ClientSocket, boost::asio::buffer(recvBuf));</div>
+<div class="line"><span class="lineno">  307</span>        ASSERT_EQ(bytesRead, 204u);</div>
+<div class="line"><span class="lineno">  308</span>    }</div>
+<div class="line"><span class="lineno">  309</span> </div>
+<div class="line"><span class="lineno">  310</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  311</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  312</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  313</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -617,21 +618,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  315</span>{</div>
-<div class="line"><span class="lineno">  316</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  317</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  318</span>    sock-&gt;SetMaxSendQueueBytes(0);</div>
-<div class="line"><span class="lineno">  319</span> </div>
-<div class="line"><span class="lineno">  320</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 1024);</div>
-<div class="line"><span class="lineno">  321</span>    std::vector&lt;uint8&gt; payload(1024, 0x5A);</div>
-<div class="line"><span class="lineno">  322</span>    pkt.append(payload.data(), payload.size());</div>
-<div class="line"><span class="lineno">  323</span> </div>
-<div class="line"><span class="lineno">  324</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 10; ++i)</div>
-<div class="line"><span class="lineno">  325</span>        sock-&gt;SendPacket(pkt);</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  328</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 10u * 1028u);</div>
-<div class="line"><span class="lineno">  329</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  316</span>{</div>
+<div class="line"><span class="lineno">  317</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  318</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  319</span>    sock-&gt;SetMaxSendQueueBytes(0);</div>
+<div class="line"><span class="lineno">  320</span> </div>
+<div class="line"><span class="lineno">  321</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 1024);</div>
+<div class="line"><span class="lineno">  322</span>    std::vector&lt;uint8&gt; payload(1024, 0x5A);</div>
+<div class="line"><span class="lineno">  323</span>    pkt.append(payload.data(), payload.size());</div>
+<div class="line"><span class="lineno">  324</span> </div>
+<div class="line"><span class="lineno">  325</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 10; ++i)</div>
+<div class="line"><span class="lineno">  326</span>        sock-&gt;SendPacket(pkt);</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  329</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), 10u * 1028u);</div>
+<div class="line"><span class="lineno">  330</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -662,35 +663,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  468</span>{</div>
-<div class="line"><span class="lineno">  469</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  470</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  471</span>    sock-&gt;SetSendBufferSize(65536);</div>
-<div class="line"><span class="lineno">  472</span> </div>
-<div class="line"><span class="lineno">  473</span>    <span class="comment">// Exact wire total: (20 + 4) + (35000 + 5) = 35029 bytes.</span></div>
-<div class="line"><span class="lineno">  474</span>    <span class="keyword">constexpr</span> std::size_t expectedTotal = 24u + 35005u;</div>
-<div class="line"><span class="lineno">  475</span>    sock-&gt;SetMaxSendQueueBytes(expectedTotal);</div>
-<div class="line"><span class="lineno">  476</span> </div>
-<div class="line"><span class="lineno">  477</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> smallPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 20);</div>
-<div class="line"><span class="lineno">  478</span>    std::vector&lt;uint8&gt; smallPayload(20, 0x11);</div>
-<div class="line"><span class="lineno">  479</span>    smallPkt.append(smallPayload.data(), smallPayload.size());</div>
-<div class="line"><span class="lineno">  480</span> </div>
-<div class="line"><span class="lineno">  481</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> largePkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 35000);</div>
-<div class="line"><span class="lineno">  482</span>    std::vector&lt;uint8&gt; largePayload(35000, 0x22);</div>
-<div class="line"><span class="lineno">  483</span>    largePkt.append(largePayload.data(), largePayload.size());</div>
-<div class="line"><span class="lineno">  484</span> </div>
-<div class="line"><span class="lineno">  485</span>    sock-&gt;SendPacket(smallPkt);</div>
-<div class="line"><span class="lineno">  486</span>    sock-&gt;SendPacket(largePkt);</div>
-<div class="line"><span class="lineno">  487</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), expectedTotal);</div>
-<div class="line"><span class="lineno">  488</span> </div>
-<div class="line"><span class="lineno">  489</span>    ASSERT_TRUE(sock-&gt;Update());</div>
-<div class="line"><span class="lineno">  490</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  491</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
-<div class="line"><span class="lineno">  492</span> </div>
-<div class="line"><span class="lineno">  493</span>    std::vector&lt;uint8&gt; received(expectedTotal);</div>
-<div class="line"><span class="lineno">  494</span>    ASSERT_EQ(boost::asio::read(pair.ClientSocket, boost::asio::buffer(received)), expectedTotal);</div>
-<div class="line"><span class="lineno">  495</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  496</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  469</span>{</div>
+<div class="line"><span class="lineno">  470</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  471</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  472</span>    sock-&gt;SetSendBufferSize(65536);</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    <span class="comment">// Exact wire total: (20 + 4) + (35000 + 5) = 35029 bytes.</span></div>
+<div class="line"><span class="lineno">  475</span>    <span class="keyword">constexpr</span> std::size_t expectedTotal = 24u + 35005u;</div>
+<div class="line"><span class="lineno">  476</span>    sock-&gt;SetMaxSendQueueBytes(expectedTotal);</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> smallPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 20);</div>
+<div class="line"><span class="lineno">  479</span>    std::vector&lt;uint8&gt; smallPayload(20, 0x11);</div>
+<div class="line"><span class="lineno">  480</span>    smallPkt.append(smallPayload.data(), smallPayload.size());</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> largePkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 35000);</div>
+<div class="line"><span class="lineno">  483</span>    std::vector&lt;uint8&gt; largePayload(35000, 0x22);</div>
+<div class="line"><span class="lineno">  484</span>    largePkt.append(largePayload.data(), largePayload.size());</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    sock-&gt;SendPacket(smallPkt);</div>
+<div class="line"><span class="lineno">  487</span>    sock-&gt;SendPacket(largePkt);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(sock-&gt;GetBufferQueueBytes(), expectedTotal);</div>
+<div class="line"><span class="lineno">  489</span> </div>
+<div class="line"><span class="lineno">  490</span>    ASSERT_TRUE(sock-&gt;Update());</div>
+<div class="line"><span class="lineno">  491</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  492</span>    DrainWriteQueue(pair.IoContext, *sock);</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>    std::vector&lt;uint8&gt; received(expectedTotal);</div>
+<div class="line"><span class="lineno">  495</span>    ASSERT_EQ(boost::asio::read(pair.ClientSocket, boost::asio::buffer(received)), expectedTotal);</div>
+<div class="line"><span class="lineno">  496</span>    EXPECT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  497</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -721,76 +722,76 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  376</span>{</div>
-<div class="line"><span class="lineno">  377</span>    LoopbackPair pair;</div>
-<div class="line"><span class="lineno">  378</span>    boost::system::error_code optEc;</div>
-<div class="line"><span class="lineno">  379</span>    pair.ServerSocket.set_option(boost::asio::socket_base::send_buffer_size(4096), optEc);</div>
-<div class="line"><span class="lineno">  380</span>    pair.ClientSocket.set_option(boost::asio::socket_base::receive_buffer_size(4096), optEc);</div>
-<div class="line"><span class="lineno">  381</span> </div>
-<div class="line"><span class="lineno">  382</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
-<div class="line"><span class="lineno">  383</span>    <span class="keyword">constexpr</span> std::size_t maxQueueBytes = 256 * 1024;</div>
-<div class="line"><span class="lineno">  384</span>    sock-&gt;SetMaxSendQueueBytes(maxQueueBytes);</div>
-<div class="line"><span class="lineno">  385</span> </div>
-<div class="line"><span class="lineno">  386</span>    <span class="comment">// Latch _sendBufferSize near 64 KiB with one large packet, draining concurrently so</span></div>
-<div class="line"><span class="lineno">  387</span>    <span class="comment">// small kernel socket buffers on any platform cannot deadlock.</span></div>
-<div class="line"><span class="lineno">  388</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> largePkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 60000);</div>
-<div class="line"><span class="lineno">  389</span>    std::vector&lt;uint8&gt; largePayload(60000, 0x5A);</div>
-<div class="line"><span class="lineno">  390</span>    largePkt.append(largePayload.data(), largePayload.size());</div>
-<div class="line"><span class="lineno">  391</span>    sock-&gt;SendPacket(largePkt);</div>
-<div class="line"><span class="lineno">  392</span>    ASSERT_TRUE(sock-&gt;Update());</div>
-<div class="line"><span class="lineno">  393</span> </div>
-<div class="line"><span class="lineno">  394</span>    pair.ClientSocket.non_blocking(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  395</span>    std::vector&lt;uint8&gt; scratch(65536);</div>
-<div class="line"><span class="lineno">  396</span>    std::size_t totalRead = 0;</div>
-<div class="line"><span class="lineno">  397</span>    <span class="keyword">auto</span>&amp; ctx = <span class="keyword">static_cast&lt;</span>boost::asio::io_context&amp;<span class="keyword">&gt;</span>(pair.IoContext);</div>
-<div class="line"><span class="lineno">  398</span>    ctx.restart();</div>
-<div class="line"><span class="lineno">  399</span>    <span class="keywordflow">while</span> ((totalRead &lt; 60005u || sock-&gt;GetWriteQueueBytes() &gt; 0) &amp;&amp; sock-&gt;IsOpen())</div>
-<div class="line"><span class="lineno">  400</span>    {</div>
-<div class="line"><span class="lineno">  401</span>        ctx.poll();</div>
-<div class="line"><span class="lineno">  402</span>        boost::system::error_code readEc;</div>
-<div class="line"><span class="lineno">  403</span>        std::size_t <span class="keyword">const</span> n = pair.ClientSocket.read_some(boost::asio::buffer(scratch), readEc);</div>
-<div class="line"><span class="lineno">  404</span>        <span class="keywordflow">if</span> (n &gt; 0)</div>
-<div class="line"><span class="lineno">  405</span>            totalRead += n;</div>
-<div class="line"><span class="lineno">  406</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (readEc &amp;&amp; readEc != boost::asio::error::would_block &amp;&amp; readEc != boost::asio::error::try_again)</div>
-<div class="line"><span class="lineno">  407</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  408</span>    }</div>
-<div class="line"><span class="lineno">  409</span> </div>
-<div class="line"><span class="lineno">  410</span>    ASSERT_EQ(totalRead, 60005u);</div>
-<div class="line"><span class="lineno">  411</span>    ASSERT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  412</span> </div>
-<div class="line"><span class="lineno">  413</span>    <span class="comment">// Stall the peer (stop reading) and fill kernel loopback buffers until writes queue in userspace.</span></div>
-<div class="line"><span class="lineno">  414</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fillerPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 4096);</div>
-<div class="line"><span class="lineno">  415</span>    std::vector&lt;uint8&gt; fillerPayload(4096, 0x77);</div>
-<div class="line"><span class="lineno">  416</span>    fillerPkt.append(fillerPayload.data(), fillerPayload.size());</div>
-<div class="line"><span class="lineno">  417</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 128 &amp;&amp; sock-&gt;GetWriteQueueBytes() == 0 &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
-<div class="line"><span class="lineno">  418</span>    {</div>
-<div class="line"><span class="lineno">  419</span>        sock-&gt;SendPacket(fillerPkt);</div>
-<div class="line"><span class="lineno">  420</span>        sock-&gt;Update();</div>
-<div class="line"><span class="lineno">  421</span>    }</div>
-<div class="line"><span class="lineno">  422</span> </div>
-<div class="line"><span class="lineno">  423</span>    ASSERT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  424</span>    ASSERT_GT(sock-&gt;GetWriteQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  425</span> </div>
-<div class="line"><span class="lineno">  426</span>    <span class="comment">// Send 1000 small 20-byte packets on separate Update() ticks (~24 KiB payload total).</span></div>
-<div class="line"><span class="lineno">  427</span>    <span class="comment">// On unfixed code, each tick pushes a 60 KiB MessageBuffer (~60 MiB heap) while charging only 24 B.</span></div>
-<div class="line"><span class="lineno">  428</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> smallPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 20);</div>
-<div class="line"><span class="lineno">  429</span>    std::vector&lt;uint8&gt; smallPayload(20, 0x11);</div>
-<div class="line"><span class="lineno">  430</span>    smallPkt.append(smallPayload.data(), smallPayload.size());</div>
-<div class="line"><span class="lineno">  431</span> </div>
-<div class="line"><span class="lineno">  432</span>    std::size_t <span class="keyword">const</span> beforeWriteQueue = sock-&gt;GetWriteQueueBytes();</div>
-<div class="line"><span class="lineno">  433</span>    std::size_t sentCount = 0;</div>
-<div class="line"><span class="lineno">  434</span>    <span class="keywordflow">for</span> (; sentCount &lt; 1000 &amp;&amp; sock-&gt;IsOpen(); ++sentCount)</div>
-<div class="line"><span class="lineno">  435</span>    {</div>
-<div class="line"><span class="lineno">  436</span>        sock-&gt;SendPacket(smallPkt);</div>
-<div class="line"><span class="lineno">  437</span>        sock-&gt;Update();</div>
-<div class="line"><span class="lineno">  438</span>    }</div>
-<div class="line"><span class="lineno">  439</span> </div>
-<div class="line"><span class="lineno">  440</span>    <span class="comment">// With properly sized buffers and capacity accounting, 1000 * 24 B fits well inside 256 KiB</span></div>
-<div class="line"><span class="lineno">  441</span>    <span class="comment">// and GetWriteQueueBytes() reflects the true allocated bytes (never 60 MiB hidden heap).</span></div>
-<div class="line"><span class="lineno">  442</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
-<div class="line"><span class="lineno">  443</span>    EXPECT_EQ(sentCount, 1000u);</div>
-<div class="line"><span class="lineno">  444</span>    EXPECT_LE(sock-&gt;GetWriteQueueBytes() - beforeWriteQueue, 40000u);</div>
-<div class="line"><span class="lineno">  445</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  377</span>{</div>
+<div class="line"><span class="lineno">  378</span>    LoopbackPair pair;</div>
+<div class="line"><span class="lineno">  379</span>    boost::system::error_code optEc;</div>
+<div class="line"><span class="lineno">  380</span>    pair.ServerSocket.set_option(boost::asio::socket_base::send_buffer_size(4096), optEc);</div>
+<div class="line"><span class="lineno">  381</span>    pair.ClientSocket.set_option(boost::asio::socket_base::receive_buffer_size(4096), optEc);</div>
+<div class="line"><span class="lineno">  382</span> </div>
+<div class="line"><span class="lineno">  383</span>    <span class="keyword">auto</span> sock = std::make_shared&lt;WorldSocket&gt;(std::move(pair.ServerSocket));</div>
+<div class="line"><span class="lineno">  384</span>    <span class="keyword">constexpr</span> std::size_t maxQueueBytes = 256 * 1024;</div>
+<div class="line"><span class="lineno">  385</span>    sock-&gt;SetMaxSendQueueBytes(maxQueueBytes);</div>
+<div class="line"><span class="lineno">  386</span> </div>
+<div class="line"><span class="lineno">  387</span>    <span class="comment">// Latch _sendBufferSize near 64 KiB with one large packet, draining concurrently so</span></div>
+<div class="line"><span class="lineno">  388</span>    <span class="comment">// small kernel socket buffers on any platform cannot deadlock.</span></div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> largePkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 60000);</div>
+<div class="line"><span class="lineno">  390</span>    std::vector&lt;uint8&gt; largePayload(60000, 0x5A);</div>
+<div class="line"><span class="lineno">  391</span>    largePkt.append(largePayload.data(), largePayload.size());</div>
+<div class="line"><span class="lineno">  392</span>    sock-&gt;SendPacket(largePkt);</div>
+<div class="line"><span class="lineno">  393</span>    ASSERT_TRUE(sock-&gt;Update());</div>
+<div class="line"><span class="lineno">  394</span> </div>
+<div class="line"><span class="lineno">  395</span>    pair.ClientSocket.non_blocking(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  396</span>    std::vector&lt;uint8&gt; scratch(65536);</div>
+<div class="line"><span class="lineno">  397</span>    std::size_t totalRead = 0;</div>
+<div class="line"><span class="lineno">  398</span>    <span class="keyword">auto</span>&amp; ctx = <span class="keyword">static_cast&lt;</span>boost::asio::io_context&amp;<span class="keyword">&gt;</span>(pair.IoContext);</div>
+<div class="line"><span class="lineno">  399</span>    ctx.restart();</div>
+<div class="line"><span class="lineno">  400</span>    <span class="keywordflow">while</span> ((totalRead &lt; 60005u || sock-&gt;GetWriteQueueBytes() &gt; 0) &amp;&amp; sock-&gt;IsOpen())</div>
+<div class="line"><span class="lineno">  401</span>    {</div>
+<div class="line"><span class="lineno">  402</span>        ctx.poll();</div>
+<div class="line"><span class="lineno">  403</span>        boost::system::error_code readEc;</div>
+<div class="line"><span class="lineno">  404</span>        std::size_t <span class="keyword">const</span> n = pair.ClientSocket.read_some(boost::asio::buffer(scratch), readEc);</div>
+<div class="line"><span class="lineno">  405</span>        <span class="keywordflow">if</span> (n &gt; 0)</div>
+<div class="line"><span class="lineno">  406</span>            totalRead += n;</div>
+<div class="line"><span class="lineno">  407</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (readEc &amp;&amp; readEc != boost::asio::error::would_block &amp;&amp; readEc != boost::asio::error::try_again)</div>
+<div class="line"><span class="lineno">  408</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  409</span>    }</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>    ASSERT_EQ(totalRead, 60005u);</div>
+<div class="line"><span class="lineno">  412</span>    ASSERT_EQ(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>    <span class="comment">// Stall the peer (stop reading) and fill kernel loopback buffers until writes queue in userspace.</span></div>
+<div class="line"><span class="lineno">  415</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fillerPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 4096);</div>
+<div class="line"><span class="lineno">  416</span>    std::vector&lt;uint8&gt; fillerPayload(4096, 0x77);</div>
+<div class="line"><span class="lineno">  417</span>    fillerPkt.append(fillerPayload.data(), fillerPayload.size());</div>
+<div class="line"><span class="lineno">  418</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 128 &amp;&amp; sock-&gt;GetWriteQueueBytes() == 0 &amp;&amp; sock-&gt;IsOpen(); ++i)</div>
+<div class="line"><span class="lineno">  419</span>    {</div>
+<div class="line"><span class="lineno">  420</span>        sock-&gt;SendPacket(fillerPkt);</div>
+<div class="line"><span class="lineno">  421</span>        sock-&gt;Update();</div>
+<div class="line"><span class="lineno">  422</span>    }</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>    ASSERT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  425</span>    ASSERT_GT(sock-&gt;GetWriteQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  426</span> </div>
+<div class="line"><span class="lineno">  427</span>    <span class="comment">// Send 1000 small 20-byte packets on separate Update() ticks (~24 KiB payload total).</span></div>
+<div class="line"><span class="lineno">  428</span>    <span class="comment">// On unfixed code, each tick pushes a 60 KiB MessageBuffer (~60 MiB heap) while charging only 24 B.</span></div>
+<div class="line"><span class="lineno">  429</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> smallPkt(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab71ac724b1e96a1c43f65825d7613b2e">SMSG_PONG</a>, 20);</div>
+<div class="line"><span class="lineno">  430</span>    std::vector&lt;uint8&gt; smallPayload(20, 0x11);</div>
+<div class="line"><span class="lineno">  431</span>    smallPkt.append(smallPayload.data(), smallPayload.size());</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>    std::size_t <span class="keyword">const</span> beforeWriteQueue = sock-&gt;GetWriteQueueBytes();</div>
+<div class="line"><span class="lineno">  434</span>    std::size_t sentCount = 0;</div>
+<div class="line"><span class="lineno">  435</span>    <span class="keywordflow">for</span> (; sentCount &lt; 1000 &amp;&amp; sock-&gt;IsOpen(); ++sentCount)</div>
+<div class="line"><span class="lineno">  436</span>    {</div>
+<div class="line"><span class="lineno">  437</span>        sock-&gt;SendPacket(smallPkt);</div>
+<div class="line"><span class="lineno">  438</span>        sock-&gt;Update();</div>
+<div class="line"><span class="lineno">  439</span>    }</div>
+<div class="line"><span class="lineno">  440</span> </div>
+<div class="line"><span class="lineno">  441</span>    <span class="comment">// With properly sized buffers and capacity accounting, 1000 * 24 B fits well inside 256 KiB</span></div>
+<div class="line"><span class="lineno">  442</span>    <span class="comment">// and GetWriteQueueBytes() reflects the true allocated bytes (never 60 MiB hidden heap).</span></div>
+<div class="line"><span class="lineno">  443</span>    EXPECT_TRUE(sock-&gt;IsOpen());</div>
+<div class="line"><span class="lineno">  444</span>    EXPECT_EQ(sentCount, 1000u);</div>
+<div class="line"><span class="lineno">  445</span>    EXPECT_LE(sock-&gt;GetWriteQueueBytes() - beforeWriteQueue, 40000u);</div>
+<div class="line"><span class="lineno">  446</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00129">ByteBuffer::append()</a>, and <a class="el" href="../../#l00507">SMSG_PONG</a>.</p>
 
@@ -821,28 +822,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  179</span>{</div>
-<div class="line"><span class="lineno">  180</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6">CMSG_QUERY_TIME</a>, 0));</div>
-<div class="line"><span class="lineno">  181</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 60));</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    <span class="comment">// Packet count boundary: 2 queued; cap 3 allows another, cap 2 rejects even a 0-byte packet.</span></div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(3, 1000, 0));</div>
-<div class="line"><span class="lineno">  185</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(2, 1000, 0));</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <span class="comment">// Byte boundary: 60 queued; cap 100 allows +40 and rejects +41.</span></div>
-<div class="line"><span class="lineno">  188</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(10, 100, 40));</div>
-<div class="line"><span class="lineno">  189</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(10, 100, 41));</div>
-<div class="line"><span class="lineno">  190</span> </div>
-<div class="line"><span class="lineno">  191</span>    <span class="comment">// Overflow-safe check on incoming size.</span></div>
-<div class="line"><span class="lineno">  192</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(10, 100, std::numeric_limits&lt;std::size_t&gt;::max()));</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>    <span class="comment">// Zero disables each limit independently.</span></div>
-<div class="line"><span class="lineno">  195</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(0, 100, 40));</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(0, 100, 41));</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(3, 0, 100000));</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(2, 0, 0));</div>
-<div class="line"><span class="lineno">  199</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(0, 0, std::numeric_limits&lt;std::size_t&gt;::max()));</div>
-<div class="line"><span class="lineno">  200</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  180</span>{</div>
+<div class="line"><span class="lineno">  181</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6">CMSG_QUERY_TIME</a>, 0));</div>
+<div class="line"><span class="lineno">  182</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 60));</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>    <span class="comment">// Packet count boundary: 2 queued; cap 3 allows another, cap 2 rejects even a 0-byte packet.</span></div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(3, 1000, 0));</div>
+<div class="line"><span class="lineno">  186</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(2, 1000, 0));</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    <span class="comment">// Byte boundary: 60 queued; cap 100 allows +40 and rejects +41.</span></div>
+<div class="line"><span class="lineno">  189</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(10, 100, 40));</div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(10, 100, 41));</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    <span class="comment">// Overflow-safe check on incoming size.</span></div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(10, 100, std::numeric_limits&lt;std::size_t&gt;::max()));</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>    <span class="comment">// Zero disables each limit independently.</span></div>
+<div class="line"><span class="lineno">  196</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(0, 100, 40));</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(0, 100, 41));</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(3, 0, 100000));</div>
+<div class="line"><span class="lineno">  199</span>    EXPECT_TRUE(_session-&gt;IsRecvQueueExceeded(2, 0, 0));</div>
+<div class="line"><span class="lineno">  200</span>    EXPECT_FALSE(_session-&gt;IsRecvQueueExceeded(0, 0, std::numeric_limits&lt;std::size_t&gt;::max()));</div>
+<div class="line"><span class="lineno">  201</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a></div><div class="ttdeci">@ CMSG_PING</div><div class="ttdef"><b>Definition</b> Opcodes.h:506</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6">CMSG_QUERY_TIME</a></div><div class="ttdeci">@ CMSG_QUERY_TIME</div><div class="ttdef"><b>Definition</b> Opcodes.h:492</div></div>
 </div><!-- fragment -->
@@ -875,33 +876,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  149</span>{</div>
-<div class="line"><span class="lineno">  150</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 0u);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6">CMSG_QUERY_TIME</a>, 0));</div>
-<div class="line"><span class="lineno">  154</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 100));</div>
-<div class="line"><span class="lineno">  155</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 250));</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 3u);</div>
-<div class="line"><span class="lineno">  158</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 350u);</div>
-<div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>    std::unique_ptr&lt;WorldPacket&gt; p1 = _session-&gt;NextQueuedPacket();</div>
-<div class="line"><span class="lineno">  161</span>    ASSERT_NE(p1, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  162</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 2u);</div>
-<div class="line"><span class="lineno">  163</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 350u);</div>
-<div class="line"><span class="lineno">  164</span> </div>
-<div class="line"><span class="lineno">  165</span>    std::unique_ptr&lt;WorldPacket&gt; p2 = _session-&gt;NextQueuedPacket();</div>
-<div class="line"><span class="lineno">  166</span>    ASSERT_NE(p2, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  167</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 1u);</div>
-<div class="line"><span class="lineno">  168</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 250u);</div>
-<div class="line"><span class="lineno">  169</span> </div>
-<div class="line"><span class="lineno">  170</span>    std::unique_ptr&lt;WorldPacket&gt; p3 = _session-&gt;NextQueuedPacket();</div>
-<div class="line"><span class="lineno">  171</span>    ASSERT_NE(p3, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 0u);</div>
-<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 0u);</div>
-<div class="line"><span class="lineno">  174</span>    EXPECT_EQ(_session-&gt;NextQueuedPacket(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  175</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  150</span>{</div>
+<div class="line"><span class="lineno">  151</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 0u);</div>
+<div class="line"><span class="lineno">  152</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9babbf1c4da6b3ac4731507419d4881f3e6">CMSG_QUERY_TIME</a>, 0));</div>
+<div class="line"><span class="lineno">  155</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 100));</div>
+<div class="line"><span class="lineno">  156</span>    _session-&gt;QueuePacket(MakeHeapPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baab792fd780c82055c2dd4286950930da">CMSG_PING</a>, 250));</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 3u);</div>
+<div class="line"><span class="lineno">  159</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 350u);</div>
+<div class="line"><span class="lineno">  160</span> </div>
+<div class="line"><span class="lineno">  161</span>    std::unique_ptr&lt;WorldPacket&gt; p1 = _session-&gt;NextQueuedPacket();</div>
+<div class="line"><span class="lineno">  162</span>    ASSERT_NE(p1, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  163</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 2u);</div>
+<div class="line"><span class="lineno">  164</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 350u);</div>
+<div class="line"><span class="lineno">  165</span> </div>
+<div class="line"><span class="lineno">  166</span>    std::unique_ptr&lt;WorldPacket&gt; p2 = _session-&gt;NextQueuedPacket();</div>
+<div class="line"><span class="lineno">  167</span>    ASSERT_NE(p2, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  168</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 1u);</div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 250u);</div>
+<div class="line"><span class="lineno">  170</span> </div>
+<div class="line"><span class="lineno">  171</span>    std::unique_ptr&lt;WorldPacket&gt; p3 = _session-&gt;NextQueuedPacket();</div>
+<div class="line"><span class="lineno">  172</span>    ASSERT_NE(p3, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(_session-&gt;GetRecvQueueCount(), 0u);</div>
+<div class="line"><span class="lineno">  174</span>    EXPECT_EQ(_session-&gt;GetRecvQueueBytes(), 0u);</div>
+<div class="line"><span class="lineno">  175</span>    EXPECT_EQ(_session-&gt;NextQueuedPacket(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  176</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00506">CMSG_PING</a>, and <a class="el" href="../../#l00492">CMSG_QUERY_TIME</a>.</p>
 
@@ -913,7 +914,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d6/db5/SessionQueueLimitTest_8cpp.html">SessionQueueLimitTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

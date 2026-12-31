@@ -168,15 +168,15 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   50</span>    {</div>
-<div class="line"><span class="lineno">   51</span>        ON_CALL(*<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a>, GetConfigMaxSkillValue()).WillByDefault(::testing::Return(<a class="code hl_function" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a574350af1e566eed492b59f8f781e2fb">MaxSkillForCap</a>(level)));</div>
-<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d5/dfb/classObjectMgr.html#a08dde594bcd554eeb0edae54eb2bdbf2">ObjectMgr::GetMaxQuestRequiredSkillPoints</a>();</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
-<div class="ttc" id="aclassObjectMgr_html_a08dde594bcd554eeb0edae54eb2bdbf2"><div class="ttname"><a href="../../d5/dfb/classObjectMgr.html#a08dde594bcd554eeb0edae54eb2bdbf2">ObjectMgr::GetMaxQuestRequiredSkillPoints</a></div><div class="ttdeci">static uint32 GetMaxQuestRequiredSkillPoints()</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:9992</div></div>
-<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_a574350af1e566eed492b59f8f781e2fb"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a574350af1e566eed492b59f8f781e2fb">QuestRequiredSkillPointsTest::MaxSkillForCap</a></div><div class="ttdeci">static constexpr uint16 MaxSkillForCap(uint32 level)</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:32</div></div>
-<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_aaf48dc5b3c3151cb1fc90cbdd24905b3"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">QuestRequiredSkillPointsTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:56</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   51</span>    {</div>
+<div class="line"><span class="lineno">   52</span>        ON_CALL(*<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a>, GetConfigMaxSkillValue()).WillByDefault(::testing::Return(<a class="code hl_function" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a574350af1e566eed492b59f8f781e2fb">MaxSkillForCap</a>(level)));</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d5/dfb/classObjectMgr.html#a08dde594bcd554eeb0edae54eb2bdbf2">ObjectMgr::GetMaxQuestRequiredSkillPoints</a>();</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
+<div class="ttc" id="aclassObjectMgr_html_a08dde594bcd554eeb0edae54eb2bdbf2"><div class="ttname"><a href="../../d5/dfb/classObjectMgr.html#a08dde594bcd554eeb0edae54eb2bdbf2">ObjectMgr::GetMaxQuestRequiredSkillPoints</a></div><div class="ttdeci">static uint32 GetMaxQuestRequiredSkillPoints()</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:10034</div></div>
+<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_a574350af1e566eed492b59f8f781e2fb"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a574350af1e566eed492b59f8f781e2fb">QuestRequiredSkillPointsTest::MaxSkillForCap</a></div><div class="ttdeci">static constexpr uint16 MaxSkillForCap(uint32 level)</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:33</div></div>
+<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_aaf48dc5b3c3151cb1fc90cbdd24905b3"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">QuestRequiredSkillPointsTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:57</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00056">_worldMock</a>, <a class="el" href="../../#l09992">ObjectMgr::GetMaxQuestRequiredSkillPoints()</a>, and <a class="el" href="../../#l00032">MaxSkillForCap()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00057">_worldMock</a>, <a class="el" href="../../#l10034">ObjectMgr::GetMaxQuestRequiredSkillPoints()</a>, and <a class="el" href="../../#l00033">MaxSkillForCap()</a>.</p>
 
 </div>
 </div>
@@ -203,11 +203,11 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   33</span>    {</div>
-<div class="line"><span class="lineno">   34</span>        <span class="keywordflow">return</span> level &gt; 60 ? 300 + ((level - 60) * 75) / 10 : level * 5;</div>
-<div class="line"><span class="lineno">   35</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   34</span>    {</div>
+<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">return</span> level &gt; 60 ? 300 + ((level - 60) * 75) / 10 : level * 5;</div>
+<div class="line"><span class="lineno">   36</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00049">LimitForCap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00050">LimitForCap()</a>.</p>
 
 </div>
 </div>
@@ -233,15 +233,15 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   38</span>    {</div>
-<div class="line"><span class="lineno">   39</span>        <a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
-<div class="line"><span class="lineno">   40</span>        <a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
-<div class="line"><span class="lineno">   41</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a>);</div>
-<div class="line"><span class="lineno">   42</span>    }</div>
-<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_a6a2460ef0ce1489d68ec72594c6895c0"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">QuestRequiredSkillPointsTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:55</div></div>
-<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:348</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>    {</div>
+<div class="line"><span class="lineno">   40</span>        <a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
+<div class="line"><span class="lineno">   41</span>        <a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
+<div class="line"><span class="lineno">   42</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#aaf48dc5b3c3151cb1fc90cbdd24905b3">_worldMock</a>);</div>
+<div class="line"><span class="lineno">   43</span>    }</div>
+<div class="ttc" id="aclassQuestRequiredSkillPointsTest_html_a6a2460ef0ce1489d68ec72594c6895c0"><div class="ttname"><a href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">QuestRequiredSkillPointsTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> QuestRequiredSkillPointsTest.cpp:56</div></div>
+<div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:345</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">_previousWorld</a>, <a class="el" href="../../#l00056">_worldMock</a>, and <a class="el" href="../../#l00348">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00056">_previousWorld</a>, <a class="el" href="../../#l00057">_worldMock</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
 
 </div>
 </div>
@@ -267,11 +267,11 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   45</span>    {</div>
-<div class="line"><span class="lineno">   46</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">_previousWorld</a>);</div>
-<div class="line"><span class="lineno">   47</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   46</span>    {</div>
+<div class="line"><span class="lineno">   47</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../d7/d91/classQuestRequiredSkillPointsTest.html#a6a2460ef0ce1489d68ec72594c6895c0">_previousWorld</a>);</div>
+<div class="line"><span class="lineno">   48</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00055">_previousWorld</a>, and <a class="el" href="../../#l00348">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00056">_previousWorld</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
 
 </div>
 </div>
@@ -296,7 +296,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00037">SetUp()</a>, and <a class="el" href="../../#l00044">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00038">SetUp()</a>, and <a class="el" href="../../#l00045">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -320,7 +320,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00049">LimitForCap()</a>, and <a class="el" href="../../#l00037">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00050">LimitForCap()</a>, and <a class="el" href="../../#l00038">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -333,7 +333,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d7/d91/classQuestRequiredSkillPointsTest.html">QuestRequiredSkillPointsTest</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:11:20 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

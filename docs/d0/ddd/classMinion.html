@@ -3448,6 +3448,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a3c65b132b4e704daa83f72a2e800b1b6 inherit pub_static_methods_classUnit"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee9ab946e8ea2c5b47f9caf32e285209 inherit pub_static_methods_classUnit" id="r_aee9ab946e8ea2c5b47f9caf32e285209"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dd9/classUnit.html#aee9ab946e8ea2c5b47f9caf32e285209">HandleSafeUnitPointersOnDelete</a> (<a class="el" href="../../df/dd9/classUnit.html">Unit</a> *thisUnit)</td></tr>
 <tr class="separator:aee9ab946e8ea2c5b47f9caf32e285209 inherit pub_static_methods_classUnit"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa83b874e79fc9d367c42c9f30bdb39e0 inherit pub_static_methods_classUnit" id="r_aa83b874e79fc9d367c42c9f30bdb39e0"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dd9/classUnit.html#aa83b874e79fc9d367c42c9f30bdb39e0">SendSpellNonMeleeDamageLog</a> (<a class="el" href="../../d4/d18/structSpellNonMeleeDamage.html">SpellNonMeleeDamage</a> const *log, <a class="el" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> attackerGuid, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> *reflector=nullptr)</td></tr>
+<tr class="separator:aa83b874e79fc9d367c42c9f30bdb39e0 inherit pub_static_methods_classUnit"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_static_methods_classWorldObject"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classWorldObject')"><img src="../../closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="../../d4/dd0/classWorldObject.html">WorldObject</a></td></tr>
 <tr class="memitem:a5166a96eb3c9365387d9eee8691df14d inherit pub_static_methods_classWorldObject" id="r_a5166a96eb3c9365387d9eee8691df14d"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dd0/classWorldObject.html#a5166a96eb3c9365387d9eee8691df14d">GetLeewayBonusRangeForTargets</a> (<a class="el" href="../../d2/d4b/classPlayer.html">Player</a> const *player, <a class="el" href="../../df/dd9/classUnit.html">Unit</a> const *target)</td></tr>
 <tr class="separator:a5166a96eb3c9365387d9eee8691df14d inherit pub_static_methods_classWorldObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3696,22 +3698,22 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  388</span>                                                                        : <a class="code hl_class" href="../../dc/d88/classTempSummon.html">TempSummon</a>(properties, owner)</div>
-<div class="line"><span class="lineno">  389</span>    , <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>(owner)</div>
-<div class="line"><span class="lineno">  390</span>{</div>
-<div class="line"><span class="lineno">  391</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>);</div>
-<div class="line"><span class="lineno">  392</span>    <a class="code hl_variable" href="../../df/dd9/classUnit.html#a61daa592a2e6ad5e4751df7410dfd5cf">m_unitTypeMask</a> |= <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04ad9417209eeafc0af3ac6810ae3721ef1">UNIT_MASK_MINION</a>;</div>
-<div class="line"><span class="lineno">  393</span>    <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a02806f2eae429a33e0d2b0c115892c77">m_followAngle</a> = <a class="code hl_variable" href="../../d6/d9a/PetDefines_8h.html#a614e66564b4c3d044cd6e1b5880de654">PET_FOLLOW_ANGLE</a>;</div>
-<div class="line"><span class="lineno">  394</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  389</span>                                                                        : <a class="code hl_class" href="../../dc/d88/classTempSummon.html">TempSummon</a>(properties, owner)</div>
+<div class="line"><span class="lineno">  390</span>    , <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>(owner)</div>
+<div class="line"><span class="lineno">  391</span>{</div>
+<div class="line"><span class="lineno">  392</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(<a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>);</div>
+<div class="line"><span class="lineno">  393</span>    <a class="code hl_variable" href="../../df/dd9/classUnit.html#a61daa592a2e6ad5e4751df7410dfd5cf">m_unitTypeMask</a> |= <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04ad9417209eeafc0af3ac6810ae3721ef1">UNIT_MASK_MINION</a>;</div>
+<div class="line"><span class="lineno">  394</span>    <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a02806f2eae429a33e0d2b0c115892c77">m_followAngle</a> = <a class="code hl_variable" href="../../d6/d9a/PetDefines_8h.html#a614e66564b4c3d044cd6e1b5880de654">PET_FOLLOW_ANGLE</a>;</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 <div class="ttc" id="aPetDefines_8h_html_a614e66564b4c3d044cd6e1b5880de654"><div class="ttname"><a href="../../d6/d9a/PetDefines_8h.html#a614e66564b4c3d044cd6e1b5880de654">PET_FOLLOW_ANGLE</a></div><div class="ttdeci">constexpr float PET_FOLLOW_ANGLE</div><div class="ttdef"><b>Definition</b> PetDefines.h:217</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a111db1c9ed7ec701bc06841238cd7b04ad9417209eeafc0af3ac6810ae3721ef1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04ad9417209eeafc0af3ac6810ae3721ef1">UNIT_MASK_MINION</a></div><div class="ttdeci">@ UNIT_MASK_MINION</div><div class="ttdef"><b>Definition</b> UnitDefines.h:160</div></div>
 <div class="ttc" id="aclassMinion_html_a02806f2eae429a33e0d2b0c115892c77"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a02806f2eae429a33e0d2b0c115892c77">Minion::m_followAngle</a></div><div class="ttdeci">float m_followAngle</div><div class="ttdef"><b>Definition</b> TemporarySummon.h:105</div></div>
 <div class="ttc" id="aclassMinion_html_a135c4341d5f617d1f69ee9f7deeea755"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">Minion::m_owner</a></div><div class="ttdeci">const ObjectGuid m_owner</div><div class="ttdef"><b>Definition</b> TemporarySummon.h:104</div></div>
 <div class="ttc" id="aclassTempSummon_html"><div class="ttname"><a href="../../dc/d88/classTempSummon.html">TempSummon</a></div><div class="ttdef"><b>Definition</b> TemporarySummon.h:50</div></div>
-<div class="ttc" id="aclassUnit_html_a61daa592a2e6ad5e4751df7410dfd5cf"><div class="ttname"><a href="../../df/dd9/classUnit.html#a61daa592a2e6ad5e4751df7410dfd5cf">Unit::m_unitTypeMask</a></div><div class="ttdeci">uint32 m_unitTypeMask</div><div class="ttdef"><b>Definition</b> Unit.h:2313</div></div>
+<div class="ttc" id="aclassUnit_html_a61daa592a2e6ad5e4751df7410dfd5cf"><div class="ttname"><a href="../../df/dd9/classUnit.html#a61daa592a2e6ad5e4751df7410dfd5cf">Unit::m_unitTypeMask</a></div><div class="ttdeci">uint32 m_unitTypeMask</div><div class="ttdef"><b>Definition</b> Unit.h:2315</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00105">m_followAngle</a>, <a class="el" href="../../#l00104">m_owner</a>, <a class="el" href="../../#l02313">Unit::m_unitTypeMask</a>, <a class="el" href="../../#l00217">PET_FOLLOW_ANGLE</a>, and <a class="el" href="../../#l00160">UNIT_MASK_MINION</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00105">m_followAngle</a>, <a class="el" href="../../#l00104">m_owner</a>, <a class="el" href="../../#l02315">Unit::m_unitTypeMask</a>, <a class="el" href="../../#l00217">PET_FOLLOW_ANGLE</a>, and <a class="el" href="../../#l00160">UNIT_MASK_MINION</a>.</p>
 
 </div>
 </div>
@@ -3742,21 +3744,21 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../db/dd5/classCreature.html#af6606a3e3973e312654a3901dc01f2d5">Creature</a>.</p>
 
 <p>Reimplemented in <a class="el" href="../../df/d14/classPet.html#a782a0dd61ab205062011b5caae00884d">Pet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  467</span>{</div>
-<div class="line"><span class="lineno">  468</span>    std::stringstream sstr;</div>
-<div class="line"><span class="lineno">  469</span>    sstr &lt;&lt; <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a9171c6fa87d58744029776bd7d182320">TempSummon::GetDebugInfo</a>() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
-<div class="line"><span class="lineno">  470</span>        &lt;&lt; std::boolalpha</div>
-<div class="line"><span class="lineno">  471</span>        &lt;&lt; <span class="stringliteral">&quot;Owner: &quot;</span> &lt;&lt; (<a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>() ? <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>() : <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  472</span>    <span class="keywordflow">return</span> sstr.str();</div>
-<div class="line"><span class="lineno">  473</span>}</div>
-<div class="ttc" id="aclassMinion_html_a4610f459936e40b530dae8429f139cfe"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">Minion::GetOwner</a></div><div class="ttdeci">Unit * GetOwner() const</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:426</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  468</span>{</div>
+<div class="line"><span class="lineno">  469</span>    std::stringstream sstr;</div>
+<div class="line"><span class="lineno">  470</span>    sstr &lt;&lt; <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a9171c6fa87d58744029776bd7d182320">TempSummon::GetDebugInfo</a>() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
+<div class="line"><span class="lineno">  471</span>        &lt;&lt; std::boolalpha</div>
+<div class="line"><span class="lineno">  472</span>        &lt;&lt; <span class="stringliteral">&quot;Owner: &quot;</span> &lt;&lt; (<a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>() ? <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>()-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>() : <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  473</span>    <span class="keywordflow">return</span> sstr.str();</div>
+<div class="line"><span class="lineno">  474</span>}</div>
+<div class="ttc" id="aclassMinion_html_a4610f459936e40b530dae8429f139cfe"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">Minion::GetOwner</a></div><div class="ttdeci">Unit * GetOwner() const</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:427</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a78f5fb47e3b35addf8984000c175125b"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ObjectGuid::ToString</a></div><div class="ttdeci">std::string ToString() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.cpp:50</div></div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassTempSummon_html_a9171c6fa87d58744029776bd7d182320"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a9171c6fa87d58744029776bd7d182320">TempSummon::GetDebugInfo</a></div><div class="ttdeci">std::string GetDebugInfo() const override</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:379</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
+<div class="ttc" id="aclassTempSummon_html_a9171c6fa87d58744029776bd7d182320"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a9171c6fa87d58744029776bd7d182320">TempSummon::GetDebugInfo</a></div><div class="ttdeci">std::string GetDebugInfo() const override</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:380</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00379">TempSummon::GetDebugInfo()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00426">GetOwner()</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00380">TempSummon::GetDebugInfo()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00427">GetOwner()</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00520">Guardian::GetDebugInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00521">Guardian::GetDebugInfo()</a>.</p>
 
 </div>
 </div>
@@ -3788,7 +3790,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00105">m_followAngle</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00776">Pet::CastPendingSpell()</a>, <a class="el" href="../../#l05502">Spell::EffectResurrectPet()</a>, <a class="el" href="../../#l03819">AuraEffect::HandleModPossessPet()</a>, and <a class="el" href="../../#l00218">Pet::LoadPetFromDB()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00777">Pet::CastPendingSpell()</a>, <a class="el" href="../../#l05503">Spell::EffectResurrectPet()</a>, <a class="el" href="../../#l03820">AuraEffect::HandleModPossessPet()</a>, and <a class="el" href="../../#l00219">Pet::LoadPetFromDB()</a>.</p>
 
 </div>
 </div>
@@ -3806,14 +3808,14 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  427</span>{</div>
-<div class="line"><span class="lineno">  428</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a1cb1e2f3906c3bd150a0d18377253d16">ObjectAccessor::GetUnit</a>(*<span class="keyword">this</span>, <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>);</div>
-<div class="line"><span class="lineno">  429</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  428</span>{</div>
+<div class="line"><span class="lineno">  429</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a1cb1e2f3906c3bd150a0d18377253d16">ObjectAccessor::GetUnit</a>(*<span class="keyword">this</span>, <a class="code hl_variable" href="../../d0/ddd/classMinion.html#a135c4341d5f617d1f69ee9f7deeea755">m_owner</a>);</div>
+<div class="line"><span class="lineno">  430</span>}</div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a1cb1e2f3906c3bd150a0d18377253d16"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a1cb1e2f3906c3bd150a0d18377253d16">ObjectAccessor::GetUnit</a></div><div class="ttdeci">Unit * GetUnit(WorldObject const &amp;, ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:223</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00223">ObjectAccessor::GetUnit()</a>, and <a class="el" href="../../#l00104">m_owner</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00466">GetDebugInfo()</a>, <a class="el" href="../../#l00396">InitStats()</a>, <a class="el" href="../../#l00485">Guardian::InitStats()</a>, <a class="el" href="../../#l01076">Guardian::InitStatsForLevel()</a>, <a class="el" href="../../#l00503">Guardian::InitSummon()</a>, <a class="el" href="../../#l00082">Totem::InitSummon()</a>, <a class="el" href="../../#l00410">RemoveFromWorld()</a>, <a class="el" href="../../#l00436">setDeathState()</a>, <a class="el" href="../../#l00131">TEST_F()</a>, <a class="el" href="../../#l00124">Totem::UnSummon()</a>, and <a class="el" href="../../#l00034">Totem::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00467">GetDebugInfo()</a>, <a class="el" href="../../#l00397">InitStats()</a>, <a class="el" href="../../#l00486">Guardian::InitStats()</a>, <a class="el" href="../../#l01081">Guardian::InitStatsForLevel()</a>, <a class="el" href="../../#l00504">Guardian::InitSummon()</a>, <a class="el" href="../../#l00082">Totem::InitSummon()</a>, <a class="el" href="../../#l00411">RemoveFromWorld()</a>, <a class="el" href="../../#l00437">setDeathState()</a>, <a class="el" href="../../#l00131">TEST_F()</a>, <a class="el" href="../../#l00124">Totem::UnSummon()</a>, and <a class="el" href="../../#l00034">Totem::Update()</a>.</p>
 
 </div>
 </div>
@@ -3844,28 +3846,28 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../dc/d88/classTempSummon.html#a671477f035313e96517c1c92079d9911">TempSummon</a>.</p>
 
 <p>Reimplemented in <a class="el" href="../../d3/d06/classPuppet.html#ac5dd23d7cf6d4b4a2ba073ae1128181b">Puppet</a>, and <a class="el" href="../../da/d40/classTotem.html#a4661c91b5123862fc44e7a290cf70d1f">Totem</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  397</span>{</div>
-<div class="line"><span class="lineno">  398</span>    <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a671477f035313e96517c1c92079d9911">TempSummon::InitStats</a>(duration);</div>
-<div class="line"><span class="lineno">  399</span> </div>
-<div class="line"><span class="lineno">  400</span>    <a class="code hl_function" href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">SetReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
-<div class="line"><span class="lineno">  401</span> </div>
-<div class="line"><span class="lineno">  402</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
-<div class="line"><span class="lineno">  403</span>    {</div>
-<div class="line"><span class="lineno">  404</span>        <a class="code hl_function" href="../../df/dd9/classUnit.html#ad5dfdae7e2ebb21335b459c6426e0cfc">SetCreatorGUID</a>(owner-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  405</span>        <a class="code hl_function" href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">SetFaction</a>(owner-&gt;GetFaction());</div>
-<div class="line"><span class="lineno">  406</span>        owner-&gt;SetMinion(<span class="keyword">this</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  407</span>    }</div>
-<div class="line"><span class="lineno">  408</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  398</span>{</div>
+<div class="line"><span class="lineno">  399</span>    <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a671477f035313e96517c1c92079d9911">TempSummon::InitStats</a>(duration);</div>
+<div class="line"><span class="lineno">  400</span> </div>
+<div class="line"><span class="lineno">  401</span>    <a class="code hl_function" href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">SetReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
+<div class="line"><span class="lineno">  402</span> </div>
+<div class="line"><span class="lineno">  403</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
+<div class="line"><span class="lineno">  404</span>    {</div>
+<div class="line"><span class="lineno">  405</span>        <a class="code hl_function" href="../../df/dd9/classUnit.html#ad5dfdae7e2ebb21335b459c6426e0cfc">SetCreatorGUID</a>(owner-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  406</span>        <a class="code hl_function" href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">SetFaction</a>(owner-&gt;GetFaction());</div>
+<div class="line"><span class="lineno">  407</span>        owner-&gt;SetMinion(<span class="keyword">this</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  408</span>    }</div>
+<div class="line"><span class="lineno">  409</span>}</div>
 <div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a></div><div class="ttdeci">@ REACT_PASSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:604</div></div>
 <div class="ttc" id="aclassCreature_html_acb27b2a3a09a2a9c520fba6ba2c69c4e"><div class="ttname"><a href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">Creature::SetReactState</a></div><div class="ttdeci">void SetReactState(ReactStates state)</div><div class="ttdoc">A creature can have 3 ReactStates : Agressive, Passive, Neutral.</div><div class="ttdef"><b>Definition</b> Creature.cpp:1157</div></div>
-<div class="ttc" id="aclassTempSummon_html_a671477f035313e96517c1c92079d9911"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a671477f035313e96517c1c92079d9911">TempSummon::InitStats</a></div><div class="ttdeci">virtual void InitStats(uint32 lifetime)</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:208</div></div>
+<div class="ttc" id="aclassTempSummon_html_a671477f035313e96517c1c92079d9911"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a671477f035313e96517c1c92079d9911">TempSummon::InitStats</a></div><div class="ttdeci">virtual void InitStats(uint32 lifetime)</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:209</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
-<div class="ttc" id="aclassUnit_html_a2579e2b71959daec99048b4bcf7f6bf3"><div class="ttname"><a href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">Unit::SetFaction</a></div><div class="ttdeci">void SetFaction(uint32 faction)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7674</div></div>
+<div class="ttc" id="aclassUnit_html_a2579e2b71959daec99048b4bcf7f6bf3"><div class="ttname"><a href="../../df/dd9/classUnit.html#a2579e2b71959daec99048b4bcf7f6bf3">Unit::SetFaction</a></div><div class="ttdeci">void SetFaction(uint32 faction)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7686</div></div>
 <div class="ttc" id="aclassUnit_html_ad5dfdae7e2ebb21335b459c6426e0cfc"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad5dfdae7e2ebb21335b459c6426e0cfc">Unit::SetCreatorGUID</a></div><div class="ttdeci">void SetCreatorGUID(ObjectGuid creator)</div><div class="ttdef"><b>Definition</b> Unit.h:753</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00426">GetOwner()</a>, <a class="el" href="../../#l00208">TempSummon::InitStats()</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00753">Unit::SetCreatorGUID()</a>, <a class="el" href="../../#l07674">Unit::SetFaction()</a>, and <a class="el" href="../../#l01157">Creature::SetReactState()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00427">GetOwner()</a>, <a class="el" href="../../#l00209">TempSummon::InitStats()</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00753">Unit::SetCreatorGUID()</a>, <a class="el" href="../../#l07686">Unit::SetFaction()</a>, and <a class="el" href="../../#l01157">Creature::SetReactState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00485">Guardian::InitStats()</a>, <a class="el" href="../../#l00533">Puppet::InitStats()</a>, and <a class="el" href="../../#l00055">Totem::InitStats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00486">Guardian::InitStats()</a>, <a class="el" href="../../#l00534">Puppet::InitStats()</a>, and <a class="el" href="../../#l00055">Totem::InitStats()</a>.</p>
 
 </div>
 </div>
@@ -3883,9 +3885,9 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  432</span>{</div>
-<div class="line"><span class="lineno">  433</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../df/dd9/classUnit.html#a4ad2fdcc45e2c3c85ad59ff49268b58c">IsPet</a>() || (<a class="code hl_variable" href="../../dc/d88/classTempSummon.html#a83c28dbe7edcb4d9ce308a9847e32fec">m_Properties</a> &amp;&amp; <a class="code hl_variable" href="../../dc/d88/classTempSummon.html#a83c28dbe7edcb4d9ce308a9847e32fec">m_Properties</a>-&gt;<a class="code hl_variable" href="../../d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d">Category</a> == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aec2f46e883369a535607f981c323c094a7e4ba700ac08e92a5bd292b5c3507c0e">SUMMON_CATEGORY_PET</a>);</div>
-<div class="line"><span class="lineno">  434</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  433</span>{</div>
+<div class="line"><span class="lineno">  434</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../df/dd9/classUnit.html#a4ad2fdcc45e2c3c85ad59ff49268b58c">IsPet</a>() || (<a class="code hl_variable" href="../../dc/d88/classTempSummon.html#a83c28dbe7edcb4d9ce308a9847e32fec">m_Properties</a> &amp;&amp; <a class="code hl_variable" href="../../dc/d88/classTempSummon.html#a83c28dbe7edcb4d9ce308a9847e32fec">m_Properties</a>-&gt;<a class="code hl_variable" href="../../d0/df2/structSummonPropertiesEntry.html#acd933f251a1faa1f705420307136681d">Category</a> == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aec2f46e883369a535607f981c323c094a7e4ba700ac08e92a5bd292b5c3507c0e">SUMMON_CATEGORY_PET</a>);</div>
+<div class="line"><span class="lineno">  435</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_aec2f46e883369a535607f981c323c094a7e4ba700ac08e92a5bd292b5c3507c0e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aec2f46e883369a535607f981c323c094a7e4ba700ac08e92a5bd292b5c3507c0e">SUMMON_CATEGORY_PET</a></div><div class="ttdeci">@ SUMMON_CATEGORY_PET</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3519</div></div>
 <div class="ttc" id="aclassTempSummon_html_a83c28dbe7edcb4d9ce308a9847e32fec"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a83c28dbe7edcb4d9ce308a9847e32fec">TempSummon::m_Properties</a></div><div class="ttdeci">SummonPropertiesEntry const  *const m_Properties</div><div class="ttdef"><b>Definition</b> TemporarySummon.h:74</div></div>
 <div class="ttc" id="aclassUnit_html_a4ad2fdcc45e2c3c85ad59ff49268b58c"><div class="ttname"><a href="../../df/dd9/classUnit.html#a4ad2fdcc45e2c3c85ad59ff49268b58c">Unit::IsPet</a></div><div class="ttdeci">bool IsPet() const</div><div class="ttdef"><b>Definition</b> Unit.h:837</div></div>
@@ -3893,7 +3895,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01979">SummonPropertiesEntry::Category</a>, <a class="el" href="../../#l00837">Unit::IsPet()</a>, <a class="el" href="../../#l00074">TempSummon::m_Properties</a>, and <a class="el" href="../../#l03519">SUMMON_CATEGORY_PET</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00436">setDeathState()</a>, and <a class="el" href="../../#l08523">Unit::SetMinion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00437">setDeathState()</a>, and <a class="el" href="../../#l08535">Unit::SetMinion()</a>.</p>
 
 </div>
 </div>
@@ -3920,11 +3922,11 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   98</span>{<span class="keywordflow">return</span> <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 26125 <span class="comment">/*normal ghoul*/</span> || <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>() == 30230 <span class="comment">/*Raise Ally ghoul*/</span>;} <span class="comment">// Ghoul may be guardian or pet</span></div>
-<div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:123</div></div>
+<div class="ttc" id="aclassObject_html_aa627fe2967ed0e0ed1d8aeeb4365a961"><div class="ttname"><a href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">Object::GetEntry</a></div><div class="ttdeci">uint32 GetEntry() const</div><div class="ttdef"><b>Definition</b> Object.h:127</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00123">Object::GetEntry()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00127">Object::GetEntry()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00218">Pet::LoadPetFromDB()</a>, <a class="el" href="../../#l00819">PetAI::ReceiveEmote()</a>, <a class="el" href="../../#l08523">Unit::SetMinion()</a>, <a class="el" href="../../#l09685">Player::SummonPet()</a>, <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>, and <a class="el" href="../../#l01434">Guardian::UpdateAttackPowerAndDamage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00219">Pet::LoadPetFromDB()</a>, <a class="el" href="../../#l00819">PetAI::ReceiveEmote()</a>, <a class="el" href="../../#l08535">Unit::SetMinion()</a>, <a class="el" href="../../#l09344">Player::SummonPet()</a>, <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>, and <a class="el" href="../../#l01434">Guardian::UpdateAttackPowerAndDamage()</a>.</p>
 
 </div>
 </div>
@@ -3954,27 +3956,27 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993">Creature</a>.</p>
 
 <p>Reimplemented in <a class="el" href="../../d3/d06/classPuppet.html#a61dcfc821c2221d1747fcb2180e03bfd">Puppet</a>, and <a class="el" href="../../df/d14/classPet.html#a10d8a224dc5726395aa872a6caaf9429">Pet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  411</span>{</div>
-<div class="line"><span class="lineno">  412</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
-<div class="line"><span class="lineno">  413</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
-<div class="line"><span class="lineno">  416</span>    {</div>
-<div class="line"><span class="lineno">  417</span>        <span class="comment">// the autocast state the player chose has to outlive the summon, so record it while it still exists</span></div>
-<div class="line"><span class="lineno">  418</span>        <a class="code hl_function" href="../../d3/d69/Pet_8cpp.html#ab3e07849393ee4ac7cfa8cb5d8c9ac9b">SavePetAutocast</a>(owner-&gt;ToPlayer(), <span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>        owner-&gt;SetMinion(<span class="keyword">this</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  421</span>    }</div>
-<div class="line"><span class="lineno">  422</span> </div>
-<div class="line"><span class="lineno">  423</span>    <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a6ed76ef6de27814adf38bce8666d2a15">TempSummon::RemoveFromWorld</a>();</div>
-<div class="line"><span class="lineno">  424</span>}</div>
-<div class="ttc" id="aPet_8cpp_html_ab3e07849393ee4ac7cfa8cb5d8c9ac9b"><div class="ttname"><a href="../../d3/d69/Pet_8cpp.html#ab3e07849393ee4ac7cfa8cb5d8c9ac9b">SavePetAutocast</a></div><div class="ttdeci">void SavePetAutocast(Player *owner, Unit *summon)</div><div class="ttdef"><b>Definition</b> Pet.cpp:2541</div></div>
-<div class="ttc" id="aclassObject_html_a3aeab7def818ba6c50249f197ad2f9ca"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">Object::IsInWorld</a></div><div class="ttdeci">bool IsInWorld() const</div><div class="ttdef"><b>Definition</b> Object.h:114</div></div>
-<div class="ttc" id="aclassTempSummon_html_a6ed76ef6de27814adf38bce8666d2a15"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a6ed76ef6de27814adf38bce8666d2a15">TempSummon::RemoveFromWorld</a></div><div class="ttdeci">void RemoveFromWorld() override</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:362</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  412</span>{</div>
+<div class="line"><span class="lineno">  413</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
+<div class="line"><span class="lineno">  414</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
+<div class="line"><span class="lineno">  417</span>    {</div>
+<div class="line"><span class="lineno">  418</span>        <span class="comment">// the autocast state the player chose has to outlive the summon, so record it while it still exists</span></div>
+<div class="line"><span class="lineno">  419</span>        <a class="code hl_function" href="../../d3/d69/Pet_8cpp.html#ab3e07849393ee4ac7cfa8cb5d8c9ac9b">SavePetAutocast</a>(owner-&gt;ToPlayer(), <span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>        owner-&gt;SetMinion(<span class="keyword">this</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  422</span>    }</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>    <a class="code hl_function" href="../../dc/d88/classTempSummon.html#a6ed76ef6de27814adf38bce8666d2a15">TempSummon::RemoveFromWorld</a>();</div>
+<div class="line"><span class="lineno">  425</span>}</div>
+<div class="ttc" id="aPet_8cpp_html_ab3e07849393ee4ac7cfa8cb5d8c9ac9b"><div class="ttname"><a href="../../d3/d69/Pet_8cpp.html#ab3e07849393ee4ac7cfa8cb5d8c9ac9b">SavePetAutocast</a></div><div class="ttdeci">void SavePetAutocast(Player *owner, Unit *summon)</div><div class="ttdef"><b>Definition</b> Pet.cpp:2546</div></div>
+<div class="ttc" id="aclassObject_html_a3aeab7def818ba6c50249f197ad2f9ca"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">Object::IsInWorld</a></div><div class="ttdeci">bool IsInWorld() const</div><div class="ttdef"><b>Definition</b> Object.h:118</div></div>
+<div class="ttc" id="aclassTempSummon_html_a6ed76ef6de27814adf38bce8666d2a15"><div class="ttname"><a href="../../dc/d88/classTempSummon.html#a6ed76ef6de27814adf38bce8666d2a15">TempSummon::RemoveFromWorld</a></div><div class="ttdeci">void RemoveFromWorld() override</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:363</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00426">GetOwner()</a>, <a class="el" href="../../#l00114">Object::IsInWorld()</a>, <a class="el" href="../../#l00362">TempSummon::RemoveFromWorld()</a>, and <a class="el" href="../../#l02541">SavePetAutocast()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00427">GetOwner()</a>, <a class="el" href="../../#l00118">Object::IsInWorld()</a>, <a class="el" href="../../#l00363">TempSummon::RemoveFromWorld()</a>, and <a class="el" href="../../#l02546">SavePetAutocast()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00569">Puppet::RemoveFromWorld()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00570">Puppet::RemoveFromWorld()</a>.</p>
 
 </div>
 </div>
@@ -4030,48 +4032,48 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">Creature</a>.</p>
 
 <p>Reimplemented in <a class="el" href="../../df/d14/classPet.html#a2dbea061451c0aba0ed87810d5f74c2d">Pet</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  437</span>{</div>
-<div class="line"><span class="lineno">  438</span>    <a class="code hl_function" href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">Creature::setDeathState</a>(s, despawn);</div>
-<div class="line"><span class="lineno">  439</span>    <span class="keywordflow">if</span> (s == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a> &amp;&amp; <a class="code hl_function" href="../../d0/ddd/classMinion.html#a63335ad34731e8a26ab027bf690f9d4d">IsGuardianPet</a>())</div>
-<div class="line"><span class="lineno">  440</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
-<div class="line"><span class="lineno">  441</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = owner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>())</div>
-<div class="line"><span class="lineno">  442</span>            {</div>
-<div class="line"><span class="lineno">  443</span>                <span class="keywordflow">if</span> (player-&gt;GetMinionGUID() == <a class="code hl_function" href="../../d8/d4b/classObject.html#ae65fbd7720a9aa448516f6cf494bda67">GetGUID</a>())</div>
-<div class="line"><span class="lineno">  444</span>                {</div>
-<div class="line"><span class="lineno">  445</span>                    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* controlled : player-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a148e79f1285e417f73d2a95b49fc2bf9">m_Controlled</a>)</div>
-<div class="line"><span class="lineno">  446</span>                    {</div>
-<div class="line"><span class="lineno">  447</span>                        <span class="keywordflow">if</span> (controlled-&gt;IsAlive() &amp;&amp; controlled-&gt;GetEntry() == <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
-<div class="line"><span class="lineno">  448</span>                        {</div>
-<div class="line"><span class="lineno">  449</span>                            player-&gt;SetMinionGUID(controlled-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  450</span>                            player-&gt;SetPetGUID(controlled-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  451</span>                            <span class="keywordflow">if</span> (!player-&gt;GetCharmGUID())</div>
-<div class="line"><span class="lineno">  452</span>                                player-&gt;CharmSpellInitialize();</div>
-<div class="line"><span class="lineno">  453</span> </div>
-<div class="line"><span class="lineno">  454</span>                            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  455</span>                        }</div>
-<div class="line"><span class="lineno">  456</span>                    }</div>
-<div class="line"><span class="lineno">  457</span>                }</div>
-<div class="line"><span class="lineno">  458</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!player-&gt;GetCharmGUID() &amp;&amp; <a class="code hl_function" href="../../df/dd9/classUnit.html#ac5ce14f176313f992c34369c2f8992d7">HasUnitTypeMask</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a88e63142314cd6348dc5d18aa3cccf69">UNIT_MASK_CONTROLLABLE_GUARDIAN</a>))</div>
-<div class="line"><span class="lineno">  459</span>                {</div>
-<div class="line"><span class="lineno">  460</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* first = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab2f97b33e63c3155f5d423512712b2e6">GetFirstControlled</a>(); first &amp;&amp; first-&gt;GetEntry() == <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
-<div class="line"><span class="lineno">  461</span>                        player-&gt;SendPetGUIDs();</div>
-<div class="line"><span class="lineno">  462</span>                }</div>
-<div class="line"><span class="lineno">  463</span>            }</div>
-<div class="line"><span class="lineno">  464</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  438</span>{</div>
+<div class="line"><span class="lineno">  439</span>    <a class="code hl_function" href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">Creature::setDeathState</a>(s, despawn);</div>
+<div class="line"><span class="lineno">  440</span>    <span class="keywordflow">if</span> (s == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a> &amp;&amp; <a class="code hl_function" href="../../d0/ddd/classMinion.html#a63335ad34731e8a26ab027bf690f9d4d">IsGuardianPet</a>())</div>
+<div class="line"><span class="lineno">  441</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* owner = <a class="code hl_function" href="../../d0/ddd/classMinion.html#a4610f459936e40b530dae8429f139cfe">GetOwner</a>())</div>
+<div class="line"><span class="lineno">  442</span>            <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = owner-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>())</div>
+<div class="line"><span class="lineno">  443</span>            {</div>
+<div class="line"><span class="lineno">  444</span>                <span class="keywordflow">if</span> (player-&gt;GetMinionGUID() == <a class="code hl_function" href="../../d8/d4b/classObject.html#ae65fbd7720a9aa448516f6cf494bda67">GetGUID</a>())</div>
+<div class="line"><span class="lineno">  445</span>                {</div>
+<div class="line"><span class="lineno">  446</span>                    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* controlled : player-&gt;<a class="code hl_variable" href="../../df/dd9/classUnit.html#a148e79f1285e417f73d2a95b49fc2bf9">m_Controlled</a>)</div>
+<div class="line"><span class="lineno">  447</span>                    {</div>
+<div class="line"><span class="lineno">  448</span>                        <span class="keywordflow">if</span> (controlled-&gt;IsAlive() &amp;&amp; controlled-&gt;GetEntry() == <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
+<div class="line"><span class="lineno">  449</span>                        {</div>
+<div class="line"><span class="lineno">  450</span>                            player-&gt;SetMinionGUID(controlled-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  451</span>                            player-&gt;SetPetGUID(controlled-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  452</span>                            <span class="keywordflow">if</span> (!player-&gt;GetCharmGUID())</div>
+<div class="line"><span class="lineno">  453</span>                                player-&gt;CharmSpellInitialize();</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>                            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  456</span>                        }</div>
+<div class="line"><span class="lineno">  457</span>                    }</div>
+<div class="line"><span class="lineno">  458</span>                }</div>
+<div class="line"><span class="lineno">  459</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!player-&gt;GetCharmGUID() &amp;&amp; <a class="code hl_function" href="../../df/dd9/classUnit.html#ac5ce14f176313f992c34369c2f8992d7">HasUnitTypeMask</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a88e63142314cd6348dc5d18aa3cccf69">UNIT_MASK_CONTROLLABLE_GUARDIAN</a>))</div>
+<div class="line"><span class="lineno">  460</span>                {</div>
+<div class="line"><span class="lineno">  461</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* first = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab2f97b33e63c3155f5d423512712b2e6">GetFirstControlled</a>(); first &amp;&amp; first-&gt;GetEntry() == <a class="code hl_function" href="../../d8/d4b/classObject.html#aa627fe2967ed0e0ed1d8aeeb4365a961">GetEntry</a>())</div>
+<div class="line"><span class="lineno">  462</span>                        player-&gt;SendPetGUIDs();</div>
+<div class="line"><span class="lineno">  463</span>                }</div>
+<div class="line"><span class="lineno">  464</span>            }</div>
+<div class="line"><span class="lineno">  465</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a111db1c9ed7ec701bc06841238cd7b04a88e63142314cd6348dc5d18aa3cccf69"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a88e63142314cd6348dc5d18aa3cccf69">UNIT_MASK_CONTROLLABLE_GUARDIAN</a></div><div class="ttdeci">@ UNIT_MASK_CONTROLLABLE_GUARDIAN</div><div class="ttdef"><b>Definition</b> UnitDefines.h:167</div></div>
 <div class="ttc" id="aUnit_8h_html_a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">DeathState::JustDied</a></div><div class="ttdeci">@ JustDied</div></div>
 <div class="ttc" id="aclassCreature_html_a00d974a3f97e003cadb1760538d8be27"><div class="ttname"><a href="../../db/dd5/classCreature.html#a00d974a3f97e003cadb1760538d8be27">Creature::setDeathState</a></div><div class="ttdeci">void setDeathState(DeathState s, bool despawn=false) override</div><div class="ttdoc">A creature can be in 4 different states: Alive, JustDied, Corpse, and JustRespawned....</div><div class="ttdef"><b>Definition</b> Creature.cpp:2023</div></div>
-<div class="ttc" id="aclassMinion_html_a63335ad34731e8a26ab027bf690f9d4d"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a63335ad34731e8a26ab027bf690f9d4d">Minion::IsGuardianPet</a></div><div class="ttdeci">bool IsGuardianPet() const</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:431</div></div>
-<div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:208</div></div>
-<div class="ttc" id="aclassObject_html_ae65fbd7720a9aa448516f6cf494bda67"><div class="ttname"><a href="../../d8/d4b/classObject.html#ae65fbd7720a9aa448516f6cf494bda67">Object::GetGUID</a></div><div class="ttdeci">ObjectGuid GetGUID() const</div><div class="ttdef"><b>Definition</b> Object.h:121</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1072</div></div>
-<div class="ttc" id="aclassUnit_html_a148e79f1285e417f73d2a95b49fc2bf9"><div class="ttname"><a href="../../df/dd9/classUnit.html#a148e79f1285e417f73d2a95b49fc2bf9">Unit::m_Controlled</a></div><div class="ttdeci">ControlSet m_Controlled</div><div class="ttdef"><b>Definition</b> Unit.h:2176</div></div>
-<div class="ttc" id="aclassUnit_html_ab2f97b33e63c3155f5d423512712b2e6"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab2f97b33e63c3155f5d423512712b2e6">Unit::GetFirstControlled</a></div><div class="ttdeci">Unit * GetFirstControlled() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:8919</div></div>
+<div class="ttc" id="aclassMinion_html_a63335ad34731e8a26ab027bf690f9d4d"><div class="ttname"><a href="../../d0/ddd/classMinion.html#a63335ad34731e8a26ab027bf690f9d4d">Minion::IsGuardianPet</a></div><div class="ttdeci">bool IsGuardianPet() const</div><div class="ttdef"><b>Definition</b> TemporarySummon.cpp:432</div></div>
+<div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:212</div></div>
+<div class="ttc" id="aclassObject_html_ae65fbd7720a9aa448516f6cf494bda67"><div class="ttname"><a href="../../d8/d4b/classObject.html#ae65fbd7720a9aa448516f6cf494bda67">Object::GetGUID</a></div><div class="ttdeci">ObjectGuid GetGUID() const</div><div class="ttdef"><b>Definition</b> Object.h:125</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
+<div class="ttc" id="aclassUnit_html_a148e79f1285e417f73d2a95b49fc2bf9"><div class="ttname"><a href="../../df/dd9/classUnit.html#a148e79f1285e417f73d2a95b49fc2bf9">Unit::m_Controlled</a></div><div class="ttdeci">ControlSet m_Controlled</div><div class="ttdef"><b>Definition</b> Unit.h:2178</div></div>
+<div class="ttc" id="aclassUnit_html_ab2f97b33e63c3155f5d423512712b2e6"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab2f97b33e63c3155f5d423512712b2e6">Unit::GetFirstControlled</a></div><div class="ttdeci">Unit * GetFirstControlled() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:8931</div></div>
 <div class="ttc" id="aclassUnit_html_ac5ce14f176313f992c34369c2f8992d7"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac5ce14f176313f992c34369c2f8992d7">Unit::HasUnitTypeMask</a></div><div class="ttdeci">uint32 HasUnitTypeMask(uint32 mask) const</div><div class="ttdef"><b>Definition</b> Unit.h:778</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00123">Object::GetEntry()</a>, <a class="el" href="../../#l08919">Unit::GetFirstControlled()</a>, <a class="el" href="../../#l00121">Object::GetGUID()</a>, <a class="el" href="../../#l00426">GetOwner()</a>, <a class="el" href="../../#l00778">Unit::HasUnitTypeMask()</a>, <a class="el" href="../../#l00431">IsGuardianPet()</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">JustDied</a>, <a class="el" href="../../#l02023">Creature::setDeathState()</a>, <a class="el" href="../../#l00208">Object::ToPlayer()</a>, and <a class="el" href="../../#l00167">UNIT_MASK_CONTROLLABLE_GUARDIAN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00127">Object::GetEntry()</a>, <a class="el" href="../../#l08931">Unit::GetFirstControlled()</a>, <a class="el" href="../../#l00125">Object::GetGUID()</a>, <a class="el" href="../../#l00427">GetOwner()</a>, <a class="el" href="../../#l00778">Unit::HasUnitTypeMask()</a>, <a class="el" href="../../#l00432">IsGuardianPet()</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306aae649c7a16dd2cc0a03b454de711f6d0">JustDied</a>, <a class="el" href="../../#l02023">Creature::setDeathState()</a>, <a class="el" href="../../#l00212">Object::ToPlayer()</a>, and <a class="el" href="../../#l00167">UNIT_MASK_CONTROLLABLE_GUARDIAN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05328">Unit::_UnapplyAura()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05329">Unit::_UnapplyAura()</a>.</p>
 
 </div>
 </div>
@@ -4125,7 +4127,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00096">GetFollowAngle()</a>, <a class="el" href="../../#l00388">Minion()</a>, and <a class="el" href="../../#l00097">SetFollowAngle()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00096">GetFollowAngle()</a>, <a class="el" href="../../#l00389">Minion()</a>, and <a class="el" href="../../#l00097">SetFollowAngle()</a>.</p>
 
 </div>
 </div>
@@ -4149,7 +4151,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00426">GetOwner()</a>, <a class="el" href="../../#l00485">Guardian::InitStats()</a>, <a class="el" href="../../#l00055">Totem::InitStats()</a>, and <a class="el" href="../../#l00388">Minion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00427">GetOwner()</a>, <a class="el" href="../../#l00486">Guardian::InitStats()</a>, <a class="el" href="../../#l00055">Totem::InitStats()</a>, and <a class="el" href="../../#l00389">Minion()</a>.</p>
 
 </div>
 </div>
@@ -4163,7 +4165,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d0/ddd/classMinion.html">Minion</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:15 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:58 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

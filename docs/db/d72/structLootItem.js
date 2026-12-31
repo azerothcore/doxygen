@@ -6,7 +6,7 @@ var structLootItem =
     [ "AllowedForPlayer", "db/d72/structLootItem.html#a594fbfb2bdf1506dc9aa4433f1c83202", null ],
     [ "GetAllowedLooters", "db/d72/structLootItem.html#a1229224cb41005dbd8d8fa8407ced2ef", null ],
     [ "allowedGUIDs", "db/d72/structLootItem.html#a04c38e7bde56fff42ed3fdd59fa2ec3c", null ],
-    [ "conditions", "db/d72/structLootItem.html#ac89b265105cce50b87fae1e75cf23b4f", null ],
+    [ "conditions", "db/d72/structLootItem.html#a2a74c09395c3c04f520a36318a940197", null ],
     [ "count", "db/d72/structLootItem.html#a683e0daa30d21da4096ab110226fda12", null ],
     [ "follow_loot_rules", "db/d72/structLootItem.html#a3dfa14b4a36b8750892b9cf6f3814ec9", null ],
     [ "freeforall", "db/d72/structLootItem.html#ae9f49e27fd81c235fdc2c754918f55c4", null ],

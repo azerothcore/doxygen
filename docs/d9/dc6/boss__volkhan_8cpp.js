@@ -11,6 +11,7 @@ var boss__volkhan_8cpp =
       [ "EVENT_CHECK_HEALTH", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64", null ],
       [ "EVENT_POSITION", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557", null ],
       [ "EVENT_MOVE_TO_ANVIL", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99", null ],
+      [ "EVENT_CONTINUE_TO_ANVIL", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9", null ],
       [ "EVENT_IMMOLATION_STRIKE", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632", null ],
       [ "EVENT_CHANGE_TARGET", "d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf", null ]
     ] ],

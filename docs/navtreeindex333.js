@@ -1,11 +1,5 @@
 var NAVTREEINDEX333 =
 {
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41a9d1897c09a5510faf943cf99ed02050a":[8,0,0,0,1,3,2,30,25,7],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41aa7f64c4b3f098267130d424a74594e9d":[8,0,0,0,1,3,2,30,25,1],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41adc7ae145b314d14adb3cbbe37a941936":[8,0,0,0,1,3,2,30,25,2],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41ae95cf507057ad77d9414b63e5b319ede":[8,0,0,0,1,3,2,30,25,4],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41af3843347b39a90e0dfa4caa56b60b722":[8,0,0,0,1,3,2,30,25,5],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#a34a7eb05eb22314c694883b77bf38b41af66f97d8449866aa17dee4999861c6ce":[8,0,0,0,1,3,2,30,25,3],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a3ec3399c01c2d3c6799f5ee0758f0211":[8,0,0,0,1,3,2,30,51],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a49c51006ae31940078fa2eb3ca6040b1":[8,0,0,0,1,3,2,30,33],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#a49c51006ae31940078fa2eb3ca6040b1a014db384d07b4224f6b4980ad0128484":[8,0,0,0,1,3,2,30,33,3],
@@ -249,5 +243,11 @@ var NAVTREEINDEX333 =
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74abf45bf666e7acaaf56e4cd40780f404e":[8,0,0,0,1,3,2,30,32,34],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74acdc5078e4228b07fde2a79988d8a666d":[8,0,0,0,1,3,2,30,32,20],
 "db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74ad174e5963c1ca014185a599eee89cd79":[8,0,0,0,1,3,2,30,32,32],
-"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74ad4b373d89a379956d2d2a1f73a8a0777":[8,0,0,0,1,3,2,30,32,64]
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74ad4b373d89a379956d2d2a1f73a8a0777":[8,0,0,0,1,3,2,30,32,64],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74add9c656f11c1aa5a485afd9f8bda9ca5":[8,0,0,0,1,3,2,30,32,44],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74ae422e7614cb7fbb73d5970ef32547f6d":[8,0,0,0,1,3,2,30,32,23],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74ae4ea5180133c35e1d362303641bdbde3":[8,0,0,0,1,3,2,30,32,35],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74aea90edb5a16aa83589f3e4ea9cd7b1b8":[8,0,0,0,1,3,2,30,32,4],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74aefdb16e4087f0d5103d40028402fc7e2":[8,0,0,0,1,3,2,30,32,9],
+"db/dd7/zone__the__scarlet__enclave_8cpp.html#aa150cfbaeca14e2e5cb1edb77450cc74af653567ff02b5ea314fffbaf76b175d7":[8,0,0,0,1,3,2,30,32,50]
 };

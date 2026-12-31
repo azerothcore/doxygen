@@ -4,7 +4,7 @@ var structLootStoreItem =
     [ "IsValid", "d6/d79/structLootStoreItem.html#ae5fc113c31d96bc7ca31a5bc36ab2fcf", null ],
     [ "Roll", "d6/d79/structLootStoreItem.html#a87cc7956b131a16aee7bd5d4808193df", null ],
     [ "chance", "d6/d79/structLootStoreItem.html#a20411103b449a9176b3bc665f909f06f", null ],
-    [ "conditions", "d6/d79/structLootStoreItem.html#a88812a51fb467a189f2824ad8b3198e8", null ],
+    [ "conditions", "d6/d79/structLootStoreItem.html#a2bf2687a502b4b4c4b517e3a998eba3b", null ],
     [ "groupid", "d6/d79/structLootStoreItem.html#abc6df381782d25490dff0e54bec63b3a", null ],
     [ "itemid", "d6/d79/structLootStoreItem.html#a5df1d4fde5f3358470bd16f7ad9154c1", null ],
     [ "lootmode", "d6/d79/structLootStoreItem.html#ab5f7b258bd5cfe4263acd9e0b253b166", null ],

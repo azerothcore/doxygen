@@ -115,8 +115,9 @@ $(document).ready(function(){initNavTree('d7/d9a/boss__captain__skarloc_8cpp.htm
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MoveSpline.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">old_hillsbrad.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -182,10 +183,10 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d" name="a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d"></a>WAYPOINTS_COUNT&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d">WAYPOINTS_COUNT</a>          = 4</div>
-<div class="line"><span class="lineno">   43</span>};</div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d">WAYPOINTS_COUNT</a></div><div class="ttdeci">@ WAYPOINTS_COUNT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:42</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>{</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d">WAYPOINTS_COUNT</a>          = 4</div>
+<div class="line"><span class="lineno">   44</span>};</div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a6233e6d3621443e4224dd31a05b3947d">WAYPOINTS_COUNT</a></div><div class="ttdeci">@ WAYPOINTS_COUNT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:43</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -208,20 +209,20 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed" name="a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed"></a>SPELL_DEVOTION_AURA&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f" name="a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f"></a>SPELL_CONSECRATION&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a">SPELL_HOLY_LIGHT</a>         = 29427,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7">SPELL_CLEANSE</a>            = 29380,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622">SPELL_HAMMER_OF_JUSTICE</a>  = 13005,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892">SPELL_HOLY_SHIELD</a>        = 31904,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed">SPELL_DEVOTION_AURA</a>      = 8258,</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f">SPELL_CONSECRATION</a>       = 38385</div>
-<div class="line"><span class="lineno">   38</span>};</div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622">SPELL_HAMMER_OF_JUSTICE</a></div><div class="ttdeci">@ SPELL_HAMMER_OF_JUSTICE</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:34</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7">SPELL_CLEANSE</a></div><div class="ttdeci">@ SPELL_CLEANSE</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:33</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f">SPELL_CONSECRATION</a></div><div class="ttdeci">@ SPELL_CONSECRATION</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:37</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed">SPELL_DEVOTION_AURA</a></div><div class="ttdeci">@ SPELL_DEVOTION_AURA</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:36</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892">SPELL_HOLY_SHIELD</a></div><div class="ttdeci">@ SPELL_HOLY_SHIELD</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:35</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a">SPELL_HOLY_LIGHT</a></div><div class="ttdeci">@ SPELL_HOLY_LIGHT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:32</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a">SPELL_HOLY_LIGHT</a>         = 29427,</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7">SPELL_CLEANSE</a>            = 29380,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622">SPELL_HAMMER_OF_JUSTICE</a>  = 13005,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892">SPELL_HOLY_SHIELD</a>        = 31904,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed">SPELL_DEVOTION_AURA</a>      = 8258,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f">SPELL_CONSECRATION</a>       = 38385</div>
+<div class="line"><span class="lineno">   39</span>};</div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca0260b9413bf0f27c7d72a77a2df65622">SPELL_HAMMER_OF_JUSTICE</a></div><div class="ttdeci">@ SPELL_HAMMER_OF_JUSTICE</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:35</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca1e0d3ce9854a5b1d31d1604daf6703c7">SPELL_CLEANSE</a></div><div class="ttdeci">@ SPELL_CLEANSE</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:34</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca67c89fedb9ed5c08346fcda63bc9290f">SPELL_CONSECRATION</a></div><div class="ttdeci">@ SPELL_CONSECRATION</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:38</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298ca9cf4c32c97f8b49d7f92498043339aed">SPELL_DEVOTION_AURA</a></div><div class="ttdeci">@ SPELL_DEVOTION_AURA</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:37</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298cae3140193bf6c37d3cea4a80f8ce53892">SPELL_HOLY_SHIELD</a></div><div class="ttdeci">@ SPELL_HOLY_SHIELD</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:36</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#a5bd342133be8c2137b831460acc9298caff7b7175905076f5844de02e303cb12a">SPELL_HOLY_LIGHT</a></div><div class="ttdeci">@ SPELL_HOLY_LIGHT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:33</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -242,16 +243,16 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75" name="ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75"></a>SAY_SLAY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e" name="ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e"></a>SAY_DEATH&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>{</div>
-<div class="line"><span class="lineno">   24</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028">SAY_ENTER</a>                = 0,</div>
-<div class="line"><span class="lineno">   25</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0">SAY_TAUNT</a>                = 1,</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                 = 2,</div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                = 3</div>
-<div class="line"><span class="lineno">   28</span>};</div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:27</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:26</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0">SAY_TAUNT</a></div><div class="ttdeci">@ SAY_TAUNT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:25</div></div>
-<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028">SAY_ENTER</a></div><div class="ttdeci">@ SAY_ENTER</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:24</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
+<div class="line"><span class="lineno">   25</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028">SAY_ENTER</a>                = 0,</div>
+<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0">SAY_TAUNT</a>                = 1,</div>
+<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                 = 2,</div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                = 3</div>
+<div class="line"><span class="lineno">   29</span>};</div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:28</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fba9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:27</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbaad9f389d170b33e74a9c6c1caf8768d0">SAY_TAUNT</a></div><div class="ttdeci">@ SAY_TAUNT</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:26</div></div>
+<div class="ttc" id="aboss__captain__skarloc_8cpp_html_ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028"><div class="ttname"><a href="../../d7/d9a/boss__captain__skarloc_8cpp.html#ab54cabecd48a4eb41ddb3c17c26eb6fbabde0ca14c874b2c3317dd55732863028">SAY_ENTER</a></div><div class="ttdeci">@ SAY_ENTER</div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:25</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -270,11 +271,11 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  222</span>{</div>
-<div class="line"><span class="lineno">  223</span>    <a class="code hl_define" href="../../d3/dfb/old__hillsbrad_8h.html#abf3a08e88238ac955403fdadfe300b37">RegisterOldHillsbradCreatureAI</a>(<a class="code hl_struct" href="../../d7/d98/structboss__captain__skarloc.html">boss_captain_skarloc</a>);</div>
-<div class="line"><span class="lineno">  224</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>{</div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_define" href="../../d3/dfb/old__hillsbrad_8h.html#abf3a08e88238ac955403fdadfe300b37">RegisterOldHillsbradCreatureAI</a>(<a class="code hl_struct" href="../../d7/d98/structboss__captain__skarloc.html">boss_captain_skarloc</a>);</div>
+<div class="line"><span class="lineno">  225</span>}</div>
 <div class="ttc" id="aold__hillsbrad_8h_html_abf3a08e88238ac955403fdadfe300b37"><div class="ttname"><a href="../../d3/dfb/old__hillsbrad_8h.html#abf3a08e88238ac955403fdadfe300b37">RegisterOldHillsbradCreatureAI</a></div><div class="ttdeci">#define RegisterOldHillsbradCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> old_hillsbrad.h:100</div></div>
-<div class="ttc" id="astructboss__captain__skarloc_html"><div class="ttname"><a href="../../d7/d98/structboss__captain__skarloc.html">boss_captain_skarloc</a></div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:54</div></div>
+<div class="ttc" id="astructboss__captain__skarloc_html"><div class="ttname"><a href="../../d7/d98/structboss__captain__skarloc.html">boss_captain_skarloc</a></div><div class="ttdef"><b>Definition</b> boss_captain_skarloc.cpp:55</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00100">RegisterOldHillsbradCreatureAI</a>.</p>
 
@@ -301,14 +302,14 @@ Variables</h2></td></tr>
 <div class="line">    {2049.12f, 252.31f, 62.855f, 0.0f},</div>
 <div class="line">    {2058.77f, 236.04f, 63.92f, 0.0f}</div>
 <div class="line">}</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   46</span>{</div>
-<div class="line"><span class="lineno">   47</span>    {2008.38f, 281.57f, 65.70f, 0.0f},</div>
-<div class="line"><span class="lineno">   48</span>    {2035.71f, 271.38f, 63.495f, 0.0f},</div>
-<div class="line"><span class="lineno">   49</span>    {2049.12f, 252.31f, 62.855f, 0.0f},</div>
-<div class="line"><span class="lineno">   50</span>    {2058.77f, 236.04f, 63.92f, 0.0f}</div>
-<div class="line"><span class="lineno">   51</span>};</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
+<div class="line"><span class="lineno">   48</span>    {2008.38f, 281.57f, 65.70f, 0.0f},</div>
+<div class="line"><span class="lineno">   49</span>    {2035.71f, 271.38f, 63.495f, 0.0f},</div>
+<div class="line"><span class="lineno">   50</span>    {2049.12f, 252.31f, 62.855f, 0.0f},</div>
+<div class="line"><span class="lineno">   51</span>    {2058.77f, 236.04f, 63.92f, 0.0f}</div>
+<div class="line"><span class="lineno">   52</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00089">boss_captain_skarloc::InitializeAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00090">boss_captain_skarloc::InitializeAI()</a>.</p>
 
 </div>
 </div>
@@ -318,7 +319,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_5ee14a0f6ab8ad29bd27b6821baacc69.html">Kalimdor</a></li><li class="navelem"><a class="el" href="../../dir_5833980719a36b6f6a864b11e72f0bc7.html">CavernsOfTime</a></li><li class="navelem"><a class="el" href="../../dir_b82ba46dd8181098d322eb7aa98764c9.html">EscapeFromDurnholdeKeep</a></li><li class="navelem"><a class="el" href="../../d7/d9a/boss__captain__skarloc_8cpp.html">boss_captain_skarloc.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

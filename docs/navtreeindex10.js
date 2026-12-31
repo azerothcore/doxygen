@@ -1,7 +1,5 @@
 var NAVTREEINDEX10 =
 {
-"d0/d75/structboss__yoggsaron__sara.html#a2a344834b9d8eb788c491c441a936845":[7,0,832,14],
-"d0/d75/structboss__yoggsaron__sara.html#a2af4fdfc0324791ef84337e118950957":[7,0,832,1],
 "d0/d75/structboss__yoggsaron__sara.html#a2e907912c6a398fd6b2e80771cfcd4aa":[7,0,832,2],
 "d0/d75/structboss__yoggsaron__sara.html#a442993c5c7a1fba1cbffd99646f67a55":[7,0,832,7],
 "d0/d75/structboss__yoggsaron__sara.html#a481024024b3a70cbc4503abfd0929c4d":[7,0,832,13],
@@ -249,5 +247,7 @@ var NAVTREEINDEX10 =
 "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a53f8c826c219cafa07184570131aff83":[8,0,0,0,1,2,41,2,19,26],
 "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a65bb1f85762c66130a1db9e717f96107":[8,0,0,0,1,2,41,2,19,30],
 "d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a685a318f11101697f90ec4ed5f68f2a9":[8,0,0,0,1,2,41,2,19,4],
-"d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a736df7bee6e7361d9637de90959f9169":[8,0,0,0,1,2,41,2,19,19]
+"d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a736df7bee6e7361d9637de90959f9169":[8,0,0,0,1,2,41,2,19,19],
+"d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a78d1402d43146bbb8fc4582c78fc5251":[8,0,0,0,1,2,41,2,19,23],
+"d0/d78/Spell_8h.html#abed1822d323e37699c2c01a115a1d2f5a81c62b8dcbbda6078376d1b95b4b44c6":[8,0,0,0,1,2,41,2,19,16]
 };

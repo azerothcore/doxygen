@@ -114,9 +114,10 @@ $(document).ready(function(){initNavTree('da/d99/PeriodicAbsorbStealthProcTest_8
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">ProcEventInfoHelper.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
-<code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
+<code>#include &quot;gtest/gtest.h&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -165,19 +166,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  105</span>{</div>
-<div class="line"><span class="lineno">  106</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
-<div class="line"><span class="lineno">  107</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  108</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
-<div class="line"><span class="lineno">  109</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
-<div class="line"><span class="lineno">  110</span> </div>
-<div class="line"><span class="lineno">  111</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  112</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  113</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae0db62fc42fe80503a49d3b3197b8d12">PROC_HIT_CRITICAL</a>)</div>
-<div class="line"><span class="lineno">  114</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
-<div class="line"><span class="lineno">  115</span> </div>
-<div class="line"><span class="lineno">  116</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
-<div class="line"><span class="lineno">  117</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>{</div>
+<div class="line"><span class="lineno">  107</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
+<div class="line"><span class="lineno">  108</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  109</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
+<div class="line"><span class="lineno">  110</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  113</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  114</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae0db62fc42fe80503a49d3b3197b8d12">PROC_HIT_CRITICAL</a>)</div>
+<div class="line"><span class="lineno">  115</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
+<div class="line"><span class="lineno">  118</span>}</div>
 <div class="ttc" id="aSpellMgr_8h_html_a318db75286b71ffeb7f24d6d2c992bc9ae0db62fc42fe80503a49d3b3197b8d12"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae0db62fc42fe80503a49d3b3197b8d12">PROC_HIT_CRITICAL</a></div><div class="ttdeci">@ PROC_HIT_CRITICAL</div><div class="ttdef"><b>Definition</b> SpellMgr.h:262</div></div>
 <div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:899</div></div>
 <div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a></div><div class="ttdeci">@ PROC_FLAG_TAKEN_PERIODIC</div><div class="ttdef"><b>Definition</b> SpellMgr.h:142</div></div>
@@ -219,23 +220,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
-<div class="line"><span class="lineno">   69</span>    <span class="comment">// Stealth has ProcFlags including PROC_FLAG_TAKEN_PERIODIC, HitMask=0</span></div>
-<div class="line"><span class="lineno">   70</span>    <span class="comment">// Default TAKEN HitMask = PROC_HIT_NORMAL | PROC_HIT_CRITICAL (no ABSORB)</span></div>
-<div class="line"><span class="lineno">   71</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
-<div class="line"><span class="lineno">   72</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">   73</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
-<div class="line"><span class="lineno">   74</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>    <span class="comment">// Fully absorbed periodic tick: hitMask = PROC_HIT_ABSORB only</span></div>
-<div class="line"><span class="lineno">   77</span>    <span class="comment">// (damage=0 so PROC_EX_NORMAL_HIT is NOT set)</span></div>
-<div class="line"><span class="lineno">   78</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">   79</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">   80</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
-<div class="line"><span class="lineno">   81</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
-<div class="line"><span class="lineno">   82</span> </div>
-<div class="line"><span class="lineno">   83</span>    EXPECT_FALSE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
-<div class="line"><span class="lineno">   84</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>{</div>
+<div class="line"><span class="lineno">   70</span>    <span class="comment">// Stealth has ProcFlags including PROC_FLAG_TAKEN_PERIODIC, HitMask=0</span></div>
+<div class="line"><span class="lineno">   71</span>    <span class="comment">// Default TAKEN HitMask = PROC_HIT_NORMAL | PROC_HIT_CRITICAL (no ABSORB)</span></div>
+<div class="line"><span class="lineno">   72</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
+<div class="line"><span class="lineno">   73</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">   74</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
+<div class="line"><span class="lineno">   75</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>    <span class="comment">// Fully absorbed periodic tick: hitMask = PROC_HIT_ABSORB only</span></div>
+<div class="line"><span class="lineno">   78</span>    <span class="comment">// (damage=0 so PROC_EX_NORMAL_HIT is NOT set)</span></div>
+<div class="line"><span class="lineno">   79</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">   80</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">   81</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
+<div class="line"><span class="lineno">   82</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
+<div class="line"><span class="lineno">   83</span> </div>
+<div class="line"><span class="lineno">   84</span>    EXPECT_FALSE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
+<div class="line"><span class="lineno">   85</span>}</div>
 <div class="ttc" id="aSpellMgr_8h_html_a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a></div><div class="ttdeci">@ PROC_HIT_ABSORB</div><div class="ttdef"><b>Definition</b> SpellMgr.h:271</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00111">ProcEventInfoBuilder::Build()</a>, <a class="el" href="../../#l00226">SpellProcEntryBuilder::Build()</a>, <a class="el" href="../../#l00142">PROC_FLAG_TAKEN_PERIODIC</a>, <a class="el" href="../../#l00271">PROC_HIT_ABSORB</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00075">ProcEventInfoBuilder::WithHitMask()</a>, <a class="el" href="../../#l00184">SpellProcEntryBuilder::WithHitMask()</a>, <a class="el" href="../../#l00166">SpellProcEntryBuilder::WithProcFlags()</a>, and <a class="el" href="../../#l00057">ProcEventInfoBuilder::WithTypeMask()</a>.</p>
@@ -267,23 +268,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
-<div class="line"><span class="lineno">  141</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
-<div class="line"><span class="lineno">  142</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce">PROC_FLAG_DONE_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  143</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#ae7ddfcb398c2f5e52834bd74d25754dc">WithSpellPhaseMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34">PROC_SPELL_PHASE_HIT</a>)</div>
-<div class="line"><span class="lineno">  144</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
-<div class="line"><span class="lineno">  145</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
-<div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>    <span class="comment">// Fully absorbed: only PROC_HIT_ABSORB</span></div>
-<div class="line"><span class="lineno">  148</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  149</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce">PROC_FLAG_DONE_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  150</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a2247bbb4936f6d48c4214641a5a466af">WithSpellPhaseMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34">PROC_SPELL_PHASE_HIT</a>)</div>
-<div class="line"><span class="lineno">  151</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
-<div class="line"><span class="lineno">  152</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
-<div class="line"><span class="lineno">  153</span> </div>
-<div class="line"><span class="lineno">  154</span>    <span class="comment">// DONE default includes ABSORB, so this SHOULD trigger</span></div>
-<div class="line"><span class="lineno">  155</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
-<div class="line"><span class="lineno">  156</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>{</div>
+<div class="line"><span class="lineno">  142</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
+<div class="line"><span class="lineno">  143</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce">PROC_FLAG_DONE_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  144</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#ae7ddfcb398c2f5e52834bd74d25754dc">WithSpellPhaseMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34">PROC_SPELL_PHASE_HIT</a>)</div>
+<div class="line"><span class="lineno">  145</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
+<div class="line"><span class="lineno">  146</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
+<div class="line"><span class="lineno">  147</span> </div>
+<div class="line"><span class="lineno">  148</span>    <span class="comment">// Fully absorbed: only PROC_HIT_ABSORB</span></div>
+<div class="line"><span class="lineno">  149</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  150</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce">PROC_FLAG_DONE_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  151</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a2247bbb4936f6d48c4214641a5a466af">WithSpellPhaseMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34">PROC_SPELL_PHASE_HIT</a>)</div>
+<div class="line"><span class="lineno">  152</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
+<div class="line"><span class="lineno">  153</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
+<div class="line"><span class="lineno">  154</span> </div>
+<div class="line"><span class="lineno">  155</span>    <span class="comment">// DONE default includes ABSORB, so this SHOULD trigger</span></div>
+<div class="line"><span class="lineno">  156</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
+<div class="line"><span class="lineno">  157</span>}</div>
 <div class="ttc" id="aSpellMgr_8h_html_addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#addbb65f0e6c920d8577112d9dd55beb4a8ccd2b9dede0fefcf6eb07b8e6753f34">PROC_SPELL_PHASE_HIT</a></div><div class="ttdeci">@ PROC_SPELL_PHASE_HIT</div><div class="ttdef"><b>Definition</b> SpellMgr.h:253</div></div>
 <div class="ttc" id="aSpellMgr_8h_html_ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a429d6c885f9687a1b041436cb45d74ce">PROC_FLAG_DONE_PERIODIC</a></div><div class="ttdeci">@ PROC_FLAG_DONE_PERIODIC</div><div class="ttdef"><b>Definition</b> SpellMgr.h:141</div></div>
 <div class="ttc" id="aclassProcEventInfoBuilder_html_a2247bbb4936f6d48c4214641a5a466af"><div class="ttname"><a href="../../d2/d52/classProcEventInfoBuilder.html#a2247bbb4936f6d48c4214641a5a466af">ProcEventInfoBuilder::WithSpellPhaseMask</a></div><div class="ttdeci">ProcEventInfoBuilder &amp; WithSpellPhaseMask(uint32 spellPhaseMask)</div><div class="ttdef"><b>Definition</b> ProcEventInfoHelper.h:69</div></div>
@@ -318,20 +319,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   88</span>{</div>
-<div class="line"><span class="lineno">   89</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
-<div class="line"><span class="lineno">   90</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">   91</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
-<div class="line"><span class="lineno">   92</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>    <span class="comment">// Normal periodic tick: hitMask includes PROC_HIT_NORMAL</span></div>
-<div class="line"><span class="lineno">   95</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">   96</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">   97</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799">PROC_HIT_NORMAL</a>)</div>
-<div class="line"><span class="lineno">   98</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
-<div class="line"><span class="lineno">   99</span> </div>
-<div class="line"><span class="lineno">  100</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
-<div class="line"><span class="lineno">  101</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   89</span>{</div>
+<div class="line"><span class="lineno">   90</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
+<div class="line"><span class="lineno">   91</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">   92</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
+<div class="line"><span class="lineno">   93</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    <span class="comment">// Normal periodic tick: hitMask includes PROC_HIT_NORMAL</span></div>
+<div class="line"><span class="lineno">   96</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">   97</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">   98</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799">PROC_HIT_NORMAL</a>)</div>
+<div class="line"><span class="lineno">   99</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
+<div class="line"><span class="lineno">  102</span>}</div>
 <div class="ttc" id="aSpellMgr_8h_html_a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799">PROC_HIT_NORMAL</a></div><div class="ttdeci">@ PROC_HIT_NORMAL</div><div class="ttdef"><b>Definition</b> SpellMgr.h:261</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00111">ProcEventInfoBuilder::Build()</a>, <a class="el" href="../../#l00226">SpellProcEntryBuilder::Build()</a>, <a class="el" href="../../#l00142">PROC_FLAG_TAKEN_PERIODIC</a>, <a class="el" href="../../#l00261">PROC_HIT_NORMAL</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00075">ProcEventInfoBuilder::WithHitMask()</a>, <a class="el" href="../../#l00184">SpellProcEntryBuilder::WithHitMask()</a>, <a class="el" href="../../#l00166">SpellProcEntryBuilder::WithProcFlags()</a>, and <a class="el" href="../../#l00057">ProcEventInfoBuilder::WithTypeMask()</a>.</p>
@@ -363,20 +364,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  122</span>{</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
-<div class="line"><span class="lineno">  124</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  125</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
-<div class="line"><span class="lineno">  126</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
-<div class="line"><span class="lineno">  127</span> </div>
-<div class="line"><span class="lineno">  128</span>    <span class="comment">// Partial absorb: both NORMAL and ABSORB flags set</span></div>
-<div class="line"><span class="lineno">  129</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
-<div class="line"><span class="lineno">  130</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
-<div class="line"><span class="lineno">  131</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799">PROC_HIT_NORMAL</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
-<div class="line"><span class="lineno">  132</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
-<div class="line"><span class="lineno">  133</span> </div>
-<div class="line"><span class="lineno">  134</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
-<div class="line"><span class="lineno">  135</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  123</span>{</div>
+<div class="line"><span class="lineno">  124</span>    <span class="keyword">auto</span> procEntry = <a class="code hl_class" href="../../d5/d69/classSpellProcEntryBuilder.html">SpellProcEntryBuilder</a>()</div>
+<div class="line"><span class="lineno">  125</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#acebcb2a676a7e8e6821854137e056fff">WithProcFlags</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  126</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a1cdd7bec2aa80d5036d614ad0296a695">WithHitMask</a>(0)</div>
+<div class="line"><span class="lineno">  127</span>        .<a class="code hl_function" href="../../d5/d69/classSpellProcEntryBuilder.html#a2a69603215e9fa526304f420bd5a490c">Build</a>();</div>
+<div class="line"><span class="lineno">  128</span> </div>
+<div class="line"><span class="lineno">  129</span>    <span class="comment">// Partial absorb: both NORMAL and ABSORB flags set</span></div>
+<div class="line"><span class="lineno">  130</span>    <span class="keyword">auto</span> eventInfo = <a class="code hl_class" href="../../d2/d52/classProcEventInfoBuilder.html">ProcEventInfoBuilder</a>()</div>
+<div class="line"><span class="lineno">  131</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#a83de461b19bd737c5aa2e7fd3ad2a302">WithTypeMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#ade1c2af066d4cf1bbcd88f13f01cd4d6a968d75fc25f1413369015f9ba98870b4">PROC_FLAG_TAKEN_PERIODIC</a>)</div>
+<div class="line"><span class="lineno">  132</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ac8d9c890333158313fb6bd9bdcd14fcf">WithHitMask</a>(<a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ae95d140282fc160c7b229ab5c7409799">PROC_HIT_NORMAL</a> | <a class="code hl_enumvalue" href="../../de/d30/SpellMgr_8h.html#a318db75286b71ffeb7f24d6d2c992bc9ac3e5e7204eb9768e20c9a484f55a813b">PROC_HIT_ABSORB</a>)</div>
+<div class="line"><span class="lineno">  133</span>        .<a class="code hl_function" href="../../d2/d52/classProcEventInfoBuilder.html#ae0f8d3a43a218b4459db0aa3fee95bf0">Build</a>();</div>
+<div class="line"><span class="lineno">  134</span> </div>
+<div class="line"><span class="lineno">  135</span>    EXPECT_TRUE(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;CanSpellTriggerProcOnEvent(procEntry, eventInfo));</div>
+<div class="line"><span class="lineno">  136</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00111">ProcEventInfoBuilder::Build()</a>, <a class="el" href="../../#l00226">SpellProcEntryBuilder::Build()</a>, <a class="el" href="../../#l00142">PROC_FLAG_TAKEN_PERIODIC</a>, <a class="el" href="../../#l00271">PROC_HIT_ABSORB</a>, <a class="el" href="../../#l00261">PROC_HIT_NORMAL</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00075">ProcEventInfoBuilder::WithHitMask()</a>, <a class="el" href="../../#l00184">SpellProcEntryBuilder::WithHitMask()</a>, <a class="el" href="../../#l00166">SpellProcEntryBuilder::WithProcFlags()</a>, and <a class="el" href="../../#l00057">ProcEventInfoBuilder::WithTypeMask()</a>.</p>
 
@@ -388,7 +389,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7ee4929d46277e5eb29eea0f8a31fa60.html">Spells</a></li><li class="navelem"><a class="el" href="../../da/d99/PeriodicAbsorbStealthProcTest_8cpp.html">PeriodicAbsorbStealthProcTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

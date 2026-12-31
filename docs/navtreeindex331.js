@@ -1,11 +1,5 @@
 var NAVTREEINDEX331 =
 {
-"db/dd5/classCreature.html#a1ae2531167e805f5b8dfdcea589f7b6e":[7,0,960,115],
-"db/dd5/classCreature.html#a1b526d2bc3cefab6bd3ffb66c089fb82":[7,0,960,13],
-"db/dd5/classCreature.html#a1b52cdf5242987ea5364b43ab2e3f571":[7,0,960,162],
-"db/dd5/classCreature.html#a1b7ac1396ab86ac6c07d466b3151ac56":[7,0,960,124],
-"db/dd5/classCreature.html#a1be582fec26ac23706bf4178a87b09f4":[7,0,960,303],
-"db/dd5/classCreature.html#a1c86112bec4f340b9f1a78bd9c491e37":[7,0,960,322],
 "db/dd5/classCreature.html#a1cfc0e9f28173b3d419a0700c70aa5ae":[7,0,960,278],
 "db/dd5/classCreature.html#a1e4f1ed588789ac22b0833dceb1be880":[7,0,960,53],
 "db/dd5/classCreature.html#a1e574d0e011d1352003fcd6970981532":[7,0,960,282],
@@ -249,5 +243,11 @@ var NAVTREEINDEX331 =
 "db/dd5/classCreature.html#ae004a36ba9ace33226cb3cd6aec5da27":[7,0,960,205],
 "db/dd5/classCreature.html#ae02db6de45e21ae4880f59e8a7c98927":[7,0,960,247],
 "db/dd5/classCreature.html#ae0de152b2fd7b000237f2e6f8d7bfc6e":[7,0,960,214],
-"db/dd5/classCreature.html#ae1edc2f713a5f110f165d14f9361610e":[7,0,960,271]
+"db/dd5/classCreature.html#ae1edc2f713a5f110f165d14f9361610e":[7,0,960,271],
+"db/dd5/classCreature.html#ae24a913e4f69142bab2ebc176ba5ea8e":[7,0,960,228],
+"db/dd5/classCreature.html#ae36b7f05bb629284fe2f71a18c02c112":[7,0,960,160],
+"db/dd5/classCreature.html#ae3be7c21f2ff4393c63c8e1a82aeabaf":[7,0,960,143],
+"db/dd5/classCreature.html#ae4a8dbe16ba8e53b143a7c611f705891":[7,0,960,95],
+"db/dd5/classCreature.html#ae5a1cc6fa3f3c63f4ac7d311c70b2469":[7,0,960,312],
+"db/dd5/classCreature.html#ae5ab87b05a210d9f8d6fc3eb00da2143":[7,0,960,265]
 };

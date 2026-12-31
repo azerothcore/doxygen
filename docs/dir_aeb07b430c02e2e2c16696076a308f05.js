@@ -64,6 +64,7 @@ var dir_aeb07b430c02e2e2c16696076a308f05 =
     [ "ResetAttackTimerTest.cpp", "d4/d5d/ResetAttackTimerTest_8cpp.html", "d4/d5d/ResetAttackTimerTest_8cpp" ],
     [ "ShapeshiftEquipLockTest.cpp", "d5/d38/ShapeshiftEquipLockTest_8cpp.html", "d5/d38/ShapeshiftEquipLockTest_8cpp" ],
     [ "SmartUnitFieldBytes1Test.cpp", "dc/d35/SmartUnitFieldBytes1Test_8cpp.html", "dc/d35/SmartUnitFieldBytes1Test_8cpp" ],
+    [ "SpecialtyBagErrorTest.cpp", "d9/d8f/SpecialtyBagErrorTest_8cpp.html", "d9/d8f/SpecialtyBagErrorTest_8cpp" ],
     [ "StealthDetectionTest.cpp", "d8/df7/StealthDetectionTest_8cpp.html", null ],
     [ "TotemFrameSummonTest.cpp", "d7/d48/TotemFrameSummonTest_8cpp.html", "d7/d48/TotemFrameSummonTest_8cpp" ],
     [ "UnitBuildValuesCacheTest.cpp", "d4/d89/UnitBuildValuesCacheTest_8cpp.html", "d4/d89/UnitBuildValuesCacheTest_8cpp" ],

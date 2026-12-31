@@ -12,6 +12,7 @@ var LootRollStartTest_8cpp =
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a4506f7bc603403d787f27c24ca2f66ce", null ],
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a85894ecb95a0e8dfe11158a1d9b60e10", null ],
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#ad1f7902682e1efa9b3de22c45eb9e0bb", null ],
+    [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a00c7feefad8dbdf84b8f50e1b5f0ee85", null ],
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a06da32af35b66f71708d716d317c58f9", null ],
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a69d5f78bd306c3e37673805f4757a0b0", null ],
     [ "TEST_P", "df/d99/LootRollStartTest_8cpp.html#a80576b222cec86aa75e72405760a7324", null ],

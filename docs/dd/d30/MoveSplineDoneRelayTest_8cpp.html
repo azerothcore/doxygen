@@ -114,6 +114,7 @@ $(document).ready(function(){initNavTree('dd/d30/MoveSplineDoneRelayTest_8cpp.ht
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">MoveSpline.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MoveSplineInit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PlayerMovementMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Timer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
@@ -164,13 +165,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  241</span>{</div>
-<div class="line"><span class="lineno">  242</span>    LaunchTransportChangeSpline();</div>
-<div class="line"><span class="lineno">  243</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), InvalidEnd);</div>
-<div class="line"><span class="lineno">  244</span> </div>
-<div class="line"><span class="lineno">  245</span>    EXPECT_FALSE(Mover-&gt;IsExpectingChangeTransport());</div>
-<div class="line"><span class="lineno">  246</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  247</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  242</span>{</div>
+<div class="line"><span class="lineno">  243</span>    LaunchTransportChangeSpline();</div>
+<div class="line"><span class="lineno">  244</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), InvalidEnd);</div>
+<div class="line"><span class="lineno">  245</span> </div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_FALSE(Mover-&gt;GetMovementMgr().IsExpectingChangeTransport());</div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  248</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -199,13 +200,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
-<div class="line"><span class="lineno">  252</span>    LaunchTransportChangeSpline();</div>
-<div class="line"><span class="lineno">  253</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;InvalidSeatOffset);</div>
-<div class="line"><span class="lineno">  254</span> </div>
-<div class="line"><span class="lineno">  255</span>    EXPECT_FALSE(Mover-&gt;IsExpectingChangeTransport());</div>
-<div class="line"><span class="lineno">  256</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  257</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  252</span>{</div>
+<div class="line"><span class="lineno">  253</span>    LaunchTransportChangeSpline();</div>
+<div class="line"><span class="lineno">  254</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;InvalidSeatOffset);</div>
+<div class="line"><span class="lineno">  255</span> </div>
+<div class="line"><span class="lineno">  256</span>    EXPECT_FALSE(Mover-&gt;GetMovementMgr().IsExpectingChangeTransport());</div>
+<div class="line"><span class="lineno">  257</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  258</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -234,13 +235,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
-<div class="line"><span class="lineno">  232</span>    LaunchTransportChangeSpline();</div>
-<div class="line"><span class="lineno">  233</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId() + 1);</div>
-<div class="line"><span class="lineno">  234</span> </div>
-<div class="line"><span class="lineno">  235</span>    EXPECT_TRUE(Mover-&gt;IsExpectingChangeTransport());</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  237</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  232</span>{</div>
+<div class="line"><span class="lineno">  233</span>    LaunchTransportChangeSpline();</div>
+<div class="line"><span class="lineno">  234</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId() + 1);</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>    EXPECT_TRUE(Mover-&gt;GetMovementMgr().IsExpectingChangeTransport());</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_TRUE(MoveRootRelayCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  238</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -269,20 +270,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
-<div class="line"><span class="lineno">  211</span>    LaunchTransportChangeSpline(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  212</span>    ASSERT_TRUE(Mover-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
-<div class="line"><span class="lineno">  213</span>    ASSERT_FALSE(Mover-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
-<div class="line"><span class="lineno">  214</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;SeatOffset);</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_FALSE(Mover-&gt;IsExpectingChangeTransport());</div>
-<div class="line"><span class="lineno">  217</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8">MSG_MOVE_ROOT</a>, &amp;SeatOffset);</div>
-<div class="line"><span class="lineno">  218</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:385</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  211</span>{</div>
+<div class="line"><span class="lineno">  212</span>    LaunchTransportChangeSpline(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  213</span>    ASSERT_TRUE(Mover-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  214</span>    ASSERT_FALSE(Mover-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  215</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;SeatOffset);</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_FALSE(Mover-&gt;GetMovementMgr().IsExpectingChangeTransport());</div>
+<div class="line"><span class="lineno">  218</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8">MSG_MOVE_ROOT</a>, &amp;SeatOffset);</div>
+<div class="line"><span class="lineno">  219</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:386</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a></div><div class="ttdeci">@ UNIT_STATE_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:183</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8">MSG_MOVE_ROOT</a></div><div class="ttdeci">@ MSG_MOVE_ROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:266</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00385">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00266">MSG_MOVE_ROOT</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00266">MSG_MOVE_ROOT</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
 
 </div>
 </div>
@@ -311,16 +312,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  222</span>{</div>
-<div class="line"><span class="lineno">  223</span>    LaunchTransportChangeSpline(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  224</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;SeatOffset, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>);</div>
-<div class="line"><span class="lineno">  225</span> </div>
-<div class="line"><span class="lineno">  226</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8">MSG_MOVE_ROOT</a>, &amp;SeatOffset);</div>
-<div class="line"><span class="lineno">  227</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a></div><div class="ttdeci">@ MOVEMENTFLAG_FORWARD</div><div class="ttdef"><b>Definition</b> UnitDefines.h:374</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_STRAFE_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:376</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>{</div>
+<div class="line"><span class="lineno">  224</span>    LaunchTransportChangeSpline(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  225</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId(), SplineEnd, &amp;SeatOffset, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>);</div>
+<div class="line"><span class="lineno">  226</span> </div>
+<div class="line"><span class="lineno">  227</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba28c249f7524c6766696ba0b8d9ba0bf8">MSG_MOVE_ROOT</a>, &amp;SeatOffset);</div>
+<div class="line"><span class="lineno">  228</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a></div><div class="ttdeci">@ MOVEMENTFLAG_FORWARD</div><div class="ttdef"><b>Definition</b> UnitDefines.h:375</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_STRAFE_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:377</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00374">MOVEMENTFLAG_FORWARD</a>, <a class="el" href="../../#l00376">MOVEMENTFLAG_STRAFE_LEFT</a>, and <a class="el" href="../../#l00266">MSG_MOVE_ROOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00375">MOVEMENTFLAG_FORWARD</a>, <a class="el" href="../../#l00377">MOVEMENTFLAG_STRAFE_LEFT</a>, and <a class="el" href="../../#l00266">MSG_MOVE_ROOT</a>.</p>
 
 </div>
 </div>
@@ -349,13 +350,13 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
-<div class="line"><span class="lineno">  201</span>    LaunchTransportChangeSpline();</div>
-<div class="line"><span class="lineno">  202</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId());</div>
-<div class="line"><span class="lineno">  203</span> </div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(Mover-&gt;IsExpectingChangeTransport());</div>
-<div class="line"><span class="lineno">  205</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad9a6190a3f8e0b2970edaf286d70007e">MSG_MOVE_UNROOT</a>);</div>
-<div class="line"><span class="lineno">  206</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  201</span>{</div>
+<div class="line"><span class="lineno">  202</span>    LaunchTransportChangeSpline();</div>
+<div class="line"><span class="lineno">  203</span>    SendSplineDone(Mover-&gt;movespline-&gt;GetId());</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_FALSE(Mover-&gt;GetMovementMgr().IsExpectingChangeTransport());</div>
+<div class="line"><span class="lineno">  206</span>    ExpectRelayAboutMover(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad9a6190a3f8e0b2970edaf286d70007e">MSG_MOVE_UNROOT</a>);</div>
+<div class="line"><span class="lineno">  207</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bad9a6190a3f8e0b2970edaf286d70007e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad9a6190a3f8e0b2970edaf286d70007e">MSG_MOVE_UNROOT</a></div><div class="ttdeci">@ MSG_MOVE_UNROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:267</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00267">MSG_MOVE_UNROOT</a>.</p>
@@ -368,7 +369,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_8f096f42f179db04da5af9aebd0ca7a7.html">Movement</a></li><li class="navelem"><a class="el" href="../../dd/d30/MoveSplineDoneRelayTest_8cpp.html">MoveSplineDoneRelayTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

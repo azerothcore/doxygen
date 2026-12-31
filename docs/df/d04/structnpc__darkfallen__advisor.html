@@ -617,8 +617,8 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 2426</span>: <a class="code hl_struct" href="../../dd/d28/structDarkFallenAI.html">DarkFallenAI</a>(creature) {}</div>
-<div class="ttc" id="astructDarkFallenAI_html"><div class="ttname"><a href="../../dd/d28/structDarkFallenAI.html">DarkFallenAI</a></div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2207</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 2427</span>: <a class="code hl_struct" href="../../dd/d28/structDarkFallenAI.html">DarkFallenAI</a>(creature) {}</div>
+<div class="ttc" id="astructDarkFallenAI_html"><div class="ttname"><a href="../../dd/d28/structDarkFallenAI.html">DarkFallenAI</a></div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:2208</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -647,20 +647,20 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../dd/d28/structDarkFallenAI.html#adafce856498f47b13a8ed9438b2a00c7">DarkFallenAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 2429</span>    {</div>
-<div class="line"><span class="lineno"> 2430</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(8s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> lichSlap)</div>
-<div class="line"><span class="lineno"> 2431</span>            {</div>
-<div class="line"><span class="lineno"> 2432</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_enumvalue" href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5">SPELL_LICH_SLAP</a>);</div>
-<div class="line"><span class="lineno"> 2433</span>                lichSlap.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(12s);</div>
-<div class="line"><span class="lineno"> 2434</span>            })</div>
-<div class="line"><span class="lineno"> 2435</span>            .Schedule(50s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> immunity)</div>
-<div class="line"><span class="lineno"> 2436</span>                {</div>
-<div class="line"><span class="lineno"> 2437</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a671ed92586143776b08dfa277546f53b">DoSelectLowestHpFriendly</a>(40.0f))</div>
-<div class="line"><span class="lineno"> 2438</span>                        <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(target, <a class="code hl_enumvalue" href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb">SPELL_SHROUD_OF_SPELL_WARDING</a>);</div>
-<div class="line"><span class="lineno"> 2439</span> </div>
-<div class="line"><span class="lineno"> 2440</span>                    immunity.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 25s);</div>
-<div class="line"><span class="lineno"> 2441</span>                });</div>
-<div class="line"><span class="lineno"> 2442</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 2430</span>    {</div>
+<div class="line"><span class="lineno"> 2431</span>        <a class="code hl_variable" href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">scheduler</a>.<a class="code hl_function" href="../../df/ddc/classTaskScheduler.html#a0e0579d2a2397de5a79c756d5e59a830">Schedule</a>(8s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> lichSlap)</div>
+<div class="line"><span class="lineno"> 2432</span>            {</div>
+<div class="line"><span class="lineno"> 2433</span>                <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">DoCastVictim</a>(<a class="code hl_enumvalue" href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5">SPELL_LICH_SLAP</a>);</div>
+<div class="line"><span class="lineno"> 2434</span>                lichSlap.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(12s);</div>
+<div class="line"><span class="lineno"> 2435</span>            })</div>
+<div class="line"><span class="lineno"> 2436</span>            .Schedule(50s, [<span class="keyword">this</span>](<a class="code hl_class" href="../../db/ddb/classTaskContext.html">TaskContext</a> immunity)</div>
+<div class="line"><span class="lineno"> 2437</span>                {</div>
+<div class="line"><span class="lineno"> 2438</span>                    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target = <a class="code hl_function" href="../../db/dc8/structScriptedAI.html#a671ed92586143776b08dfa277546f53b">DoSelectLowestHpFriendly</a>(40.0f))</div>
+<div class="line"><span class="lineno"> 2439</span>                        <a class="code hl_function" href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">DoCast</a>(target, <a class="code hl_enumvalue" href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb">SPELL_SHROUD_OF_SPELL_WARDING</a>);</div>
+<div class="line"><span class="lineno"> 2440</span> </div>
+<div class="line"><span class="lineno"> 2441</span>                    immunity.<a class="code hl_function" href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">Repeat</a>(20s, 25s);</div>
+<div class="line"><span class="lineno"> 2442</span>                });</div>
+<div class="line"><span class="lineno"> 2443</span>    }</div>
 <div class="ttc" id="aclassCreatureAI_html_a7a708f334e3ff40b7e1bbdfbff7ba765"><div class="ttname"><a href="../../d5/d79/classCreatureAI.html#a7a708f334e3ff40b7e1bbdfbff7ba765">CreatureAI::scheduler</a></div><div class="ttdeci">TaskScheduler scheduler</div><div class="ttdef"><b>Definition</b> CreatureAI.h:74</div></div>
 <div class="ttc" id="aclassTaskContext_html"><div class="ttname"><a href="../../db/ddb/classTaskContext.html">TaskContext</a></div><div class="ttdef"><b>Definition</b> TaskScheduler.h:422</div></div>
 <div class="ttc" id="aclassTaskContext_html_a380c596857dd0030414db5e8d28a3dda"><div class="ttname"><a href="../../db/ddb/classTaskContext.html#a380c596857dd0030414db5e8d28a3dda">TaskContext::Repeat</a></div><div class="ttdeci">TaskContext &amp; Repeat(std::chrono::duration&lt; _Rep, _Period &gt; const &amp;duration)</div><div class="ttdef"><b>Definition</b> TaskScheduler.h:494</div></div>
@@ -668,11 +668,11 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUnitAI_html_a361b6f4e71e9c74595bdf3d7e3b29a82"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a361b6f4e71e9c74595bdf3d7e3b29a82">UnitAI::DoCastVictim</a></div><div class="ttdeci">SpellCastResult DoCastVictim(uint32 spellId, bool triggered=false)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:278</div></div>
 <div class="ttc" id="aclassUnitAI_html_aeebcad9b6effa45145c50f06af60b23d"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#aeebcad9b6effa45145c50f06af60b23d">UnitAI::DoCast</a></div><div class="ttdeci">SpellCastResult DoCast(uint32 spellId)</div><div class="ttdef"><b>Definition</b> UnitAI.cpp:179</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
-<div class="ttc" id="aicecrown__citadel_8cpp_html_a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb"><div class="ttname"><a href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb">SPELL_SHROUD_OF_SPELL_WARDING</a></div><div class="ttdeci">@ SPELL_SHROUD_OF_SPELL_WARDING</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:205</div></div>
-<div class="ttc" id="aicecrown__citadel_8cpp_html_a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5"><div class="ttname"><a href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5">SPELL_LICH_SLAP</a></div><div class="ttdeci">@ SPELL_LICH_SLAP</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:204</div></div>
-<div class="ttc" id="astructScriptedAI_html_a671ed92586143776b08dfa277546f53b"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a671ed92586143776b08dfa277546f53b">ScriptedAI::DoSelectLowestHpFriendly</a></div><div class="ttdeci">Unit * DoSelectLowestHpFriendly(float range, uint32 minHPDiff=1)</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:520</div></div>
+<div class="ttc" id="aicecrown__citadel_8cpp_html_a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb"><div class="ttname"><a href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca5b1bec850787a5a1028a9b53c27a1dbb">SPELL_SHROUD_OF_SPELL_WARDING</a></div><div class="ttdeci">@ SPELL_SHROUD_OF_SPELL_WARDING</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:206</div></div>
+<div class="ttc" id="aicecrown__citadel_8cpp_html_a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5"><div class="ttname"><a href="../../db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298ca905dd7b6c0084c5533393a1c5526dca5">SPELL_LICH_SLAP</a></div><div class="ttdeci">@ SPELL_LICH_SLAP</div><div class="ttdef"><b>Definition</b> icecrown_citadel.cpp:205</div></div>
+<div class="ttc" id="astructScriptedAI_html_a671ed92586143776b08dfa277546f53b"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a671ed92586143776b08dfa277546f53b">ScriptedAI::DoSelectLowestHpFriendly</a></div><div class="ttdeci">Unit * DoSelectLowestHpFriendly(float range, uint32 minHPDiff=1)</div><div class="ttdef"><b>Definition</b> ScriptedCreature.cpp:521</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00179">UnitAI::DoCast()</a>, <a class="el" href="../../#l00278">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00520">ScriptedAI::DoSelectLowestHpFriendly()</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00204">SPELL_LICH_SLAP</a>, and <a class="el" href="../../#l00205">SPELL_SHROUD_OF_SPELL_WARDING</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00179">UnitAI::DoCast()</a>, <a class="el" href="../../#l00278">UnitAI::DoCastVictim()</a>, <a class="el" href="../../#l00521">ScriptedAI::DoSelectLowestHpFriendly()</a>, <a class="el" href="../../#l00494">TaskContext::Repeat()</a>, <a class="el" href="../../#l00233">TaskScheduler::Schedule()</a>, <a class="el" href="../../#l00074">CreatureAI::scheduler</a>, <a class="el" href="../../#l00205">SPELL_LICH_SLAP</a>, and <a class="el" href="../../#l00206">SPELL_SHROUD_OF_SPELL_WARDING</a>.</p>
 
 </div>
 </div>
@@ -685,7 +685,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../df/d04/structnpc__darkfallen__advisor.html">npc_darkfallen_advisor</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:19 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:11:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

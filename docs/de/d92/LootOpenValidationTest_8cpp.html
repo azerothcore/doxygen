@@ -111,13 +111,14 @@ $(document).ready(function(){initNavTree('de/d92/LootOpenValidationTest_8cpp.htm
   <div class="headertitle"><div class="title">LootOpenValidationTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">PlayerMovementMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -171,21 +172,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  172</span>{</div>
-<div class="line"><span class="lineno">  173</span>    Looter-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a821a05989e42ddea1d243bee6b38906c">UNIT_FIELD_CHARMEDBY</a>, OtherUnit-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  174</span> </div>
-<div class="line"><span class="lineno">  175</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  174</span>{</div>
+<div class="line"><span class="lineno">  175</span>    Looter-&gt;SetGuidValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a821a05989e42ddea1d243bee6b38906c">UNIT_FIELD_CHARMEDBY</a>, OtherUnit-&gt;GetGUID());</div>
 <div class="line"><span class="lineno">  176</span> </div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  178</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  179</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  181</span>}</div>
+<div class="line"><span class="lineno">  177</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  181</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  182</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  183</span>}</div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a821a05989e42ddea1d243bee6b38906c"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a821a05989e42ddea1d243bee6b38906c">UNIT_FIELD_CHARMEDBY</a></div><div class="ttdeci">@ UNIT_FIELD_CHARMEDBY</div><div class="ttdef"><b>Definition</b> UpdateFields.h:89</div></div>
 <div class="ttc" id="aclassCorpse_html"><div class="ttname"><a href="../../d3/dc4/classCorpse.html">Corpse</a></div><div class="ttdef"><b>Definition</b> Corpse.h:51</div></div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00089">UNIT_FIELD_CHARMEDBY</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00089">UNIT_FIELD_CHARMEDBY</a>.</p>
 
 </div>
 </div>
@@ -214,19 +215,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  211</span>{</div>
-<div class="line"><span class="lineno">  212</span>    Looter-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
-<div class="line"><span class="lineno">  213</span> </div>
-<div class="line"><span class="lineno">  214</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
+<div class="line"><span class="lineno">  214</span>    Looter-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
 <div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  217</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  218</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  219</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  220</span>}</div>
+<div class="line"><span class="lineno">  216</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  220</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  222</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a></div><div class="ttdeci">@ UNIT_STATE_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:184</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>.</p>
 
 </div>
 </div>
@@ -255,19 +256,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
-<div class="line"><span class="lineno">  160</span>    Looter-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a>);</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  161</span>{</div>
+<div class="line"><span class="lineno">  162</span>    Looter-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a>);</div>
 <div class="line"><span class="lineno">  163</span> </div>
-<div class="line"><span class="lineno">  164</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  165</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  166</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  167</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  168</span>}</div>
+<div class="line"><span class="lineno">  164</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  165</span> </div>
+<div class="line"><span class="lineno">  166</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  167</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  168</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  170</span>}</div>
 <div class="ttc" id="aUnit_8h_html_a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a></div><div class="ttdeci">@ Dead</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">Dead</a>, and <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">Dead</a>, and <a class="el" href="../../#l00124">Object::GetGUID()</a>.</p>
 
 </div>
 </div>
@@ -296,19 +297,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  237</span>{</div>
-<div class="line"><span class="lineno">  238</span>    Looter-&gt;AddUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64">MOVEMENTFLAG_FALLING_FAR</a>);</div>
-<div class="line"><span class="lineno">  239</span> </div>
-<div class="line"><span class="lineno">  240</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  239</span>{</div>
+<div class="line"><span class="lineno">  240</span>    Looter-&gt;AddUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64">MOVEMENTFLAG_FALLING_FAR</a>);</div>
 <div class="line"><span class="lineno">  241</span> </div>
-<div class="line"><span class="lineno">  242</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  243</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  244</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  245</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  246</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64">MOVEMENTFLAG_FALLING_FAR</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING_FAR</div><div class="ttdef"><b>Definition</b> UnitDefines.h:387</div></div>
+<div class="line"><span class="lineno">  242</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  243</span> </div>
+<div class="line"><span class="lineno">  244</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  245</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  246</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  248</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac67c91fab126b925346cda0a364e3b64">MOVEMENTFLAG_FALLING_FAR</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING_FAR</div><div class="ttdef"><b>Definition</b> UnitDefines.h:388</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00387">MOVEMENTFLAG_FALLING_FAR</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00388">MOVEMENTFLAG_FALLING_FAR</a>.</p>
 
 </div>
 </div>
@@ -337,19 +338,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  224</span>{</div>
-<div class="line"><span class="lineno">  225</span>    Looter-&gt;AddUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1">MOVEMENTFLAG_FALLING</a>);</div>
-<div class="line"><span class="lineno">  226</span> </div>
-<div class="line"><span class="lineno">  227</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  226</span>{</div>
+<div class="line"><span class="lineno">  227</span>    Looter-&gt;AddUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1">MOVEMENTFLAG_FALLING</a>);</div>
 <div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  230</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  231</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  233</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1">MOVEMENTFLAG_FALLING</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:386</div></div>
+<div class="line"><span class="lineno">  229</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  232</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  233</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  234</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  235</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9daa6566f4343ab1e0e02ec416a01c328c1">MOVEMENTFLAG_FALLING</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:387</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00386">MOVEMENTFLAG_FALLING</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00387">MOVEMENTFLAG_FALLING</a>.</p>
 
 </div>
 </div>
@@ -378,19 +379,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  198</span>{</div>
-<div class="line"><span class="lineno">  199</span>    Looter-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>);</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
+<div class="line"><span class="lineno">  201</span>    Looter-&gt;AddUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>);</div>
 <div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  205</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  207</span>}</div>
+<div class="line"><span class="lineno">  203</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  207</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  208</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  209</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a></div><div class="ttdeci">@ UNIT_STATE_FLEEING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:180</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00180">UNIT_STATE_FLEEING</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00180">UNIT_STATE_FLEEING</a>.</p>
 
 </div>
 </div>
@@ -419,22 +420,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  250</span>{</div>
-<div class="line"><span class="lineno">  251</span>    <span class="comment">// Simulates standing on a descending transport or right after a vehicle exit where m_lastFallZ</span></div>
-<div class="line"><span class="lineno">  252</span>    <span class="comment">// is still above the player&#39;s Z without MOVEMENTFLAG_FALLING set.</span></div>
-<div class="line"><span class="lineno">  253</span>    Looter-&gt;SetFallInformation(100, 50.0f);</div>
-<div class="line"><span class="lineno">  254</span> </div>
-<div class="line"><span class="lineno">  255</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  252</span>{</div>
+<div class="line"><span class="lineno">  253</span>    <span class="comment">// Simulates standing on a descending transport or right after a vehicle exit where the stored fall height</span></div>
+<div class="line"><span class="lineno">  254</span>    <span class="comment">// is still above the player&#39;s Z without MOVEMENTFLAG_FALLING set.</span></div>
+<div class="line"><span class="lineno">  255</span>    Looter-&gt;GetMovementMgr().SetFallInformation(100, 50.0f);</div>
 <div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>    EXPECT_EQ(Looter-&gt;GetLootGUID(), <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  258</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
-<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  260</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc">LOOT_CORPSE</a>);</div>
-<div class="line"><span class="lineno">  261</span>}</div>
+<div class="line"><span class="lineno">  257</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(Looter-&gt;GetLootGUID(), <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  260</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc">LOOT_CORPSE</a>);</div>
+<div class="line"><span class="lineno">  263</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_ae2b3575d3c08cdf3eb5d3fe7c52ed0d9"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a></div><div class="ttdeci">LootType</div><div class="ttdef"><b>Definition</b> LootMgr.h:81</div></div>
 <div class="ttc" id="aLootMgr_8h_html_ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc">LOOT_CORPSE</a></div><div class="ttdeci">@ LOOT_CORPSE</div><div class="ttdef"><b>Definition</b> LootMgr.h:84</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00084">LOOT_CORPSE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00084">LOOT_CORPSE</a>.</p>
 
 </div>
 </div>
@@ -463,18 +464,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  185</span>{</div>
-<div class="line"><span class="lineno">  186</span>    Looter-&gt;m_mover = OtherUnit;</div>
-<div class="line"><span class="lineno">  187</span> </div>
-<div class="line"><span class="lineno">  188</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  187</span>{</div>
+<div class="line"><span class="lineno">  188</span>    Looter-&gt;m_mover = OtherUnit;</div>
 <div class="line"><span class="lineno">  189</span> </div>
-<div class="line"><span class="lineno">  190</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  191</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
-<div class="line"><span class="lineno">  192</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
-<div class="line"><span class="lineno">  193</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  194</span>}</div>
+<div class="line"><span class="lineno">  190</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_TRUE(LootOpenPacketCapture::Responses.empty());</div>
+<div class="line"><span class="lineno">  194</span>    ASSERT_EQ(LootOpenPacketCapture::Releases.size(), 1u);</div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_EQ(LootOpenPacketCapture::Releases[0], <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  196</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>.</p>
 
 </div>
 </div>
@@ -503,16 +504,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  265</span>{</div>
-<div class="line"><span class="lineno">  266</span>    SendOpenLoot();</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>    EXPECT_EQ(Looter-&gt;GetLootGUID(), <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  269</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
-<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  271</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc">LOOT_CORPSE</a>);</div>
-<div class="line"><span class="lineno">  272</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  267</span>{</div>
+<div class="line"><span class="lineno">  268</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(Looter-&gt;GetLootGUID(), <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  271</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
+<div class="line"><span class="lineno">  272</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  273</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9a4fb93e5840bc2bd7c622c78e52f4d8bc">LOOT_CORPSE</a>);</div>
+<div class="line"><span class="lineno">  274</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00120">Object::GetGUID()</a>, and <a class="el" href="../../#l00084">LOOT_CORPSE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00084">LOOT_CORPSE</a>.</p>
 
 </div>
 </div>
@@ -541,23 +542,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  145</span>{</div>
-<div class="line"><span class="lineno">  146</span>    Looter-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>    SendOpenLoot();</div>
+<div class="fragment"><div class="line"><span class="lineno">  147</span>{</div>
+<div class="line"><span class="lineno">  148</span>    Looter-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>);</div>
 <div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
-<div class="line"><span class="lineno">  151</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
-<div class="line"><span class="lineno">  152</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  153</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a>);</div>
-<div class="line"><span class="lineno">  154</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09addff70df944727fb7954fdefb27cf552">LOOT_ERROR_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  155</span>}</div>
+<div class="line"><span class="lineno">  150</span>    SendOpenLoot();</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>    EXPECT_TRUE(Looter-&gt;GetLootGUID().IsEmpty());</div>
+<div class="line"><span class="lineno">  153</span>    ASSERT_EQ(LootOpenPacketCapture::Responses.size(), 1u);</div>
+<div class="line"><span class="lineno">  154</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].LootGuid, <a class="code hl_class" href="../../d3/dc4/classCorpse.html">Corpse</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  155</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumeration" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9">LootType</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a>);</div>
+<div class="line"><span class="lineno">  156</span>    EXPECT_EQ(LootOpenPacketCapture::Responses[0].<a class="code hl_enumvalue" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="code hl_enumvalue" href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09addff70df944727fb7954fdefb27cf552">LOOT_ERROR_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  157</span>}</div>
 <div class="ttc" id="aLootMgr_8h_html_ab7512a72e6d0efa31dcc083eecea5a09addff70df944727fb7954fdefb27cf552"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ab7512a72e6d0efa31dcc083eecea5a09addff70df944727fb7954fdefb27cf552">LOOT_ERROR_STUNNED</a></div><div class="ttdeci">@ LOOT_ERROR_STUNNED</div><div class="ttdef"><b>Definition</b> LootMgr.h:105</div></div>
 <div class="ttc" id="aLootMgr_8h_html_ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51"><div class="ttname"><a href="../../d9/d84/LootMgr_8h.html#ae2b3575d3c08cdf3eb5d3fe7c52ed0d9ad97592cbb7e0db72dd7878100f080b51">LOOT_NONE</a></div><div class="ttdeci">@ LOOT_NONE</div><div class="ttdef"><b>Definition</b> LootMgr.h:82</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a></div><div class="ttdeci">@ UNIT_FLAG_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:276</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a></div><div class="ttdeci">@ UNIT_FLAG_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:277</div></div>
 <div class="ttc" id="acommon_2Configuration_2Config_8h_html_a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">ConfigSeverity::Error</a></div><div class="ttdeci">@ Error</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l00105">LOOT_ERROR_STUNNED</a>, <a class="el" href="../../#l00082">LOOT_NONE</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, and <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>.</p>
+<p class="reference">References <a class="el" href="../../dc/d25/common_2Configuration_2Config_8h.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd">Error</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00105">LOOT_ERROR_STUNNED</a>, <a class="el" href="../../#l00082">LOOT_NONE</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, and <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>.</p>
 
 </div>
 </div>
@@ -567,7 +568,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7e401295d0bf4bbcc69a1b7de0c2c765.html">Loot</a></li><li class="navelem"><a class="el" href="../../de/d92/LootOpenValidationTest_8cpp.html">LootOpenValidationTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

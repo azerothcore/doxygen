@@ -9,6 +9,8 @@ var dir_47dd4bd942ccc740eef16326f5a4c0e4 =
     [ "PlayerDefines.h", "d1/d98/PlayerDefines_8h.html", "d1/d98/PlayerDefines_8h" ],
     [ "PlayerGossip.cpp", "df/d55/PlayerGossip_8cpp.html", null ],
     [ "PlayerMisc.cpp", "d7/d8f/PlayerMisc_8cpp.html", null ],
+    [ "PlayerMovementMgr.cpp", "de/d5b/PlayerMovementMgr_8cpp.html", "de/d5b/PlayerMovementMgr_8cpp" ],
+    [ "PlayerMovementMgr.h", "dd/dd9/PlayerMovementMgr_8h.html", "dd/dd9/PlayerMovementMgr_8h" ],
     [ "PlayerQuest.cpp", "d7/dbf/PlayerQuest_8cpp.html", null ],
     [ "PlayerSettings.cpp", "d2/d2e/PlayerSettings_8cpp.html", "d2/d2e/PlayerSettings_8cpp" ],
     [ "PlayerSettings.h", "d6/d48/PlayerSettings_8h.html", "d6/d48/PlayerSettings_8h" ],

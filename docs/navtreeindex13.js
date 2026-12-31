@@ -1,5 +1,10 @@
 var NAVTREEINDEX13 =
 {
+"d0/d88/boss__hedrum_8cpp.html#a89d9028330c8dc18f9e316257103a7a3":[8,0,0,0,1,3,2,1,0,9,3],
+"d0/d88/structSpellRadiusEntry.html":[7,0,4606],
+"d0/d88/structSpellRadiusEntry.html#a74bb59afb808af45ceff6367468fca1e":[7,0,4606,3],
+"d0/d88/structSpellRadiusEntry.html#aa5db020808990dc98fc143e4a5e0d2b2":[7,0,4606,0],
+"d0/d88/structSpellRadiusEntry.html#ab82c1acb9309b17104958182d80b01d1":[7,0,4606,1],
 "d0/d88/structSpellRadiusEntry.html#acaee7da373b94a262e01d4bd3bea4f08":[7,0,4606,2],
 "d0/d89/boss__thorim_8cpp.html":[8,0,0,0,1,3,5,9,2,11],
 "d0/d89/boss__thorim_8cpp.html#a2118c2ec4fb8567bc0c56ce75f139369":[8,0,0,0,1,3,5,9,2,11,19],
@@ -244,10 +249,5 @@ var NAVTREEINDEX13 =
 "d0/d8c/classEnumUtils.html#a2fb6e6eec75d9cee896525c4e0242a48":[7,0,1071,135],
 "d0/d8c/classEnumUtils.html#a32730c3c4b62ab5f3c58f12b53894906":[7,0,1071,15],
 "d0/d8c/classEnumUtils.html#a33df3bb9277025d2b98a40b5d171782a":[7,0,1071,116],
-"d0/d8c/classEnumUtils.html#a34383c7ecf792da04a7feb40cb16f791":[7,0,1071,132],
-"d0/d8c/classEnumUtils.html#a380319f957ac6bec7d3a1ed171a2ef63":[7,0,1071,40],
-"d0/d8c/classEnumUtils.html#a3895c633d8889a2d7b0e193f4ac8d34d":[7,0,1071,112],
-"d0/d8c/classEnumUtils.html#a39ba8bd68d45dad73d73732a09dce0a5":[7,0,1071,54],
-"d0/d8c/classEnumUtils.html#a3b336e38137178aac15da2cea3eafc8f":[7,0,1071,12],
-"d0/d8c/classEnumUtils.html#a3c754a94ed43bedf0e249260fca0310b":[7,0,1071,21]
+"d0/d8c/classEnumUtils.html#a34383c7ecf792da04a7feb40cb16f791":[7,0,1071,132]
 };

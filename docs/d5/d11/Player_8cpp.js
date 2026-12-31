@@ -44,14 +44,7 @@ var Player_8cpp =
     [ "GetAnyFactionTemplateForFaction", "d5/d11/Player_8cpp.html#aaf34abebbe803c845754a0b3d9d408f4", null ],
     [ "IsRefundableVendorItem", "d5/d11/Player_8cpp.html#ac5468fb9661594e90395d36444dc7969", null ],
     [ "copseReclaimDelay", "d5/d11/Player_8cpp.html#abc12a88106c15ea8ca079d4ddcf9c620", null ],
-    [ "FALL_DIST_TOLERANCE", "d5/d11/Player_8cpp.html#a608826e28f0ce8115a83401a8b919cd7", null ],
-    [ "FALL_DMG_EQU_INTERCEPT", "d5/d11/Player_8cpp.html#ac63379cd87b9dfd031f82a5dd4d8678d", null ],
-    [ "FALL_DMG_EQU_SLOPE", "d5/d11/Player_8cpp.html#ad4d1960f0531122cdfa132782de41164", null ],
-    [ "FALL_TIME_TOLERANCE", "d5/d11/Player_8cpp.html#a3c9f30973167bd54730444e147b4ef3a", null ],
-    [ "MIN_FALL_DMG_DIST", "d5/d11/Player_8cpp.html#ac6348ab1205dfbd9510236ae4f14d02e", null ],
     [ "NPC_RISEN_ALLY", "d5/d11/Player_8cpp.html#a5b8b660c170fb9c01255d41c4fc08458", null ],
     [ "runeSlotTypes", "d5/d11/Player_8cpp.html#a3c9e0541a7758d9d6e543e883b89d62f", null ],
-    [ "SPELL_DIVINE_PROTECTION", "d5/d11/Player_8cpp.html#a1d068feb6f7e09d87a98c1eba867596e", null ],
-    [ "SPELL_DK_RAISE_ALLY", "d5/d11/Player_8cpp.html#a7c0e36197952a3c588e3e87a476a0ef9", null ],
-    [ "SPELL_GUST_OF_WIND", "d5/d11/Player_8cpp.html#a8f0bd87c555c2d2be08ec5d8d14bdfbd", null ]
+    [ "SPELL_DK_RAISE_ALLY", "d5/d11/Player_8cpp.html#a7c0e36197952a3c588e3e87a476a0ef9", null ]
 ];

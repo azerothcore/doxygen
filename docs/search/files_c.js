@@ -16,5 +16,6 @@ var searchData=
   ['npchandler_2eh_13',['NPCHandler.h',['../d5/d66/NPCHandler_8h.html',1,'']]],
   ['npcpackets_2ecpp_14',['NPCPackets.cpp',['../d3/d64/NPCPackets_8cpp.html',1,'']]],
   ['npcpackets_2eh_15',['NPCPackets.h',['../d4/d7e/NPCPackets_8h.html',1,'']]],
-  ['npcs_5fspecial_2ecpp_16',['npcs_special.cpp',['../db/dae/npcs__special_8cpp.html',1,'']]]
+  ['npcs_5fspecial_2ecpp_16',['npcs_special.cpp',['../db/dae/npcs__special_8cpp.html',1,'']]],
+  ['npctextquerytest_2ecpp_17',['NpcTextQueryTest.cpp',['../d3/dd6/NpcTextQueryTest_8cpp.html',1,'']]]
 ];

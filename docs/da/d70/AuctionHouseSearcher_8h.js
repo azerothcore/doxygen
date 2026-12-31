@@ -20,6 +20,7 @@ var AuctionHouseSearcher_8h =
     [ "AuctionHouseWorkerThread", "dc/d4a/classAuctionHouseWorkerThread.html", "dc/d4a/classAuctionHouseWorkerThread" ],
     [ "AuctionHouseSearcher", "d5/d7c/classAuctionHouseSearcher.html", "d5/d7c/classAuctionHouseSearcher" ],
     [ "AuctionHouseSearcher::PlayerPendingSearchCounts", "d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts.html", "d4/d08/structAuctionHouseSearcher_1_1PlayerPendingSearchCounts" ],
+    [ "AuctionPlayerReputations", "da/d70/AuctionHouseSearcher_8h.html#aa3d98ecdd0223b64722bb58928b04c17", null ],
     [ "AuctionPlayerSkills", "da/d70/AuctionHouseSearcher_8h.html#a1b900c09f81e1b28037da303e33bd597", null ],
     [ "AuctionPlayerSpells", "da/d70/AuctionHouseSearcher_8h.html#add0df1394d287b79672ebf01c59138c1", null ],
     [ "AuctionSortOrderVector", "da/d70/AuctionHouseSearcher_8h.html#afefbc3444cfffa5e2fe0ded42a20e407", null ],

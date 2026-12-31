@@ -112,16 +112,26 @@ $(document).ready(function(){initNavTree('d3/d53/LogoutCancelControlTest_8cpp.ht
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CharacterPackets.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MotionMaster.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MoveSpline.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TestCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">TestPlayer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Unit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">UnitDefines.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;gmock/gmock.h&gt;</code><br />
 <code>#include &lt;gtest/gtest.h&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -140,14 +150,28 @@ Functions</h2></td></tr>
 <tr class="separator:a14ee6a7d96bf3e3ddf0285e739754035"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f5c84fe6faae30ece7deabbd47b0877" id="r_a6f5c84fe6faae30ece7deabbd47b0877"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a6f5c84fe6faae30ece7deabbd47b0877">TEST_F</a> (LogoutCancelControlTest, StunEndingDuringLogoutKeepsLogoutHoldUntilCancel)</td></tr>
 <tr class="separator:a6f5c84fe6faae30ece7deabbd47b0877"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae937ebd4265e80b517584696969cb750" id="r_ae937ebd4265e80b517584696969cb750"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#ae937ebd4265e80b517584696969cb750">TEST_F</a> (LogoutCancelControlTest, CancelAfterControlLossBeforeRequestDoesNotUndoUnsetHold)</td></tr>
-<tr class="separator:ae937ebd4265e80b517584696969cb750"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f95ac030e51c670ac0d35a485dd398d" id="r_a6f95ac030e51c670ac0d35a485dd398d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a6f95ac030e51c670ac0d35a485dd398d">TEST_F</a> (LogoutCancelControlTest, LogoutWhileRootedHoldsPlayerUntilCancelAndKeepsStandState)</td></tr>
+<tr class="separator:a6f95ac030e51c670ac0d35a485dd398d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a697dade322b0e146efa75bcd82a849a7" id="r_a697dade322b0e146efa75bcd82a849a7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a697dade322b0e146efa75bcd82a849a7">TEST_F</a> (LogoutCancelControlTest, LogoutWhileStunnedHoldsPlayerAfterStunEndsAndKeepsRealStunOnCancel)</td></tr>
+<tr class="separator:a697dade322b0e146efa75bcd82a849a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9000392a684c92edac561ac8ff2b5a74" id="r_a9000392a684c92edac561ac8ff2b5a74"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a9000392a684c92edac561ac8ff2b5a74">TEST_F</a> (LogoutCancelControlTest, LogoutWhileConfusedStopsMovementAndResendsForceRootWhenConfuseEnds)</td></tr>
+<tr class="separator:a9000392a684c92edac561ac8ff2b5a74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc9570dbb766d79ddff110cfd459a456" id="r_abc9570dbb766d79ddff110cfd459a456"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#abc9570dbb766d79ddff110cfd459a456">TEST_F</a> (LogoutCancelControlTest, CancelLogoutWhileConfusedResumesConfusedMovement)</td></tr>
+<tr class="separator:abc9570dbb766d79ddff110cfd459a456"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8df9709a3a2ead880b70249765604aab" id="r_a8df9709a3a2ead880b70249765604aab"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a8df9709a3a2ead880b70249765604aab">TEST_F</a> (LogoutCancelControlTest, LogoutWhileFearedStopsMovementAndResendsForceRootWhenFearEnds)</td></tr>
+<tr class="separator:a8df9709a3a2ead880b70249765604aab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5ee1af2473d09e7a0563db02fb0c7a3" id="r_af5ee1af2473d09e7a0563db02fb0c7a3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#af5ee1af2473d09e7a0563db02fb0c7a3">TEST_F</a> (LogoutCancelControlTest, SecondRefusedLogoutRequestReleasesLogoutHoldWithoutClearingRealRoot)</td></tr>
+<tr class="separator:af5ee1af2473d09e7a0563db02fb0c7a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a796c68a7d079bd3e0a57290a0dc31afb" id="r_a796c68a7d079bd3e0a57290a0dc31afb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#a796c68a7d079bd3e0a57290a0dc31afb">TEST_F</a> (LogoutCancelControlTest, SecondAcceptedLogoutRequestDoesNotSendDuplicateRoot)</td></tr>
+<tr class="separator:a796c68a7d079bd3e0a57290a0dc31afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5aa85859e17eebd14407a0fea87bb01" id="r_af5aa85859e17eebd14407a0fea87bb01"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#af5aa85859e17eebd14407a0fea87bb01">TEST_F</a> (LogoutCancelControlTest, ResurrectionDuringLogoutKeepsLogoutRootUntilCancel)</td></tr>
 <tr class="separator:af5aa85859e17eebd14407a0fea87bb01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9b4682c7555febe399e7b5858688ae2" id="r_aa9b4682c7555febe399e7b5858688ae2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html#aa9b4682c7555febe399e7b5858688ae2">TEST_F</a> (LogoutCancelControlTest, AfkLogoutWithoutAreaEntryDoesNotTreatPositionAsSanctuary)</td></tr>
+<tr class="separator:aa9b4682c7555febe399e7b5858688ae2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="ae937ebd4265e80b517584696969cb750" name="ae937ebd4265e80b517584696969cb750"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae937ebd4265e80b517584696969cb750">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+<a id="aa9b4682c7555febe399e7b5858688ae2" name="aa9b4682c7555febe399e7b5858688ae2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9b4682c7555febe399e7b5858688ae2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161,7 +185,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">CancelAfterControlLossBeforeRequestDoesNotUndoUnsetHold&#160;</td>
+          <td class="paramtype">AfkLogoutWithoutAreaEntryDoesNotTreatPositionAsSanctuary&#160;</td>
           <td class="paramname">&#160;</td>
         </tr>
         <tr>
@@ -171,39 +195,105 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  233</span>{</div>
-<div class="line"><span class="lineno">  234</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
-<div class="line"><span class="lineno">  235</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  236</span> </div>
-<div class="line"><span class="lineno">  237</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  238</span>    ASSERT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  239</span>    ASSERT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  240</span> </div>
-<div class="line"><span class="lineno">  241</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  242</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  245</span> </div>
-<div class="line"><span class="lineno">  246</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
-<div class="line"><span class="lineno">  247</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  248</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
-<div class="line"><span class="lineno">  249</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SLEEP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:38</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a></div><div class="ttdeci">@ UNIT_STATE_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:183</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  560</span>{</div>
+<div class="line"><span class="lineno">  561</span>    ON_CALL(*GetWorldMock(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ac4e4d75dab4c65c2643aea4b2c9f1437">CONFIG_AFK_PREVENT_LOGOUT</a>)).WillByDefault(Return(1u));</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;SetZoneAndAreaForTest(0, 0);</div>
+<div class="line"><span class="lineno">  563</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a190ebc08c3d5bc837ea312c7901db505">SetPlayerFlag</a>(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8de0423ce1a8d2ebbbb183eadd16395c">PLAYER_FLAGS_AFK</a>);</div>
+<div class="line"><span class="lineno">  564</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  565</span> </div>
+<div class="line"><span class="lineno">  566</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  567</span> </div>
+<div class="line"><span class="lineno">  568</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d16c2f4e0859a0e24b1ee1f9cd9ad9e">SMSG_LOGOUT_RESPONSE</a>));</div>
+<div class="line"><span class="lineno">  569</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  570</span>}</div>
+<div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda8de0423ce1a8d2ebbbb183eadd16395c"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda8de0423ce1a8d2ebbbb183eadd16395c">PLAYER_FLAGS_AFK</a></div><div class="ttdeci">@ PLAYER_FLAGS_AFK</div><div class="ttdef"><b>Definition</b> Player.h:470</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a></div><div class="ttdeci">@ UNIT_STATE_LOGOUT_TIMER</div><div class="ttdef"><b>Definition</b> UnitDefines.h:205</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a></div><div class="ttdeci">@ UNIT_FLAG_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:276</div></div>
-<div class="ttc" id="aclassUnit_html_a828f4fc42209162a104a10d1f70838d4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">Unit::SetControlled</a></div><div class="ttdeci">void SetControlled(bool apply, UnitState state, Unit *source=nullptr, bool isFear=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:15193</div></div>
-<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13974</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a></div><div class="ttdeci">@ SMSG_FORCE_MOVE_UNROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:264</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a></div><div class="ttdeci">@ SMSG_LOGOUT_CANCEL_ACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:109</div></div>
+<div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9ac4e4d75dab4c65c2643aea4b2c9f1437"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ac4e4d75dab4c65c2643aea4b2c9f1437">CONFIG_AFK_PREVENT_LOGOUT</a></div><div class="ttdeci">@ CONFIG_AFK_PREVENT_LOGOUT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:365</div></div>
+<div class="ttc" id="aclassPlayer_html_a190ebc08c3d5bc837ea312c7901db505"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a190ebc08c3d5bc837ea312c7901db505">Player::SetPlayerFlag</a></div><div class="ttdeci">void SetPlayerFlag(PlayerFlags flags)</div><div class="ttdef"><b>Definition</b> Player.h:1093</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba5d16c2f4e0859a0e24b1ee1f9cd9ad9e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d16c2f4e0859a0e24b1ee1f9cd9ad9e">SMSG_LOGOUT_RESPONSE</a></div><div class="ttdeci">@ SMSG_LOGOUT_RESPONSE</div><div class="ttdef"><b>Definition</b> Opcodes.h:106</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a86236181ddfead8560067378e385f244"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer(Map const *, ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:244</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l15193">Unit::SetControlled()</a>, <a class="el" href="../../#l13974">Unit::SetStandState()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00038">UNIT_STAND_STATE_SLEEP</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00365">CONFIG_AFK_PREVENT_LOGOUT</a>, <a class="el" href="../../#l00470">PLAYER_FLAGS_AFK</a>, <a class="el" href="../../#l01093">Player::SetPlayerFlag()</a>, <a class="el" href="../../#l00106">SMSG_LOGOUT_RESPONSE</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
+
+</div>
+</div>
+<a id="abc9570dbb766d79ddff110cfd459a456" name="abc9570dbb766d79ddff110cfd459a456"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc9570dbb766d79ddff110cfd459a456">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CancelLogoutWhileConfusedResumesConfusedMovement&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  405</span>{</div>
+<div class="line"><span class="lineno">  406</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  407</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  408</span> </div>
+<div class="line"><span class="lineno">  409</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  410</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  411</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  414</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1);</div>
+<div class="line"><span class="lineno">  415</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1500);</div>
+<div class="line"><span class="lineno">  416</span> </div>
+<div class="line"><span class="lineno">  417</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  418</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba55d9584e586269878559b3e4b961bfe9">SMSG_MONSTER_MOVE</a>));</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  421</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  424</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9">SMSG_SPLINE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  425</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  426</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  427</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  428</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  429</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  430</span> </div>
+<div class="line"><span class="lineno">  431</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  432</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1);</div>
+<div class="line"><span class="lineno">  433</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1500);</div>
+<div class="line"><span class="lineno">  434</span> </div>
+<div class="line"><span class="lineno">  435</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba55d9584e586269878559b3e4b961bfe9">SMSG_MONSTER_MOVE</a>));</div>
+<div class="line"><span class="lineno">  436</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  437</span> </div>
+<div class="line"><span class="lineno">  438</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  439</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:386</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a></div><div class="ttdeci">@ UNIT_STATE_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:184</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a></div><div class="ttdeci">@ UNIT_FLAG_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:277</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a></div><div class="ttdeci">@ UNIT_FLAG_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:281</div></div>
+<div class="ttc" id="aclassMotionMaster_html_a0eb43defb09bc8e3ff619cfa83ee96fa"><div class="ttname"><a href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">MotionMaster::UpdateMotion</a></div><div class="ttdeci">void UpdateMotion(uint32 diff)</div><div class="ttdef"><b>Definition</b> MotionMaster.cpp:108</div></div>
+<div class="ttc" id="aclassUnit_html_a4a04a3f22c3b0d6f4933993ac0cc7aa4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">Unit::GetMotionMaster</a></div><div class="ttdeci">MotionMaster * GetMotionMaster()</div><div class="ttdef"><b>Definition</b> Unit.h:1844</div></div>
+<div class="ttc" id="aclassUnit_html_a828f4fc42209162a104a10d1f70838d4"><div class="ttname"><a href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">Unit::SetControlled</a></div><div class="ttdeci">void SetControlled(bool apply, UnitState state, Unit *source=nullptr, bool isFear=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:15202</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba55d9584e586269878559b3e4b961bfe9"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba55d9584e586269878559b3e4b961bfe9">SMSG_MONSTER_MOVE</a></div><div class="ttdeci">@ SMSG_MONSTER_MOVE</div><div class="ttdef"><b>Definition</b> Opcodes.h:251</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9">SMSG_SPLINE_MOVE_UNROOT</a></div><div class="ttdeci">@ SMSG_SPLINE_MOVE_UNROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:802</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a></div><div class="ttdeci">@ SMSG_LOGOUT_CANCEL_ACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:109</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01844">Unit::GetMotionMaster()</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00251">SMSG_MONSTER_MOVE</a>, <a class="el" href="../../#l00802">SMSG_SPLINE_MOVE_UNROOT</a>, <a class="el" href="../../#l00281">UNIT_FLAG_CONFUSED</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00108">MotionMaster::UpdateMotion()</a>.</p>
 
 </div>
 </div>
 <a id="a7d8dda0e88bae51ca5ac77546e875f2c" name="a7d8dda0e88bae51ca5ac77546e875f2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d8dda0e88bae51ca5ac77546e875f2c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d8dda0e88bae51ca5ac77546e875f2c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -227,41 +317,37 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{</div>
-<div class="line"><span class="lineno">  167</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  168</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  169</span> </div>
-<div class="line"><span class="lineno">  170</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">AddUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
-<div class="line"><span class="lineno">  171</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">SetUnitFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>);</div>
-<div class="line"><span class="lineno">  172</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d2a3d05cd1a2d041a021ef5ce0a560c">AddUnitMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>);</div>
-<div class="line"><span class="lineno">  173</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  174</span> </div>
-<div class="line"><span class="lineno">  175</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  176</span> </div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
-<div class="line"><span class="lineno">  178</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  179</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
-<div class="line"><span class="lineno">  181</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>));</div>
-<div class="line"><span class="lineno">  182</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>));</div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9">SMSG_SPLINE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  185</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:385</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  209</span>{</div>
+<div class="line"><span class="lineno">  210</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  211</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">AddUnitState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  214</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">SetUnitFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  215</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d2a3d05cd1a2d041a021ef5ce0a560c">AddUnitMovementFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>);</div>
+<div class="line"><span class="lineno">  216</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  224</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  225</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  226</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9">SMSG_SPLINE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  228</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a></div><div class="ttdeci">@ UNIT_STAND_STATE_STAND</div><div class="ttdef"><b>Definition</b> UnitDefines.h:35</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a></div><div class="ttdeci">@ UNIT_STATE_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:184</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a></div><div class="ttdeci">@ UNIT_FLAG_CONFUSED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:280</div></div>
 <div class="ttc" id="aclassUnit_html_a752f5f516257bfdf139098c29a55c466"><div class="ttname"><a href="../../df/dd9/classUnit.html#a752f5f516257bfdf139098c29a55c466">Unit::AddUnitState</a></div><div class="ttdeci">void AddUnitState(uint32 f)</div><div class="ttdef"><b>Definition</b> Unit.h:772</div></div>
 <div class="ttc" id="aclassUnit_html_a8d2a3d05cd1a2d041a021ef5ce0a560c"><div class="ttname"><a href="../../df/dd9/classUnit.html#a8d2a3d05cd1a2d041a021ef5ce0a560c">Unit::AddUnitMovementFlag</a></div><div class="ttdeci">void AddUnitMovementFlag(uint32 f)</div><div class="ttdef"><b>Definition</b> Unit.h:809</div></div>
 <div class="ttc" id="aclassUnit_html_ad9f2d48b20f62e17abf5c1892cebe296"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">Unit::SetUnitFlag</a></div><div class="ttdeci">void SetUnitFlag(UnitFlags flags)</div><div class="ttdoc">UnitFlags available in UnitDefines.h.</div><div class="ttdef"><b>Definition</b> Unit.h:785</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baaa44bcf6bd4431df6ec76120b9134ac9">SMSG_SPLINE_MOVE_UNROOT</a></div><div class="ttdeci">@ SMSG_SPLINE_MOVE_UNROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:802</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00809">Unit::AddUnitMovementFlag()</a>, <a class="el" href="../../#l00772">Unit::AddUnitState()</a>, <a class="el" href="../../#l00385">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00802">SMSG_SPLINE_MOVE_UNROOT</a>, <a class="el" href="../../#l00280">UNIT_FLAG_CONFUSED</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00809">Unit::AddUnitMovementFlag()</a>, <a class="el" href="../../#l00772">Unit::AddUnitState()</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00802">SMSG_SPLINE_MOVE_UNROOT</a>, <a class="el" href="../../#l00281">UNIT_FLAG_CONFUSED</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
 
 </div>
 </div>
 <a id="ab1acf10b7a340e6cbddc52ad4fe48f98" name="ab1acf10b7a340e6cbddc52ad4fe48f98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab1acf10b7a340e6cbddc52ad4fe48f98">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1acf10b7a340e6cbddc52ad4fe48f98">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -285,38 +371,40 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
-<div class="line"><span class="lineno">  117</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  118</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  119</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  120</span>    ASSERT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
-<div class="line"><span class="lineno">  121</span> </div>
-<div class="line"><span class="lineno">  122</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  123</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  124</span> </div>
-<div class="line"><span class="lineno">  125</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  126</span> </div>
-<div class="line"><span class="lineno">  127</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
-<div class="line"><span class="lineno">  128</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  129</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  130</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
-<div class="line"><span class="lineno">  131</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
-<div class="line"><span class="lineno">  132</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  133</span> </div>
-<div class="line"><span class="lineno">  134</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  135</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  136</span> </div>
-<div class="line"><span class="lineno">  137</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
-<div class="line"><span class="lineno">  138</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  139</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
+<div class="line"><span class="lineno">  160</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  161</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  162</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  163</span>    ASSERT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  166</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  171</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  173</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  174</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  175</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  176</span> </div>
+<div class="line"><span class="lineno">  177</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  178</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  181</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  182</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SIT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:36</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a></div><div class="ttdeci">@ UNIT_STATE_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:183</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a></div><div class="ttdeci">@ SMSG_FORCE_MOVE_UNROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:264</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l15193">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
 
 </div>
 </div>
 <a id="aa7e49446e3a1840a2036f5a502defe4e" name="aa7e49446e3a1840a2036f5a502defe4e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa7e49446e3a1840a2036f5a502defe4e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7e49446e3a1840a2036f5a502defe4e">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -340,36 +428,346 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  142</span>{</div>
-<div class="line"><span class="lineno">  143</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  144</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  145</span> </div>
-<div class="line"><span class="lineno">  146</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  147</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  148</span> </div>
-<div class="line"><span class="lineno">  149</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
-<div class="line"><span class="lineno">  152</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  153</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  154</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  155</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  158</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  161</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  162</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  163</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  185</span>{</div>
+<div class="line"><span class="lineno">  186</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  187</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  188</span> </div>
+<div class="line"><span class="lineno">  189</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  190</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  193</span> </div>
+<div class="line"><span class="lineno">  194</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  206</span>}</div>
 <div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a></div><div class="ttdeci">@ UNIT_STATE_STUNNED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:176</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l15193">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
+
+</div>
+</div>
+<a id="a9000392a684c92edac561ac8ff2b5a74" name="a9000392a684c92edac561ac8ff2b5a74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9000392a684c92edac561ac8ff2b5a74">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LogoutWhileConfusedStopsMovementAndResendsForceRootWhenConfuseEnds&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  349</span>{</div>
+<div class="line"><span class="lineno">  350</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  351</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  354</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  355</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  356</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  357</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac73e22b4bfc0699f26930c45d9f38ce9">SMSG_SPLINE_MOVE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  358</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  359</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1);</div>
+<div class="line"><span class="lineno">  363</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(1500);</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  366</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba55d9584e586269878559b3e4b961bfe9">SMSG_MONSTER_MOVE</a>));</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  369</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  372</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a889affbf3beefd9704c68058b2bc79e3">UNIT_FLAG_CONFUSED</a>));</div>
+<div class="line"><span class="lineno">  373</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  374</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  375</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_EQ(LogoutCancelPacketCapture::CountOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a>), 1u);</div>
+<div class="line"><span class="lineno">  377</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  378</span> </div>
+<div class="line"><span class="lineno">  379</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  380</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  383</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  384</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  385</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  386</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>    <span class="comment">// When a real root is already active, ending confuse must not send a second force root.</span></div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  390</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  391</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  392</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  393</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  394</span> </div>
+<div class="line"><span class="lineno">  395</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a3d7431ccd5efc9f24766e69bf19845c0">UNIT_STATE_CONFUSED</a>);</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  398</span>    EXPECT_EQ(LogoutCancelPacketCapture::CountOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a>), 1u);</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  401</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  402</span>}</div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a></div><div class="ttdeci">@ SMSG_FORCE_MOVE_ROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:262</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac73e22b4bfc0699f26930c45d9f38ce9"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac73e22b4bfc0699f26930c45d9f38ce9">SMSG_SPLINE_MOVE_ROOT</a></div><div class="ttdeci">@ SMSG_SPLINE_MOVE_ROOT</div><div class="ttdef"><b>Definition</b> Opcodes.h:824</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01844">Unit::GetMotionMaster()</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00262">SMSG_FORCE_MOVE_ROOT</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00251">SMSG_MONSTER_MOVE</a>, <a class="el" href="../../#l00824">SMSG_SPLINE_MOVE_ROOT</a>, <a class="el" href="../../#l00281">UNIT_FLAG_CONFUSED</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00184">UNIT_STATE_CONFUSED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>, and <a class="el" href="../../#l00108">MotionMaster::UpdateMotion()</a>.</p>
+
+</div>
+</div>
+<a id="a8df9709a3a2ead880b70249765604aab" name="a8df9709a3a2ead880b70249765604aab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8df9709a3a2ead880b70249765604aab">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LogoutWhileFearedStopsMovementAndResendsForceRootWhenFearEnds&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  442</span>{</div>
+<div class="line"><span class="lineno">  443</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* enemy = CreateTestCreature(2, 12345, <a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a>);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  446</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  447</span> </div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>, enemy, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  449</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a4a04a3f22c3b0d6f4933993ac0cc7aa4">GetMotionMaster</a>()-&gt;<a class="code hl_function" href="../../de/d3b/classMotionMaster.html#a0eb43defb09bc8e3ff619cfa83ee96fa">UpdateMotion</a>(500);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>));</div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a4217997c11a5daccaaf524f1ab049a40">UNIT_STATE_FLEEING_MOVE</a>));</div>
+<div class="line"><span class="lineno">  453</span> </div>
+<div class="line"><span class="lineno">  454</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  455</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>);</div>
+<div class="line"><span class="lineno">  456</span> </div>
+<div class="line"><span class="lineno">  457</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>));</div>
+<div class="line"><span class="lineno">  458</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a8ad2e62c7207250ee894d9a30d6bf130">UNIT_FLAG_FLEEING</a>));</div>
+<div class="line"><span class="lineno">  459</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  460</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  461</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  462</span>    EXPECT_EQ(LogoutCancelPacketCapture::CountOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a>), 1u);</div>
+<div class="line"><span class="lineno">  463</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  464</span> </div>
+<div class="line"><span class="lineno">  465</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  466</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  467</span> </div>
+<div class="line"><span class="lineno">  468</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  469</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  470</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  471</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>, enemy, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  474</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  475</span> </div>
+<div class="line"><span class="lineno">  476</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  477</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  478</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  479</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  480</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac73e22b4bfc0699f26930c45d9f38ce9">SMSG_SPLINE_MOVE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  483</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a>);</div>
+<div class="line"><span class="lineno">  484</span> </div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  487</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(LogoutCancelPacketCapture::CountOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a>), 1u);</div>
+<div class="line"><span class="lineno">  489</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  490</span> </div>
+<div class="line"><span class="lineno">  491</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  492</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  495</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  496</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  497</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  498</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  499</span>}</div>
+<div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:39</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544a4217997c11a5daccaaf524f1ab049a40"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a4217997c11a5daccaaf524f1ab049a40">UNIT_STATE_FLEEING_MOVE</a></div><div class="ttdeci">@ UNIT_STATE_FLEEING_MOVE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:197</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544ab254220382db03ed44e6cea86ad4c87d">UNIT_STATE_FLEEING</a></div><div class="ttdeci">@ UNIT_STATE_FLEEING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:180</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a8ad2e62c7207250ee894d9a30d6bf130"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a8ad2e62c7207250ee894d9a30d6bf130">UNIT_FLAG_FLEEING</a></div><div class="ttdeci">@ UNIT_FLAG_FLEEING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:282</div></div>
+<div class="ttc" id="aclassTestCreature_html"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html">TestCreature</a></div><div class="ttdef"><b>Definition</b> TestCreature.h:36</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l01844">Unit::GetMotionMaster()</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00262">SMSG_FORCE_MOVE_ROOT</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00824">SMSG_SPLINE_MOVE_ROOT</a>, <a class="el" href="../../#l00039">TEST_FACTION_HOSTILE_TO_ALL</a>, <a class="el" href="../../#l00282">UNIT_FLAG_FLEEING</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00180">UNIT_STATE_FLEEING</a>, <a class="el" href="../../#l00197">UNIT_STATE_FLEEING_MOVE</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00108">MotionMaster::UpdateMotion()</a>.</p>
+
+</div>
+</div>
+<a id="a6f95ac030e51c670ac0d35a485dd398d" name="a6f95ac030e51c670ac0d35a485dd398d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f95ac030e51c670ac0d35a485dd398d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LogoutWhileRootedHoldsPlayerUntilCancelAndKeepsStandState&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  276</span>{</div>
+<div class="line"><span class="lineno">  277</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
+<div class="line"><span class="lineno">  278</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  279</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  280</span> </div>
+<div class="line"><span class="lineno">  281</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  282</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  283</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  284</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  287</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  290</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  291</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  293</span> </div>
+<div class="line"><span class="lineno">  294</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  295</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  296</span> </div>
+<div class="line"><span class="lineno">  297</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad78ec4c767fa8da9947555d9732c3b27">SMSG_LOGOUT_CANCEL_ACK</a>));</div>
+<div class="line"><span class="lineno">  298</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  299</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  300</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  301</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
+<div class="line"><span class="lineno">  302</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SLEEP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:38</div></div>
+<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13986</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l13986">Unit::SetStandState()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00109">SMSG_LOGOUT_CANCEL_ACK</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00038">UNIT_STAND_STATE_SLEEP</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+
+</div>
+</div>
+<a id="a697dade322b0e146efa75bcd82a849a7" name="a697dade322b0e146efa75bcd82a849a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a697dade322b0e146efa75bcd82a849a7">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LogoutWhileStunnedHoldsPlayerAfterStunEndsAndKeepsRealStunOnCancel&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  305</span>{</div>
+<div class="line"><span class="lineno">  306</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  307</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  310</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  311</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  312</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  315</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  316</span> </div>
+<div class="line"><span class="lineno">  317</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  318</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  319</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  323</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  324</span> </div>
+<div class="line"><span class="lineno">  325</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  326</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  327</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  330</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  331</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  332</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  333</span> </div>
+<div class="line"><span class="lineno">  334</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  335</span> </div>
+<div class="line"><span class="lineno">  336</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  337</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  338</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  339</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  340</span> </div>
+<div class="line"><span class="lineno">  341</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  342</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  343</span> </div>
+<div class="line"><span class="lineno">  344</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  345</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  346</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
 
 </div>
 </div>
 <a id="af5aa85859e17eebd14407a0fea87bb01" name="af5aa85859e17eebd14407a0fea87bb01"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af5aa85859e17eebd14407a0fea87bb01">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af5aa85859e17eebd14407a0fea87bb01">&#9670;&#160;</a></span>TEST_F() <span class="overload">[10/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -393,31 +791,31 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  252</span>{</div>
-<div class="line"><span class="lineno">  253</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac8736ef8f8d17239d5fd4f1c65f08c0e">setDeathState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a>);</div>
-<div class="line"><span class="lineno">  254</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  255</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  256</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  257</span> </div>
-<div class="line"><span class="lineno">  258</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">ResurrectPlayer</a>(1.0f);</div>
-<div class="line"><span class="lineno">  259</span> </div>
-<div class="line"><span class="lineno">  260</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  261</span> </div>
-<div class="line"><span class="lineno">  262</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  263</span> </div>
-<div class="line"><span class="lineno">  264</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
-<div class="line"><span class="lineno">  265</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  266</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  543</span>{</div>
+<div class="line"><span class="lineno">  544</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ac8736ef8f8d17239d5fd4f1c65f08c0e">setDeathState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a>);</div>
+<div class="line"><span class="lineno">  545</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  546</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  547</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  548</span> </div>
+<div class="line"><span class="lineno">  549</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">ResurrectPlayer</a>(1.0f);</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  552</span> </div>
+<div class="line"><span class="lineno">  553</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  556</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  557</span>}</div>
 <div class="ttc" id="aUnit_8h_html_a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">DeathState::Dead</a></div><div class="ttdeci">@ Dead</div></div>
-<div class="ttc" id="aclassPlayer_html_ac8736ef8f8d17239d5fd4f1c65f08c0e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac8736ef8f8d17239d5fd4f1c65f08c0e">Player::setDeathState</a></div><div class="ttdeci">void setDeathState(DeathState s, bool despawn=false) override</div><div class="ttdef"><b>Definition</b> Player.cpp:1204</div></div>
-<div class="ttc" id="aclassPlayer_html_aff2959bc21fe557dbcc0fbf17ebb4e14"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">Player::ResurrectPlayer</a></div><div class="ttdeci">void ResurrectPlayer(float restore_percent, bool applySickness=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:4705</div></div>
+<div class="ttc" id="aclassPlayer_html_ac8736ef8f8d17239d5fd4f1c65f08c0e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ac8736ef8f8d17239d5fd4f1c65f08c0e">Player::setDeathState</a></div><div class="ttdeci">void setDeathState(DeathState s, bool despawn=false) override</div><div class="ttdef"><b>Definition</b> Player.cpp:1171</div></div>
+<div class="ttc" id="aclassPlayer_html_aff2959bc21fe557dbcc0fbf17ebb4e14"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aff2959bc21fe557dbcc0fbf17ebb4e14">Player::ResurrectPlayer</a></div><div class="ttdeci">void ResurrectPlayer(float restore_percent, bool applySickness=false)</div><div class="ttdef"><b>Definition</b> Player.cpp:4366</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">Dead</a>, <a class="el" href="../../#l04705">Player::ResurrectPlayer()</a>, <a class="el" href="../../#l01204">Player::setDeathState()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
+<p class="reference">References <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a183b62c7f067711f9c5a54913c054617">Dead</a>, <a class="el" href="../../#l04366">Player::ResurrectPlayer()</a>, <a class="el" href="../../#l01171">Player::setDeathState()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
 
 </div>
 </div>
 <a id="a14ee6a7d96bf3e3ddf0285e739754035" name="a14ee6a7d96bf3e3ddf0285e739754035"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a14ee6a7d96bf3e3ddf0285e739754035">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a14ee6a7d96bf3e3ddf0285e739754035">&#9670;&#160;</a></span>TEST_F() <span class="overload">[11/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -441,34 +839,132 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
-<div class="line"><span class="lineno">  189</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  190</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  191</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  192</span> </div>
-<div class="line"><span class="lineno">  193</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
-<div class="line"><span class="lineno">  194</span> </div>
-<div class="line"><span class="lineno">  195</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  198</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  201</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
-<div class="line"><span class="lineno">  207</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  208</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
+<div class="line"><span class="lineno">  232</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  234</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  239</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  240</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  241</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  242</span> </div>
+<div class="line"><span class="lineno">  243</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  244</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  245</span> </div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  248</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  249</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  250</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  251</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l15193">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
+
+</div>
+</div>
+<a id="a796c68a7d079bd3e0a57290a0dc31afb" name="a796c68a7d079bd3e0a57290a0dc31afb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a796c68a7d079bd3e0a57290a0dc31afb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[12/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SecondAcceptedLogoutRequestDoesNotSendDuplicateRoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  529</span>{</div>
+<div class="line"><span class="lineno">  530</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  531</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  532</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  533</span> </div>
+<div class="line"><span class="lineno">  534</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  535</span> </div>
+<div class="line"><span class="lineno">  536</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d16c2f4e0859a0e24b1ee1f9cd9ad9e">SMSG_LOGOUT_RESPONSE</a>));</div>
+<div class="line"><span class="lineno">  537</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  538</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  539</span>    EXPECT_EQ(LogoutCancelPacketCapture::CountOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba69709cebe9a34b7ea842279828a389a0">SMSG_FORCE_MOVE_ROOT</a>), 0u);</div>
+<div class="line"><span class="lineno">  540</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00262">SMSG_FORCE_MOVE_ROOT</a>, <a class="el" href="../../#l00106">SMSG_LOGOUT_RESPONSE</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, and <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>.</p>
+
+</div>
+</div>
+<a id="af5ee1af2473d09e7a0563db02fb0c7a3" name="af5ee1af2473d09e7a0563db02fb0c7a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5ee1af2473d09e7a0563db02fb0c7a3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[13/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">LogoutCancelControlTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SecondRefusedLogoutRequestReleasesLogoutHoldWithoutClearingRealRoot&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  502</span>{</div>
+<div class="line"><span class="lineno">  503</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  504</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  505</span>    ASSERT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  506</span>    ASSERT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
+<div class="line"><span class="lineno">  507</span> </div>
+<div class="line"><span class="lineno">  508</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  509</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">SetUnitFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  510</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  511</span> </div>
+<div class="line"><span class="lineno">  512</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  513</span> </div>
+<div class="line"><span class="lineno">  514</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5d16c2f4e0859a0e24b1ee1f9cd9ad9e">SMSG_LOGOUT_RESPONSE</a>));</div>
+<div class="line"><span class="lineno">  515</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  516</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  517</span>    EXPECT_EQ(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;getStandState(), <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1ae36b6864d89399e04b14123d3194e224">UNIT_STAND_STATE_STAND</a>);</div>
+<div class="line"><span class="lineno">  518</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  519</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  520</span> </div>
+<div class="line"><span class="lineno">  521</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  522</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>);</div>
+<div class="line"><span class="lineno">  523</span> </div>
+<div class="line"><span class="lineno">  524</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544a50d4f70d273dc4674d4f56fcab462a14">UNIT_STATE_ROOT</a>));</div>
+<div class="line"><span class="lineno">  525</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  526</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a></div><div class="ttdeci">@ UNIT_FLAG_IN_COMBAT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:278</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00106">SMSG_LOGOUT_RESPONSE</a>, <a class="el" href="../../#l00278">UNIT_FLAG_IN_COMBAT</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00035">UNIT_STAND_STATE_STAND</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00183">UNIT_STATE_ROOT</a>.</p>
 
 </div>
 </div>
 <a id="a6f5c84fe6faae30ece7deabbd47b0877" name="a6f5c84fe6faae30ece7deabbd47b0877"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f5c84fe6faae30ece7deabbd47b0877">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f5c84fe6faae30ece7deabbd47b0877">&#9670;&#160;</a></span>TEST_F() <span class="overload">[14/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -492,28 +988,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  211</span>{</div>
-<div class="line"><span class="lineno">  212</span>    RequestLogout();</div>
-<div class="line"><span class="lineno">  213</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  214</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  219</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>    LogoutCancelPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  224</span>    CancelLogout();</div>
-<div class="line"><span class="lineno">  225</span> </div>
-<div class="line"><span class="lineno">  226</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
-<div class="line"><span class="lineno">  227</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
-<div class="line"><span class="lineno">  228</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
-<div class="line"><span class="lineno">  229</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
-<div class="line"><span class="lineno">  230</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  254</span>{</div>
+<div class="line"><span class="lineno">  255</span>    RequestLogout();</div>
+<div class="line"><span class="lineno">  256</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  257</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    <a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a828f4fc42209162a104a10d1f70838d4">SetControlled</a>(<span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aefe799c73ede1e5d5ffed28f69074106">UNIT_STATE_STUNNED</a>);</div>
+<div class="line"><span class="lineno">  260</span> </div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  263</span>    EXPECT_TRUE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  264</span>    EXPECT_FALSE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>    LogoutCancelPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  267</span>    CancelLogout();</div>
+<div class="line"><span class="lineno">  268</span> </div>
+<div class="line"><span class="lineno">  269</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitState(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ae51d2ecb71f7a5cb3882982a622c9544aa2b9dc224157f6968aaed48f685e4909">UNIT_STATE_LOGOUT_TIMER</a>));</div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;IsImmobilizedState());</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_FALSE(<a class="code hl_function" href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">GetPlayer</a>()-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a20d03528858479b31941a42820257eeb">UNIT_FLAG_STUNNED</a>));</div>
+<div class="line"><span class="lineno">  272</span>    EXPECT_TRUE(LogoutCancelPacketCapture::HasOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba30d4e8e2bdcb75284d43cd866de4fa4f">SMSG_FORCE_MOVE_UNROOT</a>));</div>
+<div class="line"><span class="lineno">  273</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l15193">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00276">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l15202">Unit::SetControlled()</a>, <a class="el" href="../../#l00264">SMSG_FORCE_MOVE_UNROOT</a>, <a class="el" href="../../#l00277">UNIT_FLAG_STUNNED</a>, <a class="el" href="../../#l00205">UNIT_STATE_LOGOUT_TIMER</a>, and <a class="el" href="../../#l00176">UNIT_STATE_STUNNED</a>.</p>
 
 </div>
 </div>
@@ -523,7 +1019,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d3/d53/LogoutCancelControlTest_8cpp.html">LogoutCancelControlTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

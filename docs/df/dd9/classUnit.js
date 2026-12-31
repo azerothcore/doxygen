@@ -792,6 +792,7 @@ var classUnit =
     [ "SendSpellDamageImmune", "df/dd9/classUnit.html#abccfa72bc8d1391f2bccbb36685e814c", null ],
     [ "SendSpellDamageResist", "df/dd9/classUnit.html#a77cda696b6df5e9b536a43c9b6169932", null ],
     [ "SendSpellNonMeleeDamageLog", "df/dd9/classUnit.html#a2563ec432b8025722610d359e35e5d70", null ],
+    [ "SendSpellNonMeleeDamageLog", "df/dd9/classUnit.html#aa83b874e79fc9d367c42c9f30bdb39e0", null ],
     [ "SendSpellNonMeleeDamageLog", "df/dd9/classUnit.html#a3a91405882b07e1b5c245e2a9788f482", null ],
     [ "SendTameFailure", "df/dd9/classUnit.html#a870c5bddb94e9bac797da681fcad2b9b", null ],
     [ "SendTeleportPacket", "df/dd9/classUnit.html#a4cb19b0c6fe9e9c302a3db9d14391f64", null ],

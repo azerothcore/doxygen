@@ -211,8 +211,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a345973f16c687a7fd2ba782d0e636505"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adf630457addb1525ba940b6dbc76aea8" id="r_adf630457addb1525ba940b6dbc76aea8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#adf630457addb1525ba940b6dbc76aea8">GetRemainingGlobalCooldown</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo) const</td></tr>
 <tr class="separator:adf630457addb1525ba940b6dbc76aea8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa84d3c0f13db0202de478c338d482384" id="r_aa84d3c0f13db0202de478c338d482384"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#aa84d3c0f13db0202de478c338d482384">AddGlobalCooldown</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> duration, <a class="el" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a>&lt; Clock::time_point &gt; earliestStart={})</td></tr>
-<tr class="separator:aa84d3c0f13db0202de478c338d482384"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bba64b5fcfaf92ddba06f4ae288aa6e" id="r_a2bba64b5fcfaf92ddba06f4ae288aa6e"><td class="memItemLeft" align="right" valign="top">Clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#a2bba64b5fcfaf92ddba06f4ae288aa6e">AddGlobalCooldown</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> duration, <a class="el" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a>&lt; Clock::time_point &gt; earliestStart={})</td></tr>
+<tr class="separator:a2bba64b5fcfaf92ddba06f4ae288aa6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8546775290db5012ca90995a7cc726a8" id="r_a8546775290db5012ca90995a7cc726a8"><td class="memItemLeft" align="right" valign="top">Clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#a8546775290db5012ca90995a7cc726a8">GetGlobalCooldownEnd</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo) const</td></tr>
+<tr class="separator:a8546775290db5012ca90995a7cc726a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaff48a540f758effe74623bca4d5e37b" id="r_aaff48a540f758effe74623bca4d5e37b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#aaff48a540f758effe74623bca4d5e37b">CancelGlobalCooldown</a> (<a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *spellInfo)</td></tr>
 <tr class="separator:aaff48a540f758effe74623bca4d5e37b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53b35a2cdbd2866ceeee435de7ddd3ee" id="r_a53b35a2cdbd2866ceeee435de7ddd3ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d60/classSpellHistory.html#a2acb0547fa863e2c35d251d4a120ff43">CooldownStorageType</a> const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d60/classSpellHistory.html#a53b35a2cdbd2866ceeee435de7ddd3ee">GetSpellCooldowns</a> () const</td></tr>
@@ -382,8 +384,8 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   74</span>: <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>(owner), <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#acf6ca8ca6857741775792bbe8abf53c6">_schoolLockouts</a>() { }</div>
-<div class="ttc" id="aclassSpellHistory_html_ac0a991cbde2a08fb497ff20201160550"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">SpellHistory::_owner</a></div><div class="ttdeci">Unit * _owner</div><div class="ttdef"><b>Definition</b> SpellHistory.h:193</div></div>
-<div class="ttc" id="aclassSpellHistory_html_acf6ca8ca6857741775792bbe8abf53c6"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#acf6ca8ca6857741775792bbe8abf53c6">SpellHistory::_schoolLockouts</a></div><div class="ttdeci">Clock::time_point _schoolLockouts[MAX_SPELL_SCHOOL]</div><div class="ttdef"><b>Definition</b> SpellHistory.h:197</div></div>
+<div class="ttc" id="aclassSpellHistory_html_ac0a991cbde2a08fb497ff20201160550"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">SpellHistory::_owner</a></div><div class="ttdeci">Unit * _owner</div><div class="ttdef"><b>Definition</b> SpellHistory.h:196</div></div>
+<div class="ttc" id="aclassSpellHistory_html_acf6ca8ca6857741775792bbe8abf53c6"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#acf6ca8ca6857741775792bbe8abf53c6">SpellHistory::_schoolLockouts</a></div><div class="ttdeci">Clock::time_point _schoolLockouts[MAX_SPELL_SCHOOL]</div><div class="ttdef"><b>Definition</b> SpellHistory.h:200</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -522,18 +524,18 @@ template&lt;class Type , class Period &gt; </div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00193">spell_rog_cheat_death::Absorb()</a>, <a class="el" href="../../#l12360">Player::ApplyEquipCooldown()</a>, <a class="el" href="../../#l03458">Spell::DoSpellHitOnUnit()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00823">debug_commandscript::HandleDebugCooldownCommand()</a>, <a class="el" href="../../#l02761">spell_chapter5_return_to_capital::HandleHit()</a>, <a class="el" href="../../#l01429">spell_dru_leader_of_the_pack::HandleProc()</a>, <a class="el" href="../../#l00622">spell_sha_earth_shield::HandleProc()</a>, <a class="el" href="../../#l00688">spell_warr_sweeping_strikes::HandleProc()</a>, <a class="el" href="../../#l00557">spell_dk_wandering_plague_aura::HandleProc()</a>, <a class="el" href="../../#l00459">spell_hun_chimera_shot::HandleScriptEffect()</a>, <a class="el" href="../../#l00154">boss_zuljin::JustEngagedWith()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l01518">npc_sayge::OnGossipSelect()</a>, <a class="el" href="../../#l00123">npc_brewfest_keg_reciver::sGossipSelect()</a>, <a class="el" href="../../#l00353">npc_pet_gen_argent_pony_bridle::sGossipSelect()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00197">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l00117">TEST_F()</a>, <a class="el" href="../../#l00068">TEST_F()</a>, <a class="el" href="../../#l01494">TriggerBurningPitch()</a>, and <a class="el" href="../../#l01950">npc_gunship_rocketeer::npc_gunship_rocketeerAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00194">spell_rog_cheat_death::Absorb()</a>, <a class="el" href="../../#l12019">Player::ApplyEquipCooldown()</a>, <a class="el" href="../../#l03459">Spell::DoSpellHitOnUnit()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00823">debug_commandscript::HandleDebugCooldownCommand()</a>, <a class="el" href="../../#l02761">spell_chapter5_return_to_capital::HandleHit()</a>, <a class="el" href="../../#l01429">spell_dru_leader_of_the_pack::HandleProc()</a>, <a class="el" href="../../#l00622">spell_sha_earth_shield::HandleProc()</a>, <a class="el" href="../../#l00688">spell_warr_sweeping_strikes::HandleProc()</a>, <a class="el" href="../../#l00557">spell_dk_wandering_plague_aura::HandleProc()</a>, <a class="el" href="../../#l00459">spell_hun_chimera_shot::HandleScriptEffect()</a>, <a class="el" href="../../#l00154">boss_zuljin::JustEngagedWith()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l01518">npc_sayge::OnGossipSelect()</a>, <a class="el" href="../../#l00123">npc_brewfest_keg_reciver::sGossipSelect()</a>, <a class="el" href="../../#l00353">npc_pet_gen_argent_pony_bridle::sGossipSelect()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00197">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l00117">TEST_F()</a>, <a class="el" href="../../#l00068">TEST_F()</a>, <a class="el" href="../../#l01494">TriggerBurningPitch()</a>, and <a class="el" href="../../#l01950">npc_gunship_rocketeer::npc_gunship_rocketeerAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
-<a id="aa84d3c0f13db0202de478c338d482384" name="aa84d3c0f13db0202de478c338d482384"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa84d3c0f13db0202de478c338d482384">&#9670;&#160;</a></span>AddGlobalCooldown()</h2>
+<a id="a2bba64b5fcfaf92ddba06f4ae288aa6e" name="a2bba64b5fcfaf92ddba06f4ae288aa6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bba64b5fcfaf92ddba06f4ae288aa6e">&#9670;&#160;</a></span>AddGlobalCooldown()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void SpellHistory::AddGlobalCooldown </td>
+          <td class="memname">SpellHistory::Clock::time_point SpellHistory::AddGlobalCooldown </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *&#160;</td>
           <td class="paramname"><em>spellInfo</em>, </td>
@@ -557,27 +559,30 @@ template&lt;class Type , class Period &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  983</span>{</div>
-<div class="line"><span class="lineno">  984</span>    Clock::time_point start = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>();</div>
-<div class="line"><span class="lineno">  985</span> </div>
-<div class="line"><span class="lineno">  986</span>    <span class="comment">// A cast replayed from the spell queue continues from where the previous GCD ended, not from the later update that</span></div>
-<div class="line"><span class="lineno">  987</span>    <span class="comment">// picked it up, as long as that end is no earlier than earliestStart. The client starts its GCD when it sends the</span></div>
-<div class="line"><span class="lineno">  988</span>    <span class="comment">// cast and never learns of that delay, so it would add up over back-to-back queued casts until one lands outside</span></div>
-<div class="line"><span class="lineno">  989</span>    <span class="comment">// the queue window and fails.</span></div>
-<div class="line"><span class="lineno">  990</span>    <span class="keywordflow">if</span> (earliestStart)</div>
-<div class="line"><span class="lineno">  991</span>    {</div>
-<div class="line"><span class="lineno">  992</span>        <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.find(spellInfo-&gt;StartRecoveryCategory);</div>
-<div class="line"><span class="lineno">  993</span>        <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.end() &amp;&amp; itr-&gt;second &gt;= *earliestStart &amp;&amp; itr-&gt;second &lt; start)</div>
-<div class="line"><span class="lineno">  994</span>            start = itr-&gt;second;</div>
-<div class="line"><span class="lineno">  995</span>    }</div>
-<div class="line"><span class="lineno">  996</span> </div>
-<div class="line"><span class="lineno">  997</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>[spellInfo-&gt;StartRecoveryCategory] = start + std::chrono::duration_cast&lt;Clock::duration&gt;(std::chrono::milliseconds(duration));</div>
-<div class="line"><span class="lineno">  998</span>}</div>
-<div class="ttc" id="aclassSpellHistory_html_a2a888350c863c5e5aa8c042baa2e1041"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">SpellHistory::_globalCooldowns</a></div><div class="ttdeci">GlobalCooldownStorageType _globalCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:198</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  984</span>{</div>
+<div class="line"><span class="lineno">  985</span>    Clock::time_point start = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>();</div>
+<div class="line"><span class="lineno">  986</span> </div>
+<div class="line"><span class="lineno">  987</span>    <span class="comment">// A cast replayed from the spell queue continues from where the previous GCD ended, not from the later update that</span></div>
+<div class="line"><span class="lineno">  988</span>    <span class="comment">// picked it up, as long as that end is no earlier than earliestStart. The client starts its GCD when it sends the</span></div>
+<div class="line"><span class="lineno">  989</span>    <span class="comment">// cast and never learns of that delay, so it would add up over back-to-back queued casts until one lands outside</span></div>
+<div class="line"><span class="lineno">  990</span>    <span class="comment">// the queue window and fails.</span></div>
+<div class="line"><span class="lineno">  991</span>    <span class="keywordflow">if</span> (earliestStart)</div>
+<div class="line"><span class="lineno">  992</span>    {</div>
+<div class="line"><span class="lineno">  993</span>        <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.find(spellInfo-&gt;StartRecoveryCategory);</div>
+<div class="line"><span class="lineno">  994</span>        <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.end() &amp;&amp; itr-&gt;second &gt;= *earliestStart &amp;&amp; itr-&gt;second &lt; start)</div>
+<div class="line"><span class="lineno">  995</span>            start = itr-&gt;second;</div>
+<div class="line"><span class="lineno">  996</span>    }</div>
+<div class="line"><span class="lineno">  997</span> </div>
+<div class="line"><span class="lineno">  998</span>    Clock::time_point <span class="keyword">const</span> end = start + std::chrono::duration_cast&lt;Clock::duration&gt;(</div>
+<div class="line"><span class="lineno">  999</span>        std::chrono::milliseconds(duration));</div>
+<div class="line"><span class="lineno"> 1000</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>[spellInfo-&gt;StartRecoveryCategory] = end;</div>
+<div class="line"><span class="lineno"> 1001</span>    <span class="keywordflow">return</span> end;</div>
+<div class="line"><span class="lineno"> 1002</span>}</div>
+<div class="ttc" id="aclassSpellHistory_html_a2a888350c863c5e5aa8c042baa2e1041"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">SpellHistory::_globalCooldowns</a></div><div class="ttdeci">GlobalCooldownStorageType _globalCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:201</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00198">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00201">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02861">Player::EquipItem()</a>, and <a class="el" href="../../#l10409">Spell::TriggerGlobalCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02862">Player::EquipItem()</a>, and <a class="el" href="../../#l10431">Spell::TriggerGlobalCooldown()</a>.</p>
 
 </div>
 </div>
@@ -622,18 +627,18 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  599</span>}</div>
 <div class="ttc" id="aArenaSpectator_8h_html_a5caad2c604ec8c4fe2b2653a9a629d23"><div class="ttname"><a href="../../d0/dd0/ArenaSpectator_8h.html#a5caad2c604ec8c4fe2b2653a9a629d23">SPECTATOR_COOLDOWN_MAX</a></div><div class="ttdeci">#define SPECTATOR_COOLDOWN_MAX</div><div class="ttdef"><b>Definition</b> ArenaSpectator.h:43</div></div>
 <div class="ttc" id="aCommon_8h_html_a84190f79c8167211609f67284e066c58"><div class="ttname"><a href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a></div><div class="ttdeci">constexpr auto IN_MILLISECONDS</div><div class="ttdef"><b>Definition</b> Common.h:53</div></div>
-<div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:208</div></div>
-<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:120</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1072</div></div>
-<div class="ttc" id="aclassPlayer_html_a0e0d50a8cdedda02db6c52eca13f6ace"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a0e0d50a8cdedda02db6c52eca13f6ace">Player::NeedSendSpectatorData</a></div><div class="ttdeci">bool NeedSendSpectatorData() const</div><div class="ttdef"><b>Definition</b> Player.cpp:16700</div></div>
-<div class="ttc" id="aclassPlayer_html_a5832c15709e39ea6f54b3d243f6dcbd2"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a5832c15709e39ea6f54b3d243f6dcbd2">Player::HasActiveSpell</a></div><div class="ttdeci">bool HasActiveSpell(uint32 spell) const</div><div class="ttdef"><b>Definition</b> Player.cpp:4147</div></div>
-<div class="ttc" id="aclassSpellHistory_html_a7e93f02190efd6e8fe9a1dfb378f71dd"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">SpellHistory::_spellCooldowns</a></div><div class="ttdeci">CooldownStorageType _spellCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:194</div></div>
-<div class="ttc" id="aclassWorldObject_html_a1e43fee59e696ae47ed06191ae3b1b82"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a1e43fee59e696ae47ed06191ae3b1b82">WorldObject::FindMap</a></div><div class="ttdeci">Map * FindMap() const</div><div class="ttdef"><b>Definition</b> Object.h:640</div></div>
+<div class="ttc" id="aclassObject_html_a328d5f752cc33ed398b3d9861ef6929d"><div class="ttname"><a href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">Object::ToPlayer</a></div><div class="ttdeci">Player * ToPlayer()</div><div class="ttdef"><b>Definition</b> Object.h:212</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
+<div class="ttc" id="aclassPlayer_html_a0e0d50a8cdedda02db6c52eca13f6ace"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a0e0d50a8cdedda02db6c52eca13f6ace">Player::NeedSendSpectatorData</a></div><div class="ttdeci">bool NeedSendSpectatorData() const</div><div class="ttdef"><b>Definition</b> Player.cpp:16122</div></div>
+<div class="ttc" id="aclassPlayer_html_a5832c15709e39ea6f54b3d243f6dcbd2"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a5832c15709e39ea6f54b3d243f6dcbd2">Player::HasActiveSpell</a></div><div class="ttdeci">bool HasActiveSpell(uint32 spell) const</div><div class="ttdef"><b>Definition</b> Player.cpp:3808</div></div>
+<div class="ttc" id="aclassSpellHistory_html_a7e93f02190efd6e8fe9a1dfb378f71dd"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">SpellHistory::_spellCooldowns</a></div><div class="ttdeci">CooldownStorageType _spellCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:197</div></div>
+<div class="ttc" id="aclassWorldObject_html_a1e43fee59e696ae47ed06191ae3b1b82"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#a1e43fee59e696ae47ed06191ae3b1b82">WorldObject::FindMap</a></div><div class="ttdeci">Map * FindMap() const</div><div class="ttdef"><b>Definition</b> Object.h:644</div></div>
 <div class="ttc" id="anamespaceArenaSpectator_html_a6ac67ec99795d45c6966aff3a3131712"><div class="ttname"><a href="../../d6/dee/namespaceArenaSpectator.html#a6ac67ec99795d45c6966aff3a3131712">ArenaSpectator::SendCommand_Cooldown</a></div><div class="ttdeci">void SendCommand_Cooldown(T *o, ObjectGuid targetGUID, char const *prefix, uint32 id, uint32 dur, uint32 maxdur)</div><div class="ttdef"><b>Definition</b> ArenaSpectator.h:95</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00640">WorldObject::FindMap()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l04147">Player::HasActiveSpell()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l16700">Player::NeedSendSpectatorData()</a>, <a class="el" href="../../#l00095">ArenaSpectator::SendCommand_Cooldown()</a>, <a class="el" href="../../#l00043">SPECTATOR_COOLDOWN_MAX</a>, <a class="el" href="../../#l00059">SpellHistory::SpellCooldownKey::SpellId</a>, and <a class="el" href="../../#l00208">Object::ToPlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00644">WorldObject::FindMap()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l03808">Player::HasActiveSpell()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l16122">Player::NeedSendSpectatorData()</a>, <a class="el" href="../../#l00095">ArenaSpectator::SendCommand_Cooldown()</a>, <a class="el" href="../../#l00043">SPECTATOR_COOLDOWN_MAX</a>, <a class="el" href="../../#l00059">SpellHistory::SpellCooldownKey::SpellId</a>, and <a class="el" href="../../#l00212">Object::ToPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l12360">Player::ApplyEquipCooldown()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l12019">Player::ApplyEquipCooldown()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
 
 </div>
 </div>
@@ -652,13 +657,13 @@ template&lt;class Type , class Period &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1001</span>{</div>
-<div class="line"><span class="lineno"> 1002</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>[spellInfo-&gt;StartRecoveryCategory] = Clock::time_point(Clock::duration(0));</div>
-<div class="line"><span class="lineno"> 1003</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1011</span>{</div>
+<div class="line"><span class="lineno"> 1012</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>[spellInfo-&gt;StartRecoveryCategory] = Clock::time_point(Clock::duration(0));</div>
+<div class="line"><span class="lineno"> 1013</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00198">_globalCooldowns</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00201">_globalCooldowns</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l10463">Spell::CancelGlobalCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l10492">Spell::CancelGlobalCooldown()</a>.</p>
 
 </div>
 </div>
@@ -742,12 +747,12 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  181</span>    {</div>
-<div class="line"><span class="lineno">  182</span>        <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a014ab833bd9c58e9cffbae5242d06b4a">UnlinkCategoryCooldown</a>(itr-&gt;second);</div>
-<div class="line"><span class="lineno">  183</span>        ++<a class="code hl_variable" href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">_cooldownsDirtyGen</a>;</div>
-<div class="line"><span class="lineno">  184</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.erase(itr);</div>
-<div class="line"><span class="lineno">  185</span>    }</div>
-<div class="ttc" id="aclassSpellHistory_html_aa2487598d71fb6f8598f0702f93bbc14"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">SpellHistory::_cooldownsDirtyGen</a></div><div class="ttdeci">uint64 _cooldownsDirtyGen</div><div class="ttdef"><b>Definition</b> SpellHistory.h:199</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>    {</div>
+<div class="line"><span class="lineno">  185</span>        <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a014ab833bd9c58e9cffbae5242d06b4a">UnlinkCategoryCooldown</a>(itr-&gt;second);</div>
+<div class="line"><span class="lineno">  186</span>        ++<a class="code hl_variable" href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">_cooldownsDirtyGen</a>;</div>
+<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  188</span>    }</div>
+<div class="ttc" id="aclassSpellHistory_html_aa2487598d71fb6f8598f0702f93bbc14"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">SpellHistory::_cooldownsDirtyGen</a></div><div class="ttdeci">uint64 _cooldownsDirtyGen</div><div class="ttdef"><b>Definition</b> SpellHistory.h:202</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00668">ResetCooldown()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, and <a class="el" href="../../#l00227">Update()</a>.</p>
 
@@ -807,9 +812,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  801</span>}</div>
 <div class="ttc" id="aSpellHistory_8cpp_html_a27acafe9002bef61f162f4f429a72474"><div class="ttname"><a href="../../d0/d9b/SpellHistory_8cpp.html#a27acafe9002bef61f162f4f429a72474">IsPerItemCooldownRow</a></div><div class="ttdeci">static bool IsPerItemCooldownRow(uint32 spellId, uint32 itemId)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:118</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CooldownEnd</a>, and <a class="el" href="../../#l00118">IsPerItemCooldownRow()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CooldownEnd</a>, and <a class="el" href="../../#l00118">IsPerItemCooldownRow()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00697">HasCooldown()</a>, <a class="el" href="../../#l00803">HasCooldown()</a>, and <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00697">HasCooldown()</a>, <a class="el" href="../../#l00803">HasCooldown()</a>, and <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>.</p>
 
 </div>
 </div>
@@ -841,7 +846,7 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  645</span>    <span class="keywordflow">return</span> itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end() &amp;&amp; itr-&gt;first.SpellId == spellId ? itr : <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end();</div>
 <div class="line"><span class="lineno">  646</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00648">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00843">GetRemainingCooldown()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, and <a class="el" href="../../#l00653">ResetCooldown()</a>.</p>
 
@@ -926,12 +931,12 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  723</span>    <span class="keywordflow">return</span> categoryItr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">_categoryCooldowns</a>.end() ? categoryItr-&gt;second : <span class="keyword">nullptr</span>;</div>
 <div class="line"><span class="lineno">  724</span>}</div>
 <div class="ttc" id="aclassSpellHistory_html_a403ad26390e7c9c34e6cb677241b7e62"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a403ad26390e7c9c34e6cb677241b7e62">SpellHistory::CategoryKey</a></div><div class="ttdeci">static uint64 CategoryKey(uint32 categoryId, uint32 spellId, uint32 itemId)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:726</div></div>
-<div class="ttc" id="aclassSpellHistory_html_ab947f70688d75d55c6efe327d999934c"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ab947f70688d75d55c6efe327d999934c">SpellHistory::GetCooldownDurations</a></div><div class="ttdeci">static void GetCooldownDurations(SpellInfo const *spellInfo, uint32 itemId, int32 *cooldown, uint32 *categoryId, int32 *categoryCooldown)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1062</div></div>
-<div class="ttc" id="aclassSpellHistory_html_afe3ba81cd1897c7d5524b7da961b6ae1"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">SpellHistory::_categoryCooldowns</a></div><div class="ttdeci">CategoryCooldownStorageType _categoryCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:196</div></div>
+<div class="ttc" id="aclassSpellHistory_html_ab947f70688d75d55c6efe327d999934c"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ab947f70688d75d55c6efe327d999934c">SpellHistory::GetCooldownDurations</a></div><div class="ttdeci">static void GetCooldownDurations(SpellInfo const *spellInfo, uint32 itemId, int32 *cooldown, uint32 *categoryId, int32 *categoryCooldown)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1072</div></div>
+<div class="ttc" id="aclassSpellHistory_html_afe3ba81cd1897c7d5524b7da961b6ae1"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">SpellHistory::_categoryCooldowns</a></div><div class="ttdeci">CategoryCooldownStorageType _categoryCooldowns</div><div class="ttdef"><b>Definition</b> SpellHistory.h:199</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00196">_categoryCooldowns</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l01062">GetCooldownDurations()</a>, and <a class="el" href="../../#l00346">SpellInfo::Id</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">_categoryCooldowns</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l01072">GetCooldownDurations()</a>, and <a class="el" href="../../#l00346">SpellInfo::Id</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00697">HasCooldown()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, and <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00697">HasCooldown()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, and <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>.</p>
 
 </div>
 </div>
@@ -986,74 +991,74 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1063</span>{</div>
-<div class="line"><span class="lineno"> 1064</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(cooldown || categoryId || categoryCooldown);</div>
-<div class="line"><span class="lineno"> 1065</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> tmpCooldown = -1;</div>
-<div class="line"><span class="lineno"> 1066</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> tmpCategoryId = 0;</div>
-<div class="line"><span class="lineno"> 1067</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> tmpCategoryCooldown = -1;</div>
-<div class="line"><span class="lineno"> 1068</span>    <span class="keywordtype">bool</span> onUse = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1069</span> </div>
-<div class="line"><span class="lineno"> 1070</span>    <span class="comment">// some special item spells without correct cooldown in SpellInfo</span></div>
-<div class="line"><span class="lineno"> 1071</span>    <span class="comment">// cooldown information stored in item prototype</span></div>
-<div class="line"><span class="lineno"> 1072</span>    <span class="keywordflow">if</span> (itemId)</div>
-<div class="line"><span class="lineno"> 1073</span>    {</div>
-<div class="line"><span class="lineno"> 1074</span>        <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../d4/d69/structItemTemplate.html">ItemTemplate</a> <span class="keyword">const</span>* proto = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplate(itemId))</div>
-<div class="line"><span class="lineno"> 1075</span>        {</div>
-<div class="line"><span class="lineno"> 1076</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> idx = 0; idx &lt; <a class="code hl_define" href="../../d1/dd4/Item_8h.html#a49f24aab76debb803797ffeeaec168e6">MAX_ITEM_SPELLS</a>; ++idx)</div>
-<div class="line"><span class="lineno"> 1077</span>            {</div>
-<div class="line"><span class="lineno"> 1078</span>                <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(proto-&gt;Spells[idx].SpellId) == spellInfo-&gt;Id)</div>
-<div class="line"><span class="lineno"> 1079</span>                {</div>
-<div class="line"><span class="lineno"> 1080</span>                    tmpCooldown = proto-&gt;Spells[idx].SpellCooldown;</div>
-<div class="line"><span class="lineno"> 1081</span>                    tmpCategoryId = proto-&gt;Spells[idx].SpellCategory;</div>
-<div class="line"><span class="lineno"> 1082</span>                    tmpCategoryCooldown = proto-&gt;Spells[idx].SpellCategoryCooldown;</div>
-<div class="line"><span class="lineno"> 1083</span>                    onUse = proto-&gt;Spells[idx].SpellTrigger == <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c">ITEM_SPELLTRIGGER_ON_USE</a>;</div>
-<div class="line"><span class="lineno"> 1084</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno"> 1085</span>                }</div>
-<div class="line"><span class="lineno"> 1086</span>            }</div>
-<div class="line"><span class="lineno"> 1087</span>        }</div>
-<div class="line"><span class="lineno"> 1088</span>    }</div>
-<div class="line"><span class="lineno"> 1089</span> </div>
-<div class="line"><span class="lineno"> 1090</span>    <span class="comment">// like the client, an on-use spell takes each value the item leaves unset from the spell</span></div>
-<div class="line"><span class="lineno"> 1091</span>    <span class="keywordflow">if</span> (onUse)</div>
-<div class="line"><span class="lineno"> 1092</span>    {</div>
-<div class="line"><span class="lineno"> 1093</span>        <span class="keywordflow">if</span> (tmpCooldown &lt; 0)</div>
-<div class="line"><span class="lineno"> 1094</span>            tmpCooldown = spellInfo-&gt;RecoveryTime;</div>
-<div class="line"><span class="lineno"> 1095</span> </div>
-<div class="line"><span class="lineno"> 1096</span>        <span class="keywordflow">if</span> (!tmpCategoryId)</div>
-<div class="line"><span class="lineno"> 1097</span>            tmpCategoryId = spellInfo-&gt;GetCategory();</div>
-<div class="line"><span class="lineno"> 1098</span> </div>
-<div class="line"><span class="lineno"> 1099</span>        <span class="keywordflow">if</span> (tmpCategoryCooldown &lt; 0)</div>
-<div class="line"><span class="lineno"> 1100</span>            tmpCategoryCooldown = spellInfo-&gt;CategoryRecoveryTime;</div>
-<div class="line"><span class="lineno"> 1101</span>    }</div>
-<div class="line"><span class="lineno"> 1102</span>    <span class="comment">// other item spells (procs, equip spells) and spells cast without an item use the spell&#39;s values unless the item</span></div>
-<div class="line"><span class="lineno"> 1103</span>    <span class="comment">// sets a cooldown</span></div>
-<div class="line"><span class="lineno"> 1104</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (tmpCooldown &lt; 0 &amp;&amp; tmpCategoryCooldown &lt; 0)</div>
-<div class="line"><span class="lineno"> 1105</span>    {</div>
-<div class="line"><span class="lineno"> 1106</span>        tmpCooldown = spellInfo-&gt;RecoveryTime;</div>
-<div class="line"><span class="lineno"> 1107</span>        tmpCategoryId = spellInfo-&gt;GetCategory();</div>
-<div class="line"><span class="lineno"> 1108</span>        tmpCategoryCooldown = spellInfo-&gt;CategoryRecoveryTime;</div>
-<div class="line"><span class="lineno"> 1109</span>    }</div>
-<div class="line"><span class="lineno"> 1110</span> </div>
-<div class="line"><span class="lineno"> 1111</span>    <span class="keywordflow">if</span> (cooldown)</div>
-<div class="line"><span class="lineno"> 1112</span>        *cooldown = tmpCooldown;</div>
-<div class="line"><span class="lineno"> 1113</span> </div>
-<div class="line"><span class="lineno"> 1114</span>    <span class="keywordflow">if</span> (categoryId)</div>
-<div class="line"><span class="lineno"> 1115</span>        *categoryId = tmpCategoryId;</div>
-<div class="line"><span class="lineno"> 1116</span> </div>
-<div class="line"><span class="lineno"> 1117</span>    <span class="keywordflow">if</span> (categoryCooldown)</div>
-<div class="line"><span class="lineno"> 1118</span>        *categoryCooldown = tmpCategoryCooldown;</div>
-<div class="line"><span class="lineno"> 1119</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1073</span>{</div>
+<div class="line"><span class="lineno"> 1074</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(cooldown || categoryId || categoryCooldown);</div>
+<div class="line"><span class="lineno"> 1075</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> tmpCooldown = -1;</div>
+<div class="line"><span class="lineno"> 1076</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> tmpCategoryId = 0;</div>
+<div class="line"><span class="lineno"> 1077</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> tmpCategoryCooldown = -1;</div>
+<div class="line"><span class="lineno"> 1078</span>    <span class="keywordtype">bool</span> onUse = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1079</span> </div>
+<div class="line"><span class="lineno"> 1080</span>    <span class="comment">// some special item spells without correct cooldown in SpellInfo</span></div>
+<div class="line"><span class="lineno"> 1081</span>    <span class="comment">// cooldown information stored in item prototype</span></div>
+<div class="line"><span class="lineno"> 1082</span>    <span class="keywordflow">if</span> (itemId)</div>
+<div class="line"><span class="lineno"> 1083</span>    {</div>
+<div class="line"><span class="lineno"> 1084</span>        <span class="keywordflow">if</span> (<a class="code hl_struct" href="../../d4/d69/structItemTemplate.html">ItemTemplate</a> <span class="keyword">const</span>* proto = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplate(itemId))</div>
+<div class="line"><span class="lineno"> 1085</span>        {</div>
+<div class="line"><span class="lineno"> 1086</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> idx = 0; idx &lt; <a class="code hl_define" href="../../d1/dd4/Item_8h.html#a49f24aab76debb803797ffeeaec168e6">MAX_ITEM_SPELLS</a>; ++idx)</div>
+<div class="line"><span class="lineno"> 1087</span>            {</div>
+<div class="line"><span class="lineno"> 1088</span>                <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(proto-&gt;Spells[idx].SpellId) == spellInfo-&gt;Id)</div>
+<div class="line"><span class="lineno"> 1089</span>                {</div>
+<div class="line"><span class="lineno"> 1090</span>                    tmpCooldown = proto-&gt;Spells[idx].SpellCooldown;</div>
+<div class="line"><span class="lineno"> 1091</span>                    tmpCategoryId = proto-&gt;Spells[idx].SpellCategory;</div>
+<div class="line"><span class="lineno"> 1092</span>                    tmpCategoryCooldown = proto-&gt;Spells[idx].SpellCategoryCooldown;</div>
+<div class="line"><span class="lineno"> 1093</span>                    onUse = proto-&gt;Spells[idx].SpellTrigger == <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c">ITEM_SPELLTRIGGER_ON_USE</a>;</div>
+<div class="line"><span class="lineno"> 1094</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno"> 1095</span>                }</div>
+<div class="line"><span class="lineno"> 1096</span>            }</div>
+<div class="line"><span class="lineno"> 1097</span>        }</div>
+<div class="line"><span class="lineno"> 1098</span>    }</div>
+<div class="line"><span class="lineno"> 1099</span> </div>
+<div class="line"><span class="lineno"> 1100</span>    <span class="comment">// like the client, an on-use spell takes each value the item leaves unset from the spell</span></div>
+<div class="line"><span class="lineno"> 1101</span>    <span class="keywordflow">if</span> (onUse)</div>
+<div class="line"><span class="lineno"> 1102</span>    {</div>
+<div class="line"><span class="lineno"> 1103</span>        <span class="keywordflow">if</span> (tmpCooldown &lt; 0)</div>
+<div class="line"><span class="lineno"> 1104</span>            tmpCooldown = spellInfo-&gt;RecoveryTime;</div>
+<div class="line"><span class="lineno"> 1105</span> </div>
+<div class="line"><span class="lineno"> 1106</span>        <span class="keywordflow">if</span> (!tmpCategoryId)</div>
+<div class="line"><span class="lineno"> 1107</span>            tmpCategoryId = spellInfo-&gt;GetCategory();</div>
+<div class="line"><span class="lineno"> 1108</span> </div>
+<div class="line"><span class="lineno"> 1109</span>        <span class="keywordflow">if</span> (tmpCategoryCooldown &lt; 0)</div>
+<div class="line"><span class="lineno"> 1110</span>            tmpCategoryCooldown = spellInfo-&gt;CategoryRecoveryTime;</div>
+<div class="line"><span class="lineno"> 1111</span>    }</div>
+<div class="line"><span class="lineno"> 1112</span>    <span class="comment">// other item spells (procs, equip spells) and spells cast without an item use the spell&#39;s values unless the item</span></div>
+<div class="line"><span class="lineno"> 1113</span>    <span class="comment">// sets a cooldown</span></div>
+<div class="line"><span class="lineno"> 1114</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (tmpCooldown &lt; 0 &amp;&amp; tmpCategoryCooldown &lt; 0)</div>
+<div class="line"><span class="lineno"> 1115</span>    {</div>
+<div class="line"><span class="lineno"> 1116</span>        tmpCooldown = spellInfo-&gt;RecoveryTime;</div>
+<div class="line"><span class="lineno"> 1117</span>        tmpCategoryId = spellInfo-&gt;GetCategory();</div>
+<div class="line"><span class="lineno"> 1118</span>        tmpCategoryCooldown = spellInfo-&gt;CategoryRecoveryTime;</div>
+<div class="line"><span class="lineno"> 1119</span>    }</div>
+<div class="line"><span class="lineno"> 1120</span> </div>
+<div class="line"><span class="lineno"> 1121</span>    <span class="keywordflow">if</span> (cooldown)</div>
+<div class="line"><span class="lineno"> 1122</span>        *cooldown = tmpCooldown;</div>
+<div class="line"><span class="lineno"> 1123</span> </div>
+<div class="line"><span class="lineno"> 1124</span>    <span class="keywordflow">if</span> (categoryId)</div>
+<div class="line"><span class="lineno"> 1125</span>        *categoryId = tmpCategoryId;</div>
+<div class="line"><span class="lineno"> 1126</span> </div>
+<div class="line"><span class="lineno"> 1127</span>    <span class="keywordflow">if</span> (categoryCooldown)</div>
+<div class="line"><span class="lineno"> 1128</span>        *categoryCooldown = tmpCategoryCooldown;</div>
+<div class="line"><span class="lineno"> 1129</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 <div class="ttc" id="aItemTemplate_8h_html_a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c"><div class="ttname"><a href="../../db/d8b/ItemTemplate_8h.html#a3bfa836d976fdf7da1d483c51f5e7d18a589932b5b55cfcd5a8b65ea6d051aa5c">ITEM_SPELLTRIGGER_ON_USE</a></div><div class="ttdeci">@ ITEM_SPELLTRIGGER_ON_USE</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:77</div></div>
 <div class="ttc" id="aItem_8h_html_a49f24aab76debb803797ffeeaec168e6"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a49f24aab76debb803797ffeeaec168e6">MAX_ITEM_SPELLS</a></div><div class="ttdeci">#define MAX_ITEM_SPELLS</div><div class="ttdef"><b>Definition</b> Item.h:216</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1824</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
 <div class="ttc" id="astructItemTemplate_html"><div class="ttname"><a href="../../d4/d69/structItemTemplate.html">ItemTemplate</a></div><div class="ttdef"><b>Definition</b> ItemTemplate.h:619</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00375">SpellInfo::CategoryRecoveryTime</a>, <a class="el" href="../../#l00896">SpellInfo::GetCategory()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00077">ITEM_SPELLTRIGGER_ON_USE</a>, <a class="el" href="../../#l00216">MAX_ITEM_SPELLS</a>, <a class="el" href="../../#l00374">SpellInfo::RecoveryTime</a>, and <a class="el" href="../../#l01824">sObjectMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00375">SpellInfo::CategoryRecoveryTime</a>, <a class="el" href="../../#l00896">SpellInfo::GetCategory()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00077">ITEM_SPELLTRIGGER_ON_USE</a>, <a class="el" href="../../#l00216">MAX_ITEM_SPELLS</a>, <a class="el" href="../../#l00374">SpellInfo::RecoveryTime</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01111">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l03896">Player::RemoveArenaSpellCooldowns()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00207">TEST_F()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01112">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l03557">Player::RemoveArenaSpellCooldowns()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00207">TEST_F()</a>, and <a class="el" href="../../#l00165">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1079,9 +1084,35 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  161</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.size(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  164</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.size(); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l03008">Player::SendInitialSpells()</a>, and <a class="el" href="../../#l00205">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02669">Player::SendInitialSpells()</a>, and <a class="el" href="../../#l00205">TEST_F()</a>.</p>
+
+</div>
+</div>
+<a id="a8546775290db5012ca90995a7cc726a8" name="a8546775290db5012ca90995a7cc726a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8546775290db5012ca90995a7cc726a8">&#9670;&#160;</a></span>GetGlobalCooldownEnd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SpellHistory::Clock::time_point SpellHistory::GetGlobalCooldownEnd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> const *&#160;</td>
+          <td class="paramname"><em>spellInfo</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno"> 1005</span>{</div>
+<div class="line"><span class="lineno"> 1006</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.find(spellInfo-&gt;StartRecoveryCategory);</div>
+<div class="line"><span class="lineno"> 1007</span>    <span class="keywordflow">return</span> itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.end() ? itr-&gt;second : Clock::time_point();</div>
+<div class="line"><span class="lineno"> 1008</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00201">_globalCooldowns</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l10492">Spell::CancelGlobalCooldown()</a>.</p>
 
 </div>
 </div>
@@ -1115,9 +1146,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  739</span>}</div>
 <div class="ttc" id="aclassUnit_html_a9fff57eb68ca4540aed0d6d62c216fa0"><div class="ttname"><a href="../../df/dd9/classUnit.html#a9fff57eb68ca4540aed0d6d62c216fa0">Unit::SetSpellHistoryNeedsUpdate</a></div><div class="ttdeci">void SetSpellHistoryNeedsUpdate(bool apply)</div><div class="ttdef"><b>Definition</b> Unit.h:1424</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, and <a class="el" href="../../#l01424">Unit::SetSpellHistoryNeedsUpdate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, and <a class="el" href="../../#l01424">Unit::SetSpellHistoryNeedsUpdate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, and <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, and <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>.</p>
 
 </div>
 </div>
@@ -1143,14 +1174,14 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1006</span>{</div>
-<div class="line"><span class="lineno"> 1007</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a3bd4bddb1a2ef1b1aaf427576b78a683">GetCharmerOrOwnerPlayerOrPlayerItself</a>();</div>
-<div class="line"><span class="lineno"> 1008</span>}</div>
-<div class="ttc" id="aclassUnit_html_a3bd4bddb1a2ef1b1aaf427576b78a683"><div class="ttname"><a href="../../df/dd9/classUnit.html#a3bd4bddb1a2ef1b1aaf427576b78a683">Unit::GetCharmerOrOwnerPlayerOrPlayerItself</a></div><div class="ttdeci">Player * GetCharmerOrOwnerPlayerOrPlayerItself() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:8391</div></div>
+<div class="fragment"><div class="line"><span class="lineno"> 1016</span>{</div>
+<div class="line"><span class="lineno"> 1017</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a3bd4bddb1a2ef1b1aaf427576b78a683">GetCharmerOrOwnerPlayerOrPlayerItself</a>();</div>
+<div class="line"><span class="lineno"> 1018</span>}</div>
+<div class="ttc" id="aclassUnit_html_a3bd4bddb1a2ef1b1aaf427576b78a683"><div class="ttname"><a href="../../df/dd9/classUnit.html#a3bd4bddb1a2ef1b1aaf427576b78a683">Unit::GetCharmerOrOwnerPlayerOrPlayerItself</a></div><div class="ttdeci">Player * GetCharmerOrOwnerPlayerOrPlayerItself() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:8403</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, and <a class="el" href="../../#l08391">Unit::GetCharmerOrOwnerPlayerOrPlayerItself()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, and <a class="el" href="../../#l08403">Unit::GetCharmerOrOwnerPlayerOrPlayerItself()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00677">ResetAllCooldowns()</a>, <a class="el" href="../../#l00668">ResetCooldown()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01010">SendClearCooldowns()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00677">ResetAllCooldowns()</a>, <a class="el" href="../../#l00668">ResetCooldown()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01020">SendClearCooldowns()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
 
 </div>
 </div>
@@ -1200,7 +1231,7 @@ template&lt;class Type , class Period &gt; </div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00346">SpellInfo::Id</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00843">GetRemainingCooldown()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00094">npc_brewfest_keg_reciver::MoveInLineOfSight()</a>, <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00253">TEST_F()</a>, <a class="el" href="../../#l00488">TEST_F()</a>, <a class="el" href="../../#l00477">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, and <a class="el" href="../../#l00308">boss_twin_valkyrAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00843">GetRemainingCooldown()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00094">npc_brewfest_keg_reciver::MoveInLineOfSight()</a>, <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00253">TEST_F()</a>, <a class="el" href="../../#l00488">TEST_F()</a>, <a class="el" href="../../#l00477">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, and <a class="el" href="../../#l00308">boss_twin_valkyrAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1241,7 +1272,7 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  863</span>}</div>
 <div class="ttc" id="aclassSpellHistory_html_aed4f63ebc1d0f10c442ae9c27db62269"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269">SpellHistory::GetRemainingCooldown</a></div><div class="ttdeci">uint32 GetRemainingCooldown(SpellInfo const *spellInfo, uint32 itemId=0) const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:825</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00899">sSpellMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00899">sSpellMgr</a>.</p>
 
 </div>
 </div>
@@ -1275,7 +1306,7 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  979</span>    <span class="keywordflow">return</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::chrono::duration_cast&lt;std::chrono::milliseconds&gt;(itr-&gt;second - now).count());</div>
 <div class="line"><span class="lineno">  980</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00198">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00201">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
 
 </div>
 </div>
@@ -1301,9 +1332,9 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  160</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  163</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00239">ArenaSpectator::HandleResetCommand()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l00117">TEST_F()</a>, and <a class="el" href="../../#l00068">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00240">ArenaSpectator::HandleResetCommand()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l00117">TEST_F()</a>, and <a class="el" href="../../#l00068">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1343,9 +1374,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  253</span>}</div>
 <div class="ttc" id="aclassSpellHistory_html_adfd93d5a076096ee3473e88338e0b7e4"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#adfd93d5a076096ee3473e88338e0b7e4">SpellHistory::HandleCooldowns</a></div><div class="ttdeci">void HandleCooldowns(SpellInfo const *spellInfo, Item const *item, Spell *spell=nullptr)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:250</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00123">Object::GetEntry()</a>, and <a class="el" href="../../#l00250">HandleCooldowns()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00127">Object::GetEntry()</a>, and <a class="el" href="../../#l00250">HandleCooldowns()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00250">HandleCooldowns()</a>, <a class="el" href="../../#l04925">Spell::SendSpellCooldown()</a>, <a class="el" href="../../#l00588">TEST_F()</a>, and <a class="el" href="../../#l00488">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00250">HandleCooldowns()</a>, <a class="el" href="../../#l04931">Spell::SendSpellCooldown()</a>, <a class="el" href="../../#l00588">TEST_F()</a>, and <a class="el" href="../../#l00488">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1408,10 +1439,10 @@ template&lt;class Type , class Period &gt; </div>
 <div class="ttc" id="aSpellDefines_8h_html_a9f3c49d8db7e142b86eba36bc8951967a9b41f97133cb0567e7172389d180802a"><div class="ttname"><a href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967a9b41f97133cb0567e7172389d180802a">TRIGGERED_IGNORE_EFFECTS</a></div><div class="ttdeci">@ TRIGGERED_IGNORE_EFFECTS</div><div class="ttdoc">Periodic aura tick wont be reset on override.</div><div class="ttdef"><b>Definition</b> SpellDefines.h:164</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a4a6a95802352c182711fc733c8ccfac1"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a4a6a95802352c182711fc733c8ccfac1">SpellHistory::IsCooldownStartedOnEvent</a></div><div class="ttdeci">static bool IsCooldownStartedOnEvent(SpellInfo const *spellInfo, uint32 itemId)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:255</div></div>
 <div class="ttc" id="aclassSpellHistory_html_ae8741e7e4066827e1b57ac759b838ef8"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ae8741e7e4066827e1b57ac759b838ef8">SpellHistory::StartCooldown</a></div><div class="ttdeci">void StartCooldown(SpellInfo const *spellInfo, uint32 itemId, Spell *spell=nullptr, bool onHold=false)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:392</div></div>
-<div class="ttc" id="aclassSpell_html_a22889145d022cd2beda196bfa80c5ed1"><div class="ttname"><a href="../../d1/d16/classSpell.html#a22889145d022cd2beda196bfa80c5ed1">Spell::HasTriggeredCastFlag</a></div><div class="ttdeci">bool HasTriggeredCastFlag(TriggerCastFlags flag) const</div><div class="ttdef"><b>Definition</b> Spell.h:599</div></div>
-<div class="ttc" id="aclassSpell_html_a409f590382608165345bf27072dc198a"><div class="ttname"><a href="../../d1/d16/classSpell.html#a409f590382608165345bf27072dc198a">Spell::IsIgnoringCooldowns</a></div><div class="ttdeci">bool IsIgnoringCooldowns() const</div><div class="ttdef"><b>Definition</b> Spell.cpp:9558</div></div>
+<div class="ttc" id="aclassSpell_html_a22889145d022cd2beda196bfa80c5ed1"><div class="ttname"><a href="../../d1/d16/classSpell.html#a22889145d022cd2beda196bfa80c5ed1">Spell::HasTriggeredCastFlag</a></div><div class="ttdeci">bool HasTriggeredCastFlag(TriggerCastFlags flag) const</div><div class="ttdef"><b>Definition</b> Spell.h:601</div></div>
+<div class="ttc" id="aclassSpell_html_a409f590382608165345bf27072dc198a"><div class="ttname"><a href="../../d1/d16/classSpell.html#a409f590382608165345bf27072dc198a">Spell::IsIgnoringCooldowns</a></div><div class="ttdeci">bool IsIgnoringCooldowns() const</div><div class="ttdef"><b>Definition</b> Spell.cpp:9580</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00599">Spell::HasTriggeredCastFlag()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l09558">Spell::IsIgnoringCooldowns()</a>, <a class="el" href="../../#l01155">SpellInfo::IsPassive()</a>, <a class="el" href="../../#l01824">sObjectMgr</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00208">Object::ToPlayer()</a>, and <a class="el" href="../../#l00164">TRIGGERED_IGNORE_EFFECTS</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00601">Spell::HasTriggeredCastFlag()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l09580">Spell::IsIgnoringCooldowns()</a>, <a class="el" href="../../#l01155">SpellInfo::IsPassive()</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, <a class="el" href="../../#l00212">Object::ToPlayer()</a>, and <a class="el" href="../../#l00164">TRIGGERED_IGNORE_EFFECTS</a>.</p>
 
 </div>
 </div>
@@ -1462,7 +1493,7 @@ template&lt;class Type , class Period &gt; </div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00050">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CooldownEnd</a>, <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00346">SpellInfo::Id</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00193">spell_rog_cheat_death::Absorb()</a>, <a class="el" href="../../#l06600">Spell::CheckCast()</a>, <a class="el" href="../../#l00544">spell_dk_wandering_plague_aura::CheckProc()</a>, <a class="el" href="../../#l00613">spell_sha_earth_shield::CheckProc()</a>, <a class="el" href="../../#l00655">spell_warr_sweeping_strikes::CheckProc()</a>, <a class="el" href="../../#l06570">Spell::EffectCastButtons()</a>, <a class="el" href="../../#l04387">Spell::EffectStuck()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l02761">spell_chapter5_return_to_capital::HandleHit()</a>, <a class="el" href="../../#l00186">WorldSession::HandlePetActionHelper()</a>, <a class="el" href="../../#l01429">spell_dru_leader_of_the_pack::HandleProc()</a>, <a class="el" href="../../#l02182">spell_gen_divine_storm_cd_reset::HandleScript()</a>, <a class="el" href="../../#l00459">spell_hun_chimera_shot::HandleScriptEffect()</a>, <a class="el" href="../../#l00803">HasCooldown()</a>, <a class="el" href="../../#l00144">boss_faction_championsAI::IsCCed()</a>, <a class="el" href="../../#l00294">IsReady()</a>, <a class="el" href="../../#l00154">boss_zuljin::JustEngagedWith()</a>, <a class="el" href="../../#l01447">npc_sayge::OnGossipHello()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00434">TEST_F()</a>, <a class="el" href="../../#l00420">TEST_F()</a>, <a class="el" href="../../#l00534">TEST_F()</a>, <a class="el" href="../../#l00500">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l01494">TriggerBurningPitch()</a>, <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>, and <a class="el" href="../../#l01950">npc_gunship_rocketeer::npc_gunship_rocketeerAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00194">spell_rog_cheat_death::Absorb()</a>, <a class="el" href="../../#l06622">Spell::CheckCast()</a>, <a class="el" href="../../#l00544">spell_dk_wandering_plague_aura::CheckProc()</a>, <a class="el" href="../../#l00613">spell_sha_earth_shield::CheckProc()</a>, <a class="el" href="../../#l00655">spell_warr_sweeping_strikes::CheckProc()</a>, <a class="el" href="../../#l06571">Spell::EffectCastButtons()</a>, <a class="el" href="../../#l04388">Spell::EffectStuck()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l02761">spell_chapter5_return_to_capital::HandleHit()</a>, <a class="el" href="../../#l00186">WorldSession::HandlePetActionHelper()</a>, <a class="el" href="../../#l01429">spell_dru_leader_of_the_pack::HandleProc()</a>, <a class="el" href="../../#l02182">spell_gen_divine_storm_cd_reset::HandleScript()</a>, <a class="el" href="../../#l00459">spell_hun_chimera_shot::HandleScriptEffect()</a>, <a class="el" href="../../#l00803">HasCooldown()</a>, <a class="el" href="../../#l00144">boss_faction_championsAI::IsCCed()</a>, <a class="el" href="../../#l00294">IsReady()</a>, <a class="el" href="../../#l00154">boss_zuljin::JustEngagedWith()</a>, <a class="el" href="../../#l01447">npc_sayge::OnGossipHello()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00434">TEST_F()</a>, <a class="el" href="../../#l00420">TEST_F()</a>, <a class="el" href="../../#l00534">TEST_F()</a>, <a class="el" href="../../#l00500">TEST_F()</a>, <a class="el" href="../../#l00094">TEST_F()</a>, <a class="el" href="../../#l01494">TriggerBurningPitch()</a>, <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>, and <a class="el" href="../../#l01950">npc_gunship_rocketeer::npc_gunship_rocketeerAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1534,9 +1565,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  963</span>    <span class="keywordflow">return</span> itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2a888350c863c5e5aa8c042baa2e1041">_globalCooldowns</a>.end() &amp;&amp; itr-&gt;second &gt; <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>();</div>
 <div class="line"><span class="lineno">  964</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00198">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00201">_globalCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00376">SpellInfo::StartRecoveryCategory</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l07918">Spell::CheckPetCast()</a>, <a class="el" href="../../#l10396">Spell::HasGlobalCooldown()</a>, and <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l07940">Spell::CheckPetCast()</a>, <a class="el" href="../../#l10418">Spell::HasGlobalCooldown()</a>, and <a class="el" href="../../#l00150">PetAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1576,9 +1607,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  822</span>    <span class="keywordflow">return</span> spellItr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end() &amp;&amp; spellItr-&gt;second.ItemId == itemId &amp;&amp; spellItr-&gt;second.CooldownEnd &gt; now;</div>
 <div class="line"><span class="lineno">  823</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, and <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, and <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06600">Spell::CheckCast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06622">Spell::CheckCast()</a>.</p>
 
 </div>
 </div>
@@ -1604,11 +1635,11 @@ template&lt;class Type , class Period &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>    {</div>
-<div class="line"><span class="lineno">  189</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> savedGen = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">_cooldownsSavedGen</a> ? <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">_cooldownsSavedGen</a>-&gt;load(std::memory_order_acquire) : 0;</div>
-<div class="line"><span class="lineno">  190</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">_cooldownsDirtyGen</a> != savedGen;</div>
-<div class="line"><span class="lineno">  191</span>    }</div>
-<div class="ttc" id="aclassSpellHistory_html_a2e7b0e6a8b4a284a03951938a81cc036"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">SpellHistory::_cooldownsSavedGen</a></div><div class="ttdeci">std::shared_ptr&lt; std::atomic&lt; uint64 &gt; &gt; _cooldownsSavedGen</div><div class="ttdef"><b>Definition</b> SpellHistory.h:200</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  191</span>    {</div>
+<div class="line"><span class="lineno">  192</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a> <span class="keyword">const</span> savedGen = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">_cooldownsSavedGen</a> ? <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">_cooldownsSavedGen</a>-&gt;load(std::memory_order_acquire) : 0;</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">_cooldownsDirtyGen</a> != savedGen;</div>
+<div class="line"><span class="lineno">  194</span>    }</div>
+<div class="ttc" id="aclassSpellHistory_html_a2e7b0e6a8b4a284a03951938a81cc036"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">SpellHistory::_cooldownsSavedGen</a></div><div class="ttdeci">std::shared_ptr&lt; std::atomic&lt; uint64 &gt; &gt; _cooldownsSavedGen</div><div class="ttdef"><b>Definition</b> SpellHistory.h:203</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00135">LoadFromDB()</a>, and <a class="el" href="../../#l00183">SaveToDB()</a>.</p>
 
@@ -1663,9 +1694,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="ttc" id="astructSpellCategoryEntry_html"><div class="ttname"><a href="../../d6/d41/structSpellCategoryEntry.html">SpellCategoryEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1834</div></div>
 <div class="ttc" id="astructSpellCategoryEntry_html_a0cb97c73af91dcfdd151c38aa46828cc"><div class="ttname"><a href="../../d6/d41/structSpellCategoryEntry.html#a0cb97c73af91dcfdd151c38aa46828cc">SpellCategoryEntry::Flags</a></div><div class="ttdeci">uint32 Flags</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1836</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01836">SpellCategoryEntry::Flags</a>, <a class="el" href="../../#l01062">GetCooldownDurations()</a>, <a class="el" href="../../#l00448">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l00395">SPELL_ATTR0_COOLDOWN_ON_EVENT</a>, <a class="el" href="../../#l00396">SPELL_CATEGORY_FLAG_COOLDOWN_STARTS_ON_EVENT</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a4e06f28a8354b7362ee3b55fd130e0fe">sSpellCategoryStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01836">SpellCategoryEntry::Flags</a>, <a class="el" href="../../#l01072">GetCooldownDurations()</a>, <a class="el" href="../../#l00448">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l00395">SPELL_ATTR0_COOLDOWN_ON_EVENT</a>, <a class="el" href="../../#l00396">SPELL_CATEGORY_FLAG_COOLDOWN_STARTS_ON_EVENT</a>, and <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a4e06f28a8354b7362ee3b55fd130e0fe">sSpellCategoryStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06600">Spell::CheckCast()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06622">Spell::CheckCast()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, and <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
 
 </div>
 </div>
@@ -1715,7 +1746,7 @@ template&lt;class Type , class Period &gt; </div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01985">SpellInfo::GetSchoolMask()</a>, <a class="el" href="../../#l00697">HasCooldown()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00940">IsSchoolLocked()</a>, <a class="el" href="../../#l00416">SpellInfo::PreventionType</a>, and <a class="el" href="../../#l01558">SPELL_PREVENTION_TYPE_SILENCE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06600">Spell::CheckCast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06622">Spell::CheckCast()</a>.</p>
 
 </div>
 </div>
@@ -1746,9 +1777,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="ttc" id="aSharedDefines_8h_html_a3d2e33bfddb1e3c28157eb6d136bfd28"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a3d2e33bfddb1e3c28157eb6d136bfd28">MAX_SPELL_SCHOOL</a></div><div class="ttdeci">constexpr auto MAX_SPELL_SCHOOL</div><div class="ttdef"><b>Definition</b> SharedDefines.h:280</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aff6913cfd69489c107a071be9ec2ec8f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8f">SpellSchoolMask</a></div><div class="ttdeci">SpellSchoolMask</div><div class="ttdef"><b>Definition</b> SharedDefines.h:283</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00197">_schoolLockouts</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00280">MAX_SPELL_SCHOOL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00200">_schoolLockouts</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00280">MAX_SPELL_SCHOOL</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l06600">Spell::CheckCast()</a>, <a class="el" href="../../#l01432">SmartAI::IsMainSpellPrevented()</a>, <a class="el" href="../../#l00294">IsReady()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, and <a class="el" href="../../#l00246">npc_pet_dk_ebon_gargoyle::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l06622">Spell::CheckCast()</a>, <a class="el" href="../../#l01433">SmartAI::IsMainSpellPrevented()</a>, <a class="el" href="../../#l00294">IsReady()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, and <a class="el" href="../../#l00246">npc_pet_dk_ebon_gargoyle::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -1787,9 +1818,9 @@ template&lt;class Type , class Period &gt; </div>
 <div class="line"><span class="lineno">  751</span>        <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">_categoryCooldowns</a>[categoryKey] = &amp;entry;</div>
 <div class="line"><span class="lineno">  752</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00196">_categoryCooldowns</a>, <a class="el" href="../../#l00050">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00049">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, and <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">_categoryCooldowns</a>, <a class="el" href="../../#l00050">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00049">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, and <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, and <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, and <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>.</p>
 
 </div>
 </div>
@@ -1855,11 +1886,11 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  178</span>            <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a2e7b0e6a8b4a284a03951938a81cc036">_cooldownsSavedGen</a>-&gt;store(<a class="code hl_variable" href="../../de/d60/classSpellHistory.html#aa2487598d71fb6f8598f0702f93bbc14">_cooldownsDirtyGen</a>, std::memory_order_release);</div>
 <div class="line"><span class="lineno">  179</span>    }</div>
 <div class="line"><span class="lineno">  180</span>}</div>
-<div class="ttc" id="aclassSpellHistory_html_a0eb48164281891df8830c59223c20e94"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a0eb48164281891df8830c59223c20e94">SpellHistory::IsCooldownsDirty</a></div><div class="ttdeci">bool IsCooldownsDirty() const</div><div class="ttdef"><b>Definition</b> SpellHistory.h:187</div></div>
+<div class="ttc" id="aclassSpellHistory_html_a0eb48164281891df8830c59223c20e94"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a0eb48164281891df8830c59223c20e94">SpellHistory::IsCooldownsDirty</a></div><div class="ttdeci">bool IsCooldownsDirty() const</div><div class="ttdef"><b>Definition</b> SpellHistory.h:190</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00200">_cooldownsSavedGen</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CooldownEnd</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00187">IsCooldownsDirty()</a>, <a class="el" href="../../#l00118">IsPerItemCooldownRow()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00203">_cooldownsSavedGen</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00047">SpellHistory::CooldownEntry::CooldownEnd</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00190">IsCooldownsDirty()</a>, <a class="el" href="../../#l00118">IsPerItemCooldownRow()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l05103">Player::LoadFromDB()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l05115">Player::LoadFromDB()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -1954,24 +1985,24 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  937</span>    }</div>
 <div class="line"><span class="lineno">  938</span>}</div>
 <div class="ttc" id="aPetDefines_8h_html_a4135b2b50486d91baa260c63a20f15f5aa45b4f700fe69b9edae4fb979b988ffe"><div class="ttname"><a href="../../d6/d9a/PetDefines_8h.html#a4135b2b50486d91baa260c63a20f15f5aa45b4f700fe69b9edae4fb979b988ffe">PETSPELL_REMOVED</a></div><div class="ttdeci">@ PETSPELL_REMOVED</div><div class="ttdef"><b>Definition</b> PetDefines.h:69</div></div>
-<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a></div><div class="ttdeci">@ PLAYERSPELL_REMOVED</div><div class="ttdef"><b>Definition</b> Player.h:143</div></div>
+<div class="ttc" id="aPlayer_8h_html_aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50"><div class="ttname"><a href="../../da/dbf/Player_8h.html#aeba4f8d5fc0fa3fd00538df69077ba55a1a8411f74fdb6a5715ed8cfca6b96a50">PLAYERSPELL_REMOVED</a></div><div class="ttdeci">@ PLAYERSPELL_REMOVED</div><div class="ttdef"><b>Definition</b> Player.h:144</div></div>
 <div class="ttc" id="aUnit_8h_html_a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a></div><div class="ttdeci">@ SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</div><div class="ttdoc">Also starts the cooldown of spells that wait for an event.</div><div class="ttdef"><b>Definition</b> Unit.h:670</div></div>
 <div class="ttc" id="aUnit_8h_html_ac6af0816f1cdb55cd57c5975ff99ad18"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ac6af0816f1cdb55cd57c5975ff99ad18">MAX_CREATURE_SPELLS</a></div><div class="ttdeci">static constexpr uint32 MAX_CREATURE_SPELLS</div><div class="ttdef"><b>Definition</b> Unit.h:53</div></div>
 <div class="ttc" id="aUnit_8h_html_acd1c012e0d368edde1e17c9ed84836f2"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#acd1c012e0d368edde1e17c9ed84836f2">PacketCooldowns</a></div><div class="ttdeci">std::unordered_map&lt; uint32, uint32 &gt; PacketCooldowns</div><div class="ttdef"><b>Definition</b> Unit.h:673</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
-<div class="ttc" id="aclassObject_html_ab0e2ef1ac1daa91476f749e0ec6ad3c6"><div class="ttname"><a href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">Object::ToCreature</a></div><div class="ttdeci">Creature * ToCreature()</div><div class="ttdef"><b>Definition</b> Object.h:212</div></div>
+<div class="ttc" id="aclassObject_html_ab0e2ef1ac1daa91476f749e0ec6ad3c6"><div class="ttname"><a href="../../d8/d4b/classObject.html#ab0e2ef1ac1daa91476f749e0ec6ad3c6">Object::ToCreature</a></div><div class="ttdeci">Creature * ToCreature()</div><div class="ttdef"><b>Definition</b> Object.h:216</div></div>
 <div class="ttc" id="aclassPet_html"><div class="ttname"><a href="../../df/d14/classPet.html">Pet</a></div><div class="ttdef"><b>Definition</b> Pet.h:53</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a73ccef2e8d7d62127b030edd07196bde"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a73ccef2e8d7d62127b030edd07196bde">SpellHistory::SetSchoolLockout</a></div><div class="ttdeci">void SetSchoolLockout(SpellSchoolMask schoolMask, uint32 lockoutTime)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:865</div></div>
-<div class="ttc" id="aclassSpellHistory_html_af30e409522a057a5f8aac39b43f31f23"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">SpellHistory::GetPlayerOwner</a></div><div class="ttdeci">Player * GetPlayerOwner() const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1005</div></div>
+<div class="ttc" id="aclassSpellHistory_html_af30e409522a057a5f8aac39b43f31f23"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">SpellHistory::GetPlayerOwner</a></div><div class="ttdeci">Player * GetPlayerOwner() const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1015</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a16e049ec579732409fb7029e8f8863a1"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a16e049ec579732409fb7029e8f8863a1">SpellInfo::PreventionType</a></div><div class="ttdeci">uint32 PreventionType</div><div class="ttdef"><b>Definition</b> SpellInfo.h:416</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a8dc618d81b8658f72b686f8ac9e90829"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a8dc618d81b8658f72b686f8ac9e90829">SpellInfo::GetSchoolMask</a></div><div class="ttdeci">SpellSchoolMask GetSchoolMask() const</div><div class="ttdef"><b>Definition</b> SpellInfo.cpp:1985</div></div>
 <div class="ttc" id="aclassUnit_html_a16c186b19f846fbce1252427943caefc"><div class="ttname"><a href="../../df/dd9/classUnit.html#a16c186b19f846fbce1252427943caefc">Unit::ToPet</a></div><div class="ttdeci">Pet * ToPet()</div><div class="ttdef"><b>Definition</b> Unit.h:766</div></div>
-<div class="ttc" id="aclassUnit_html_aa17126e9f3cf60c0baea35ff9406b522"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">Unit::BuildCooldownPacket</a></div><div class="ttdeci">void BuildCooldownPacket(WorldPacket &amp;data, uint8 flags, uint32 spellId, uint32 cooldown)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18240</div></div>
+<div class="ttc" id="aclassUnit_html_aa17126e9f3cf60c0baea35ff9406b522"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">Unit::BuildCooldownPacket</a></div><div class="ttdeci">void BuildCooldownPacket(WorldPacket &amp;data, uint8 flags, uint32 spellId, uint32 cooldown)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18261</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00099">AddCooldown()</a>, <a class="el" href="../../#l18240">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l01985">SpellInfo::GetSchoolMask()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00053">MAX_CREATURE_SPELLS</a>, <a class="el" href="../../#l00069">PETSPELL_REMOVED</a>, <a class="el" href="../../#l00143">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00416">SpellInfo::PreventionType</a>, <a class="el" href="../../#l00865">SetSchoolLockout()</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l01558">SPELL_PREVENTION_TYPE_SILENCE</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00212">Object::ToCreature()</a>, <a class="el" href="../../#l00766">Unit::ToPet()</a>, and <a class="el" href="../../#l00208">Object::ToPlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00099">AddCooldown()</a>, <a class="el" href="../../#l18261">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l01985">SpellInfo::GetSchoolMask()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00053">MAX_CREATURE_SPELLS</a>, <a class="el" href="../../#l00069">PETSPELL_REMOVED</a>, <a class="el" href="../../#l00144">PLAYERSPELL_REMOVED</a>, <a class="el" href="../../#l00416">SpellInfo::PreventionType</a>, <a class="el" href="../../#l00865">SetSchoolLockout()</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l01558">SPELL_PREVENTION_TYPE_SILENCE</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00216">Object::ToCreature()</a>, <a class="el" href="../../#l00766">Unit::ToPet()</a>, and <a class="el" href="../../#l00212">Object::ToPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03951">Spell::EffectInterruptCast()</a>, <a class="el" href="../../#l00223">TEST_F()</a>, and <a class="el" href="../../#l00253">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03952">Spell::EffectInterruptCast()</a>, <a class="el" href="../../#l00223">TEST_F()</a>, and <a class="el" href="../../#l00253">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -2039,10 +2070,10 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  638</span>        playerOwner-&gt;SendDirectMessage(&amp;data);</div>
 <div class="line"><span class="lineno">  639</span>    }</div>
 <div class="line"><span class="lineno">  640</span>}</div>
-<div class="ttc" id="aclassSpellHistory_html_ada4c972f70af5c0d9a0eeaf4e0043f2b"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ada4c972f70af5c0d9a0eeaf4e0043f2b">SpellHistory::EraseCooldown</a></div><div class="ttdeci">CooldownStorageType::iterator EraseCooldown(CooldownStorageType::iterator itr)</div><div class="ttdef"><b>Definition</b> SpellHistory.h:180</div></div>
+<div class="ttc" id="aclassSpellHistory_html_ada4c972f70af5c0d9a0eeaf4e0043f2b"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ada4c972f70af5c0d9a0eeaf4e0043f2b">SpellHistory::EraseCooldown</a></div><div class="ttdeci">CooldownStorageType::iterator EraseCooldown(CooldownStorageType::iterator itr)</div><div class="ttdef"><b>Definition</b> SpellHistory.h:183</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba5fec169c1f6ef708fd7217f7dcba3a31"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5fec169c1f6ef708fd7217f7dcba3a31">SMSG_MODIFY_COOLDOWN</a></div><div class="ttdeci">@ SMSG_MODIFY_COOLDOWN</div><div class="ttdef"><b>Definition</b> Opcodes.h:1199</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00180">EraseCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, <a class="el" href="../../#l01199">SMSG_MODIFY_COOLDOWN</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00183">EraseCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, <a class="el" href="../../#l01199">SMSG_MODIFY_COOLDOWN</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00197">TEST_F()</a>, and <a class="el" href="../../#l00477">TEST_F()</a>.</p>
 
@@ -2080,11 +2111,11 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  693</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">_categoryCooldowns</a>.clear();</div>
 <div class="line"><span class="lineno">  694</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.clear();</div>
 <div class="line"><span class="lineno">  695</span>}</div>
-<div class="ttc" id="aclassSpellHistory_html_a5a2f17eb25db2e54f6bad28cc807df79"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a5a2f17eb25db2e54f6bad28cc807df79">SpellHistory::SendClearCooldowns</a></div><div class="ttdeci">void SendClearCooldowns(std::vector&lt; int32 &gt; const &amp;cooldowns) const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1010</div></div>
+<div class="ttc" id="aclassSpellHistory_html_a5a2f17eb25db2e54f6bad28cc807df79"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a5a2f17eb25db2e54f6bad28cc807df79">SpellHistory::SendClearCooldowns</a></div><div class="ttdeci">void SendClearCooldowns(std::vector&lt; int32 &gt; const &amp;cooldowns) const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1020</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00196">_categoryCooldowns</a>, <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, and <a class="el" href="../../#l01010">SendClearCooldowns()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">_categoryCooldowns</a>, <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, and <a class="el" href="../../#l01020">SendClearCooldowns()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03373">Spell::EffectSummonPet()</a>, <a class="el" href="../../#l01111">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00755">TEST_F()</a>, <a class="el" href="../../#l00733">TEST_F()</a>, <a class="el" href="../../#l00197">TEST_F()</a>, and <a class="el" href="../../#l00117">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03374">Spell::EffectSummonPet()</a>, <a class="el" href="../../#l01112">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00205">TEST_F()</a>, <a class="el" href="../../#l00755">TEST_F()</a>, <a class="el" href="../../#l00733">TEST_F()</a>, <a class="el" href="../../#l00197">TEST_F()</a>, and <a class="el" href="../../#l00117">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -2121,7 +2152,7 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  674</span>    itr = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#ada4c972f70af5c0d9a0eeaf4e0043f2b">EraseCooldown</a>(itr);</div>
 <div class="line"><span class="lineno">  675</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00180">EraseCooldown()</a>, and <a class="el" href="../../#l01005">GetPlayerOwner()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00183">EraseCooldown()</a>, and <a class="el" href="../../#l01015">GetPlayerOwner()</a>.</p>
 
 </div>
 </div>
@@ -2164,9 +2195,9 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  665</span>            playerOwner-&gt;SendClearCooldown(spellId, <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>);</div>
 <div class="line"><span class="lineno">  666</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00180">EraseCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, and <a class="el" href="../../#l01005">GetPlayerOwner()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00183">EraseCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, and <a class="el" href="../../#l01015">GetPlayerOwner()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l04316">Spell::_cast()</a>, <a class="el" href="../../#l04209">Spell::cancel()</a>, <a class="el" href="../../#l00948">Spell::EffectTriggerMissileSpell()</a>, <a class="el" href="../../#l00817">Spell::EffectTriggerSpell()</a>, <a class="el" href="../../#l05056">Spell::finish()</a>, <a class="el" href="../../#l01249">spell_dru_berserk::HandleAfterCast()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00823">debug_commandscript::HandleDebugCooldownCommand()</a>, <a class="el" href="../../#l00677">spell_hun_readiness::HandleDummy()</a>, <a class="el" href="../../#l03562">spell_item_rocket_boots::HandleDummy()</a>, <a class="el" href="../../#l00785">spell_rog_vanish::HandleEffect()</a>, <a class="el" href="../../#l00259">spell_the_flag_of_ownership::HandleFinish()</a>, <a class="el" href="../../#l02774">spell_dk_rime::HandleProc()</a>, <a class="el" href="../../#l01166">spell_mage_glyph_of_ice_block::HandleProc()</a>, <a class="el" href="../../#l02182">spell_gen_divine_storm_cd_reset::HandleScript()</a>, <a class="el" href="../../#l01438">AuraEffect::HandleShapeshiftBoosts()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04320">Spell::_cast()</a>, <a class="el" href="../../#l04211">Spell::cancel()</a>, <a class="el" href="../../#l00949">Spell::EffectTriggerMissileSpell()</a>, <a class="el" href="../../#l00818">Spell::EffectTriggerSpell()</a>, <a class="el" href="../../#l05065">Spell::finish()</a>, <a class="el" href="../../#l01249">spell_dru_berserk::HandleAfterCast()</a>, <a class="el" href="../../#l01393">Aura::HandleAuraSpecificMods()</a>, <a class="el" href="../../#l00823">debug_commandscript::HandleDebugCooldownCommand()</a>, <a class="el" href="../../#l00677">spell_hun_readiness::HandleDummy()</a>, <a class="el" href="../../#l03562">spell_item_rocket_boots::HandleDummy()</a>, <a class="el" href="../../#l00786">spell_rog_vanish::HandleEffect()</a>, <a class="el" href="../../#l00259">spell_the_flag_of_ownership::HandleFinish()</a>, <a class="el" href="../../#l02774">spell_dk_rime::HandleProc()</a>, <a class="el" href="../../#l01166">spell_mage_glyph_of_ice_block::HandleProc()</a>, <a class="el" href="../../#l02182">spell_gen_divine_storm_cd_reset::HandleScript()</a>, <a class="el" href="../../#l01439">AuraEffect::HandleShapeshiftBoosts()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -2227,7 +2258,7 @@ template&lt;typename Predicate &gt; </div>
 <div class="line"><span class="lineno">  136</span>    }</div>
 <div class="ttc" id="aclassSpellHistory_html_a4f0024451a0ec1abe8183ecb860e65d6"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a4f0024451a0ec1abe8183ecb860e65d6">SpellHistory::ResetCooldown</a></div><div class="ttdeci">void ResetCooldown(uint32 spellId, bool update=false)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:653</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01111">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00677">spell_hun_readiness::HandleDummy()</a>, <a class="el" href="../../#l03755">spell_item_refocus::HandleDummy()</a>, <a class="el" href="../../#l00497">spell_mage_cold_snap::HandleDummy()</a>, <a class="el" href="../../#l00474">spell_rog_preparation::HandleDummy()</a>, <a class="el" href="../../#l01193">spell_warr_sword_and_board::HandleProc()</a>, and <a class="el" href="../../#l03896">Player::RemoveArenaSpellCooldowns()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01112">misc_commandscript::HandleCooldownCommand()</a>, <a class="el" href="../../#l00677">spell_hun_readiness::HandleDummy()</a>, <a class="el" href="../../#l03755">spell_item_refocus::HandleDummy()</a>, <a class="el" href="../../#l00497">spell_mage_cold_snap::HandleDummy()</a>, <a class="el" href="../../#l00475">spell_rog_preparation::HandleDummy()</a>, <a class="el" href="../../#l01193">spell_warr_sword_and_board::HandleProc()</a>, and <a class="el" href="../../#l03557">Player::RemoveArenaSpellCooldowns()</a>.</p>
 
 </div>
 </div>
@@ -2251,7 +2282,7 @@ template&lt;typename Predicate &gt; </div>
 <div class="line"><span class="lineno">  955</span>}</div>
 <div class="ttc" id="aclassSpellHistory_html_ac6cbcf89a237e77376ec605bf52489f9"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ac6cbcf89a237e77376ec605bf52489f9">SpellHistory::Clock</a></div><div class="ttdeci">std::chrono::system_clock Clock</div><div class="ttdef"><b>Definition</b> SpellHistory.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00197">_schoolLockouts</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00200">_schoolLockouts</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00268">boss_shade_of_aran::JustEngagedWith()</a>.</p>
 
@@ -2271,62 +2302,62 @@ template&lt;typename Predicate &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1127</span>{</div>
-<div class="line"><span class="lineno"> 1128</span>    <span class="comment">// category cooldows are not preserved.</span></div>
-<div class="line"><span class="lineno"> 1129</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>())</div>
-<div class="line"><span class="lineno"> 1130</span>    {</div>
-<div class="line"><span class="lineno"> 1131</span>        <span class="comment">// add all profession CDs created while in duel (if any)</span></div>
-<div class="line"><span class="lineno"> 1132</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno"> 1133</span>        {</div>
-<div class="line"><span class="lineno"> 1134</span>            <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spellInfo = <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(itr-&gt;first.SpellId);</div>
-<div class="line"><span class="lineno"> 1135</span>            <span class="keywordflow">if</span> (!spellInfo)</div>
-<div class="line"><span class="lineno"> 1136</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1137</span> </div>
-<div class="line"><span class="lineno"> 1138</span>            <span class="keywordflow">if</span> (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a354b312d22f0591378e7b031a2ccd887">RecoveryTime</a> &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> ||</div>
-<div class="line"><span class="lineno"> 1139</span>                spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a7f41763dc08f0ec7435bbbfc9c30ac2b">CategoryRecoveryTime</a> &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>)</div>
-<div class="line"><span class="lineno"> 1140</span>                <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>[itr-&gt;first] = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>[itr-&gt;first];</div>
-<div class="line"><span class="lineno"> 1141</span>        }</div>
-<div class="line"><span class="lineno"> 1142</span> </div>
-<div class="line"><span class="lineno"> 1143</span>        <span class="comment">// check for spell with onHold active before and during the duel</span></div>
-<div class="line"><span class="lineno"> 1144</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno"> 1145</span>        {</div>
-<div class="line"><span class="lineno"> 1146</span>            <span class="keywordflow">if</span> (itr-&gt;second.OnHold)</div>
-<div class="line"><span class="lineno"> 1147</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1148</span> </div>
-<div class="line"><span class="lineno"> 1149</span>            CooldownEntry&amp; entry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#afab2bedaeef77013757b53fe159f68c5">GetOrAddCooldown</a>(itr-&gt;first);</div>
-<div class="line"><span class="lineno"> 1150</span>            <span class="keywordflow">if</span> (entry.OnHold)</div>
-<div class="line"><span class="lineno"> 1151</span>                <span class="keywordflow">continue</span>;</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1137</span>{</div>
+<div class="line"><span class="lineno"> 1138</span>    <span class="comment">// category cooldows are not preserved.</span></div>
+<div class="line"><span class="lineno"> 1139</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a328d5f752cc33ed398b3d9861ef6929d">ToPlayer</a>())</div>
+<div class="line"><span class="lineno"> 1140</span>    {</div>
+<div class="line"><span class="lineno"> 1141</span>        <span class="comment">// add all profession CDs created while in duel (if any)</span></div>
+<div class="line"><span class="lineno"> 1142</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno"> 1143</span>        {</div>
+<div class="line"><span class="lineno"> 1144</span>            <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spellInfo = <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(itr-&gt;first.SpellId);</div>
+<div class="line"><span class="lineno"> 1145</span>            <span class="keywordflow">if</span> (!spellInfo)</div>
+<div class="line"><span class="lineno"> 1146</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1147</span> </div>
+<div class="line"><span class="lineno"> 1148</span>            <span class="keywordflow">if</span> (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a354b312d22f0591378e7b031a2ccd887">RecoveryTime</a> &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> ||</div>
+<div class="line"><span class="lineno"> 1149</span>                spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a7f41763dc08f0ec7435bbbfc9c30ac2b">CategoryRecoveryTime</a> &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a>)</div>
+<div class="line"><span class="lineno"> 1150</span>                <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>[itr-&gt;first] = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>[itr-&gt;first];</div>
+<div class="line"><span class="lineno"> 1151</span>        }</div>
 <div class="line"><span class="lineno"> 1152</span> </div>
-<div class="line"><span class="lineno"> 1153</span>            <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a014ab833bd9c58e9cffbae5242d06b4a">UnlinkCategoryCooldown</a>(entry);</div>
-<div class="line"><span class="lineno"> 1154</span>            entry = itr-&gt;second;</div>
-<div class="line"><span class="lineno"> 1155</span>            <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a0cd813bfcbacaee930fc671edaca176a">LinkCategoryCooldown</a>(entry);</div>
-<div class="line"><span class="lineno"> 1156</span>        }</div>
-<div class="line"><span class="lineno"> 1157</span> </div>
-<div class="line"><span class="lineno"> 1158</span>        <span class="comment">// update the client: restore old cooldowns</span></div>
-<div class="line"><span class="lineno"> 1159</span>        <a class="code hl_typedef" href="../../d1/daf/Unit_8h.html#acd1c012e0d368edde1e17c9ed84836f2">PacketCooldowns</a> cooldowns;</div>
-<div class="line"><span class="lineno"> 1160</span>        Clock::time_point now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>();</div>
-<div class="line"><span class="lineno"> 1161</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno"> 1162</span>        {</div>
-<div class="line"><span class="lineno"> 1163</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cooldownDuration = itr-&gt;second.CooldownEnd &gt; now ? <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::chrono::duration_cast&lt;std::chrono::milliseconds&gt;(itr-&gt;second.CooldownEnd - now).count()) : 0;</div>
-<div class="line"><span class="lineno"> 1164</span> </div>
-<div class="line"><span class="lineno"> 1165</span>            <span class="comment">// cooldownDuration must be between 0 and 10 minutes in order to avoid any visual bugs</span></div>
-<div class="line"><span class="lineno"> 1166</span>            <span class="keywordflow">if</span> (!cooldownDuration || cooldownDuration &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> || itr-&gt;second.OnHold)</div>
-<div class="line"><span class="lineno"> 1167</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1168</span> </div>
-<div class="line"><span class="lineno"> 1169</span>            cooldowns[itr-&gt;first.SpellId] = cooldownDuration;</div>
-<div class="line"><span class="lineno"> 1170</span>        }</div>
-<div class="line"><span class="lineno"> 1171</span> </div>
-<div class="line"><span class="lineno"> 1172</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
-<div class="line"><span class="lineno"> 1173</span>        <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">BuildCooldownPacket</a>(data, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, cooldowns);</div>
-<div class="line"><span class="lineno"> 1174</span>        player-&gt;SendDirectMessage(&amp;data);</div>
-<div class="line"><span class="lineno"> 1175</span>    }</div>
-<div class="line"><span class="lineno"> 1176</span>}</div>
+<div class="line"><span class="lineno"> 1153</span>        <span class="comment">// check for spell with onHold active before and during the duel</span></div>
+<div class="line"><span class="lineno"> 1154</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno"> 1155</span>        {</div>
+<div class="line"><span class="lineno"> 1156</span>            <span class="keywordflow">if</span> (itr-&gt;second.OnHold)</div>
+<div class="line"><span class="lineno"> 1157</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1158</span> </div>
+<div class="line"><span class="lineno"> 1159</span>            CooldownEntry&amp; entry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#afab2bedaeef77013757b53fe159f68c5">GetOrAddCooldown</a>(itr-&gt;first);</div>
+<div class="line"><span class="lineno"> 1160</span>            <span class="keywordflow">if</span> (entry.OnHold)</div>
+<div class="line"><span class="lineno"> 1161</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1162</span> </div>
+<div class="line"><span class="lineno"> 1163</span>            <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a014ab833bd9c58e9cffbae5242d06b4a">UnlinkCategoryCooldown</a>(entry);</div>
+<div class="line"><span class="lineno"> 1164</span>            entry = itr-&gt;second;</div>
+<div class="line"><span class="lineno"> 1165</span>            <a class="code hl_function" href="../../de/d60/classSpellHistory.html#a0cd813bfcbacaee930fc671edaca176a">LinkCategoryCooldown</a>(entry);</div>
+<div class="line"><span class="lineno"> 1166</span>        }</div>
+<div class="line"><span class="lineno"> 1167</span> </div>
+<div class="line"><span class="lineno"> 1168</span>        <span class="comment">// update the client: restore old cooldowns</span></div>
+<div class="line"><span class="lineno"> 1169</span>        <a class="code hl_typedef" href="../../d1/daf/Unit_8h.html#acd1c012e0d368edde1e17c9ed84836f2">PacketCooldowns</a> cooldowns;</div>
+<div class="line"><span class="lineno"> 1170</span>        Clock::time_point now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>();</div>
+<div class="line"><span class="lineno"> 1171</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.begin(); itr != <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno"> 1172</span>        {</div>
+<div class="line"><span class="lineno"> 1173</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> cooldownDuration = itr-&gt;second.CooldownEnd &gt; now ? <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::chrono::duration_cast&lt;std::chrono::milliseconds&gt;(itr-&gt;second.CooldownEnd - now).count()) : 0;</div>
+<div class="line"><span class="lineno"> 1174</span> </div>
+<div class="line"><span class="lineno"> 1175</span>            <span class="comment">// cooldownDuration must be between 0 and 10 minutes in order to avoid any visual bugs</span></div>
+<div class="line"><span class="lineno"> 1176</span>            <span class="keywordflow">if</span> (!cooldownDuration || cooldownDuration &gt; 10 * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a> * <a class="code hl_variable" href="../../dc/d33/Common_8h.html#a84190f79c8167211609f67284e066c58">IN_MILLISECONDS</a> || itr-&gt;second.OnHold)</div>
+<div class="line"><span class="lineno"> 1177</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1178</span> </div>
+<div class="line"><span class="lineno"> 1179</span>            cooldowns[itr-&gt;first.SpellId] = cooldownDuration;</div>
+<div class="line"><span class="lineno"> 1180</span>        }</div>
+<div class="line"><span class="lineno"> 1181</span> </div>
+<div class="line"><span class="lineno"> 1182</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
+<div class="line"><span class="lineno"> 1183</span>        <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">BuildCooldownPacket</a>(data, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, cooldowns);</div>
+<div class="line"><span class="lineno"> 1184</span>        player-&gt;SendDirectMessage(&amp;data);</div>
+<div class="line"><span class="lineno"> 1185</span>    }</div>
+<div class="line"><span class="lineno"> 1186</span>}</div>
 <div class="ttc" id="aCommon_8h_html_afacf27522adfacf698390ddafc53fa30"><div class="ttname"><a href="../../dc/d33/Common_8h.html#afacf27522adfacf698390ddafc53fa30">MINUTE</a></div><div class="ttdeci">constexpr auto MINUTE</div><div class="ttdef"><b>Definition</b> Common.h:47</div></div>
-<div class="ttc" id="aclassSpellHistory_html_ac8d3ad55ea4ce77ad38bba99127e5067"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">SpellHistory::_spellCooldownsBeforeDuel</a></div><div class="ttdeci">CooldownStorageType _spellCooldownsBeforeDuel</div><div class="ttdef"><b>Definition</b> SpellHistory.h:195</div></div>
+<div class="ttc" id="aclassSpellHistory_html_ac8d3ad55ea4ce77ad38bba99127e5067"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">SpellHistory::_spellCooldownsBeforeDuel</a></div><div class="ttdeci">CooldownStorageType _spellCooldownsBeforeDuel</div><div class="ttdef"><b>Definition</b> SpellHistory.h:198</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a354b312d22f0591378e7b031a2ccd887"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a354b312d22f0591378e7b031a2ccd887">SpellInfo::RecoveryTime</a></div><div class="ttdeci">uint32 RecoveryTime</div><div class="ttdef"><b>Definition</b> SpellInfo.h:374</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a7f41763dc08f0ec7435bbbfc9c30ac2b"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a7f41763dc08f0ec7435bbbfc9c30ac2b">SpellInfo::CategoryRecoveryTime</a></div><div class="ttdeci">uint32 CategoryRecoveryTime</div><div class="ttdef"><b>Definition</b> SpellInfo.h:375</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00195">_spellCooldownsBeforeDuel</a>, <a class="el" href="../../#l18240">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00375">SpellInfo::CategoryRecoveryTime</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, <a class="el" href="../../#l00047">MINUTE</a>, <a class="el" href="../../#l00051">SpellHistory::CooldownEntry::OnHold</a>, <a class="el" href="../../#l00374">SpellInfo::RecoveryTime</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00208">Object::ToPlayer()</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00198">_spellCooldownsBeforeDuel</a>, <a class="el" href="../../#l18261">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00375">SpellInfo::CategoryRecoveryTime</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00741">LinkCategoryCooldown()</a>, <a class="el" href="../../#l00047">MINUTE</a>, <a class="el" href="../../#l00051">SpellHistory::CooldownEntry::OnHold</a>, <a class="el" href="../../#l00374">SpellInfo::RecoveryTime</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00212">Object::ToPlayer()</a>, and <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00117">TEST_F()</a>.</p>
 
@@ -2346,11 +2377,11 @@ template&lt;typename Predicate &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1122</span>{</div>
-<div class="line"><span class="lineno"> 1123</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a> = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>;</div>
-<div class="line"><span class="lineno"> 1124</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1132</span>{</div>
+<div class="line"><span class="lineno"> 1133</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac8d3ad55ea4ce77ad38bba99127e5067">_spellCooldownsBeforeDuel</a> = <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#a7e93f02190efd6e8fe9a1dfb378f71dd">_spellCooldowns</a>;</div>
+<div class="line"><span class="lineno"> 1134</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, and <a class="el" href="../../#l00195">_spellCooldownsBeforeDuel</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, and <a class="el" href="../../#l00198">_spellCooldownsBeforeDuel</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00117">TEST_F()</a>.</p>
 
@@ -2418,9 +2449,9 @@ template&lt;class OwnerType &gt; </div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aclassPreparedStatement_html"><div class="ttname"><a href="../../d7/d0f/classPreparedStatement.html">PreparedStatement</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:157</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00199">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00200">_cooldownsSavedGen</a>, <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, and <a class="el" href="../../#l00187">IsCooldownsDirty()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00202">_cooldownsDirtyGen</a>, <a class="el" href="../../#l00203">_cooldownsSavedGen</a>, <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, and <a class="el" href="../../#l00190">IsCooldownsDirty()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00503">Pet::SavePetToDB()</a>, <a class="el" href="../../#l07331">Player::SaveToDB()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00504">Pet::SavePetToDB()</a>, <a class="el" href="../../#l07343">Player::SaveToDB()</a>, and <a class="el" href="../../#l00197">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -2447,13 +2478,13 @@ template&lt;class OwnerType &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1011</span>{</div>
-<div class="line"><span class="lineno"> 1012</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerOwner = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">GetPlayerOwner</a>())</div>
-<div class="line"><span class="lineno"> 1013</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spell : cooldowns)</div>
-<div class="line"><span class="lineno"> 1014</span>            playerOwner-&gt;SendClearCooldown(spell, <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>);</div>
-<div class="line"><span class="lineno"> 1015</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1021</span>{</div>
+<div class="line"><span class="lineno"> 1022</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* playerOwner = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">GetPlayerOwner</a>())</div>
+<div class="line"><span class="lineno"> 1023</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spell : cooldowns)</div>
+<div class="line"><span class="lineno"> 1024</span>            playerOwner-&gt;SendClearCooldown(spell, <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>);</div>
+<div class="line"><span class="lineno"> 1025</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, and <a class="el" href="../../#l15949">Player::SendClearCooldown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, and <a class="el" href="../../#l15371">Player::SendClearCooldown()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00677">ResetAllCooldowns()</a>.</p>
 
@@ -2541,14 +2572,14 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  564</span>    <span class="comment">// start cooldowns at server side, if any</span></div>
 <div class="line"><span class="lineno">  565</span>    startOrClearCooldown(spellInfo);</div>
 <div class="line"><span class="lineno">  566</span>}</div>
-<div class="ttc" id="aPlayer_8h_html_a61317a227dcccc7286c2b0be21765bf0a41052e06213fa21f1fa755383982830c"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a61317a227dcccc7286c2b0be21765bf0a41052e06213fa21f1fa755383982830c">CHEAT_COOLDOWN</a></div><div class="ttdeci">@ CHEAT_COOLDOWN</div><div class="ttdef"><b>Definition</b> Player.h:983</div></div>
-<div class="ttc" id="aclassObject_html_a1b9ed00e8d7ac5fed698ef6431905296"><div class="ttname"><a href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">Object::IsPlayer</a></div><div class="ttdeci">bool IsPlayer() const</div><div class="ttdef"><b>Definition</b> Object.h:207</div></div>
-<div class="ttc" id="aclassPlayer_html_a692d13187869363b07cb33eb96c2d4a5"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a692d13187869363b07cb33eb96c2d4a5">Player::GetCommandStatus</a></div><div class="ttdeci">bool GetCommandStatus(uint32 command) const</div><div class="ttdef"><b>Definition</b> Player.h:1198</div></div>
+<div class="ttc" id="aPlayer_8h_html_a61317a227dcccc7286c2b0be21765bf0a41052e06213fa21f1fa755383982830c"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a61317a227dcccc7286c2b0be21765bf0a41052e06213fa21f1fa755383982830c">CHEAT_COOLDOWN</a></div><div class="ttdeci">@ CHEAT_COOLDOWN</div><div class="ttdef"><b>Definition</b> Player.h:976</div></div>
+<div class="ttc" id="aclassObject_html_a1b9ed00e8d7ac5fed698ef6431905296"><div class="ttname"><a href="../../d8/d4b/classObject.html#a1b9ed00e8d7ac5fed698ef6431905296">Object::IsPlayer</a></div><div class="ttdeci">bool IsPlayer() const</div><div class="ttdef"><b>Definition</b> Object.h:211</div></div>
+<div class="ttc" id="aclassPlayer_html_a692d13187869363b07cb33eb96c2d4a5"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a692d13187869363b07cb33eb96c2d4a5">Player::GetCommandStatus</a></div><div class="ttdeci">bool GetCommandStatus(uint32 command) const</div><div class="ttdef"><b>Definition</b> Player.h:1182</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba2afee601e77270eb586edd96c08bb57e"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba2afee601e77270eb586edd96c08bb57e">SMSG_COOLDOWN_EVENT</a></div><div class="ttdeci">@ SMSG_COOLDOWN_EVENT</div><div class="ttdef"><b>Definition</b> Opcodes.h:339</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00983">CHEAT_COOLDOWN</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01198">Player::GetCommandStatus()</a>, <a class="el" href="../../#l00120">Object::GetGUID()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00207">Object::IsPlayer()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l00339">SMSG_COOLDOWN_EVENT</a>, <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, and <a class="el" href="../../#l00208">Object::ToPlayer()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00976">CHEAT_COOLDOWN</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01182">Player::GetCommandStatus()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00211">Object::IsPlayer()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l00339">SMSG_COOLDOWN_EVENT</a>, <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, and <a class="el" href="../../#l00212">Object::ToPlayer()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l04843">Spell::_handle_finish_phase()</a>, <a class="el" href="../../#l00495">Aura::_UnapplyForTarget()</a>, <a class="el" href="../../#l05056">Spell::finish()</a>, <a class="el" href="../../#l07128">Unit::RemoveGameObject()</a>, <a class="el" href="../../#l08523">Unit::SetMinion()</a>, <a class="el" href="../../#l00567">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, and <a class="el" href="../../#l01742">Player::UpdatePotionCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l04849">Spell::_handle_finish_phase()</a>, <a class="el" href="../../#l00495">Aura::_UnapplyForTarget()</a>, <a class="el" href="../../#l05065">Spell::finish()</a>, <a class="el" href="../../#l07129">Unit::RemoveGameObject()</a>, <a class="el" href="../../#l08535">Unit::SetMinion()</a>, <a class="el" href="../../#l00567">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, and <a class="el" href="../../#l01742">Player::UpdatePotionCooldown()</a>.</p>
 
 </div>
 </div>
@@ -2585,55 +2616,55 @@ template&lt;class OwnerType &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1018</span>{</div>
-<div class="line"><span class="lineno"> 1019</span>    <span class="comment">// The controlling player only learns creature cooldowns from us, category spells included</span></div>
-<div class="line"><span class="lineno"> 1020</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">GetPlayerOwner</a>();</div>
-<div class="line"><span class="lineno"> 1021</span>    <span class="keywordflow">if</span> (!player)</div>
-<div class="line"><span class="lineno"> 1022</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1023</span> </div>
-<div class="line"><span class="lineno"> 1024</span>    <a class="code hl_typedef" href="../../d1/daf/Unit_8h.html#acd1c012e0d368edde1e17c9ed84836f2">PacketCooldowns</a> cooldowns;</div>
-<div class="line"><span class="lineno"> 1025</span>    <span class="keywordflow">if</span> (categoryId)</div>
-<div class="line"><span class="lineno"> 1026</span>    {</div>
-<div class="line"><span class="lineno"> 1027</span>        SpellCategoryStore::const_iterator categoryItr = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a357be1b6485b6d254d478dc333999ac5">sSpellsByCategoryStore</a>.find(categoryId);</div>
-<div class="line"><span class="lineno"> 1028</span>        <span class="keywordflow">if</span> (categoryItr != <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a357be1b6485b6d254d478dc333999ac5">sSpellsByCategoryStore</a>.end())</div>
-<div class="line"><span class="lineno"> 1029</span>        {</div>
-<div class="line"><span class="lineno"> 1030</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [itemBased, categorySpellId] : categoryItr-&gt;second)</div>
-<div class="line"><span class="lineno"> 1031</span>            {</div>
-<div class="line"><span class="lineno"> 1032</span>                <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a745ede574ea561dcfdd7f32f2f2a6c7e">HasSpell</a>(categorySpellId))</div>
-<div class="line"><span class="lineno"> 1033</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1034</span> </div>
-<div class="line"><span class="lineno"> 1035</span>                <span class="keywordflow">if</span> (CooldownEntry <span class="keyword">const</span>* entry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#ab050d6449702c75043d081d9851da12e">FindSpellCooldown</a>(categorySpellId, 0); entry &amp;&amp; entry-&gt;<a class="code hl_variable" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html#a2a1ec660b022b3caa07917d5965aa8b2">OnHold</a>)</div>
-<div class="line"><span class="lineno"> 1036</span>                    <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1037</span> </div>
-<div class="line"><span class="lineno"> 1038</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* categorySpellInfo = <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(categorySpellId))</div>
-<div class="line"><span class="lineno"> 1039</span>                {</div>
-<div class="line"><span class="lineno"> 1040</span>                    <span class="keywordflow">if</span> (CooldownEntry <span class="keyword">const</span>* catEntry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#afe50ded11658dc2fd63d86226cbc1ad9">GetBlockingCategoryCooldown</a>(categorySpellInfo, 0);</div>
-<div class="line"><span class="lineno"> 1041</span>                        catEntry &amp;&amp; catEntry-&gt;<a class="code hl_variable" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html#a2a1ec660b022b3caa07917d5965aa8b2">OnHold</a>)</div>
-<div class="line"><span class="lineno"> 1042</span>                        <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno"> 1043</span> </div>
-<div class="line"><span class="lineno"> 1044</span>                    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> remaining = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269">GetRemainingCooldown</a>(categorySpellInfo))</div>
-<div class="line"><span class="lineno"> 1045</span>                        cooldowns[categorySpellId] = remaining;</div>
-<div class="line"><span class="lineno"> 1046</span>                }</div>
-<div class="line"><span class="lineno"> 1047</span>            }</div>
-<div class="line"><span class="lineno"> 1048</span>        }</div>
-<div class="line"><span class="lineno"> 1049</span>    }</div>
-<div class="line"><span class="lineno"> 1050</span> </div>
-<div class="line"><span class="lineno"> 1051</span>    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> remaining = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269">GetRemainingCooldown</a>(spellInfo))</div>
-<div class="line"><span class="lineno"> 1052</span>        cooldowns[spellInfo-&gt;Id] = remaining;</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1028</span>{</div>
+<div class="line"><span class="lineno"> 1029</span>    <span class="comment">// The controlling player only learns creature cooldowns from us, category spells included</span></div>
+<div class="line"><span class="lineno"> 1030</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#af30e409522a057a5f8aac39b43f31f23">GetPlayerOwner</a>();</div>
+<div class="line"><span class="lineno"> 1031</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno"> 1032</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1033</span> </div>
+<div class="line"><span class="lineno"> 1034</span>    <a class="code hl_typedef" href="../../d1/daf/Unit_8h.html#acd1c012e0d368edde1e17c9ed84836f2">PacketCooldowns</a> cooldowns;</div>
+<div class="line"><span class="lineno"> 1035</span>    <span class="keywordflow">if</span> (categoryId)</div>
+<div class="line"><span class="lineno"> 1036</span>    {</div>
+<div class="line"><span class="lineno"> 1037</span>        SpellCategoryStore::const_iterator categoryItr = <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a357be1b6485b6d254d478dc333999ac5">sSpellsByCategoryStore</a>.find(categoryId);</div>
+<div class="line"><span class="lineno"> 1038</span>        <span class="keywordflow">if</span> (categoryItr != <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a357be1b6485b6d254d478dc333999ac5">sSpellsByCategoryStore</a>.end())</div>
+<div class="line"><span class="lineno"> 1039</span>        {</div>
+<div class="line"><span class="lineno"> 1040</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [itemBased, categorySpellId] : categoryItr-&gt;second)</div>
+<div class="line"><span class="lineno"> 1041</span>            {</div>
+<div class="line"><span class="lineno"> 1042</span>                <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a745ede574ea561dcfdd7f32f2f2a6c7e">HasSpell</a>(categorySpellId))</div>
+<div class="line"><span class="lineno"> 1043</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1044</span> </div>
+<div class="line"><span class="lineno"> 1045</span>                <span class="keywordflow">if</span> (CooldownEntry <span class="keyword">const</span>* entry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#ab050d6449702c75043d081d9851da12e">FindSpellCooldown</a>(categorySpellId, 0); entry &amp;&amp; entry-&gt;<a class="code hl_variable" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html#a2a1ec660b022b3caa07917d5965aa8b2">OnHold</a>)</div>
+<div class="line"><span class="lineno"> 1046</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno"> 1047</span> </div>
+<div class="line"><span class="lineno"> 1048</span>                <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* categorySpellInfo = <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(categorySpellId))</div>
+<div class="line"><span class="lineno"> 1049</span>                {</div>
+<div class="line"><span class="lineno"> 1050</span>                    <span class="keywordflow">if</span> (CooldownEntry <span class="keyword">const</span>* catEntry = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#afe50ded11658dc2fd63d86226cbc1ad9">GetBlockingCategoryCooldown</a>(categorySpellInfo, 0);</div>
+<div class="line"><span class="lineno"> 1051</span>                        catEntry &amp;&amp; catEntry-&gt;<a class="code hl_variable" href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html#a2a1ec660b022b3caa07917d5965aa8b2">OnHold</a>)</div>
+<div class="line"><span class="lineno"> 1052</span>                        <span class="keywordflow">continue</span>;</div>
 <div class="line"><span class="lineno"> 1053</span> </div>
-<div class="line"><span class="lineno"> 1054</span>    <span class="keywordflow">if</span> (cooldowns.empty())</div>
-<div class="line"><span class="lineno"> 1055</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1056</span> </div>
-<div class="line"><span class="lineno"> 1057</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
-<div class="line"><span class="lineno"> 1058</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">BuildCooldownPacket</a>(data, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, cooldowns);</div>
-<div class="line"><span class="lineno"> 1059</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
-<div class="line"><span class="lineno"> 1060</span>}</div>
+<div class="line"><span class="lineno"> 1054</span>                    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> remaining = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269">GetRemainingCooldown</a>(categorySpellInfo))</div>
+<div class="line"><span class="lineno"> 1055</span>                        cooldowns[categorySpellId] = remaining;</div>
+<div class="line"><span class="lineno"> 1056</span>                }</div>
+<div class="line"><span class="lineno"> 1057</span>            }</div>
+<div class="line"><span class="lineno"> 1058</span>        }</div>
+<div class="line"><span class="lineno"> 1059</span>    }</div>
+<div class="line"><span class="lineno"> 1060</span> </div>
+<div class="line"><span class="lineno"> 1061</span>    <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> remaining = <a class="code hl_function" href="../../de/d60/classSpellHistory.html#aed4f63ebc1d0f10c442ae9c27db62269">GetRemainingCooldown</a>(spellInfo))</div>
+<div class="line"><span class="lineno"> 1062</span>        cooldowns[spellInfo-&gt;Id] = remaining;</div>
+<div class="line"><span class="lineno"> 1063</span> </div>
+<div class="line"><span class="lineno"> 1064</span>    <span class="keywordflow">if</span> (cooldowns.empty())</div>
+<div class="line"><span class="lineno"> 1065</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1066</span> </div>
+<div class="line"><span class="lineno"> 1067</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data;</div>
+<div class="line"><span class="lineno"> 1068</span>    <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa17126e9f3cf60c0baea35ff9406b522">BuildCooldownPacket</a>(data, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a072d9616de877b7588d31d2c9c4401ef">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, cooldowns);</div>
+<div class="line"><span class="lineno"> 1069</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;data);</div>
+<div class="line"><span class="lineno"> 1070</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a357be1b6485b6d254d478dc333999ac5"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a357be1b6485b6d254d478dc333999ac5">sSpellsByCategoryStore</a></div><div class="ttdeci">SpellCategoryStore sSpellsByCategoryStore</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:165</div></div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:6133</div></div>
+<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5785</div></div>
 <div class="ttc" id="aclassUnit_html_a745ede574ea561dcfdd7f32f2f2a6c7e"><div class="ttname"><a href="../../df/dd9/classUnit.html#a745ede574ea561dcfdd7f32f2f2a6c7e">Unit::HasSpell</a></div><div class="ttdeci">virtual bool HasSpell(uint32) const</div><div class="ttdef"><b>Definition</b> Unit.h:1663</div></div>
 <div class="ttc" id="astructSpellHistory_1_1CooldownEntry_html_a2a1ec660b022b3caa07917d5965aa8b2"><div class="ttname"><a href="../../d7/de1/structSpellHistory_1_1CooldownEntry.html#a2a1ec660b022b3caa07917d5965aa8b2">SpellHistory::CooldownEntry::OnHold</a></div><div class="ttdeci">bool OnHold</div><div class="ttdef"><b>Definition</b> SpellHistory.h:51</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l18240">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l01663">Unit::HasSpell()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00051">SpellHistory::CooldownEntry::OnHold</a>, <a class="el" href="../../#l06133">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00165">sSpellsByCategoryStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l18261">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00712">GetBlockingCategoryCooldown()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l00825">GetRemainingCooldown()</a>, <a class="el" href="../../#l01663">Unit::HasSpell()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00051">SpellHistory::CooldownEntry::OnHold</a>, <a class="el" href="../../#l05785">Player::SendDirectMessage()</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00165">sSpellsByCategoryStore</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00392">StartCooldown()</a>.</p>
 
@@ -2671,9 +2702,9 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  870</span>            <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#acf6ca8ca6857741775792bbe8abf53c6">_schoolLockouts</a>[i] = lockoutEnd;</div>
 <div class="line"><span class="lineno">  871</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00197">_schoolLockouts</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00280">MAX_SPELL_SCHOOL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00200">_schoolLockouts</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l00280">MAX_SPELL_SCHOOL</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l03951">Spell::EffectInterruptCast()</a>, and <a class="el" href="../../#l00873">LockSpellSchool()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l03952">Spell::EffectInterruptCast()</a>, and <a class="el" href="../../#l00873">LockSpellSchool()</a>.</p>
 
 </div>
 </div>
@@ -2847,18 +2878,18 @@ template&lt;class OwnerType &gt; </div>
 <div class="ttc" id="aSpellInfo_8h_html_a93795b2131c8cbe38a7b23768a5a146da383488d2939eaa62f5661efac8e01d0e"><div class="ttname"><a href="../../d0/dba/SpellInfo_8h.html#a93795b2131c8cbe38a7b23768a5a146da383488d2939eaa62f5661efac8e01d0e">SPELL_ATTR0_CU_FORCE_SEND_CATEGORY_COOLDOWNS</a></div><div class="ttdeci">@ SPELL_ATTR0_CU_FORCE_SEND_CATEGORY_COOLDOWNS</div><div class="ttdef"><b>Definition</b> SpellInfo.h:207</div></div>
 <div class="ttc" id="aUnit_8h_html_a7cf8dcf8ef7984bd27584b93d9fac4e3a91b5375b6d01dcf322150126fb2018ae"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a7cf8dcf8ef7984bd27584b93d9fac4e3a91b5375b6d01dcf322150126fb2018ae">SPELL_COOLDOWN_FLAG_NONE</a></div><div class="ttdeci">@ SPELL_COOLDOWN_FLAG_NONE</div><div class="ttdef"><b>Definition</b> Unit.h:668</div></div>
 <div class="ttc" id="aUnit_8h_html_a85524ab4e1fb005ed500bd190f79c352aa2557af152c5f2b27bbf59915cbd1670"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352aa2557af152c5f2b27bbf59915cbd1670">RANGED_ATTACK</a></div><div class="ttdeci">@ RANGED_ATTACK</div><div class="ttdef"><b>Definition</b> Unit.h:235</div></div>
-<div class="ttc" id="aclassPlayer_html_ad0b702ec9df9626312843eb9a44742df"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ad0b702ec9df9626312843eb9a44742df">Player::HasSpell</a></div><div class="ttdeci">bool HasSpell(uint32 spell) const override</div><div class="ttdef"><b>Definition</b> Player.cpp:4135</div></div>
+<div class="ttc" id="aclassPlayer_html_ad0b702ec9df9626312843eb9a44742df"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ad0b702ec9df9626312843eb9a44742df">Player::HasSpell</a></div><div class="ttdeci">bool HasSpell(uint32 spell) const override</div><div class="ttdef"><b>Definition</b> Player.cpp:3796</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a1014b2eedbecc020eb9f9d330b0caeae"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a1014b2eedbecc020eb9f9d330b0caeae">SpellHistory::InfinityCooldownDelay</a></div><div class="ttdeci">static Clock::duration const InfinityCooldownDelay</div><div class="ttdef"><b>Definition</b> SpellHistory.h:93</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a3f5aa17052b7b5fc2e2bb82baa7074ad"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a3f5aa17052b7b5fc2e2bb82baa7074ad">SpellHistory::AnnounceToSpectators</a></div><div class="ttdeci">void AnnounceToSpectators(SpellCooldownKey const &amp;key, uint32 durationMs)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:585</div></div>
-<div class="ttc" id="aclassSpellHistory_html_ad56ac58ccd4a36fdbd99f3a37b0a6b79"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ad56ac58ccd4a36fdbd99f3a37b0a6b79">SpellHistory::SendCreatureCooldowns</a></div><div class="ttdeci">void SendCreatureCooldowns(SpellInfo const *spellInfo, uint32 categoryId) const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1017</div></div>
-<div class="ttc" id="aclassSpell_html_a7cedf5594906940f1f381c6a8f54993c"><div class="ttname"><a href="../../d1/d16/classSpell.html#a7cedf5594906940f1f381c6a8f54993c">Spell::IsCastItemUseSpellEnchant</a></div><div class="ttdeci">bool IsCastItemUseSpellEnchant() const</div><div class="ttdef"><b>Definition</b> Spell.cpp:9563</div></div>
+<div class="ttc" id="aclassSpellHistory_html_ad56ac58ccd4a36fdbd99f3a37b0a6b79"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ad56ac58ccd4a36fdbd99f3a37b0a6b79">SpellHistory::SendCreatureCooldowns</a></div><div class="ttdeci">void SendCreatureCooldowns(SpellInfo const *spellInfo, uint32 categoryId) const</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:1027</div></div>
+<div class="ttc" id="aclassSpell_html_a7cedf5594906940f1f381c6a8f54993c"><div class="ttname"><a href="../../d1/d16/classSpell.html#a7cedf5594906940f1f381c6a8f54993c">Spell::IsCastItemUseSpellEnchant</a></div><div class="ttdeci">bool IsCastItemUseSpellEnchant() const</div><div class="ttdef"><b>Definition</b> Spell.cpp:9585</div></div>
 <div class="ttc" id="aclassUnit_html_aa4192d3622a4c41d4c5a46a60209e62e"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa4192d3622a4c41d4c5a46a60209e62e">Unit::GetAttackTime</a></div><div class="ttdeci">uint32 GetAttackTime(WeaponAttackType att) const</div><div class="ttdef"><b>Definition</b> Unit.h:957</div></div>
-<div class="ttc" id="aclassUnit_html_abe19470e51211d50440b9e8655152b8f"><div class="ttname"><a href="../../df/dd9/classUnit.html#abe19470e51211d50440b9e8655152b8f">Unit::GetSpellModOwner</a></div><div class="ttdeci">Player * GetSpellModOwner() const override</div><div class="ttdef"><b>Definition</b> Unit.cpp:13784</div></div>
-<div class="ttc" id="aclassUnit_html_ad8ea13960b62a966b516a1929585ea7b"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad8ea13960b62a966b516a1929585ea7b">Unit::GetTotalAuraModifier</a></div><div class="ttdeci">int32 GetTotalAuraModifier(AuraType auratype) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:6829</div></div>
+<div class="ttc" id="aclassUnit_html_abe19470e51211d50440b9e8655152b8f"><div class="ttname"><a href="../../df/dd9/classUnit.html#abe19470e51211d50440b9e8655152b8f">Unit::GetSpellModOwner</a></div><div class="ttdeci">Player * GetSpellModOwner() const override</div><div class="ttdef"><b>Definition</b> Unit.cpp:13796</div></div>
+<div class="ttc" id="aclassUnit_html_ad8ea13960b62a966b516a1929585ea7b"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad8ea13960b62a966b516a1929585ea7b">Unit::GetTotalAuraModifier</a></div><div class="ttdeci">int32 GetTotalAuraModifier(AuraType auratype) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:6830</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00099">AddCooldown()</a>, <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l18240">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00957">Unit::GetAttackTime()</a>, <a class="el" href="../../#l01062">GetCooldownDurations()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l13784">Unit::GetSpellModOwner()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l06829">Unit::GetTotalAuraModifier()</a>, <a class="el" href="../../#l00448">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l04135">Player::HasSpell()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00093">InfinityCooldownDelay</a>, <a class="el" href="../../#l01335">SpellInfo::IsAutoRepeatRangedSpell()</a>, <a class="el" href="../../#l09563">Spell::IsCastItemUseSpellEnchant()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l00207">Object::IsPlayer()</a>, <a class="el" href="../../#l00235">RANGED_ATTACK</a>, <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00207">SPELL_ATTR0_CU_FORCE_SEND_CATEGORY_COOLDOWNS</a>, <a class="el" href="../../#l00623">SPELL_ATTR6_NO_CATEGORY_COOLDOWN_MODS</a>, <a class="el" href="../../#l00278">SPELL_AURA_MOD_COOLDOWN</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00668">SPELL_COOLDOWN_FLAG_NONE</a>, <a class="el" href="../../#l00413">SpellInfo::SpellFamilyName</a>, <a class="el" href="../../#l00095">SPELLMOD_COOLDOWN</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00165">sSpellsByCategoryStore</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00099">AddCooldown()</a>, <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l18261">Unit::BuildCooldownPacket()</a>, <a class="el" href="../../#l00957">Unit::GetAttackTime()</a>, <a class="el" href="../../#l01072">GetCooldownDurations()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l13796">Unit::GetSpellModOwner()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l06830">Unit::GetTotalAuraModifier()</a>, <a class="el" href="../../#l00448">SpellInfo::HasAttribute()</a>, <a class="el" href="../../#l03796">Player::HasSpell()</a>, <a class="el" href="../../#l00346">SpellInfo::Id</a>, <a class="el" href="../../#l00053">IN_MILLISECONDS</a>, <a class="el" href="../../#l00093">InfinityCooldownDelay</a>, <a class="el" href="../../#l01335">SpellInfo::IsAutoRepeatRangedSpell()</a>, <a class="el" href="../../#l09585">Spell::IsCastItemUseSpellEnchant()</a>, <a class="el" href="../../#l00255">IsCooldownStartedOnEvent()</a>, <a class="el" href="../../#l00211">Object::IsPlayer()</a>, <a class="el" href="../../#l00235">RANGED_ATTACK</a>, <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00207">SPELL_ATTR0_CU_FORCE_SEND_CATEGORY_COOLDOWNS</a>, <a class="el" href="../../#l00623">SPELL_ATTR6_NO_CATEGORY_COOLDOWN_MODS</a>, <a class="el" href="../../#l00278">SPELL_AURA_MOD_COOLDOWN</a>, <a class="el" href="../../#l00670">SPELL_COOLDOWN_FLAG_INCLUDE_EVENT_COOLDOWNS</a>, <a class="el" href="../../#l00668">SPELL_COOLDOWN_FLAG_NONE</a>, <a class="el" href="../../#l00413">SpellInfo::SpellFamilyName</a>, <a class="el" href="../../#l00095">SPELLMOD_COOLDOWN</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00165">sSpellsByCategoryStore</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00481">Aura::_ApplyForTarget()</a>, <a class="el" href="../../#l02736">spell_yogg_saron_protective_gaze_aura::Absorb()</a>, <a class="el" href="../../#l07110">Unit::AddGameObject()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, <a class="el" href="../../#l00916">spell_valkyr_special_2_dummy_cooldown::HandleDummy()</a>, <a class="el" href="../../#l02059">spell_pvp_trinket_wotf_shared_cd::HandleScript()</a>, <a class="el" href="../../#l00144">boss_faction_championsAI::IsCCed()</a>, <a class="el" href="../../#l02233">spell_dk_raise_dead::OverrideCooldown()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l08523">Unit::SetMinion()</a>, <a class="el" href="../../#l00253">TEST_F()</a>, <a class="el" href="../../#l00588">TEST_F()</a>, <a class="el" href="../../#l00567">TEST_F()</a>, <a class="el" href="../../#l00477">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, <a class="el" href="../../#l00466">TEST_F()</a>, and <a class="el" href="../../#l00454">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00481">Aura::_ApplyForTarget()</a>, <a class="el" href="../../#l02736">spell_yogg_saron_protective_gaze_aura::Absorb()</a>, <a class="el" href="../../#l07111">Unit::AddGameObject()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, <a class="el" href="../../#l00916">spell_valkyr_special_2_dummy_cooldown::HandleDummy()</a>, <a class="el" href="../../#l02059">spell_pvp_trinket_wotf_shared_cd::HandleScript()</a>, <a class="el" href="../../#l00144">boss_faction_championsAI::IsCCed()</a>, <a class="el" href="../../#l02233">spell_dk_raise_dead::OverrideCooldown()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l08535">Unit::SetMinion()</a>, <a class="el" href="../../#l00253">TEST_F()</a>, <a class="el" href="../../#l00588">TEST_F()</a>, <a class="el" href="../../#l00567">TEST_F()</a>, <a class="el" href="../../#l00477">TEST_F()</a>, <a class="el" href="../../#l00548">TEST_F()</a>, <a class="el" href="../../#l00466">TEST_F()</a>, and <a class="el" href="../../#l00454">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -2912,9 +2943,9 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  779</span>        <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#afe3ba81cd1897c7d5524b7da961b6ae1">_categoryCooldowns</a>[categoryKey] = latestEntry;</div>
 <div class="line"><span class="lineno">  780</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00196">_categoryCooldowns</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00050">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00049">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, and <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">_categoryCooldowns</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00050">SpellHistory::CooldownEntry::CategoryEnd</a>, <a class="el" href="../../#l00049">SpellHistory::CooldownEntry::CategoryId</a>, <a class="el" href="../../#l00726">CategoryKey()</a>, <a class="el" href="../../#l00048">SpellHistory::CooldownEntry::ItemId</a>, and <a class="el" href="../../#l00046">SpellHistory::CooldownEntry::SpellId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, and <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00568">AddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, and <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>.</p>
 
 </div>
 </div>
@@ -2954,7 +2985,7 @@ template&lt;class OwnerType &gt; </div>
 <div class="line"><span class="lineno">  247</span>        <a class="code hl_variable" href="../../de/d60/classSpellHistory.html#ac0a991cbde2a08fb497ff20201160550">_owner</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a9fff57eb68ca4540aed0d6d62c216fa0">SetSpellHistoryNeedsUpdate</a>(<span class="keyword">false</span>);</div>
 <div class="line"><span class="lineno">  248</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00196">_categoryCooldowns</a>, <a class="el" href="../../#l00193">_owner</a>, <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00180">EraseCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l01424">Unit::SetSpellHistoryNeedsUpdate()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00199">_categoryCooldowns</a>, <a class="el" href="../../#l00196">_owner</a>, <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00183">EraseCooldown()</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, and <a class="el" href="../../#l01424">Unit::SetSpellHistoryNeedsUpdate()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00197">TEST_F()</a>.</p>
 
@@ -3012,7 +3043,7 @@ template&lt;&gt; </div>
 <div class="line"><span class="lineno">  340</span>}</div>
 <div class="ttc" id="aDefine_8h_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition</b> Define.h:108</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, and <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, and <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>.</p>
 
 </div>
 </div>
@@ -3083,7 +3114,7 @@ template&lt;&gt; </div>
 <div class="ttc" id="aclassByteBuffer_html_a6e9aaf9195c43a9a03ee4a55c435e24f"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#a6e9aaf9195c43a9a03ee4a55c435e24f">ByteBuffer::wpos</a></div><div class="ttdeci">std::size_t wpos() const</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:330</div></div>
 <div class="ttc" id="aclassByteBuffer_html_ab14206d336f09c4096a84a27c9bb6777"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#ab14206d336f09c4096a84a27c9bb6777">ByteBuffer::put</a></div><div class="ttdeci">void put(std::size_t pos, T value)</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:137</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00194">_spellCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00137">ByteBuffer::put()</a>, and <a class="el" href="../../#l00330">ByteBuffer::wpos()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00197">_spellCooldowns</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00137">ByteBuffer::put()</a>, and <a class="el" href="../../#l00330">ByteBuffer::wpos()</a>.</p>
 
 </div>
 </div>
@@ -3193,7 +3224,7 @@ template&lt;&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  199</span>{0};</div>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>{0};</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00677">ResetAllCooldowns()</a>, and <a class="el" href="../../#l00183">SaveToDB()</a>.</p>
 
@@ -3243,7 +3274,7 @@ template&lt;&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00982">AddGlobalCooldown()</a>, <a class="el" href="../../#l01000">CancelGlobalCooldown()</a>, <a class="el" href="../../#l00966">GetRemainingGlobalCooldown()</a>, and <a class="el" href="../../#l00957">HasGlobalCooldown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00982">AddGlobalCooldown()</a>, <a class="el" href="../../#l01010">CancelGlobalCooldown()</a>, <a class="el" href="../../#l01004">GetGlobalCooldownEnd()</a>, <a class="el" href="../../#l00966">GetRemainingGlobalCooldown()</a>, and <a class="el" href="../../#l00957">HasGlobalCooldown()</a>.</p>
 
 </div>
 </div>
@@ -3267,7 +3298,7 @@ template&lt;&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l01005">GetPlayerOwner()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00668">ResetCooldown()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>, <a class="el" href="../../#l00183">SaveToDB()</a>, <a class="el" href="../../#l01010">SendClearCooldowns()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l01017">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, and <a class="el" href="../../#l00227">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l01015">GetPlayerOwner()</a>, <a class="el" href="../../#l00267">HandleCooldowns()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00668">ResetCooldown()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>, <a class="el" href="../../#l00183">SaveToDB()</a>, <a class="el" href="../../#l01020">SendClearCooldowns()</a>, <a class="el" href="../../#l00521">SendCooldownEvent()</a>, <a class="el" href="../../#l01027">SendCreatureCooldowns()</a>, <a class="el" href="../../#l00392">StartCooldown()</a>, and <a class="el" href="../../#l00227">Update()</a>.</p>
 
 </div>
 </div>
@@ -3315,7 +3346,7 @@ template&lt;&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00843">GetRemainingCooldown()</a>, <a class="el" href="../../#l00813">HasItemCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00677">ResetAllCooldowns()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>, <a class="el" href="../../#l01121">SaveCooldownStateBeforeDuel()</a>, <a class="el" href="../../#l00183">SaveToDB()</a>, <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>, <a class="el" href="../../#l00227">Update()</a>, and <a class="el" href="../../#l00307">WritePacket()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00585">AnnounceToSpectators()</a>, <a class="el" href="../../#l00782">FindSpellCooldown()</a>, <a class="el" href="../../#l00642">FirstCooldownOfSpell()</a>, <a class="el" href="../../#l00734">GetOrAddCooldown()</a>, <a class="el" href="../../#l00843">GetRemainingCooldown()</a>, <a class="el" href="../../#l00813">HasItemCooldown()</a>, <a class="el" href="../../#l00135">LoadFromDB()</a>, <a class="el" href="../../#l00873">LockSpellSchool()</a>, <a class="el" href="../../#l00601">ModifyCooldown()</a>, <a class="el" href="../../#l00677">ResetAllCooldowns()</a>, <a class="el" href="../../#l00653">ResetCooldown()</a>, <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>, <a class="el" href="../../#l01131">SaveCooldownStateBeforeDuel()</a>, <a class="el" href="../../#l00183">SaveToDB()</a>, <a class="el" href="../../#l00754">UnlinkCategoryCooldown()</a>, <a class="el" href="../../#l00227">Update()</a>, and <a class="el" href="../../#l00307">WritePacket()</a>.</p>
 
 </div>
 </div>
@@ -3339,7 +3370,7 @@ template&lt;&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01126">RestoreCooldownStateAfterDuel()</a>, and <a class="el" href="../../#l01121">SaveCooldownStateBeforeDuel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01136">RestoreCooldownStateAfterDuel()</a>, and <a class="el" href="../../#l01131">SaveCooldownStateBeforeDuel()</a>.</p>
 
 </div>
 </div>
@@ -3377,7 +3408,7 @@ template&lt;&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d60/classSpellHistory.html">SpellHistory</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:11:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

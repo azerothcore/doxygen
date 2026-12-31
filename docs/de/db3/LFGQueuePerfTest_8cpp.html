@@ -116,6 +116,7 @@ $(document).ready(function(){initNavTree('de/db3/LFGQueuePerfTest_8cpp.html','..
 <code>#include &quot;<a class="el" href="../../">LFG.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LFGMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LFGQueue.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
@@ -169,51 +170,51 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  265</span>{</div>
-<div class="line"><span class="lineno">  266</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> g1 = ObjectGuid::Create&lt;HighGuid::Player&gt;(1);</div>
-<div class="line"><span class="lineno">  267</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> g2 = ObjectGuid::Create&lt;HighGuid::Player&gt;(2);</div>
-<div class="line"><span class="lineno">  268</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a1b722a34b2bb9c6f6699bc774c2f246b">lfg::LfgRolesMap</a> roles{ { g1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { g2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } };</div>
-<div class="line"><span class="lineno">  269</span> </div>
-<div class="line"><span class="lineno">  270</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> original;</div>
-<div class="line"><span class="lineno">  271</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(g2);</div>
-<div class="line"><span class="lineno">  272</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(g1);</div>
-<div class="line"><span class="lineno">  273</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a13337aa8eadfc10987ead13ea8209ea5">addRoles</a>(roles);</div>
-<div class="line"><span class="lineno">  274</span> </div>
-<div class="line"><span class="lineno">  275</span>    <span class="comment">// Self copy assignment must be safe and preserve roles</span></div>
-<div class="line"><span class="lineno">  276</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a>&amp; selfRef = original;</div>
-<div class="line"><span class="lineno">  277</span>    original = selfRef;</div>
-<div class="line"><span class="lineno">  278</span>    ASSERT_NE(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_EQ(original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#aa92daa0cdace672d751a3f10a8b8a6ff">size</a>(), 2u);</div>
-<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>-&gt;size(), 2u);</div>
-<div class="line"><span class="lineno">  281</span> </div>
-<div class="line"><span class="lineno">  282</span>    <span class="comment">// Move construction transfers ownership cleanly</span></div>
-<div class="line"><span class="lineno">  283</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> moved(std::move(original));</div>
-<div class="line"><span class="lineno">  284</span>    EXPECT_TRUE(original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>());</div>
-<div class="line"><span class="lineno">  285</span>    EXPECT_EQ(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  286</span>    ASSERT_NE(moved.roles, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(moved.size(), 2u);</div>
-<div class="line"><span class="lineno">  288</span>    EXPECT_EQ(moved.front(), g1);</div>
-<div class="line"><span class="lineno">  289</span> </div>
-<div class="line"><span class="lineno">  290</span>    <span class="comment">// Vector growth and erase_if use noexcept move without leaking</span></div>
-<div class="line"><span class="lineno">  291</span>    std::vector&lt;lfg::Lfg5Guids&gt; vec;</div>
-<div class="line"><span class="lineno">  292</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 64; ++i)</div>
-<div class="line"><span class="lineno">  293</span>    {</div>
-<div class="line"><span class="lineno">  294</span>        <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> entry;</div>
-<div class="line"><span class="lineno">  295</span>        entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(ObjectGuid::Create&lt;HighGuid::Player&gt;(i + 10));</div>
-<div class="line"><span class="lineno">  296</span>        entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a13337aa8eadfc10987ead13ea8209ea5">addRoles</a>({ { ObjectGuid::Create&lt;HighGuid::Player&gt;(i + 10), <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } });</div>
-<div class="line"><span class="lineno">  297</span>        vec.push_back(std::move(entry));</div>
-<div class="line"><span class="lineno">  298</span>    }</div>
-<div class="line"><span class="lineno">  299</span> </div>
-<div class="line"><span class="lineno">  300</span>    vec[10].clear();</div>
-<div class="line"><span class="lineno">  301</span>    vec[25].clear();</div>
-<div class="line"><span class="lineno">  302</span>    std::erase_if(vec, [](<a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> <span class="keyword">const</span>&amp; entry) { <span class="keywordflow">return</span> entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>(); });</div>
-<div class="line"><span class="lineno">  303</span>    EXPECT_EQ(vec.size(), 62u);</div>
-<div class="line"><span class="lineno">  304</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> <span class="keyword">const</span>&amp; entry : vec)</div>
-<div class="line"><span class="lineno">  305</span>    {</div>
-<div class="line"><span class="lineno">  306</span>        ASSERT_NE(entry.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  307</span>        EXPECT_FALSE(entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>());</div>
-<div class="line"><span class="lineno">  308</span>    }</div>
-<div class="line"><span class="lineno">  309</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  266</span>{</div>
+<div class="line"><span class="lineno">  267</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> g1 = ObjectGuid::Create&lt;HighGuid::Player&gt;(1);</div>
+<div class="line"><span class="lineno">  268</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> g2 = ObjectGuid::Create&lt;HighGuid::Player&gt;(2);</div>
+<div class="line"><span class="lineno">  269</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a1b722a34b2bb9c6f6699bc774c2f246b">lfg::LfgRolesMap</a> roles{ { g1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { g2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } };</div>
+<div class="line"><span class="lineno">  270</span> </div>
+<div class="line"><span class="lineno">  271</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> original;</div>
+<div class="line"><span class="lineno">  272</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(g2);</div>
+<div class="line"><span class="lineno">  273</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(g1);</div>
+<div class="line"><span class="lineno">  274</span>    original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a13337aa8eadfc10987ead13ea8209ea5">addRoles</a>(roles);</div>
+<div class="line"><span class="lineno">  275</span> </div>
+<div class="line"><span class="lineno">  276</span>    <span class="comment">// Self copy assignment must be safe and preserve roles</span></div>
+<div class="line"><span class="lineno">  277</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a>&amp; selfRef = original;</div>
+<div class="line"><span class="lineno">  278</span>    original = selfRef;</div>
+<div class="line"><span class="lineno">  279</span>    ASSERT_NE(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#aa92daa0cdace672d751a3f10a8b8a6ff">size</a>(), 2u);</div>
+<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>-&gt;size(), 2u);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>    <span class="comment">// Move construction transfers ownership cleanly</span></div>
+<div class="line"><span class="lineno">  284</span>    <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> moved(std::move(original));</div>
+<div class="line"><span class="lineno">  285</span>    EXPECT_TRUE(original.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>());</div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_EQ(original.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  287</span>    ASSERT_NE(moved.roles, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  288</span>    EXPECT_EQ(moved.size(), 2u);</div>
+<div class="line"><span class="lineno">  289</span>    EXPECT_EQ(moved.front(), g1);</div>
+<div class="line"><span class="lineno">  290</span> </div>
+<div class="line"><span class="lineno">  291</span>    <span class="comment">// Vector growth and erase_if use noexcept move without leaking</span></div>
+<div class="line"><span class="lineno">  292</span>    std::vector&lt;lfg::Lfg5Guids&gt; vec;</div>
+<div class="line"><span class="lineno">  293</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 64; ++i)</div>
+<div class="line"><span class="lineno">  294</span>    {</div>
+<div class="line"><span class="lineno">  295</span>        <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> entry;</div>
+<div class="line"><span class="lineno">  296</span>        entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a15c5ff12eba3032c08d1754cee59c850">insert</a>(ObjectGuid::Create&lt;HighGuid::Player&gt;(i + 10));</div>
+<div class="line"><span class="lineno">  297</span>        entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a13337aa8eadfc10987ead13ea8209ea5">addRoles</a>({ { ObjectGuid::Create&lt;HighGuid::Player&gt;(i + 10), <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } });</div>
+<div class="line"><span class="lineno">  298</span>        vec.push_back(std::move(entry));</div>
+<div class="line"><span class="lineno">  299</span>    }</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    vec[10].clear();</div>
+<div class="line"><span class="lineno">  302</span>    vec[25].clear();</div>
+<div class="line"><span class="lineno">  303</span>    std::erase_if(vec, [](<a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> <span class="keyword">const</span>&amp; entry) { <span class="keywordflow">return</span> entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>(); });</div>
+<div class="line"><span class="lineno">  304</span>    EXPECT_EQ(vec.size(), 62u);</div>
+<div class="line"><span class="lineno">  305</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a> <span class="keyword">const</span>&amp; entry : vec)</div>
+<div class="line"><span class="lineno">  306</span>    {</div>
+<div class="line"><span class="lineno">  307</span>        ASSERT_NE(entry.<a class="code hl_variable" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a254e125e26aa95f51bf8f226507e71c6">roles</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  308</span>        EXPECT_FALSE(entry.<a class="code hl_function" href="../../da/de4/classlfg_1_1Lfg5Guids.html#a14538fb8efd8e177d47dae2d9fca912f">empty</a>());</div>
+<div class="line"><span class="lineno">  309</span>    }</div>
+<div class="line"><span class="lineno">  310</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
 <div class="ttc" id="aclasslfg_1_1Lfg5Guids_html"><div class="ttname"><a href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a></div><div class="ttdef"><b>Definition</b> LFG.h:122</div></div>
@@ -256,47 +257,47 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  222</span>{</div>
-<div class="line"><span class="lineno">  223</span>    <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
-<div class="line"><span class="lineno">  224</span>    <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a> <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a>();</div>
-<div class="line"><span class="lineno">  225</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p1 = ObjectGuid::Create&lt;HighGuid::Player&gt;(501);</div>
-<div class="line"><span class="lineno">  226</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p2 = ObjectGuid::Create&lt;HighGuid::Player&gt;(502);</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>    <span class="comment">// p1 completed dungeon 100 two minutes ago (expired for 1-minute cooldown)</span></div>
-<div class="line"><span class="lineno">  229</span>    <span class="comment">// p2 completed dungeon 101 five seconds ago (still active)</span></div>
-<div class="line"><span class="lineno">  230</span>    InsertCooldownAt(p1, 100, now - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>(120));</div>
-<div class="line"><span class="lineno">  231</span>    InsertCooldownAt(p2, 101, now - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>(5));</div>
-<div class="line"><span class="lineno">  232</span>    ASSERT_EQ(CooldownPlayerCount(), 2u);</div>
-<div class="line"><span class="lineno">  233</span> </div>
-<div class="line"><span class="lineno">  234</span>    <span class="comment">// Before the 60s cleanup timer fires, Update(50, 0) skips sweeping DungeonCooldownStore</span></div>
-<div class="line"><span class="lineno">  235</span>    _manager-&gt;Update(50, 0);</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(CleanupTimer(), 50u);</div>
-<div class="line"><span class="lineno">  237</span>    EXPECT_EQ(CooldownPlayerCount(), 2u);</div>
-<div class="line"><span class="lineno">  238</span> </div>
-<div class="line"><span class="lineno">  239</span>    <span class="comment">// FilterCooldownDungeons still ignores p1&#39;s expired cooldown immediately while enforcing p2&#39;s active cooldown</span></div>
-<div class="line"><span class="lineno">  240</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> <span class="keyword">const</span> candidates{ 100, 101, 102 };</div>
-<div class="line"><span class="lineno">  241</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a1b722a34b2bb9c6f6699bc774c2f246b">lfg::LfgRolesMap</a> <span class="keyword">const</span> roles{ { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } };</div>
-<div class="line"><span class="lineno">  242</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> <span class="keyword">const</span> filtered = _manager-&gt;FilterCooldownDungeons(candidates, roles);</div>
-<div class="line"><span class="lineno">  243</span>    EXPECT_TRUE(filtered.contains(100));</div>
-<div class="line"><span class="lineno">  244</span>    EXPECT_FALSE(filtered.contains(101));</div>
-<div class="line"><span class="lineno">  245</span>    EXPECT_TRUE(filtered.contains(102));</div>
-<div class="line"><span class="lineno">  246</span> </div>
-<div class="line"><span class="lineno">  247</span>    <span class="comment">// Advancing to 59,950ms total does not sweep yet</span></div>
-<div class="line"><span class="lineno">  248</span>    _manager-&gt;Update(59900, 0);</div>
-<div class="line"><span class="lineno">  249</span>    EXPECT_EQ(CooldownPlayerCount(), 2u);</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>    <span class="comment">// Crossing 60,000ms sweeps expired p1 while keeping active p2</span></div>
-<div class="line"><span class="lineno">  252</span>    _manager-&gt;Update(50, 0);</div>
-<div class="line"><span class="lineno">  253</span>    EXPECT_EQ(CleanupTimer(), 0u);</div>
-<div class="line"><span class="lineno">  254</span>    EXPECT_EQ(CooldownPlayerCount(), 1u);</div>
-<div class="line"><span class="lineno">  255</span> </div>
-<div class="line"><span class="lineno">  256</span>    <span class="comment">// ClearDungeonCooldowns empties store and resets timer</span></div>
-<div class="line"><span class="lineno">  257</span>    _manager-&gt;Update(500, 0);</div>
-<div class="line"><span class="lineno">  258</span>    EXPECT_EQ(CleanupTimer(), 500u);</div>
-<div class="line"><span class="lineno">  259</span>    _manager-&gt;ClearDungeonCooldowns();</div>
-<div class="line"><span class="lineno">  260</span>    EXPECT_EQ(CooldownPlayerCount(), 0u);</div>
-<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(CleanupTimer(), 0u);</div>
-<div class="line"><span class="lineno">  262</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>{</div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
+<div class="line"><span class="lineno">  225</span>    <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a> <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a>();</div>
+<div class="line"><span class="lineno">  226</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p1 = ObjectGuid::Create&lt;HighGuid::Player&gt;(501);</div>
+<div class="line"><span class="lineno">  227</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p2 = ObjectGuid::Create&lt;HighGuid::Player&gt;(502);</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    <span class="comment">// p1 completed dungeon 100 two minutes ago (expired for 1-minute cooldown)</span></div>
+<div class="line"><span class="lineno">  230</span>    <span class="comment">// p2 completed dungeon 101 five seconds ago (still active)</span></div>
+<div class="line"><span class="lineno">  231</span>    InsertCooldownAt(p1, 100, now - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>(120));</div>
+<div class="line"><span class="lineno">  232</span>    InsertCooldownAt(p2, 101, now - <a class="code hl_typedef" href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a>(5));</div>
+<div class="line"><span class="lineno">  233</span>    ASSERT_EQ(CooldownPlayerCount(), 2u);</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>    <span class="comment">// Before the 60s cleanup timer fires, Update(50, 0) skips sweeping DungeonCooldownStore</span></div>
+<div class="line"><span class="lineno">  236</span>    _manager-&gt;Update(50, 0);</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_EQ(CleanupTimer(), 50u);</div>
+<div class="line"><span class="lineno">  238</span>    EXPECT_EQ(CooldownPlayerCount(), 2u);</div>
+<div class="line"><span class="lineno">  239</span> </div>
+<div class="line"><span class="lineno">  240</span>    <span class="comment">// FilterCooldownDungeons still ignores p1&#39;s expired cooldown immediately while enforcing p2&#39;s active cooldown</span></div>
+<div class="line"><span class="lineno">  241</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> <span class="keyword">const</span> candidates{ 100, 101, 102 };</div>
+<div class="line"><span class="lineno">  242</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a1b722a34b2bb9c6f6699bc774c2f246b">lfg::LfgRolesMap</a> <span class="keyword">const</span> roles{ { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } };</div>
+<div class="line"><span class="lineno">  243</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> <span class="keyword">const</span> filtered = _manager-&gt;FilterCooldownDungeons(candidates, roles);</div>
+<div class="line"><span class="lineno">  244</span>    EXPECT_TRUE(filtered.contains(100));</div>
+<div class="line"><span class="lineno">  245</span>    EXPECT_FALSE(filtered.contains(101));</div>
+<div class="line"><span class="lineno">  246</span>    EXPECT_TRUE(filtered.contains(102));</div>
+<div class="line"><span class="lineno">  247</span> </div>
+<div class="line"><span class="lineno">  248</span>    <span class="comment">// Advancing to 59,950ms total does not sweep yet</span></div>
+<div class="line"><span class="lineno">  249</span>    _manager-&gt;Update(59900, 0);</div>
+<div class="line"><span class="lineno">  250</span>    EXPECT_EQ(CooldownPlayerCount(), 2u);</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>    <span class="comment">// Crossing 60,000ms sweeps expired p1 while keeping active p2</span></div>
+<div class="line"><span class="lineno">  253</span>    _manager-&gt;Update(50, 0);</div>
+<div class="line"><span class="lineno">  254</span>    EXPECT_EQ(CleanupTimer(), 0u);</div>
+<div class="line"><span class="lineno">  255</span>    EXPECT_EQ(CooldownPlayerCount(), 1u);</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>    <span class="comment">// ClearDungeonCooldowns empties store and resets timer</span></div>
+<div class="line"><span class="lineno">  258</span>    _manager-&gt;Update(500, 0);</div>
+<div class="line"><span class="lineno">  259</span>    EXPECT_EQ(CleanupTimer(), 500u);</div>
+<div class="line"><span class="lineno">  260</span>    _manager-&gt;ClearDungeonCooldowns();</div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(CooldownPlayerCount(), 0u);</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_EQ(CleanupTimer(), 0u);</div>
+<div class="line"><span class="lineno">  263</span>}</div>
 <div class="ttc" id="aDuration_8h_html_a3cd82f1c195a0b935b4d66b02a41acd8"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#a3cd82f1c195a0b935b4d66b02a41acd8">Seconds</a></div><div class="ttdeci">std::chrono::seconds Seconds</div><div class="ttdoc">Seconds shorthand typedef.</div><div class="ttdef"><b>Definition</b> Duration.h:30</div></div>
 <div class="ttc" id="aDuration_8h_html_ae5ca775e8d8c664b6edef818ce1251b9"><div class="ttname"><a href="../../d2/d75/Duration_8h.html#ae5ca775e8d8c664b6edef818ce1251b9">TimePoint</a></div><div class="ttdeci">std::chrono::steady_clock::time_point TimePoint</div><div class="ttdoc">time_point shorthand typedefs</div><div class="ttdef"><b>Definition</b> Duration.h:69</div></div>
 <div class="ttc" id="anamespaceGameTime_html_a45712735241c9563a12fc3da54fb144d"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a></div><div class="ttdeci">void UpdateGameTimers()</div><div class="ttdoc">Update all timers.</div><div class="ttdef"><b>Definition</b> GameTime.cpp:64</div></div>
@@ -332,72 +333,72 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  154</span>{</div>
-<div class="line"><span class="lineno">  155</span>    <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
-<div class="line"><span class="lineno">  156</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>    <a class="code hl_class" href="../../dd/da2/classlfg_1_1LFGQueue.html">lfg::LFGQueue</a> queue;</div>
-<div class="line"><span class="lineno">  159</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p1 = MakePlayerGuid(101);</div>
-<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p2 = MakePlayerGuid(102);</div>
-<div class="line"><span class="lineno">  161</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p3 = MakePlayerGuid(103);</div>
-<div class="line"><span class="lineno">  162</span> </div>
-<div class="line"><span class="lineno">  163</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> dungeons{ 261 };</div>
-<div class="line"><span class="lineno">  164</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p1, now, dungeons, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> } });</div>
-<div class="line"><span class="lineno">  165</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>    <span class="comment">// First timer tick scans and marks p1 unresolved empty (no compatibles added yet)</span></div>
-<div class="line"><span class="lineno">  168</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
-<div class="line"><span class="lineno">  169</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  170</span>    EXPECT_TRUE(HasUnresolvedEmptyBest(queue));</div>
-<div class="line"><span class="lineno">  171</span>    EXPECT_EQ(GetLastCheckedGeneration(queue), GetCompatiblesGeneration(queue));</div>
-<div class="line"><span class="lineno">  172</span> </div>
-<div class="line"><span class="lineno">  173</span>    <span class="comment">// Unchanged tick stays clean and skips redundant scans</span></div>
-<div class="line"><span class="lineno">  174</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
-<div class="line"><span class="lineno">  175</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  176</span>    EXPECT_TRUE(HasUnresolvedEmptyBest(queue));</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>    <span class="comment">// Adding a compatible bumps generation and wakes the scan on the next tick</span></div>
-<div class="line"><span class="lineno">  179</span>    PushCompatibleDirect(queue,</div>
-<div class="line"><span class="lineno">  180</span>        MakeCompatible({ p1, p2 }, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } }));</div>
-<div class="line"><span class="lineno">  181</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  182</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
-<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_FALSE(HasUnresolvedEmptyBest(queue));</div>
-<div class="line"><span class="lineno">  185</span>    ASSERT_EQ(GetQueueData(queue)[p1].bestCompatible.size(), 2u);</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <span class="comment">// Add p2 and p3; removing p2 invalidates p1&#39;s bestCompatible and wakes a rescan</span></div>
-<div class="line"><span class="lineno">  188</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p2, now, dungeons, { { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } });</div>
-<div class="line"><span class="lineno">  189</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p3, now, dungeons, { { p3, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } });</div>
-<div class="line"><span class="lineno">  190</span>    PushCompatibleDirect(queue,</div>
-<div class="line"><span class="lineno">  191</span>        MakeCompatible({ p1, p3 }, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p3, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } }), <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  192</span>    EXPECT_TRUE(GetCompatibles(queue).front().hasGuid(p3));</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ad41490777ca68c59fc4172d2560f5eb2">RemoveFromQueue</a>(p2);</div>
-<div class="line"><span class="lineno">  195</span>    EXPECT_TRUE(HasEmptyCompatibles(queue));</div>
-<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(GetQueueData(queue)[p1].bestCompatible.empty());</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    <span class="comment">// Next tick compacts tombstones and picks {p1, p3} as p1&#39;s new bestCompatible</span></div>
-<div class="line"><span class="lineno">  200</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_FALSE(HasEmptyCompatibles(queue));</div>
-<div class="line"><span class="lineno">  202</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(GetCompatibles(queue).size(), 1u);</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(GetQueueData(queue)[p1].bestCompatible.size(), 2u);</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_TRUE(GetQueueData(queue)[p1].bestCompatible.hasGuid(p3));</div>
-<div class="line"><span class="lineno">  206</span> </div>
-<div class="line"><span class="lineno">  207</span>    <span class="comment">// Missing guid in GetJoinTime does not insert a phantom QueueDataStore entry</span></div>
-<div class="line"><span class="lineno">  208</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> missing = MakePlayerGuid(999);</div>
-<div class="line"><span class="lineno">  209</span>    std::size_t <span class="keyword">const</span> sizeBefore = GetQueueData(queue).size();</div>
-<div class="line"><span class="lineno">  210</span>    (void)queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ab2bd23799b3c871584d2b69504e10ff6">GetJoinTime</a>(missing);</div>
-<div class="line"><span class="lineno">  211</span>    EXPECT_EQ(GetQueueData(queue).size(), sizeBefore);</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>    <span class="comment">// Removing remaining queue data resets flags cleanly</span></div>
-<div class="line"><span class="lineno">  214</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a369daddc51cd545a3d7a5724c09a0224">RemoveQueueData</a>(p1);</div>
-<div class="line"><span class="lineno">  215</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a369daddc51cd545a3d7a5724c09a0224">RemoveQueueData</a>(p3);</div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_TRUE(GetQueueData(queue).empty());</div>
-<div class="line"><span class="lineno">  217</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
-<div class="line"><span class="lineno">  218</span>    EXPECT_FALSE(HasUnresolvedEmptyBest(queue));</div>
-<div class="line"><span class="lineno">  219</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  155</span>{</div>
+<div class="line"><span class="lineno">  156</span>    <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
+<div class="line"><span class="lineno">  157</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>    <a class="code hl_class" href="../../dd/da2/classlfg_1_1LFGQueue.html">lfg::LFGQueue</a> queue;</div>
+<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p1 = MakePlayerGuid(101);</div>
+<div class="line"><span class="lineno">  161</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p2 = MakePlayerGuid(102);</div>
+<div class="line"><span class="lineno">  162</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> p3 = MakePlayerGuid(103);</div>
+<div class="line"><span class="lineno">  163</span> </div>
+<div class="line"><span class="lineno">  164</span>    <a class="code hl_typedef" href="../../de/d72/namespacelfg.html#a7f47ec56c1412d2da0ff629b760e7f5f">lfg::LfgDungeonSet</a> dungeons{ 261 };</div>
+<div class="line"><span class="lineno">  165</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p1, now, dungeons, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> } });</div>
+<div class="line"><span class="lineno">  166</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    <span class="comment">// First timer tick scans and marks p1 unresolved empty (no compatibles added yet)</span></div>
+<div class="line"><span class="lineno">  169</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
+<div class="line"><span class="lineno">  170</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  171</span>    EXPECT_TRUE(HasUnresolvedEmptyBest(queue));</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_EQ(GetLastCheckedGeneration(queue), GetCompatiblesGeneration(queue));</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="comment">// Unchanged tick stays clean and skips redundant scans</span></div>
+<div class="line"><span class="lineno">  175</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
+<div class="line"><span class="lineno">  176</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  177</span>    EXPECT_TRUE(HasUnresolvedEmptyBest(queue));</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    <span class="comment">// Adding a compatible bumps generation and wakes the scan on the next tick</span></div>
+<div class="line"><span class="lineno">  180</span>    PushCompatibleDirect(queue,</div>
+<div class="line"><span class="lineno">  181</span>        MakeCompatible({ p1, p2 }, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } }));</div>
+<div class="line"><span class="lineno">  182</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  183</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
+<div class="line"><span class="lineno">  184</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_FALSE(HasUnresolvedEmptyBest(queue));</div>
+<div class="line"><span class="lineno">  186</span>    ASSERT_EQ(GetQueueData(queue)[p1].bestCompatible.size(), 2u);</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>    <span class="comment">// Add p2 and p3; removing p2 invalidates p1&#39;s bestCompatible and wakes a rescan</span></div>
+<div class="line"><span class="lineno">  189</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p2, now, dungeons, { { p2, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdcaea1fdd287c89408bc39023c14f9b08d2">lfg::PLAYER_ROLE_HEALER</a> } });</div>
+<div class="line"><span class="lineno">  190</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">AddQueueData</a>(p3, now, dungeons, { { p3, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } });</div>
+<div class="line"><span class="lineno">  191</span>    PushCompatibleDirect(queue,</div>
+<div class="line"><span class="lineno">  192</span>        MakeCompatible({ p1, p3 }, { { p1, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca808970a6df969b4333cb33b9e912df3c">lfg::PLAYER_ROLE_TANK</a> }, { p3, <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a> } }), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_TRUE(GetCompatibles(queue).front().hasGuid(p3));</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ad41490777ca68c59fc4172d2560f5eb2">RemoveFromQueue</a>(p2);</div>
+<div class="line"><span class="lineno">  196</span>    EXPECT_TRUE(HasEmptyCompatibles(queue));</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_TRUE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  198</span>    EXPECT_TRUE(GetQueueData(queue)[p1].bestCompatible.empty());</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <span class="comment">// Next tick compacts tombstones and picks {p1, p3} as p1&#39;s new bestCompatible</span></div>
+<div class="line"><span class="lineno">  201</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ae05025c5a664d5700a88ff2fbdebd48d">UpdateQueueTimers</a>(50);</div>
+<div class="line"><span class="lineno">  202</span>    EXPECT_FALSE(HasEmptyCompatibles(queue));</div>
+<div class="line"><span class="lineno">  203</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_EQ(GetCompatibles(queue).size(), 1u);</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(GetQueueData(queue)[p1].bestCompatible.size(), 2u);</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_TRUE(GetQueueData(queue)[p1].bestCompatible.hasGuid(p3));</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>    <span class="comment">// Missing guid in GetJoinTime does not insert a phantom QueueDataStore entry</span></div>
+<div class="line"><span class="lineno">  209</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> missing = MakePlayerGuid(999);</div>
+<div class="line"><span class="lineno">  210</span>    std::size_t <span class="keyword">const</span> sizeBefore = GetQueueData(queue).size();</div>
+<div class="line"><span class="lineno">  211</span>    (void)queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#ab2bd23799b3c871584d2b69504e10ff6">GetJoinTime</a>(missing);</div>
+<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(GetQueueData(queue).size(), sizeBefore);</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    <span class="comment">// Removing remaining queue data resets flags cleanly</span></div>
+<div class="line"><span class="lineno">  215</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a369daddc51cd545a3d7a5724c09a0224">RemoveQueueData</a>(p1);</div>
+<div class="line"><span class="lineno">  216</span>    queue.<a class="code hl_function" href="../../dd/da2/classlfg_1_1LFGQueue.html#a369daddc51cd545a3d7a5724c09a0224">RemoveQueueData</a>(p3);</div>
+<div class="line"><span class="lineno">  217</span>    EXPECT_TRUE(GetQueueData(queue).empty());</div>
+<div class="line"><span class="lineno">  218</span>    EXPECT_FALSE(NeedsBestCompatibleScan(queue));</div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_FALSE(HasUnresolvedEmptyBest(queue));</div>
+<div class="line"><span class="lineno">  220</span>}</div>
 <div class="ttc" id="aclasslfg_1_1LFGQueue_html"><div class="ttname"><a href="../../dd/da2/classlfg_1_1LFGQueue.html">lfg::LFGQueue</a></div><div class="ttdef"><b>Definition</b> LFGQueue.h:78</div></div>
 <div class="ttc" id="aclasslfg_1_1LFGQueue_html_a04bf6c8779409e4f9de5e903e02d774f"><div class="ttname"><a href="../../dd/da2/classlfg_1_1LFGQueue.html#a04bf6c8779409e4f9de5e903e02d774f">lfg::LFGQueue::AddQueueData</a></div><div class="ttdeci">void AddQueueData(ObjectGuid guid, time_t joinTime, LfgDungeonSet const &amp;dungeons, LfgRolesMap const &amp;rolesMap)</div><div class="ttdef"><b>Definition</b> LFGQueue.cpp:116</div></div>
 <div class="ttc" id="aclasslfg_1_1LFGQueue_html_a369daddc51cd545a3d7a5724c09a0224"><div class="ttname"><a href="../../dd/da2/classlfg_1_1LFGQueue.html#a369daddc51cd545a3d7a5724c09a0224">lfg::LFGQueue::RemoveQueueData</a></div><div class="ttdeci">void RemoveQueueData(ObjectGuid guid)</div><div class="ttdef"><b>Definition</b> LFGQueue.cpp:125</div></div>
@@ -416,7 +417,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_fb469312bd9fa769d8bf7116409d4d74.html">DungeonFinding</a></li><li class="navelem"><a class="el" href="../../de/db3/LFGQueuePerfTest_8cpp.html">LFGQueuePerfTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

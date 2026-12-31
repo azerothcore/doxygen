@@ -1,5 +1,10 @@
 var NAVTREEINDEX25 =
 {
+"d0/dfa/DispelStealRulesTest_8cpp.html":[8,0,0,0,2,2,1,25,19],
+"d0/dfa/DispelStealRulesTest_8cpp.html#a1bf89b15cf9bf3fb923db7d06e04d838":[8,0,0,0,2,2,1,25,19,0],
+"d0/dfa/DispelStealRulesTest_8cpp.html#a4e7d9ddb3e17406d58da13ecd603e243":[8,0,0,0,2,2,1,25,19,1],
+"d0/dfa/DispelStealRulesTest_8cpp.html#a5c1e1e4b736e14388388388a9396dfa1":[8,0,0,0,2,2,1,25,19,2],
+"d0/dfa/classspell__gen__clone.html":[7,0,3108],
 "d0/dfa/classspell__gen__clone.html#a514697f3fdcbf9274453d6d71c0c4816":[7,0,3108,0],
 "d0/dfa/classspell__gen__clone.html#a5bcff624e9a396a2f90115dc99d93ae9":[7,0,3108,1],
 "d0/dfa/classspell__gen__clone.html#aebcc23e4f4a1c5ab90fb06a47755ec2b":[7,0,3108,2],
@@ -45,12 +50,12 @@ var NAVTREEINDEX25 =
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a133a7bb35e86cf40425910c4f19a3337":[7,0,0,52,1],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a966b8afcbf5afca3a3466d8e075a9437":[5,0,0,64,2],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#a966b8afcbf5afca3a3466d8e075a9437":[7,0,0,52,2],
-"d0/dfe/classAcore_1_1EmoteChatBuilder.html#abc538e056d91ea1ee8d6203c96174b1d":[7,0,0,52,4],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#abc538e056d91ea1ee8d6203c96174b1d":[5,0,0,64,4],
-"d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[7,0,0,52,5],
+"d0/dfe/classAcore_1_1EmoteChatBuilder.html#abc538e056d91ea1ee8d6203c96174b1d":[7,0,0,52,4],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[5,0,0,64,5],
-"d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae09dbfe01b2a24e57b63b2b1df5ad232":[7,0,0,52,3],
+"d0/dfe/classAcore_1_1EmoteChatBuilder.html#add0630dc3fc76fb4fdb79095e13b2fc0":[7,0,0,52,5],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae09dbfe01b2a24e57b63b2b1df5ad232":[5,0,0,64,3],
+"d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae09dbfe01b2a24e57b63b2b1df5ad232":[7,0,0,52,3],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae1aeb36aad24d5ef28074edfbf2f9e7e":[5,0,0,64,0],
 "d0/dfe/classAcore_1_1EmoteChatBuilder.html#ae1aeb36aad24d5ef28074edfbf2f9e7e":[7,0,0,52,0],
 "d0/dfe/classBattleExperienceEvent.html":[7,0,334],
@@ -244,10 +249,5 @@ var NAVTREEINDEX25 =
 "d1/d00/structnpc__rotting__frost__giant.html":[7,0,2174],
 "d1/d00/structnpc__rotting__frost__giant.html#a7286f50dc40d5b2f97e65f634db5622f":[7,0,2174,3],
 "d1/d00/structnpc__rotting__frost__giant.html#a988a91f1055274cf80d69b92abf958e6":[7,0,2174,0],
-"d1/d00/structnpc__rotting__frost__giant.html#aa5e9d6c19c4ee73e3dca58adbce54ede":[7,0,2174,2],
-"d1/d00/structnpc__rotting__frost__giant.html#ae5bc3ab240b765a364801b6531134328":[7,0,2174,1],
-"d1/d01/IpAllowList_8h.html":[8,0,0,0,0,0,4],
-"d1/d01/boss__felblood__kaelthas_8cpp.html":[8,0,0,0,1,3,2,5,0],
-"d1/d01/boss__felblood__kaelthas_8cpp.html#a16774215bba3b38580ea51987d64cff1":[8,0,0,0,1,3,2,5,0,3],
-"d1/d01/boss__felblood__kaelthas_8cpp.html#a16774215bba3b38580ea51987d64cff1a04c962d9b6aaafde54ff92a54369135e":[8,0,0,0,1,3,2,5,0,3,6]
+"d1/d00/structnpc__rotting__frost__giant.html#aa5e9d6c19c4ee73e3dca58adbce54ede":[7,0,2174,2]
 };

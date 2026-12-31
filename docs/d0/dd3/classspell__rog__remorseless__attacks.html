@@ -340,31 +340,31 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1172</span>    {</div>
-<div class="line"><span class="lineno"> 1173</span>        <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spellInfo = eventInfo.<a class="code hl_function" href="../../d0/dde/classProcEventInfo.html#a759add2c89e786125196eb6bd3b20c6d">GetSpellInfo</a>();</div>
-<div class="line"><span class="lineno"> 1174</span>        <span class="keywordflow">if</span> (!spellInfo)</div>
-<div class="line"><span class="lineno"> 1175</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1176</span> </div>
-<div class="line"><span class="lineno"> 1177</span>        <span class="comment">// Block Mutilate MH (0x2) and OH (0x4) from consuming the charge immediately</span></div>
-<div class="line"><span class="lineno"> 1178</span>        <span class="keywordflow">if</span> (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af6ec577353f7d3cc59badd7d332153b0">SpellFamilyName</a> == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba9160b2e3a87a908af25c9a594295c0c1">SPELLFAMILY_ROGUE</a></div>
-<div class="line"><span class="lineno"> 1179</span>            &amp;&amp; (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a30452de2bd62607418f3962d00124144">SpellFamilyFlags</a>[1] &amp; 0x6))</div>
-<div class="line"><span class="lineno"> 1180</span>        {</div>
-<div class="line"><span class="lineno"> 1181</span>            <a class="code hl_variable" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">_usedByMutilate</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1182</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1183</span>        }</div>
-<div class="line"><span class="lineno"> 1184</span> </div>
-<div class="line"><span class="lineno"> 1185</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1186</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1173</span>    {</div>
+<div class="line"><span class="lineno"> 1174</span>        <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spellInfo = eventInfo.<a class="code hl_function" href="../../d0/dde/classProcEventInfo.html#a759add2c89e786125196eb6bd3b20c6d">GetSpellInfo</a>();</div>
+<div class="line"><span class="lineno"> 1175</span>        <span class="keywordflow">if</span> (!spellInfo)</div>
+<div class="line"><span class="lineno"> 1176</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1177</span> </div>
+<div class="line"><span class="lineno"> 1178</span>        <span class="comment">// Block Mutilate MH (0x2) and OH (0x4) from consuming the charge immediately</span></div>
+<div class="line"><span class="lineno"> 1179</span>        <span class="keywordflow">if</span> (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af6ec577353f7d3cc59badd7d332153b0">SpellFamilyName</a> == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba9160b2e3a87a908af25c9a594295c0c1">SPELLFAMILY_ROGUE</a></div>
+<div class="line"><span class="lineno"> 1180</span>            &amp;&amp; (spellInfo-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a30452de2bd62607418f3962d00124144">SpellFamilyFlags</a>[1] &amp; 0x6))</div>
+<div class="line"><span class="lineno"> 1181</span>        {</div>
+<div class="line"><span class="lineno"> 1182</span>            <a class="code hl_variable" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">_usedByMutilate</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1183</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno"> 1184</span>        }</div>
+<div class="line"><span class="lineno"> 1185</span> </div>
+<div class="line"><span class="lineno"> 1186</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1187</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a9264ae6b0ef1b61a6eeb7fdac9fbab1ba9160b2e3a87a908af25c9a594295c0c1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9264ae6b0ef1b61a6eeb7fdac9fbab1ba9160b2e3a87a908af25c9a594295c0c1">SPELLFAMILY_ROGUE</a></div><div class="ttdeci">@ SPELLFAMILY_ROGUE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3794</div></div>
-<div class="ttc" id="aclassProcEventInfo_html_a759add2c89e786125196eb6bd3b20c6d"><div class="ttname"><a href="../../d0/dde/classProcEventInfo.html#a759add2c89e786125196eb6bd3b20c6d">ProcEventInfo::GetSpellInfo</a></div><div class="ttdeci">SpellInfo const * GetSpellInfo() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:502</div></div>
+<div class="ttc" id="aclassProcEventInfo_html_a759add2c89e786125196eb6bd3b20c6d"><div class="ttname"><a href="../../d0/dde/classProcEventInfo.html#a759add2c89e786125196eb6bd3b20c6d">ProcEventInfo::GetSpellInfo</a></div><div class="ttdeci">SpellInfo const * GetSpellInfo() const</div><div class="ttdef"><b>Definition</b> Unit.cpp:503</div></div>
 <div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:342</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a30452de2bd62607418f3962d00124144"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a30452de2bd62607418f3962d00124144">SpellInfo::SpellFamilyFlags</a></div><div class="ttdeci">flag96 SpellFamilyFlags</div><div class="ttdef"><b>Definition</b> SpellInfo.h:414</div></div>
 <div class="ttc" id="aclassSpellInfo_html_af6ec577353f7d3cc59badd7d332153b0"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#af6ec577353f7d3cc59badd7d332153b0">SpellInfo::SpellFamilyName</a></div><div class="ttdeci">uint32 SpellFamilyName</div><div class="ttdef"><b>Definition</b> SpellInfo.h:413</div></div>
-<div class="ttc" id="aclassspell__rog__remorseless__attacks_html_a9ad38f8799f3e8ae82421e51e97bfbb6"><div class="ttname"><a href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">spell_rog_remorseless_attacks::_usedByMutilate</a></div><div class="ttdeci">bool _usedByMutilate</div><div class="ttdef"><b>Definition</b> spell_rogue.cpp:1163</div></div>
+<div class="ttc" id="aclassspell__rog__remorseless__attacks_html_a9ad38f8799f3e8ae82421e51e97bfbb6"><div class="ttname"><a href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">spell_rog_remorseless_attacks::_usedByMutilate</a></div><div class="ttdeci">bool _usedByMutilate</div><div class="ttdef"><b>Definition</b> spell_rogue.cpp:1164</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01163">_usedByMutilate</a>, <a class="el" href="../../#l00502">ProcEventInfo::GetSpellInfo()</a>, <a class="el" href="../../#l03794">SPELLFAMILY_ROGUE</a>, <a class="el" href="../../#l00414">SpellInfo::SpellFamilyFlags</a>, and <a class="el" href="../../#l00413">SpellInfo::SpellFamilyName</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01164">_usedByMutilate</a>, <a class="el" href="../../#l00503">ProcEventInfo::GetSpellInfo()</a>, <a class="el" href="../../#l03794">SPELLFAMILY_ROGUE</a>, <a class="el" href="../../#l00414">SpellInfo::SpellFamilyFlags</a>, and <a class="el" href="../../#l00413">SpellInfo::SpellFamilyName</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01188">Register()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01189">Register()</a>.</p>
 
 </div>
 </div>
@@ -418,14 +418,14 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../dd/ddb/class__SpellScript.html#ab6fed9e44aa0c11342abffd74ee5bfe1">_SpellScript</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1189</span>    {</div>
-<div class="line"><span class="lineno"> 1190</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">DoCheckProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a>(<a class="code hl_function" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a1ab8a38c4d78bd53a4dc3c1452c309a2">spell_rog_remorseless_attacks::CheckProc</a>);</div>
-<div class="line"><span class="lineno"> 1191</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1190</span>    {</div>
+<div class="line"><span class="lineno"> 1191</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">DoCheckProc</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a>(<a class="code hl_function" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a1ab8a38c4d78bd53a4dc3c1452c309a2">spell_rog_remorseless_attacks::CheckProc</a>);</div>
+<div class="line"><span class="lineno"> 1192</span>    }</div>
 <div class="ttc" id="aSpellScript_8h_html_ad25bcd0c3aa73ba267fa87ea50bc1780"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a></div><div class="ttdeci">#define AuraCheckProcFn(F)</div><div class="ttdef"><b>Definition</b> SpellScript.h:832</div></div>
 <div class="ttc" id="aclassAuraScript_html_ab771dd972497502e5202fd48a1d6c17d"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#ab771dd972497502e5202fd48a1d6c17d">AuraScript::DoCheckProc</a></div><div class="ttdeci">HookList&lt; CheckProcHandler &gt; DoCheckProc</div><div class="ttdef"><b>Definition</b> SpellScript.h:831</div></div>
-<div class="ttc" id="aclassspell__rog__remorseless__attacks_html_a1ab8a38c4d78bd53a4dc3c1452c309a2"><div class="ttname"><a href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a1ab8a38c4d78bd53a4dc3c1452c309a2">spell_rog_remorseless_attacks::CheckProc</a></div><div class="ttdeci">bool CheckProc(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_rogue.cpp:1171</div></div>
+<div class="ttc" id="aclassspell__rog__remorseless__attacks_html_a1ab8a38c4d78bd53a4dc3c1452c309a2"><div class="ttname"><a href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a1ab8a38c4d78bd53a4dc3c1452c309a2">spell_rog_remorseless_attacks::CheckProc</a></div><div class="ttdeci">bool CheckProc(ProcEventInfo &amp;eventInfo)</div><div class="ttdef"><b>Definition</b> spell_rogue.cpp:1172</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00832">AuraCheckProcFn</a>, <a class="el" href="../../#l01171">CheckProc()</a>, and <a class="el" href="../../#l00831">AuraScript::DoCheckProc</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00832">AuraCheckProcFn</a>, <a class="el" href="../../#l01172">CheckProc()</a>, and <a class="el" href="../../#l00831">AuraScript::DoCheckProc</a>.</p>
 
 </div>
 </div>
@@ -451,11 +451,11 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1167</span>    {</div>
-<div class="line"><span class="lineno"> 1168</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">_usedByMutilate</a>;</div>
-<div class="line"><span class="lineno"> 1169</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1168</span>    {</div>
+<div class="line"><span class="lineno"> 1169</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/dd3/classspell__rog__remorseless__attacks.html#a9ad38f8799f3e8ae82421e51e97bfbb6">_usedByMutilate</a>;</div>
+<div class="line"><span class="lineno"> 1170</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01163">_usedByMutilate</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01164">_usedByMutilate</a>.</p>
 
 </div>
 </div>
@@ -480,7 +480,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01171">CheckProc()</a>, and <a class="el" href="../../#l01166">WasUsedByMutilate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01172">CheckProc()</a>, and <a class="el" href="../../#l01167">WasUsedByMutilate()</a>.</p>
 
 </div>
 </div>
@@ -493,7 +493,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d0/dd3/classspell__rog__remorseless__attacks.html">spell_rog_remorseless_attacks</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:11:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

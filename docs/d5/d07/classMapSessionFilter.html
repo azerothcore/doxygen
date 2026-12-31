@@ -171,8 +171,8 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  358</span>: <a class="code hl_class" href="../../d4/de5/classPacketFilter.html">PacketFilter</a>(pSession) {}</div>
-<div class="ttc" id="aclassPacketFilter_html"><div class="ttname"><a href="../../d4/de5/classPacketFilter.html">PacketFilter</a></div><div class="ttdef"><b>Definition</b> WorldSession.h:343</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  366</span>: <a class="code hl_class" href="../../d4/de5/classPacketFilter.html">PacketFilter</a>(pSession) {}</div>
+<div class="ttc" id="aclassPacketFilter_html"><div class="ttname"><a href="../../d4/de5/classPacketFilter.html">PacketFilter</a></div><div class="ttdef"><b>Definition</b> WorldSession.h:351</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -227,41 +227,41 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d4/de5/classPacketFilter.html#a03679e3c241a535757608c63ca933ac9">PacketFilter</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   70</span>{</div>
-<div class="line"><span class="lineno">   71</span>    <a class="code hl_class" href="../../d5/ddc/classClientOpcodeHandler.html">ClientOpcodeHandler</a> <span class="keyword">const</span>* opHandle = <a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaab348862a5b8f265e05e5b0ac296162a">opcodeTable</a>[<span class="keyword">static_cast&lt;</span><a class="code hl_enumeration" href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">OpcodeClient</a><span class="keyword">&gt;</span>(packet-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>())];</div>
-<div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>    <span class="comment">//let&#39;s check if our has an anxiety disorder can be really processed in Map::Update()</span></div>
-<div class="line"><span class="lineno">   74</span>    <span class="keywordflow">if</span> (opHandle-&gt;<a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaccb7f451536a1a56ba072a82202e5a53">ProcessingPlace</a> == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#ggadb1f3eec4312420ff005e4d832f82ef4a10fc703aaf4e3032582278e9d36c23e8">PROCESS_INPLACE</a>)</div>
-<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   76</span> </div>
-<div class="line"><span class="lineno">   77</span>    <span class="comment">//we do not process thread-unsafe packets</span></div>
-<div class="line"><span class="lineno">   78</span>    <span class="keywordflow">if</span> (opHandle-&gt;<a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaccb7f451536a1a56ba072a82202e5a53">ProcessingPlace</a> == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#ggadb1f3eec4312420ff005e4d832f82ef4a789f81b4b4c56cee7b5cd568c3de197d">PROCESS_THREADUNSAFE</a>)</div>
-<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   80</span> </div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_variable" href="../../d4/de5/classPacketFilter.html#ad3723289ea93f1095cf82584268335d9">m_pSession</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>();</div>
-<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">if</span> (!player)</div>
-<div class="line"><span class="lineno">   83</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>    <span class="comment">//in Map::Update() we do not process packets where player is not in world!</span></div>
-<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">if</span> (!player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>    <span class="comment">// Defer CMSG_WHO by one tick if the cache became stale mid-tick so the main thread refreshes it safely</span></div>
-<div class="line"><span class="lineno">   90</span>    <span class="keywordflow">if</span> (packet-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>() == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac8955144b610b2703fa245d3cfd6f9df">CMSG_WHO</a> &amp;&amp; <a class="code hl_define" href="../../dd/d14/WhoListCacheMgr_8h.html#aae5ef4cf031d5523b7d5fda6d83af41a">sWhoListCacheMgr</a>-&gt;NeedsRefresh(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a>()))</div>
-<div class="line"><span class="lineno">   91</span>    {</div>
-<div class="line"><span class="lineno">   92</span>        <a class="code hl_define" href="../../dd/d14/WhoListCacheMgr_8h.html#aae5ef4cf031d5523b7d5fda6d83af41a">sWhoListCacheMgr</a>-&gt;MarkQueryRequested();</div>
-<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   94</span>    }</div>
-<div class="line"><span class="lineno">   95</span> </div>
-<div class="line"><span class="lineno">   96</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   97</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>{</div>
+<div class="line"><span class="lineno">   74</span>    <a class="code hl_class" href="../../d5/ddc/classClientOpcodeHandler.html">ClientOpcodeHandler</a> <span class="keyword">const</span>* opHandle = <a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaab348862a5b8f265e05e5b0ac296162a">opcodeTable</a>[<span class="keyword">static_cast&lt;</span><a class="code hl_enumeration" href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">OpcodeClient</a><span class="keyword">&gt;</span>(packet-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>())];</div>
+<div class="line"><span class="lineno">   75</span> </div>
+<div class="line"><span class="lineno">   76</span>    <span class="comment">//let&#39;s check if our has an anxiety disorder can be really processed in Map::Update()</span></div>
+<div class="line"><span class="lineno">   77</span>    <span class="keywordflow">if</span> (opHandle-&gt;<a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaccb7f451536a1a56ba072a82202e5a53">ProcessingPlace</a> == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#ggadb1f3eec4312420ff005e4d832f82ef4a10fc703aaf4e3032582278e9d36c23e8">PROCESS_INPLACE</a>)</div>
+<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>    <span class="comment">//we do not process thread-unsafe packets</span></div>
+<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">if</span> (opHandle-&gt;<a class="code hl_variable" href="../../d2/dec/group__u2w.html#gaccb7f451536a1a56ba072a82202e5a53">ProcessingPlace</a> == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#ggadb1f3eec4312420ff005e4d832f82ef4a789f81b4b4c56cee7b5cd568c3de197d">PROCESS_THREADUNSAFE</a>)</div>
+<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   83</span> </div>
+<div class="line"><span class="lineno">   84</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = <a class="code hl_variable" href="../../d4/de5/classPacketFilter.html#ad3723289ea93f1095cf82584268335d9">m_pSession</a>-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">GetPlayer</a>();</div>
+<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno">   86</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>    <span class="comment">//in Map::Update() we do not process packets where player is not in world!</span></div>
+<div class="line"><span class="lineno">   89</span>    <span class="keywordflow">if</span> (!player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
+<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   91</span> </div>
+<div class="line"><span class="lineno">   92</span>    <span class="comment">// Defer CMSG_WHO by one tick if the cache became stale mid-tick so the main thread refreshes it safely</span></div>
+<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">if</span> (packet-&gt;<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>() == <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac8955144b610b2703fa245d3cfd6f9df">CMSG_WHO</a> &amp;&amp; <a class="code hl_define" href="../../dd/d14/WhoListCacheMgr_8h.html#aae5ef4cf031d5523b7d5fda6d83af41a">sWhoListCacheMgr</a>-&gt;NeedsRefresh(<a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a>()))</div>
+<div class="line"><span class="lineno">   94</span>    {</div>
+<div class="line"><span class="lineno">   95</span>        <a class="code hl_define" href="../../dd/d14/WhoListCacheMgr_8h.html#aae5ef4cf031d5523b7d5fda6d83af41a">sWhoListCacheMgr</a>-&gt;MarkQueryRequested();</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   97</span>    }</div>
+<div class="line"><span class="lineno">   98</span> </div>
+<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  100</span>}</div>
 <div class="ttc" id="aWhoListCacheMgr_8h_html_aae5ef4cf031d5523b7d5fda6d83af41a"><div class="ttname"><a href="../../dd/d14/WhoListCacheMgr_8h.html#aae5ef4cf031d5523b7d5fda6d83af41a">sWhoListCacheMgr</a></div><div class="ttdeci">#define sWhoListCacheMgr</div><div class="ttdef"><b>Definition</b> WhoListCacheMgr.h:125</div></div>
 <div class="ttc" id="aclassClientOpcodeHandler_html"><div class="ttname"><a href="../../d5/ddc/classClientOpcodeHandler.html">ClientOpcodeHandler</a></div><div class="ttdef"><b>Definition</b> Opcodes.h:1387</div></div>
-<div class="ttc" id="aclassObject_html_a3aeab7def818ba6c50249f197ad2f9ca"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">Object::IsInWorld</a></div><div class="ttdeci">bool IsInWorld() const</div><div class="ttdef"><b>Definition</b> Object.h:114</div></div>
-<div class="ttc" id="aclassPacketFilter_html_ad3723289ea93f1095cf82584268335d9"><div class="ttname"><a href="../../d4/de5/classPacketFilter.html#ad3723289ea93f1095cf82584268335d9">PacketFilter::m_pSession</a></div><div class="ttdeci">WorldSession *const m_pSession</div><div class="ttdef"><b>Definition</b> WorldSession.h:352</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1072</div></div>
+<div class="ttc" id="aclassObject_html_a3aeab7def818ba6c50249f197ad2f9ca"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">Object::IsInWorld</a></div><div class="ttdeci">bool IsInWorld() const</div><div class="ttdef"><b>Definition</b> Object.h:118</div></div>
+<div class="ttc" id="aclassPacketFilter_html_ad3723289ea93f1095cf82584268335d9"><div class="ttname"><a href="../../d4/de5/classPacketFilter.html#ad3723289ea93f1095cf82584268335d9">PacketFilter::m_pSession</a></div><div class="ttdeci">WorldSession *const m_pSession</div><div class="ttdef"><b>Definition</b> WorldSession.h:360</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
 <div class="ttc" id="aclassWorldPacket_html_a666547feae3b83bfbba424a541287239"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">WorldPacket::GetOpcode</a></div><div class="ttdeci">uint16 GetOpcode() const</div><div class="ttdef"><b>Definition</b> WorldPacket.h:75</div></div>
-<div class="ttc" id="aclassWorldSession_html_a62c786bcb829a021c267e7eb56809952"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">WorldSession::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:527</div></div>
+<div class="ttc" id="aclassWorldSession_html_a62c786bcb829a021c267e7eb56809952"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a62c786bcb829a021c267e7eb56809952">WorldSession::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer() const</div><div class="ttdef"><b>Definition</b> WorldSession.h:535</div></div>
 <div class="ttc" id="agroup__u2w_html_ga1073b6abb3a749f18bf1633020879e9b"><div class="ttname"><a href="../../d2/dec/group__u2w.html#ga1073b6abb3a749f18bf1633020879e9b">Opcodes</a></div><div class="ttdeci">Opcodes</div><div class="ttdoc">List of Opcodes.</div><div class="ttdef"><b>Definition</b> Opcodes.h:30</div></div>
 <div class="ttc" id="agroup__u2w_html_gaab348862a5b8f265e05e5b0ac296162a"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gaab348862a5b8f265e05e5b0ac296162a">opcodeTable</a></div><div class="ttdeci">OpcodeTable opcodeTable</div><div class="ttdef"><b>Definition</b> Opcodes.cpp:51</div></div>
 <div class="ttc" id="agroup__u2w_html_gaccb7f451536a1a56ba072a82202e5a53"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gaccb7f451536a1a56ba072a82202e5a53">ClientOpcodeHandler::ProcessingPlace</a></div><div class="ttdeci">PacketProcessing ProcessingPlace</div><div class="ttdef"><b>Definition</b> Opcodes.h:1394</div></div>
@@ -270,7 +270,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="agroup__u2w_html_ggadb1f3eec4312420ff005e4d832f82ef4a789f81b4b4c56cee7b5cd568c3de197d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#ggadb1f3eec4312420ff005e4d832f82ef4a789f81b4b4c56cee7b5cd568c3de197d">PROCESS_THREADUNSAFE</a></div><div class="ttdeci">@ PROCESS_THREADUNSAFE</div><div class="ttdef"><b>Definition</b> Opcodes.h:1369</div></div>
 <div class="ttc" id="anamespaceGameTime_html_ae5cc9f17fc6b8b15c678fa7a84a6e117"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a></div><div class="ttdeci">TimePoint Now()</div><div class="ttdoc">Current chrono steady_clock time point.</div><div class="ttdef"><b>Definition</b> GameTime.cpp:54</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00128">CMSG_WHO</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00527">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00114">Object::IsInWorld()</a>, <a class="el" href="../../#l00352">PacketFilter::m_pSession</a>, <a class="el" href="../../#l00054">GameTime::Now()</a>, <a class="el" href="../../#l00051">opcodeTable</a>, <a class="el" href="../../#l01368">PROCESS_INPLACE</a>, <a class="el" href="../../#l01369">PROCESS_THREADUNSAFE</a>, <a class="el" href="../../#l01394">ClientOpcodeHandler::ProcessingPlace</a>, and <a class="el" href="../../#l00125">sWhoListCacheMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00128">CMSG_WHO</a>, <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00535">WorldSession::GetPlayer()</a>, <a class="el" href="../../#l00118">Object::IsInWorld()</a>, <a class="el" href="../../#l00360">PacketFilter::m_pSession</a>, <a class="el" href="../../#l00054">GameTime::Now()</a>, <a class="el" href="../../#l00051">opcodeTable</a>, <a class="el" href="../../#l01368">PROCESS_INPLACE</a>, <a class="el" href="../../#l01369">PROCESS_THREADUNSAFE</a>, <a class="el" href="../../#l01394">ClientOpcodeHandler::ProcessingPlace</a>, and <a class="el" href="../../#l00125">sWhoListCacheMgr</a>.</p>
 
 </div>
 </div>
@@ -298,7 +298,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d4/de5/classPacketFilter.html#a3e2bdc6d15cfd5cac1b9c130937599e3">PacketFilter</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  363</span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  371</span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -312,7 +312,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d5/d07/classMapSessionFilter.html">MapSessionFilter</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:36:15 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:58 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -44,5 +44,6 @@ var searchData=
   ['queuepayload_41',['QueuePayload',['../d4/d08/classWardenPayloadMgr.html#a36f9cf58fa5c9d34fdac860c3ae692d1',1,'WardenPayloadMgr']]],
   ['queuesearchrequest_42',['QueueSearchRequest',['../d5/d7c/classAuctionHouseSearcher.html#a53caf3298638d325a8b9e97584296ad3',1,'AuctionHouseSearcher']]],
   ['queuesize_43',['queuesize',['../d1/d49/classDatabaseWorkerPool.html#a31146b8ee44e8efe4bed1d43ee029099',1,'DatabaseWorkerPool::QueueSize()'],['../d1/d40/classModuleDatabasePool.html#a1e28342bf940af02982726ff158a2091',1,'ModuleDatabasePool::QueueSize()']]],
-  ['quickequipitem_44',['QuickEquipItem',['../d2/d4b/classPlayer.html#a269b5c7b65ed944aa22c7efa66ff2372',1,'Player']]]
+  ['queuesoloplayer_44',['QueueSoloPlayer',['../d1/def/classLFGProposalAndRewardTest.html#adcdc045a6e368edd8120114a836955f1',1,'LFGProposalAndRewardTest']]],
+  ['quickequipitem_45',['QuickEquipItem',['../d2/d4b/classPlayer.html#a269b5c7b65ed944aa22c7efa66ff2372',1,'Player']]]
 ];

@@ -19,7 +19,6 @@ var Player_8h =
     [ "EnchantDuration", "da/d17/structEnchantDuration.html", "da/d17/structEnchantDuration" ],
     [ "SkillStatusData", "d8/df3/structSkillStatusData.html", "d8/df3/structSkillStatusData" ],
     [ "EquipmentSet", "d8/db8/structEquipmentSet.html", "d8/db8/structEquipmentSet" ],
-    [ "SavedItem", "d8/d60/structSavedItem.html", "d8/d60/structSavedItem" ],
     [ "ProgressionRequirement", "d5/d34/structProgressionRequirement.html", "d5/d34/structProgressionRequirement" ],
     [ "DungeonProgressionRequirements", "d1/d5e/structDungeonProgressionRequirements.html", "d1/d5e/structDungeonProgressionRequirements" ],
     [ "BGData", "d0/d50/structBGData.html", "d0/d50/structBGData" ],

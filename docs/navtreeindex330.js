@@ -1,11 +1,5 @@
 var NAVTREEINDEX330 =
 {
-"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8":[8,0,0,0,1,3,5,6,12,77],
-"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8a1ffde085b57d99a9b836b8e26a3168b0":[8,0,0,0,1,3,5,6,12,77,1],
-"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8ac6802805120f69e28b0ca7217202ed08":[8,0,0,0,1,3,5,6,12,77,0],
-"db/dd3/icecrown__citadel_8cpp.html#a81e36578e597bd9fb0755cd2fcd3ffbd":[8,0,0,0,1,3,5,6,12,83],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8":[8,0,0,0,1,3,5,6,12,73],
-"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a00663c2ec03cd021e319495729dbf0b7":[8,0,0,0,1,3,5,6,12,73,28],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a011c63e7de7b6b420901d802bbf88333":[8,0,0,0,1,3,5,6,12,73,8],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a03514b2dcc4dab522fa2228827b20369":[8,0,0,0,1,3,5,6,12,73,51],
 "db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a035b8c9d16cc13a0d667cc24b19952b2":[8,0,0,0,1,3,5,6,12,73,22],
@@ -249,5 +243,11 @@ var NAVTREEINDEX330 =
 "db/dd5/classCreature.html#a17ef24bb4f9353de68a66ea905d3634c":[7,0,960,321],
 "db/dd5/classCreature.html#a17fde890b43973dab12d5b894fb333ee":[7,0,960,86],
 "db/dd5/classCreature.html#a183c5a3700f70bce2a2f9e3912e3328d":[7,0,960,100],
-"db/dd5/classCreature.html#a18fdd336d8a720d8279974ed0253eed2":[7,0,960,134]
+"db/dd5/classCreature.html#a18fdd336d8a720d8279974ed0253eed2":[7,0,960,134],
+"db/dd5/classCreature.html#a1ae2531167e805f5b8dfdcea589f7b6e":[7,0,960,115],
+"db/dd5/classCreature.html#a1b526d2bc3cefab6bd3ffb66c089fb82":[7,0,960,13],
+"db/dd5/classCreature.html#a1b52cdf5242987ea5364b43ab2e3f571":[7,0,960,162],
+"db/dd5/classCreature.html#a1b7ac1396ab86ac6c07d466b3151ac56":[7,0,960,124],
+"db/dd5/classCreature.html#a1be582fec26ac23706bf4178a87b09f4":[7,0,960,303],
+"db/dd5/classCreature.html#a1c86112bec4f340b9f1a78bd9c491e37":[7,0,960,322]
 };

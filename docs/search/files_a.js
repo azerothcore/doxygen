@@ -57,12 +57,13 @@ var searchData=
   ['lootmgrtest_2ecpp_54',['LootMgrTest.cpp',['../d3/d4b/LootMgrTest_8cpp.html',1,'']]],
   ['lootmoneytest_2ecpp_55',['LootMoneyTest.cpp',['../d6/d05/LootMoneyTest_8cpp.html',1,'']]],
   ['lootopenvalidationtest_2ecpp_56',['LootOpenValidationTest.cpp',['../de/d92/LootOpenValidationTest_8cpp.html',1,'']]],
-  ['lootrollstarttest_2ecpp_57',['LootRollStartTest.cpp',['../df/d99/LootRollStartTest_8cpp.html',1,'']]],
-  ['lootrolltimeoutdeferraltest_2ecpp_58',['LootRollTimeoutDeferralTest.cpp',['../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html',1,'']]],
-  ['lootrollvalidationtest_2ecpp_59',['LootRollValidationTest.cpp',['../db/dbb/LootRollValidationTest_8cpp.html',1,'']]],
-  ['lootscript_2ecpp_60',['LootScript.cpp',['../dc/d56/LootScript_8cpp.html',1,'']]],
-  ['lootscript_2eh_61',['LootScript.h',['../da/d5b/LootScript_8h.html',1,'']]],
-  ['lootstoragetest_2ecpp_62',['LootStorageTest.cpp',['../da/d3b/LootStorageTest_8cpp.html',1,'']]],
-  ['love_5fin_5fair_2ecpp_63',['love_in_air.cpp',['../db/d67/love__in__air_8cpp.html',1,'']]],
-  ['lowlevelsminplayersoverridetest_2ecpp_64',['LowLevelsMinPlayersOverrideTest.cpp',['../db/d3a/LowLevelsMinPlayersOverrideTest_8cpp.html',1,'']]]
+  ['lootrefusedstatetest_2ecpp_57',['LootRefusedStateTest.cpp',['../d8/d19/LootRefusedStateTest_8cpp.html',1,'']]],
+  ['lootrollstarttest_2ecpp_58',['LootRollStartTest.cpp',['../df/d99/LootRollStartTest_8cpp.html',1,'']]],
+  ['lootrolltimeoutdeferraltest_2ecpp_59',['LootRollTimeoutDeferralTest.cpp',['../d4/dd6/LootRollTimeoutDeferralTest_8cpp.html',1,'']]],
+  ['lootrollvalidationtest_2ecpp_60',['LootRollValidationTest.cpp',['../db/dbb/LootRollValidationTest_8cpp.html',1,'']]],
+  ['lootscript_2ecpp_61',['LootScript.cpp',['../dc/d56/LootScript_8cpp.html',1,'']]],
+  ['lootscript_2eh_62',['LootScript.h',['../da/d5b/LootScript_8h.html',1,'']]],
+  ['lootstoragetest_2ecpp_63',['LootStorageTest.cpp',['../da/d3b/LootStorageTest_8cpp.html',1,'']]],
+  ['love_5fin_5fair_2ecpp_64',['love_in_air.cpp',['../db/d67/love__in__air_8cpp.html',1,'']]],
+  ['lowlevelsminplayersoverridetest_2ecpp_65',['LowLevelsMinPlayersOverrideTest.cpp',['../db/d3a/LowLevelsMinPlayersOverrideTest_8cpp.html',1,'']]]
 ];

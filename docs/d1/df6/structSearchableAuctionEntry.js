@@ -1,7 +1,7 @@
 var structSearchableAuctionEntry =
 [
     [ "BuildAuctionInfo", "d1/df6/structSearchableAuctionEntry.html#ae220020b8cbb4e751bfa5798ea95d594", null ],
-    [ "CompareAuctionEntry", "d1/df6/structSearchableAuctionEntry.html#a7daa9aa634bf2b589ef1906dfc0704d0", null ],
+    [ "CompareAuctionEntry", "d1/df6/structSearchableAuctionEntry.html#aee192ecfe6d1b7830af28d390f32f3be", null ],
     [ "SetItemNames", "d1/df6/structSearchableAuctionEntry.html#a7d56d87bcd100bcb470bc7710c59bf9e", null ],
     [ "bid", "d1/df6/structSearchableAuctionEntry.html#a0b2c836d635d9a170b2d70b763c4907b", null ],
     [ "bidderGuid", "d1/df6/structSearchableAuctionEntry.html#ada14d168bde5da2b39c93a240941a80a", null ],

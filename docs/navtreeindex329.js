@@ -1,11 +1,5 @@
 var NAVTREEINDEX329 =
 {
-"db/dce/classAura.html#a97347f8dc5f2dd96c7c45a77c13988a5":[7,0,296,23],
-"db/dce/classAura.html#a97f212bb7332fdf03fccafe5389c1e0a":[7,0,296,18],
-"db/dce/classAura.html#a998a0e0cfd700ef9fed95f969ad9b791":[7,0,296,71],
-"db/dce/classAura.html#a99930c42ad9f6e002ffe6de5e5fbe59b":[7,0,296,116],
-"db/dce/classAura.html#a99d38e9baa13b6683db43d67757ec982":[7,0,296,44],
-"db/dce/classAura.html#a9ed84a2b95a1cb898a682c809dd25d2b":[7,0,296,103],
 "db/dce/classAura.html#aa37ea246f34c975f31bf4fe6290105a0":[7,0,296,12],
 "db/dce/classAura.html#aa4972c4116685b08f25f6a2711c196d3":[7,0,296,161],
 "db/dce/classAura.html#aa515b9daf648d268f02ef974b3573550":[7,0,296,20],
@@ -86,12 +80,12 @@ var NAVTREEINDEX329 =
 "db/dd2/structnpc__ruby__strafe__bunny.html#a36c744a71aba9badd9c4d41335359aad":[7,0,2175,2],
 "db/dd2/structnpc__ruby__strafe__bunny.html#a5d56d403f7efaa888f4ed69877a64e83":[7,0,2175,0],
 "db/dd2/structnpc__ruby__strafe__bunny.html#acd56e8b9e74f0dbada0168c8a06682ec":[7,0,2175,1],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[5,0,36,9,3],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[7,0,13,9,3],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[5,0,36,9,3,1],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html":[5,0,36,9,3],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[7,0,13,9,3,1],
-"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[7,0,13,9,3,2],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a0809c4de226d3aaab9817c393cef6055":[5,0,36,9,3,1],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[5,0,36,9,3,2],
+"db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#a7b80bb32e524fe1d0ddadf955f1ec4a2":[7,0,13,9,3,2],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#ab1ff5009dc40f18c30941e327e5c3863":[5,0,36,9,3,0],
 "db/dd3/classWorldPackets_1_1Instance_1_1InstanceReset.html#ab1ff5009dc40f18c30941e327e5c3863":[7,0,13,9,3,0],
 "db/dd3/icecrown__citadel_8cpp.html":[8,0,0,0,1,3,5,6,12],
@@ -249,5 +243,11 @@ var NAVTREEINDEX329 =
 "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298cafb20e2cac1bf575d7d1d75047f644de3":[8,0,0,0,1,3,5,6,12,78,44],
 "db/dd3/icecrown__citadel_8cpp.html#a5bd342133be8c2137b831460acc9298cafe46bd8844d946f6ea60dc808355f6e4":[8,0,0,0,1,3,5,6,12,78,111],
 "db/dd3/icecrown__citadel_8cpp.html#a6372184e14790b4db1ef4ca52488a8b3":[8,0,0,0,1,3,5,6,12,87],
-"db/dd3/icecrown__citadel_8cpp.html#a7f5b85629316855f1d0b3e872e130015":[8,0,0,0,1,3,5,6,12,81]
+"db/dd3/icecrown__citadel_8cpp.html#a7f5b85629316855f1d0b3e872e130015":[8,0,0,0,1,3,5,6,12,81],
+"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8":[8,0,0,0,1,3,5,6,12,77],
+"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8a1ffde085b57d99a9b836b8e26a3168b0":[8,0,0,0,1,3,5,6,12,77,1],
+"db/dd3/icecrown__citadel_8cpp.html#a81e172a06b89b77c170a92c308dddfd8ac6802805120f69e28b0ca7217202ed08":[8,0,0,0,1,3,5,6,12,77,0],
+"db/dd3/icecrown__citadel_8cpp.html#a81e36578e597bd9fb0755cd2fcd3ffbd":[8,0,0,0,1,3,5,6,12,83],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8":[8,0,0,0,1,3,5,6,12,73],
+"db/dd3/icecrown__citadel_8cpp.html#a914d2da0ec9f0e22cd5e400bc1f968b8a00663c2ec03cd021e319495729dbf0b7":[8,0,0,0,1,3,5,6,12,73,28]
 };

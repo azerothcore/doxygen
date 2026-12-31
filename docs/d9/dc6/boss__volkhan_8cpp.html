@@ -195,6 +195,8 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99">EVENT_MOVE_TO_ANVIL</a> = 4
 , <br />
+&#160;&#160;<a class="el" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9">EVENT_CONTINUE_TO_ANVIL</a> = 5
+, <br />
 &#160;&#160;<a class="el" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632">EVENT_IMMOLATION_STRIKE</a> = 11
 , <br />
 &#160;&#160;<a class="el" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf">EVENT_CHANGE_TARGET</a> = 12
@@ -282,6 +284,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64" name="ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64"></a>EVENT_CHECK_HEALTH&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557" name="ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557"></a>EVENT_POSITION&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99" name="ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99"></a>EVENT_MOVE_TO_ANVIL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9" name="ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9"></a>EVENT_CONTINUE_TO_ANVIL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632" name="ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632"></a>EVENT_IMMOLATION_STRIKE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf" name="ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf"></a>EVENT_CHANGE_TARGET&#160;</td><td class="fielddoc"></td></tr>
 </table>
@@ -291,16 +294,18 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64">EVENT_CHECK_HEALTH</a>                  = 2,</div>
 <div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557">EVENT_POSITION</a>                      = 3,</div>
 <div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99">EVENT_MOVE_TO_ANVIL</a>                 = 4,</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    <span class="comment">// Molten Golem</span></div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632">EVENT_IMMOLATION_STRIKE</a>             = 11,</div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf">EVENT_CHANGE_TARGET</a>                 = 12,</div>
-<div class="line"><span class="lineno">   82</span>};</div>
+<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9">EVENT_CONTINUE_TO_ANVIL</a>             = 5,</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>    <span class="comment">// Molten Golem</span></div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632">EVENT_IMMOLATION_STRIKE</a>             = 11,</div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf">EVENT_CHANGE_TARGET</a>                 = 12,</div>
+<div class="line"><span class="lineno">   83</span>};</div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a11c5a403af31262c58c084b23dd365c9">EVENT_CONTINUE_TO_ANVIL</a></div><div class="ttdeci">@ EVENT_CONTINUE_TO_ANVIL</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:78</div></div>
 <div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a1c755cdad7beeae1a2ef721eba24fa99">EVENT_MOVE_TO_ANVIL</a></div><div class="ttdeci">@ EVENT_MOVE_TO_ANVIL</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:77</div></div>
 <div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a5545d513600badfbae47148bc756ed64">EVENT_CHECK_HEALTH</a></div><div class="ttdeci">@ EVENT_CHECK_HEALTH</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:75</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632">EVENT_IMMOLATION_STRIKE</a></div><div class="ttdeci">@ EVENT_IMMOLATION_STRIKE</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:80</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6acd40cf44ed8481fe099524007d0632">EVENT_IMMOLATION_STRIKE</a></div><div class="ttdeci">@ EVENT_IMMOLATION_STRIKE</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:81</div></div>
 <div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53a6b25adec4b8568323b4ee0586db4429f"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53a6b25adec4b8568323b4ee0586db4429f">EVENT_HEAT</a></div><div class="ttdeci">@ EVENT_HEAT</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:74</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf">EVENT_CHANGE_TARGET</a></div><div class="ttdeci">@ EVENT_CHANGE_TARGET</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:81</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aecc2f7d81ce1fd43bc3c75f6fa49b4cf">EVENT_CHANGE_TARGET</a></div><div class="ttdeci">@ EVENT_CHANGE_TARGET</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:82</div></div>
 <div class="ttc" id="aboss__volkhan_8cpp_html_ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#ab7ca99e4345fc4056cdb5108fc327b53aee71bfe8eed55c4485ea1c65ca84c557">EVENT_POSITION</a></div><div class="ttdeci">@ EVENT_POSITION</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:76</div></div>
 </div><!-- fragment -->
 </div>
@@ -421,22 +426,22 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005" name="a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005"></a>EMOTE_TO_ANVIL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8" name="a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8"></a>EMOTE_SHATTER&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>{</div>
-<div class="line"><span class="lineno">   86</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                           = 0,</div>
-<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0">SAY_FORGE</a>                           = 1,</div>
-<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863">SAY_STOMP</a>                           = 2,</div>
-<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                            = 3,</div>
-<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                           = 4,</div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005">EMOTE_TO_ANVIL</a>                      = 5,</div>
-<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8">EMOTE_SHATTER</a>                       = 6,</div>
-<div class="line"><span class="lineno">   93</span>};</div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:90</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0">SAY_FORGE</a></div><div class="ttdeci">@ SAY_FORGE</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:87</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:86</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863">SAY_STOMP</a></div><div class="ttdeci">@ SAY_STOMP</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:88</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:89</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8">EMOTE_SHATTER</a></div><div class="ttdeci">@ EMOTE_SHATTER</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:92</div></div>
-<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005">EMOTE_TO_ANVIL</a></div><div class="ttdeci">@ EMOTE_TO_ANVIL</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:91</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>{</div>
+<div class="line"><span class="lineno">   87</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                           = 0,</div>
+<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0">SAY_FORGE</a>                           = 1,</div>
+<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863">SAY_STOMP</a>                           = 2,</div>
+<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                            = 3,</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                           = 4,</div>
+<div class="line"><span class="lineno">   92</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005">EMOTE_TO_ANVIL</a>                      = 5,</div>
+<div class="line"><span class="lineno">   93</span>    <a class="code hl_enumvalue" href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8">EMOTE_SHATTER</a>                       = 6,</div>
+<div class="line"><span class="lineno">   94</span>};</div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:91</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa2c24bb7b52e6809de051c2a74d1ae0c0">SAY_FORGE</a></div><div class="ttdeci">@ SAY_FORGE</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:88</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:87</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa8eba928143d4666ff7ec63347cf17863">SAY_STOMP</a></div><div class="ttdeci">@ SAY_STOMP</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:89</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aa9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:90</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aad8c34d014ab219079cf4e3e391391cd8">EMOTE_SHATTER</a></div><div class="ttdeci">@ EMOTE_SHATTER</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:93</div></div>
+<div class="ttc" id="aboss__volkhan_8cpp_html_a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005"><div class="ttname"><a href="../../d9/dc6/boss__volkhan_8cpp.html#a1b7181476c6bbdac87d3561ea369634aadc9354eda690dd3336b3c8598210b005">EMOTE_TO_ANVIL</a></div><div class="ttdeci">@ EMOTE_TO_ANVIL</div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:92</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -455,13 +460,13 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
-<div class="line"><span class="lineno">  384</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../d4/d09/structboss__volkhan.html">boss_volkhan</a>);</div>
-<div class="line"><span class="lineno">  385</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../df/d2a/structnpc__molten__golem.html">npc_molten_golem</a>);</div>
-<div class="line"><span class="lineno">  386</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  390</span>{</div>
+<div class="line"><span class="lineno">  391</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../d4/d09/structboss__volkhan.html">boss_volkhan</a>);</div>
+<div class="line"><span class="lineno">  392</span>    <a class="code hl_define" href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a>(<a class="code hl_struct" href="../../df/d2a/structnpc__molten__golem.html">npc_molten_golem</a>);</div>
+<div class="line"><span class="lineno">  393</span>}</div>
 <div class="ttc" id="ahalls__of__lightning_8h_html_abc0f895e75d83443d4864eac025f5ccf"><div class="ttname"><a href="../../d8/dcb/halls__of__lightning_8h.html#abc0f895e75d83443d4864eac025f5ccf">RegisterHallOfLightningCreatureAI</a></div><div class="ttdeci">#define RegisterHallOfLightningCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> halls_of_lightning.h:71</div></div>
-<div class="ttc" id="astructboss__volkhan_html"><div class="ttname"><a href="../../d4/d09/structboss__volkhan.html">boss_volkhan</a></div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:104</div></div>
-<div class="ttc" id="astructnpc__molten__golem_html"><div class="ttname"><a href="../../df/d2a/structnpc__molten__golem.html">npc_molten_golem</a></div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:294</div></div>
+<div class="ttc" id="astructboss__volkhan_html"><div class="ttname"><a href="../../d4/d09/structboss__volkhan.html">boss_volkhan</a></div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:105</div></div>
+<div class="ttc" id="astructnpc__molten__golem_html"><div class="ttname"><a href="../../df/d2a/structnpc__molten__golem.html">npc_molten_golem</a></div><div class="ttdef"><b>Definition</b> boss_volkhan.cpp:301</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00071">RegisterHallOfLightningCreatureAI</a>.</p>
 
@@ -481,9 +486,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   95</span>{ 1327.0f, -96.0f,  56.7f };</div>
+<div class="fragment"><div class="line"><span class="lineno">   96</span>{ 1327.0f, -96.0f,  56.7f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>, and <a class="el" href="../../#l00189">boss_volkhan::MovementInform()</a>.</p>
 
 </div>
 </div>
@@ -498,9 +503,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   96</span>{ 1355.0f, -178.0f, 52.5f };</div>
+<div class="fragment"><div class="line"><span class="lineno">   97</span>{ 1355.0f, -178.0f, 52.5f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -515,9 +520,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   97</span>{ 1308.0f, -178.0f, 52.5f };</div>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>{ 1308.0f, -178.0f, 52.5f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -532,9 +537,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   98</span>{ 1355.0f, -137.0f, 52.5f };</div>
+<div class="fragment"><div class="line"><span class="lineno">   99</span>{ 1355.0f, -137.0f, 52.5f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -549,9 +554,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   99</span>{ 1308.0f, -137.0f, 52.5f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>{ 1308.0f, -137.0f, 52.5f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -566,9 +571,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  100</span>{ 1343.0f, -123.0f, 56.7f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  101</span>{ 1343.0f, -123.0f, 56.7f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -583,9 +588,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  101</span>{ 1320.0f, -123.0f, 56.7f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>{ 1320.0f, -123.0f, 56.7f };</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00141">boss_volkhan::GetNextPos()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">boss_volkhan::GetNextPos()</a>.</p>
 
 </div>
 </div>
@@ -595,7 +600,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_fd35eb90f0e73b64930f951fffa7a603.html">Ulduar</a></li><li class="navelem"><a class="el" href="../../dir_7e58d5bd8d8b82079418e9e537265afd.html">HallsOfLightning</a></li><li class="navelem"><a class="el" href="../../d9/dc6/boss__volkhan_8cpp.html">boss_volkhan.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:28 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

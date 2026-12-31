@@ -112,6 +112,7 @@ $(document).ready(function(){initNavTree('d9/d94/ClientControlMovementTest_8cpp.
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MoveSpline.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MoveSplineInit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
@@ -167,22 +168,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  322</span>{</div>
-<div class="line"><span class="lineno">  323</span>    Strafe(_player);</div>
-<div class="line"><span class="lineno">  324</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
-<div class="line"><span class="lineno">  325</span> </div>
-<div class="line"><span class="lineno">  326</span>    SendRunSpeedAck(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>);</div>
-<div class="line"><span class="lineno">  327</span>    SendNotActiveMover();</div>
-<div class="line"><span class="lineno">  328</span> </div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
-<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
-<div class="line"><span class="lineno">  331</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  323</span>{</div>
+<div class="line"><span class="lineno">  324</span>    Strafe(_player);</div>
+<div class="line"><span class="lineno">  325</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
+<div class="line"><span class="lineno">  326</span> </div>
+<div class="line"><span class="lineno">  327</span>    SendRunSpeedAck(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>);</div>
+<div class="line"><span class="lineno">  328</span>    SendNotActiveMover();</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
+<div class="line"><span class="lineno">  331</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
+<div class="line"><span class="lineno">  332</span>}</div>
 <div class="ttc" id="aCharmInfo_8h_html_a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a></div><div class="ttdeci">@ CHARM_TYPE_CHARM</div><div class="ttdef"><b>Definition</b> CharmInfo.h:44</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a></div><div class="ttdeci">@ MOVEMENTFLAG_NONE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:373</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_STRAFE_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:376</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a></div><div class="ttdeci">@ MOVEMENTFLAG_NONE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:374</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_STRAFE_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:377</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, <a class="el" href="../../#l00373">MOVEMENTFLAG_NONE</a>, and <a class="el" href="../../#l00376">MOVEMENTFLAG_STRAFE_LEFT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, <a class="el" href="../../#l00374">MOVEMENTFLAG_NONE</a>, and <a class="el" href="../../#l00377">MOVEMENTFLAG_STRAFE_LEFT</a>.</p>
 
 </div>
 </div>
@@ -211,34 +212,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  242</span>{</div>
-<div class="line"><span class="lineno">  243</span>    std::vector&lt;uint32&gt; <span class="keyword">const</span> kept =</div>
-<div class="line"><span class="lineno">  244</span>    {</div>
-<div class="line"><span class="lineno">  245</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca">MOVEMENTFLAG_WATERWALKING</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a">MOVEMENTFLAG_FALLING_SLOW</a>,</div>
-<div class="line"><span class="lineno">  246</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4">MOVEMENTFLAG_SWIMMING</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9">MOVEMENTFLAG_HOVER</a>,</div>
-<div class="line"><span class="lineno">  247</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a>,</div>
-<div class="line"><span class="lineno">  248</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div>
-<div class="line"><span class="lineno">  249</span>    };</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags : kept)</div>
-<div class="line"><span class="lineno">  252</span>    {</div>
-<div class="line"><span class="lineno">  253</span>        _player-&gt;SetUnitMovementFlags(flags | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a>);</div>
-<div class="line"><span class="lineno">  254</span> </div>
-<div class="line"><span class="lineno">  255</span>        ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
-<div class="line"><span class="lineno">  256</span>        EXPECT_EQ(_player-&gt;GetUnitMovementFlags(), flags);</div>
-<div class="line"><span class="lineno">  257</span>        _player-&gt;RemoveCharmedBy(_creature);</div>
-<div class="line"><span class="lineno">  258</span>    }</div>
-<div class="line"><span class="lineno">  259</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a></div><div class="ttdeci">@ MOVEMENTFLAG_MASK_MOVING_OR_TURN</div><div class="ttdef"><b>Definition</b> UnitDefines.h:425</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca">MOVEMENTFLAG_WATERWALKING</a></div><div class="ttdeci">@ MOVEMENTFLAG_WATERWALKING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:402</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a></div><div class="ttdeci">@ MOVEMENTFLAG_FLYING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:399</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a">MOVEMENTFLAG_FALLING_SLOW</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING_SLOW</div><div class="ttdef"><b>Definition</b> UnitDefines.h:403</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a></div><div class="ttdeci">@ MOVEMENTFLAG_CAN_FLY</div><div class="ttdef"><b>Definition</b> UnitDefines.h:398</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:385</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4">MOVEMENTFLAG_SWIMMING</a></div><div class="ttdeci">@ MOVEMENTFLAG_SWIMMING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:395</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9">MOVEMENTFLAG_HOVER</a></div><div class="ttdeci">@ MOVEMENTFLAG_HOVER</div><div class="ttdef"><b>Definition</b> UnitDefines.h:404</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  243</span>{</div>
+<div class="line"><span class="lineno">  244</span>    std::vector&lt;uint32&gt; <span class="keyword">const</span> kept =</div>
+<div class="line"><span class="lineno">  245</span>    {</div>
+<div class="line"><span class="lineno">  246</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca">MOVEMENTFLAG_WATERWALKING</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a">MOVEMENTFLAG_FALLING_SLOW</a>,</div>
+<div class="line"><span class="lineno">  247</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4">MOVEMENTFLAG_SWIMMING</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9">MOVEMENTFLAG_HOVER</a>,</div>
+<div class="line"><span class="lineno">  248</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a>,</div>
+<div class="line"><span class="lineno">  249</span>        <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div>
+<div class="line"><span class="lineno">  250</span>    };</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags : kept)</div>
+<div class="line"><span class="lineno">  253</span>    {</div>
+<div class="line"><span class="lineno">  254</span>        _player-&gt;SetUnitMovementFlags(flags | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a>);</div>
+<div class="line"><span class="lineno">  255</span> </div>
+<div class="line"><span class="lineno">  256</span>        ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
+<div class="line"><span class="lineno">  257</span>        EXPECT_EQ(_player-&gt;GetUnitMovementFlags(), flags);</div>
+<div class="line"><span class="lineno">  258</span>        _player-&gt;RemoveCharmedBy(_creature);</div>
+<div class="line"><span class="lineno">  259</span>    }</div>
+<div class="line"><span class="lineno">  260</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da22fb4e714d734c4f411b5ff8e75a94c8">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a></div><div class="ttdeci">@ MOVEMENTFLAG_MASK_MOVING_OR_TURN</div><div class="ttdef"><b>Definition</b> UnitDefines.h:426</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da5361e2741e33c87091cf9801bca3f9ca">MOVEMENTFLAG_WATERWALKING</a></div><div class="ttdeci">@ MOVEMENTFLAG_WATERWALKING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:403</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8a3d672d9f1139c8c0b1a21f9b71ed7a">MOVEMENTFLAG_FLYING</a></div><div class="ttdeci">@ MOVEMENTFLAG_FLYING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:400</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da8e5a538f4d015ab8c6e696f6cc74319a">MOVEMENTFLAG_FALLING_SLOW</a></div><div class="ttdeci">@ MOVEMENTFLAG_FALLING_SLOW</div><div class="ttdef"><b>Definition</b> UnitDefines.h:404</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da95d7702ffb577e3cd39f79d199f5a0c9">MOVEMENTFLAG_CAN_FLY</a></div><div class="ttdeci">@ MOVEMENTFLAG_CAN_FLY</div><div class="ttdef"><b>Definition</b> UnitDefines.h:399</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a></div><div class="ttdeci">@ MOVEMENTFLAG_ROOT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:386</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dac6db714f7fe6974e2ea3a3c45cbd92c4">MOVEMENTFLAG_SWIMMING</a></div><div class="ttdeci">@ MOVEMENTFLAG_SWIMMING</div><div class="ttdef"><b>Definition</b> UnitDefines.h:396</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dad99274c9fbcc04a252602c23366698d9">MOVEMENTFLAG_HOVER</a></div><div class="ttdeci">@ MOVEMENTFLAG_HOVER</div><div class="ttdef"><b>Definition</b> UnitDefines.h:405</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, <a class="el" href="../../#l00398">MOVEMENTFLAG_CAN_FLY</a>, <a class="el" href="../../#l00403">MOVEMENTFLAG_FALLING_SLOW</a>, <a class="el" href="../../#l00399">MOVEMENTFLAG_FLYING</a>, <a class="el" href="../../#l00404">MOVEMENTFLAG_HOVER</a>, <a class="el" href="../../#l00425">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a>, <a class="el" href="../../#l00385">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00395">MOVEMENTFLAG_SWIMMING</a>, and <a class="el" href="../../#l00402">MOVEMENTFLAG_WATERWALKING</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, <a class="el" href="../../#l00399">MOVEMENTFLAG_CAN_FLY</a>, <a class="el" href="../../#l00404">MOVEMENTFLAG_FALLING_SLOW</a>, <a class="el" href="../../#l00400">MOVEMENTFLAG_FLYING</a>, <a class="el" href="../../#l00405">MOVEMENTFLAG_HOVER</a>, <a class="el" href="../../#l00426">MOVEMENTFLAG_MASK_MOVING_OR_TURN</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00396">MOVEMENTFLAG_SWIMMING</a>, and <a class="el" href="../../#l00403">MOVEMENTFLAG_WATERWALKING</a>.</p>
 
 </div>
 </div>
@@ -267,16 +268,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  230</span>{</div>
-<div class="line"><span class="lineno">  231</span>    Strafe(_player);</div>
-<div class="line"><span class="lineno">  232</span> </div>
-<div class="line"><span class="lineno">  233</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
-<div class="line"><span class="lineno">  234</span> </div>
-<div class="line"><span class="lineno">  235</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
-<div class="line"><span class="lineno">  237</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
+<div class="line"><span class="lineno">  232</span>    Strafe(_player);</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_creature, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249">CHARM_TYPE_CHARM</a>));</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
+<div class="line"><span class="lineno">  238</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, and <a class="el" href="../../#l00373">MOVEMENTFLAG_NONE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00044">CHARM_TYPE_CHARM</a>, and <a class="el" href="../../#l00374">MOVEMENTFLAG_NONE</a>.</p>
 
 </div>
 </div>
@@ -305,22 +306,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  281</span>{</div>
-<div class="line"><span class="lineno">  282</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_priest, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba2a5727b1c99073b12be5d2e5413cc9eb">CHARM_TYPE_POSSESS</a>));</div>
-<div class="line"><span class="lineno">  283</span>    Strafe(_priest);</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    <span class="comment">// a late packet of the charmed player&#39;s own client doesn&#39;t stop what the charmer does</span></div>
-<div class="line"><span class="lineno">  286</span>    SendNotActiveMover();</div>
-<div class="line"><span class="lineno">  287</span>    EXPECT_TRUE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>));</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>    _player-&gt;RemoveCharmedBy(_priest);</div>
-<div class="line"><span class="lineno">  290</span> </div>
-<div class="line"><span class="lineno">  291</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
-<div class="line"><span class="lineno">  292</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
-<div class="line"><span class="lineno">  293</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  282</span>{</div>
+<div class="line"><span class="lineno">  283</span>    ASSERT_TRUE(_player-&gt;SetCharmedBy(_priest, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba2a5727b1c99073b12be5d2e5413cc9eb">CHARM_TYPE_POSSESS</a>));</div>
+<div class="line"><span class="lineno">  284</span>    Strafe(_priest);</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>    <span class="comment">// a late packet of the charmed player&#39;s own client doesn&#39;t stop what the charmer does</span></div>
+<div class="line"><span class="lineno">  287</span>    SendNotActiveMover();</div>
+<div class="line"><span class="lineno">  288</span>    EXPECT_TRUE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>));</div>
+<div class="line"><span class="lineno">  289</span> </div>
+<div class="line"><span class="lineno">  290</span>    _player-&gt;RemoveCharmedBy(_priest);</div>
+<div class="line"><span class="lineno">  291</span> </div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_FALSE(_player-&gt;isMoving());</div>
+<div class="line"><span class="lineno">  293</span>    EXPECT_EQ(_player-&gt;LastFlagsSeenByOthers(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da469bdd86fdeecd4f69d51f7c69e1a4ed">MOVEMENTFLAG_NONE</a>));</div>
+<div class="line"><span class="lineno">  294</span>}</div>
 <div class="ttc" id="aCharmInfo_8h_html_a8a31720d588fad9fce4a74dabc39df8ba2a5727b1c99073b12be5d2e5413cc9eb"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#a8a31720d588fad9fce4a74dabc39df8ba2a5727b1c99073b12be5d2e5413cc9eb">CHARM_TYPE_POSSESS</a></div><div class="ttdeci">@ CHARM_TYPE_POSSESS</div><div class="ttdef"><b>Definition</b> CharmInfo.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00045">CHARM_TYPE_POSSESS</a>, <a class="el" href="../../#l00373">MOVEMENTFLAG_NONE</a>, and <a class="el" href="../../#l00376">MOVEMENTFLAG_STRAFE_LEFT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00045">CHARM_TYPE_POSSESS</a>, <a class="el" href="../../#l00374">MOVEMENTFLAG_NONE</a>, and <a class="el" href="../../#l00377">MOVEMENTFLAG_STRAFE_LEFT</a>.</p>
 
 </div>
 </div>
@@ -349,23 +350,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  264</span>{</div>
-<div class="line"><span class="lineno">  265</span>    Strafe(_player);</div>
-<div class="line"><span class="lineno">  266</span> </div>
-<div class="line"><span class="lineno">  267</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_player);</div>
-<div class="line"><span class="lineno">  268</span>    init.MoveTo(StartPos.GetPositionX() + 20.0f, StartPos.GetPositionY(), StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  269</span>    init.Launch();</div>
-<div class="line"><span class="lineno">  270</span>    ASSERT_FALSE(_player-&gt;movespline-&gt;Finalized());</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>    _player-&gt;SetClientControl(_player, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  273</span> </div>
-<div class="line"><span class="lineno">  274</span>    EXPECT_FALSE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>));</div>
-<div class="line"><span class="lineno">  275</span>    EXPECT_TRUE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a>));</div>
-<div class="line"><span class="lineno">  276</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a></div><div class="ttdeci">@ MOVEMENTFLAG_FORWARD</div><div class="ttdef"><b>Definition</b> UnitDefines.h:374</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  265</span>{</div>
+<div class="line"><span class="lineno">  266</span>    Strafe(_player);</div>
+<div class="line"><span class="lineno">  267</span> </div>
+<div class="line"><span class="lineno">  268</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(_player);</div>
+<div class="line"><span class="lineno">  269</span>    init.MoveTo(StartPos.GetPositionX() + 20.0f, StartPos.GetPositionY(), StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  270</span>    init.Launch();</div>
+<div class="line"><span class="lineno">  271</span>    ASSERT_FALSE(_player-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    _player-&gt;SetClientControl(_player, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  274</span> </div>
+<div class="line"><span class="lineno">  275</span>    EXPECT_FALSE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da4755c7b398f16571b751687cc628b348">MOVEMENTFLAG_STRAFE_LEFT</a>));</div>
+<div class="line"><span class="lineno">  276</span>    EXPECT_TRUE(_player-&gt;HasUnitMovementFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a>));</div>
+<div class="line"><span class="lineno">  277</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da3b4db548f48d036a58b0181343a07ba3">MOVEMENTFLAG_FORWARD</a></div><div class="ttdeci">@ MOVEMENTFLAG_FORWARD</div><div class="ttdef"><b>Definition</b> UnitDefines.h:375</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineInit_html"><div class="ttname"><a href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a></div><div class="ttdef"><b>Definition</b> MoveSplineInit.h:63</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00374">MOVEMENTFLAG_FORWARD</a>, <a class="el" href="../../#l00376">MOVEMENTFLAG_STRAFE_LEFT</a>, and <a class="el" href="../../#l00207">Movement::MoveSplineInit::MoveTo()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00375">MOVEMENTFLAG_FORWARD</a>, <a class="el" href="../../#l00377">MOVEMENTFLAG_STRAFE_LEFT</a>, and <a class="el" href="../../#l00207">Movement::MoveSplineInit::MoveTo()</a>.</p>
 
 </div>
 </div>
@@ -394,28 +395,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
-<div class="line"><span class="lineno">  299</span>    CaptureVehicle cannon;</div>
-<div class="line"><span class="lineno">  300</span>    cannon.SetupForCombatTest(GetTestMap(), 9884, 90152);</div>
-<div class="line"><span class="lineno">  301</span>    cannon.SetUnitMovementFlags(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550">MOVEMENTFLAG_LEFT</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab">MOVEMENTFLAG_PITCH_UP</a>);</div>
-<div class="line"><span class="lineno">  302</span>    _player-&gt;SetMover(&amp;cannon);</div>
-<div class="line"><span class="lineno">  303</span>    cannon.Sent.clear();</div>
-<div class="line"><span class="lineno">  304</span> </div>
-<div class="line"><span class="lineno">  305</span>    _player-&gt;SetClientControl(&amp;cannon, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  306</span>    _player-&gt;SetMover(_player);</div>
-<div class="line"><span class="lineno">  307</span>    cannon.CleanupCombatState();</div>
-<div class="line"><span class="lineno">  308</span> </div>
-<div class="line"><span class="lineno">  309</span>    EXPECT_EQ(cannon.GetUnitMovementFlags(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
-<div class="line"><span class="lineno">  310</span>    ASSERT_FALSE(cannon.Sent.empty());</div>
-<div class="line"><span class="lineno">  311</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = cannon.Sent.back();</div>
-<div class="line"><span class="lineno">  312</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
-<div class="line"><span class="lineno">  313</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
-<div class="line"><span class="lineno">  314</span>    packet &gt;&gt; guid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
-<div class="line"><span class="lineno">  315</span>    EXPECT_EQ(guid, cannon.GetGUID());</div>
-<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
-<div class="line"><span class="lineno">  317</span>}</div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab">MOVEMENTFLAG_PITCH_UP</a></div><div class="ttdeci">@ MOVEMENTFLAG_PITCH_UP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:380</div></div>
-<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550">MOVEMENTFLAG_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:378</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>{</div>
+<div class="line"><span class="lineno">  300</span>    CaptureVehicle cannon;</div>
+<div class="line"><span class="lineno">  301</span>    cannon.SetupForCombatTest(GetTestMap(), 9884, 90152);</div>
+<div class="line"><span class="lineno">  302</span>    cannon.SetUnitMovementFlags(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550">MOVEMENTFLAG_LEFT</a> | <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab">MOVEMENTFLAG_PITCH_UP</a>);</div>
+<div class="line"><span class="lineno">  303</span>    _player-&gt;SetMover(&amp;cannon);</div>
+<div class="line"><span class="lineno">  304</span>    cannon.Sent.clear();</div>
+<div class="line"><span class="lineno">  305</span> </div>
+<div class="line"><span class="lineno">  306</span>    _player-&gt;SetClientControl(&amp;cannon, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  307</span>    _player-&gt;SetMover(_player);</div>
+<div class="line"><span class="lineno">  308</span>    cannon.CleanupCombatState();</div>
+<div class="line"><span class="lineno">  309</span> </div>
+<div class="line"><span class="lineno">  310</span>    EXPECT_EQ(cannon.GetUnitMovementFlags(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  311</span>    ASSERT_FALSE(cannon.Sent.empty());</div>
+<div class="line"><span class="lineno">  312</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = cannon.Sent.back();</div>
+<div class="line"><span class="lineno">  313</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">GetOpcode</a>(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  314</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> guid;</div>
+<div class="line"><span class="lineno">  315</span>    packet &gt;&gt; guid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>();</div>
+<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(guid, cannon.GetGUID());</div>
+<div class="line"><span class="lineno">  317</span>    EXPECT_EQ(packet.<a class="code hl_function" href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">read</a>&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da99de92e874386ea0df4936c5d74c6245">MOVEMENTFLAG_ROOT</a>));</div>
+<div class="line"><span class="lineno">  318</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9da1b5ed037dbcf040b143ce6b556c7efab">MOVEMENTFLAG_PITCH_UP</a></div><div class="ttdeci">@ MOVEMENTFLAG_PITCH_UP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:381</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a083358a25d084fb928e170c453128f9dab334f944d9d4b168c7d58024c330e550">MOVEMENTFLAG_LEFT</a></div><div class="ttdeci">@ MOVEMENTFLAG_LEFT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:379</div></div>
 <div class="ttc" id="aclassByteBuffer_html_afab3484e1af821859f16b7bdacf2af9c"><div class="ttname"><a href="../../da/d07/classByteBuffer.html#afab3484e1af821859f16b7bdacf2af9c">ByteBuffer::read</a></div><div class="ttdeci">T read()</div><div class="ttdef"><b>Definition</b> ByteBuffer.h:351</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
 <div class="ttc" id="aclassObjectGuid_html_af2b5cd8ff82b26233adb50a1d8b6cbd9"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ObjectGuid::ReadAsPacked</a></div><div class="ttdeci">PackedGuidReader ReadAsPacked()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
@@ -423,7 +424,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassWorldPacket_html_a666547feae3b83bfbba424a541287239"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html#a666547feae3b83bfbba424a541287239">WorldPacket::GetOpcode</a></div><div class="ttdeci">uint16 GetOpcode() const</div><div class="ttdef"><b>Definition</b> WorldPacket.h:75</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a></div><div class="ttdeci">@ MSG_MOVE_HEARTBEAT</div><div class="ttdef"><b>Definition</b> Opcodes.h:268</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00378">MOVEMENTFLAG_LEFT</a>, <a class="el" href="../../#l00380">MOVEMENTFLAG_PITCH_UP</a>, <a class="el" href="../../#l00385">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, and <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">WorldPacket::GetOpcode()</a>, <a class="el" href="../../#l00379">MOVEMENTFLAG_LEFT</a>, <a class="el" href="../../#l00381">MOVEMENTFLAG_PITCH_UP</a>, <a class="el" href="../../#l00386">MOVEMENTFLAG_ROOT</a>, <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, and <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>.</p>
 
 </div>
 </div>
@@ -433,7 +434,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_8f096f42f179db04da5af9aebd0ca7a7.html">Movement</a></li><li class="navelem"><a class="el" href="../../d9/d94/ClientControlMovementTest_8cpp.html">ClientControlMovementTest.cpp</a></li>
-    <li class="footer">Generated on Wed Dec 30 2026 13:35:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
