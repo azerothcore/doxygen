@@ -44,6 +44,8 @@ var classSmartScript =
     [ "IsPlayer", "d0/d1f/classSmartScript.html#a724698388e89bfa7421b0a1ffb948acc", null ],
     [ "IsSmart", "d0/d1f/classSmartScript.html#a84a4ba1a73906e77ad4852ca41ec3701", null ],
     [ "IsSmart", "d0/d1f/classSmartScript.html#ab361bd66de368998629f599af0af5dca", null ],
+    [ "IsSmart", "d0/d1f/classSmartScript.html#a20c0c47972f6368425ff047a0e76658d", null ],
+    [ "IsSmart", "d0/d1f/classSmartScript.html#a2df4c5293ab4180fe49ac1ba63d22195", null ],
     [ "IsTimedEvent", "d0/d1f/classSmartScript.html#a86fabbab2ecb33190f5c19149e6bd10f", null ],
     [ "IsUnit", "d0/d1f/classSmartScript.html#a584dad1d0062a80506d5abfa13aae432", null ],
     [ "OnInitialize", "d0/d1f/classSmartScript.html#a23bd6b94634813605644749a8eb4f84c", null ],

@@ -1709,41 +1709,41 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1156</span>    {</div>
-<div class="line"><span class="lineno"> 1157</span>        <span class="keyword">auto</span> rating = [player](<a class="code hl_enumeration" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3">CombatRating</a> cr)</div>
-<div class="line"><span class="lineno"> 1158</span>        {</div>
-<div class="line"><span class="lineno"> 1159</span>            <span class="keywordflow">return</span> player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1ca1f9b4f619aba4a211557d1f1a4c6a">PLAYER_FIELD_COMBAT_RATING_1</a> + <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a><span class="keyword">&gt;</span>(cr));</div>
-<div class="line"><span class="lineno"> 1160</span>        };</div>
-<div class="line"><span class="lineno"> 1161</span> </div>
-<div class="line"><span class="lineno"> 1162</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> talents[3] = { 0, 0, 0 };</div>
-<div class="line"><span class="lineno"> 1163</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a40b5c0dab43afd2bcbae046c68fe9df2">GetTalentTreePoints</a>(talents);</div>
-<div class="line"><span class="lineno"> 1164</span> </div>
-<div class="line"><span class="lineno"> 1165</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spellDamage = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac3c793a406745727640d214fa4eedfcc">SpellBaseDamageBonusDone</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa65c125a1722e326c066d8aa1350911c8">SPELL_SCHOOL_MASK_ALL</a>);</div>
-<div class="line"><span class="lineno"> 1166</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spellHeal = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1d4215a0962f4de733865337595f4063">SpellBaseHealingBonusDone</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa65c125a1722e326c066d8aa1350911c8">SPELL_SCHOOL_MASK_ALL</a>);</div>
-<div class="line"><span class="lineno"> 1167</span>        <span class="comment">// regen fields are per second, the client exposes these values as mana per 5 seconds</span></div>
-<div class="line"><span class="lineno"> 1168</span>        <span class="keywordtype">float</span> mp5 = player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a8797257c31223076c1b76b4b1a6f8007">GetFloatValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af5eb447fa15d3cadf70754394517a401">UNIT_FIELD_POWER_REGEN_FLAT_MODIFIER</a>) * 5.0f;</div>
-<div class="line"><span class="lineno"> 1169</span>        <span class="keywordtype">float</span> mp5combat = player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a8797257c31223076c1b76b4b1a6f8007">GetFloatValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ae139eeef4a8efe2671f88830a029719c">UNIT_FIELD_POWER_REGEN_INTERRUPTED_FLAT_MODIFIER</a>) * 5.0f;</div>
-<div class="line"><span class="lineno"> 1170</span>        <span class="keywordtype">float</span> baseAP = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">GetTotalAttackPowerValue</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>);</div>
-<div class="line"><span class="lineno"> 1171</span>        <span class="keywordtype">float</span> rangedAP = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">GetTotalAttackPowerValue</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352aa2557af152c5f2b27bbf59915cbd1670">RANGED_ATTACK</a>);</div>
-<div class="line"><span class="lineno"> 1172</span> </div>
-<div class="line"><span class="lineno"> 1173</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxPower = 0;</div>
-<div class="line"><span class="lineno"> 1174</span>        <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a966607859ce9c9537038b9ca21b9e827">IsClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636">CLASS_DRUID</a>))</div>
-<div class="line"><span class="lineno"> 1175</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414ab3e4f73d6494c917b99431bae75a4d5f">POWER_MANA</a>);</div>
-<div class="line"><span class="lineno"> 1176</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a> || player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a4c504424e60c95f01e0ec1468a52d221">POWER_RUNIC_POWER</a>)</div>
-<div class="line"><span class="lineno"> 1177</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>()) / 10;</div>
-<div class="line"><span class="lineno"> 1178</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1179</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>());</div>
-<div class="line"><span class="lineno"> 1180</span> </div>
-<div class="line"><span class="lineno"> 1181</span>        <span class="keywordflow">return</span> RBInternalInfo(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), comment, isGroupLeader, groupGuid, roles, encounterMask, instanceGuid,</div>
-<div class="line"><span class="lineno"> 1182</span>            1, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a60368071d6d8e6a23977ea4b44249de1">getRace</a>(), player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94856b35ce42f7e8c87ac1a53be3405e">GetAverageItemLevel</a>(),</div>
-<div class="line"><span class="lineno"> 1183</span>            talents, player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#acdd585ef58eb876c506389ff96a4fbd9">GetAreaId</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa332713ceeb74eee9c0e92b3fc406aed">GetArmor</a>(),</div>
-<div class="line"><span class="lineno"> 1184</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::max&lt;int32&gt;(0, spellDamage)), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::max&lt;int32&gt;(0, spellHeal)),</div>
-<div class="line"><span class="lineno"> 1185</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a42cdd7970e625eb5a49ed191887a12a1">CR_CRIT_MELEE</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a45e7d9ff90a3261fbe1c66557c12b04e">CR_CRIT_RANGED</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3adea061f6bf3278a55f54a7f930bc34fe">CR_CRIT_SPELL</a>),</div>
-<div class="line"><span class="lineno"> 1186</span>            std::max&lt;float&gt;(0.0f, mp5), std::max&lt;float&gt;(0.0f, mp5combat),</div>
-<div class="line"><span class="lineno"> 1187</span>            std::max&lt;uint32&gt;(baseAP, rangedAP), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac7e280621948a32b7d8ef0fc57fdf3c8">GetStat</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ad28c24e82986133459dee232a5360bc4aa06d404424a14cef13f2f52b671d567d">STAT_AGILITY</a>)), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">GetMaxHealth</a>(), maxPower,</div>
-<div class="line"><span class="lineno"> 1188</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a832531ac5d4a382e49391f88cd399ca4">CR_DEFENSE_SKILL</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a8200fcaa4607c184b12d61cbbb001767">CR_DODGE</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3abc080bbc3c53cdae00ae44e46179d2f1">CR_BLOCK</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a605b66409c77482f95159a42c093985f">CR_PARRY</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3ac3d309e81b26ab610ed447863d403617">CR_HASTE_SPELL</a>),</div>
-<div class="line"><span class="lineno"> 1189</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a001ce13a6e28ca1e052bcda7e1cdc837">CR_EXPERTISE</a>));</div>
-<div class="line"><span class="lineno"> 1190</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1161</span>    {</div>
+<div class="line"><span class="lineno"> 1162</span>        <span class="keyword">auto</span> rating = [player](<a class="code hl_enumeration" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3">CombatRating</a> cr)</div>
+<div class="line"><span class="lineno"> 1163</span>        {</div>
+<div class="line"><span class="lineno"> 1164</span>            <span class="keywordflow">return</span> player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1ca1f9b4f619aba4a211557d1f1a4c6a">PLAYER_FIELD_COMBAT_RATING_1</a> + <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a><span class="keyword">&gt;</span>(cr));</div>
+<div class="line"><span class="lineno"> 1165</span>        };</div>
+<div class="line"><span class="lineno"> 1166</span> </div>
+<div class="line"><span class="lineno"> 1167</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> talents[3] = { 0, 0, 0 };</div>
+<div class="line"><span class="lineno"> 1168</span>        player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a40b5c0dab43afd2bcbae046c68fe9df2">GetTalentTreePoints</a>(talents);</div>
+<div class="line"><span class="lineno"> 1169</span> </div>
+<div class="line"><span class="lineno"> 1170</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spellDamage = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac3c793a406745727640d214fa4eedfcc">SpellBaseDamageBonusDone</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa65c125a1722e326c066d8aa1350911c8">SPELL_SCHOOL_MASK_ALL</a>);</div>
+<div class="line"><span class="lineno"> 1171</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> spellHeal = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a1d4215a0962f4de733865337595f4063">SpellBaseHealingBonusDone</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aff6913cfd69489c107a071be9ec2ec8fa65c125a1722e326c066d8aa1350911c8">SPELL_SCHOOL_MASK_ALL</a>);</div>
+<div class="line"><span class="lineno"> 1172</span>        <span class="comment">// regen fields are per second, the client exposes these values as mana per 5 seconds</span></div>
+<div class="line"><span class="lineno"> 1173</span>        <span class="keywordtype">float</span> mp5 = player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a8797257c31223076c1b76b4b1a6f8007">GetFloatValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af5eb447fa15d3cadf70754394517a401">UNIT_FIELD_POWER_REGEN_FLAT_MODIFIER</a>) * 5.0f;</div>
+<div class="line"><span class="lineno"> 1174</span>        <span class="keywordtype">float</span> mp5combat = player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a8797257c31223076c1b76b4b1a6f8007">GetFloatValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ae139eeef4a8efe2671f88830a029719c">UNIT_FIELD_POWER_REGEN_INTERRUPTED_FLAT_MODIFIER</a>) * 5.0f;</div>
+<div class="line"><span class="lineno"> 1175</span>        <span class="keywordtype">float</span> baseAP = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">GetTotalAttackPowerValue</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352a5145c1138a6f21d47061e9015e07a3ae">BASE_ATTACK</a>);</div>
+<div class="line"><span class="lineno"> 1176</span>        <span class="keywordtype">float</span> rangedAP = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">GetTotalAttackPowerValue</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a85524ab4e1fb005ed500bd190f79c352aa2557af152c5f2b27bbf59915cbd1670">RANGED_ATTACK</a>);</div>
+<div class="line"><span class="lineno"> 1177</span> </div>
+<div class="line"><span class="lineno"> 1178</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxPower = 0;</div>
+<div class="line"><span class="lineno"> 1179</span>        <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a966607859ce9c9537038b9ca21b9e827">IsClass</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa312316ea844ad336fad9eb5a00348636">CLASS_DRUID</a>))</div>
+<div class="line"><span class="lineno"> 1180</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414ab3e4f73d6494c917b99431bae75a4d5f">POWER_MANA</a>);</div>
+<div class="line"><span class="lineno"> 1181</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a1b514bf3a42e9a5dc4271bd25b7dce7e">POWER_RAGE</a> || player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>() == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414a4c504424e60c95f01e0ec1468a52d221">POWER_RUNIC_POWER</a>)</div>
+<div class="line"><span class="lineno"> 1182</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>()) / 10;</div>
+<div class="line"><span class="lineno"> 1183</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1184</span>            maxPower = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">GetMaxPower</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">getPowerType</a>());</div>
+<div class="line"><span class="lineno"> 1185</span> </div>
+<div class="line"><span class="lineno"> 1186</span>        <span class="keywordflow">return</span> RBInternalInfo(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), comment, isGroupLeader, groupGuid, roles, encounterMask, instanceGuid,</div>
+<div class="line"><span class="lineno"> 1187</span>            1, player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">getClass</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a60368071d6d8e6a23977ea4b44249de1">getRace</a>(), player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94856b35ce42f7e8c87ac1a53be3405e">GetAverageItemLevel</a>(),</div>
+<div class="line"><span class="lineno"> 1188</span>            talents, player-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#acdd585ef58eb876c506389ff96a4fbd9">GetAreaId</a>(), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa332713ceeb74eee9c0e92b3fc406aed">GetArmor</a>(),</div>
+<div class="line"><span class="lineno"> 1189</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::max&lt;int32&gt;(0, spellDamage)), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(std::max&lt;int32&gt;(0, spellHeal)),</div>
+<div class="line"><span class="lineno"> 1190</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a42cdd7970e625eb5a49ed191887a12a1">CR_CRIT_MELEE</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a45e7d9ff90a3261fbe1c66557c12b04e">CR_CRIT_RANGED</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3adea061f6bf3278a55f54a7f930bc34fe">CR_CRIT_SPELL</a>),</div>
+<div class="line"><span class="lineno"> 1191</span>            std::max&lt;float&gt;(0.0f, mp5), std::max&lt;float&gt;(0.0f, mp5combat),</div>
+<div class="line"><span class="lineno"> 1192</span>            std::max&lt;uint32&gt;(baseAP, rangedAP), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac7e280621948a32b7d8ef0fc57fdf3c8">GetStat</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ad28c24e82986133459dee232a5360bc4aa06d404424a14cef13f2f52b671d567d">STAT_AGILITY</a>)), player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">GetMaxHealth</a>(), maxPower,</div>
+<div class="line"><span class="lineno"> 1193</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a832531ac5d4a382e49391f88cd399ca4">CR_DEFENSE_SKILL</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a8200fcaa4607c184b12d61cbbb001767">CR_DODGE</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3abc080bbc3c53cdae00ae44e46179d2f1">CR_BLOCK</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a605b66409c77482f95159a42c093985f">CR_PARRY</a>), rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3ac3d309e81b26ab610ed447863d403617">CR_HASTE_SPELL</a>),</div>
+<div class="line"><span class="lineno"> 1194</span>            rating(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#aa940f0fb19cbfeaf128b78cc7fb15da3a001ce13a6e28ca1e052bcda7e1cdc837">CR_EXPERTISE</a>));</div>
+<div class="line"><span class="lineno"> 1195</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
@@ -1772,25 +1772,25 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassObject_html_a3264388b9f92da9de7641477b3dc77f9"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">Object::GetUInt32Value</a></div><div class="ttdeci">uint32 GetUInt32Value(uint16 index) const</div><div class="ttdef"><b>Definition</b> Object.cpp:334</div></div>
 <div class="ttc" id="aclassObject_html_a8797257c31223076c1b76b4b1a6f8007"><div class="ttname"><a href="../../d8/d4b/classObject.html#a8797257c31223076c1b76b4b1a6f8007">Object::GetFloatValue</a></div><div class="ttdeci">float GetFloatValue(uint16 index) const</div><div class="ttdef"><b>Definition</b> Object.cpp:346</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
-<div class="ttc" id="aclassPlayer_html_a40b5c0dab43afd2bcbae046c68fe9df2"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a40b5c0dab43afd2bcbae046c68fe9df2">Player::GetTalentTreePoints</a></div><div class="ttdeci">void GetTalentTreePoints(uint8(&amp;specPoints)[3]) const</div><div class="ttdef"><b>Definition</b> Player.cpp:16003</div></div>
-<div class="ttc" id="aclassPlayer_html_a94856b35ce42f7e8c87ac1a53be3405e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a94856b35ce42f7e8c87ac1a53be3405e">Player::GetAverageItemLevel</a></div><div class="ttdeci">float GetAverageItemLevel()</div><div class="ttdef"><b>Definition</b> Player.cpp:16481</div></div>
-<div class="ttc" id="aclassPlayer_html_a966607859ce9c9537038b9ca21b9e827"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a966607859ce9c9537038b9ca21b9e827">Player::IsClass</a></div><div class="ttdeci">bool IsClass(Classes playerClass, ClassContext context=CLASS_CONTEXT_NONE) const override</div><div class="ttdef"><b>Definition</b> Player.cpp:1453</div></div>
-<div class="ttc" id="aclassUnit_html_a1d4215a0962f4de733865337595f4063"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1d4215a0962f4de733865337595f4063">Unit::SpellBaseHealingBonusDone</a></div><div class="ttdeci">int32 SpellBaseHealingBonusDone(SpellSchoolMask schoolMask)</div><div class="ttdef"><b>Definition</b> Unit.cpp:10546</div></div>
-<div class="ttc" id="aclassUnit_html_a2691e1d68e2c3a41699ec0272fcfd58e"><div class="ttname"><a href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">Unit::GetTotalAttackPowerValue</a></div><div class="ttdeci">float GetTotalAttackPowerValue(WeaponAttackType attType, Unit *pVictim=nullptr) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:13003</div></div>
+<div class="ttc" id="aclassPlayer_html_a40b5c0dab43afd2bcbae046c68fe9df2"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a40b5c0dab43afd2bcbae046c68fe9df2">Player::GetTalentTreePoints</a></div><div class="ttdeci">void GetTalentTreePoints(uint8(&amp;specPoints)[3]) const</div><div class="ttdef"><b>Definition</b> Player.cpp:16008</div></div>
+<div class="ttc" id="aclassPlayer_html_a94856b35ce42f7e8c87ac1a53be3405e"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a94856b35ce42f7e8c87ac1a53be3405e">Player::GetAverageItemLevel</a></div><div class="ttdeci">float GetAverageItemLevel()</div><div class="ttdef"><b>Definition</b> Player.cpp:16486</div></div>
+<div class="ttc" id="aclassPlayer_html_a966607859ce9c9537038b9ca21b9e827"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a966607859ce9c9537038b9ca21b9e827">Player::IsClass</a></div><div class="ttdeci">bool IsClass(Classes playerClass, ClassContext context=CLASS_CONTEXT_NONE) const override</div><div class="ttdef"><b>Definition</b> Player.cpp:1454</div></div>
+<div class="ttc" id="aclassUnit_html_a1d4215a0962f4de733865337595f4063"><div class="ttname"><a href="../../df/dd9/classUnit.html#a1d4215a0962f4de733865337595f4063">Unit::SpellBaseHealingBonusDone</a></div><div class="ttdeci">int32 SpellBaseHealingBonusDone(SpellSchoolMask schoolMask)</div><div class="ttdef"><b>Definition</b> Unit.cpp:10575</div></div>
+<div class="ttc" id="aclassUnit_html_a2691e1d68e2c3a41699ec0272fcfd58e"><div class="ttname"><a href="../../df/dd9/classUnit.html#a2691e1d68e2c3a41699ec0272fcfd58e">Unit::GetTotalAttackPowerValue</a></div><div class="ttdeci">float GetTotalAttackPowerValue(WeaponAttackType attType, Unit *pVictim=nullptr) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:13032</div></div>
 <div class="ttc" id="aclassUnit_html_a5173c1774b09b42c409bf31280c37d36"><div class="ttname"><a href="../../df/dd9/classUnit.html#a5173c1774b09b42c409bf31280c37d36">Unit::GetMaxHealth</a></div><div class="ttdeci">uint32 GetMaxHealth() const</div><div class="ttdef"><b>Definition</b> Unit.h:1175</div></div>
 <div class="ttc" id="aclassUnit_html_a58a507ebe628930b8a506144b364d84b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a58a507ebe628930b8a506144b364d84b">Unit::getClass</a></div><div class="ttdeci">uint8 getClass() const</div><div class="ttdef"><b>Definition</b> Unit.h:883</div></div>
-<div class="ttc" id="aclassUnit_html_a60368071d6d8e6a23977ea4b44249de1"><div class="ttname"><a href="../../df/dd9/classUnit.html#a60368071d6d8e6a23977ea4b44249de1">Unit::getRace</a></div><div class="ttdeci">uint8 getRace(bool original=false) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:18282</div></div>
+<div class="ttc" id="aclassUnit_html_a60368071d6d8e6a23977ea4b44249de1"><div class="ttname"><a href="../../df/dd9/classUnit.html#a60368071d6d8e6a23977ea4b44249de1">Unit::getRace</a></div><div class="ttdeci">uint8 getRace(bool original=false) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:18311</div></div>
 <div class="ttc" id="aclassUnit_html_a93f83fd909310de2c76382d00d7dbbf1"><div class="ttname"><a href="../../df/dd9/classUnit.html#a93f83fd909310de2c76382d00d7dbbf1">Unit::GetMaxPower</a></div><div class="ttdeci">uint32 GetMaxPower(Powers power) const</div><div class="ttdef"><b>Definition</b> Unit.h:1204</div></div>
 <div class="ttc" id="aclassUnit_html_aa332713ceeb74eee9c0e92b3fc406aed"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa332713ceeb74eee9c0e92b3fc406aed">Unit::GetArmor</a></div><div class="ttdeci">uint32 GetArmor() const</div><div class="ttdef"><b>Definition</b> Unit.h:1228</div></div>
-<div class="ttc" id="aclassUnit_html_ac3c793a406745727640d214fa4eedfcc"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac3c793a406745727640d214fa4eedfcc">Unit::SpellBaseDamageBonusDone</a></div><div class="ttdeci">int32 SpellBaseDamageBonusDone(SpellSchoolMask schoolMask)</div><div class="ttdef"><b>Definition</b> Unit.cpp:9779</div></div>
+<div class="ttc" id="aclassUnit_html_ac3c793a406745727640d214fa4eedfcc"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac3c793a406745727640d214fa4eedfcc">Unit::SpellBaseDamageBonusDone</a></div><div class="ttdeci">int32 SpellBaseDamageBonusDone(SpellSchoolMask schoolMask)</div><div class="ttdef"><b>Definition</b> Unit.cpp:9808</div></div>
 <div class="ttc" id="aclassUnit_html_ac7e280621948a32b7d8ef0fc57fdf3c8"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac7e280621948a32b7d8ef0fc57fdf3c8">Unit::GetStat</a></div><div class="ttdeci">float GetStat(Stats stat) const</div><div class="ttdef"><b>Definition</b> Unit.h:1122</div></div>
 <div class="ttc" id="aclassUnit_html_ad44d31430fab9282a79e8682822ccd9c"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad44d31430fab9282a79e8682822ccd9c">Unit::getPowerType</a></div><div class="ttdeci">Powers getPowerType() const</div><div class="ttdef"><b>Definition</b> Unit.h:1199</div></div>
 <div class="ttc" id="aclassUnit_html_af4767dc4f1480f7c0527db4efe2643d9"><div class="ttname"><a href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">Unit::GetLevel</a></div><div class="ttdeci">uint8 GetLevel() const</div><div class="ttdef"><b>Definition</b> Unit.h:1167</div></div>
 <div class="ttc" id="aclassWorldObject_html_acdd585ef58eb876c506389ff96a4fbd9"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#acdd585ef58eb876c506389ff96a4fbd9">WorldObject::GetAreaId</a></div><div class="ttdeci">uint32 GetAreaId() const</div><div class="ttdef"><b>Definition</b> Object.cpp:3320</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00233">BASE_ATTACK</a>, <a class="el" href="../../#l00136">CLASS_DRUID</a>, <a class="el" href="../../#l00245">CR_BLOCK</a>, <a class="el" href="../../#l00249">CR_CRIT_MELEE</a>, <a class="el" href="../../#l00250">CR_CRIT_RANGED</a>, <a class="el" href="../../#l00251">CR_CRIT_SPELL</a>, <a class="el" href="../../#l00242">CR_DEFENSE_SKILL</a>, <a class="el" href="../../#l00243">CR_DODGE</a>, <a class="el" href="../../#l00264">CR_EXPERTISE</a>, <a class="el" href="../../#l00260">CR_HASTE_SPELL</a>, <a class="el" href="../../#l00244">CR_PARRY</a>, <a class="el" href="../../#l03320">WorldObject::GetAreaId()</a>, <a class="el" href="../../#l01228">Unit::GetArmor()</a>, <a class="el" href="../../#l16481">Player::GetAverageItemLevel()</a>, <a class="el" href="../../#l00883">Unit::getClass()</a>, <a class="el" href="../../#l00346">Object::GetFloatValue()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01167">Unit::GetLevel()</a>, <a class="el" href="../../#l01175">Unit::GetMaxHealth()</a>, <a class="el" href="../../#l01204">Unit::GetMaxPower()</a>, <a class="el" href="../../#l01199">Unit::getPowerType()</a>, <a class="el" href="../../#l18282">Unit::getRace()</a>, <a class="el" href="../../#l01122">Unit::GetStat()</a>, <a class="el" href="../../#l16003">Player::GetTalentTreePoints()</a>, <a class="el" href="../../#l13003">Unit::GetTotalAttackPowerValue()</a>, <a class="el" href="../../#l00334">Object::GetUInt32Value()</a>, <a class="el" href="../../#l01453">Player::IsClass()</a>, <a class="el" href="../../#l00380">PLAYER_FIELD_COMBAT_RATING_1</a>, <a class="el" href="../../#l00257">POWER_MANA</a>, <a class="el" href="../../#l00258">POWER_RAGE</a>, <a class="el" href="../../#l00263">POWER_RUNIC_POWER</a>, <a class="el" href="../../#l00235">RANGED_ATTACK</a>, <a class="el" href="../../#l00303">SPELL_SCHOOL_MASK_ALL</a>, <a class="el" href="../../#l09779">Unit::SpellBaseDamageBonusDone()</a>, <a class="el" href="../../#l10546">Unit::SpellBaseHealingBonusDone()</a>, <a class="el" href="../../#l00247">STAT_AGILITY</a>, <a class="el" href="../../#l00112">UNIT_FIELD_POWER_REGEN_FLAT_MODIFIER</a>, and <a class="el" href="../../#l00113">UNIT_FIELD_POWER_REGEN_INTERRUPTED_FLAT_MODIFIER</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00233">BASE_ATTACK</a>, <a class="el" href="../../#l00136">CLASS_DRUID</a>, <a class="el" href="../../#l00245">CR_BLOCK</a>, <a class="el" href="../../#l00249">CR_CRIT_MELEE</a>, <a class="el" href="../../#l00250">CR_CRIT_RANGED</a>, <a class="el" href="../../#l00251">CR_CRIT_SPELL</a>, <a class="el" href="../../#l00242">CR_DEFENSE_SKILL</a>, <a class="el" href="../../#l00243">CR_DODGE</a>, <a class="el" href="../../#l00264">CR_EXPERTISE</a>, <a class="el" href="../../#l00260">CR_HASTE_SPELL</a>, <a class="el" href="../../#l00244">CR_PARRY</a>, <a class="el" href="../../#l03320">WorldObject::GetAreaId()</a>, <a class="el" href="../../#l01228">Unit::GetArmor()</a>, <a class="el" href="../../#l16486">Player::GetAverageItemLevel()</a>, <a class="el" href="../../#l00883">Unit::getClass()</a>, <a class="el" href="../../#l00346">Object::GetFloatValue()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01167">Unit::GetLevel()</a>, <a class="el" href="../../#l01175">Unit::GetMaxHealth()</a>, <a class="el" href="../../#l01204">Unit::GetMaxPower()</a>, <a class="el" href="../../#l01199">Unit::getPowerType()</a>, <a class="el" href="../../#l18311">Unit::getRace()</a>, <a class="el" href="../../#l01122">Unit::GetStat()</a>, <a class="el" href="../../#l16008">Player::GetTalentTreePoints()</a>, <a class="el" href="../../#l13032">Unit::GetTotalAttackPowerValue()</a>, <a class="el" href="../../#l00334">Object::GetUInt32Value()</a>, <a class="el" href="../../#l01454">Player::IsClass()</a>, <a class="el" href="../../#l00380">PLAYER_FIELD_COMBAT_RATING_1</a>, <a class="el" href="../../#l00257">POWER_MANA</a>, <a class="el" href="../../#l00258">POWER_RAGE</a>, <a class="el" href="../../#l00263">POWER_RUNIC_POWER</a>, <a class="el" href="../../#l00235">RANGED_ATTACK</a>, <a class="el" href="../../#l00303">SPELL_SCHOOL_MASK_ALL</a>, <a class="el" href="../../#l09808">Unit::SpellBaseDamageBonusDone()</a>, <a class="el" href="../../#l10575">Unit::SpellBaseHealingBonusDone()</a>, <a class="el" href="../../#l00247">STAT_AGILITY</a>, <a class="el" href="../../#l00112">UNIT_FIELD_POWER_REGEN_FLAT_MODIFIER</a>, and <a class="el" href="../../#l00113">UNIT_FIELD_POWER_REGEN_INTERRUPTED_FLAT_MODIFIER</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l01192">lfg::LFGMgr::UpdateRaidBrowser()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01197">lfg::LFGMgr::UpdateRaidBrowser()</a>.</p>
 
 </div>
 </div>
@@ -1873,14 +1873,14 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  104</span>    {</div>
-<div class="line"><span class="lineno">  105</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> level = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>();</div>
-<div class="line"><span class="lineno">  106</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnPlayerBeforeGetLevelForXPGain(player, level);</div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (level &gt;= player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a>) || player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aa5a017b3851f65dbf61beac72f157536">IsQuestXPPaidAsMoney</a>())</div>
-<div class="line"><span class="lineno">  108</span>            <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>        <span class="keywordflow">return</span> quest-&gt;XPValue(level);</div>
-<div class="line"><span class="lineno">  111</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  105</span>    {</div>
+<div class="line"><span class="lineno">  106</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> level = player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#af4767dc4f1480f7c0527db4efe2643d9">GetLevel</a>();</div>
+<div class="line"><span class="lineno">  107</span>        <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnPlayerBeforeGetLevelForXPGain(player, level);</div>
+<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">if</span> (level &gt;= player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3264388b9f92da9de7641477b3dc77f9">GetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a>) || player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#aa5a017b3851f65dbf61beac72f157536">IsQuestXPPaidAsMoney</a>())</div>
+<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">return</span> quest-&gt;XPValue(level);</div>
+<div class="line"><span class="lineno">  112</span>    }</div>
 <div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:778</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a></div><div class="ttdeci">@ PLAYER_FIELD_MAX_LEVEL</div><div class="ttdef"><b>Definition</b> UpdateFields.h:384</div></div>
 <div class="ttc" id="aclassPlayer_html_aa5a017b3851f65dbf61beac72f157536"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#aa5a017b3851f65dbf61beac72f157536">Player::IsQuestXPPaidAsMoney</a></div><div class="ttdeci">bool IsQuestXPPaidAsMoney()</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1588</div></div>
@@ -1910,42 +1910,42 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
 <div class="line"><span class="lineno">   41</span>        std::string rolesstr = <span class="stringliteral">&quot;&quot;</span>;</div>
 <div class="line"><span class="lineno">   42</span> </div>
 <div class="line"><span class="lineno">   43</span>        <span class="keywordflow">if</span> (roles &amp; PLAYER_ROLE_TANK)</div>
-<div class="line"><span class="lineno">   44</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa0ee759f0f6fcebdb884cd0c63d5b8ef7">LANG_LFG_ROLE_TANK</a>));</div>
+<div class="line"><span class="lineno">   44</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a0ee759f0f6fcebdb884cd0c63d5b8ef7">LANG_LFG_ROLE_TANK</a>));</div>
 <div class="line"><span class="lineno">   45</span> </div>
 <div class="line"><span class="lineno">   46</span>        <span class="keywordflow">if</span> (roles &amp; PLAYER_ROLE_HEALER)</div>
 <div class="line"><span class="lineno">   47</span>        {</div>
 <div class="line"><span class="lineno">   48</span>            <span class="keywordflow">if</span> (!rolesstr.empty())</div>
 <div class="line"><span class="lineno">   49</span>                rolesstr.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
-<div class="line"><span class="lineno">   50</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3a4ecdff799bed643be8423f97829121">LANG_LFG_ROLE_HEALER</a>));</div>
+<div class="line"><span class="lineno">   50</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a3a4ecdff799bed643be8423f97829121">LANG_LFG_ROLE_HEALER</a>));</div>
 <div class="line"><span class="lineno">   51</span>        }</div>
 <div class="line"><span class="lineno">   52</span> </div>
 <div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (roles &amp; PLAYER_ROLE_DAMAGE)</div>
 <div class="line"><span class="lineno">   54</span>        {</div>
 <div class="line"><span class="lineno">   55</span>            <span class="keywordflow">if</span> (!rolesstr.empty())</div>
 <div class="line"><span class="lineno">   56</span>                rolesstr.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
-<div class="line"><span class="lineno">   57</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aaf25fdff84030f3d110b96678ab7b94ef">LANG_LFG_ROLE_DAMAGE</a>));</div>
+<div class="line"><span class="lineno">   57</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73af25fdff84030f3d110b96678ab7b94ef">LANG_LFG_ROLE_DAMAGE</a>));</div>
 <div class="line"><span class="lineno">   58</span>        }</div>
 <div class="line"><span class="lineno">   59</span> </div>
 <div class="line"><span class="lineno">   60</span>        <span class="keywordflow">if</span> (roles &amp; PLAYER_ROLE_LEADER)</div>
 <div class="line"><span class="lineno">   61</span>        {</div>
 <div class="line"><span class="lineno">   62</span>            <span class="keywordflow">if</span> (!rolesstr.empty())</div>
 <div class="line"><span class="lineno">   63</span>                rolesstr.append(<span class="stringliteral">&quot;, &quot;</span>);</div>
-<div class="line"><span class="lineno">   64</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24338b738e27c7f615094d9f8a210247">LANG_LFG_ROLE_LEADER</a>));</div>
+<div class="line"><span class="lineno">   64</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a24338b738e27c7f615094d9f8a210247">LANG_LFG_ROLE_LEADER</a>));</div>
 <div class="line"><span class="lineno">   65</span>        }</div>
 <div class="line"><span class="lineno">   66</span> </div>
 <div class="line"><span class="lineno">   67</span>        <span class="keywordflow">if</span> (rolesstr.empty())</div>
-<div class="line"><span class="lineno">   68</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ebfb3820df6f3d7123e22e1da959af6">LANG_LFG_ROLE_NONE</a>));</div>
+<div class="line"><span class="lineno">   68</span>            rolesstr.append(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ebfb3820df6f3d7123e22e1da959af6">LANG_LFG_ROLE_NONE</a>));</div>
 <div class="line"><span class="lineno">   69</span> </div>
 <div class="line"><span class="lineno">   70</span>        <span class="keywordflow">return</span> rolesstr;</div>
 <div class="line"><span class="lineno">   71</span>    }</div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa0ee759f0f6fcebdb884cd0c63d5b8ef7"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa0ee759f0f6fcebdb884cd0c63d5b8ef7">LANG_LFG_ROLE_TANK</a></div><div class="ttdeci">@ LANG_LFG_ROLE_TANK</div><div class="ttdef"><b>Definition</b> Language.h:1278</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa24338b738e27c7f615094d9f8a210247"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24338b738e27c7f615094d9f8a210247">LANG_LFG_ROLE_LEADER</a></div><div class="ttdeci">@ LANG_LFG_ROLE_LEADER</div><div class="ttdef"><b>Definition</b> Language.h:1281</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa3a4ecdff799bed643be8423f97829121"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3a4ecdff799bed643be8423f97829121">LANG_LFG_ROLE_HEALER</a></div><div class="ttdeci">@ LANG_LFG_ROLE_HEALER</div><div class="ttdef"><b>Definition</b> Language.h:1279</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa9ebfb3820df6f3d7123e22e1da959af6"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ebfb3820df6f3d7123e22e1da959af6">LANG_LFG_ROLE_NONE</a></div><div class="ttdeci">@ LANG_LFG_ROLE_NONE</div><div class="ttdef"><b>Definition</b> Language.h:1282</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aaf25fdff84030f3d110b96678ab7b94ef"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aaf25fdff84030f3d110b96678ab7b94ef">LANG_LFG_ROLE_DAMAGE</a></div><div class="ttdeci">@ LANG_LFG_ROLE_DAMAGE</div><div class="ttdef"><b>Definition</b> Language.h:1280</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a0ee759f0f6fcebdb884cd0c63d5b8ef7"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a0ee759f0f6fcebdb884cd0c63d5b8ef7">LANG_LFG_ROLE_TANK</a></div><div class="ttdeci">@ LANG_LFG_ROLE_TANK</div><div class="ttdef"><b>Definition</b> Language.h:1280</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a24338b738e27c7f615094d9f8a210247"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a24338b738e27c7f615094d9f8a210247">LANG_LFG_ROLE_LEADER</a></div><div class="ttdeci">@ LANG_LFG_ROLE_LEADER</div><div class="ttdef"><b>Definition</b> Language.h:1283</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a3a4ecdff799bed643be8423f97829121"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a3a4ecdff799bed643be8423f97829121">LANG_LFG_ROLE_HEALER</a></div><div class="ttdeci">@ LANG_LFG_ROLE_HEALER</div><div class="ttdef"><b>Definition</b> Language.h:1281</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a9ebfb3820df6f3d7123e22e1da959af6"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ebfb3820df6f3d7123e22e1da959af6">LANG_LFG_ROLE_NONE</a></div><div class="ttdeci">@ LANG_LFG_ROLE_NONE</div><div class="ttdef"><b>Definition</b> Language.h:1284</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73af25fdff84030f3d110b96678ab7b94ef"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73af25fdff84030f3d110b96678ab7b94ef">LANG_LFG_ROLE_DAMAGE</a></div><div class="ttdeci">@ LANG_LFG_ROLE_DAMAGE</div><div class="ttdef"><b>Definition</b> Language.h:1282</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01280">LANG_LFG_ROLE_DAMAGE</a>, <a class="el" href="../../#l01279">LANG_LFG_ROLE_HEALER</a>, <a class="el" href="../../#l01281">LANG_LFG_ROLE_LEADER</a>, <a class="el" href="../../#l01282">LANG_LFG_ROLE_NONE</a>, <a class="el" href="../../#l01278">LANG_LFG_ROLE_TANK</a>, <a class="el" href="../../#l00043">PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l00042">PLAYER_ROLE_HEALER</a>, <a class="el" href="../../#l00040">PLAYER_ROLE_LEADER</a>, <a class="el" href="../../#l00041">PLAYER_ROLE_TANK</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01282">LANG_LFG_ROLE_DAMAGE</a>, <a class="el" href="../../#l01281">LANG_LFG_ROLE_HEALER</a>, <a class="el" href="../../#l01283">LANG_LFG_ROLE_LEADER</a>, <a class="el" href="../../#l01284">LANG_LFG_ROLE_NONE</a>, <a class="el" href="../../#l01280">LANG_LFG_ROLE_TANK</a>, <a class="el" href="../../#l00043">PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l00042">PLAYER_ROLE_HEALER</a>, <a class="el" href="../../#l00040">PLAYER_ROLE_LEADER</a>, <a class="el" href="../../#l00041">PLAYER_ROLE_TANK</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00026">GetPlayerInfo()</a>.</p>
 
@@ -1967,50 +1967,50 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
-<div class="line"><span class="lineno">   75</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3026f95343a472b94ade9944b1faf777">LANG_LFG_ERROR</a>;</div>
+<div class="line"><span class="lineno">   75</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a3026f95343a472b94ade9944b1faf777">LANG_LFG_ERROR</a>;</div>
 <div class="line"><span class="lineno">   76</span>        <span class="keywordflow">switch</span> (state)</div>
 <div class="line"><span class="lineno">   77</span>        {</div>
 <div class="line"><span class="lineno">   78</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bdacfbad3fe693a63f528f32509a78c79f0">LFG_STATE_NONE</a>:</div>
-<div class="line"><span class="lineno">   79</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9751738cd9fdc4350ebbf17464052fd8">LANG_LFG_STATE_NONE</a>;</div>
+<div class="line"><span class="lineno">   79</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9751738cd9fdc4350ebbf17464052fd8">LANG_LFG_STATE_NONE</a>;</div>
 <div class="line"><span class="lineno">   80</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   81</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda46f76d2d406c05f3a70af703549ad901">LFG_STATE_ROLECHECK</a>:</div>
-<div class="line"><span class="lineno">   82</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa797c5abe2abf9607d257ad2bc5e3d9ef">LANG_LFG_STATE_ROLECHECK</a>;</div>
+<div class="line"><span class="lineno">   82</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a797c5abe2abf9607d257ad2bc5e3d9ef">LANG_LFG_STATE_ROLECHECK</a>;</div>
 <div class="line"><span class="lineno">   83</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   84</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bdaea7c189e5c3292416cbd788e048b8915">LFG_STATE_QUEUED</a>:</div>
-<div class="line"><span class="lineno">   85</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aaf0bd94ebf5ac49704f17d7d029ffdba3">LANG_LFG_STATE_QUEUED</a>;</div>
+<div class="line"><span class="lineno">   85</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73af0bd94ebf5ac49704f17d7d029ffdba3">LANG_LFG_STATE_QUEUED</a>;</div>
 <div class="line"><span class="lineno">   86</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   87</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda81ff40b31f8218c064e20184df97ea45">LFG_STATE_PROPOSAL</a>:</div>
-<div class="line"><span class="lineno">   88</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24f9ddd2d92ad96c208ea8edac38c69f">LANG_LFG_STATE_PROPOSAL</a>;</div>
+<div class="line"><span class="lineno">   88</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a24f9ddd2d92ad96c208ea8edac38c69f">LANG_LFG_STATE_PROPOSAL</a>;</div>
 <div class="line"><span class="lineno">   89</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   90</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda6e3997033ed801ae9e367d9e213ca2fb">LFG_STATE_DUNGEON</a>:</div>
-<div class="line"><span class="lineno">   91</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8aa0a3c50f9d2a6048154163f262339c">LANG_LFG_STATE_DUNGEON</a>;</div>
+<div class="line"><span class="lineno">   91</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a8aa0a3c50f9d2a6048154163f262339c">LANG_LFG_STATE_DUNGEON</a>;</div>
 <div class="line"><span class="lineno">   92</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   93</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda985d1a74011853d219a8e5b4e08c27e3">LFG_STATE_BOOT</a>:</div>
-<div class="line"><span class="lineno">   94</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa1493c4536521bf72d88ef95b977cad00">LANG_LFG_STATE_BOOT</a>;</div>
+<div class="line"><span class="lineno">   94</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a1493c4536521bf72d88ef95b977cad00">LANG_LFG_STATE_BOOT</a>;</div>
 <div class="line"><span class="lineno">   95</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   96</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda6a43b274b2bb76912ca0fff4b7fc024d">LFG_STATE_FINISHED_DUNGEON</a>:</div>
-<div class="line"><span class="lineno">   97</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aae7d232747cd86ea46acf528597827df6">LANG_LFG_STATE_FINISHED_DUNGEON</a>;</div>
+<div class="line"><span class="lineno">   97</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73ae7d232747cd86ea46acf528597827df6">LANG_LFG_STATE_FINISHED_DUNGEON</a>;</div>
 <div class="line"><span class="lineno">   98</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">   99</span>            <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a246dcd646c556ecaff639514ef9a80bda07544e99a884feb5e7d9bc8d9b336167">LFG_STATE_RAIDBROWSER</a>:</div>
-<div class="line"><span class="lineno">  100</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa7df4184116f9d55006ac8455059ce1a4">LANG_LFG_STATE_RAIDBROWSER</a>;</div>
+<div class="line"><span class="lineno">  100</span>                entry = <a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a7df4184116f9d55006ac8455059ce1a4">LANG_LFG_STATE_RAIDBROWSER</a>;</div>
 <div class="line"><span class="lineno">  101</span>                <span class="keywordflow">break</span>;</div>
 <div class="line"><span class="lineno">  102</span>        }</div>
 <div class="line"><span class="lineno">  103</span> </div>
 <div class="line"><span class="lineno">  104</span>        <span class="keywordflow">return</span> std::string(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetAcoreStringForDBCLocale(entry));</div>
 <div class="line"><span class="lineno">  105</span>    }</div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa1493c4536521bf72d88ef95b977cad00"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa1493c4536521bf72d88ef95b977cad00">LANG_LFG_STATE_BOOT</a></div><div class="ttdeci">@ LANG_LFG_STATE_BOOT</div><div class="ttdef"><b>Definition</b> Language.h:1274</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa24f9ddd2d92ad96c208ea8edac38c69f"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa24f9ddd2d92ad96c208ea8edac38c69f">LANG_LFG_STATE_PROPOSAL</a></div><div class="ttdeci">@ LANG_LFG_STATE_PROPOSAL</div><div class="ttdef"><b>Definition</b> Language.h:1273</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa3026f95343a472b94ade9944b1faf777"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa3026f95343a472b94ade9944b1faf777">LANG_LFG_ERROR</a></div><div class="ttdeci">@ LANG_LFG_ERROR</div><div class="ttdef"><b>Definition</b> Language.h:1283</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa797c5abe2abf9607d257ad2bc5e3d9ef"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa797c5abe2abf9607d257ad2bc5e3d9ef">LANG_LFG_STATE_ROLECHECK</a></div><div class="ttdeci">@ LANG_LFG_STATE_ROLECHECK</div><div class="ttdef"><b>Definition</b> Language.h:1271</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa7df4184116f9d55006ac8455059ce1a4"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa7df4184116f9d55006ac8455059ce1a4">LANG_LFG_STATE_RAIDBROWSER</a></div><div class="ttdeci">@ LANG_LFG_STATE_RAIDBROWSER</div><div class="ttdef"><b>Definition</b> Language.h:1277</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa8aa0a3c50f9d2a6048154163f262339c"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa8aa0a3c50f9d2a6048154163f262339c">LANG_LFG_STATE_DUNGEON</a></div><div class="ttdeci">@ LANG_LFG_STATE_DUNGEON</div><div class="ttdef"><b>Definition</b> Language.h:1275</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa9751738cd9fdc4350ebbf17464052fd8"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9751738cd9fdc4350ebbf17464052fd8">LANG_LFG_STATE_NONE</a></div><div class="ttdeci">@ LANG_LFG_STATE_NONE</div><div class="ttdef"><b>Definition</b> Language.h:1270</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aae7d232747cd86ea46acf528597827df6"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aae7d232747cd86ea46acf528597827df6">LANG_LFG_STATE_FINISHED_DUNGEON</a></div><div class="ttdeci">@ LANG_LFG_STATE_FINISHED_DUNGEON</div><div class="ttdef"><b>Definition</b> Language.h:1276</div></div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aaf0bd94ebf5ac49704f17d7d029ffdba3"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aaf0bd94ebf5ac49704f17d7d029ffdba3">LANG_LFG_STATE_QUEUED</a></div><div class="ttdeci">@ LANG_LFG_STATE_QUEUED</div><div class="ttdef"><b>Definition</b> Language.h:1272</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a1493c4536521bf72d88ef95b977cad00"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a1493c4536521bf72d88ef95b977cad00">LANG_LFG_STATE_BOOT</a></div><div class="ttdeci">@ LANG_LFG_STATE_BOOT</div><div class="ttdef"><b>Definition</b> Language.h:1276</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a24f9ddd2d92ad96c208ea8edac38c69f"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a24f9ddd2d92ad96c208ea8edac38c69f">LANG_LFG_STATE_PROPOSAL</a></div><div class="ttdeci">@ LANG_LFG_STATE_PROPOSAL</div><div class="ttdef"><b>Definition</b> Language.h:1275</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a3026f95343a472b94ade9944b1faf777"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a3026f95343a472b94ade9944b1faf777">LANG_LFG_ERROR</a></div><div class="ttdeci">@ LANG_LFG_ERROR</div><div class="ttdef"><b>Definition</b> Language.h:1285</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a797c5abe2abf9607d257ad2bc5e3d9ef"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a797c5abe2abf9607d257ad2bc5e3d9ef">LANG_LFG_STATE_ROLECHECK</a></div><div class="ttdeci">@ LANG_LFG_STATE_ROLECHECK</div><div class="ttdef"><b>Definition</b> Language.h:1273</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a7df4184116f9d55006ac8455059ce1a4"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a7df4184116f9d55006ac8455059ce1a4">LANG_LFG_STATE_RAIDBROWSER</a></div><div class="ttdeci">@ LANG_LFG_STATE_RAIDBROWSER</div><div class="ttdef"><b>Definition</b> Language.h:1279</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a8aa0a3c50f9d2a6048154163f262339c"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a8aa0a3c50f9d2a6048154163f262339c">LANG_LFG_STATE_DUNGEON</a></div><div class="ttdeci">@ LANG_LFG_STATE_DUNGEON</div><div class="ttdef"><b>Definition</b> Language.h:1277</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a9751738cd9fdc4350ebbf17464052fd8"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9751738cd9fdc4350ebbf17464052fd8">LANG_LFG_STATE_NONE</a></div><div class="ttdeci">@ LANG_LFG_STATE_NONE</div><div class="ttdef"><b>Definition</b> Language.h:1272</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73ae7d232747cd86ea46acf528597827df6"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73ae7d232747cd86ea46acf528597827df6">LANG_LFG_STATE_FINISHED_DUNGEON</a></div><div class="ttdeci">@ LANG_LFG_STATE_FINISHED_DUNGEON</div><div class="ttdef"><b>Definition</b> Language.h:1278</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73af0bd94ebf5ac49704f17d7d029ffdba3"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73af0bd94ebf5ac49704f17d7d029ffdba3">LANG_LFG_STATE_QUEUED</a></div><div class="ttdeci">@ LANG_LFG_STATE_QUEUED</div><div class="ttdef"><b>Definition</b> Language.h:1274</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01283">LANG_LFG_ERROR</a>, <a class="el" href="../../#l01274">LANG_LFG_STATE_BOOT</a>, <a class="el" href="../../#l01275">LANG_LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l01276">LANG_LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l01270">LANG_LFG_STATE_NONE</a>, <a class="el" href="../../#l01273">LANG_LFG_STATE_PROPOSAL</a>, <a class="el" href="../../#l01272">LANG_LFG_STATE_QUEUED</a>, <a class="el" href="../../#l01277">LANG_LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l01271">LANG_LFG_STATE_ROLECHECK</a>, <a class="el" href="../../#l00072">LFG_STATE_BOOT</a>, <a class="el" href="../../#l00073">LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l00074">LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, <a class="el" href="../../#l00071">LFG_STATE_PROPOSAL</a>, <a class="el" href="../../#l00070">LFG_STATE_QUEUED</a>, <a class="el" href="../../#l00075">LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00069">LFG_STATE_ROLECHECK</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01285">LANG_LFG_ERROR</a>, <a class="el" href="../../#l01276">LANG_LFG_STATE_BOOT</a>, <a class="el" href="../../#l01277">LANG_LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l01278">LANG_LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l01272">LANG_LFG_STATE_NONE</a>, <a class="el" href="../../#l01275">LANG_LFG_STATE_PROPOSAL</a>, <a class="el" href="../../#l01274">LANG_LFG_STATE_QUEUED</a>, <a class="el" href="../../#l01279">LANG_LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l01273">LANG_LFG_STATE_ROLECHECK</a>, <a class="el" href="../../#l00072">LFG_STATE_BOOT</a>, <a class="el" href="../../#l00073">LFG_STATE_DUNGEON</a>, <a class="el" href="../../#l00074">LFG_STATE_FINISHED_DUNGEON</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, <a class="el" href="../../#l00071">LFG_STATE_PROPOSAL</a>, <a class="el" href="../../#l00070">LFG_STATE_QUEUED</a>, <a class="el" href="../../#l00075">LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00069">LFG_STATE_ROLECHECK</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00026">GetPlayerInfo()</a>, <a class="el" href="../../#l00082">lfg_commandscript::HandleLfgGroupInfoCommand()</a>, and <a class="el" href="../../#l02811">lfg::LFGMgr::SetState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00026">GetPlayerInfo()</a>, <a class="el" href="../../#l00082">lfg_commandscript::HandleLfgGroupInfoCommand()</a>, and <a class="el" href="../../#l02816">lfg::LFGMgr::SetState()</a>.</p>
 
 </div>
 </div>
@@ -2057,7 +2057,7 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
 <div class="line"><span class="lineno">  167</span>        <span class="keywordflow">return</span> hasDeclineCooldown || (randomDungeonId &amp;&amp; hasDungeonCooldown);</div>
 <div class="line"><span class="lineno">  168</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00693">lfg::LFGMgr::JoinLfg()</a>, <a class="el" href="../../#l00050">TEST()</a>, and <a class="el" href="../../#l00035">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00698">lfg::LFGMgr::JoinLfg()</a>, <a class="el" href="../../#l00050">TEST()</a>, and <a class="el" href="../../#l00035">TEST()</a>.</p>
 
 </div>
 </div>
@@ -2104,7 +2104,7 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
 <div class="line"><span class="lineno">  161</span>        <span class="keywordflow">return</span> selectedRandomDungeon &amp;&amp; !testing &amp;&amp; !hasDungeonCooldown;</div>
 <div class="line"><span class="lineno">  162</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l01863">lfg::LFGMgr::MakeNewGroup()</a>, and <a class="el" href="../../#l00020">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01868">lfg::LFGMgr::MakeNewGroup()</a>, and <a class="el" href="../../#l00020">TEST()</a>.</p>
 
 </div>
 </div>
@@ -2195,12 +2195,12 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  196</span>{</div>
-<div class="line"><span class="lineno">  197</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  198</span>    RemoveTestProposal(player, LFG_ANSWER_AGREE, LFG_UPDATETYPE_PROPOSAL_DECLINED);</div>
-<div class="line"><span class="lineno">  199</span>    EXPECT_FALSE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
-<div class="line"><span class="lineno">  200</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  201</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
+<div class="line"><span class="lineno">  198</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  199</span>    RemoveTestProposal(player, LFG_ANSWER_AGREE, LFG_UPDATETYPE_PROPOSAL_DECLINED);</div>
+<div class="line"><span class="lineno">  200</span>    EXPECT_FALSE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
+<div class="line"><span class="lineno">  201</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  202</span>}</div>
 <div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
 <div class="ttc" id="anamespaceGameTime_html_adbe1785d1327dedf2ac403b7cc8e99c2"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a></div><div class="ttdeci">Seconds GetGameTime()</div><div class="ttdef"><b>Definition</b> GameTime.cpp:39</div></div>
 </div><!-- fragment -->
@@ -2233,17 +2233,17 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  246</span>{</div>
-<div class="line"><span class="lineno">  247</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
-<div class="line"><span class="lineno">  248</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
-<div class="line"><span class="lineno">  249</span>    MakeGroup(leader, member, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  250</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player : { leader, member })</div>
-<div class="line"><span class="lineno">  251</span>    {</div>
-<div class="line"><span class="lineno">  252</span>        AddRunCooldown(player);</div>
-<div class="line"><span class="lineno">  253</span>        SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + LFG_TIME_DECLINE_COOLDOWN);</div>
-<div class="line"><span class="lineno">  254</span>    }</div>
-<div class="line"><span class="lineno">  255</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
-<div class="line"><span class="lineno">  256</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  247</span>{</div>
+<div class="line"><span class="lineno">  248</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
+<div class="line"><span class="lineno">  249</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
+<div class="line"><span class="lineno">  250</span>    MakeGroup(leader, member, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player : { leader, member })</div>
+<div class="line"><span class="lineno">  252</span>    {</div>
+<div class="line"><span class="lineno">  253</span>        AddRunCooldown(player);</div>
+<div class="line"><span class="lineno">  254</span>        SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + LFG_TIME_DECLINE_COOLDOWN);</div>
+<div class="line"><span class="lineno">  255</span>    }</div>
+<div class="line"><span class="lineno">  256</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
+<div class="line"><span class="lineno">  257</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00069">LFG_STATE_ROLECHECK</a>, and <a class="el" href="../../#l00054">LFG_TIME_DECLINE_COOLDOWN</a>.</p>
 
@@ -2274,21 +2274,21 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  171</span>{</div>
-<div class="line"><span class="lineno">  172</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  173</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
-<div class="line"><span class="lineno">  174</span>    <span class="comment">// Test players are not registered in ObjectAccessor, as with a disconnected proposal member.</span></div>
-<div class="line"><span class="lineno">  175</span>    RemoveTestProposal(player, LFG_ANSWER_DENY, LFG_UPDATETYPE_PROPOSAL_DECLINED);</div>
-<div class="line"><span class="lineno">  176</span>    EXPECT_TRUE(HasDeclineCooldown(player, now + LFG_TIME_DECLINE_COOLDOWN - 1));</div>
-<div class="line"><span class="lineno">  177</span>    EXPECT_FALSE(HasDeclineCooldown(player, now + LFG_TIME_DECLINE_COOLDOWN));</div>
-<div class="line"><span class="lineno">  178</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  180</span> </div>
-<div class="line"><span class="lineno">  181</span>    SetDeclineExpiry(player, now);</div>
-<div class="line"><span class="lineno">  182</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  183</span>    _manager-&gt;LeaveLfg(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  185</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  172</span>{</div>
+<div class="line"><span class="lineno">  173</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  174</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
+<div class="line"><span class="lineno">  175</span>    <span class="comment">// Test players are not registered in ObjectAccessor, as with a disconnected proposal member.</span></div>
+<div class="line"><span class="lineno">  176</span>    RemoveTestProposal(player, LFG_ANSWER_DENY, LFG_UPDATETYPE_PROPOSAL_DECLINED);</div>
+<div class="line"><span class="lineno">  177</span>    EXPECT_TRUE(HasDeclineCooldown(player, now + LFG_TIME_DECLINE_COOLDOWN - 1));</div>
+<div class="line"><span class="lineno">  178</span>    EXPECT_FALSE(HasDeclineCooldown(player, now + LFG_TIME_DECLINE_COOLDOWN));</div>
+<div class="line"><span class="lineno">  179</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  180</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  181</span> </div>
+<div class="line"><span class="lineno">  182</span>    SetDeclineExpiry(player, now);</div>
+<div class="line"><span class="lineno">  183</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  184</span>    _manager-&gt;LeaveLfg(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  186</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00099">LFG_ANSWER_DENY</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, <a class="el" href="../../#l00070">LFG_STATE_QUEUED</a>, <a class="el" href="../../#l00054">LFG_TIME_DECLINE_COOLDOWN</a>, and <a class="el" href="../../#l00057">LFG_UPDATETYPE_PROPOSAL_DECLINED</a>.</p>
 
@@ -2319,13 +2319,13 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
-<div class="line"><span class="lineno">  214</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  215</span>    AddRunCooldown(player);</div>
-<div class="line"><span class="lineno">  216</span>    SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
-<div class="line"><span class="lineno">  217</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  218</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  219</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
+<div class="line"><span class="lineno">  215</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  216</span>    AddRunCooldown(player);</div>
+<div class="line"><span class="lineno">  217</span>    SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count());</div>
+<div class="line"><span class="lineno">  218</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  220</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, and <a class="el" href="../../#l00070">LFG_STATE_QUEUED</a>.</p>
 
@@ -2356,18 +2356,18 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  222</span>{</div>
-<div class="line"><span class="lineno">  223</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
-<div class="line"><span class="lineno">  224</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
-<div class="line"><span class="lineno">  225</span>    MakeGroup(leader, member);</div>
-<div class="line"><span class="lineno">  226</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
-<div class="line"><span class="lineno">  227</span>    SetDeclineExpiry(member, now + LFG_TIME_DECLINE_COOLDOWN);</div>
-<div class="line"><span class="lineno">  228</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  229</span>    EXPECT_EQ(Join(leader, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  230</span> </div>
-<div class="line"><span class="lineno">  231</span>    SetDeclineExpiry(member, now);</div>
-<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
-<div class="line"><span class="lineno">  233</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>{</div>
+<div class="line"><span class="lineno">  224</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
+<div class="line"><span class="lineno">  225</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
+<div class="line"><span class="lineno">  226</span>    MakeGroup(leader, member);</div>
+<div class="line"><span class="lineno">  227</span>    time_t <span class="keyword">const</span> now = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count();</div>
+<div class="line"><span class="lineno">  228</span>    SetDeclineExpiry(member, now + LFG_TIME_DECLINE_COOLDOWN);</div>
+<div class="line"><span class="lineno">  229</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  230</span>    EXPECT_EQ(Join(leader, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  231</span> </div>
+<div class="line"><span class="lineno">  232</span>    SetDeclineExpiry(member, now);</div>
+<div class="line"><span class="lineno">  233</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
+<div class="line"><span class="lineno">  234</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, <a class="el" href="../../#l00069">LFG_STATE_ROLECHECK</a>, and <a class="el" href="../../#l00054">LFG_TIME_DECLINE_COOLDOWN</a>.</p>
 
@@ -2398,14 +2398,14 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  236</span>{</div>
-<div class="line"><span class="lineno">  237</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
-<div class="line"><span class="lineno">  238</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
-<div class="line"><span class="lineno">  239</span>    MakeGroup(leader, member);</div>
-<div class="line"><span class="lineno">  240</span>    AddRunCooldown(member);</div>
-<div class="line"><span class="lineno">  241</span>    EXPECT_EQ(Join(leader, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
-<div class="line"><span class="lineno">  243</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  237</span>{</div>
+<div class="line"><span class="lineno">  238</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer();</div>
+<div class="line"><span class="lineno">  239</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer();</div>
+<div class="line"><span class="lineno">  240</span>    MakeGroup(leader, member);</div>
+<div class="line"><span class="lineno">  241</span>    AddRunCooldown(member);</div>
+<div class="line"><span class="lineno">  242</span>    EXPECT_EQ(Join(leader, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  243</span>    EXPECT_EQ(Join(leader, SPECIFIC_DUNGEON), LFG_STATE_ROLECHECK);</div>
+<div class="line"><span class="lineno">  244</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, and <a class="el" href="../../#l00069">LFG_STATE_ROLECHECK</a>.</p>
 
@@ -2436,29 +2436,29 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  269</span>{</div>
-<div class="line"><span class="lineno">  270</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* mage = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
-<div class="line"><span class="lineno">  271</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON, PLAYER_ROLE_TANK), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  272</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON, PLAYER_ROLE_LEADER), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  273</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON,</div>
-<div class="line"><span class="lineno">  274</span>        PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE | 0x80), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  275</span>    EXPECT_EQ(_manager-&gt;GetRoles(mage-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_DAMAGE));</div>
-<div class="line"><span class="lineno">  276</span>    _manager-&gt;LeaveLfg(mage-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  277</span> </div>
-<div class="line"><span class="lineno">  278</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* priest = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_EQ(Join(priest, SPECIFIC_DUNGEON,</div>
-<div class="line"><span class="lineno">  280</span>        PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  281</span>    EXPECT_EQ(_manager-&gt;GetRoles(priest-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()),</div>
-<div class="line"><span class="lineno">  282</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_LEADER | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE));</div>
-<div class="line"><span class="lineno">  283</span>    _manager-&gt;LeaveLfg(priest-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* paladin = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128">CLASS_PALADIN</a>);</div>
-<div class="line"><span class="lineno">  286</span>    EXPECT_EQ(Join(paladin, SPECIFIC_DUNGEON,</div>
-<div class="line"><span class="lineno">  287</span>        PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  288</span>    EXPECT_EQ(_manager-&gt;GetRoles(paladin-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()),</div>
-<div class="line"><span class="lineno">  289</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE));</div>
-<div class="line"><span class="lineno">  290</span>    _manager-&gt;LeaveLfg(paladin-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  291</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  270</span>{</div>
+<div class="line"><span class="lineno">  271</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* mage = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
+<div class="line"><span class="lineno">  272</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON, PLAYER_ROLE_TANK), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  273</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON, PLAYER_ROLE_LEADER), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  274</span>    EXPECT_EQ(Join(mage, SPECIFIC_DUNGEON,</div>
+<div class="line"><span class="lineno">  275</span>        PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE | 0x80), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  276</span>    EXPECT_EQ(_manager-&gt;GetRoles(mage-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_DAMAGE));</div>
+<div class="line"><span class="lineno">  277</span>    _manager-&gt;LeaveLfg(mage-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  278</span> </div>
+<div class="line"><span class="lineno">  279</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* priest = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_EQ(Join(priest, SPECIFIC_DUNGEON,</div>
+<div class="line"><span class="lineno">  281</span>        PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  282</span>    EXPECT_EQ(_manager-&gt;GetRoles(priest-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()),</div>
+<div class="line"><span class="lineno">  283</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_LEADER | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE));</div>
+<div class="line"><span class="lineno">  284</span>    _manager-&gt;LeaveLfg(priest-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* paladin = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128">CLASS_PALADIN</a>);</div>
+<div class="line"><span class="lineno">  287</span>    EXPECT_EQ(Join(paladin, SPECIFIC_DUNGEON,</div>
+<div class="line"><span class="lineno">  288</span>        PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  289</span>    EXPECT_EQ(_manager-&gt;GetRoles(paladin-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()),</div>
+<div class="line"><span class="lineno">  290</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(PLAYER_ROLE_LEADER | PLAYER_ROLE_TANK | PLAYER_ROLE_HEALER | PLAYER_ROLE_DAMAGE));</div>
+<div class="line"><span class="lineno">  291</span>    _manager-&gt;LeaveLfg(paladin-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  292</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a></div><div class="ttdeci">@ CLASS_PRIEST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:130</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a></div><div class="ttdeci">@ CLASS_MAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:133</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfaaaf23b801cec5bfa54bd93650af67128">CLASS_PALADIN</a></div><div class="ttdeci">@ CLASS_PALADIN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:127</div></div>
@@ -2492,12 +2492,12 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
-<div class="line"><span class="lineno">  189</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  190</span>    RemoveTestProposal(player, LFG_ANSWER_PENDING, LFG_UPDATETYPE_PROPOSAL_FAILED);</div>
-<div class="line"><span class="lineno">  191</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  192</span>    EXPECT_TRUE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
-<div class="line"><span class="lineno">  193</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>{</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  191</span>    RemoveTestProposal(player, LFG_ANSWER_PENDING, LFG_UPDATETYPE_PROPOSAL_FAILED);</div>
+<div class="line"><span class="lineno">  192</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_TRUE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
+<div class="line"><span class="lineno">  194</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00098">LFG_ANSWER_PENDING</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, and <a class="el" href="../../#l00056">LFG_UPDATETYPE_PROPOSAL_FAILED</a>.</p>
 
@@ -2528,14 +2528,14 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  259</span>{</div>
-<div class="line"><span class="lineno">  260</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  261</span>    SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + LFG_TIME_DECLINE_COOLDOWN);</div>
-<div class="line"><span class="lineno">  262</span>    SetQueueState(player, LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  263</span>    _manager-&gt;LeaveLfg(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  264</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  265</span>    EXPECT_TRUE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
-<div class="line"><span class="lineno">  266</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  260</span>{</div>
+<div class="line"><span class="lineno">  261</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  262</span>    SetDeclineExpiry(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + LFG_TIME_DECLINE_COOLDOWN);</div>
+<div class="line"><span class="lineno">  263</span>    SetQueueState(player, LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  264</span>    _manager-&gt;LeaveLfg(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  265</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  266</span>    EXPECT_TRUE(HasDeclineCooldown(player, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count()));</div>
+<div class="line"><span class="lineno">  267</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, and <a class="el" href="../../#l00054">LFG_TIME_DECLINE_COOLDOWN</a>.</p>
 
@@ -2566,18 +2566,18 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  294</span>{</div>
-<div class="line"><span class="lineno">  295</span>    EnableRaidBrowser();</div>
-<div class="line"><span class="lineno">  296</span> </div>
-<div class="line"><span class="lineno">  297</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* soloMage = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
-<div class="line"><span class="lineno">  298</span>    EXPECT_EQ(Join(soloMage, RAID_DUNGEON, PLAYER_ROLE_TANK), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  299</span> </div>
-<div class="line"><span class="lineno">  300</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
-<div class="line"><span class="lineno">  301</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
-<div class="line"><span class="lineno">  302</span>    MakeGroup(leader, member);</div>
-<div class="line"><span class="lineno">  303</span>    EXPECT_EQ(Join(leader, RAID_DUNGEON, PLAYER_ROLE_LEADER), LFG_STATE_RAIDBROWSER);</div>
-<div class="line"><span class="lineno">  304</span>    _manager-&gt;LeaveLfg(leader-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  305</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  295</span>{</div>
+<div class="line"><span class="lineno">  296</span>    EnableRaidBrowser();</div>
+<div class="line"><span class="lineno">  297</span> </div>
+<div class="line"><span class="lineno">  298</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* soloMage = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
+<div class="line"><span class="lineno">  299</span>    EXPECT_EQ(Join(soloMage, RAID_DUNGEON, PLAYER_ROLE_TANK), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* leader = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa753aca2f522c3d903449c3f79244a63f">CLASS_MAGE</a>);</div>
+<div class="line"><span class="lineno">  302</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* member = NewPlayer(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
+<div class="line"><span class="lineno">  303</span>    MakeGroup(leader, member);</div>
+<div class="line"><span class="lineno">  304</span>    EXPECT_EQ(Join(leader, RAID_DUNGEON, PLAYER_ROLE_LEADER), LFG_STATE_RAIDBROWSER);</div>
+<div class="line"><span class="lineno">  305</span>    _manager-&gt;LeaveLfg(leader-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  306</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00133">CLASS_MAGE</a>, <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, <a class="el" href="../../#l00075">LFG_STATE_RAIDBROWSER</a>, <a class="el" href="../../#l00040">PLAYER_ROLE_LEADER</a>, and <a class="el" href="../../#l00041">PLAYER_ROLE_TANK</a>.</p>
 
@@ -2608,13 +2608,13 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  204</span>{</div>
-<div class="line"><span class="lineno">  205</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
-<div class="line"><span class="lineno">  206</span>    AddRunCooldown(player);</div>
-<div class="line"><span class="lineno">  207</span>    <span class="comment">// Same surviving aura after a vote kick, leaving a depleted group, or missing dungeon completion.</span></div>
-<div class="line"><span class="lineno">  208</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
-<div class="line"><span class="lineno">  209</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
-<div class="line"><span class="lineno">  210</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  205</span>{</div>
+<div class="line"><span class="lineno">  206</span>    <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* player = NewPlayer();</div>
+<div class="line"><span class="lineno">  207</span>    AddRunCooldown(player);</div>
+<div class="line"><span class="lineno">  208</span>    <span class="comment">// Same surviving aura after a vote kick, leaving a depleted group, or missing dungeon completion.</span></div>
+<div class="line"><span class="lineno">  209</span>    EXPECT_EQ(Join(player, RANDOM_DUNGEON), LFG_STATE_NONE);</div>
+<div class="line"><span class="lineno">  210</span>    EXPECT_EQ(Join(player, SPECIFIC_DUNGEON), LFG_STATE_QUEUED);</div>
+<div class="line"><span class="lineno">  211</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00068">LFG_STATE_NONE</a>, and <a class="el" href="../../#l00070">LFG_STATE_QUEUED</a>.</p>
 
@@ -2626,7 +2626,7 @@ template&lt;typename T , FMT_ENABLE_IF(std::is_enum_v&lt; T &gt;) &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d72/namespacelfg.html">lfg</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:11:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:26:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

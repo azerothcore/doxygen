@@ -111,10 +111,12 @@ $(document).ready(function(){initNavTree('da/dbd/PlayerPvPTimerTest_8cpp.html','
   <div class="headertitle"><div class="title">PlayerPvPTimerTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">PlayerMovementMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WaypointMovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;cstddef&gt;</code><br />
@@ -165,16 +167,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  112</span>{</div>
-<div class="line"><span class="lineno">  113</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
-<div class="line"><span class="lineno">  114</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  115</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  116</span> </div>
-<div class="line"><span class="lineno">  117</span>    TestFlightPath flight;</div>
-<div class="line"><span class="lineno">  118</span>    flight.DoReset(Tester);</div>
-<div class="line"><span class="lineno">  119</span>    ASSERT_TRUE(Tester-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a019c7786d6185680d102be3d82d327b9">UNIT_FLAG_TAXI_FLIGHT</a>));</div>
-<div class="line"><span class="lineno">  120</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  121</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  114</span>{</div>
+<div class="line"><span class="lineno">  115</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
+<div class="line"><span class="lineno">  116</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  117</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  118</span> </div>
+<div class="line"><span class="lineno">  119</span>    TestFlightPath flight;</div>
+<div class="line"><span class="lineno">  120</span>    flight.DoReset(Tester);</div>
+<div class="line"><span class="lineno">  121</span>    ASSERT_TRUE(Tester-&gt;HasUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a019c7786d6185680d102be3d82d327b9">UNIT_FLAG_TAXI_FLIGHT</a>));</div>
+<div class="line"><span class="lineno">  122</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  123</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a></div><div class="ttdeci">@ PLAYER_FLAGS_IN_PVP</div><div class="ttdef"><b>Definition</b> Player.h:478</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a019c7786d6185680d102be3d82d327b9"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a019c7786d6185680d102be3d82d327b9">UNIT_FLAG_TAXI_FLIGHT</a></div><div class="ttdeci">@ UNIT_FLAG_TAXI_FLIGHT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:279</div></div>
 </div><!-- fragment -->
@@ -207,15 +209,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  163</span>{</div>
-<div class="line"><span class="lineno">  164</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  165</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  166</span>    Tester-&gt;pvpInfo.EndTimer = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">Now</a> - 60; <span class="comment">// the last update before the loading screen</span></div>
-<div class="line"><span class="lineno">  167</span> </div>
-<div class="line"><span class="lineno">  168</span>    Tester-&gt;UpdateZone(TEST_ZONE_FRIENDLY, TEST_ZONE_FRIENDLY);</div>
-<div class="line"><span class="lineno">  169</span>    ASSERT_FALSE(Tester-&gt;pvpInfo.IsHostile);</div>
-<div class="line"><span class="lineno">  170</span>    EXPECT_GE(Tester-&gt;pvpInfo.EndTimer, Now);</div>
-<div class="line"><span class="lineno">  171</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  165</span>{</div>
+<div class="line"><span class="lineno">  166</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  167</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  168</span>    Tester-&gt;pvpInfo.EndTimer = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">Now</a> - 60; <span class="comment">// the last update before the loading screen</span></div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>    Tester-&gt;UpdateZone(TEST_ZONE_FRIENDLY, TEST_ZONE_FRIENDLY);</div>
+<div class="line"><span class="lineno">  171</span>    ASSERT_FALSE(Tester-&gt;pvpInfo.IsHostile);</div>
+<div class="line"><span class="lineno">  172</span>    EXPECT_GE(Tester-&gt;pvpInfo.EndTimer, Now);</div>
+<div class="line"><span class="lineno">  173</span>}</div>
 <div class="ttc" id="anamespaceGameTime_html_ae5cc9f17fc6b8b15c678fa7a84a6e117"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#ae5cc9f17fc6b8b15c678fa7a84a6e117">GameTime::Now</a></div><div class="ttdeci">TimePoint Now()</div><div class="ttdoc">Current chrono steady_clock time point.</div><div class="ttdef"><b>Definition</b> GameTime.cpp:54</div></div>
 </div><!-- fragment -->
 </div>
@@ -245,29 +247,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  138</span>{</div>
-<div class="line"><span class="lineno">  139</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  140</span>    Tester-&gt;UpdatePvPState();</div>
-<div class="line"><span class="lineno">  141</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>); <span class="comment">// the last fight, ten minutes before leaving</span></div>
-<div class="line"><span class="lineno">  142</span>    Tester-&gt;UpdatePvPFlag(Now + 600);</div>
-<div class="line"><span class="lineno">  143</span> </div>
-<div class="line"><span class="lineno">  144</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  145</span>    Tester-&gt;UpdatePvPState();</div>
-<div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>    Tester-&gt;UpdatePvPFlag(Now + 601);</div>
-<div class="line"><span class="lineno">  148</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  149</span>    EXPECT_FALSE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>    Tester-&gt;UpdatePvPFlag(Now + 605);</div>
-<div class="line"><span class="lineno">  152</span>    EXPECT_TRUE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  153</span> </div>
-<div class="line"><span class="lineno">  154</span>    Tester-&gt;UpdatePvPFlag(Now + 904);</div>
-<div class="line"><span class="lineno">  155</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    Tester-&gt;UpdatePvPFlag(Now + 905);</div>
-<div class="line"><span class="lineno">  158</span>    EXPECT_FALSE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  159</span>    EXPECT_FALSE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  160</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
+<div class="line"><span class="lineno">  141</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  142</span>    Tester-&gt;UpdatePvPState();</div>
+<div class="line"><span class="lineno">  143</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>); <span class="comment">// the last fight, ten minutes before leaving</span></div>
+<div class="line"><span class="lineno">  144</span>    Tester-&gt;UpdatePvPFlag(Now + 600);</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  147</span>    Tester-&gt;UpdatePvPState();</div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>    Tester-&gt;UpdatePvPFlag(Now + 601);</div>
+<div class="line"><span class="lineno">  150</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  151</span>    EXPECT_FALSE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  152</span> </div>
+<div class="line"><span class="lineno">  153</span>    Tester-&gt;UpdatePvPFlag(Now + 605);</div>
+<div class="line"><span class="lineno">  154</span>    EXPECT_TRUE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  155</span> </div>
+<div class="line"><span class="lineno">  156</span>    Tester-&gt;UpdatePvPFlag(Now + 904);</div>
+<div class="line"><span class="lineno">  157</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>    Tester-&gt;UpdatePvPFlag(Now + 905);</div>
+<div class="line"><span class="lineno">  160</span>    EXPECT_FALSE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  161</span>    EXPECT_FALSE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  162</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -296,16 +298,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  174</span>{</div>
-<div class="line"><span class="lineno">  175</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  176</span>    Tester-&gt;UpdatePvPFlag(Now + 5);</div>
-<div class="line"><span class="lineno">  177</span>    ASSERT_TRUE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  178</span> </div>
-<div class="line"><span class="lineno">  179</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>; <span class="comment">// on a flight, UpdatePvPState changes nothing</span></div>
-<div class="line"><span class="lineno">  180</span>    Tester-&gt;UpdatePvPFlag(Now + 6);</div>
-<div class="line"><span class="lineno">  181</span>    EXPECT_FALSE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  182</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  183</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  176</span>{</div>
+<div class="line"><span class="lineno">  177</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  178</span>    Tester-&gt;UpdatePvPFlag(Now + 5);</div>
+<div class="line"><span class="lineno">  179</span>    ASSERT_TRUE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  180</span> </div>
+<div class="line"><span class="lineno">  181</span>    Tester-&gt;pvpInfo.IsHostile = <span class="keyword">true</span>; <span class="comment">// on a flight, UpdatePvPState changes nothing</span></div>
+<div class="line"><span class="lineno">  182</span>    Tester-&gt;UpdatePvPFlag(Now + 6);</div>
+<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  184</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  185</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -334,18 +336,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   98</span>{</div>
-<div class="line"><span class="lineno">   99</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
-<div class="line"><span class="lineno">  100</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>); <span class="comment">// what /pvp does</span></div>
-<div class="line"><span class="lineno">  101</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);       <span class="comment">// attacks or helps a flagged player</span></div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>    Tester-&gt;UpdatePvPFlag(Now + 10);</div>
-<div class="line"><span class="lineno">  104</span>    EXPECT_FALSE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>    Tester-&gt;UpdatePvPFlag(Now + 1000);</div>
-<div class="line"><span class="lineno">  107</span>    EXPECT_FALSE(IsTimerShown());</div>
-<div class="line"><span class="lineno">  108</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  109</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>{</div>
+<div class="line"><span class="lineno">  101</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
+<div class="line"><span class="lineno">  102</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>); <span class="comment">// what /pvp does</span></div>
+<div class="line"><span class="lineno">  103</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);       <span class="comment">// attacks or helps a flagged player</span></div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>    Tester-&gt;UpdatePvPFlag(Now + 10);</div>
+<div class="line"><span class="lineno">  106</span>    EXPECT_FALSE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  107</span> </div>
+<div class="line"><span class="lineno">  108</span>    Tester-&gt;UpdatePvPFlag(Now + 1000);</div>
+<div class="line"><span class="lineno">  109</span>    EXPECT_FALSE(IsTimerShown());</div>
+<div class="line"><span class="lineno">  110</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  111</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00478">PLAYER_FLAGS_IN_PVP</a>.</p>
 
@@ -376,18 +378,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  124</span>{</div>
-<div class="line"><span class="lineno">  125</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
-<div class="line"><span class="lineno">  126</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  127</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>    Tester-&gt;UpdatePvPFlag(Now + 304);</div>
-<div class="line"><span class="lineno">  130</span>    EXPECT_NE(Tester-&gt;pvpInfo.EndTimer, 0);</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>    Tester-&gt;UpdatePvPFlag(Now + 305);</div>
-<div class="line"><span class="lineno">  133</span>    EXPECT_EQ(Tester-&gt;pvpInfo.EndTimer, 0);</div>
-<div class="line"><span class="lineno">  134</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  135</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>{</div>
+<div class="line"><span class="lineno">  127</span>    Tester-&gt;SetPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda3545e357a3349ee42fad9ec871660880">PLAYER_FLAGS_IN_PVP</a>);</div>
+<div class="line"><span class="lineno">  128</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  129</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  130</span> </div>
+<div class="line"><span class="lineno">  131</span>    Tester-&gt;UpdatePvPFlag(Now + 304);</div>
+<div class="line"><span class="lineno">  132</span>    EXPECT_NE(Tester-&gt;pvpInfo.EndTimer, 0);</div>
+<div class="line"><span class="lineno">  133</span> </div>
+<div class="line"><span class="lineno">  134</span>    Tester-&gt;UpdatePvPFlag(Now + 305);</div>
+<div class="line"><span class="lineno">  135</span>    EXPECT_EQ(Tester-&gt;pvpInfo.EndTimer, 0);</div>
+<div class="line"><span class="lineno">  136</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  137</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00478">PLAYER_FLAGS_IN_PVP</a>.</p>
 
@@ -418,26 +420,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  186</span>{</div>
-<div class="line"><span class="lineno">  187</span>    <span class="keyword">const_cast&lt;</span><a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>*<span class="keyword">&gt;</span>(GetTestMap()-&gt;GetEntry())-&gt;linked_zone = TEST_ZONE_FRIENDLY;</div>
-<div class="line"><span class="lineno">  188</span>    Tester-&gt;SetZoneAndAreaForTest(TEST_ZONE_OLD, TEST_ZONE_OLD);</div>
-<div class="line"><span class="lineno">  189</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  190</span> </div>
-<div class="line"><span class="lineno">  191</span>    <a class="code hl_class" href="../../db/d9d/classGridRefMgr.html">GridRefMgr&lt;Player&gt;</a> oldCell;</div>
-<div class="line"><span class="lineno">  192</span>    Tester-&gt;AddToGrid(oldCell);</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>    Tester-&gt;GetMovementMgr().GetTeleportDest() = <a class="code hl_class" href="../../de/df5/classWorldLocation.html">WorldLocation</a>(0, 500.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  195</span>    Tester-&gt;GetMovementMgr().SetSemaphoreTeleportNear(Now);</div>
-<div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> ack(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab1573a4cea5e47218156725901140ff6">MSG_MOVE_TELEPORT_ACK</a>);</div>
-<div class="line"><span class="lineno">  198</span>    ack &lt;&lt; Tester-&gt;GetPackGUID() &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0);</div>
-<div class="line"><span class="lineno">  199</span>    Tester-&gt;GetSession()-&gt;HandleMoveTeleportAck(ack);</div>
-<div class="line"><span class="lineno">  200</span>    Tester-&gt;RemoveFromGrid();</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>    ASSERT_EQ(Tester-&gt;GetZoneId(), TEST_ZONE_FRIENDLY);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_NE(Tester-&gt;pvpInfo.EndTimer, 0);</div>
-<div class="line"><span class="lineno">  205</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
+<div class="line"><span class="lineno">  189</span>    <span class="keyword">const_cast&lt;</span><a class="code hl_struct" href="../../d2/d1d/structMapEntry.html">MapEntry</a>*<span class="keyword">&gt;</span>(GetTestMap()-&gt;GetEntry())-&gt;linked_zone = TEST_ZONE_FRIENDLY;</div>
+<div class="line"><span class="lineno">  190</span>    Tester-&gt;SetZoneAndAreaForTest(TEST_ZONE_OLD, TEST_ZONE_OLD);</div>
+<div class="line"><span class="lineno">  191</span>    Tester-&gt;UpdatePvP(<span class="keyword">true</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>    <a class="code hl_class" href="../../db/d9d/classGridRefMgr.html">GridRefMgr&lt;Player&gt;</a> oldCell;</div>
+<div class="line"><span class="lineno">  194</span>    Tester-&gt;AddToGrid(oldCell);</div>
+<div class="line"><span class="lineno">  195</span> </div>
+<div class="line"><span class="lineno">  196</span>    Tester-&gt;GetMovementMgr().GetTeleportDest() = <a class="code hl_class" href="../../de/df5/classWorldLocation.html">WorldLocation</a>(0, 500.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  197</span>    Tester-&gt;GetMovementMgr().SetSemaphoreTeleportNear(Now);</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> ack(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bab1573a4cea5e47218156725901140ff6">MSG_MOVE_TELEPORT_ACK</a>);</div>
+<div class="line"><span class="lineno">  200</span>    ack &lt;&lt; Tester-&gt;GetPackGUID() &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(0);</div>
+<div class="line"><span class="lineno">  201</span>    Tester-&gt;GetSession()-&gt;HandleMoveTeleportAck(ack);</div>
+<div class="line"><span class="lineno">  202</span>    Tester-&gt;RemoveFromGrid();</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>    ASSERT_EQ(Tester-&gt;GetZoneId(), TEST_ZONE_FRIENDLY);</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_TRUE(Tester-&gt;IsPvP());</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_NE(Tester-&gt;pvpInfo.EndTimer, 0);</div>
+<div class="line"><span class="lineno">  207</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassGridRefMgr_html"><div class="ttname"><a href="../../db/d9d/classGridRefMgr.html">GridRefMgr</a></div><div class="ttdef"><b>Definition</b> GridRefMgr.h:28</div></div>
 <div class="ttc" id="aclassWorldLocation_html"><div class="ttname"><a href="../../de/df5/classWorldLocation.html">WorldLocation</a></div><div class="ttdef"><b>Definition</b> Position.h:256</div></div>
@@ -455,7 +457,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../da/dbd/PlayerPvPTimerTest_8cpp.html">PlayerPvPTimerTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

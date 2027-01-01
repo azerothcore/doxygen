@@ -12,5 +12,6 @@ var dir_8f096f42f179db04da5af9aebd0ca7a7 =
     [ "MoveSplineDoneRelayTest.cpp", "dd/d30/MoveSplineDoneRelayTest_8cpp.html", "dd/d30/MoveSplineDoneRelayTest_8cpp" ],
     [ "RelocationVmapTrimTest.cpp", "d1/d78/RelocationVmapTrimTest_8cpp.html", "d1/d78/RelocationVmapTrimTest_8cpp" ],
     [ "StandStateMovementTest.cpp", "d4/d89/StandStateMovementTest_8cpp.html", "d4/d89/StandStateMovementTest_8cpp" ],
+    [ "SwimmingStateTest.cpp", "d7/d4c/SwimmingStateTest_8cpp.html", "d7/d4c/SwimmingStateTest_8cpp" ],
     [ "TaxiLandingTest.cpp", "dd/d0a/TaxiLandingTest_8cpp.html", "dd/d0a/TaxiLandingTest_8cpp" ]
 ];

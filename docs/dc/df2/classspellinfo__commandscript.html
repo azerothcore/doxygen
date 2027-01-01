@@ -937,7 +937,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassspellinfo__commandscript_html_a3f35730886a826735b63b76611eca844"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#a3f35730886a826735b63b76611eca844">spellinfo_commandscript::HandleSpellInfoEffectsCommand</a></div><div class="ttdeci">static bool HandleSpellInfoEffectsCommand(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:937</div></div>
 <div class="ttc" id="aclassspellinfo__commandscript_html_a6b741727a02b26c0b15ce23e72a0a37d"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#a6b741727a02b26c0b15ce23e72a0a37d">spellinfo_commandscript::HandleSpellInfoTargetsCommand</a></div><div class="ttdeci">static bool HandleSpellInfoTargetsCommand(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:952</div></div>
 <div class="ttc" id="aclassspellinfo__commandscript_html_a722cffaeb5c589b4531f8359abb8d8cc"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#a722cffaeb5c589b4531f8359abb8d8cc">spellinfo_commandscript::HandleSpellInfoAttributesCommand</a></div><div class="ttdeci">static bool HandleSpellInfoAttributesCommand(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:922</div></div>
-<div class="ttc" id="anamespaceAcore_1_1ChatCommands_html_a7aa1549a95f760a19b9b7ffd8e669626"><div class="ttname"><a href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">Acore::ChatCommands::ChatCommandTable</a></div><div class="ttdeci">std::vector&lt; ChatCommandBuilder &gt; ChatCommandTable</div><div class="ttdef"><b>Definition</b> ChatCommand.h:46</div></div>
+<div class="ttc" id="anamespaceAcore_1_1ChatCommands_html_a7aa1549a95f760a19b9b7ffd8e669626"><div class="ttname"><a href="../../d9/d59/namespaceAcore_1_1ChatCommands.html#a7aa1549a95f760a19b9b7ffd8e669626">Acore::ChatCommands::ChatCommandTable</a></div><div class="ttdeci">std::vector&lt; ChatCommandBuilder &gt; ChatCommandTable</div><div class="ttdef"><b>Definition</b> ChatCommand.h:47</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a558cbb18afe4c1918a38f747d43a5a3d"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a558cbb18afe4c1918a38f747d43a5a3d">rbac::RBAC_PERM_COMMAND_SPELLINFO_ALL</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_SPELLINFO_ALL</div><div class="ttdef"><b>Definition</b> RBAC.h:703</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04a8460bcb4ae285b9aeec4b424304c98dc"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04a8460bcb4ae285b9aeec4b424304c98dc">rbac::RBAC_PERM_COMMAND_SPELLINFO_ATTRIBUTES</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_SPELLINFO_ATTRIBUTES</div><div class="ttdef"><b>Definition</b> RBAC.h:700</div></div>
 <div class="ttc" id="anamespacerbac_html_aa12620253ec88ac8516c1341cf7d8e04af720c888ef2b07f2fddce446c7ef6b2c"><div class="ttname"><a href="../../dc/d36/namespacerbac.html#aa12620253ec88ac8516c1341cf7d8e04af720c888ef2b07f2fddce446c7ef6b2c">rbac::RBAC_PERM_COMMAND_SPELLINFO_TARGETS</a></div><div class="ttdeci">@ RBAC_PERM_COMMAND_SPELLINFO_TARGETS</div><div class="ttdef"><b>Definition</b> RBAC.h:702</div></div>
@@ -1855,7 +1855,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  968</span>    {</div>
 <div class="line"><span class="lineno">  969</span>        <span class="keywordflow">if</span> (!spell)</div>
 <div class="line"><span class="lineno">  970</span>        {</div>
-<div class="line"><span class="lineno">  971</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
+<div class="line"><span class="lineno">  971</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
 <div class="line"><span class="lineno">  972</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  973</span>        }</div>
 <div class="line"><span class="lineno">  974</span> </div>
@@ -1868,7 +1868,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  981</span>        handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">PSendSysMessage</a>(<span class="stringliteral">&quot;================================&quot;</span>);</div>
 <div class="line"><span class="lineno">  982</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  983</span>    }</div>
-<div class="ttc" id="aLanguage_8h_html_af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a></div><div class="ttdeci">@ LANG_COMMAND_NOSPELLFOUND</div><div class="ttdef"><b>Definition</b> Language.h:486</div></div>
+<div class="ttc" id="aLanguage_8h_html_a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a"><div class="ttname"><a href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a></div><div class="ttdeci">@ LANG_COMMAND_NOSPELLFOUND</div><div class="ttdef"><b>Definition</b> Language.h:488</div></div>
 <div class="ttc" id="aclassChatHandler_html_a54305506d6194dfdd1c1a3f30c8d1d62"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a54305506d6194dfdd1c1a3f30c8d1d62">ChatHandler::PSendSysMessage</a></div><div class="ttdeci">void PSendSysMessage(std::string_view str, bool escapeCharacters=false)</div><div class="ttdef"><b>Definition</b> Chat.cpp:293</div></div>
 <div class="ttc" id="aclassChatHandler_html_a92dbe6ed87759b9ed247973178d99a80"><div class="ttname"><a href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">ChatHandler::SendErrorMessage</a></div><div class="ttdeci">void SendErrorMessage(uint32 entry)</div><div class="ttdef"><b>Definition</b> Chat.cpp:298</div></div>
 <div class="ttc" id="aclassspellinfo__commandscript_html_a01f5468bee731c351fe56fdb170b80d4"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#a01f5468bee731c351fe56fdb170b80d4">spellinfo_commandscript::PrintBasicInfo</a></div><div class="ttdeci">static void PrintBasicInfo(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:753</div></div>
@@ -1877,7 +1877,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassspellinfo__commandscript_html_a92168f9a69c5e5437002234b951b7c00"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#a92168f9a69c5e5437002234b951b7c00">spellinfo_commandscript::PrintTargets</a></div><div class="ttdeci">static void PrintTargets(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:847</div></div>
 <div class="ttc" id="aclassspellinfo__commandscript_html_af3097eebfcb538fc7a391472bc4c9d7d"><div class="ttname"><a href="../../dc/df2/classspellinfo__commandscript.html#af3097eebfcb538fc7a391472bc4c9d7d">spellinfo_commandscript::PrintEffects</a></div><div class="ttdeci">static void PrintEffects(ChatHandler *handler, SpellInfo const *spell)</div><div class="ttdef"><b>Definition</b> cs_spellinfo.cpp:818</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00486">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00766">PrintAttributes()</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00818">PrintEffects()</a>, <a class="el" href="../../#l00874">PrintGeneralInfo()</a>, <a class="el" href="../../#l00847">PrintTargets()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00488">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00766">PrintAttributes()</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00818">PrintEffects()</a>, <a class="el" href="../../#l00874">PrintGeneralInfo()</a>, <a class="el" href="../../#l00847">PrintTargets()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
 
@@ -1919,7 +1919,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  923</span>    {</div>
 <div class="line"><span class="lineno">  924</span>        <span class="keywordflow">if</span> (!spell)</div>
 <div class="line"><span class="lineno">  925</span>        {</div>
-<div class="line"><span class="lineno">  926</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
+<div class="line"><span class="lineno">  926</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
 <div class="line"><span class="lineno">  927</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  928</span>        }</div>
 <div class="line"><span class="lineno">  929</span> </div>
@@ -1930,7 +1930,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  934</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  935</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00486">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00766">PrintAttributes()</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00488">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00766">PrintAttributes()</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
 
@@ -1972,7 +1972,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  938</span>    {</div>
 <div class="line"><span class="lineno">  939</span>        <span class="keywordflow">if</span> (!spell)</div>
 <div class="line"><span class="lineno">  940</span>        {</div>
-<div class="line"><span class="lineno">  941</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
+<div class="line"><span class="lineno">  941</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
 <div class="line"><span class="lineno">  942</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  943</span>        }</div>
 <div class="line"><span class="lineno">  944</span> </div>
@@ -1983,7 +1983,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  949</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  950</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00486">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00818">PrintEffects()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00488">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00818">PrintEffects()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
 
@@ -2025,7 +2025,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  953</span>    {</div>
 <div class="line"><span class="lineno">  954</span>        <span class="keywordflow">if</span> (!spell)</div>
 <div class="line"><span class="lineno">  955</span>        {</div>
-<div class="line"><span class="lineno">  956</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#af9ee42b1cf006ecb2d2e74fe71c0761aa9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
+<div class="line"><span class="lineno">  956</span>            handler-&gt;<a class="code hl_function" href="../../d6/d38/classChatHandler.html#a92dbe6ed87759b9ed247973178d99a80">SendErrorMessage</a>(<a class="code hl_enumvalue" href="../../d7/d9f/Language_8h.html#a242c5be7958ca72de6143f0fd0d32e73a9ab5ae48345c97e836f04545bea0016a">LANG_COMMAND_NOSPELLFOUND</a>);</div>
 <div class="line"><span class="lineno">  957</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  958</span>        }</div>
 <div class="line"><span class="lineno">  959</span> </div>
@@ -2036,7 +2036,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  964</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  965</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00486">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00847">PrintTargets()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00488">LANG_COMMAND_NOSPELLFOUND</a>, <a class="el" href="../../#l00753">PrintBasicInfo()</a>, <a class="el" href="../../#l00847">PrintTargets()</a>, <a class="el" href="../../#l00293">ChatHandler::PSendSysMessage()</a>, and <a class="el" href="../../#l00298">ChatHandler::SendErrorMessage()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00035">GetCommands()</a>.</p>
 
@@ -2533,7 +2533,7 @@ template&lt;typename EnumType &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/df2/classspellinfo__commandscript.html">spellinfo_commandscript</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:11:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:26:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

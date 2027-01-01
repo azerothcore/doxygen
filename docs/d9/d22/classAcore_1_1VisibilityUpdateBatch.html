@@ -208,25 +208,25 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a>&amp; entry = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>[observer];</div>
-<div class="line"><span class="lineno">   39</span>    <span class="comment">// UpdateData::BuildPacket writes all OUT_OF_RANGE GUIDs before CREATE blocks;</span></div>
-<div class="line"><span class="lineno">   40</span>    <span class="comment">// flush first if this GUID was already created in the current batch.</span></div>
-<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">if</span> (!entry.CreatedGuids.empty() &amp;&amp; entry.HasCreatedGuid(guid))</div>
-<div class="line"><span class="lineno">   42</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>    entry.Data.AddOutOfRangeGUID(guid);</div>
-<div class="line"><span class="lineno">   45</span>    <span class="keywordflow">if</span> (entry.Data.GetDataSize() &gt;= <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">MAX_UNCOMPRESSED_BATCH_BYTES</a>)</div>
-<div class="line"><span class="lineno">   46</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
-<div class="line"><span class="lineno">   47</span>}</div>
-<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_a0c6fd7da5fb1febbc1bbd53c762814bd"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">Acore::VisibilityUpdateBatch::FlushObserver</a></div><div class="ttdeci">void FlushObserver(Player *observer, Entry &amp;entry)</div><div class="ttdef"><b>Definition</b> GridNotifiers.cpp:64</div></div>
-<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_a91f3f26dfc3782e40b5c8e013bb1460f"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">Acore::VisibilityUpdateBatch::MAX_UNCOMPRESSED_BATCH_BYTES</a></div><div class="ttdeci">static constexpr std::size_t MAX_UNCOMPRESSED_BATCH_BYTES</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:59</div></div>
-<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_ab01421daa4fe563c33b172cdc3b5d5d6"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">Acore::VisibilityUpdateBatch::_entries</a></div><div class="ttdeci">EntryMap _entries</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:96</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>{</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a>&amp; entry = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>[observer];</div>
+<div class="line"><span class="lineno">   42</span>    <span class="comment">// UpdateData::BuildPacket writes all OUT_OF_RANGE GUIDs before CREATE blocks;</span></div>
+<div class="line"><span class="lineno">   43</span>    <span class="comment">// flush first if this GUID was already created in the current batch.</span></div>
+<div class="line"><span class="lineno">   44</span>    <span class="keywordflow">if</span> (!entry.CreatedGuids.empty() &amp;&amp; entry.HasCreatedGuid(guid))</div>
+<div class="line"><span class="lineno">   45</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>    entry.Data.AddOutOfRangeGUID(guid);</div>
+<div class="line"><span class="lineno">   48</span>    <span class="keywordflow">if</span> (entry.Data.GetDataSize() &gt;= <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">MAX_UNCOMPRESSED_BATCH_BYTES</a>)</div>
+<div class="line"><span class="lineno">   49</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
+<div class="line"><span class="lineno">   50</span>}</div>
+<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_a0c6fd7da5fb1febbc1bbd53c762814bd"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">Acore::VisibilityUpdateBatch::FlushObserver</a></div><div class="ttdeci">void FlushObserver(Player *observer, Entry &amp;entry)</div><div class="ttdef"><b>Definition</b> GridNotifiers.cpp:67</div></div>
+<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_a91f3f26dfc3782e40b5c8e013bb1460f"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">Acore::VisibilityUpdateBatch::MAX_UNCOMPRESSED_BATCH_BYTES</a></div><div class="ttdeci">static constexpr std::size_t MAX_UNCOMPRESSED_BATCH_BYTES</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:58</div></div>
+<div class="ttc" id="aclassAcore_1_1VisibilityUpdateBatch_html_ab01421daa4fe563c33b172cdc3b5d5d6"><div class="ttname"><a href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">Acore::VisibilityUpdateBatch::_entries</a></div><div class="ttdeci">EntryMap _entries</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:95</div></div>
 <div class="ttc" id="ainstance__blackwing__lair_8cpp_html_a79d118516d0621008a183666ffecc3ad"><div class="ttname"><a href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a></div><div class="ttdeci">uint32 const Entry[3]</div><div class="ttdef"><b>Definition</b> instance_blackwing_lair.cpp:74</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_entries</a>, <a class="el" href="../../#l00030">UpdateData::AddOutOfRangeGUID()</a>, <a class="el" href="../../#l00073">Acore::VisibilityUpdateBatch::Entry::CreatedGuids</a>, <a class="el" href="../../#l00071">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l00064">FlushObserver()</a>, <a class="el" href="../../#l00062">UpdateData::GetDataSize()</a>, <a class="el" href="../../#l00075">Acore::VisibilityUpdateBatch::Entry::HasCreatedGuid()</a>, and <a class="el" href="../../#l00059">MAX_UNCOMPRESSED_BATCH_BYTES</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_entries</a>, <a class="el" href="../../#l00030">UpdateData::AddOutOfRangeGUID()</a>, <a class="el" href="../../#l00072">Acore::VisibilityUpdateBatch::Entry::CreatedGuids</a>, <a class="el" href="../../#l00070">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l00067">FlushObserver()</a>, <a class="el" href="../../#l00062">UpdateData::GetDataSize()</a>, <a class="el" href="../../#l00074">Acore::VisibilityUpdateBatch::Entry::HasCreatedGuid()</a>, and <a class="el" href="../../#l00058">MAX_UNCOMPRESSED_BATCH_BYTES</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00100">Acore::VisibleNotifier::SendToSelf()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, and <a class="el" href="../../#l01940">Player::UpdateVisibilityOf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00103">Acore::VisibleNotifier::SendToSelf()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, and <a class="el" href="../../#l01941">Player::UpdateVisibilityOf()</a>.</p>
 
 </div>
 </div>
@@ -255,21 +255,21 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a>&amp; entry = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>[observer];</div>
-<div class="line"><span class="lineno">   30</span>    target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aec7f6a30d16673ee2c768b13f9e815a5">BuildCreateUpdateBlockForPlayer</a>(&amp;entry.Data, observer);</div>
-<div class="line"><span class="lineno">   31</span>    entry.CreatedGuids.push_back(target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">   32</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit = target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">ToUnit</a>())</div>
-<div class="line"><span class="lineno">   33</span>        entry.VisibleNow.push_back(unit);</div>
-<div class="line"><span class="lineno">   34</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
+<div class="line"><span class="lineno">   32</span>    <a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a>&amp; entry = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>[observer];</div>
+<div class="line"><span class="lineno">   33</span>    target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#aec7f6a30d16673ee2c768b13f9e815a5">BuildCreateUpdateBlockForPlayer</a>(&amp;entry.Data, observer);</div>
+<div class="line"><span class="lineno">   34</span>    entry.CreatedGuids.push_back(target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">if</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit = target-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">ToUnit</a>())</div>
+<div class="line"><span class="lineno">   36</span>        entry.VisibleNow.push_back(unit);</div>
+<div class="line"><span class="lineno">   37</span>}</div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 <div class="ttc" id="aclassObject_html_aec7f6a30d16673ee2c768b13f9e815a5"><div class="ttname"><a href="../../d8/d4b/classObject.html#aec7f6a30d16673ee2c768b13f9e815a5">Object::BuildCreateUpdateBlockForPlayer</a></div><div class="ttdeci">virtual void BuildCreateUpdateBlockForPlayer(UpdateData *data, Player *target)</div><div class="ttdef"><b>Definition</b> Object.cpp:218</div></div>
 <div class="ttc" id="aclassObject_html_afd88f95deffad982ca0b5ef16b6244e8"><div class="ttname"><a href="../../d8/d4b/classObject.html#afd88f95deffad982ca0b5ef16b6244e8">Object::ToUnit</a></div><div class="ttdeci">Unit * ToUnit()</div><div class="ttdef"><b>Definition</b> Object.h:220</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_entries</a>, <a class="el" href="../../#l00218">Object::BuildCreateUpdateBlockForPlayer()</a>, <a class="el" href="../../#l00073">Acore::VisibilityUpdateBatch::Entry::CreatedGuids</a>, <a class="el" href="../../#l00071">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00220">Object::ToUnit()</a>, and <a class="el" href="../../#l00072">Acore::VisibilityUpdateBatch::Entry::VisibleNow</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_entries</a>, <a class="el" href="../../#l00218">Object::BuildCreateUpdateBlockForPlayer()</a>, <a class="el" href="../../#l00072">Acore::VisibilityUpdateBatch::Entry::CreatedGuids</a>, <a class="el" href="../../#l00070">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00220">Object::ToUnit()</a>, and <a class="el" href="../../#l00071">Acore::VisibilityUpdateBatch::Entry::VisibleNow</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00414">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01940">Player::UpdateVisibilityOf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00414">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01941">Player::UpdateVisibilityOf()</a>.</p>
 
 </div>
 </div>
@@ -295,9 +295,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   66</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.empty(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">   65</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.empty(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_entries</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_entries</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00414">TEST_F()</a>.</p>
 
@@ -317,16 +317,16 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   57</span>{</div>
-<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; [observer, entry] : <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>)</div>
-<div class="line"><span class="lineno">   59</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
-<div class="line"><span class="lineno">   60</span> </div>
-<div class="line"><span class="lineno">   61</span>    <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.clear();</div>
-<div class="line"><span class="lineno">   62</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>{</div>
+<div class="line"><span class="lineno">   61</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; [observer, entry] : <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>)</div>
+<div class="line"><span class="lineno">   62</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, entry);</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>    <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.clear();</div>
+<div class="line"><span class="lineno">   65</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_entries</a>, and <a class="el" href="../../#l00064">FlushObserver()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_entries</a>, and <a class="el" href="../../#l00067">FlushObserver()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00830">Map::HandleDelayedVisibility()</a>, <a class="el" href="../../#l00797">TEST_F()</a>, <a class="el" href="../../#l00837">TEST_F()</a>, <a class="el" href="../../#l00414">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01940">Player::UpdateVisibilityOf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00830">Map::HandleDelayedVisibility()</a>, <a class="el" href="../../#l00797">TEST_F()</a>, <a class="el" href="../../#l00837">TEST_F()</a>, <a class="el" href="../../#l00414">TEST_F()</a>, <a class="el" href="../../#l00458">TEST_F()</a>, <a class="el" href="../../#l00498">TEST_F()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01941">Player::UpdateVisibilityOf()</a>.</p>
 
 </div>
 </div>
@@ -345,15 +345,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
-<div class="line"><span class="lineno">   51</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.find(observer);</div>
-<div class="line"><span class="lineno">   52</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.end() &amp;&amp; itr-&gt;second.Data.GetDataSize() &gt;= <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">MAX_UNCOMPRESSED_BATCH_BYTES</a>)</div>
-<div class="line"><span class="lineno">   53</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, itr-&gt;second);</div>
-<div class="line"><span class="lineno">   54</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
+<div class="line"><span class="lineno">   54</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.find(observer);</div>
+<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">_entries</a>.end() &amp;&amp; itr-&gt;second.Data.GetDataSize() &gt;= <a class="code hl_variable" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a91f3f26dfc3782e40b5c8e013bb1460f">MAX_UNCOMPRESSED_BATCH_BYTES</a>)</div>
+<div class="line"><span class="lineno">   56</span>        <a class="code hl_function" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html#a0c6fd7da5fb1febbc1bbd53c762814bd">FlushObserver</a>(observer, itr-&gt;second);</div>
+<div class="line"><span class="lineno">   57</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00096">_entries</a>, <a class="el" href="../../#l00064">FlushObserver()</a>, and <a class="el" href="../../#l00059">MAX_UNCOMPRESSED_BATCH_BYTES</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00095">_entries</a>, <a class="el" href="../../#l00067">FlushObserver()</a>, and <a class="el" href="../../#l00058">MAX_UNCOMPRESSED_BATCH_BYTES</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01940">Player::UpdateVisibilityOf()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00528">TEST_F()</a>, and <a class="el" href="../../#l01941">Player::UpdateVisibilityOf()</a>.</p>
 
 </div>
 </div>
@@ -390,37 +390,37 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   65</span>{</div>
-<div class="line"><span class="lineno">   66</span>    <span class="keywordflow">if</span> (!observer-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
-<div class="line"><span class="lineno">   67</span>    {</div>
-<div class="line"><span class="lineno">   68</span>        entry.Clear();</div>
-<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   70</span>    }</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>    <span class="keywordflow">if</span> (entry.Data.HasData())</div>
-<div class="line"><span class="lineno">   73</span>    {</div>
-<div class="line"><span class="lineno">   74</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet;</div>
-<div class="line"><span class="lineno">   75</span>        entry.Data.BuildPacket(packet);</div>
-<div class="line"><span class="lineno">   76</span>        observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;packet);</div>
-<div class="line"><span class="lineno">   77</span>    }</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit : entry.VisibleNow)</div>
-<div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">if</span> (unit-&gt;IsInWorld() &amp;&amp; observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3f14db9604cd251d30cbab5afa1877af">HaveAtClient</a>(unit))</div>
-<div class="line"><span class="lineno">   82</span>            observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab887cd27711ff0d2e37174fabd33a3ab">GetInitialVisiblePackets</a>(unit);</div>
-<div class="line"><span class="lineno">   83</span>    }</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>    entry.Clear();</div>
-<div class="line"><span class="lineno">   86</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
+<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">if</span> (!observer-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">IsInWorld</a>())</div>
+<div class="line"><span class="lineno">   70</span>    {</div>
+<div class="line"><span class="lineno">   71</span>        entry.Clear();</div>
+<div class="line"><span class="lineno">   72</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   73</span>    }</div>
+<div class="line"><span class="lineno">   74</span> </div>
+<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (entry.Data.HasData())</div>
+<div class="line"><span class="lineno">   76</span>    {</div>
+<div class="line"><span class="lineno">   77</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet;</div>
+<div class="line"><span class="lineno">   78</span>        entry.Data.BuildPacket(packet);</div>
+<div class="line"><span class="lineno">   79</span>        observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">SendDirectMessage</a>(&amp;packet);</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit : entry.VisibleNow)</div>
+<div class="line"><span class="lineno">   83</span>    {</div>
+<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">if</span> (unit-&gt;IsInWorld() &amp;&amp; observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3f14db9604cd251d30cbab5afa1877af">HaveAtClient</a>(unit))</div>
+<div class="line"><span class="lineno">   85</span>            observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab887cd27711ff0d2e37174fabd33a3ab">GetInitialVisiblePackets</a>(unit);</div>
+<div class="line"><span class="lineno">   86</span>    }</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>    entry.Clear();</div>
+<div class="line"><span class="lineno">   89</span>}</div>
 <div class="ttc" id="aclassObject_html_a3aeab7def818ba6c50249f197ad2f9ca"><div class="ttname"><a href="../../d8/d4b/classObject.html#a3aeab7def818ba6c50249f197ad2f9ca">Object::IsInWorld</a></div><div class="ttdeci">bool IsInWorld() const</div><div class="ttdef"><b>Definition</b> Object.h:118</div></div>
-<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5785</div></div>
-<div class="ttc" id="aclassPlayer_html_a3f14db9604cd251d30cbab5afa1877af"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3f14db9604cd251d30cbab5afa1877af">Player::HaveAtClient</a></div><div class="ttdeci">bool HaveAtClient(WorldObject const *u) const</div><div class="ttdef"><b>Definition</b> Player.cpp:11583</div></div>
-<div class="ttc" id="aclassPlayer_html_ab887cd27711ff0d2e37174fabd33a3ab"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab887cd27711ff0d2e37174fabd33a3ab">Player::GetInitialVisiblePackets</a></div><div class="ttdeci">void GetInitialVisiblePackets(Unit *target)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:1891</div></div>
+<div class="ttc" id="aclassPlayer_html_a2ad9b8f6c94365d5afe104567198aba8"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a2ad9b8f6c94365d5afe104567198aba8">Player::SendDirectMessage</a></div><div class="ttdeci">void SendDirectMessage(WorldPacket const *data) const</div><div class="ttdef"><b>Definition</b> Player.cpp:5786</div></div>
+<div class="ttc" id="aclassPlayer_html_a3f14db9604cd251d30cbab5afa1877af"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3f14db9604cd251d30cbab5afa1877af">Player::HaveAtClient</a></div><div class="ttdeci">bool HaveAtClient(WorldObject const *u) const</div><div class="ttdef"><b>Definition</b> Player.cpp:11588</div></div>
+<div class="ttc" id="aclassPlayer_html_ab887cd27711ff0d2e37174fabd33a3ab"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab887cd27711ff0d2e37174fabd33a3ab">Player::GetInitialVisiblePackets</a></div><div class="ttdeci">void GetInitialVisiblePackets(Unit *target)</div><div class="ttdef"><b>Definition</b> PlayerUpdates.cpp:1892</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00050">UpdateData::BuildPacket()</a>, <a class="el" href="../../#l00080">Acore::VisibilityUpdateBatch::Entry::Clear()</a>, <a class="el" href="../../#l00071">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l01891">Player::GetInitialVisiblePackets()</a>, <a class="el" href="../../#l00061">UpdateData::HasData()</a>, <a class="el" href="../../#l11583">Player::HaveAtClient()</a>, <a class="el" href="../../#l00118">Object::IsInWorld()</a>, <a class="el" href="../../#l05785">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00072">Acore::VisibilityUpdateBatch::Entry::VisibleNow</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00050">UpdateData::BuildPacket()</a>, <a class="el" href="../../#l00079">Acore::VisibilityUpdateBatch::Entry::Clear()</a>, <a class="el" href="../../#l00070">Acore::VisibilityUpdateBatch::Entry::Data</a>, <a class="el" href="../../#l01892">Player::GetInitialVisiblePackets()</a>, <a class="el" href="../../#l00061">UpdateData::HasData()</a>, <a class="el" href="../../#l11588">Player::HaveAtClient()</a>, <a class="el" href="../../#l00118">Object::IsInWorld()</a>, <a class="el" href="../../#l05786">Player::SendDirectMessage()</a>, and <a class="el" href="../../#l00071">Acore::VisibilityUpdateBatch::Entry::VisibleNow</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00036">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00056">FlushAll()</a>, and <a class="el" href="../../#l00049">FlushIfFull()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00039">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00059">FlushAll()</a>, and <a class="el" href="../../#l00052">FlushIfFull()</a>.</p>
 
 </div>
 </div>
@@ -445,7 +445,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00036">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00027">AppendCreate()</a>, <a class="el" href="../../#l00066">Empty()</a>, <a class="el" href="../../#l00056">FlushAll()</a>, and <a class="el" href="../../#l00049">FlushIfFull()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00039">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00030">AppendCreate()</a>, <a class="el" href="../../#l00065">Empty()</a>, <a class="el" href="../../#l00059">FlushAll()</a>, and <a class="el" href="../../#l00052">FlushIfFull()</a>.</p>
 
 </div>
 </div>
@@ -469,7 +469,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00036">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00049">FlushIfFull()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, and <a class="el" href="../../#l00528">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00039">AddOutOfRangeGuid()</a>, <a class="el" href="../../#l00052">FlushIfFull()</a>, <a class="el" href="../../#l00593">TEST_F()</a>, and <a class="el" href="../../#l00528">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -483,7 +483,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d0b/namespaceAcore.html">Acore</a></li><li class="navelem"><a class="el" href="../../d9/d22/classAcore_1_1VisibilityUpdateBatch.html">VisibilityUpdateBatch</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:11:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:26:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

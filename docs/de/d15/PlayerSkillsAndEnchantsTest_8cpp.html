@@ -129,6 +129,7 @@ $(document).ready(function(){initNavTree('de/d15/PlayerSkillsAndEnchantsTest_8cp
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">UnitDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">UpdateFields.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
@@ -188,22 +189,22 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  458</span>{</div>
-<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  460</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  461</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>    <a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* racial = _player-&gt;AddAura(SPELL_ARCANE_AFFINITY, _player);</div>
-<div class="line"><span class="lineno">  464</span>    ASSERT_NE(racial, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  465</span> </div>
-<div class="line"><span class="lineno">  466</span>    <span class="comment">// Add Enchanting at pure 390: Arcane Affinity (+10) makes effective 400.</span></div>
-<div class="line"><span class="lineno">  467</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
-<div class="line"><span class="lineno">  468</span>    EXPECT_EQ(_player-&gt;GetSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 400u);</div>
-<div class="line"><span class="lineno">  469</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  472</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  473</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  459</span>{</div>
+<div class="line"><span class="lineno">  460</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  461</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  462</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    <a class="code hl_class" href="../../db/dce/classAura.html">Aura</a>* racial = _player-&gt;AddAura(SPELL_ARCANE_AFFINITY, _player);</div>
+<div class="line"><span class="lineno">  465</span>    ASSERT_NE(racial, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  466</span> </div>
+<div class="line"><span class="lineno">  467</span>    <span class="comment">// Add Enchanting at pure 390: Arcane Affinity (+10) makes effective 400.</span></div>
+<div class="line"><span class="lineno">  468</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
+<div class="line"><span class="lineno">  469</span>    EXPECT_EQ(_player-&gt;GetSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 400u);</div>
+<div class="line"><span class="lineno">  470</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  471</span> </div>
+<div class="line"><span class="lineno">  472</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  473</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  474</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_FINGER1</div><div class="ttdef"><b>Definition</b> Player.h:683</div></div>
 <div class="ttc" id="aPlayer_8h_html_ad3dd8ed856e16139eaa67147d40cf24e"><div class="ttname"><a href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a></div><div class="ttdeci">#define INVENTORY_SLOT_BAG_0</div><div class="ttdef"><b>Definition</b> Player.h:668</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a></div><div class="ttdeci">@ SKILL_ENCHANTING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3188</div></div>
@@ -239,16 +240,16 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  559</span>{</div>
-<div class="line"><span class="lineno">  560</span>    _player-&gt;AddSpellForTest(SPELL_FISHING_GRAND_MASTER);</div>
-<div class="line"><span class="lineno">  561</span>    ASSERT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 6u);</div>
-<div class="line"><span class="lineno">  562</span>    ASSERT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 450u);</div>
-<div class="line"><span class="lineno">  563</span> </div>
-<div class="line"><span class="lineno">  564</span>    _player-&gt;AddSpellForTest(SPELL_FISHING_APPRENTICE_HIGH_ID);</div>
-<div class="line"><span class="lineno">  565</span> </div>
-<div class="line"><span class="lineno">  566</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 6u);</div>
-<div class="line"><span class="lineno">  567</span>    EXPECT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 450u);</div>
-<div class="line"><span class="lineno">  568</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  560</span>{</div>
+<div class="line"><span class="lineno">  561</span>    _player-&gt;AddSpellForTest(SPELL_FISHING_GRAND_MASTER);</div>
+<div class="line"><span class="lineno">  562</span>    ASSERT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 6u);</div>
+<div class="line"><span class="lineno">  563</span>    ASSERT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 450u);</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    _player-&gt;AddSpellForTest(SPELL_FISHING_APPRENTICE_HIGH_ID);</div>
+<div class="line"><span class="lineno">  566</span> </div>
+<div class="line"><span class="lineno">  567</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 6u);</div>
+<div class="line"><span class="lineno">  568</span>    EXPECT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a>), 450u);</div>
+<div class="line"><span class="lineno">  569</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a78e98ad033b1ec8bbfd59816600aa4d1">SKILL_FISHING</a></div><div class="ttdeci">@ SKILL_FISHING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3191</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l03191">SKILL_FISHING</a>.</p>
@@ -280,47 +281,47 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
-<div class="line"><span class="lineno">  384</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
-<div class="line"><span class="lineno">  385</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  386</span>    ASSERT_EQ(_player-&gt;GetSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 399u);</div>
-<div class="line"><span class="lineno">  387</span> </div>
-<div class="line"><span class="lineno">  388</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  389</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  390</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  391</span> </div>
-<div class="line"><span class="lineno">  392</span>    <span class="comment">// Pure 389 -&gt; 390, effective 399 -&gt; 400 via SetSkill: must activate immediately.</span></div>
-<div class="line"><span class="lineno">  393</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
-<div class="line"><span class="lineno">  394</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  395</span> </div>
-<div class="line"><span class="lineno">  396</span>    <span class="comment">// Pure 390 -&gt; 400, effective 400 -&gt; 410: must NOT double-apply.</span></div>
-<div class="line"><span class="lineno">  397</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
-<div class="line"><span class="lineno">  398</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  399</span> </div>
-<div class="line"><span class="lineno">  400</span>    <span class="comment">// Unequip must remove exactly once, back to 0.</span></div>
-<div class="line"><span class="lineno">  401</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  402</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  403</span> </div>
-<div class="line"><span class="lineno">  404</span>    <span class="comment">// Also verify UpdateSkill and UpdateSkillPro cross effective 399 -&gt; 400 cleanly.</span></div>
-<div class="line"><span class="lineno">  405</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
-<div class="line"><span class="lineno">  406</span>    ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  407</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  408</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  409</span> </div>
-<div class="line"><span class="lineno">  410</span>    ASSERT_TRUE(_player-&gt;UpdateSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1));</div>
-<div class="line"><span class="lineno">  411</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  412</span> </div>
-<div class="line"><span class="lineno">  413</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
-<div class="line"><span class="lineno">  414</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  415</span> </div>
-<div class="line"><span class="lineno">  416</span>    ASSERT_TRUE(_player-&gt;UpdateSkillPro(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1000, 1));</div>
-<div class="line"><span class="lineno">  417</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  418</span> </div>
-<div class="line"><span class="lineno">  419</span>    <span class="comment">// Crossing pure 399 -&gt; 400 via UpdateSkill must not double-apply either.</span></div>
-<div class="line"><span class="lineno">  420</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
-<div class="line"><span class="lineno">  421</span>    ASSERT_TRUE(_player-&gt;UpdateSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1));</div>
-<div class="line"><span class="lineno">  422</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  423</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  384</span>{</div>
+<div class="line"><span class="lineno">  385</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
+<div class="line"><span class="lineno">  386</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  387</span>    ASSERT_EQ(_player-&gt;GetSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 399u);</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  390</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  391</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  392</span> </div>
+<div class="line"><span class="lineno">  393</span>    <span class="comment">// Pure 389 -&gt; 390, effective 399 -&gt; 400 via SetSkill: must activate immediately.</span></div>
+<div class="line"><span class="lineno">  394</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
+<div class="line"><span class="lineno">  395</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>    <span class="comment">// Pure 390 -&gt; 400, effective 400 -&gt; 410: must NOT double-apply.</span></div>
+<div class="line"><span class="lineno">  398</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
+<div class="line"><span class="lineno">  399</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  400</span> </div>
+<div class="line"><span class="lineno">  401</span>    <span class="comment">// Unequip must remove exactly once, back to 0.</span></div>
+<div class="line"><span class="lineno">  402</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  403</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    <span class="comment">// Also verify UpdateSkill and UpdateSkillPro cross effective 399 -&gt; 400 cleanly.</span></div>
+<div class="line"><span class="lineno">  406</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
+<div class="line"><span class="lineno">  407</span>    ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  408</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  409</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>    ASSERT_TRUE(_player-&gt;UpdateSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1));</div>
+<div class="line"><span class="lineno">  412</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 389, 450);</div>
+<div class="line"><span class="lineno">  415</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  416</span> </div>
+<div class="line"><span class="lineno">  417</span>    ASSERT_TRUE(_player-&gt;UpdateSkillPro(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1000, 1));</div>
+<div class="line"><span class="lineno">  418</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>    <span class="comment">// Crossing pure 399 -&gt; 400 via UpdateSkill must not double-apply either.</span></div>
+<div class="line"><span class="lineno">  421</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
+<div class="line"><span class="lineno">  422</span>    ASSERT_TRUE(_player-&gt;UpdateSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 1));</div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  424</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00683">EQUIPMENT_SLOT_FINGER1</a>, <a class="el" href="../../#l00668">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l03188">SKILL_ENCHANTING</a>.</p>
 
@@ -351,23 +352,23 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  520</span>{</div>
-<div class="line"><span class="lineno">  521</span>    <span class="keyword">auto</span> result = std::make_shared&lt;InMemorySkillResultSet&gt;(std::vector&lt;SkillDbRow&gt;{</div>
-<div class="line"><span class="lineno">  522</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0">SKILL_TAILORING</a>, 150, 150 },</div>
-<div class="line"><span class="lineno">  523</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799">SKILL_FIRST_AID</a>, 225, 225 },</div>
-<div class="line"><span class="lineno">  524</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 300, 300 },</div>
-<div class="line"><span class="lineno">  525</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a">SKILL_COOKING</a>, 375, 375 },</div>
-<div class="line"><span class="lineno">  526</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234abe46c67299e4bb199c5df82a4d9e92dd">SKILL_ALCHEMY</a>, 450, 450 }</div>
-<div class="line"><span class="lineno">  527</span>    });</div>
-<div class="line"><span class="lineno">  528</span> </div>
-<div class="line"><span class="lineno">  529</span>    _player-&gt;LoadSkillsForTest(result);</div>
-<div class="line"><span class="lineno">  530</span> </div>
-<div class="line"><span class="lineno">  531</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0">SKILL_TAILORING</a>), 2u);</div>
-<div class="line"><span class="lineno">  532</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799">SKILL_FIRST_AID</a>), 3u);</div>
-<div class="line"><span class="lineno">  533</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 4u);</div>
-<div class="line"><span class="lineno">  534</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a">SKILL_COOKING</a>), 5u);</div>
-<div class="line"><span class="lineno">  535</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234abe46c67299e4bb199c5df82a4d9e92dd">SKILL_ALCHEMY</a>), 6u);</div>
-<div class="line"><span class="lineno">  536</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  521</span>{</div>
+<div class="line"><span class="lineno">  522</span>    <span class="keyword">auto</span> result = std::make_shared&lt;InMemorySkillResultSet&gt;(std::vector&lt;SkillDbRow&gt;{</div>
+<div class="line"><span class="lineno">  523</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0">SKILL_TAILORING</a>, 150, 150 },</div>
+<div class="line"><span class="lineno">  524</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799">SKILL_FIRST_AID</a>, 225, 225 },</div>
+<div class="line"><span class="lineno">  525</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 300, 300 },</div>
+<div class="line"><span class="lineno">  526</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a">SKILL_COOKING</a>, 375, 375 },</div>
+<div class="line"><span class="lineno">  527</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234abe46c67299e4bb199c5df82a4d9e92dd">SKILL_ALCHEMY</a>, 450, 450 }</div>
+<div class="line"><span class="lineno">  528</span>    });</div>
+<div class="line"><span class="lineno">  529</span> </div>
+<div class="line"><span class="lineno">  530</span>    _player-&gt;LoadSkillsForTest(result);</div>
+<div class="line"><span class="lineno">  531</span> </div>
+<div class="line"><span class="lineno">  532</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0">SKILL_TAILORING</a>), 2u);</div>
+<div class="line"><span class="lineno">  533</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799">SKILL_FIRST_AID</a>), 3u);</div>
+<div class="line"><span class="lineno">  534</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>), 4u);</div>
+<div class="line"><span class="lineno">  535</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a">SKILL_COOKING</a>), 5u);</div>
+<div class="line"><span class="lineno">  536</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234abe46c67299e4bb199c5df82a4d9e92dd">SKILL_ALCHEMY</a>), 6u);</div>
+<div class="line"><span class="lineno">  537</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a499c91e15df578da469443aab7a4fa7a">SKILL_COOKING</a></div><div class="ttdeci">@ SKILL_COOKING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3152</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a73b741fb9e2701f5a569984fb8c8cfb0">SKILL_TAILORING</a></div><div class="ttdeci">@ SKILL_TAILORING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3156</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aa22f85f351d3948cdc3cb79fdb326799">SKILL_FIRST_AID</a></div><div class="ttdeci">@ SKILL_FIRST_AID</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3126</div></div>
@@ -402,32 +403,32 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  428</span>{</div>
-<div class="line"><span class="lineno">  429</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
-<div class="line"><span class="lineno">  430</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  431</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  432</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  433</span> </div>
-<div class="line"><span class="lineno">  434</span>    <span class="comment">// Permanent bonus +10 raises effective 390 -&gt; 400.</span></div>
-<div class="line"><span class="lineno">  435</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  436</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  437</span> </div>
-<div class="line"><span class="lineno">  438</span>    <span class="comment">// Losing permanent bonus drops effective 400 -&gt; 390.</span></div>
-<div class="line"><span class="lineno">  439</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, -10, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  440</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>    <span class="comment">// Temporary bonus +10 raises effective 390 -&gt; 400.</span></div>
-<div class="line"><span class="lineno">  443</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  444</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  445</span> </div>
-<div class="line"><span class="lineno">  446</span>    <span class="comment">// Unlearn while pure (390) &lt; 400 &lt;= effective (400): must remove enchant before zeroing skill.</span></div>
-<div class="line"><span class="lineno">  447</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 0, 0, 0);</div>
-<div class="line"><span class="lineno">  448</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  449</span> </div>
-<div class="line"><span class="lineno">  450</span>    <span class="comment">// Unequipping afterward must stay at 0 (no underflow or leak).</span></div>
-<div class="line"><span class="lineno">  451</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  452</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  453</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  429</span>{</div>
+<div class="line"><span class="lineno">  430</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 390, 450);</div>
+<div class="line"><span class="lineno">  431</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* ring = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  432</span>    ASSERT_NE(ring, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  433</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  434</span> </div>
+<div class="line"><span class="lineno">  435</span>    <span class="comment">// Permanent bonus +10 raises effective 390 -&gt; 400.</span></div>
+<div class="line"><span class="lineno">  436</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  437</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  438</span> </div>
+<div class="line"><span class="lineno">  439</span>    <span class="comment">// Losing permanent bonus drops effective 400 -&gt; 390.</span></div>
+<div class="line"><span class="lineno">  440</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, -10, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  441</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  442</span> </div>
+<div class="line"><span class="lineno">  443</span>    <span class="comment">// Temporary bonus +10 raises effective 390 -&gt; 400.</span></div>
+<div class="line"><span class="lineno">  444</span>    _player-&gt;ModifySkillBonus(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 10, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  445</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  446</span> </div>
+<div class="line"><span class="lineno">  447</span>    <span class="comment">// Unlearn while pure (390) &lt; 400 &lt;= effective (400): must remove enchant before zeroing skill.</span></div>
+<div class="line"><span class="lineno">  448</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 0, 0, 0);</div>
+<div class="line"><span class="lineno">  449</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    <span class="comment">// Unequipping afterward must stay at 0 (no underflow or leak).</span></div>
+<div class="line"><span class="lineno">  452</span>    _player-&gt;DestroyItem(<a class="code hl_define" href="../../da/dbf/Player_8h.html#ad3dd8ed856e16139eaa67147d40cf24e">INVENTORY_SLOT_BAG_0</a>, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  453</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  454</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00683">EQUIPMENT_SLOT_FINGER1</a>, <a class="el" href="../../#l00668">INVENTORY_SLOT_BAG_0</a>, and <a class="el" href="../../#l03188">SKILL_ENCHANTING</a>.</p>
 
@@ -458,30 +459,30 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  541</span>{</div>
-<div class="line"><span class="lineno">  542</span>    <a class="code hl_struct" href="../../d4/dc2/structSkillRaceClassInfoEntry.html">SkillRaceClassInfoEntry</a> <span class="keyword">const</span>* orcishForHuman = <a class="code hl_function" href="../../dd/d8d/DBCStores_8cpp.html#a10e6eae9259492fc3d02e034b6538583">GetSkillRaceClassInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
-<div class="line"><span class="lineno">  543</span>    ASSERT_NE(orcishForHuman, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  544</span>    EXPECT_EQ(<a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#a2e3e576d2e15a5033a24dec106b42453">GetSkillRangeType</a>(orcishForHuman), <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169">SKILL_RANGE_LANGUAGE</a>);</div>
-<div class="line"><span class="lineno">  545</span> </div>
-<div class="line"><span class="lineno">  546</span>    <span class="keyword">auto</span> result = std::make_shared&lt;InMemorySkillResultSet&gt;(std::vector&lt;SkillDbRow&gt;{</div>
-<div class="line"><span class="lineno">  547</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>, 1, 300 }</div>
-<div class="line"><span class="lineno">  548</span>    });</div>
-<div class="line"><span class="lineno">  549</span> </div>
-<div class="line"><span class="lineno">  550</span>    _player-&gt;LoadSkillsForTest(result);</div>
-<div class="line"><span class="lineno">  551</span> </div>
-<div class="line"><span class="lineno">  552</span>    EXPECT_EQ(_player-&gt;GetPureSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 300u);</div>
-<div class="line"><span class="lineno">  553</span>    EXPECT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 300u);</div>
-<div class="line"><span class="lineno">  554</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 0u);</div>
-<div class="line"><span class="lineno">  555</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  542</span>{</div>
+<div class="line"><span class="lineno">  543</span>    <a class="code hl_struct" href="../../d4/dc2/structSkillRaceClassInfoEntry.html">SkillRaceClassInfoEntry</a> <span class="keyword">const</span>* orcishForHuman = <a class="code hl_function" href="../../dd/d8d/DBCStores_8cpp.html#a10e6eae9259492fc3d02e034b6538583">GetSkillRaceClassInfo</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a>);</div>
+<div class="line"><span class="lineno">  544</span>    ASSERT_NE(orcishForHuman, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  545</span>    EXPECT_EQ(<a class="code hl_function" href="../../d8/dd8/ObjectMgr_8cpp.html#a2e3e576d2e15a5033a24dec106b42453">GetSkillRangeType</a>(orcishForHuman), <a class="code hl_enumvalue" href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169">SKILL_RANGE_LANGUAGE</a>);</div>
+<div class="line"><span class="lineno">  546</span> </div>
+<div class="line"><span class="lineno">  547</span>    <span class="keyword">auto</span> result = std::make_shared&lt;InMemorySkillResultSet&gt;(std::vector&lt;SkillDbRow&gt;{</div>
+<div class="line"><span class="lineno">  548</span>        { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>, 1, 300 }</div>
+<div class="line"><span class="lineno">  549</span>    });</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>    _player-&gt;LoadSkillsForTest(result);</div>
+<div class="line"><span class="lineno">  552</span> </div>
+<div class="line"><span class="lineno">  553</span>    EXPECT_EQ(_player-&gt;GetPureSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 300u);</div>
+<div class="line"><span class="lineno">  554</span>    EXPECT_EQ(_player-&gt;GetPureMaxSkillValue(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 300u);</div>
+<div class="line"><span class="lineno">  555</span>    EXPECT_EQ(_player-&gt;GetSkillStep(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a>), 0u);</div>
+<div class="line"><span class="lineno">  556</span>}</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a10e6eae9259492fc3d02e034b6538583"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a10e6eae9259492fc3d02e034b6538583">GetSkillRaceClassInfo</a></div><div class="ttdeci">SkillRaceClassInfoEntry const * GetSkillRaceClassInfo(uint32 skill, uint8 race, uint8 class_)</div><div class="ttdef"><b>Definition</b> DBCStores.cpp:983</div></div>
-<div class="ttc" id="aObjectMgr_8cpp_html_a2e3e576d2e15a5033a24dec106b42453"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a2e3e576d2e15a5033a24dec106b42453">GetSkillRangeType</a></div><div class="ttdeci">SkillRangeType GetSkillRangeType(SkillRaceClassInfoEntry const *rcEntry)</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:10488</div></div>
+<div class="ttc" id="aObjectMgr_8cpp_html_a2e3e576d2e15a5033a24dec106b42453"><div class="ttname"><a href="../../d8/dd8/ObjectMgr_8cpp.html#a2e3e576d2e15a5033a24dec106b42453">GetSkillRangeType</a></div><div class="ttdeci">SkillRangeType GetSkillRangeType(SkillRaceClassInfoEntry const *rcEntry)</div><div class="ttdef"><b>Definition</b> ObjectMgr.cpp:10489</div></div>
 <div class="ttc" id="aObjectMgr_8h_html_affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#affa6a379d099508f3a01ff6af8eed1c1a5bdaad82dcbdf2065149c45bc78d8169">SKILL_RANGE_LANGUAGE</a></div><div class="ttdeci">@ SKILL_RANGE_LANGUAGE</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:684</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a86e4e3df7a5142175aa5df522d3346cfa59ec961e807113e366431dfb1b0d5fcc">CLASS_PRIEST</a></div><div class="ttdeci">@ CLASS_PRIEST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:130</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abece64758d84aa91fa2b6bb82123cc80ab70d874fe662deadb3bc53be59d896e7">RACE_HUMAN</a></div><div class="ttdeci">@ RACE_HUMAN</div><div class="ttdef"><b>Definition</b> SharedDefines.h:71</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234a344e3a9c49e1fb20071a408161ec988b">SKILL_LANG_ORCISH</a></div><div class="ttdeci">@ SKILL_LANG_ORCISH</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3118</div></div>
 <div class="ttc" id="astructSkillRaceClassInfoEntry_html"><div class="ttname"><a href="../../d4/dc2/structSkillRaceClassInfoEntry.html">SkillRaceClassInfoEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:1637</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00983">GetSkillRaceClassInfo()</a>, <a class="el" href="../../#l10488">GetSkillRangeType()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l03118">SKILL_LANG_ORCISH</a>, and <a class="el" href="../../#l00684">SKILL_RANGE_LANGUAGE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00130">CLASS_PRIEST</a>, <a class="el" href="../../#l00983">GetSkillRaceClassInfo()</a>, <a class="el" href="../../#l10489">GetSkillRangeType()</a>, <a class="el" href="../../#l00071">RACE_HUMAN</a>, <a class="el" href="../../#l03118">SKILL_LANG_ORCISH</a>, and <a class="el" href="../../#l00684">SKILL_RANGE_LANGUAGE</a>.</p>
 
 </div>
 </div>
@@ -510,45 +511,45 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  478</span>{</div>
-<div class="line"><span class="lineno">  479</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
-<div class="line"><span class="lineno">  480</span> </div>
-<div class="line"><span class="lineno">  481</span>    <span class="comment">// Finger 1 has an unknown enchant ID; Finger 2 has a valid req=400 enchant.</span></div>
-<div class="line"><span class="lineno">  482</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* badRing = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_INVALID_ID);</div>
-<div class="line"><span class="lineno">  483</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* goodRing = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  484</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* weapon = EquipItemWithEnchant(ITEM_TEST_WEAPON, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa559e9d51b0cff8ac6448c07e005a13bd">EQUIPMENT_SLOT_MAINHAND</a>, ENCHANT_RING_STAMINA);</div>
-<div class="line"><span class="lineno">  485</span>    ASSERT_NE(badRing, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  486</span>    ASSERT_NE(goodRing, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  487</span>    ASSERT_NE(weapon, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  488</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  489</span> </div>
-<div class="line"><span class="lineno">  490</span>    <span class="comment">// Crossing 399 -&gt; 400 must skip the invalid enchant on Finger 1 and activate Finger 2 + MainHand.</span></div>
-<div class="line"><span class="lineno">  491</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
-<div class="line"><span class="lineno">  492</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 60.0f);</div>
-<div class="line"><span class="lineno">  493</span> </div>
-<div class="line"><span class="lineno">  494</span>    <span class="comment">// Break Finger 2 while active, drop skill while broken, then repair: must not double-remove or re-apply.</span></div>
-<div class="line"><span class="lineno">  495</span>    _player-&gt;DurabilityPointsLoss(goodRing, 100);</div>
-<div class="line"><span class="lineno">  496</span>    ASSERT_TRUE(goodRing-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65aafded62a4c193fc631a1ed5c72f71">IsBroken</a>());</div>
-<div class="line"><span class="lineno">  497</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
-<div class="line"><span class="lineno">  498</span> </div>
-<div class="line"><span class="lineno">  499</span>    <span class="comment">// Disarm MainHand while active, then drop skill below 400: weapon enchant must still be removed once.</span></div>
-<div class="line"><span class="lineno">  500</span>    _player-&gt;SetFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b">UNIT_FLAG_DISARMED</a>);</div>
-<div class="line"><span class="lineno">  501</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
-<div class="line"><span class="lineno">  502</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  503</span>    _player-&gt;RemoveFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b">UNIT_FLAG_DISARMED</a>);</div>
-<div class="line"><span class="lineno">  504</span> </div>
-<div class="line"><span class="lineno">  505</span>    <span class="comment">// Repair Finger 2 while skill is 399: stays inactive.</span></div>
-<div class="line"><span class="lineno">  506</span>    _player-&gt;DurabilityPointsLoss(goodRing, -100);</div>
-<div class="line"><span class="lineno">  507</span>    ASSERT_FALSE(goodRing-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65aafded62a4c193fc631a1ed5c72f71">IsBroken</a>());</div>
-<div class="line"><span class="lineno">  508</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
-<div class="line"><span class="lineno">  509</span> </div>
-<div class="line"><span class="lineno">  510</span>    <span class="comment">// Break Finger 2 while inactive, raise skill to 400 while broken, then repair: activates once.</span></div>
-<div class="line"><span class="lineno">  511</span>    _player-&gt;DurabilityPointsLoss(goodRing, 100);</div>
-<div class="line"><span class="lineno">  512</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
-<div class="line"><span class="lineno">  513</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f); <span class="comment">// MainHand only</span></div>
-<div class="line"><span class="lineno">  514</span>    _player-&gt;DurabilityPointsLoss(goodRing, -100);</div>
-<div class="line"><span class="lineno">  515</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 60.0f); <span class="comment">// MainHand + repaired Finger 2</span></div>
-<div class="line"><span class="lineno">  516</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  479</span>{</div>
+<div class="line"><span class="lineno">  480</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    <span class="comment">// Finger 1 has an unknown enchant ID; Finger 2 has a valid req=400 enchant.</span></div>
+<div class="line"><span class="lineno">  483</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* badRing = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa39712e341d5a043a281b504c7e2262b9">EQUIPMENT_SLOT_FINGER1</a>, ENCHANT_INVALID_ID);</div>
+<div class="line"><span class="lineno">  484</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* goodRing = EquipItemWithEnchant(ITEM_TEST_RING, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  485</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* weapon = EquipItemWithEnchant(ITEM_TEST_WEAPON, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa559e9d51b0cff8ac6448c07e005a13bd">EQUIPMENT_SLOT_MAINHAND</a>, ENCHANT_RING_STAMINA);</div>
+<div class="line"><span class="lineno">  486</span>    ASSERT_NE(badRing, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_NE(goodRing, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  488</span>    ASSERT_NE(weapon, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  489</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  490</span> </div>
+<div class="line"><span class="lineno">  491</span>    <span class="comment">// Crossing 399 -&gt; 400 must skip the invalid enchant on Finger 1 and activate Finger 2 + MainHand.</span></div>
+<div class="line"><span class="lineno">  492</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
+<div class="line"><span class="lineno">  493</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 60.0f);</div>
+<div class="line"><span class="lineno">  494</span> </div>
+<div class="line"><span class="lineno">  495</span>    <span class="comment">// Break Finger 2 while active, drop skill while broken, then repair: must not double-remove or re-apply.</span></div>
+<div class="line"><span class="lineno">  496</span>    _player-&gt;DurabilityPointsLoss(goodRing, 100);</div>
+<div class="line"><span class="lineno">  497</span>    ASSERT_TRUE(goodRing-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65aafded62a4c193fc631a1ed5c72f71">IsBroken</a>());</div>
+<div class="line"><span class="lineno">  498</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f);</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    <span class="comment">// Disarm MainHand while active, then drop skill below 400: weapon enchant must still be removed once.</span></div>
+<div class="line"><span class="lineno">  501</span>    _player-&gt;SetFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b">UNIT_FLAG_DISARMED</a>);</div>
+<div class="line"><span class="lineno">  502</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 399, 450);</div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  504</span>    _player-&gt;RemoveFlag(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b">UNIT_FLAG_DISARMED</a>);</div>
+<div class="line"><span class="lineno">  505</span> </div>
+<div class="line"><span class="lineno">  506</span>    <span class="comment">// Repair Finger 2 while skill is 399: stays inactive.</span></div>
+<div class="line"><span class="lineno">  507</span>    _player-&gt;DurabilityPointsLoss(goodRing, -100);</div>
+<div class="line"><span class="lineno">  508</span>    ASSERT_FALSE(goodRing-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a65aafded62a4c193fc631a1ed5c72f71">IsBroken</a>());</div>
+<div class="line"><span class="lineno">  509</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 0.0f);</div>
+<div class="line"><span class="lineno">  510</span> </div>
+<div class="line"><span class="lineno">  511</span>    <span class="comment">// Break Finger 2 while inactive, raise skill to 400 while broken, then repair: activates once.</span></div>
+<div class="line"><span class="lineno">  512</span>    _player-&gt;DurabilityPointsLoss(goodRing, 100);</div>
+<div class="line"><span class="lineno">  513</span>    _player-&gt;SetSkill(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#af4541d30ebbff76b1f9f689519789234aeb1f5d58fca5c46b87ad0944191ed916">SKILL_ENCHANTING</a>, 6, 400, 450);</div>
+<div class="line"><span class="lineno">  514</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 30.0f); <span class="comment">// MainHand only</span></div>
+<div class="line"><span class="lineno">  515</span>    _player-&gt;DurabilityPointsLoss(goodRing, -100);</div>
+<div class="line"><span class="lineno">  516</span>    EXPECT_FLOAT_EQ(GetStaminaTotalMod(), 60.0f); <span class="comment">// MainHand + repaired Finger 2</span></div>
+<div class="line"><span class="lineno">  517</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa452d18cf712c55651e9573af053e7b74">EQUIPMENT_SLOT_FINGER2</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_FINGER2</div><div class="ttdef"><b>Definition</b> Player.h:684</div></div>
 <div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa559e9d51b0cff8ac6448c07e005a13bd"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa559e9d51b0cff8ac6448c07e005a13bd">EQUIPMENT_SLOT_MAINHAND</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_MAINHAND</div><div class="ttdef"><b>Definition</b> Player.h:688</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a692ab9362c9a13074521ceebca70e94b">UNIT_FLAG_DISARMED</a></div><div class="ttdeci">@ UNIT_FLAG_DISARMED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:280</div></div>
@@ -590,7 +591,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../de/d15/PlayerSkillsAndEnchantsTest_8cpp.html">PlayerSkillsAndEnchantsTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

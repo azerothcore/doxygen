@@ -118,7 +118,6 @@ $(document).ready(function(){initNavTree('d7/d9d/MasterLootGiveTest_8cpp.html','
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">GroupMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
@@ -129,6 +128,7 @@ $(document).ready(function(){initNavTree('d7/d9d/MasterLootGiveTest_8cpp.html','
 <code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -2757,10 +2757,10 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno"> 1517</span>    EXPECT_EQ(MasterLootPacketCapture::LootOpcodes,</div>
 <div class="line"><span class="lineno"> 1518</span>              (std::vector&lt;uint16&gt;{ <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba2c8e3b6a03fb1b13702e8b03612b24fa">SMSG_LOOT_MASTER_LIST</a>, <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba478fe0e00b19611c06d9d80c9ed01b2f">SMSG_LOOT_RESPONSE</a> }));</div>
 <div class="line"><span class="lineno"> 1519</span>}</div>
-<div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:39</div></div>
+<div class="ttc" id="aIntegrationTestFixture_8h_html_a2ba0fc21bd7fc2eb0be55b83f098c883"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#a2ba0fc21bd7fc2eb0be55b83f098c883">TEST_FACTION_HOSTILE_TO_ALL</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_ALL</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:41</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
-<div class="ttc" id="aclassCreature_html_a0b996fcbb33cdea5a47addc244fdd7eb"><div class="ttname"><a href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">Creature::loot</a></div><div class="ttdeci">Loot loot</div><div class="ttdef"><b>Definition</b> Creature.h:217</div></div>
-<div class="ttc" id="aclassCreature_html_a387cceb07a0dae6ad447de68f2bb67c6"><div class="ttname"><a href="../../db/dd5/classCreature.html#a387cceb07a0dae6ad447de68f2bb67c6">Creature::SetLootRecipient</a></div><div class="ttdeci">void SetLootRecipient(Unit *unit, bool withGroup=true)</div><div class="ttdef"><b>Definition</b> Creature.cpp:1349</div></div>
+<div class="ttc" id="aclassCreature_html_a0b996fcbb33cdea5a47addc244fdd7eb"><div class="ttname"><a href="../../db/dd5/classCreature.html#a0b996fcbb33cdea5a47addc244fdd7eb">Creature::loot</a></div><div class="ttdeci">Loot loot</div><div class="ttdef"><b>Definition</b> Creature.h:223</div></div>
+<div class="ttc" id="aclassCreature_html_a387cceb07a0dae6ad447de68f2bb67c6"><div class="ttname"><a href="../../db/dd5/classCreature.html#a387cceb07a0dae6ad447de68f2bb67c6">Creature::SetLootRecipient</a></div><div class="ttdeci">void SetLootRecipient(Unit *unit, bool withGroup=true)</div><div class="ttdef"><b>Definition</b> Creature.cpp:1353</div></div>
 <div class="ttc" id="aclassMap_html"><div class="ttname"><a href="../../d7/db0/classMap.html">Map</a></div><div class="ttdef"><b>Definition</b> Map.h:174</div></div>
 <div class="ttc" id="aclassMap_html_a1bef904cde2aa309f70873821f164630"><div class="ttname"><a href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">Map::GetObjectsStore</a></div><div class="ttdeci">MapStoredObjectTypesContainer &amp; GetObjectsStore()</div><div class="ttdef"><b>Definition</b> Map.h:387</div></div>
 <div class="ttc" id="aclassTestCreature_html"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html">TestCreature</a></div><div class="ttdef"><b>Definition</b> TestCreature.h:36</div></div>
@@ -2771,7 +2771,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba478fe0e00b19611c06d9d80c9ed01b2f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba478fe0e00b19611c06d9d80c9ed01b2f">SMSG_LOOT_RESPONSE</a></div><div class="ttdeci">@ SMSG_LOOT_RESPONSE</div><div class="ttdef"><b>Definition</b> Opcodes.h:382</div></div>
 <div class="ttc" id="astructPosition_html_afdbf0a257fcd7a48066fd92c4eacae3b"><div class="ttname"><a href="../../d0/df4/structPosition.html#afdbf0a257fcd7a48066fd92c4eacae3b">Position::Relocate</a></div><div class="ttdeci">void Relocate(float x, float y)</div><div class="ttdef"><b>Definition</b> Position.h:77</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00401">Loot::clear()</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00387">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00080">Corpse::loot</a>, <a class="el" href="../../#l00217">Creature::loot</a>, <a class="el" href="../../#l00084">LOOT_CORPSE</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00183">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Remove()</a>, <a class="el" href="../../#l00425">Loot::RemoveLooter()</a>, <a class="el" href="../../#l00096">TestCreature::SetAlive()</a>, <a class="el" href="../../#l00135">Object::SetDynamicFlag()</a>, <a class="el" href="../../#l01349">Creature::SetLootRecipient()</a>, <a class="el" href="../../#l00706">SMSG_LOOT_MASTER_LIST</a>, <a class="el" href="../../#l00382">SMSG_LOOT_RESPONSE</a>, <a class="el" href="../../#l00039">TEST_FACTION_HOSTILE_TO_ALL</a>, and <a class="el" href="../../#l03355">UNIT_DYNFLAG_LOOTABLE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00401">Loot::clear()</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00387">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00080">Corpse::loot</a>, <a class="el" href="../../#l00223">Creature::loot</a>, <a class="el" href="../../#l00084">LOOT_CORPSE</a>, <a class="el" href="../../#l00077">Position::Relocate()</a>, <a class="el" href="../../#l00183">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Remove()</a>, <a class="el" href="../../#l00425">Loot::RemoveLooter()</a>, <a class="el" href="../../#l00096">TestCreature::SetAlive()</a>, <a class="el" href="../../#l00135">Object::SetDynamicFlag()</a>, <a class="el" href="../../#l01353">Creature::SetLootRecipient()</a>, <a class="el" href="../../#l00706">SMSG_LOOT_MASTER_LIST</a>, <a class="el" href="../../#l00382">SMSG_LOOT_RESPONSE</a>, <a class="el" href="../../#l00041">TEST_FACTION_HOSTILE_TO_ALL</a>, and <a class="el" href="../../#l03355">UNIT_DYNFLAG_LOOTABLE</a>.</p>
 
 </div>
 </div>
@@ -3085,7 +3085,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7e401295d0bf4bbcc69a1b7de0c2c765.html">Loot</a></li><li class="navelem"><a class="el" href="../../d7/d9d/MasterLootGiveTest_8cpp.html">MasterLootGiveTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

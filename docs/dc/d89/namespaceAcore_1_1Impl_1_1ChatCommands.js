@@ -39,6 +39,12 @@ var namespaceAcore_1_1Impl_1_1ChatCommands =
     [ "FormatAcoreString", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a496bce28eb0bf0ac4b5e1c54c19193b7", null ],
     [ "GetAcoreString", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a1106e69269315156c6019b7812547ce9", null ],
     [ "GetChar", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#ab72843264c39ce4d9aa3d4d8fbd83fc4", null ],
+    [ "GetEitherText", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#aa020d5afbd65e0c8d870ec825dac9e5d", null ],
+    [ "GetExactSequenceError", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#aa5fffe32f91c2d47753cf9c45c89c446", null ],
+    [ "GetInvalidLinkDataError", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a98e4004e78e64321cde2932f78ab4e40", null ],
+    [ "GetInvalidUtf8Error", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a10533ca970fb3821708a68ef172e6a97", null ],
+    [ "GetInvalidValueError", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a9546628cbe13f103c5d433e426ed4714", null ],
+    [ "GetOrText", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a8616da65db78867302ded02d9147a77d", null ],
     [ "SendErrorMessageToHandler", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#aae4c9556d5cc172144fa280ca820226d", null ],
     [ "tokenize", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#aeca95018e8d551d917cf69e0764ccef7", null ],
     [ "COMMAND_DELIMITER", "dc/d89/namespaceAcore_1_1Impl_1_1ChatCommands.html#a068db55731856ca7770e1b09a4225aa2", null ]

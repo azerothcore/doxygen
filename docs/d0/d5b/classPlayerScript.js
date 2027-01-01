@@ -66,6 +66,7 @@ var classPlayerScript =
     [ "OnPlayerCanBattleFieldPort", "d0/d5b/classPlayerScript.html#a26defaa8b91dfe8c4a7ffc2d1d35abbb", null ],
     [ "OnPlayerCanCastItemCombatSpell", "d0/d5b/classPlayerScript.html#a74460aba44efc99c1bf08f9d7f3ede4e", null ],
     [ "OnPlayerCanCastItemUseSpell", "d0/d5b/classPlayerScript.html#a4526aeac52337568506411cc5d9f7a32", null ],
+    [ "OnPlayerCanConsumeAmmo", "d0/d5b/classPlayerScript.html#adc836968a2ab10dae9997fca0eec4182", null ],
     [ "OnPlayerCanEnterMap", "d0/d5b/classPlayerScript.html#a6babdb76d4eea0956bd811a4cad6f743", null ],
     [ "OnPlayerCanEquipItem", "d0/d5b/classPlayerScript.html#a2ef349f20f0f546e046a5dab47771ac2", null ],
     [ "OnPlayerCanFlyInZone", "d0/d5b/classPlayerScript.html#ae44ab67f5748f8ca8c1c9a87bc38c654", null ],

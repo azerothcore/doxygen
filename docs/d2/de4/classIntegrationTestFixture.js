@@ -2,7 +2,7 @@ var classIntegrationTestFixture =
 [
     [ "CreateTestCreature", "d2/de4/classIntegrationTestFixture.html#a617fd4d9d90187bc2f73d4b3ae7fe2e9", null ],
     [ "CreateTestPlayer", "d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72", null ],
-    [ "EnsureFactionTemplates", "d2/de4/classIntegrationTestFixture.html#a83a02366f7bf6726e14b9f3237e2b545", null ],
+    [ "EnsureFactionTemplates", "d2/de4/classIntegrationTestFixture.html#a53b6584d40c716ba2608a26a80f83803", null ],
     [ "GetTestMap", "d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289", null ],
     [ "GetWorldMock", "d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2", null ],
     [ "SetUp", "d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311", null ],

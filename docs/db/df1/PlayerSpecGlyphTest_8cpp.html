@@ -118,6 +118,7 @@ $(document).ready(function(){initNavTree('db/df1/PlayerSpecGlyphTest_8cpp.html',
 <code>#include &quot;<a class="el" href="../../">QueryCallback.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -156,12 +157,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  147</span>{</div>
-<div class="line"><span class="lineno">  148</span>    Tester-&gt;ActivateSpec(1);</div>
-<div class="line"><span class="lineno">  149</span> </div>
-<div class="line"><span class="lineno">  150</span>    ASSERT_EQ(Tester-&gt;GetActiveSpec(), 1);</div>
-<div class="line"><span class="lineno">  151</span>    EXPECT_THAT(SpellListCapture::Removed, ElementsAre(GlyphSpell(GLYPH_OLD_SPEC)));</div>
-<div class="line"><span class="lineno">  152</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  148</span>{</div>
+<div class="line"><span class="lineno">  149</span>    Tester-&gt;ActivateSpec(1);</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    ASSERT_EQ(Tester-&gt;GetActiveSpec(), 1);</div>
+<div class="line"><span class="lineno">  152</span>    EXPECT_THAT(SpellListCapture::Removed, ElementsAre(GlyphSpell(GLYPH_OLD_SPEC)));</div>
+<div class="line"><span class="lineno">  153</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -190,12 +191,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  155</span>{</div>
-<div class="line"><span class="lineno">  156</span>    Tester-&gt;ActivateSpec(1);</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>    ASSERT_EQ(Tester-&gt;GetActiveSpec(), 1);</div>
-<div class="line"><span class="lineno">  159</span>    EXPECT_THAT(SpellListCapture::Learned, ElementsAre(GlyphSpell(GLYPH_NEW_SPEC)));</div>
-<div class="line"><span class="lineno">  160</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  156</span>{</div>
+<div class="line"><span class="lineno">  157</span>    Tester-&gt;ActivateSpec(1);</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>    ASSERT_EQ(Tester-&gt;GetActiveSpec(), 1);</div>
+<div class="line"><span class="lineno">  160</span>    EXPECT_THAT(SpellListCapture::Learned, ElementsAre(GlyphSpell(GLYPH_NEW_SPEC)));</div>
+<div class="line"><span class="lineno">  161</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -205,7 +206,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../db/df1/PlayerSpecGlyphTest_8cpp.html">PlayerSpecGlyphTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

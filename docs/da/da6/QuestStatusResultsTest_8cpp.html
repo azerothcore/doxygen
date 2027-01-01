@@ -119,6 +119,7 @@ $(document).ready(function(){initNavTree('da/da6/QuestStatusResultsTest_8cpp.htm
 <code>#include &quot;<a class="el" href="../../">QuestPackets.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;memory&gt;</code><br />
@@ -169,21 +170,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  199</span>{</div>
-<div class="line"><span class="lineno">  200</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9484, <span class="stringliteral">&quot;DailyDone&quot;</span>);</div>
-<div class="line"><span class="lineno">  201</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a>, DAILY_QUEST_ID);</div>
-<div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  204</span> </div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa72fab5806837e49527d418f5882930a6">INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</a> });</div>
-<div class="line"><span class="lineno">  206</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
+<div class="line"><span class="lineno">  201</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9484, <span class="stringliteral">&quot;DailyDone&quot;</span>);</div>
+<div class="line"><span class="lineno">  202</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a>, DAILY_QUEST_ID);</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  205</span> </div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa72fab5806837e49527d418f5882930a6">INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</a> });</div>
+<div class="line"><span class="lineno">  207</span>}</div>
 <div class="ttc" id="aQuestDef_8h_html_a198acf8afc6a434e2a7f2d574520e18fa72fab5806837e49527d418f5882930a6"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa72fab5806837e49527d418f5882930a6">INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</a></div><div class="ttdeci">@ INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</div><div class="ttdef"><b>Definition</b> QuestDef.h:60</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a></div><div class="ttdeci">@ PLAYER_FIELD_DAILY_QUESTS_1</div><div class="ttdef"><b>Definition</b> UpdateFields.h:385</div></div>
 <div class="ttc" id="aclassPlayer_html_a518389d20cdf628f73a4ca8db9b5d2fd"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">Player::SatisfyQuestDay</a></div><div class="ttdeci">bool SatisfyQuestDay(Quest const *qInfo, bool msg) const</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1439</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
-<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18602</div></div>
+<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18631</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00060">INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</a>, <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">INVALIDREASON_DAILY_QUEST_COMPLETED_TODAY</a>, <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>.</p>
 
 </div>
 </div>
@@ -212,16 +213,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  209</span>{</div>
-<div class="line"><span class="lineno">  210</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9485, <span class="stringliteral">&quot;DailySilent&quot;</span>);</div>
-<div class="line"><span class="lineno">  211</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a>, DAILY_QUEST_ID);</div>
-<div class="line"><span class="lineno">  212</span> </div>
-<div class="line"><span class="lineno">  213</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  214</span> </div>
-<div class="line"><span class="lineno">  215</span>    EXPECT_TRUE(QuestStatusResultsCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  216</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
+<div class="line"><span class="lineno">  211</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9485, <span class="stringliteral">&quot;DailySilent&quot;</span>);</div>
+<div class="line"><span class="lineno">  212</span>    player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a>, DAILY_QUEST_ID);</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  215</span> </div>
+<div class="line"><span class="lineno">  216</span>    EXPECT_TRUE(QuestStatusResultsCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  217</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>.</p>
 
 </div>
 </div>
@@ -250,20 +251,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  219</span>{</div>
-<div class="line"><span class="lineno">  220</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9486, <span class="stringliteral">&quot;DailyFull&quot;</span>);</div>
-<div class="line"><span class="lineno">  221</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#a9b615cd8e69bf1f12cbee0c8ce784feb">PLAYER_MAX_DAILY_QUESTS</a>; ++i)</div>
-<div class="line"><span class="lineno">  222</span>        player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a> + i, DAILY_QUEST_ID + 1 + i);</div>
-<div class="line"><span class="lineno">  223</span> </div>
-<div class="line"><span class="lineno">  224</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  225</span> </div>
-<div class="line"><span class="lineno">  226</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fab1743dc9f2777d67b8bbfaa440940d94">INVALIDREASON_DAILY_QUESTS_REMAINING</a> });</div>
-<div class="line"><span class="lineno">  227</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  220</span>{</div>
+<div class="line"><span class="lineno">  221</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9486, <span class="stringliteral">&quot;DailyFull&quot;</span>);</div>
+<div class="line"><span class="lineno">  222</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#a9b615cd8e69bf1f12cbee0c8ce784feb">PLAYER_MAX_DAILY_QUESTS</a>; ++i)</div>
+<div class="line"><span class="lineno">  223</span>        player-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1839e5053ba2ed57303c92683b483745">PLAYER_FIELD_DAILY_QUESTS_1</a> + i, DAILY_QUEST_ID + 1 + i);</div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a518389d20cdf628f73a4ca8db9b5d2fd">SatisfyQuestDay</a>(DailyQuest.get(), <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  226</span> </div>
+<div class="line"><span class="lineno">  227</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fab1743dc9f2777d67b8bbfaa440940d94">INVALIDREASON_DAILY_QUESTS_REMAINING</a> });</div>
+<div class="line"><span class="lineno">  228</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aPlayer_8h_html_a9b615cd8e69bf1f12cbee0c8ce784feb"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a9b615cd8e69bf1f12cbee0c8ce784feb">PLAYER_MAX_DAILY_QUESTS</a></div><div class="ttdeci">#define PLAYER_MAX_DAILY_QUESTS</div><div class="ttdef"><b>Definition</b> Player.h:93</div></div>
 <div class="ttc" id="aQuestDef_8h_html_a198acf8afc6a434e2a7f2d574520e18fab1743dc9f2777d67b8bbfaa440940d94"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fab1743dc9f2777d67b8bbfaa440940d94">INVALIDREASON_DAILY_QUESTS_REMAINING</a></div><div class="ttdeci">@ INVALIDREASON_DAILY_QUESTS_REMAINING</div><div class="ttdef"><b>Definition</b> QuestDef.h:58</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00058">INVALIDREASON_DAILY_QUESTS_REMAINING</a>, <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l00093">PLAYER_MAX_DAILY_QUESTS</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00058">INVALIDREASON_DAILY_QUESTS_REMAINING</a>, <a class="el" href="../../#l00385">PLAYER_FIELD_DAILY_QUESTS_1</a>, <a class="el" href="../../#l00093">PLAYER_MAX_DAILY_QUESTS</a>, <a class="el" href="../../#l01439">Player::SatisfyQuestDay()</a>, and <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>.</p>
 
 </div>
 </div>
@@ -292,34 +293,34 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  231</span>{</div>
-<div class="line"><span class="lineno">  232</span>    <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a> group;</div>
-<div class="line"><span class="lineno">  233</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* sharer = CreateTestPlayer(9487, <span class="stringliteral">&quot;QuestSharer&quot;</span>);</div>
-<div class="line"><span class="lineno">  234</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* rewarded = CreateTestPlayer(9488, <span class="stringliteral">&quot;QuestDoneMember&quot;</span>);</div>
-<div class="line"><span class="lineno">  235</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* onQuest = CreateTestPlayer(9489, <span class="stringliteral">&quot;QuestOnMember&quot;</span>);</div>
-<div class="line"><span class="lineno">  236</span> </div>
-<div class="line"><span class="lineno">  237</span>    PutQuestInLog(sharer, SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  238</span>    rewarded-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  239</span>    PutQuestInLog(onQuest, SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  240</span>    sharer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
-<div class="line"><span class="lineno">  241</span>    rewarded-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
-<div class="line"><span class="lineno">  242</span>    onQuest-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac6d1d4c651e4a68556c244233bc4c94f">CMSG_PUSHQUESTTOPARTY</a>, 4);</div>
-<div class="line"><span class="lineno">  245</span>    data &lt;&lt; SHARED_QUEST_ID;</div>
-<div class="line"><span class="lineno">  246</span>    <a class="code hl_class" href="../../df/de5/classWorldPackets_1_1Quest_1_1PushQuestToParty.html">WorldPackets::Quest::PushQuestToParty</a> packet(std::move(data));</div>
-<div class="line"><span class="lineno">  247</span>    packet.Read();</div>
-<div class="line"><span class="lineno">  248</span>    sharer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a40be17eb8fb476542dda128b3a73e848">HandlePushQuestToParty</a>(packet);</div>
-<div class="line"><span class="lineno">  249</span> </div>
-<div class="line"><span class="lineno">  250</span>    EXPECT_EQ(PushResultsAbout(sharer, rewarded), std::vector&lt;uint8&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a03c2b208ccff7ddb48194c798da4230d">QUEST_PARTY_MSG_FINISH_QUEST</a> });</div>
-<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(PushResultsAbout(sharer, onQuest), std::vector&lt;uint8&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a92ac32c022b23307b7a9162f851c73d7">QUEST_PARTY_MSG_HAVE_QUEST</a> });</div>
-<div class="line"><span class="lineno">  252</span>    EXPECT_TRUE(InvalidReasonsSentTo(rewarded).empty());</div>
-<div class="line"><span class="lineno">  253</span>    EXPECT_TRUE(InvalidReasonsSentTo(onQuest).empty());</div>
-<div class="line"><span class="lineno">  254</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  232</span>{</div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_class" href="../../d0/db7/classGroup.html">Group</a> group;</div>
+<div class="line"><span class="lineno">  234</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* sharer = CreateTestPlayer(9487, <span class="stringliteral">&quot;QuestSharer&quot;</span>);</div>
+<div class="line"><span class="lineno">  235</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* rewarded = CreateTestPlayer(9488, <span class="stringliteral">&quot;QuestDoneMember&quot;</span>);</div>
+<div class="line"><span class="lineno">  236</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* onQuest = CreateTestPlayer(9489, <span class="stringliteral">&quot;QuestOnMember&quot;</span>);</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    PutQuestInLog(sharer, SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  239</span>    rewarded-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  240</span>    PutQuestInLog(onQuest, SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  241</span>    sharer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
+<div class="line"><span class="lineno">  242</span>    rewarded-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
+<div class="line"><span class="lineno">  243</span>    onQuest-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">SetGroup</a>(&amp;group, 0);</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> data(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac6d1d4c651e4a68556c244233bc4c94f">CMSG_PUSHQUESTTOPARTY</a>, 4);</div>
+<div class="line"><span class="lineno">  246</span>    data &lt;&lt; SHARED_QUEST_ID;</div>
+<div class="line"><span class="lineno">  247</span>    <a class="code hl_class" href="../../df/de5/classWorldPackets_1_1Quest_1_1PushQuestToParty.html">WorldPackets::Quest::PushQuestToParty</a> packet(std::move(data));</div>
+<div class="line"><span class="lineno">  248</span>    packet.Read();</div>
+<div class="line"><span class="lineno">  249</span>    sharer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>()-&gt;<a class="code hl_function" href="../../d8/d74/classWorldSession.html#a40be17eb8fb476542dda128b3a73e848">HandlePushQuestToParty</a>(packet);</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(PushResultsAbout(sharer, rewarded), std::vector&lt;uint8&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a03c2b208ccff7ddb48194c798da4230d">QUEST_PARTY_MSG_FINISH_QUEST</a> });</div>
+<div class="line"><span class="lineno">  252</span>    EXPECT_EQ(PushResultsAbout(sharer, onQuest), std::vector&lt;uint8&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a92ac32c022b23307b7a9162f851c73d7">QUEST_PARTY_MSG_HAVE_QUEST</a> });</div>
+<div class="line"><span class="lineno">  253</span>    EXPECT_TRUE(InvalidReasonsSentTo(rewarded).empty());</div>
+<div class="line"><span class="lineno">  254</span>    EXPECT_TRUE(InvalidReasonsSentTo(onQuest).empty());</div>
+<div class="line"><span class="lineno">  255</span>}</div>
 <div class="ttc" id="aQuestDef_8h_html_ac0edcb86ea5fca813b3c69e348fe74c0a03c2b208ccff7ddb48194c798da4230d"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a03c2b208ccff7ddb48194c798da4230d">QUEST_PARTY_MSG_FINISH_QUEST</a></div><div class="ttdeci">@ QUEST_PARTY_MSG_FINISH_QUEST</div><div class="ttdef"><b>Definition</b> QuestDef.h:73</div></div>
 <div class="ttc" id="aQuestDef_8h_html_ac0edcb86ea5fca813b3c69e348fe74c0a92ac32c022b23307b7a9162f851c73d7"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#ac0edcb86ea5fca813b3c69e348fe74c0a92ac32c022b23307b7a9162f851c73d7">QUEST_PARTY_MSG_HAVE_QUEST</a></div><div class="ttdeci">@ QUEST_PARTY_MSG_HAVE_QUEST</div><div class="ttdef"><b>Definition</b> QuestDef.h:72</div></div>
 <div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:204</div></div>
-<div class="ttc" id="aclassPlayer_html_a3d21a1c3ab626d3fae7d0c42b06b84be"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">Player::SetGroup</a></div><div class="ttdeci">void SetGroup(Group *group, int8 subgroup=-1)</div><div class="ttdef"><b>Definition</b> Player.cpp:11718</div></div>
+<div class="ttc" id="aclassPlayer_html_a3d21a1c3ab626d3fae7d0c42b06b84be"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">Player::SetGroup</a></div><div class="ttdeci">void SetGroup(Group *group, int8 subgroup=-1)</div><div class="ttdef"><b>Definition</b> Player.cpp:11723</div></div>
 <div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2040</div></div>
 <div class="ttc" id="aclassPlayer_html_a94bb692f4a46545c1a71dfdeabd98aba"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">Player::SetRewardedQuest</a></div><div class="ttdeci">void SetRewardedQuest(uint32 quest_id)</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:958</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
@@ -327,7 +328,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassWorldSession_html_a40be17eb8fb476542dda128b3a73e848"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a40be17eb8fb476542dda128b3a73e848">WorldSession::HandlePushQuestToParty</a></div><div class="ttdeci">void HandlePushQuestToParty(WorldPackets::Quest::PushQuestToParty &amp;packet)</div><div class="ttdef"><b>Definition</b> QuestHandler.cpp:586</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac6d1d4c651e4a68556c244233bc4c94f"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac6d1d4c651e4a68556c244233bc4c94f">CMSG_PUSHQUESTTOPARTY</a></div><div class="ttdeci">@ CMSG_PUSHQUESTTOPARTY</div><div class="ttdef"><b>Definition</b> Opcodes.h:443</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00443">CMSG_PUSHQUESTTOPARTY</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00586">WorldSession::HandlePushQuestToParty()</a>, <a class="el" href="../../#l00073">QUEST_PARTY_MSG_FINISH_QUEST</a>, <a class="el" href="../../#l00072">QUEST_PARTY_MSG_HAVE_QUEST</a>, <a class="el" href="../../#l00130">WorldPackets::Quest::PushQuestToParty::Read()</a>, <a class="el" href="../../#l11718">Player::SetGroup()</a>, and <a class="el" href="../../#l00958">Player::SetRewardedQuest()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00443">CMSG_PUSHQUESTTOPARTY</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00586">WorldSession::HandlePushQuestToParty()</a>, <a class="el" href="../../#l00073">QUEST_PARTY_MSG_FINISH_QUEST</a>, <a class="el" href="../../#l00072">QUEST_PARTY_MSG_HAVE_QUEST</a>, <a class="el" href="../../#l00130">WorldPackets::Quest::PushQuestToParty::Read()</a>, <a class="el" href="../../#l11723">Player::SetGroup()</a>, and <a class="el" href="../../#l00958">Player::SetRewardedQuest()</a>.</p>
 
 </div>
 </div>
@@ -356,14 +357,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  178</span>{</div>
-<div class="line"><span class="lineno">  179</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9482, <span class="stringliteral">&quot;QuestInLog&quot;</span>);</div>
-<div class="line"><span class="lineno">  180</span>    PutQuestInLog(player, SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  181</span> </div>
-<div class="line"><span class="lineno">  182</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa43ddb2705d2b8b1dadf2129725eb8e67">INVALIDREASON_QUEST_ALREADY_ON</a> });</div>
-<div class="line"><span class="lineno">  185</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  179</span>{</div>
+<div class="line"><span class="lineno">  180</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9482, <span class="stringliteral">&quot;QuestInLog&quot;</span>);</div>
+<div class="line"><span class="lineno">  181</span>    PutQuestInLog(player, SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  182</span> </div>
+<div class="line"><span class="lineno">  183</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa43ddb2705d2b8b1dadf2129725eb8e67">INVALIDREASON_QUEST_ALREADY_ON</a> });</div>
+<div class="line"><span class="lineno">  186</span>}</div>
 <div class="ttc" id="aQuestDef_8h_html_a198acf8afc6a434e2a7f2d574520e18fa43ddb2705d2b8b1dadf2129725eb8e67"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa43ddb2705d2b8b1dadf2129725eb8e67">INVALIDREASON_QUEST_ALREADY_ON</a></div><div class="ttdeci">@ INVALIDREASON_QUEST_ALREADY_ON</div><div class="ttdef"><b>Definition</b> QuestDef.h:53</div></div>
 <div class="ttc" id="aclassPlayer_html_acf0f9d07a0043d6fdbd8a4cbde03ab53"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">Player::SatisfyQuestStatus</a></div><div class="ttdeci">bool SatisfyQuestStatus(Quest const *qInfo, bool msg) const</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1284</div></div>
 </div><!-- fragment -->
@@ -396,15 +397,15 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9481, <span class="stringliteral">&quot;QuestRewarded&quot;</span>);</div>
-<div class="line"><span class="lineno">  169</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  170</span>    ASSERT_EQ(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">GetQuestStatus</a>(SHARED_QUEST_ID), <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a8aa7be8f8f2585bb49ad2e1d33a65d3c">QUEST_STATUS_REWARDED</a>);</div>
-<div class="line"><span class="lineno">  171</span> </div>
-<div class="line"><span class="lineno">  172</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa735af6aa74fb2160ba3c44d1609adad6">INVALIDREASON_QUEST_ALREADY_DONE</a> });</div>
-<div class="line"><span class="lineno">  175</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  168</span>{</div>
+<div class="line"><span class="lineno">  169</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9481, <span class="stringliteral">&quot;QuestRewarded&quot;</span>);</div>
+<div class="line"><span class="lineno">  170</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  171</span>    ASSERT_EQ(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">GetQuestStatus</a>(SHARED_QUEST_ID), <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a8aa7be8f8f2585bb49ad2e1d33a65d3c">QUEST_STATUS_REWARDED</a>);</div>
+<div class="line"><span class="lineno">  172</span> </div>
+<div class="line"><span class="lineno">  173</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>    EXPECT_EQ(InvalidReasonsSentTo(player), std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa735af6aa74fb2160ba3c44d1609adad6">INVALIDREASON_QUEST_ALREADY_DONE</a> });</div>
+<div class="line"><span class="lineno">  176</span>}</div>
 <div class="ttc" id="aQuestDef_8h_html_a198acf8afc6a434e2a7f2d574520e18fa735af6aa74fb2160ba3c44d1609adad6"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#a198acf8afc6a434e2a7f2d574520e18fa735af6aa74fb2160ba3c44d1609adad6">INVALIDREASON_QUEST_ALREADY_DONE</a></div><div class="ttdeci">@ INVALIDREASON_QUEST_ALREADY_DONE</div><div class="ttdef"><b>Definition</b> QuestDef.h:51</div></div>
 <div class="ttc" id="aQuestDef_8h_html_abfc87d39d69176ad25e800fb4aa6f0d8a8aa7be8f8f2585bb49ad2e1d33a65d3c"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a8aa7be8f8f2585bb49ad2e1d33a65d3c">QUEST_STATUS_REWARDED</a></div><div class="ttdeci">@ QUEST_STATUS_REWARDED</div><div class="ttdef"><b>Definition</b> QuestDef.h:106</div></div>
 <div class="ttc" id="aclassPlayer_html_ab98c62b0161d702e4219c8277f8f5349"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#ab98c62b0161d702e4219c8277f8f5349">Player::GetQuestStatus</a></div><div class="ttdeci">QuestStatus GetQuestStatus(uint32 quest_id) const</div><div class="ttdef"><b>Definition</b> PlayerQuest.cpp:1620</div></div>
@@ -438,14 +439,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
-<div class="line"><span class="lineno">  189</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9483, <span class="stringliteral">&quot;QuestSilent&quot;</span>);</div>
-<div class="line"><span class="lineno">  190</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
-<div class="line"><span class="lineno">  191</span> </div>
-<div class="line"><span class="lineno">  192</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>    EXPECT_TRUE(QuestStatusResultsCapture::Sent.empty());</div>
-<div class="line"><span class="lineno">  195</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>{</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9483, <span class="stringliteral">&quot;QuestSilent&quot;</span>);</div>
+<div class="line"><span class="lineno">  191</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a94bb692f4a46545c1a71dfdeabd98aba">SetRewardedQuest</a>(SHARED_QUEST_ID);</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>    EXPECT_FALSE(player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#acf0f9d07a0043d6fdbd8a4cbde03ab53">SatisfyQuestStatus</a>(SharedQuest.get(), <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_TRUE(QuestStatusResultsCapture::Sent.empty());</div>
+<div class="line"><span class="lineno">  196</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l01284">Player::SatisfyQuestStatus()</a>, and <a class="el" href="../../#l00958">Player::SetRewardedQuest()</a>.</p>
 
@@ -457,7 +458,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_9866721590646587eefd18ee795b893a.html">Quests</a></li><li class="navelem"><a class="el" href="../../da/da6/QuestStatusResultsTest_8cpp.html">QuestStatusResultsTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

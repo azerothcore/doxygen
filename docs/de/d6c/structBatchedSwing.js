@@ -8,5 +8,5 @@ var structBatchedSwing =
     [ "SittingVictim", "de/d6c/structBatchedSwing.html#a122248ec45bb2b5d915e1cb3313bfbb8", null ],
     [ "SwingTime", "de/d6c/structBatchedSwing.html#a47b645f993fc500120c78e5431deaa8f", null ],
     [ "VictimGuid", "de/d6c/structBatchedSwing.html#a7f4a1655a21fab1fd294f29626550e47", null ],
-    [ "Weapon", "de/d6c/structBatchedSwing.html#a90793df67cc8a12d16145ee3c1cabd1b", null ]
+    [ "Weapon", "de/d6c/structBatchedSwing.html#a599ee07c0c32aea79304206520e97f3c", null ]
 ];

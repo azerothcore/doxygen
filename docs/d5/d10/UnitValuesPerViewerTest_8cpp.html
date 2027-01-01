@@ -115,7 +115,6 @@ $(document).ready(function(){initNavTree('d5/d10/UnitValuesPerViewerTest_8cpp.ht
 <code>#include &quot;<a class="el" href="../../">CreatureData.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Group.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
@@ -134,6 +133,7 @@ $(document).ready(function(){initNavTree('d5/d10/UnitValuesPerViewerTest_8cpp.ht
 <code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
@@ -234,9 +234,9 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
 <div class="ttc" id="aclassUnit_html_a583128ebadd5d683f501396a2b4e24c9"><div class="ttname"><a href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">Unit::SetCharmerGUID</a></div><div class="ttdeci">void SetCharmerGUID(ObjectGuid owner)</div><div class="ttdef"><b>Definition</b> Unit.h:757</div></div>
-<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18602</div></div>
+<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18631</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00614">Object::ClearUpdateMask()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00359">PLAYER_FIELD_COINAGE</a>, <a class="el" href="../../#l00187">PLAYER_QUEST_LOG_1_2</a>, <a class="el" href="../../#l00341">PLAYER_SKILL_INFO_1_1</a>, <a class="el" href="../../#l00757">Unit::SetCharmerGUID()</a>, <a class="el" href="../../#l00721">Object::SetInt32Value()</a>, <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00162">UNIT_FIELD_ATTACK_POWER</a>, and <a class="el" href="../../#l00170">UNIT_FIELD_POWER_COST_MODIFIER</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00614">Object::ClearUpdateMask()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00359">PLAYER_FIELD_COINAGE</a>, <a class="el" href="../../#l00187">PLAYER_QUEST_LOG_1_2</a>, <a class="el" href="../../#l00341">PLAYER_SKILL_INFO_1_1</a>, <a class="el" href="../../#l00757">Unit::SetCharmerGUID()</a>, <a class="el" href="../../#l00721">Object::SetInt32Value()</a>, <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00162">UNIT_FIELD_ATTACK_POWER</a>, and <a class="el" href="../../#l00170">UNIT_FIELD_POWER_COST_MODIFIER</a>.</p>
 
 </div>
 </div>
@@ -545,9 +545,9 @@ Functions</h2></td></tr>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9ace8ffd9bfed5b347f0090c309ebf3c6a"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ace8ffd9bfed5b347f0090c309ebf3c6a">CONFIG_ALLOW_TWO_SIDE_INTERACTION_GROUP</a></div><div class="ttdeci">@ CONFIG_ALLOW_TWO_SIDE_INTERACTION_GROUP</div><div class="ttdef"><b>Definition</b> WorldConfig.h:37</div></div>
 <div class="ttc" id="aclassGroup_html"><div class="ttname"><a href="../../d0/db7/classGroup.html">Group</a></div><div class="ttdef"><b>Definition</b> Group.h:204</div></div>
 <div class="ttc" id="aclassObject_html_a0a29933a2da73d788a130f971511f2f5"><div class="ttname"><a href="../../d8/d4b/classObject.html#a0a29933a2da73d788a130f971511f2f5">Object::SetByteValue</a></div><div class="ttdeci">void SetByteValue(uint16 index, uint8 offset, uint8 value)</div><div class="ttdef"><b>Definition</b> Object.cpp:847</div></div>
-<div class="ttc" id="aclassPlayer_html_a3d21a1c3ab626d3fae7d0c42b06b84be"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">Player::SetGroup</a></div><div class="ttdeci">void SetGroup(Group *group, int8 subgroup=-1)</div><div class="ttdef"><b>Definition</b> Player.cpp:11718</div></div>
+<div class="ttc" id="aclassPlayer_html_a3d21a1c3ab626d3fae7d0c42b06b84be"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a3d21a1c3ab626d3fae7d0c42b06b84be">Player::SetGroup</a></div><div class="ttdeci">void SetGroup(Group *group, int8 subgroup=-1)</div><div class="ttdef"><b>Definition</b> Player.cpp:11723</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00037">CONFIG_ALLOW_TWO_SIDE_INTERACTION_GROUP</a>, <a class="el" href="../../#l00073">FORM_CAT</a>, <a class="el" href="../../#l00847">Object::SetByteValue()</a>, <a class="el" href="../../#l11718">Player::SetGroup()</a>, <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00130">SHEATH_STATE_MELEE</a>, <a class="el" href="../../#l00141">UNIT_BYTE2_FLAG_FFA_PVP</a>, <a class="el" href="../../#l00139">UNIT_BYTE2_FLAG_PVP</a>, <a class="el" href="../../#l00142">UNIT_BYTE2_FLAG_SANCTUARY</a>, <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>, <a class="el" href="../../#l00115">UNIT_FIELD_FACTIONTEMPLATE</a>, and <a class="el" href="../../#l00096">UNIT_FIELD_HEALTH</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00037">CONFIG_ALLOW_TWO_SIDE_INTERACTION_GROUP</a>, <a class="el" href="../../#l00073">FORM_CAT</a>, <a class="el" href="../../#l00847">Object::SetByteValue()</a>, <a class="el" href="../../#l11723">Player::SetGroup()</a>, <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00130">SHEATH_STATE_MELEE</a>, <a class="el" href="../../#l00141">UNIT_BYTE2_FLAG_FFA_PVP</a>, <a class="el" href="../../#l00139">UNIT_BYTE2_FLAG_PVP</a>, <a class="el" href="../../#l00142">UNIT_BYTE2_FLAG_SANCTUARY</a>, <a class="el" href="../../#l00161">UNIT_FIELD_BYTES_2</a>, <a class="el" href="../../#l00115">UNIT_FIELD_FACTIONTEMPLATE</a>, and <a class="el" href="../../#l00096">UNIT_FIELD_HEALTH</a>.</p>
 
 </div>
 </div>
@@ -603,9 +603,9 @@ Functions</h2></td></tr>
 <div class="ttc" id="aSharedDefines_8h_html_a6d2f7a5452237dadf8fd3aed70f44039a078ce2ed96955f66628c22f925dc16c0"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a6d2f7a5452237dadf8fd3aed70f44039a078ce2ed96955f66628c22f925dc16c0">UNIT_DYNFLAG_SPECIALINFO</a></div><div class="ttdeci">@ UNIT_DYNFLAG_SPECIALINFO</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3359</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a6d2f7a5452237dadf8fd3aed70f44039a0d49a1984bca491e07dc726a7b2b53fe"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a6d2f7a5452237dadf8fd3aed70f44039a0d49a1984bca491e07dc726a7b2b53fe">UNIT_DYNFLAG_DEAD</a></div><div class="ttdeci">@ UNIT_DYNFLAG_DEAD</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3360</div></div>
 <div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:342</div></div>
-<div class="ttc" id="aclassUnit_html_a51d433dde350cd94d7c3c43e30ca997f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a51d433dde350cd94d7c3c43e30ca997f">Unit::AddAura</a></div><div class="ttdeci">Aura * AddAura(uint32 spellId, Unit *target)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16137</div></div>
+<div class="ttc" id="aclassUnit_html_a51d433dde350cd94d7c3c43e30ca997f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a51d433dde350cd94d7c3c43e30ca997f">Unit::AddAura</a></div><div class="ttdeci">Aura * AddAura(uint32 spellId, Unit *target)</div><div class="ttdef"><b>Definition</b> Unit.cpp:16166</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l16137">Unit::AddAura()</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l03360">UNIT_DYNFLAG_DEAD</a>, and <a class="el" href="../../#l03359">UNIT_DYNFLAG_SPECIALINFO</a>.</p>
+<p class="reference">References <a class="el" href="../../#l16166">Unit::AddAura()</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l03360">UNIT_DYNFLAG_DEAD</a>, and <a class="el" href="../../#l03359">UNIT_DYNFLAG_SPECIALINFO</a>.</p>
 
 </div>
 </div>
@@ -669,7 +669,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassObject_html_a52b6867d32c2cddc6ce57754e24c3275"><div class="ttname"><a href="../../d8/d4b/classObject.html#a52b6867d32c2cddc6ce57754e24c3275">Object::RemoveFieldNotifyFlag</a></div><div class="ttdeci">void RemoveFieldNotifyFlag(uint16 flag)</div><div class="ttdef"><b>Definition</b> Object.h:206</div></div>
 <div class="ttc" id="aclassObject_html_adacf40e17c0582b835dde700d4f36aa5"><div class="ttname"><a href="../../d8/d4b/classObject.html#adacf40e17c0582b835dde700d4f36aa5">Object::SetFieldNotifyFlag</a></div><div class="ttdeci">void SetFieldNotifyFlag(uint16 flag)</div><div class="ttdef"><b>Definition</b> Object.h:205</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00614">Object::ClearUpdateMask()</a>, <a class="el" href="../../#l00186">PLAYER_QUEST_LOG_1_1</a>, <a class="el" href="../../#l00206">Object::RemoveFieldNotifyFlag()</a>, <a class="el" href="../../#l00205">Object::SetFieldNotifyFlag()</a>, <a class="el" href="../../#l11718">Player::SetGroup()</a>, <a class="el" href="../../#l18602">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00033">UF_FLAG_PARTY_MEMBER</a>, and <a class="el" href="../../#l00097">UNIT_FIELD_POWER1</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00614">Object::ClearUpdateMask()</a>, <a class="el" href="../../#l00186">PLAYER_QUEST_LOG_1_1</a>, <a class="el" href="../../#l00206">Object::RemoveFieldNotifyFlag()</a>, <a class="el" href="../../#l00205">Object::SetFieldNotifyFlag()</a>, <a class="el" href="../../#l11723">Player::SetGroup()</a>, <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00033">UF_FLAG_PARTY_MEMBER</a>, and <a class="el" href="../../#l00097">UNIT_FIELD_POWER1</a>.</p>
 
 </div>
 </div>
@@ -893,7 +893,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  350</span>    EXPECT_FALSE(toBystander.contains(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a05da8be3ad8267ee4eff91b7a647286b">UNIT_FIELD_MINDAMAGE</a>));</div>
 <div class="line"><span class="lineno">  351</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l16137">Unit::AddAura()</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l00136">UNIT_DYNAMIC_FLAGS</a>, <a class="el" href="../../#l03359">UNIT_DYNFLAG_SPECIALINFO</a>, and <a class="el" href="../../#l00127">UNIT_FIELD_MINDAMAGE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l16166">Unit::AddAura()</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, <a class="el" href="../../#l00136">UNIT_DYNAMIC_FLAGS</a>, <a class="el" href="../../#l03359">UNIT_DYNFLAG_SPECIALINFO</a>, and <a class="el" href="../../#l00127">UNIT_FIELD_MINDAMAGE</a>.</p>
 
 </div>
 </div>
@@ -1025,7 +1025,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../d5/d10/UnitValuesPerViewerTest_8cpp.html">UnitValuesPerViewerTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -113,6 +113,7 @@ $(document).ready(function(){initNavTree('dd/d94/ControlledMoverValidationTest_8
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">Battleground.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">BattlegroundMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">PlayerMovementMgr.h</a>&quot;</code><br />
@@ -176,19 +177,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  255</span>{</div>
-<div class="line"><span class="lineno">  256</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, NearbyPos);</div>
-<div class="line"><span class="lineno">  257</span> </div>
-<div class="line"><span class="lineno">  258</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
-<div class="line"><span class="lineno">  259</span> </div>
-<div class="line"><span class="lineno">  260</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  261</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  262</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), NearbyPos.GetPositionX());</div>
-<div class="line"><span class="lineno">  263</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionY(), NearbyPos.GetPositionY());</div>
-<div class="line"><span class="lineno">  264</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), NearbyPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  265</span>    ASSERT_EQ(Victim-&gt;SentPackets().size(), 1u);</div>
-<div class="line"><span class="lineno">  266</span>    EXPECT_EQ(Victim-&gt;SentPackets()[0].GetOpcode(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
-<div class="line"><span class="lineno">  267</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  256</span>{</div>
+<div class="line"><span class="lineno">  257</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, NearbyPos);</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
+<div class="line"><span class="lineno">  260</span> </div>
+<div class="line"><span class="lineno">  261</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  262</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  263</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), NearbyPos.GetPositionX());</div>
+<div class="line"><span class="lineno">  264</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionY(), NearbyPos.GetPositionY());</div>
+<div class="line"><span class="lineno">  265</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), NearbyPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  266</span>    ASSERT_EQ(Victim-&gt;SentPackets().size(), 1u);</div>
+<div class="line"><span class="lineno">  267</span>    EXPECT_EQ(Victim-&gt;SentPackets()[0].GetOpcode(), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  268</span>}</div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a></div><div class="ttdeci">@ MSG_MOVE_HEARTBEAT</div><div class="ttdef"><b>Definition</b> Opcodes.h:268</div></div>
 </div><!-- fragment -->
@@ -221,18 +222,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  212</span>{</div>
-<div class="line"><span class="lineno">  213</span>    Victim-&gt;GetMovementMgr().SetFallInformation(0, StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  214</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2ba1d0cdd0aefa218ae63e89844751c">MSG_MOVE_FALL_LAND</a>, Victim, UnderMapPos, 10000);</div>
-<div class="line"><span class="lineno">  215</span> </div>
-<div class="line"><span class="lineno">  216</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  219</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  220</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  222</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
-<div class="line"><span class="lineno">  223</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  213</span>{</div>
+<div class="line"><span class="lineno">  214</span>    Victim-&gt;GetMovementMgr().SetFallInformation(0, StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  215</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2ba1d0cdd0aefa218ae63e89844751c">MSG_MOVE_FALL_LAND</a>, Victim, UnderMapPos, 10000);</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  220</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  221</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  223</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
+<div class="line"><span class="lineno">  224</span>}</div>
 <div class="ttc" id="aPlayer_8h_html_a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a></div><div class="ttdeci">@ PLAYER_FLAGS_IS_OUT_OF_BOUNDS</div><div class="ttdef"><b>Definition</b> Player.h:483</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baa2ba1d0cdd0aefa218ae63e89844751c"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa2ba1d0cdd0aefa218ae63e89844751c">MSG_MOVE_FALL_LAND</a></div><div class="ttdeci">@ MSG_MOVE_FALL_LAND</div><div class="ttdef"><b>Definition</b> Opcodes.h:231</div></div>
 </div><!-- fragment -->
@@ -265,19 +266,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  196</span>{</div>
-<div class="line"><span class="lineno">  197</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, UnderMapPos);</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  202</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  203</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), StartPos.GetPositionX());</div>
-<div class="line"><span class="lineno">  205</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionY(), StartPos.GetPositionY());</div>
-<div class="line"><span class="lineno">  206</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  207</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
-<div class="line"><span class="lineno">  208</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
+<div class="line"><span class="lineno">  198</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, UnderMapPos);</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    Controller-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
+<div class="line"><span class="lineno">  201</span> </div>
+<div class="line"><span class="lineno">  202</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  203</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  204</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
+<div class="line"><span class="lineno">  205</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionX(), StartPos.GetPositionX());</div>
+<div class="line"><span class="lineno">  206</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionY(), StartPos.GetPositionY());</div>
+<div class="line"><span class="lineno">  207</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  208</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
+<div class="line"><span class="lineno">  209</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>, and <a class="el" href="../../#l00483">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>.</p>
 
@@ -308,17 +309,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  241</span>{</div>
-<div class="line"><span class="lineno">  242</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildAckPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9f4c7e602212dbcbd44e1d82bb104c77">CMSG_MOVE_KNOCK_BACK_ACK</a>, Victim, 1, UnderMapPos);</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>    Controller-&gt;GetSession()-&gt;HandleMoveKnockBackAck(packet);</div>
-<div class="line"><span class="lineno">  245</span> </div>
-<div class="line"><span class="lineno">  246</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  247</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  248</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
-<div class="line"><span class="lineno">  249</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  250</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
-<div class="line"><span class="lineno">  251</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  242</span>{</div>
+<div class="line"><span class="lineno">  243</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildAckPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9f4c7e602212dbcbd44e1d82bb104c77">CMSG_MOVE_KNOCK_BACK_ACK</a>, Victim, 1, UnderMapPos);</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>    Controller-&gt;GetSession()-&gt;HandleMoveKnockBackAck(packet);</div>
+<div class="line"><span class="lineno">  246</span> </div>
+<div class="line"><span class="lineno">  247</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  248</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  249</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
+<div class="line"><span class="lineno">  250</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  251</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
+<div class="line"><span class="lineno">  252</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9f4c7e602212dbcbd44e1d82bb104c77"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9f4c7e602212dbcbd44e1d82bb104c77">CMSG_MOVE_KNOCK_BACK_ACK</a></div><div class="ttdeci">@ CMSG_MOVE_KNOCK_BACK_ACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:270</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00270">CMSG_MOVE_KNOCK_BACK_ACK</a>, and <a class="el" href="../../#l00483">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>.</p>
@@ -350,17 +351,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  227</span>{</div>
-<div class="line"><span class="lineno">  228</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildAckPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa6e8a6d428b9585d0cb85d5fd8bef7a1">CMSG_FORCE_MOVE_ROOT_ACK</a>, Victim, 1, UnderMapPos);</div>
-<div class="line"><span class="lineno">  229</span> </div>
-<div class="line"><span class="lineno">  230</span>    Controller-&gt;GetSession()-&gt;HandleMoveRootAck(packet);</div>
-<div class="line"><span class="lineno">  231</span> </div>
-<div class="line"><span class="lineno">  232</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  233</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  234</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
-<div class="line"><span class="lineno">  235</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
-<div class="line"><span class="lineno">  237</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  228</span>{</div>
+<div class="line"><span class="lineno">  229</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildAckPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa6e8a6d428b9585d0cb85d5fd8bef7a1">CMSG_FORCE_MOVE_ROOT_ACK</a>, Victim, 1, UnderMapPos);</div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>    Controller-&gt;GetSession()-&gt;HandleMoveRootAck(packet);</div>
+<div class="line"><span class="lineno">  232</span> </div>
+<div class="line"><span class="lineno">  233</span>    EXPECT_TRUE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  234</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  235</span>    EXPECT_FALSE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
+<div class="line"><span class="lineno">  236</span>    EXPECT_FLOAT_EQ(Victim-&gt;GetPositionZ(), StartPos.GetPositionZ());</div>
+<div class="line"><span class="lineno">  237</span>    EXPECT_TRUE(Victim-&gt;SentPackets().empty());</div>
+<div class="line"><span class="lineno">  238</span>}</div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baa6e8a6d428b9585d0cb85d5fd8bef7a1"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa6e8a6d428b9585d0cb85d5fd8bef7a1">CMSG_FORCE_MOVE_ROOT_ACK</a></div><div class="ttdeci">@ CMSG_FORCE_MOVE_ROOT_ACK</div><div class="ttdef"><b>Definition</b> Opcodes.h:263</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00263">CMSG_FORCE_MOVE_ROOT_ACK</a>, and <a class="el" href="../../#l00483">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>.</p>
@@ -392,16 +393,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  271</span>{</div>
-<div class="line"><span class="lineno">  272</span>    Victim-&gt;SetMover(Victim);</div>
-<div class="line"><span class="lineno">  273</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, UnderMapPos);</div>
-<div class="line"><span class="lineno">  274</span> </div>
-<div class="line"><span class="lineno">  275</span>    Victim-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
-<div class="line"><span class="lineno">  276</span> </div>
-<div class="line"><span class="lineno">  277</span>    EXPECT_FALSE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  278</span>    EXPECT_EQ(Victim-&gt;GetHealth(), 0u);</div>
-<div class="line"><span class="lineno">  279</span>    EXPECT_TRUE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
-<div class="line"><span class="lineno">  280</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  272</span>{</div>
+<div class="line"><span class="lineno">  273</span>    Victim-&gt;SetMover(Victim);</div>
+<div class="line"><span class="lineno">  274</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> packet = BuildMovePacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, Victim, UnderMapPos);</div>
+<div class="line"><span class="lineno">  275</span> </div>
+<div class="line"><span class="lineno">  276</span>    Victim-&gt;GetSession()-&gt;HandleMovementOpcodes(packet);</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    EXPECT_FALSE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  279</span>    EXPECT_EQ(Victim-&gt;GetHealth(), 0u);</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_TRUE(Victim-&gt;HasPlayerFlag(<a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a3ff501fa2c348b8887c3e9eac3ab7dcda75e9eb6779326cc091b249095ec088de">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>));</div>
+<div class="line"><span class="lineno">  281</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>, and <a class="el" href="../../#l00483">PLAYER_FLAGS_IS_OUT_OF_BOUNDS</a>.</p>
 
@@ -432,22 +433,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  285</span>{</div>
-<div class="line"><span class="lineno">  286</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> top = StartPos;</div>
-<div class="line"><span class="lineno">  287</span>    top.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 100.0f;</div>
-<div class="line"><span class="lineno">  288</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> slope = StartPos;</div>
-<div class="line"><span class="lineno">  289</span>    slope.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 71.0f;</div>
-<div class="line"><span class="lineno">  290</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> bottom = StartPos;</div>
-<div class="line"><span class="lineno">  291</span>    bottom.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 70.0f;</div>
-<div class="line"><span class="lineno">  292</span> </div>
-<div class="line"><span class="lineno">  293</span>    Victim-&gt;GetMovementMgr().UpdateFallInformationIfNeed(MakeMovementInfo(Victim, top, 16), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
-<div class="line"><span class="lineno">  294</span>    std::this_thread::sleep_for(std::chrono::milliseconds(1500));   <span class="comment">// the walk, long enough for a fall that hurts</span></div>
-<div class="line"><span class="lineno">  295</span>    Victim-&gt;GetMovementMgr().UpdateFallInformationIfNeed(MakeMovementInfo(Victim, slope, 33), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
-<div class="line"><span class="lineno">  296</span> </div>
-<div class="line"><span class="lineno">  297</span>    Victim-&gt;GetMovementMgr().HandleFall(MakeMovementInfo(Victim, bottom, 300));</div>
-<div class="line"><span class="lineno">  298</span> </div>
-<div class="line"><span class="lineno">  299</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  300</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  286</span>{</div>
+<div class="line"><span class="lineno">  287</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> top = StartPos;</div>
+<div class="line"><span class="lineno">  288</span>    top.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 100.0f;</div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> slope = StartPos;</div>
+<div class="line"><span class="lineno">  290</span>    slope.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 71.0f;</div>
+<div class="line"><span class="lineno">  291</span>    <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a> bottom = StartPos;</div>
+<div class="line"><span class="lineno">  292</span>    bottom.<a class="code hl_variable" href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">m_positionZ</a> = 70.0f;</div>
+<div class="line"><span class="lineno">  293</span> </div>
+<div class="line"><span class="lineno">  294</span>    Victim-&gt;GetMovementMgr().UpdateFallInformationIfNeed(MakeMovementInfo(Victim, top, 16), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  295</span>    std::this_thread::sleep_for(std::chrono::milliseconds(1500));   <span class="comment">// the walk, long enough for a fall that hurts</span></div>
+<div class="line"><span class="lineno">  296</span>    Victim-&gt;GetMovementMgr().UpdateFallInformationIfNeed(MakeMovementInfo(Victim, slope, 33), <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  297</span> </div>
+<div class="line"><span class="lineno">  298</span>    Victim-&gt;GetMovementMgr().HandleFall(MakeMovementInfo(Victim, bottom, 300));</div>
+<div class="line"><span class="lineno">  299</span> </div>
+<div class="line"><span class="lineno">  300</span>    EXPECT_EQ(Victim-&gt;GetHealth(), VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  301</span>}</div>
 <div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
 <div class="ttc" id="astructPosition_html_a0d2305604dd27c15fd2d969f18c15b3e"><div class="ttname"><a href="../../d0/df4/structPosition.html#a0d2305604dd27c15fd2d969f18c15b3e">Position::m_positionZ</a></div><div class="ttdeci">float m_positionZ</div><div class="ttdef"><b>Definition</b> Position.h:57</div></div>
 </div><!-- fragment -->
@@ -480,24 +481,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  304</span>{</div>
-<div class="line"><span class="lineno">  305</span>    UnderMapTrackingBattleground bg;</div>
-<div class="line"><span class="lineno">  306</span>    bg.SetBgTypeID(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>);</div>
-<div class="line"><span class="lineno">  307</span>    bg.SetInstanceID(TEST_BG_INSTANCE_ID);</div>
-<div class="line"><span class="lineno">  308</span>    bg.SetBgMap(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d4/d93/classBattlegroundMap.html">BattlegroundMap</a>*<span class="keyword">&gt;</span>(GetTestMap()));</div>
-<div class="line"><span class="lineno">  309</span>    <a class="code hl_define" href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a>-&gt;AddBattleground(&amp;bg);</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>    Victim-&gt;SetBattlegroundId(TEST_BG_INSTANCE_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  312</span> </div>
-<div class="line"><span class="lineno">  313</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(Victim, UnderMapPos);</div>
-<div class="line"><span class="lineno">  314</span>    Controller-&gt;GetSession()-&gt;HandleMoverRelocation(mi, Victim);</div>
-<div class="line"><span class="lineno">  315</span> </div>
-<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(bg.HandledPlayer, Victim);</div>
-<div class="line"><span class="lineno">  317</span> </div>
-<div class="line"><span class="lineno">  318</span>    Victim-&gt;SetBattlegroundId(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a8748942e38a5e4140daf8e10cb08f0c7">BATTLEGROUND_TYPE_NONE</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5">TEAM_NEUTRAL</a>);</div>
-<div class="line"><span class="lineno">  319</span>    bg.SetBgMap(<span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  320</span>    <a class="code hl_define" href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a>-&gt;RemoveBattleground(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>, TEST_BG_INSTANCE_ID);</div>
-<div class="line"><span class="lineno">  321</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  305</span>{</div>
+<div class="line"><span class="lineno">  306</span>    UnderMapTrackingBattleground bg;</div>
+<div class="line"><span class="lineno">  307</span>    bg.SetBgTypeID(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>);</div>
+<div class="line"><span class="lineno">  308</span>    bg.SetInstanceID(TEST_BG_INSTANCE_ID);</div>
+<div class="line"><span class="lineno">  309</span>    bg.SetBgMap(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d4/d93/classBattlegroundMap.html">BattlegroundMap</a>*<span class="keyword">&gt;</span>(GetTestMap()));</div>
+<div class="line"><span class="lineno">  310</span>    <a class="code hl_define" href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a>-&gt;AddBattleground(&amp;bg);</div>
+<div class="line"><span class="lineno">  311</span> </div>
+<div class="line"><span class="lineno">  312</span>    Victim-&gt;SetBattlegroundId(TEST_BG_INSTANCE_ID, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(Victim, UnderMapPos);</div>
+<div class="line"><span class="lineno">  315</span>    Controller-&gt;GetSession()-&gt;HandleMoverRelocation(mi, Victim);</div>
+<div class="line"><span class="lineno">  316</span> </div>
+<div class="line"><span class="lineno">  317</span>    EXPECT_EQ(bg.HandledPlayer, Victim);</div>
+<div class="line"><span class="lineno">  318</span> </div>
+<div class="line"><span class="lineno">  319</span>    Victim-&gt;SetBattlegroundId(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a8748942e38a5e4140daf8e10cb08f0c7">BATTLEGROUND_TYPE_NONE</a>, 0, <span class="keyword">false</span>, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a1d009932a5dde84d818f627cfcfe3fe5">TEAM_NEUTRAL</a>);</div>
+<div class="line"><span class="lineno">  320</span>    bg.SetBgMap(<span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  321</span>    <a class="code hl_define" href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a>-&gt;RemoveBattleground(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a>, TEST_BG_INSTANCE_ID);</div>
+<div class="line"><span class="lineno">  322</span>}</div>
 <div class="ttc" id="aBattlegroundMgr_8h_html_abe50926a988d0fff4ee6ba0358c6b278"><div class="ttname"><a href="../../dd/d3a/BattlegroundMgr_8h.html#abe50926a988d0fff4ee6ba0358c6b278">sBattlegroundMgr</a></div><div class="ttdeci">#define sBattlegroundMgr</div><div class="ttdef"><b>Definition</b> BattlegroundMgr.h:206</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a35deca0cfa55a395a03288d6124dcd6e">BATTLEGROUND_BE</a></div><div class="ttdeci">@ BATTLEGROUND_BE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3742</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aaef9ddb244c12d22800aee24c3b637a2a8748942e38a5e4140daf8e10cb08f0c7"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aaef9ddb244c12d22800aee24c3b637a2a8748942e38a5e4140daf8e10cb08f0c7">BATTLEGROUND_TYPE_NONE</a></div><div class="ttdeci">@ BATTLEGROUND_TYPE_NONE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:3737</div></div>
@@ -535,27 +536,27 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  325</span>{</div>
-<div class="line"><span class="lineno">  326</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(Victim, UnderMapPos);</div>
-<div class="line"><span class="lineno">  327</span>    Controller-&gt;GetSession()-&gt;HandleMoverRelocation(mi, Victim);</div>
-<div class="line"><span class="lineno">  328</span> </div>
-<div class="line"><span class="lineno">  329</span>    EXPECT_FALSE(Victim-&gt;IsAlive());</div>
-<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(Victim-&gt;GetHealth(), 0u);</div>
-<div class="line"><span class="lineno">  331</span> </div>
-<div class="line"><span class="lineno">  332</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> envDamageAmount = 0;</div>
-<div class="line"><span class="lineno">  333</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>&amp; pkt : Victim-&gt;SentPackets())</div>
-<div class="line"><span class="lineno">  334</span>    {</div>
-<div class="line"><span class="lineno">  335</span>        <span class="keywordflow">if</span> (pkt.GetOpcode() != <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa76dabb24a5dca4bbc6af28e8f06a2d6">SMSG_ENVIRONMENTAL_DAMAGE_LOG</a>)</div>
-<div class="line"><span class="lineno">  336</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  337</span> </div>
-<div class="line"><span class="lineno">  338</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> copy = pkt;</div>
-<div class="line"><span class="lineno">  339</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> victimGuid;</div>
-<div class="line"><span class="lineno">  340</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> type = 0;</div>
-<div class="line"><span class="lineno">  341</span>        copy &gt;&gt; victimGuid &gt;&gt; type &gt;&gt; envDamageAmount;</div>
-<div class="line"><span class="lineno">  342</span>    }</div>
-<div class="line"><span class="lineno">  343</span> </div>
-<div class="line"><span class="lineno">  344</span>    EXPECT_EQ(envDamageAmount, VICTIM_MAX_HEALTH);</div>
-<div class="line"><span class="lineno">  345</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  326</span>{</div>
+<div class="line"><span class="lineno">  327</span>    <a class="code hl_struct" href="../../d2/dd1/structMovementInfo.html">MovementInfo</a> mi = MakeMovementInfo(Victim, UnderMapPos);</div>
+<div class="line"><span class="lineno">  328</span>    Controller-&gt;GetSession()-&gt;HandleMoverRelocation(mi, Victim);</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    EXPECT_FALSE(Victim-&gt;IsAlive());</div>
+<div class="line"><span class="lineno">  331</span>    EXPECT_EQ(Victim-&gt;GetHealth(), 0u);</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> envDamageAmount = 0;</div>
+<div class="line"><span class="lineno">  334</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> <span class="keyword">const</span>&amp; pkt : Victim-&gt;SentPackets())</div>
+<div class="line"><span class="lineno">  335</span>    {</div>
+<div class="line"><span class="lineno">  336</span>        <span class="keywordflow">if</span> (pkt.GetOpcode() != <a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baa76dabb24a5dca4bbc6af28e8f06a2d6">SMSG_ENVIRONMENTAL_DAMAGE_LOG</a>)</div>
+<div class="line"><span class="lineno">  337</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  338</span> </div>
+<div class="line"><span class="lineno">  339</span>        <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> copy = pkt;</div>
+<div class="line"><span class="lineno">  340</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> victimGuid;</div>
+<div class="line"><span class="lineno">  341</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> type = 0;</div>
+<div class="line"><span class="lineno">  342</span>        copy &gt;&gt; victimGuid &gt;&gt; type &gt;&gt; envDamageAmount;</div>
+<div class="line"><span class="lineno">  343</span>    }</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    EXPECT_EQ(envDamageAmount, VICTIM_MAX_HEALTH);</div>
+<div class="line"><span class="lineno">  346</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
@@ -571,7 +572,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_8f096f42f179db04da5af9aebd0ca7a7.html">Movement</a></li><li class="navelem"><a class="el" href="../../dd/d94/ControlledMoverValidationTest_8cpp.html">ControlledMoverValidationTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

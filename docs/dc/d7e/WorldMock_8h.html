@@ -112,11 +112,14 @@ $(document).ready(function(){initNavTree('dc/d7e/WorldMock_8h.html','../../'); i
   <div class="headertitle"><div class="title">WorldMock.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">ArenaSpectator.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">Common.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Duration.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IWorld.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Optional.h</a>&quot;</code><br />
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
+<code>#include &lt;ctime&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -129,8 +132,8 @@ Classes</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:abb65cb085124c346fd32ac4b92f0baa9" id="r_abb65cb085124c346fd32ac4b92f0baa9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7e/WorldMock_8h.html#abb65cb085124c346fd32ac4b92f0baa9">AddScripts</a> ()</td></tr>
 <tr class="separator:abb65cb085124c346fd32ac4b92f0baa9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae331e5f712c6536521d765a53b7fff94" id="r_ae331e5f712c6536521d765a53b7fff94"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7e/WorldMock_8h.html#ae331e5f712c6536521d765a53b7fff94">AnyRate</a> ()</td></tr>
-<tr class="separator:ae331e5f712c6536521d765a53b7fff94"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb0ace9dcde6630e83b5686130b9b003" id="r_adb0ace9dcde6630e83b5686130b9b003"><td class="memItemLeft" align="right" valign="top">::testing::Matcher&lt; <a class="el" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9">ServerConfigs</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7e/WorldMock_8h.html#adb0ace9dcde6630e83b5686130b9b003">AnyRate</a> ()</td></tr>
+<tr class="separator:adb0ace9dcde6630e83b5686130b9b003"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="abb65cb085124c346fd32ac4b92f0baa9" name="abb65cb085124c346fd32ac4b92f0baa9"></a>
@@ -155,44 +158,36 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   30</span>{}</div>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>{}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00195">main()</a>.</p>
 
 </div>
 </div>
-<a id="ae331e5f712c6536521d765a53b7fff94" name="ae331e5f712c6536521d765a53b7fff94"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae331e5f712c6536521d765a53b7fff94">&#9670;&#160;</a></span>AnyRate()</h2>
+<a id="adb0ace9dcde6630e83b5686130b9b003" name="adb0ace9dcde6630e83b5686130b9b003"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb0ace9dcde6630e83b5686130b9b003">&#9670;&#160;</a></span>AnyRate()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">auto AnyRate </td>
+          <td class="memname">::testing::Matcher&lt; <a class="el" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9">ServerConfigs</a> &gt; AnyRate </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 <p>Matches every RATE_* option; they form one contiguous block in ServerConfigs. ON_CALL uses the last match, so set it after a getFloatConfig(_) default. </p>
-<div class="fragment"><div class="line"><span class="lineno">   35</span>{</div>
-<div class="line"><span class="lineno">   36</span>    return ::testing::AllOf(::testing::Ge(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a8bdee348b397c9fbaa19c38d23814cb2">RATE_HEALTH</a>), ::testing::Le(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6d2c4cc301b01dd9562645e94aa0817c">RATE_MISS_CHANCE_MULTIPLIER_TARGET_PLAYER</a>));</div>
-<div class="line"><span class="lineno">   37</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   22</span>{</div>
+<div class="line"><span class="lineno">   23</span>    return ::testing::AllOf(::testing::Ge(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a8bdee348b397c9fbaa19c38d23814cb2">RATE_HEALTH</a>), ::testing::Le(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6d2c4cc301b01dd9562645e94aa0817c">RATE_MISS_CHANCE_MULTIPLIER_TARGET_PLAYER</a>));</div>
+<div class="line"><span class="lineno">   24</span>}</div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a6d2c4cc301b01dd9562645e94aa0817c"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6d2c4cc301b01dd9562645e94aa0817c">RATE_MISS_CHANCE_MULTIPLIER_TARGET_PLAYER</a></div><div class="ttdeci">@ RATE_MISS_CHANCE_MULTIPLIER_TARGET_PLAYER</div><div class="ttdef"><b>Definition</b> WorldConfig.h:518</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a8bdee348b397c9fbaa19c38d23814cb2"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a8bdee348b397c9fbaa19c38d23814cb2">RATE_HEALTH</a></div><div class="ttdeci">@ RATE_HEALTH</div><div class="ttdef"><b>Definition</b> WorldConfig.h:413</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00413">RATE_HEALTH</a>, and <a class="el" href="../../#l00518">RATE_MISS_CHANCE_MULTIPLIER_TARGET_PLAYER</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00044">IntegrationTestFixture::SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>.</p>
 
 </div>
 </div>
@@ -202,7 +197,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_d35b7636bdd4a8db0bf316c0b0a1358d.html">mocks</a></li><li class="navelem"><a class="el" href="../../dc/d7e/WorldMock_8h.html">WorldMock.h</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

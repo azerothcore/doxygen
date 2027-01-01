@@ -5,6 +5,7 @@ var group__u2w =
     [ "WorldSession.h", "da/d53/WorldSession_8h.html", null ],
     [ "WorldSocketMgr.h", "d9/d74/WorldSocketMgr_8h.html", null ],
     [ "lfg", "de/d72/namespacelfg.html", null ],
+    [ "rbac", "dc/d36/namespacerbac.html", null ],
     [ "WorldPackets", "d1/df6/namespaceWorldPackets.html", null ],
     [ "OpcodeHandler", "da/d15/classOpcodeHandler.html", [
       [ "OpcodeHandler", "d2/dec/group__u2w.html#gad7dc8101b537abe699b18ae8de444a81", null ],

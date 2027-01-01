@@ -205,6 +205,8 @@ var SmartScriptMgr_8h =
       [ "SMART_ACTION_SET_GOSSIP_MENU", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca0648799618d3abbc91efb35721e31254", null ],
       [ "SMART_ACTION_SUMMON_GAMEOBJECT_GROUP", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcad03c959080e5b54a651937725bfb366e", null ],
       [ "SMART_ACTION_INC_DATA", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebca1f083a9145cbeb2a9c9bff11bc8fb76d", null ],
+      [ "SMART_ACTION_SET_WORLD_STATE_CONDITION", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcac3c0089bf9b4f979da92d53f28121652", null ],
+      [ "SMART_ACTION_SET_INTERACTION_PAUSE", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcab6fe03c0c6072f0a07430e451e0566bb", null ],
       [ "SMART_ACTION_AC_END", "d1/dc3/SmartScriptMgr_8h.html#a7b5604e647b8ac28cc6a4a64deceeebcaacf291aa22d320776664fc49e057aae6", null ]
     ] ],
     [ "SMART_EVENT", "d1/dc3/SmartScriptMgr_8h.html#a8e5d5aa0dedbff31bb70e7955ad5bf97", [

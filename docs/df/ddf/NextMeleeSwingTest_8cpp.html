@@ -114,7 +114,8 @@ $(document).ready(function(){initNavTree('df/ddf/NextMeleeSwingTest_8cpp.html','
 
 <p>Spells that go out with the next main hand swing.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Pet.h</a>&quot;</code><br />
@@ -200,25 +201,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  456</span>{</div>
-<div class="line"><span class="lineno">  457</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, 100);</div>
-<div class="line"><span class="lineno">  458</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
-<div class="line"><span class="lineno">  459</span> </div>
-<div class="line"><span class="lineno">  460</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> withDamage = 0;</div>
-<div class="line"><span class="lineno">  461</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
-<div class="line"><span class="lineno">  462</span>    {</div>
-<div class="line"><span class="lineno">  463</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get());</div>
-<div class="line"><span class="lineno">  464</span>        EXPECT_TRUE(swing.AfterSpellGo);</div>
-<div class="line"><span class="lineno">  465</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  466</span>        EXPECT_EQ(swing.Victim, Victim-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  467</span>        EXPECT_TRUE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
-<div class="line"><span class="lineno">  468</span>        EXPECT_FALSE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a94d8882488a6e4c8b7c0fa69404dd203">HITINFO_NO_FLOATING_TEXT</a>);</div>
-<div class="line"><span class="lineno">  469</span>        <span class="keywordflow">if</span> (swing.Damage)</div>
-<div class="line"><span class="lineno">  470</span>            ++withDamage;</div>
-<div class="line"><span class="lineno">  471</span>    }</div>
-<div class="line"><span class="lineno">  472</span> </div>
-<div class="line"><span class="lineno">  473</span>    EXPECT_GT(withDamage, SWINGS / 2);</div>
-<div class="line"><span class="lineno">  474</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  457</span>{</div>
+<div class="line"><span class="lineno">  458</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, 100);</div>
+<div class="line"><span class="lineno">  459</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
+<div class="line"><span class="lineno">  460</span> </div>
+<div class="line"><span class="lineno">  461</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> withDamage = 0;</div>
+<div class="line"><span class="lineno">  462</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
+<div class="line"><span class="lineno">  463</span>    {</div>
+<div class="line"><span class="lineno">  464</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get());</div>
+<div class="line"><span class="lineno">  465</span>        EXPECT_TRUE(swing.AfterSpellGo);</div>
+<div class="line"><span class="lineno">  466</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  467</span>        EXPECT_EQ(swing.Victim, Victim-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  468</span>        EXPECT_TRUE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
+<div class="line"><span class="lineno">  469</span>        EXPECT_FALSE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a94d8882488a6e4c8b7c0fa69404dd203">HITINFO_NO_FLOATING_TEXT</a>);</div>
+<div class="line"><span class="lineno">  470</span>        <span class="keywordflow">if</span> (swing.Damage)</div>
+<div class="line"><span class="lineno">  471</span>            ++withDamage;</div>
+<div class="line"><span class="lineno">  472</span>    }</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    EXPECT_GT(withDamage, SWINGS / 2);</div>
+<div class="line"><span class="lineno">  475</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a></div><div class="ttdeci">@ SPELL_ATTR0_ON_NEXT_SWING</div><div class="ttdef"><b>Definition</b> SharedDefines.h:380</div></div>
 <div class="ttc" id="aSpellAuraDefines_8h_html_a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a></div><div class="ttdeci">@ SPELL_AURA_MOD_HIT_CHANCE</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:136</div></div>
@@ -254,21 +255,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  756</span>{</div>
-<div class="line"><span class="lineno">  757</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* charmed = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  758</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">SetCharmerGUID</a>(Attacker-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  759</span>    ASSERT_TRUE(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  760</span> </div>
-<div class="line"><span class="lineno">  761</span>    EXPECT_EQ(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  762</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  763</span> </div>
-<div class="line"><span class="lineno">  764</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  765</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
-<div class="line"><span class="lineno">  766</span>    EXPECT_EQ(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  767</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  768</span>    EXPECT_NE(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  769</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">SetCharmerGUID</a>(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  770</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  757</span>{</div>
+<div class="line"><span class="lineno">  758</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* charmed = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  759</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">SetCharmerGUID</a>(Attacker-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  760</span>    ASSERT_TRUE(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  761</span> </div>
+<div class="line"><span class="lineno">  762</span>    EXPECT_EQ(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  763</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  764</span> </div>
+<div class="line"><span class="lineno">  765</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  766</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
+<div class="line"><span class="lineno">  767</span>    EXPECT_EQ(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  768</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  769</span>    EXPECT_NE(charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  770</span>    charmed-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">SetCharmerGUID</a>(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  771</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a></div><div class="ttdeci">@ SPELL_CAST_OK</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1126</div></div>
 <div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a></div><div class="ttdeci">@ REACT_DEFENSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:605</div></div>
 <div class="ttc" id="aUnit_8h_html_ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a></div><div class="ttdeci">@ CURRENT_MELEE_SPELL</div><div class="ttdef"><b>Definition</b> Unit.h:593</div></div>
@@ -277,13 +278,13 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassSpellHistory_html_a7ab55e84e85608d8bab4cb2db72bff22"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">SpellHistory::ResetAllCooldowns</a></div><div class="ttdeci">void ResetAllCooldowns()</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:677</div></div>
 <div class="ttc" id="aclassUnit_html_a583128ebadd5d683f501396a2b4e24c9"><div class="ttname"><a href="../../df/dd9/classUnit.html#a583128ebadd5d683f501396a2b4e24c9">Unit::SetCharmerGUID</a></div><div class="ttdeci">void SetCharmerGUID(ObjectGuid owner)</div><div class="ttdef"><b>Definition</b> Unit.h:757</div></div>
 <div class="ttc" id="aclassUnit_html_a66f99d0d7cdf9c7013788fe6265a5c3b"><div class="ttname"><a href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">Unit::GetCharmInfo</a></div><div class="ttdeci">CharmInfo * GetCharmInfo()</div><div class="ttdef"><b>Definition</b> Unit.h:1364</div></div>
-<div class="ttc" id="aclassUnit_html_a8d910c36ac5d61171ee5ddaeb696292c"><div class="ttname"><a href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Unit::Attack</a></div><div class="ttdeci">bool Attack(Unit *victim, bool meleeAttack)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7922</div></div>
+<div class="ttc" id="aclassUnit_html_a8d910c36ac5d61171ee5ddaeb696292c"><div class="ttname"><a href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Unit::Attack</a></div><div class="ttdeci">bool Attack(Unit *victim, bool meleeAttack)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7951</div></div>
 <div class="ttc" id="aclassUnit_html_aa3ca95f7a14041f562ed69c3994afdfc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">Unit::CastSpell</a></div><div class="ttdeci">SpellCastResult CastSpell(SpellCastTargets const &amp;targets, SpellInfo const *spellInfo, CustomSpellValues const *value, TriggerCastFlags triggerFlags=TRIGGERED_NONE, Item *castItem=nullptr, AuraEffect const *triggeredByAura=nullptr, ObjectGuid originalCaster=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> Unit.cpp:1635</div></div>
 <div class="ttc" id="aclassUnit_html_acaa5d00da85e4b9ffb9835b539dfbc42"><div class="ttname"><a href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">Unit::GetSpellHistory</a></div><div class="ttdeci">SpellHistory * GetSpellHistory()</div><div class="ttdef"><b>Definition</b> Unit.h:1420</div></div>
 <div class="ttc" id="aclassUnit_html_affc5148f2c60051706b4e85a29eb4d45"><div class="ttname"><a href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">Unit::GetCurrentSpell</a></div><div class="ttdeci">Spell * GetCurrentSpell(CurrentSpellTypes spellType) const</div><div class="ttdef"><b>Definition</b> Unit.h:1657</div></div>
 <div class="ttc" id="astructCharmInfo_html_aeb43c19961bd58b4e2ad114f2d4b5aa2"><div class="ttname"><a href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">CharmInfo::SetIsCommandAttack</a></div><div class="ttdeci">void SetIsCommandAttack(bool val)</div><div class="ttdef"><b>Definition</b> CharmInfo.cpp:274</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l01420">Unit::GetSpellHistory()</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00757">Unit::SetCharmerGUID()</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, and <a class="el" href="../../#l01126">SPELL_CAST_OK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l01420">Unit::GetSpellHistory()</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00757">Unit::SetCharmerGUID()</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, and <a class="el" href="../../#l01126">SPELL_CAST_OK</a>.</p>
 
 </div>
 </div>
@@ -312,31 +313,31 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  713</span>{</div>
-<div class="line"><span class="lineno">  714</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  715</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  716</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  717</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  718</span>    EXPECT_EQ(SwingCapture::SpellGos, 0u);</div>
-<div class="line"><span class="lineno">  719</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0ea9e5be3e6a7cdb95dc073b845e341f">InterruptSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>);</div>
-<div class="line"><span class="lineno">  720</span>    SwingCapture::SpellStarts = 0;</div>
-<div class="line"><span class="lineno">  721</span> </div>
-<div class="line"><span class="lineno">  722</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">SetReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
-<div class="line"><span class="lineno">  723</span>    pet-&gt;<a class="code hl_function" href="../../df/d14/classPet.html#ab9c3c5e18aa1585b489fc2d5983284f6">CastWhenWillAvailable</a>(NEXT_SWING_SPELL_ID, Victim, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  724</span>    pet-&gt;<a class="code hl_function" href="../../df/d14/classPet.html#ac3613c8f36c300e05778b9a91ba28911">Update</a>(100);</div>
-<div class="line"><span class="lineno">  725</span> </div>
-<div class="line"><span class="lineno">  726</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);</div>
-<div class="line"><span class="lineno">  727</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  728</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>(), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  729</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  714</span>{</div>
+<div class="line"><span class="lineno">  715</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  716</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  717</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  718</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  719</span>    EXPECT_EQ(SwingCapture::SpellGos, 0u);</div>
+<div class="line"><span class="lineno">  720</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a0ea9e5be3e6a7cdb95dc073b845e341f">InterruptSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>);</div>
+<div class="line"><span class="lineno">  721</span>    SwingCapture::SpellStarts = 0;</div>
+<div class="line"><span class="lineno">  722</span> </div>
+<div class="line"><span class="lineno">  723</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">SetReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
+<div class="line"><span class="lineno">  724</span>    pet-&gt;<a class="code hl_function" href="../../df/d14/classPet.html#ab9c3c5e18aa1585b489fc2d5983284f6">CastWhenWillAvailable</a>(NEXT_SWING_SPELL_ID, Victim, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  725</span>    pet-&gt;<a class="code hl_function" href="../../df/d14/classPet.html#ac3613c8f36c300e05778b9a91ba28911">Update</a>(100);</div>
+<div class="line"><span class="lineno">  726</span> </div>
+<div class="line"><span class="lineno">  727</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);</div>
+<div class="line"><span class="lineno">  728</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  729</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">GetVictim</a>(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  730</span>}</div>
 <div class="ttc" id="aUnit_8h_html_a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a></div><div class="ttdeci">@ REACT_PASSIVE</div><div class="ttdef"><b>Definition</b> Unit.h:604</div></div>
-<div class="ttc" id="aclassCreature_html_acb27b2a3a09a2a9c520fba6ba2c69c4e"><div class="ttname"><a href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">Creature::SetReactState</a></div><div class="ttdeci">void SetReactState(ReactStates state)</div><div class="ttdoc">A creature can have 3 ReactStates : Agressive, Passive, Neutral.</div><div class="ttdef"><b>Definition</b> Creature.cpp:1157</div></div>
-<div class="ttc" id="aclassPet_html_ab9c3c5e18aa1585b489fc2d5983284f6"><div class="ttname"><a href="../../df/d14/classPet.html#ab9c3c5e18aa1585b489fc2d5983284f6">Pet::CastWhenWillAvailable</a></div><div class="ttdeci">void CastWhenWillAvailable(uint32 spellid, Unit *spellTarget, ObjectGuid oldTarget, bool spellIsPositive=false)</div><div class="ttdef"><b>Definition</b> Pet.cpp:2372</div></div>
+<div class="ttc" id="aclassCreature_html_acb27b2a3a09a2a9c520fba6ba2c69c4e"><div class="ttname"><a href="../../db/dd5/classCreature.html#acb27b2a3a09a2a9c520fba6ba2c69c4e">Creature::SetReactState</a></div><div class="ttdeci">void SetReactState(ReactStates state)</div><div class="ttdoc">A creature can have 3 ReactStates : Agressive, Passive, Neutral.</div><div class="ttdef"><b>Definition</b> Creature.cpp:1161</div></div>
+<div class="ttc" id="aclassPet_html_ab9c3c5e18aa1585b489fc2d5983284f6"><div class="ttname"><a href="../../df/d14/classPet.html#ab9c3c5e18aa1585b489fc2d5983284f6">Pet::CastWhenWillAvailable</a></div><div class="ttdeci">void CastWhenWillAvailable(uint32 spellid, Unit *spellTarget, ObjectGuid oldTarget, bool spellIsPositive=false)</div><div class="ttdef"><b>Definition</b> Pet.cpp:2373</div></div>
 <div class="ttc" id="aclassPet_html_ac3613c8f36c300e05778b9a91ba28911"><div class="ttname"><a href="../../df/d14/classPet.html#ac3613c8f36c300e05778b9a91ba28911">Pet::Update</a></div><div class="ttdeci">void Update(uint32 diff) override</div><div class="ttdef"><b>Definition</b> Pet.cpp:688</div></div>
 <div class="ttc" id="aclassUnit_html_a0ea9e5be3e6a7cdb95dc073b845e341f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a0ea9e5be3e6a7cdb95dc073b845e341f">Unit::InterruptSpell</a></div><div class="ttdeci">void InterruptSpell(CurrentSpellTypes spellType, bool withDelayed=true, bool withInstant=true, bool bySelf=false, bool withBatched=true)</div><div class="ttdef"><b>Definition</b> Unit.cpp:4685</div></div>
 <div class="ttc" id="aclassUnit_html_aae09d03a474ea5517d671e64dc393739"><div class="ttname"><a href="../../df/dd9/classUnit.html#aae09d03a474ea5517d671e64dc393739">Unit::GetVictim</a></div><div class="ttdeci">Unit * GetVictim() const</div><div class="ttdef"><b>Definition</b> Unit.h:944</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l02372">Pet::CastWhenWillAvailable()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00944">Unit::GetVictim()</a>, <a class="el" href="../../#l04685">Unit::InterruptSpell()</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, <a class="el" href="../../#l01157">Creature::SetReactState()</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, and <a class="el" href="../../#l00688">Pet::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l02373">Pet::CastWhenWillAvailable()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l00944">Unit::GetVictim()</a>, <a class="el" href="../../#l04685">Unit::InterruptSpell()</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, <a class="el" href="../../#l01161">Creature::SetReactState()</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, and <a class="el" href="../../#l00688">Pet::Update()</a>.</p>
 
 </div>
 </div>
@@ -365,25 +366,25 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  774</span>{</div>
-<div class="line"><span class="lineno">  775</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
-<div class="line"><span class="lineno">  776</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> targets;</div>
-<div class="line"><span class="lineno">  777</span>    targets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(Bystander);</div>
-<div class="line"><span class="lineno">  778</span>    EXPECT_EQ((<span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(Attacker, spell.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>))-&gt;prepare(&amp;targets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  779</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  780</span> </div>
-<div class="line"><span class="lineno">  781</span>    Attacker-&gt;AttackerStateUpdate(Victim);</div>
-<div class="line"><span class="lineno">  782</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
-<div class="line"><span class="lineno">  783</span>    EXPECT_EQ(SwingCapture::Swings.front().Victim, Victim-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  784</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, 0u);</div>
-<div class="line"><span class="lineno">  785</span> </div>
-<div class="line"><span class="lineno">  786</span>    Attacker-&gt;InterruptNonMeleeSpells(<span class="keyword">true</span>);                <span class="comment">// clears the finished spell, as the next update does</span></div>
-<div class="line"><span class="lineno">  787</span>    EXPECT_EQ(QueueAndSwing(spell.get()).MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  788</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  775</span>{</div>
+<div class="line"><span class="lineno">  776</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
+<div class="line"><span class="lineno">  777</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> targets;</div>
+<div class="line"><span class="lineno">  778</span>    targets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(Bystander);</div>
+<div class="line"><span class="lineno">  779</span>    EXPECT_EQ((<span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(Attacker, spell.get(), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>))-&gt;prepare(&amp;targets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  780</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  781</span> </div>
+<div class="line"><span class="lineno">  782</span>    Attacker-&gt;AttackerStateUpdate(Victim);</div>
+<div class="line"><span class="lineno">  783</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
+<div class="line"><span class="lineno">  784</span>    EXPECT_EQ(SwingCapture::Swings.front().Victim, Victim-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  785</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, 0u);</div>
+<div class="line"><span class="lineno">  786</span> </div>
+<div class="line"><span class="lineno">  787</span>    Attacker-&gt;InterruptNonMeleeSpells(<span class="keyword">true</span>);                <span class="comment">// clears the finished spell, as the next update does</span></div>
+<div class="line"><span class="lineno">  788</span>    EXPECT_EQ(QueueAndSwing(spell.get()).MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  789</span>}</div>
 <div class="ttc" id="aSpellDefines_8h_html_a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20"><div class="ttname"><a href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a></div><div class="ttdeci">@ TRIGGERED_NONE</div><div class="ttdef"><b>Definition</b> SpellDefines.h:141</div></div>
-<div class="ttc" id="aclassSpellCastTargets_html"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a></div><div class="ttdef"><b>Definition</b> Spell.h:125</div></div>
+<div class="ttc" id="aclassSpellCastTargets_html"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a></div><div class="ttdef"><b>Definition</b> Spell.h:128</div></div>
 <div class="ttc" id="aclassSpellCastTargets_html_a981f7520eed4002d70d7b15eb5e710a7"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SpellCastTargets::SetUnitTarget</a></div><div class="ttdeci">void SetUnitTarget(Unit *target)</div><div class="ttdef"><b>Definition</b> Spell.cpp:405</div></div>
-<div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:303</div></div>
+<div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:306</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00405">SpellCastTargets::SetUnitTarget()</a>, <a class="el" href="../../#l00380">SPELL_ATTR0_ON_NEXT_SWING</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, and <a class="el" href="../../#l00141">TRIGGERED_NONE</a>.</p>
 
@@ -414,28 +415,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  734</span>{</div>
-<div class="line"><span class="lineno">  735</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
-<div class="line"><span class="lineno">  736</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  737</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  738</span> </div>
-<div class="line"><span class="lineno">  739</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9cbd0809f04ca1fa3f02da9d1fa09d94">SetForcedSpell</a>(NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  740</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  741</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  742</span> </div>
-<div class="line"><span class="lineno">  743</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9cbd0809f04ca1fa3f02da9d1fa09d94">SetForcedSpell</a>(0);</div>
-<div class="line"><span class="lineno">  744</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
-<div class="line"><span class="lineno">  745</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  746</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
-<div class="line"><span class="lineno">  747</span> </div>
-<div class="line"><span class="lineno">  748</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
-<div class="line"><span class="lineno">  749</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
-<div class="line"><span class="lineno">  750</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  751</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  735</span>{</div>
+<div class="line"><span class="lineno">  736</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>);</div>
+<div class="line"><span class="lineno">  737</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#aeb43c19961bd58b4e2ad114f2d4b5aa2">SetIsCommandAttack</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  738</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  739</span> </div>
+<div class="line"><span class="lineno">  740</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9cbd0809f04ca1fa3f02da9d1fa09d94">SetForcedSpell</a>(NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  741</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  742</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  743</span> </div>
+<div class="line"><span class="lineno">  744</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a9cbd0809f04ca1fa3f02da9d1fa09d94">SetForcedSpell</a>(0);</div>
+<div class="line"><span class="lineno">  745</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
+<div class="line"><span class="lineno">  746</span>    EXPECT_EQ(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3ca95f7a14041f562ed69c3994afdfc">CastSpell</a>(Victim, NEXT_SWING_SPELL_ID, <span class="keyword">false</span>), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  747</span>    EXPECT_EQ(SwingCapture::SpellGos, 1u);</div>
+<div class="line"><span class="lineno">  748</span> </div>
+<div class="line"><span class="lineno">  749</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
+<div class="line"><span class="lineno">  750</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
+<div class="line"><span class="lineno">  751</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  752</span>}</div>
 <div class="ttc" id="aclassUnit_html_ab8900b029d57391ca42ed9c9ff6637f4"><div class="ttname"><a href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">Unit::AttackerStateUpdate</a></div><div class="ttdeci">void AttackerStateUpdate(Unit *victim, WeaponAttackType attType=BASE_ATTACK, bool extra=false, bool ignoreCasting=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:3157</div></div>
 <div class="ttc" id="astructCharmInfo_html_a9cbd0809f04ca1fa3f02da9d1fa09d94"><div class="ttname"><a href="../../dd/d80/structCharmInfo.html#a9cbd0809f04ca1fa3f02da9d1fa09d94">CharmInfo::SetForcedSpell</a></div><div class="ttdeci">void SetForcedSpell(uint32 id)</div><div class="ttdef"><b>Definition</b> CharmInfo.h:150</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l01420">Unit::GetSpellHistory()</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00150">CharmInfo::SetForcedSpell()</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, and <a class="el" href="../../#l01126">SPELL_CAST_OK</a>.</p>
+<p class="reference">References <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l01635">Unit::CastSpell()</a>, <a class="el" href="../../#l01364">Unit::GetCharmInfo()</a>, <a class="el" href="../../#l01420">Unit::GetSpellHistory()</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00150">CharmInfo::SetForcedSpell()</a>, <a class="el" href="../../#l00274">CharmInfo::SetIsCommandAttack()</a>, and <a class="el" href="../../#l01126">SPELL_CAST_OK</a>.</p>
 
 </div>
 </div>
@@ -464,55 +465,55 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  658</span>{</div>
-<div class="line"><span class="lineno">  659</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9afc082ca34c901c71fb8f5e6aa919adeb">CONFIG_SPELL_BATCHING_ENABLED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  660</span>    ON_CALL(*GetWorldMock(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a0dcda0cb0ccc350402c19b4cb454dfa5">CONFIG_SPELL_BATCHING_WINDOW</a>)).WillByDefault(Return(400));</div>
-<div class="line"><span class="lineno">  661</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  662</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">setPowerType</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>);</div>
-<div class="line"><span class="lineno">  663</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">SetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 100);</div>
-<div class="line"><span class="lineno">  664</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
-<div class="line"><span class="lineno">  665</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  666</span> </div>
-<div class="line"><span class="lineno">  667</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* waiting = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;AssertSpellInfo(NEXT_SWING_SPELL_ID));</div>
-<div class="line"><span class="lineno">  668</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#aa5bb0d7d6df03526d011d9cbfa3734e0">Effects</a>[<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>].Effect = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>;</div>
-<div class="line"><span class="lineno">  669</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85">PowerType</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
-<div class="line"><span class="lineno">  670</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af7122c0e749f13e75cbe53c77bd4edaf">ManaCost</a> = 20;</div>
-<div class="line"><span class="lineno">  671</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  672</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  673</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
-<div class="line"><span class="lineno">  674</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a> <span class="keyword">const</span>* batched = pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>);</div>
-<div class="line"><span class="lineno">  675</span>    ASSERT_NE(batched, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  676</span>    ASSERT_TRUE(batched-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a9db6f964124c721244a8d7d34a5b6de7">IsBatched</a>());</div>
-<div class="line"><span class="lineno">  677</span> </div>
-<div class="line"><span class="lineno">  678</span>    std::unique_ptr&lt;SpellInfo&gt; other = CreateNextSwingSpell(0);</div>
-<div class="line"><span class="lineno">  679</span>    other-&gt;Id = OTHER_SPELL_ID;</div>
-<div class="line"><span class="lineno">  680</span>    other-&gt;PowerType = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
-<div class="line"><span class="lineno">  681</span>    other-&gt;ManaCost = 25;</div>
-<div class="line"><span class="lineno">  682</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(OTHER_SPELL_ID, other.release());</div>
-<div class="line"><span class="lineno">  683</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(OTHER_SPELL_ID);</div>
-<div class="line"><span class="lineno">  684</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
-<div class="line"><span class="lineno">  685</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  686</span>    EXPECT_EQ(SwingCapture::SpellStarts, 2u);</div>
-<div class="line"><span class="lineno">  687</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  659</span>{</div>
+<div class="line"><span class="lineno">  660</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9afc082ca34c901c71fb8f5e6aa919adeb">CONFIG_SPELL_BATCHING_ENABLED</a>)).WillByDefault(Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  661</span>    ON_CALL(*GetWorldMock(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a0dcda0cb0ccc350402c19b4cb454dfa5">CONFIG_SPELL_BATCHING_WINDOW</a>)).WillByDefault(Return(400));</div>
+<div class="line"><span class="lineno">  662</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  663</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">setPowerType</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>);</div>
+<div class="line"><span class="lineno">  664</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">SetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 100);</div>
+<div class="line"><span class="lineno">  665</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
+<div class="line"><span class="lineno">  666</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* waiting = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;AssertSpellInfo(NEXT_SWING_SPELL_ID));</div>
+<div class="line"><span class="lineno">  669</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#aa5bb0d7d6df03526d011d9cbfa3734e0">Effects</a>[<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a>].Effect = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a>;</div>
+<div class="line"><span class="lineno">  670</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85">PowerType</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
+<div class="line"><span class="lineno">  671</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af7122c0e749f13e75cbe53c77bd4edaf">ManaCost</a> = 20;</div>
+<div class="line"><span class="lineno">  672</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  673</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  674</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
+<div class="line"><span class="lineno">  675</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a> <span class="keyword">const</span>* batched = pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>);</div>
+<div class="line"><span class="lineno">  676</span>    ASSERT_NE(batched, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  677</span>    ASSERT_TRUE(batched-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a9db6f964124c721244a8d7d34a5b6de7">IsBatched</a>());</div>
+<div class="line"><span class="lineno">  678</span> </div>
+<div class="line"><span class="lineno">  679</span>    std::unique_ptr&lt;SpellInfo&gt; other = CreateNextSwingSpell(0);</div>
+<div class="line"><span class="lineno">  680</span>    other-&gt;Id = OTHER_SPELL_ID;</div>
+<div class="line"><span class="lineno">  681</span>    other-&gt;PowerType = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
+<div class="line"><span class="lineno">  682</span>    other-&gt;ManaCost = 25;</div>
+<div class="line"><span class="lineno">  683</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(OTHER_SPELL_ID, other.release());</div>
+<div class="line"><span class="lineno">  684</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(OTHER_SPELL_ID);</div>
+<div class="line"><span class="lineno">  685</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
+<div class="line"><span class="lineno">  686</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  687</span>    EXPECT_EQ(SwingCapture::SpellStarts, 2u);</div>
+<div class="line"><span class="lineno">  688</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a></div><div class="ttdeci">@ EFFECT_0</div><div class="ttdef"><b>Definition</b> SharedDefines.h:31</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a></div><div class="ttdeci">@ POWER_FOCUS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:259</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97abd12cbfc6a8daf7ca788d06a77256e01">SPELL_EFFECT_SCHOOL_DAMAGE</a></div><div class="ttdeci">@ SPELL_EFFECT_SCHOOL_DAMAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:768</div></div>
 <div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:899</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a0dcda0cb0ccc350402c19b4cb454dfa5"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a0dcda0cb0ccc350402c19b4cb454dfa5">CONFIG_SPELL_BATCHING_WINDOW</a></div><div class="ttdeci">@ CONFIG_SPELL_BATCHING_WINDOW</div><div class="ttdef"><b>Definition</b> WorldConfig.h:404</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9afc082ca34c901c71fb8f5e6aa919adeb"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9afc082ca34c901c71fb8f5e6aa919adeb">CONFIG_SPELL_BATCHING_ENABLED</a></div><div class="ttdeci">@ CONFIG_SPELL_BATCHING_ENABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:159</div></div>
-<div class="ttc" id="aclassCreature_html_af2188eef9620b5af52ef2d3ac142db67"><div class="ttname"><a href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">Creature::AI</a></div><div class="ttdeci">CreatureAI * AI() const</div><div class="ttdef"><b>Definition</b> Creature.h:145</div></div>
+<div class="ttc" id="aclassCreature_html_af2188eef9620b5af52ef2d3ac142db67"><div class="ttname"><a href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">Creature::AI</a></div><div class="ttdeci">CreatureAI * AI() const</div><div class="ttdef"><b>Definition</b> Creature.h:151</div></div>
 <div class="ttc" id="aclassPet_html_a7018de24620b6982be4a4cc7f7cf889a"><div class="ttname"><a href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">Pet::m_autospells</a></div><div class="ttdeci">AutoSpellList m_autospells</div><div class="ttdef"><b>Definition</b> Pet.h:130</div></div>
 <div class="ttc" id="aclassSpellInfo_html"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html">SpellInfo</a></div><div class="ttdef"><b>Definition</b> SpellInfo.h:342</div></div>
 <div class="ttc" id="aclassSpellInfo_html_a517ef88a7d9ce773b7906bdd19a88e85"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85">SpellInfo::PowerType</a></div><div class="ttdeci">uint32 PowerType</div><div class="ttdef"><b>Definition</b> SpellInfo.h:388</div></div>
 <div class="ttc" id="aclassSpellInfo_html_aa5bb0d7d6df03526d011d9cbfa3734e0"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#aa5bb0d7d6df03526d011d9cbfa3734e0">SpellInfo::Effects</a></div><div class="ttdeci">std::array&lt; SpellEffectInfo, MAX_SPELL_EFFECTS &gt; Effects</div><div class="ttdef"><b>Definition</b> SpellInfo.h:421</div></div>
 <div class="ttc" id="aclassSpellInfo_html_af7122c0e749f13e75cbe53c77bd4edaf"><div class="ttname"><a href="../../d2/de9/classSpellInfo.html#af7122c0e749f13e75cbe53c77bd4edaf">SpellInfo::ManaCost</a></div><div class="ttdeci">uint32 ManaCost</div><div class="ttdef"><b>Definition</b> SpellInfo.h:389</div></div>
-<div class="ttc" id="aclassSpell_html_a9db6f964124c721244a8d7d34a5b6de7"><div class="ttname"><a href="../../d1/d16/classSpell.html#a9db6f964124c721244a8d7d34a5b6de7">Spell::IsBatched</a></div><div class="ttdeci">bool IsBatched() const</div><div class="ttdef"><b>Definition</b> Spell.h:506</div></div>
+<div class="ttc" id="aclassSpell_html_a9db6f964124c721244a8d7d34a5b6de7"><div class="ttname"><a href="../../d1/d16/classSpell.html#a9db6f964124c721244a8d7d34a5b6de7">Spell::IsBatched</a></div><div class="ttdeci">bool IsBatched() const</div><div class="ttdef"><b>Definition</b> Spell.h:509</div></div>
 <div class="ttc" id="aclassUnitAI_html_a7288294b38c6161ab1218d75fe622fc0"><div class="ttname"><a href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI</a></div><div class="ttdeci">virtual void UpdateAI(uint32)=0</div><div class="ttdoc">Use to start attacking a target. Called just before JustEngagedWith()</div></div>
-<div class="ttc" id="aclassUnit_html_a41781ed2f15641ad0aa30b2767ab2b66"><div class="ttname"><a href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">Unit::SetPower</a></div><div class="ttdeci">void SetPower(Powers power, uint32 val, bool withPowerUpdate=true, bool fromRegenerate=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13143</div></div>
-<div class="ttc" id="aclassUnit_html_a665cb09340bb34d09800ac518f8b40b8"><div class="ttname"><a href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">Unit::SetMaxPower</a></div><div class="ttdeci">void SetMaxPower(Powers power, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13190</div></div>
-<div class="ttc" id="aclassUnit_html_ae3f55fb49c678fcf64976fa0ce77d0c1"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">Unit::setPowerType</a></div><div class="ttdeci">void setPowerType(Powers power)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7618</div></div>
+<div class="ttc" id="aclassUnit_html_a41781ed2f15641ad0aa30b2767ab2b66"><div class="ttname"><a href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">Unit::SetPower</a></div><div class="ttdeci">void SetPower(Powers power, uint32 val, bool withPowerUpdate=true, bool fromRegenerate=false)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13172</div></div>
+<div class="ttc" id="aclassUnit_html_a665cb09340bb34d09800ac518f8b40b8"><div class="ttname"><a href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">Unit::SetMaxPower</a></div><div class="ttdeci">void SetMaxPower(Powers power, uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13219</div></div>
+<div class="ttc" id="aclassUnit_html_ae3f55fb49c678fcf64976fa0ce77d0c1"><div class="ttname"><a href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">Unit::setPowerType</a></div><div class="ttdeci">void setPowerType(Powers power)</div><div class="ttdef"><b>Definition</b> Unit.cpp:7647</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">Creature::AI()</a>, <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l00159">CONFIG_SPELL_BATCHING_ENABLED</a>, <a class="el" href="../../#l00404">CONFIG_SPELL_BATCHING_WINDOW</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00421">SpellInfo::Effects</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l00506">Spell::IsBatched()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00389">SpellInfo::ManaCost</a>, <a class="el" href="../../#l00259">POWER_FOCUS</a>, <a class="el" href="../../#l00388">SpellInfo::PowerType</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l13190">Unit::SetMaxPower()</a>, <a class="el" href="../../#l13143">Unit::SetPower()</a>, <a class="el" href="../../#l07618">Unit::setPowerType()</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">Creature::AI()</a>, <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l00159">CONFIG_SPELL_BATCHING_ENABLED</a>, <a class="el" href="../../#l00404">CONFIG_SPELL_BATCHING_WINDOW</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00421">SpellInfo::Effects</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l00509">Spell::IsBatched()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00389">SpellInfo::ManaCost</a>, <a class="el" href="../../#l00259">POWER_FOCUS</a>, <a class="el" href="../../#l00388">SpellInfo::PowerType</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l13219">Unit::SetMaxPower()</a>, <a class="el" href="../../#l13172">Unit::SetPower()</a>, <a class="el" href="../../#l07647">Unit::setPowerType()</a>, <a class="el" href="../../#l00768">SPELL_EFFECT_SCHOOL_DAMAGE</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -541,39 +542,39 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  623</span>{</div>
-<div class="line"><span class="lineno">  624</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  625</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">setPowerType</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>);</div>
-<div class="line"><span class="lineno">  626</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">SetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 100);</div>
-<div class="line"><span class="lineno">  627</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
-<div class="line"><span class="lineno">  628</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  629</span> </div>
-<div class="line"><span class="lineno">  630</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* waiting = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;AssertSpellInfo(NEXT_SWING_SPELL_ID));</div>
-<div class="line"><span class="lineno">  631</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85">PowerType</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
-<div class="line"><span class="lineno">  632</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af7122c0e749f13e75cbe53c77bd4edaf">ManaCost</a> = 20;</div>
-<div class="line"><span class="lineno">  633</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  634</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  635</span> </div>
-<div class="line"><span class="lineno">  636</span>    std::unique_ptr&lt;SpellInfo&gt; other = CreateNextSwingSpell(0);</div>
-<div class="line"><span class="lineno">  637</span>    other-&gt;Id = OTHER_SPELL_ID;</div>
-<div class="line"><span class="lineno">  638</span>    other-&gt;PowerType = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
-<div class="line"><span class="lineno">  639</span>    other-&gt;ManaCost = 25;</div>
-<div class="line"><span class="lineno">  640</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(OTHER_SPELL_ID, other.release());</div>
-<div class="line"><span class="lineno">  641</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(OTHER_SPELL_ID);</div>
-<div class="line"><span class="lineno">  642</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  643</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);</div>
-<div class="line"><span class="lineno">  644</span> </div>
-<div class="line"><span class="lineno">  645</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
-<div class="line"><span class="lineno">  646</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
-<div class="line"><span class="lineno">  647</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  648</span> </div>
-<div class="line"><span class="lineno">  649</span>    <span class="comment">// The finished spell has already used its power</span></div>
-<div class="line"><span class="lineno">  650</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
-<div class="line"><span class="lineno">  651</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  652</span>    EXPECT_EQ(SwingCapture::SpellStarts, 2u);</div>
-<div class="line"><span class="lineno">  653</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  624</span>{</div>
+<div class="line"><span class="lineno">  625</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  626</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ae3f55fb49c678fcf64976fa0ce77d0c1">setPowerType</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>);</div>
+<div class="line"><span class="lineno">  627</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a665cb09340bb34d09800ac518f8b40b8">SetMaxPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 100);</div>
+<div class="line"><span class="lineno">  628</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
+<div class="line"><span class="lineno">  629</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  630</span> </div>
+<div class="line"><span class="lineno">  631</span>    <a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>* waiting = <span class="keyword">const_cast&lt;</span><a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a>*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;AssertSpellInfo(NEXT_SWING_SPELL_ID));</div>
+<div class="line"><span class="lineno">  632</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#a517ef88a7d9ce773b7906bdd19a88e85">PowerType</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
+<div class="line"><span class="lineno">  633</span>    waiting-&gt;<a class="code hl_variable" href="../../d2/de9/classSpellInfo.html#af7122c0e749f13e75cbe53c77bd4edaf">ManaCost</a> = 20;</div>
+<div class="line"><span class="lineno">  634</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  635</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  636</span> </div>
+<div class="line"><span class="lineno">  637</span>    std::unique_ptr&lt;SpellInfo&gt; other = CreateNextSwingSpell(0);</div>
+<div class="line"><span class="lineno">  638</span>    other-&gt;Id = OTHER_SPELL_ID;</div>
+<div class="line"><span class="lineno">  639</span>    other-&gt;PowerType = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>;</div>
+<div class="line"><span class="lineno">  640</span>    other-&gt;ManaCost = 25;</div>
+<div class="line"><span class="lineno">  641</span>    <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;SetSpellInfoForTest(OTHER_SPELL_ID, other.release());</div>
+<div class="line"><span class="lineno">  642</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(OTHER_SPELL_ID);</div>
+<div class="line"><span class="lineno">  643</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  644</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);</div>
+<div class="line"><span class="lineno">  645</span> </div>
+<div class="line"><span class="lineno">  646</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ab8900b029d57391ca42ed9c9ff6637f4">AttackerStateUpdate</a>(Victim);</div>
+<div class="line"><span class="lineno">  647</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
+<div class="line"><span class="lineno">  648</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>    <span class="comment">// The finished spell has already used its power</span></div>
+<div class="line"><span class="lineno">  651</span>    pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a41781ed2f15641ad0aa30b2767ab2b66">SetPower</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a17e15fab4b89f4840e745f31ca76a414adf1e2c1dbfbecd82a3bdcef559ac8cc3">POWER_FOCUS</a>, 40);</div>
+<div class="line"><span class="lineno">  652</span>    pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  653</span>    EXPECT_EQ(SwingCapture::SpellStarts, 2u);</div>
+<div class="line"><span class="lineno">  654</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">Creature::AI()</a>, <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00389">SpellInfo::ManaCost</a>, <a class="el" href="../../#l00259">POWER_FOCUS</a>, <a class="el" href="../../#l00388">SpellInfo::PowerType</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l13190">Unit::SetMaxPower()</a>, <a class="el" href="../../#l13143">Unit::SetPower()</a>, <a class="el" href="../../#l07618">Unit::setPowerType()</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">Creature::AI()</a>, <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l03157">Unit::AttackerStateUpdate()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00389">SpellInfo::ManaCost</a>, <a class="el" href="../../#l00259">POWER_FOCUS</a>, <a class="el" href="../../#l00388">SpellInfo::PowerType</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l13219">Unit::SetMaxPower()</a>, <a class="el" href="../../#l13172">Unit::SetPower()</a>, <a class="el" href="../../#l07647">Unit::setPowerType()</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -602,19 +603,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  608</span>{</div>
-<div class="line"><span class="lineno">  609</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
-<div class="line"><span class="lineno">  610</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  611</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  612</span> </div>
-<div class="line"><span class="lineno">  613</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 5; ++i)</div>
-<div class="line"><span class="lineno">  614</span>        pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
-<div class="line"><span class="lineno">  615</span> </div>
-<div class="line"><span class="lineno">  616</span>    EXPECT_NE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  617</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);               <span class="comment">// not cast again while it waits</span></div>
-<div class="line"><span class="lineno">  618</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  609</span>{</div>
+<div class="line"><span class="lineno">  610</span>    <a class="code hl_class" href="../../df/d14/classPet.html">Pet</a>* pet = CreatePet(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>);</div>
+<div class="line"><span class="lineno">  611</span>    ASSERT_TRUE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a8d910c36ac5d61171ee5ddaeb696292c">Attack</a>(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  612</span>    pet-&gt;<a class="code hl_variable" href="../../df/d14/classPet.html#a7018de24620b6982be4a4cc7f7cf889a">m_autospells</a>.push_back(NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  613</span> </div>
+<div class="line"><span class="lineno">  614</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; 5; ++i)</div>
+<div class="line"><span class="lineno">  615</span>        pet-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(100);</div>
+<div class="line"><span class="lineno">  616</span> </div>
+<div class="line"><span class="lineno">  617</span>    EXPECT_NE(pet-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#affc5148f2c60051706b4e85a29eb4d45">GetCurrentSpell</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  618</span>    EXPECT_EQ(SwingCapture::SpellStarts, 1u);               <span class="comment">// not cast again while it waits</span></div>
+<div class="line"><span class="lineno">  619</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">Creature::AI()</a>, <a class="el" href="../../#l07922">Unit::Attack()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">Creature::AI()</a>, <a class="el" href="../../#l07951">Unit::Attack()</a>, <a class="el" href="../../#l00593">CURRENT_MELEE_SPELL</a>, <a class="el" href="../../#l01657">Unit::GetCurrentSpell()</a>, <a class="el" href="../../#l00130">Pet::m_autospells</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, and <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -643,26 +644,26 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  478</span>{</div>
-<div class="line"><span class="lineno">  479</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, 100);</div>
-<div class="line"><span class="lineno">  480</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b">SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  481</span> </div>
-<div class="line"><span class="lineno">  482</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags = <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aefdc5bd23a2977847198bcf2b3b12a29">HITINFO_AFFECTS_VICTIM</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a94d8882488a6e4c8b7c0fa69404dd203">HITINFO_NO_FLOATING_TEXT</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>;</div>
-<div class="line"><span class="lineno">  483</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
-<div class="line"><span class="lineno">  484</span>    {</div>
-<div class="line"><span class="lineno">  485</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
-<div class="line"><span class="lineno">  486</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
-<div class="line"><span class="lineno">  487</span>        EXPECT_TRUE(swing.AfterSpellGo);</div>
-<div class="line"><span class="lineno">  488</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  489</span>        EXPECT_EQ(swing.Victim, Victim-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  490</span>        EXPECT_EQ(swing.HitInfo &amp; ~<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aebb0887e5009f73e469b757cf96b1e96">HITINFO_CRITICALHIT</a>, flags);</div>
-<div class="line"><span class="lineno">  491</span>        EXPECT_EQ(swing.Damage, 0u);</div>
-<div class="line"><span class="lineno">  492</span>        <span class="keywordflow">if</span> (result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>)</div>
-<div class="line"><span class="lineno">  493</span>        {</div>
-<div class="line"><span class="lineno">  494</span>            EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a>);</div>
-<div class="line"><span class="lineno">  495</span>        }</div>
-<div class="line"><span class="lineno">  496</span>    }</div>
-<div class="line"><span class="lineno">  497</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  479</span>{</div>
+<div class="line"><span class="lineno">  480</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, 100);</div>
+<div class="line"><span class="lineno">  481</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b">SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  482</span> </div>
+<div class="line"><span class="lineno">  483</span>    <span class="keyword">constexpr</span> <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> flags = <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aefdc5bd23a2977847198bcf2b3b12a29">HITINFO_AFFECTS_VICTIM</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a94d8882488a6e4c8b7c0fa69404dd203">HITINFO_NO_FLOATING_TEXT</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>;</div>
+<div class="line"><span class="lineno">  484</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
+<div class="line"><span class="lineno">  485</span>    {</div>
+<div class="line"><span class="lineno">  486</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
+<div class="line"><span class="lineno">  487</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
+<div class="line"><span class="lineno">  488</span>        EXPECT_TRUE(swing.AfterSpellGo);</div>
+<div class="line"><span class="lineno">  489</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  490</span>        EXPECT_EQ(swing.Victim, Victim-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  491</span>        EXPECT_EQ(swing.HitInfo &amp; ~<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aebb0887e5009f73e469b757cf96b1e96">HITINFO_CRITICALHIT</a>, flags);</div>
+<div class="line"><span class="lineno">  492</span>        EXPECT_EQ(swing.Damage, 0u);</div>
+<div class="line"><span class="lineno">  493</span>        <span class="keywordflow">if</span> (result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>)</div>
+<div class="line"><span class="lineno">  494</span>        {</div>
+<div class="line"><span class="lineno">  495</span>            EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a>);</div>
+<div class="line"><span class="lineno">  496</span>        }</div>
+<div class="line"><span class="lineno">  497</span>    }</div>
+<div class="line"><span class="lineno">  498</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b">SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</a></div><div class="ttdeci">@ SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:372</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65a"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a></div><div class="ttdeci">SpellMissInfo</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1522</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a></div><div class="ttdeci">@ SPELL_MISS_NONE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1523</div></div>
@@ -699,19 +700,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  592</span>{</div>
-<div class="line"><span class="lineno">  593</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
-<div class="line"><span class="lineno">  594</span>    Queue(spell.get(), Victim);</div>
-<div class="line"><span class="lineno">  595</span>    ASSERT_NE(Attacker-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  596</span>    spell-&gt;EquippedItemClass = <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#ab76605e05d3b13f61472b9a89cd22a68aeaefdfc527a31c7c733104c01368ac2a">ITEM_CLASS_WEAPON</a>;           <span class="comment">// the attacker has no weapon</span></div>
-<div class="line"><span class="lineno">  597</span>    spell-&gt;EquippedItemSubClassMask = 1 &lt;&lt; <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#a10e11b09bccd6b87211d851310d1e556aad8c8c4b9faf556a2605d9d66ca20420">ITEM_SUBCLASS_WEAPON_SWORD</a>;</div>
-<div class="line"><span class="lineno">  598</span> </div>
-<div class="line"><span class="lineno">  599</span>    Attacker-&gt;AttackerStateUpdate(Victim);</div>
-<div class="line"><span class="lineno">  600</span> </div>
-<div class="line"><span class="lineno">  601</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
-<div class="line"><span class="lineno">  602</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, 0u);</div>
-<div class="line"><span class="lineno">  603</span>    EXPECT_FALSE(SwingCapture::Swings.front().<a class="code hl_enumeration" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3">HitInfo</a> &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
-<div class="line"><span class="lineno">  604</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  593</span>{</div>
+<div class="line"><span class="lineno">  594</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
+<div class="line"><span class="lineno">  595</span>    Queue(spell.get(), Victim);</div>
+<div class="line"><span class="lineno">  596</span>    ASSERT_NE(Attacker-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fabf840fee2a2e133105c6a92a7b43a272">CURRENT_MELEE_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  597</span>    spell-&gt;EquippedItemClass = <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#ab76605e05d3b13f61472b9a89cd22a68aeaefdfc527a31c7c733104c01368ac2a">ITEM_CLASS_WEAPON</a>;           <span class="comment">// the attacker has no weapon</span></div>
+<div class="line"><span class="lineno">  598</span>    spell-&gt;EquippedItemSubClassMask = 1 &lt;&lt; <a class="code hl_enumvalue" href="../../db/d8b/ItemTemplate_8h.html#a10e11b09bccd6b87211d851310d1e556aad8c8c4b9faf556a2605d9d66ca20420">ITEM_SUBCLASS_WEAPON_SWORD</a>;</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>    Attacker-&gt;AttackerStateUpdate(Victim);</div>
+<div class="line"><span class="lineno">  601</span> </div>
+<div class="line"><span class="lineno">  602</span>    ASSERT_EQ(SwingCapture::Swings.size(), 1u);</div>
+<div class="line"><span class="lineno">  603</span>    EXPECT_EQ(SwingCapture::Swings.front().MeleeSpellId, 0u);</div>
+<div class="line"><span class="lineno">  604</span>    EXPECT_FALSE(SwingCapture::Swings.front().<a class="code hl_enumeration" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3">HitInfo</a> &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
+<div class="line"><span class="lineno">  605</span>}</div>
 <div class="ttc" id="aItemTemplate_8h_html_a10e11b09bccd6b87211d851310d1e556aad8c8c4b9faf556a2605d9d66ca20420"><div class="ttname"><a href="../../db/d8b/ItemTemplate_8h.html#a10e11b09bccd6b87211d851310d1e556aad8c8c4b9faf556a2605d9d66ca20420">ITEM_SUBCLASS_WEAPON_SWORD</a></div><div class="ttdeci">@ ITEM_SUBCLASS_WEAPON_SWORD</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:351</div></div>
 <div class="ttc" id="aItemTemplate_8h_html_ab76605e05d3b13f61472b9a89cd22a68aeaefdfc527a31c7c733104c01368ac2a"><div class="ttname"><a href="../../db/d8b/ItemTemplate_8h.html#ab76605e05d3b13f61472b9a89cd22a68aeaefdfc527a31c7c733104c01368ac2a">ITEM_CLASS_WEAPON</a></div><div class="ttdeci">@ ITEM_CLASS_WEAPON</div><div class="ttdef"><b>Definition</b> ItemTemplate.h:293</div></div>
 <div class="ttc" id="aUnit_8h_html_a4f13e19b0b93a3a4dde752b929d38dc3"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3">HitInfo</a></div><div class="ttdeci">HitInfo</div><div class="ttdef"><b>Definition</b> Unit.h:108</div></div>
@@ -745,33 +746,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  501</span>{</div>
-<div class="line"><span class="lineno">  502</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, -30);</div>
-<div class="line"><span class="lineno">  503</span> </div>
-<div class="line"><span class="lineno">  504</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> attribute : { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b">SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</a> })</div>
-<div class="line"><span class="lineno">  505</span>    {</div>
-<div class="line"><span class="lineno">  506</span>        std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(attribute);</div>
-<div class="line"><span class="lineno">  507</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> misses = 0;</div>
-<div class="line"><span class="lineno">  508</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
-<div class="line"><span class="lineno">  509</span>        {</div>
-<div class="line"><span class="lineno">  510</span>            <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
-<div class="line"><span class="lineno">  511</span>            Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
-<div class="line"><span class="lineno">  512</span>            EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  513</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa3d25ac2e6bf2195d7f10f70d1c07c809">SPELL_MISS_DODGE</a>);</div>
-<div class="line"><span class="lineno">  514</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ae579b4fdb0db389ad4537f68251b01ac">VICTIMSTATE_PARRY</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa1c71c106427627a9403f8a338e929d27">SPELL_MISS_PARRY</a>);</div>
-<div class="line"><span class="lineno">  515</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a79274299b137c1f878a7b411595df7ef">VICTIMSTATE_INTACT</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>);</div>
-<div class="line"><span class="lineno">  516</span>            <span class="keywordflow">if</span> (result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>)</div>
-<div class="line"><span class="lineno">  517</span>            {</div>
-<div class="line"><span class="lineno">  518</span>                ++misses;</div>
-<div class="line"><span class="lineno">  519</span>                EXPECT_EQ(swing.HitInfo, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a7c43c1456879d0a16c36c9da05f5ff73">HITINFO_MISS</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
-<div class="line"><span class="lineno">  520</span>                EXPECT_EQ(swing.Damage, 0u);</div>
-<div class="line"><span class="lineno">  521</span>            }</div>
-<div class="line"><span class="lineno">  522</span>        }</div>
-<div class="line"><span class="lineno">  523</span> </div>
-<div class="line"><span class="lineno">  524</span>        EXPECT_GT(misses, 0u);</div>
-<div class="line"><span class="lineno">  525</span>        EXPECT_LT(misses, SWINGS);</div>
-<div class="line"><span class="lineno">  526</span>    }</div>
-<div class="line"><span class="lineno">  527</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  502</span>{</div>
+<div class="line"><span class="lineno">  503</span>    ApplyChanceAura(Attacker, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a625dc12d147f84765ca7b381d20e3186">SPELL_AURA_MOD_HIT_CHANCE</a>, -30);</div>
+<div class="line"><span class="lineno">  504</span> </div>
+<div class="line"><span class="lineno">  505</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> attribute : { <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44adac8765b8c43006f2d481dc0e19f5fa27b">SPELL_ATTR0_ON_NEXT_SWING_NO_DAMAGE</a> })</div>
+<div class="line"><span class="lineno">  506</span>    {</div>
+<div class="line"><span class="lineno">  507</span>        std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(attribute);</div>
+<div class="line"><span class="lineno">  508</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> misses = 0;</div>
+<div class="line"><span class="lineno">  509</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; SWINGS &amp;&amp; !HasFailure(); ++i)</div>
+<div class="line"><span class="lineno">  510</span>        {</div>
+<div class="line"><span class="lineno">  511</span>            <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
+<div class="line"><span class="lineno">  512</span>            Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
+<div class="line"><span class="lineno">  513</span>            EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  514</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa3d25ac2e6bf2195d7f10f70d1c07c809">SPELL_MISS_DODGE</a>);</div>
+<div class="line"><span class="lineno">  515</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ae579b4fdb0db389ad4537f68251b01ac">VICTIMSTATE_PARRY</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa1c71c106427627a9403f8a338e929d27">SPELL_MISS_PARRY</a>);</div>
+<div class="line"><span class="lineno">  516</span>            EXPECT_EQ(swing.State == <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a79274299b137c1f878a7b411595df7ef">VICTIMSTATE_INTACT</a>, result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>);</div>
+<div class="line"><span class="lineno">  517</span>            <span class="keywordflow">if</span> (result == <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>)</div>
+<div class="line"><span class="lineno">  518</span>            {</div>
+<div class="line"><span class="lineno">  519</span>                ++misses;</div>
+<div class="line"><span class="lineno">  520</span>                EXPECT_EQ(swing.HitInfo, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a7c43c1456879d0a16c36c9da05f5ff73">HITINFO_MISS</a> | <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3a8dc0eb96b2b8c1ebbfa8877e0a724863">HITINFO_NO_ANIMATION</a>);</div>
+<div class="line"><span class="lineno">  521</span>                EXPECT_EQ(swing.Damage, 0u);</div>
+<div class="line"><span class="lineno">  522</span>            }</div>
+<div class="line"><span class="lineno">  523</span>        }</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>        EXPECT_GT(misses, 0u);</div>
+<div class="line"><span class="lineno">  526</span>        EXPECT_LT(misses, SWINGS);</div>
+<div class="line"><span class="lineno">  527</span>    }</div>
+<div class="line"><span class="lineno">  528</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa1c71c106427627a9403f8a338e929d27"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa1c71c106427627a9403f8a338e929d27">SPELL_MISS_PARRY</a></div><div class="ttdeci">@ SPELL_MISS_PARRY</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1527</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa3d25ac2e6bf2195d7f10f70d1c07c809"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa3d25ac2e6bf2195d7f10f70d1c07c809">SPELL_MISS_DODGE</a></div><div class="ttdeci">@ SPELL_MISS_DODGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1526</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a></div><div class="ttdeci">@ SPELL_MISS_MISS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1524</div></div>
@@ -809,14 +810,14 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  793</span>{</div>
-<div class="line"><span class="lineno">  794</span>    ApplyChanceAura(Victim, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a50250ab3c5532270f84adf9b8c9cc798">SPELL_AURA_ADD_CASTER_HIT_TRIGGER</a>, 100, Bystander);</div>
-<div class="line"><span class="lineno">  795</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
-<div class="line"><span class="lineno">  796</span> </div>
-<div class="line"><span class="lineno">  797</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get());</div>
-<div class="line"><span class="lineno">  798</span>    EXPECT_EQ(swing.Victim, Bystander-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  799</span>    EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  800</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  794</span>{</div>
+<div class="line"><span class="lineno">  795</span>    ApplyChanceAura(Victim, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a50250ab3c5532270f84adf9b8c9cc798">SPELL_AURA_ADD_CASTER_HIT_TRIGGER</a>, 100, Bystander);</div>
+<div class="line"><span class="lineno">  796</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
+<div class="line"><span class="lineno">  797</span> </div>
+<div class="line"><span class="lineno">  798</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get());</div>
+<div class="line"><span class="lineno">  799</span>    EXPECT_EQ(swing.Victim, Bystander-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  800</span>    EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  801</span>}</div>
 <div class="ttc" id="aSpellAuraDefines_8h_html_a538cdc259460b365f406fe0b3a981799a50250ab3c5532270f84adf9b8c9cc798"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799a50250ab3c5532270f84adf9b8c9cc798">SPELL_AURA_ADD_CASTER_HIT_TRIGGER</a></div><div class="ttdeci">@ SPELL_AURA_ADD_CASTER_HIT_TRIGGER</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:193</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00380">SPELL_ATTR0_ON_NEXT_SWING</a>, and <a class="el" href="../../#l00193">SPELL_AURA_ADD_CASTER_HIT_TRIGGER</a>.</p>
@@ -848,9 +849,9 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  691</span>{</div>
-<div class="line"><span class="lineno">  692</span>    EXPECT_TRUE(SurvivesTheEndOfDuels(CreateOpponent(), <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  693</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  692</span>{</div>
+<div class="line"><span class="lineno">  693</span>    EXPECT_TRUE(SurvivesTheEndOfDuels(CreateOpponent(), <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  694</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -879,24 +880,24 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  698</span>{</div>
-<div class="line"><span class="lineno">  699</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* rider = CreateOpponent();</div>
-<div class="line"><span class="lineno">  700</span>    Victim-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>);</div>
-<div class="line"><span class="lineno">  701</span>    Victim-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ac75aa2eacc0e809ae582c85d245c1e4c">UNIT_FLAG_PLAYER_CONTROLLED</a>);</div>
-<div class="line"><span class="lineno">  702</span>    Victim-&gt;SetControlledByPlayer(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  703</span>    Victim-&gt;AddUnitTypeMask(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a>);</div>
-<div class="line"><span class="lineno">  704</span>    Victim-&gt;SetCharmerGUID(rider-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  705</span> </div>
-<div class="line"><span class="lineno">  706</span>    EXPECT_TRUE(SurvivesTheEndOfDuels(Victim, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  707</span>    Victim-&gt;SetCharmerGUID(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  708</span>}</div>
-<div class="ttc" id="aIntegrationTestFixture_8h_html_af72a10157e381ef81a175a8ac4844d73"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_MONSTERS</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:38</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  699</span>{</div>
+<div class="line"><span class="lineno">  700</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* rider = CreateOpponent();</div>
+<div class="line"><span class="lineno">  701</span>    Victim-&gt;SetFaction(<a class="code hl_variable" href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a>);</div>
+<div class="line"><span class="lineno">  702</span>    Victim-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ac75aa2eacc0e809ae582c85d245c1e4c">UNIT_FLAG_PLAYER_CONTROLLED</a>);</div>
+<div class="line"><span class="lineno">  703</span>    Victim-&gt;SetControlledByPlayer(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  704</span>    Victim-&gt;AddUnitTypeMask(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a>);</div>
+<div class="line"><span class="lineno">  705</span>    Victim-&gt;SetCharmerGUID(rider-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  706</span> </div>
+<div class="line"><span class="lineno">  707</span>    EXPECT_TRUE(SurvivesTheEndOfDuels(Victim, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  708</span>    Victim-&gt;SetCharmerGUID(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  709</span>}</div>
+<div class="ttc" id="aIntegrationTestFixture_8h_html_af72a10157e381ef81a175a8ac4844d73"><div class="ttname"><a href="../../db/d56/IntegrationTestFixture_8h.html#af72a10157e381ef81a175a8ac4844d73">TEST_FACTION_HOSTILE_TO_MONSTERS</a></div><div class="ttdeci">static constexpr uint32 TEST_FACTION_HOSTILE_TO_MONSTERS</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:40</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a111db1c9ed7ec701bc06841238cd7b04a48f393f3882c8c6909a796574d0597d0">UNIT_MASK_VEHICLE</a></div><div class="ttdeci">@ UNIT_MASK_VEHICLE</div><div class="ttdef"><b>Definition</b> UnitDefines.h:164</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934ac75aa2eacc0e809ae582c85d245c1e4c"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ac75aa2eacc0e809ae582c85d245c1e4c">UNIT_FLAG_PLAYER_CONTROLLED</a></div><div class="ttdeci">@ UNIT_FLAG_PLAYER_CONTROLLED</div><div class="ttdef"><b>Definition</b> UnitDefines.h:262</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00038">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, <a class="el" href="../../#l00262">UNIT_FLAG_PLAYER_CONTROLLED</a>, and <a class="el" href="../../#l00164">UNIT_MASK_VEHICLE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00040">TEST_FACTION_HOSTILE_TO_MONSTERS</a>, <a class="el" href="../../#l00262">UNIT_FLAG_PLAYER_CONTROLLED</a>, and <a class="el" href="../../#l00164">UNIT_MASK_VEHICLE</a>.</p>
 
 </div>
 </div>
@@ -925,21 +926,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  574</span>{</div>
-<div class="line"><span class="lineno">  575</span>    std::unique_ptr&lt;SpellInfo&gt; alwaysHits = CreateSnareAgainstDodge();</div>
-<div class="line"><span class="lineno">  576</span>    std::unique_ptr&lt;SpellInfo&gt; noDefense = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
-<div class="line"><span class="lineno">  577</span>    alwaysHits-&gt;AttributesEx3 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6">SPELL_ATTR3_ALWAYS_HIT</a>;</div>
-<div class="line"><span class="lineno">  578</span>    noDefense-&gt;Attributes |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0dd137b09ece7f78d0a1e24cfd768532">SPELL_ATTR0_NO_ACTIVE_DEFENSE</a>;</div>
-<div class="line"><span class="lineno">  579</span> </div>
-<div class="line"><span class="lineno">  580</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spell : { alwaysHits.get(), noDefense.get() })</div>
-<div class="line"><span class="lineno">  581</span>    {</div>
-<div class="line"><span class="lineno">  582</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>;</div>
-<div class="line"><span class="lineno">  583</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell, &amp;result);</div>
-<div class="line"><span class="lineno">  584</span>        EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>);</div>
-<div class="line"><span class="lineno">  585</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  586</span>        EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
-<div class="line"><span class="lineno">  587</span>    }</div>
-<div class="line"><span class="lineno">  588</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  575</span>{</div>
+<div class="line"><span class="lineno">  576</span>    std::unique_ptr&lt;SpellInfo&gt; alwaysHits = CreateSnareAgainstDodge();</div>
+<div class="line"><span class="lineno">  577</span>    std::unique_ptr&lt;SpellInfo&gt; noDefense = CreateNextSwingSpell(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0597e34ed2d5fb60d59d84fa0c87a0bd">SPELL_ATTR0_ON_NEXT_SWING</a>);</div>
+<div class="line"><span class="lineno">  578</span>    alwaysHits-&gt;AttributesEx3 |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6">SPELL_ATTR3_ALWAYS_HIT</a>;</div>
+<div class="line"><span class="lineno">  579</span>    noDefense-&gt;Attributes |= <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0dd137b09ece7f78d0a1e24cfd768532">SPELL_ATTR0_NO_ACTIVE_DEFENSE</a>;</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/de9/classSpellInfo.html">SpellInfo</a> <span class="keyword">const</span>* spell : { alwaysHits.get(), noDefense.get() })</div>
+<div class="line"><span class="lineno">  582</span>    {</div>
+<div class="line"><span class="lineno">  583</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa92c5d2d6d9802d16764163ddfc01c364">SPELL_MISS_MISS</a>;</div>
+<div class="line"><span class="lineno">  584</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell, &amp;result);</div>
+<div class="line"><span class="lineno">  585</span>        EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>);</div>
+<div class="line"><span class="lineno">  586</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  587</span>        EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
+<div class="line"><span class="lineno">  588</span>    }</div>
+<div class="line"><span class="lineno">  589</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a6f95d0d447e8085b1097ac9965af2a81a3682cf7aba569fc197317823576321b6">SPELL_ATTR3_ALWAYS_HIT</a></div><div class="ttdeci">@ SPELL_ATTR3_ALWAYS_HIT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:499</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_a9dcd0ba8d94905ba214797c12e7c44ada0dd137b09ece7f78d0a1e24cfd768532"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a9dcd0ba8d94905ba214797c12e7c44ada0dd137b09ece7f78d0a1e24cfd768532">SPELL_ATTR0_NO_ACTIVE_DEFENSE</a></div><div class="ttdeci">@ SPELL_ATTR0_NO_ACTIVE_DEFENSE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:391</div></div>
 </div><!-- fragment -->
@@ -972,16 +973,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  560</span>{</div>
-<div class="line"><span class="lineno">  561</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateSnareAgainstDodge();</div>
-<div class="line"><span class="lineno">  562</span>    ApplyChanceAura(Victim, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799ade2ef3855381fe6afce94e126f34d2c0">SPELL_AURA_MOD_MECHANIC_RESISTANCE</a>, 200, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5">MECHANIC_SNARE</a>);</div>
-<div class="line"><span class="lineno">  563</span> </div>
-<div class="line"><span class="lineno">  564</span>    <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
-<div class="line"><span class="lineno">  565</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
-<div class="line"><span class="lineno">  566</span>    EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa8ccbb0208849d542de83f9b638e877ea">SPELL_MISS_RESIST</a>);</div>
-<div class="line"><span class="lineno">  567</span>    EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  568</span>    EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
-<div class="line"><span class="lineno">  569</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  561</span>{</div>
+<div class="line"><span class="lineno">  562</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateSnareAgainstDodge();</div>
+<div class="line"><span class="lineno">  563</span>    ApplyChanceAura(Victim, <a class="code hl_enumvalue" href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799ade2ef3855381fe6afce94e126f34d2c0">SPELL_AURA_MOD_MECHANIC_RESISTANCE</a>, 200, <span class="keyword">nullptr</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5">MECHANIC_SNARE</a>);</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>    <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
+<div class="line"><span class="lineno">  566</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result);</div>
+<div class="line"><span class="lineno">  567</span>    EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa8ccbb0208849d542de83f9b638e877ea">SPELL_MISS_RESIST</a>);</div>
+<div class="line"><span class="lineno">  568</span>    EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  569</span>    EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
+<div class="line"><span class="lineno">  570</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5">MECHANIC_SNARE</a></div><div class="ttdeci">@ MECHANIC_SNARE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1324</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa8ccbb0208849d542de83f9b638e877ea"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa8ccbb0208849d542de83f9b638e877ea">SPELL_MISS_RESIST</a></div><div class="ttdeci">@ SPELL_MISS_RESIST</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1525</div></div>
 <div class="ttc" id="aSpellAuraDefines_8h_html_a538cdc259460b365f406fe0b3a981799ade2ef3855381fe6afce94e126f34d2c0"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799ade2ef3855381fe6afce94e126f34d2c0">SPELL_AURA_MOD_MECHANIC_RESISTANCE</a></div><div class="ttdeci">@ SPELL_AURA_MOD_MECHANIC_RESISTANCE</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:199</div></div>
@@ -1015,38 +1016,38 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  532</span>{</div>
-<div class="line"><span class="lineno">  533</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateSnareAgainstDodge();</div>
-<div class="line"><span class="lineno">  534</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* opponent = CreateOpponent();</div>
-<div class="line"><span class="lineno">  535</span>    opponent-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#aa547307fa2e6acedbcebda20a98a0fcf">SetOrientation</a>(<span class="keywordtype">float</span>(M_PI));</div>
-<div class="line"><span class="lineno">  536</span>    StartDuel(<span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  537</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target : { <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(Victim), <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(opponent) })</div>
-<div class="line"><span class="lineno">  538</span>    {</div>
-<div class="line"><span class="lineno">  539</span>        target-&gt;ApplySpellImmune(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a91d505a1e789c6ea6a338f3a3c85b6b9ab9accfd6df40410bf72e975876f34ee3">IMMUNITY_MECHANIC</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5">MECHANIC_SNARE</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  540</span>        Attacker-&gt;AttackStop();</div>
-<div class="line"><span class="lineno">  541</span>        ASSERT_TRUE(Attacker-&gt;Attack(target, <span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  542</span> </div>
-<div class="line"><span class="lineno">  543</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
-<div class="line"><span class="lineno">  544</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result, target);</div>
-<div class="line"><span class="lineno">  545</span>        EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa2d810d137e753f560f2a4fe71841899f">SPELL_MISS_IMMUNE</a>);</div>
-<div class="line"><span class="lineno">  546</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
-<div class="line"><span class="lineno">  547</span>        EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
-<div class="line"><span class="lineno">  548</span>    }</div>
-<div class="line"><span class="lineno">  549</span> </div>
-<div class="line"><span class="lineno">  550</span>    <span class="comment">// A sitting player can&#39;t avoid the swing, only the dodge or parry of the spell itself would count</span></div>
-<div class="line"><span class="lineno">  551</span>    opponent-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
-<div class="line"><span class="lineno">  552</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), <span class="keyword">nullptr</span>, opponent);</div>
-<div class="line"><span class="lineno">  553</span>    EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a>);</div>
-<div class="line"><span class="lineno">  554</span>    EXPECT_TRUE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aebb0887e5009f73e469b757cf96b1e96">HITINFO_CRITICALHIT</a>);</div>
-<div class="line"><span class="lineno">  555</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  533</span>{</div>
+<div class="line"><span class="lineno">  534</span>    std::unique_ptr&lt;SpellInfo&gt; spell = CreateSnareAgainstDodge();</div>
+<div class="line"><span class="lineno">  535</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* opponent = CreateOpponent();</div>
+<div class="line"><span class="lineno">  536</span>    opponent-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#aa547307fa2e6acedbcebda20a98a0fcf">SetOrientation</a>(<span class="keywordtype">float</span>(M_PI));</div>
+<div class="line"><span class="lineno">  537</span>    StartDuel(<span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  538</span>    <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* target : { <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(Victim), <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(opponent) })</div>
+<div class="line"><span class="lineno">  539</span>    {</div>
+<div class="line"><span class="lineno">  540</span>        target-&gt;ApplySpellImmune(0, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a91d505a1e789c6ea6a338f3a3c85b6b9ab9accfd6df40410bf72e975876f34ee3">IMMUNITY_MECHANIC</a>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a8fe6a763d72d84ded23cec01c772f7adac33e72cd9c395583cd6db721014056b5">MECHANIC_SNARE</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  541</span>        Attacker-&gt;AttackStop();</div>
+<div class="line"><span class="lineno">  542</span>        ASSERT_TRUE(Attacker-&gt;Attack(target, <span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  543</span> </div>
+<div class="line"><span class="lineno">  544</span>        <a class="code hl_enumeration" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> result = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa893d017f010f243616e70394c7fec096">SPELL_MISS_NONE</a>;</div>
+<div class="line"><span class="lineno">  545</span>        Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), &amp;result, target);</div>
+<div class="line"><span class="lineno">  546</span>        EXPECT_EQ(result, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa2d810d137e753f560f2a4fe71841899f">SPELL_MISS_IMMUNE</a>);</div>
+<div class="line"><span class="lineno">  547</span>        EXPECT_EQ(swing.MeleeSpellId, NEXT_SWING_SPELL_ID);</div>
+<div class="line"><span class="lineno">  548</span>        EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6ab243889b8ad4c8c14e665aa1b4a3067f">VICTIMSTATE_DODGE</a>);</div>
+<div class="line"><span class="lineno">  549</span>    }</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>    <span class="comment">// A sitting player can&#39;t avoid the swing, only the dodge or parry of the spell itself would count</span></div>
+<div class="line"><span class="lineno">  552</span>    opponent-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
+<div class="line"><span class="lineno">  553</span>    Swing <span class="keyword">const</span> swing = QueueAndSwing(spell.get(), <span class="keyword">nullptr</span>, opponent);</div>
+<div class="line"><span class="lineno">  554</span>    EXPECT_EQ(swing.State, <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a2e286ee4a83a7807f3dc1a62af7aafd6a9f914d14cdb6832f4e393434f27e935d">VICTIMSTATE_HIT</a>);</div>
+<div class="line"><span class="lineno">  555</span>    EXPECT_TRUE(swing.HitInfo &amp; <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a4f13e19b0b93a3a4dde752b929d38dc3aebb0887e5009f73e469b757cf96b1e96">HITINFO_CRITICALHIT</a>);</div>
+<div class="line"><span class="lineno">  556</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_a91d505a1e789c6ea6a338f3a3c85b6b9ab9accfd6df40410bf72e975876f34ee3"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a91d505a1e789c6ea6a338f3a3c85b6b9ab9accfd6df40410bf72e975876f34ee3">IMMUNITY_MECHANIC</a></div><div class="ttdeci">@ IMMUNITY_MECHANIC</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1403</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ac42174a036914cd9ca25c52e98bef65aa2d810d137e753f560f2a4fe71841899f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ac42174a036914cd9ca25c52e98bef65aa2d810d137e753f560f2a4fe71841899f">SPELL_MISS_IMMUNE</a></div><div class="ttdeci">@ SPELL_MISS_IMMUNE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1530</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SIT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:36</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
-<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13986</div></div>
+<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:14015</div></div>
 <div class="ttc" id="astructPosition_html_aa547307fa2e6acedbcebda20a98a0fcf"><div class="ttname"><a href="../../d0/df4/structPosition.html#aa547307fa2e6acedbcebda20a98a0fcf">Position::SetOrientation</a></div><div class="ttdeci">void SetOrientation(float orientation)</div><div class="ttdef"><b>Definition</b> Position.h:116</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l11210">Unit::ApplySpellImmune()</a>, <a class="el" href="../../#l00119">HITINFO_CRITICALHIT</a>, <a class="el" href="../../#l01403">IMMUNITY_MECHANIC</a>, <a class="el" href="../../#l01324">MECHANIC_SNARE</a>, <a class="el" href="../../#l00116">Position::SetOrientation()</a>, <a class="el" href="../../#l13986">Unit::SetStandState()</a>, <a class="el" href="../../#l01530">SPELL_MISS_IMMUNE</a>, <a class="el" href="../../#l01523">SPELL_MISS_NONE</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00098">VICTIMSTATE_DODGE</a>, and <a class="el" href="../../#l00097">VICTIMSTATE_HIT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l11239">Unit::ApplySpellImmune()</a>, <a class="el" href="../../#l00119">HITINFO_CRITICALHIT</a>, <a class="el" href="../../#l01403">IMMUNITY_MECHANIC</a>, <a class="el" href="../../#l01324">MECHANIC_SNARE</a>, <a class="el" href="../../#l00116">Position::SetOrientation()</a>, <a class="el" href="../../#l14015">Unit::SetStandState()</a>, <a class="el" href="../../#l01530">SPELL_MISS_IMMUNE</a>, <a class="el" href="../../#l01523">SPELL_MISS_NONE</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00098">VICTIMSTATE_DODGE</a>, and <a class="el" href="../../#l00097">VICTIMSTATE_HIT</a>.</p>
 
 </div>
 </div>
@@ -1056,7 +1057,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_43e7897c178d93c6d8680fe95b52aac8.html">Combat</a></li><li class="navelem"><a class="el" href="../../df/ddf/NextMeleeSwingTest_8cpp.html">NextMeleeSwingTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -114,7 +114,6 @@ $(document).ready(function(){initNavTree('d5/dd7/CancelGrowthAuraTest_8cpp.html'
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellAuraDefines.h</a>&quot;</code><br />
@@ -127,6 +126,7 @@ $(document).ready(function(){initNavTree('d5/dd7/CancelGrowthAuraTest_8cpp.html'
 <code>#include &quot;<a class="el" href="../../">Unit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;gtest/gtest.h&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
@@ -187,13 +187,13 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassObject_html_a1ca2dc2f577c6c2b99f747cc08646090"><div class="ttname"><a href="../../d8/d4b/classObject.html#a1ca2dc2f577c6c2b99f747cc08646090">Object::GetObjectScale</a></div><div class="ttdeci">float GetObjectScale() const</div><div class="ttdef"><b>Definition</b> Object.h:130</div></div>
 <div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2040</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
-<div class="ttc" id="aclassUnit_html_a69c5ac45b65cf0dede6e0ee837361f61"><div class="ttname"><a href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">Unit::HasAura</a></div><div class="ttdeci">bool HasAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:6611</div></div>
+<div class="ttc" id="aclassUnit_html_a69c5ac45b65cf0dede6e0ee837361f61"><div class="ttname"><a href="../../df/dd9/classUnit.html#a69c5ac45b65cf0dede6e0ee837361f61">Unit::HasAura</a></div><div class="ttdeci">bool HasAura(uint32 spellId, ObjectGuid casterGUID=ObjectGuid::Empty, ObjectGuid itemCasterGUID=ObjectGuid::Empty, uint8 reqEffMask=0) const</div><div class="ttdef"><b>Definition</b> Unit.cpp:6640</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="aclassWorldSession_html_a1c1dda3dc9051a035e75f5ea18dc6dd1"><div class="ttname"><a href="../../d8/d74/classWorldSession.html#a1c1dda3dc9051a035e75f5ea18dc6dd1">WorldSession::HandleCancelGrowthAuraOpcode</a></div><div class="ttdeci">void HandleCancelGrowthAuraOpcode(WorldPacket &amp;recvPacket)</div><div class="ttdef"><b>Definition</b> SpellHandler.cpp:861</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba3afb70d4d8aa110734c73d52e6dadcd3"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba3afb70d4d8aa110734c73d52e6dadcd3">CMSG_CANCEL_GROWTH_AURA</a></div><div class="ttdeci">@ CMSG_CANCEL_GROWTH_AURA</div><div class="ttdef"><b>Definition</b> Opcodes.h:697</div></div>
 <div class="ttc" id="anamespaceObjectAccessor_html_a86236181ddfead8560067378e385f244"><div class="ttname"><a href="../../de/d2d/namespaceObjectAccessor.html#a86236181ddfead8560067378e385f244">ObjectAccessor::GetPlayer</a></div><div class="ttdeci">Player * GetPlayer(Map const *, ObjectGuid const &amp;guid)</div><div class="ttdef"><b>Definition</b> ObjectAccessor.cpp:244</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00697">CMSG_CANCEL_GROWTH_AURA</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00065">AuraEffect::GetAmount()</a>, <a class="el" href="../../#l00193">Aura::GetEffect()</a>, <a class="el" href="../../#l00130">Object::GetObjectScale()</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00861">WorldSession::HandleCancelGrowthAuraOpcode()</a>, and <a class="el" href="../../#l06611">Unit::HasAura()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00697">CMSG_CANCEL_GROWTH_AURA</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, <a class="el" href="../../#l00065">AuraEffect::GetAmount()</a>, <a class="el" href="../../#l00193">Aura::GetEffect()</a>, <a class="el" href="../../#l00130">Object::GetObjectScale()</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00861">WorldSession::HandleCancelGrowthAuraOpcode()</a>, and <a class="el" href="../../#l06640">Unit::HasAura()</a>.</p>
 
 </div>
 </div>
@@ -264,7 +264,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassPlayer_html_a33e10b3465ce2c1d997ca656af1258e4"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a33e10b3465ce2c1d997ca656af1258e4">Player::m_mover</a></div><div class="ttdeci">SafeUnitPointer m_mover</div><div class="ttdef"><b>Definition</b> Player.h:2395</div></div>
 <div class="ttc" id="aclassTestCreature_html"><div class="ttname"><a href="../../dc/d9f/classTestCreature.html">TestCreature</a></div><div class="ttdef"><b>Definition</b> TestCreature.h:36</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00697">CMSG_CANCEL_GROWTH_AURA</a>, <a class="el" href="../../#l00130">Object::GetObjectScale()</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00861">WorldSession::HandleCancelGrowthAuraOpcode()</a>, <a class="el" href="../../#l06611">Unit::HasAura()</a>, <a class="el" href="../../#l02395">Player::m_mover</a>, <a class="el" href="../../#l00213">SPELL_ATTR0_CU_NEGATIVE</a>, <a class="el" href="../../#l00401">SPELL_ATTR0_NO_AURA_CANCEL</a>, <a class="el" href="../../#l00376">SPELL_ATTR0_PASSIVE</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, and <a class="el" href="../../#l00321">SPELL_AURA_MOD_SCALE_2</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00697">CMSG_CANCEL_GROWTH_AURA</a>, <a class="el" href="../../#l00130">Object::GetObjectScale()</a>, <a class="el" href="../../#l02040">Player::GetSession()</a>, <a class="el" href="../../#l00861">WorldSession::HandleCancelGrowthAuraOpcode()</a>, <a class="el" href="../../#l06640">Unit::HasAura()</a>, <a class="el" href="../../#l02395">Player::m_mover</a>, <a class="el" href="../../#l00213">SPELL_ATTR0_CU_NEGATIVE</a>, <a class="el" href="../../#l00401">SPELL_ATTR0_NO_AURA_CANCEL</a>, <a class="el" href="../../#l00376">SPELL_ATTR0_PASSIVE</a>, <a class="el" href="../../#l00086">SPELL_AURA_DUMMY</a>, and <a class="el" href="../../#l00321">SPELL_AURA_MOD_SCALE_2</a>.</p>
 
 </div>
 </div>
@@ -274,7 +274,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d5/dd7/CancelGrowthAuraTest_8cpp.html">CancelGrowthAuraTest.cpp</a></li>
-    <li class="footer">Generated on Thu Dec 31 2026 14:10:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

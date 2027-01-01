@@ -1,5 +1,14 @@
 var NAVTREEINDEX15 =
 {
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a328f7024f686d637c65d491825997fc3":[8,0,0,0,1,2,8,1,11,10,11],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a3d62a504b393860e43606ef1e40ac8a0":[8,0,0,0,1,2,8,1,11,10,14],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a3fdd200cf95f7a8c935a3d5b71e8f6ad":[8,0,0,0,1,2,8,1,11,10,49],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a41bade868ffd46d65d92306e19eab396":[8,0,0,0,1,2,8,1,11,10,57],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a44c82555c18f7277d0dc8bf470164661":[8,0,0,0,1,2,8,1,11,10,23],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a44d295b9e2ee322971be4365aaddbb53":[8,0,0,0,1,2,8,1,11,10,8],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a4694dfeaa616e2e8af7647dfb68d70b6":[8,0,0,0,1,2,8,1,11,10,4],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a46aa133b6edfcedefc977eb6c1a3442e":[8,0,0,0,1,2,8,1,11,10,97],
+"d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a4a6ee090878c3a2ac4fb7018e664e913":[8,0,0,0,1,2,8,1,11,10,79],
 "d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a4b9024a1bde1c0338f876ed47f12c0bb":[8,0,0,0,1,2,8,1,11,10,26],
 "d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a4d80bca61b1a121c02503de25ec3bd80":[8,0,0,0,1,2,8,1,11,10,76],
 "d0/d91/BattlegroundIC_8h.html#a41caa75dc9a8bdf6bc67f14f8b5f6af9a4e6377d2def1830d8af0610662564b5f":[8,0,0,0,1,2,8,1,11,10,59],
@@ -240,14 +249,5 @@ var NAVTREEINDEX15 =
 "d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417afaca10432e724ba9f4093f68088ae56f":[8,0,0,0,1,2,8,1,11,15,72],
 "d0/d91/BattlegroundIC_8h.html#ad7f24897e9dbc767d3c6f242c4d14417afc4e01b73e83ff524ca3e0e5fcb1c45e":[8,0,0,0,1,2,8,1,11,15,84],
 "d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800":[8,0,0,0,1,2,8,1,11,12],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a0690923dde98067d42385fb930a11019":[8,0,0,0,1,2,8,1,11,12,13],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a0ac81518c00ce823658544044f87a7d9":[8,0,0,0,1,2,8,1,11,12,65],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a138e12e15b21a9298be3bc9cdbb6a1df":[8,0,0,0,1,2,8,1,11,12,6],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a1475e1e84827cf3d5eba29f257ed8280":[8,0,0,0,1,2,8,1,11,12,7],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a190dfd8d99b4a837fb984768ebba43a4":[8,0,0,0,1,2,8,1,11,12,55],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a1c1815d4ee47b8159092b578c5cd527d":[8,0,0,0,1,2,8,1,11,12,33],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a1cb6710bf165e893dbc10ed3df3b2690":[8,0,0,0,1,2,8,1,11,12,26],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a1d447ec6c57942340005f9b5a9445f8a":[8,0,0,0,1,2,8,1,11,12,47],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a207a67c62e4a09153c225b40ebb11ec6":[8,0,0,0,1,2,8,1,11,12,4],
-"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a28b116106a29f5c9357ec7a2f6e5e246":[8,0,0,0,1,2,8,1,11,12,31]
+"d0/d91/BattlegroundIC_8h.html#adb47e6c643f659f5c735276e7c3a0800a0690923dde98067d42385fb930a11019":[8,0,0,0,1,2,8,1,11,12,13]
 };
